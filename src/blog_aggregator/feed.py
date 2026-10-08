@@ -5,6 +5,7 @@ import feedparser
 
 from blog_aggregator.dates import date_only_iso, struct_to_iso
 from blog_aggregator.models import Entry
+from blog_aggregator.summary import first_sentence
 from blog_aggregator.textutil import clean_text
 
 _LINK_DATE = re.compile(r"/(20\d{2})/(\d{2})/(\d{2})/")
@@ -33,11 +34,29 @@ def parse_feed(
             continue
         seen.add(link)
         entries.append(
-            Entry(title=title, url=link, published_at=published, source=source_name)
+            Entry(
+                title=title,
+                url=link,
+                published_at=published,
+                source=source_name,
+                blurb=_blurb(item),
+            )
         )
     if not entries:
         raise RuntimeError("没有解析到条目")
     return entries
+
+
+def _blurb(item) -> str:
+    summary = item.get("summary") or item.get("description") or ""
+    content = ""
+    if item.get("content"):
+        content = item.content[0].get("value") or ""
+    title = clean_text(item.get("title") or "")
+    for candidate in (content, summary):
+        if first_sentence(candidate, title):
+            return candidate
+    return ""
 
 
 def _published(item, link: str, link_date: bool) -> str:

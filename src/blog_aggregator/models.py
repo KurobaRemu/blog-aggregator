@@ -7,6 +7,7 @@ class Entry:
     url: str
     published_at: str
     source: str
+    blurb: str = ""
 
     def as_dict(self) -> dict[str, str]:
         return {

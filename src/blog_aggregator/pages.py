@@ -2,6 +2,7 @@
 
 import json
 import re
+from dataclasses import replace
 from html.parser import HTMLParser
 
 import httpx
@@ -93,6 +94,9 @@ class _LinkedInHTML(HTMLParser):
             self._mode = "grid"
             self._href = values.get("href", "")
             self._buf = []
+        elif tag == "p" and "featured-post__description" in classes:
+            self._mode = "featured-desc"
+            self._buf = []
         elif tag == "p" and "grid-post__date" in classes:
             self._mode = "date"
             self._buf = []
@@ -108,6 +112,11 @@ class _LinkedInHTML(HTMLParser):
                 self.entries.append(Entry(title, self._href, "", LINKEDIN_NAME))
             elif self._mode == "grid" and title and self._href:
                 self._pending = Entry(title, self._href, "", LINKEDIN_NAME)
+            self._mode = None
+        elif self._mode == "featured-desc" and tag == "p":
+            blurb = clean_text("".join(self._buf))
+            if blurb and self.entries:
+                self.entries[-1] = replace(self.entries[-1], blurb=blurb)
             self._mode = None
         elif self._mode == "date" and tag == "p":
             published = english_date_to_iso(clean_text("".join(self._buf)))
@@ -193,6 +202,7 @@ def parse_volcengine(body: bytes) -> list[Entry]:
                 url=url,
                 published_at=unix_seconds_to_iso(content["publish_time"]),
                 source=VOLC_NAME,
+                blurb=clean_text(str(content.get("abstract") or "")),
             )
         )
     if not entries:
@@ -206,7 +216,8 @@ def parse_oceanbase(body: bytes) -> list[Entry]:
     entries: list[Entry] = []
     seen: set[str] = set()
     for index, match in enumerate(matches):
-        title = clean_text(match.group(1).splitlines()[0])
+        lines = [line.strip() for line in match.group(1).splitlines() if line.strip()]
+        title = clean_text(lines[0]) if lines else ""
         url = match.group(2)
         if not title or url in seen:
             continue
@@ -214,10 +225,27 @@ def parse_oceanbase(body: bytes) -> list[Entry]:
         date = _CHINESE_DATE.search(text[match.end() : end])
         published = chinese_date_to_iso(date.group(0)) if date else ""
         seen.add(url)
-        entries.append(Entry(title=title, url=url, published_at=published, source=OCEANBASE_NAME))
+        entries.append(
+            Entry(
+                title=title,
+                url=url,
+                published_at=published,
+                source=OCEANBASE_NAME,
+                blurb=_oceanbase_blurb(" ".join(lines[1:]), text[match.end() : end]),
+            )
+        )
     if not entries:
         raise RuntimeError("没有解析到条目")
     return entries
+
+
+def _oceanbase_blurb(inside: str, after: str) -> str:
+    if clean_text(inside):
+        return clean_text(inside)
+    # 下一段作者卡片用链接接上。删掉链接再拼接会把后面的栏目名粘进这句话。
+    plain = re.split(r"!\[|\[", after, maxsplit=1)[0]
+    plain = _CHINESE_DATE.sub(" ", plain)
+    return clean_text(plain)
 
 
 def _json_document(body: bytes) -> dict:
@@ -277,7 +305,15 @@ def parse_baidu(body: bytes) -> list[Entry]:
         seen.add(url)
         updated = str(row.get("updatedAt") or "")
         published = _iso_or_blank(updated)
-        entries.append(Entry(title=title, url=url, published_at=published, source=BAIDU_NAME))
+        entries.append(
+            Entry(
+                title=title,
+                url=url,
+                published_at=published,
+                source=BAIDU_NAME,
+                blurb=clean_text(str(row.get("introduction") or "")),
+            )
+        )
     if not entries:
         raise RuntimeError("没有解析到条目")
     return entries
@@ -433,6 +469,7 @@ def mimo_routes(body: bytes) -> list[dict[str, str]]:
                 "path": match.group(1),
                 "title": clean_text(fields.get("title") or ""),
                 "published_at": published,
+                "blurb": clean_text(fields.get("description") or ""),
             }
         )
     return routes
@@ -454,6 +491,7 @@ def parse_mimo_js(body: bytes) -> list[Entry]:
                 url=url,
                 published_at=route["published_at"],
                 source=MIMO_NAME,
+                blurb=route.get("blurb") or "",
             )
         )
     if not entries:
@@ -511,7 +549,15 @@ def collect_mimo(http: httpx.Client) -> list[Entry]:
         if not title:
             continue
         seen.add(url)
-        entries.append(Entry(title=title, url=url, published_at=published, source=MIMO_NAME))
+        entries.append(
+            Entry(
+                title=title,
+                url=url,
+                published_at=published,
+                source=MIMO_NAME,
+                blurb=route.get("blurb") or "",
+            )
+        )
     if not entries:
         raise RuntimeError("没有解析到条目")
     return entries

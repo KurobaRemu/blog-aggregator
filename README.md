@@ -43,6 +43,42 @@ python3 -m pytest
 
 站点如果返回 403、5xx 或验证页，对应用例会失败，不会改成跳过。
 
+准确性测试还会核对早报用的那一句。这句话在测试里单独从同一份正文或 feed 摘要抽出，必须和聚合器给出的句子一致，并且能在抓到的原文里找到。
+
+## 工作日早报
+
+工作日早上把新文章发到企业微信群。用的是群机器人的 Webhook，不是自建应用。
+
+每条有来源、标题、一句原文和链接。这句话从正文或 feed 摘要里原样抽出，不经过模型改写。没有这句原文的条目不会进早报。数据库、存储、中间件和线上系统靠前，AWS Architecture、AWS Database、Google Cloud、Databricks 靠后。一次最多 8 条。只发上次成功推送之后没发过的链接；请求失败或没配置 Webhook 时，这些链接不会记成已读。没有合格新文章时不请求 Webhook，进程退出码为 0。
+
+### 在群里添加机器人
+
+1. 打开要收早报的企业微信群。
+2. 电脑端：点右上角进入群设置，选择「群机器人」→「添加」→「新创建一个机器人」。手机端：群聊右上角 →「群机器人」→ 添加。
+3. 创建后复制完整的 Webhook 地址。不要把它写进仓库、提交记录或日志。
+
+### GitHub Secret
+
+仓库的 Settings → Secrets and variables → Actions → New repository secret。
+
+名字必须是 `WECOM_WEBHOOK_URL`，值是上面复制的完整 Webhook。定时任务在 `.github/workflows/wecom-digest.yml`，cron 是 `30 0 * * 1-5`，对应北京时间工作日 08:30（UTC 00:30）。GitHub 的定时触发偶尔会晚几分钟。Actions 页也可以手动跑「工作日早报」。
+
+发送成功后，这个 workflow 会把 `state/sent-urls.json` 提交回 `main`，下次用它去重。
+
+### 本地只生成、不发送
+
+```bash
+python3 -m blog_aggregator.digest --dry-run
+```
+
+这条命令会抓取各源，把早报 markdown 打到标准输出。它不请求 Webhook，也不改 `state/sent-urls.json`。
+
+本机真正发送时，把 Webhook 放在环境变量里再跑，不要写进命令历史以外的文件：
+
+```bash
+WECOM_WEBHOOK_URL='完整的 webhook 地址' python3 -m blog_aggregator.digest
+```
+
 ## 源
 
 | 源 | 入口 |

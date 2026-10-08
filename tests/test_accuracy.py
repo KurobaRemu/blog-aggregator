@@ -10,6 +10,7 @@ import pytest
 
 from blog_aggregator.catalog import SOURCES
 from blog_aggregator.feed import parse_feed
+from blog_aggregator.summary import first_sentence
 from blog_aggregator.pages import (
     find_mimo_script_urls,
     parse_baidu,
@@ -186,7 +187,14 @@ def _reject_block(source_id: str, status: int, body: bytes) -> None:
         pytest.fail(f"{source_id} 验证页")
 
 
-def _compare(expected: list[dict[str, str]], actual, body: bytes, source_name: str) -> None:
+def _compare(
+    expected: list[dict[str, str]],
+    actual,
+    body: bytes,
+    source_name: str,
+    *,
+    require_sentence: bool,
+) -> None:
     assert expected, "独立提取没有得到条目"
     assert actual, "聚合器没有解析出条目"
     assert any(item["title"] and item["url"] for item in expected)
@@ -203,11 +211,44 @@ def _compare(expected: list[dict[str, str]], actual, body: bytes, source_name: s
         )
     raw = body.decode("utf-8", "replace")
     readable = _readable_body(raw)
+    corpus = _plain_corpus(raw)
+    expected_by_url = {item["url"]: item for item in expected}
+    saw_sentence = False
     for item in actual:
         assert item.title in raw or item.title in readable, item.title
         path = urlparse(item.url).path
         slug = path.rstrip("/").split("/")[-1]
         assert item.url in raw or item.url in readable or (path and path in raw) or (slug and slug in raw), item.url
+        sentence = first_sentence(item.blurb, item.title)
+        assert sentence == expected_by_url[item.url].get("sentence", ""), (item.url, sentence)
+        if not sentence:
+            continue
+        saw_sentence = True
+        assert sentence in corpus, sentence
+    if require_sentence:
+        assert saw_sentence, "抓到的正文或 feed 摘要里应该能抽出至少一句原文"
+
+
+def _plain_corpus(raw: str) -> str:
+    """测试自己把原文收成一段，用来确认摘要句是原文里的连续文字。"""
+    text = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", raw, flags=re.S)
+    for _ in range(5):
+        decoded = html.unescape(text)
+        if decoded == text:
+            break
+        text = decoded
+    text = text.replace('\\"', '"').replace("\\/", "/").replace("\\n", " ").replace("\\r", " ").replace("\\t", " ")
+    text = text.replace("\\'", "'")
+    text = re.sub(r"\\u([0-9a-fA-F]{4})", lambda match: chr(int(match.group(1), 16)), text)
+    text = re.sub(r"\\x([0-9a-fA-F]{2})", lambda match: chr(int(match.group(1), 16)), text)
+    text = re.sub(r"(?is)<script\b[^>]*>.*?</script>", " ", text)
+    text = re.sub(r"(?is)<style\b[^>]*>.*?</style>", " ", text)
+    text = re.sub(r"(?s)<[^>]+>", "\x00", text)
+    text = text.replace("\xa0", " ")
+    text = re.sub(r"\x00+(?=[。！？，、；：.!?\s])", "", text)
+    text = re.sub(r"(?<=[。！？，、；：.!?\s])\x00+", "", text)
+    text = text.replace("\x00", " ")
+    return re.sub(r"\s+", " ", text)
 
 
 def _readable_body(raw: str) -> str:
@@ -232,7 +273,13 @@ def test_source_accuracy(source_id: str):
     status, body = _request(spec["url"])
     _save(source_id, body)
     _reject_block(source_id, status, body)
-    _compare(spec["expect"](body), spec["parse"](body), body, spec["name"])
+    _compare(
+        spec["expect"](body),
+        spec["parse"](body),
+        body,
+        spec["name"],
+        require_sentence=spec["kind"] not in {"uber", "jdcloud", "volcengine"},
+    )
 
 
 def _check_mimo(spec: dict) -> None:
@@ -245,4 +292,4 @@ def _check_mimo(spec: dict) -> None:
     bundle_status, bundle = _request(script)
     _save("mimo-bundle", bundle)
     _reject_block("mimo-bundle", bundle_status, bundle)
-    _compare(expect_mimo(bundle), parse_mimo_js(bundle), bundle, spec["name"])
+    _compare(expect_mimo(bundle), parse_mimo_js(bundle), bundle, spec["name"], require_sentence=True)
