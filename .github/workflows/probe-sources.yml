@@ -1,0 +1,38 @@
+name: probe-sources
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - name: curl each source
+        run: |
+          python - <<'EOF' > urls.txt
+          import sys
+          sys.path.insert(0, "src")
+          from blog_aggregator.catalog import SOURCES
+          for source in SOURCES:
+              print(source.id, source.url)
+          EOF
+          while read -r id url; do
+            curl -sS -L -m 30 -o /dev/null -A "Mozilla/5.0" \
+              -w "$id %{http_code} %{time_total}s %{size_download}B\n" "$url" || echo "$id FAIL"
+          done < urls.txt
+      - name: run aggregator
+        run: |
+          set +e
+          python -m blog_aggregator > out.json 2> err.txt
+          echo "exit=$?"
+          cat err.txt
+          python -c "import json,collections;c=collections.Counter(e['source'] for e in json.load(open('out.json')));[print(k,v) for k,v in sorted(c.items())]"
