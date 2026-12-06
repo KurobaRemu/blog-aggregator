@@ -1,11 +1,11 @@
-"""从 SQLite 生成纯静态站点：首页、按源、按标签与按分类浏览页。"""
+"""从 SQLite 生成纯静态站点与单页筛选索引。"""
 
 from __future__ import annotations
 
 import html
-import hashlib
 import json
 import re
+import shutil
 import sqlite3
 from collections import defaultdict
 from collections.abc import Sequence
@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from itertools import groupby
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 from blog_aggregator.catalog import SOURCES, Source
 from blog_aggregator.store import Store
@@ -92,15 +92,9 @@ class BuildResult:
     out_dir: Path
     home_entries: int
     source_pages: int
-    tag_pages: int = 0
-    category_pages: int = 0
-
-
-@dataclass(frozen=True)
-class BrowsePage:
-    name: str
-    page_name: str
-    entries: tuple[EntryRecord, ...]
+    browse_entries: int = 0
+    tag_count: int = 0
+    category_count: int = 0
 
 
 @dataclass(frozen=True)
@@ -108,54 +102,25 @@ class SiteLinks:
     stylesheet: str
     home_href: str
     sources_href: str
-    tags_href: str
-    categories_href: str
-    tag_href: str
-    category_href: str
+    browse_href: str
+    browse_query_href: str
 
 
 ROOT_LINKS = SiteLinks(
     stylesheet="./style.css",
     home_href="./index.html",
     sources_href="./sources/index.html",
-    tags_href="./tags/index.html",
-    categories_href="./categories/index.html",
-    tag_href="./tags/",
-    category_href="./categories/",
+    browse_href="./browse.html",
+    browse_query_href="./browse.html?",
 )
 
 SOURCES_LINKS = SiteLinks(
     stylesheet="../style.css",
     home_href="../index.html",
     sources_href="./index.html",
-    tags_href="../tags/index.html",
-    categories_href="../categories/index.html",
-    tag_href="../tags/",
-    category_href="../categories/",
+    browse_href="../browse.html",
+    browse_query_href="../browse.html?",
 )
-
-TAGS_LINKS = SiteLinks(
-    stylesheet="../style.css",
-    home_href="../index.html",
-    sources_href="../sources/index.html",
-    tags_href="./index.html",
-    categories_href="../categories/index.html",
-    tag_href="./",
-    category_href="../categories/",
-)
-
-CATEGORIES_LINKS = SiteLinks(
-    stylesheet="../style.css",
-    home_href="../index.html",
-    sources_href="../sources/index.html",
-    tags_href="../tags/index.html",
-    categories_href="./index.html",
-    tag_href="../tags/",
-    category_href="./",
-)
-
-INDEX_HEAD_LIMIT = 30
-SLUG_MAX_LENGTH = 48
 
 
 def safe_href(url: str | None) -> str | None:
@@ -202,7 +167,7 @@ def _source_page_names(source_ids: Sequence[str]) -> dict[str, str]:
 
 
 def _normalize_name(name: object) -> str:
-    return str(name).strip().casefold()
+    return " ".join(str(name).strip().split()).casefold()
 
 
 def _unique_names(names: Sequence[str]) -> list[str]:
@@ -217,67 +182,32 @@ def _unique_names(names: Sequence[str]) -> list[str]:
     return unique
 
 
-def _slug_base(name: str) -> str:
-    if name.isascii():
-        slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
-        if slug and len(slug) <= SLUG_MAX_LENGTH:
-            return slug
-    digest = hashlib.sha256(name.encode("utf-8")).hexdigest()[:10]
-    return f"n-{digest}"
-
-
-def _build_browse_index(
+def _build_name_table(
     memberships: Sequence[tuple[EntryRecord, str]],
-) -> tuple[tuple[BrowsePage, ...], dict[str, str]]:
+) -> tuple[list[list[object]], dict[str, int]]:
+    """建立紧凑词典：[[展示名, 条目数], ...]，返回归一名称到下标。"""
     spellings: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
-    grouped: dict[str, dict[str, EntryRecord]] = defaultdict(dict)
-    order: dict[str, int] = {}
+    counts: dict[str, int] = defaultdict(int)
+    seen: dict[str, set[str]] = defaultdict(set)
     for entry, name in memberships:
-        key = _normalize_name(name)
-        if not key:
+        cleaned = " ".join(str(name).strip().split())
+        key = cleaned.casefold()
+        if not key or key in seen[entry.url]:
             continue
-        if entry.url not in grouped[key]:
-            grouped[key][entry.url] = entry
-            spellings[key][name] += 1
-        order.setdefault(key, len(order))
-    keys = sorted(
-        grouped,
-        key=lambda key: (-len(grouped[key]), order[key], key),
-    )
-    used: set[str] = set()
-    pages: list[BrowsePage] = []
-    name_map: dict[str, str] = {}
-    for key in keys:
+        seen[entry.url].add(key)
+        counts[key] += 1
+        spellings[key][cleaned] += 1
+    keys = sorted(counts, key=lambda key: (-counts[key], key))
+    table: list[list[object]] = []
+    index: dict[str, int] = {}
+    for position, key in enumerate(keys):
         display = max(
             spellings[key],
             key=lambda spelling: (spellings[key][spelling], spelling),
         )
-        base = _slug_base(key)
-        candidate = base
-        suffix = 2
-        while candidate in used:
-            candidate = f"{base}-{suffix}"
-            suffix += 1
-        used.add(candidate)
-        name_map[key] = f"{candidate}.html"
-        pages.append(
-            BrowsePage(
-                name=display,
-                page_name=name_map[key],
-                entries=tuple(
-                    sorted(
-                        grouped[key].values(),
-                        key=lambda entry: (
-                            entry.first_seen_at,
-                            entry.published_at,
-                            entry.url,
-                        ),
-                        reverse=True,
-                    )
-                ),
-            )
-        )
-    return tuple(pages), name_map
+        table.append([display, counts[key]])
+        index[key] = position
+    return table, index
 
 
 def compute_freshness_metrics(
@@ -474,6 +404,17 @@ def sort_source_entries(entries: Sequence[EntryRecord]) -> list[EntryRecord]:
     return ordered
 
 
+def sort_browse_entries(entries: Sequence[EntryRecord]) -> list[EntryRecord]:
+    """发布时间 DESC，缺省退回 first_seen_at，最后 url ASC。"""
+    ordered = _sort_by_url(entries)
+    ordered.sort(key=lambda entry: entry.first_seen_at, reverse=True)
+    ordered.sort(
+        key=lambda entry: entry.published_at or entry.first_seen_at,
+        reverse=True,
+    )
+    return ordered
+
+
 def _is_dropped(entry: EntryRecord, verdicts: dict[str, Verdict]) -> bool:
     verdict = verdicts.get(entry.url)
     return verdict is not None and verdict.verdict == "drop"
@@ -546,10 +487,9 @@ def build_site(
     out = Path(out_dir).expanduser()
     sources_dir = out / "sources"
     sources_dir.mkdir(parents=True, exist_ok=True)
-    tags_dir = out / "tags"
-    tags_dir.mkdir(parents=True, exist_ok=True)
-    categories_dir = out / "categories"
-    categories_dir.mkdir(parents=True, exist_ok=True)
+    for stale in (out / "tags", out / "categories"):
+        if stale.is_dir():
+            shutil.rmtree(stale)
 
     verdicts = load_verdicts(verdicts_path)
     with Store(db_path) as store:
@@ -596,80 +536,112 @@ def build_site(
             home_entries, key=lambda entry: entry.first_seen_at[:10]
         )
     )
+    visible = [entry for entry in entries if _is_kept_visible(entry, verdicts)]
     tag_memberships = [
         (entry, topic)
-        for entry in entries
+        for entry in visible
         if (verdict := verdicts.get(entry.url)) is not None
         and verdict.verdict == "keep"
         for topic in verdict.topics
     ]
     category_memberships = [
         (entry, category)
-        for entry in entries
-        if _is_kept_visible(entry, verdicts)
+        for entry in visible
         for category in entry.categories
     ]
-    tag_pages, tag_names = _build_browse_index(tag_memberships)
-    category_pages, category_names = _build_browse_index(
-        category_memberships
+    tags, tag_index = _build_name_table(tag_memberships)
+    categories, category_index = _build_name_table(category_memberships)
+    browse_entries = sort_browse_entries(visible)
+    browse_index = _browse_index(
+        browse_entries,
+        views,
+        verdicts,
+        tags,
+        tag_index,
+        categories,
+        category_index,
     )
-    source_page_by_id = {view.info.id: view.page_name for view in views}
-    source_info_by_id = {view.info.id: view.info for view in views}
 
     (out / "style.css").write_text(STYLE_CSS, encoding="utf-8")
     (out / "index.html").write_text(
-        _render_home(days, views, verdicts, tag_names), encoding="utf-8"
+        _render_home(days, views, verdicts), encoding="utf-8"
     )
     (sources_dir / "index.html").write_text(
         _render_sources_index(views, links=SOURCES_LINKS), encoding="utf-8"
     )
     for view in views:
         (sources_dir / view.page_name).write_text(
-            _render_source_page(view, verdicts, tag_names),
+            _render_source_page(view, verdicts),
             encoding="utf-8",
         )
-    (tags_dir / "index.html").write_text(
-        _render_browse_index(tag_pages, kind="tags"),
+    (out / "browse.html").write_text(BROWSE_HTML, encoding="utf-8")
+    (out / "browse.js").write_text(BROWSE_JS, encoding="utf-8")
+    (out / "browse-index.json").write_text(
+        json.dumps(browse_index, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    (categories_dir / "index.html").write_text(
-        _render_browse_index(category_pages, kind="categories"),
-        encoding="utf-8",
-    )
-    for page in tag_pages:
-        (tags_dir / page.page_name).write_text(
-            _render_browse_page(
-                page,
-                "tags",
-                verdicts,
-                tag_names,
-                category_names,
-                source_info_by_id,
-                source_page_by_id,
-            ),
-            encoding="utf-8",
-        )
-    for page in category_pages:
-        (categories_dir / page.page_name).write_text(
-            _render_browse_page(
-                page,
-                "categories",
-                verdicts,
-                tag_names,
-                category_names,
-                source_info_by_id,
-                source_page_by_id,
-            ),
-            encoding="utf-8",
-        )
 
     return BuildResult(
         out_dir=out,
         home_entries=len(home_entries),
         source_pages=len(views),
-        tag_pages=len(tag_pages),
-        category_pages=len(category_pages),
+        browse_entries=len(browse_entries),
+        tag_count=len(tags),
+        category_count=len(categories),
     )
+
+
+def _browse_index(
+    entries: Sequence[EntryRecord],
+    views: Sequence[SourceView],
+    verdicts: dict[str, Verdict],
+    tags: list[list[object]],
+    tag_index: dict[str, int],
+    categories: list[list[object]],
+    category_index: dict[str, int],
+) -> dict[str, object]:
+    source_idx = {view.info.id: index for index, view in enumerate(views)}
+    records: list[list[object]] = []
+    for entry in entries:
+        verdict = verdicts.get(entry.url)
+        flags = 1 if entry.backfill else 0
+        if verdict is None:
+            flags |= 2
+        elif verdict.verdict == "keep":
+            flags |= 4
+        tag_idxs: list[int] = []
+        if verdict is not None and verdict.verdict == "keep":
+            for topic in _unique_names(verdict.topics):
+                position = tag_index.get(_normalize_name(topic))
+                if position is not None:
+                    tag_idxs.append(position)
+        cat_idxs: list[int] = []
+        for category in _unique_names(entry.categories):
+            position = category_index.get(_normalize_name(category))
+            if position is not None:
+                cat_idxs.append(position)
+        tag_idxs.sort()
+        cat_idxs.sort()
+        records.append(
+            [
+                entry.title,
+                safe_href(entry.url) or "",
+                entry.published_at[:10],
+                source_idx[entry.source_id],
+                flags,
+                tag_idxs,
+                cat_idxs,
+            ]
+        )
+    return {
+        "version": 1,
+        "sources": [
+            [view.info.id, view.info.name, view.page_name] for view in views
+        ],
+        "tags": tags,
+        "categories": categories,
+        "entries": records,
+    }
 
 
 def _layout(
@@ -678,6 +650,8 @@ def _layout(
     links: SiteLinks,
     active: str,
     main_html: str,
+    footer: str = "纯静态页面 · 无 JavaScript · 由 blog-aggregator 生成",
+    extra_body: str = "",
 ) -> str:
     home_active = (
         ' class="active" aria-current="page"' if active == "home" else ""
@@ -685,13 +659,8 @@ def _layout(
     sources_active = (
         ' class="active" aria-current="page"' if active == "sources" else ""
     )
-    tags_active = (
-        ' class="active" aria-current="page"' if active == "tags" else ""
-    )
-    categories_active = (
-        ' class="active" aria-current="page"'
-        if active == "categories"
-        else ""
+    browse_active = (
+        ' class="active" aria-current="page"' if active == "browse" else ""
     )
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -708,8 +677,7 @@ def _layout(
     <nav class="nav" aria-label="主导航">
       <a{home_active} href="{_esc(links.home_href)}">首页</a>
       <a{sources_active} href="{_esc(links.sources_href)}">按源浏览</a>
-      <a{tags_active} href="{_esc(links.tags_href)}">按标签检索</a>
-      <a{categories_active} href="{_esc(links.categories_href)}">按分类筛选</a>
+      <a{browse_active} href="{_esc(links.browse_href)}">筛选与搜索</a>
     </nav>
   </div>
 </header>
@@ -717,8 +685,9 @@ def _layout(
 {main_html}
 </main>
 <footer class="site-footer">
-  <div class="wrap">纯静态页面 · 无 JavaScript · 由 blog-aggregator 生成</div>
+  <div class="wrap">{footer}</div>
 </footer>
+{extra_body}
 </body>
 </html>
 """
@@ -758,8 +727,7 @@ def _timestamp_html(value: str | None) -> str:
 
 def _topics_html(
     verdict: Verdict | None,
-    tag_names: dict[str, str],
-    tag_href: str,
+    query_href: str,
 ) -> str:
     if (
         verdict is None
@@ -767,14 +735,13 @@ def _topics_html(
         or not verdict.topics
     ):
         return ""
+
+    def topic_link(topic: str) -> str:
+        href = query_href + "tag=" + quote(topic, safe="")
+        return f'<a class="topic" href="{_esc(href)}">{_esc(topic)}</a>'
+
     topics = "".join(
-        (
-            f'<a class="topic" href="{_esc(tag_href + page_name)}">'
-            f"{_esc(topic)}</a>"
-            if (page_name := tag_names.get(_normalize_name(topic)))
-            else f'<span class="topic">{_esc(topic)}</span>'
-        )
-        for topic in _unique_names(verdict.topics)[:3]
+        topic_link(topic) for topic in _unique_names(verdict.topics)[:3]
     )
     return f'<span class="topics" aria-label="主题">{topics}</span>'
 
@@ -785,10 +752,7 @@ def _entry_list_item(
     *,
     source_link: tuple[str, str] | None = None,
     show_backfill: bool = False,
-    tag_names: dict[str, str] | None = None,
-    tag_href: str = ROOT_LINKS.tag_href,
-    category_names: dict[str, str] | None = None,
-    category_href: str = ROOT_LINKS.category_href,
+    query_href: str = ROOT_LINKS.browse_query_href,
 ) -> str:
     badges: list[str] = []
     if show_backfill and entry.backfill:
@@ -802,12 +766,11 @@ def _entry_list_item(
         meta.append(
             f'<a class="source-link" href="{_esc(href)}">{_esc(name)}</a>'
         )
-    if category_names:
-        meta.extend(
-            f'<a class="category-link" href="{_esc(category_href + page_name)}">'
+    for category in _unique_names(entry.categories):
+        href = query_href + "category=" + quote(category, safe="")
+        meta.append(
+            f'<a class="category-link" href="{_esc(href)}">'
             f"{_esc(category)}</a>"
-            for category in _unique_names(entry.categories)
-            if (page_name := category_names.get(_normalize_name(category)))
         )
     meta.append(_published_html(entry.published_at))
     meta_html = '<span class="sep">·</span>'.join(meta)
@@ -815,7 +778,7 @@ def _entry_list_item(
     return (
         '<li class="entry">'
         f'<div class="entry-main">{_external_title(entry.title, entry.url)}'
-        f'{"".join(badges)}{_topics_html(verdict, tag_names or {}, tag_href)}'
+        f'{"".join(badges)}{_topics_html(verdict, query_href)}'
         "</div>"
         f'<div class="entry-meta">{meta_html}</div>'
         "</li>"
@@ -872,7 +835,6 @@ def _render_home(
     days: Sequence[tuple[str, Sequence[EntryRecord]]],
     views: Sequence[SourceView],
     verdicts: dict[str, Verdict],
-    tag_names: dict[str, str],
 ) -> str:
     info_by_id = {view.info.id: view.info for view in views}
     page_by_id = {view.info.id: view.page_name for view in views}
@@ -906,7 +868,6 @@ def _render_home(
                     entry,
                     verdicts.get(entry.url),
                     source_link=(source_name, source_href),
-                    tag_names=tag_names,
                 )
             )
         parts.append("</ol>")
@@ -1013,7 +974,6 @@ def _source_links_html(info: SourceInfo) -> str:
 def _render_source_page(
     view: SourceView,
     verdicts: dict[str, Verdict],
-    tag_names: dict[str, str],
 ) -> str:
     info = view.info
     parts: list[str] = [
@@ -1051,8 +1011,7 @@ def _render_source_page(
                 entry,
                 verdicts.get(entry.url),
                 show_backfill=True,
-                tag_names=tag_names,
-                tag_href=SOURCES_LINKS.tag_href,
+                query_href=SOURCES_LINKS.browse_query_href,
             )
             for entry in view.visible_entries
         )
@@ -1084,123 +1043,393 @@ def _render_source_page(
     )
 
 
-_BROWSE_META = {
-    "tags": ("按标签检索", "标签"),
-    "categories": ("按分类筛选", "分类"),
-}
+BROWSE_HTML = _layout(
+    title="工程博客聚合 · 筛选与搜索",
+    links=ROOT_LINKS,
+    active="browse",
+    main_html="""\
+<h1>筛选与搜索</h1>
+<p class="lede">按关键词、标签、分类、来源、存量与判定状态组合筛选全站可见条目。</p>
+<noscript><p class="empty">本页需要 JavaScript 加载索引并渲染结果；首页与按源浏览页无需 JavaScript。</p></noscript>
+<form class="browse-panel" id="browse-form" autocomplete="off">
+  <div class="field">
+    <label for="browse-q">关键词</label>
+    <input id="browse-q" name="q" type="search" placeholder="标题、来源名、标签或分类">
+  </div>
+  <div class="field-row">
+    <div class="field">
+      <label for="browse-tag">标签</label>
+      <input id="browse-tag" name="tag" type="search" list="browse-tag-list" placeholder="全部标签">
+      <datalist id="browse-tag-list"></datalist>
+      <div class="chip-row" id="browse-tag-chips" aria-label="热门标签"></div>
+    </div>
+    <div class="field">
+      <label for="browse-category">分类</label>
+      <input id="browse-category" name="category" type="search" list="browse-category-list" placeholder="全部分类">
+      <datalist id="browse-category-list"></datalist>
+      <div class="chip-row" id="browse-category-chips" aria-label="热门分类"></div>
+    </div>
+  </div>
+  <div class="field-row">
+    <div class="field">
+      <label for="browse-source">来源</label>
+      <select id="browse-source" name="source"></select>
+    </div>
+    <div class="field">
+      <label for="browse-status">判定状态</label>
+      <select id="browse-status" name="status">
+        <option value="all">全部</option>
+        <option value="keep">仅 keep</option>
+        <option value="pending">仅未判定</option>
+      </select>
+    </div>
+    <div class="field field-check">
+      <label for="browse-backfill"><input id="browse-backfill" name="backfill" type="checkbox" checked> 包含存量</label>
+    </div>
+  </div>
+  <div class="browse-actions">
+    <button type="button" id="browse-reset">清除筛选</button>
+  </div>
+</form>
+<div class="browse-status" id="browse-status-bar" role="status">正在加载索引…</div>
+<ol class="entries" id="browse-results"></ol>
+<div class="browse-more-wrap"><button type="button" id="browse-more" hidden>加载更多</button></div>
+""",
+    footer="纯静态托管 · 筛选与搜索页由原生 JavaScript 驱动 · 由 blog-aggregator 生成",
+    extra_body='<script src="./browse.js" defer></script>\n',
+)
 
 
-def _browse_index_items(
-    pages: Sequence[BrowsePage],
-    href_prefix: str,
-) -> str:
-    return "".join(
-        '<li class="browse-item">'
-        f'<a href="{_esc(href_prefix + page.page_name)}">'
-        f"{_esc(page.name)}</a>"
-        f'<span class="num">{len(page.entries)}</span>'
-        "</li>"
-        for page in pages
-    )
+BROWSE_JS = r"""(function () {
+  "use strict";
 
+  var PAGE_SIZE = 100;
+  var HOT_LIMIT = 12;
+  var FLAG_BACKFILL = 1;
+  var FLAG_PENDING = 2;
+  var FLAG_KEEP = 4;
+  var SAFE_URL = /^https?:\/\//i;
 
-def _browse_index_list(
-    pages: Sequence[BrowsePage],
-    href_prefix: str,
-) -> str:
-    return (
-        f'<ol class="browse-list">'
-        f"{_browse_index_items(pages, href_prefix)}</ol>"
-    )
+  var form = document.getElementById("browse-form");
+  var fields = {
+    q: document.getElementById("browse-q"),
+    tag: document.getElementById("browse-tag"),
+    category: document.getElementById("browse-category"),
+    source: document.getElementById("browse-source"),
+    backfill: document.getElementById("browse-backfill"),
+    status: document.getElementById("browse-status")
+  };
+  var statusBar = document.getElementById("browse-status-bar");
+  var results = document.getElementById("browse-results");
+  var moreButton = document.getElementById("browse-more");
+  var resetButton = document.getElementById("browse-reset");
 
+  var sources = [];
+  var tags = [];
+  var categories = [];
+  var entries = [];
+  var searchTexts = [];
+  var currentMatched = [];
+  var visibleCount = 0;
 
-def _render_browse_index(
-    pages: Sequence[BrowsePage],
-    *,
-    kind: str,
-) -> str:
-    title, noun = _BROWSE_META[kind]
-    links = TAGS_LINKS if kind == "tags" else CATEGORIES_LINKS
-    parts: list[str] = [
-        f"<h1>{_esc(title)}</h1>",
-        f'<p class="lede">共 {len(pages)} 个{noun}，按条目数倒序。</p>',
-    ]
-    href_prefix = links.tag_href if kind == "tags" else links.category_href
-    if not pages:
-        parts.append(f'<p class="empty">暂无{noun}。</p>')
-    else:
-        parts.append(
-            _browse_index_list(pages[:INDEX_HEAD_LIMIT], href_prefix)
-        )
-        if len(pages) > INDEX_HEAD_LIMIT:
-            tail = pages[INDEX_HEAD_LIMIT:]
-            parts.append('<details class="browse-tail">')
-            parts.append(
-                f"<summary>更多{noun}（{len(tail)}）</summary>"
-            )
-            parts.append(_browse_index_list(tail, href_prefix))
-            parts.append("</details>")
-    return _layout(
-        title=f"工程博客聚合 · {title}",
-        links=links,
-        active=kind,
-        main_html="\n".join(parts),
-    )
+  function normalize(value) {
+    return String(value || "").trim().split(/\s+/).filter(Boolean).join(" ").toLowerCase();
+  }
 
+  function element(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) { node.className = className; }
+    if (text !== undefined) { node.textContent = text; }
+    return node;
+  }
 
-def _render_browse_page(
-    page: BrowsePage,
-    kind: str,
-    verdicts: dict[str, Verdict],
-    tag_names: dict[str, str],
-    category_names: dict[str, str],
-    source_infos: dict[str, SourceInfo],
-    source_pages: dict[str, str],
-) -> str:
-    title, noun = _BROWSE_META[kind]
-    links = TAGS_LINKS if kind == "tags" else CATEGORIES_LINKS
-    index_href = (
-        links.tags_href if kind == "tags" else links.categories_href
-    )
-    parts: list[str] = [
-        f'<p class="breadcrumb"><a href="{_esc(links.home_href)}">首页</a> / '
-        f'<a href="{_esc(index_href)}">'
-        f"{_esc(title)}</a> / {_esc(page.name)}</p>",
-        f"<h1>{_esc(page.name)}</h1>",
-        f'<p class="lede">共 {len(page.entries)} 条目。</p>',
-    ]
-    if page.entries:
-        items = "".join(
-            _entry_list_item(
-                entry,
-                verdicts.get(entry.url),
-                source_link=(
-                    (
-                        info.name
-                        if (info := source_infos.get(entry.source_id))
-                        else entry.source_id
-                    ),
-                    f"../sources/{source_pages[entry.source_id]}"
-                    if entry.source_id in source_pages
-                    else links.home_href,
-                ),
-                show_backfill=True,
-                tag_names=tag_names,
-                tag_href=links.tag_href,
-                category_names=category_names,
-                category_href=links.category_href,
-            )
-            for entry in page.entries
-        )
-        parts.append(f'<ol class="entries">{items}</ol>')
-    else:
-        parts.append(f'<p class="empty">暂无{noun}条目。</p>')
-    return _layout(
-        title=f"工程博客聚合 · {page.name}",
-        links=links,
-        active=kind,
-        main_html="\n".join(parts),
-    )
+  function clear(node) {
+    while (node.firstChild) { node.removeChild(node.firstChild); }
+  }
+
+  function decodeName(value, table) {
+    var label = normalize(value);
+    if (!label) { return ""; }
+    for (var index = 0; index < table.length; index += 1) {
+      if (normalize(table[index][0]) === label) { return table[index][0]; }
+    }
+    if (/[;,]/.test(value)) {
+      return value.split(/[;,]/).map(function (part) {
+        var norm = normalize(part);
+        if (!norm) { return ""; }
+        return decodeName(part, table) || part.trim();
+      }).filter(Boolean).join(", ");
+    }
+    return String(value).trim();
+  }
+
+  function readUrlState() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      q: params.get("q") || "",
+      tag: params.get("tag") || "",
+      category: params.get("category") || "",
+      source: params.get("source") || "",
+      status: params.get("status") || "all",
+      backfill: params.has("backfill") ? params.get("backfill") === "1" : true
+    };
+  }
+
+  function applyState(state) {
+    fields.q.value = state.q;
+    fields.tag.value = state.tag ? decodeName(state.tag, tags) : "";
+    fields.category.value = state.category ? decodeName(state.category, categories) : "";
+    fields.source.value = state.source;
+    fields.status.value = ["all", "keep", "pending"].indexOf(state.status) >= 0
+      ? state.status : "all";
+    fields.backfill.checked = state.backfill;
+  }
+
+  function currentState() {
+    return {
+      q: fields.q.value,
+      tag: fields.tag.value,
+      category: fields.category.value,
+      source: fields.source.value,
+      status: fields.status.value,
+      backfill: fields.backfill.checked
+    };
+  }
+
+  function syncUrl(state) {
+    var params = new URLSearchParams();
+    if (state.q) { params.set("q", state.q); }
+    if (state.tag) { params.set("tag", state.tag); }
+    if (state.category) { params.set("category", state.category); }
+    if (state.source) { params.set("source", state.source); }
+    if (state.status !== "all") { params.set("status", state.status); }
+    if (!state.backfill) { params.set("backfill", "0"); }
+    var query = params.toString();
+    window.history.replaceState(null, "", window.location.pathname +
+      (query ? "?" + query : "") + window.location.hash);
+  }
+
+  function matchIndex(table, text) {
+    var key = normalize(text);
+    for (var index = 0; index < table.length; index += 1) {
+      if (normalize(table[index][0]) === key) { return index; }
+    }
+    return -1;
+  }
+
+  function hasAll(indices, wanted) {
+    for (var i = 0; i < wanted.length; i += 1) {
+      if (indices.indexOf(wanted[i]) < 0) { return false; }
+    }
+    return true;
+  }
+
+  function matches(entry, entryIndex, state, tagWords, catWords) {
+    if (!state.backfill && (entry[4] & FLAG_BACKFILL)) { return false; }
+    if (state.status === "keep" && !(entry[4] & FLAG_KEEP)) { return false; }
+    if (state.status === "pending" && !(entry[4] & FLAG_PENDING)) { return false; }
+    if (state.source !== "" && sources[entry[3]][0] !== state.source) { return false; }
+    if (!hasAll(entry[5], tagWords)) { return false; }
+    if (!hasAll(entry[6], catWords)) { return false; }
+    var q = normalize(state.q);
+    if (!q) { return true; }
+    var words = q.split(" ");
+    var haystack = searchTexts[entryIndex];
+    return words.every(function (word) { return haystack.indexOf(word) >= 0; });
+  }
+
+  function appendBadge(parent, className, text) {
+    parent.appendChild(element("span", "badge " + className, text));
+  }
+
+  function appendChip(parent, className, text, onSelect) {
+    var chip = element("button", className, text);
+    chip.type = "button";
+    chip.addEventListener("click", onSelect);
+    parent.appendChild(chip);
+  }
+
+  function appendEntry(entry, list) {
+    var item = element("li", "entry");
+    var main = element("div", "entry-main");
+    var url = entry[1];
+    var title;
+    if (SAFE_URL.test(url)) {
+      title = element("a", "entry-title", entry[0]);
+      title.href = url;
+      title.rel = "noopener noreferrer";
+    } else {
+      title = element("span", "entry-title entry-title-plain", entry[0]);
+      title.title = "不支持的链接协议";
+    }
+    main.appendChild(title);
+    if (entry[4] & FLAG_BACKFILL) { appendBadge(main, "badge-backfill", "存量"); }
+    if (entry[4] & FLAG_PENDING) { appendBadge(main, "badge-pending", "未判定"); }
+    var topics = element("span", "topics");
+    topics.setAttribute("aria-label", "主题");
+    entry[5].forEach(function (index) {
+      var name = tags[index][0];
+      appendChip(topics, "topic", name, function () { setTag(name); });
+    });
+    if (entry[5].length) { main.appendChild(topics); }
+    item.appendChild(main);
+
+    var meta = element("div", "entry-meta");
+    var source = element("a", "source-link", sources[entry[3]][1]);
+    source.href = "./sources/" + sources[entry[3]][2];
+    meta.appendChild(source);
+    entry[6].forEach(function (index) {
+      meta.appendChild(element("span", "sep", "·"));
+      var name = categories[index][0];
+      var link = element("a", "category-link", name);
+      link.href = "./browse.html?category=" + encodeURIComponent(name);
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        setCategory(name);
+      });
+      meta.appendChild(link);
+    });
+    meta.appendChild(element("span", "sep", "·"));
+    if (entry[2]) {
+      var time = element("time", "published", entry[2]);
+      time.dateTime = entry[2];
+      meta.appendChild(time);
+    } else {
+      meta.appendChild(element("span", "published muted", "—"));
+    }
+    item.appendChild(meta);
+    list.appendChild(item);
+  }
+
+  function appendBatch(matched, start) {
+    var end = Math.min(start + PAGE_SIZE, matched.length);
+    var fragment = document.createDocumentFragment();
+    for (var index = start; index < end; index += 1) {
+      appendEntry(matched[index], fragment);
+    }
+    results.appendChild(fragment);
+    return end;
+  }
+
+  function wordsFor(value, table) {
+    if (!normalize(value)) { return []; }
+    var exact = matchIndex(table, value);
+    if (exact >= 0) { return [exact]; }
+    var parts = value.split(/[;,]/);
+    var valid = [];
+    for (var index = 0; index < parts.length; index += 1) {
+      if (!normalize(parts[index])) { continue; }
+      var found = matchIndex(table, parts[index]);
+      if (found < 0) { return null; }
+      valid.push(found);
+    }
+    return valid;
+  }
+
+  function matchedEntries(state, tagWords, catWords) {
+    return entries.filter(function (entry, index) {
+      return matches(entry, index, state, tagWords, catWords);
+    });
+  }
+
+  function setStatus(total) {
+    statusBar.textContent = total
+      ? "共命中 " + total + " 条 / 已显示 " + visibleCount + " 条"
+      : "无匹配条目，试试清除筛选条件。";
+    moreButton.hidden = visibleCount >= total;
+    moreButton.textContent = "加载更多（剩余 " + (total - visibleCount) + " 条）";
+  }
+
+  function render() {
+    var state = currentState();
+    syncUrl(state);
+    var tagWords = wordsFor(state.tag, tags);
+    var catWords = wordsFor(state.category, categories);
+    currentMatched = tagWords === null || catWords === null
+      ? [] : matchedEntries(state, tagWords, catWords);
+    clear(results);
+    visibleCount = appendBatch(currentMatched, 0);
+    setStatus(currentMatched.length);
+  }
+
+  function setTag(name) {
+    fields.tag.value = name === fields.tag.value ? "" : name;
+    render();
+  }
+
+  function setCategory(name) {
+    fields.category.value = name === fields.category.value ? "" : name;
+    render();
+  }
+
+  function fillOptions() {
+    var all = element("option", "", "全部来源");
+    all.value = "";
+    fields.source.appendChild(all);
+    sources.forEach(function (source) {
+      var option = element("option", "", source[1] + "（" + source[3] + "）");
+      option.value = source[0];
+      fields.source.appendChild(option);
+    });
+  }
+
+  function fillNames(listId, chipId, table, setter) {
+    var list = document.getElementById(listId);
+    var chips = document.getElementById(chipId);
+    table.forEach(function (row) {
+      var option = element("option", "");
+      option.value = row[0];
+      list.appendChild(option);
+    });
+    table.slice(0, HOT_LIMIT).forEach(function (row) {
+      appendChip(chips, "chip", row[0], function () { setter(row[0]); });
+    });
+  }
+
+  function init(payload) {
+    sources = payload.sources;
+    tags = payload.tags;
+    categories = payload.categories;
+    entries = payload.entries;
+    var counts = {};
+    searchTexts = entries.map(function (entry) {
+      counts[entry[3]] = (counts[entry[3]] || 0) + 1;
+      return normalize([
+        entry[0],
+        sources[entry[3]][1],
+        entry[5].map(function (index) { return tags[index][0]; }).join(" "),
+        entry[6].map(function (index) { return categories[index][0]; }).join(" ")
+      ].join(" "));
+    });
+    sources.forEach(function (source, index) {
+      source.push(counts[index] || 0);
+    });
+    fillOptions();
+    fillNames("browse-tag-list", "browse-tag-chips", tags, setTag);
+    fillNames("browse-category-list", "browse-category-chips", categories, setCategory);
+    applyState(readUrlState());
+    form.addEventListener("submit", function (event) { event.preventDefault(); });
+    form.addEventListener("input", render);
+    form.addEventListener("change", render);
+    resetButton.addEventListener("click", function () {
+      applyState({ q: "", tag: "", category: "", source: "", status: "all", backfill: true });
+      render();
+    });
+    moreButton.addEventListener("click", function () {
+      visibleCount = appendBatch(currentMatched, visibleCount);
+      setStatus(currentMatched.length);
+    });
+    render();
+  }
+
+  fetch("./browse-index.json").then(function (response) {
+    if (!response.ok) { throw new Error("HTTP " + response.status); }
+    return response.json();
+  }).then(init).catch(function (error) {
+    statusBar.textContent = "索引加载失败：" + error.message;
+  });
+})();
+"""
 
 
 STYLE_CSS = """\
@@ -1447,53 +1676,129 @@ a.topic:hover {
   text-decoration: underline;
 }
 
+button.topic {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
 .category-link {
   border-bottom: 1px dotted var(--border);
 }
 
-.browse-list {
+.browse-panel {
   display: grid;
-  gap: 0.45rem;
-  margin: 1rem 0 0;
-  padding: 0;
-  list-style: none;
+  gap: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 1rem;
 }
 
-.browse-item {
+.field-row {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--surface);
-  padding: 0.6rem 0.95rem;
+  flex-wrap: wrap;
+  gap: 0.9rem;
 }
 
-.browse-item .num {
-  flex: none;
+.field {
+  flex: 1 1 220px;
+  min-width: 0;
 }
 
-details.browse-tail {
-  margin-top: 1rem;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--surface);
-}
-
-details.browse-tail summary {
-  cursor: pointer;
-  padding: 0.8rem 0.95rem;
+.field label {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--muted);
+  font-size: 0.8rem;
   font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
-details.browse-tail .browse-list {
-  margin: 0;
-  padding: 0 0.95rem 0.95rem;
-}
-
-details.browse-tail .browse-item {
+.field input[type="search"],
+.field select {
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
   background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.92rem;
+}
+
+.field-check {
+  display: flex;
+  align-items: flex-end;
+  flex: 0 1 auto;
+}
+
+.field-check label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.field-check input {
+  accent-color: var(--accent);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.45rem;
+}
+
+button.chip {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--accent);
+  padding: 0.08rem 0.55rem;
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+button.chip:hover {
+  border-color: var(--accent);
+}
+
+.browse-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.browse-actions button,
+.browse-more-wrap button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--accent);
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.browse-status {
+  margin: 1.25rem 0 0.65rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.browse-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
 }
 
 .table-wrap {

@@ -98,16 +98,16 @@ blog-aggregate build --db data/entries.db --out site
 
 可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`。`--sources PATH` 可切换源配置。
 
-输出是零 JavaScript 依赖的静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览：
+输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览；只有筛选与搜索页加载站内零依赖的原生 JS：
 
 - `index.html`：按 `first_seen_at` 倒序、按 UTC 日分组。只显示非存量（`backfill=0`）、未被分类过滤、未被判 `drop` 的条目。未判定条目带「未判定」标记；`keep` 条目显示最多 3 个主题标签。
-- `tags/index.html` 与 `tags/<slug>.html`：按 LLM `topics` 浏览。索引按条目数倒序，长尾折叠在 `<details>`；单标签页包含所有 `keep` 条目（含 `backfill=1`，带「存量」标记），不出现 `drop`。首页和按源页的主题标签均链接到对应标签页。
-- `categories/index.html` 与 `categories/<slug>.html`：按 feed 自带分类浏览。分类名大小写和首尾空白归一合并；单分类页只展示未被分类过滤、未被判 `drop` 的条目（含 `backfill=1`，带「存量」标记）。
+- `browse.html` + `browse.js` + `browse-index.json`：筛选与搜索单页。首页与按源页的主题标签、分类链接跳转到 `browse.html?tag=...` / `browse.html?category=...`；`browse.js` 用 `document.createElement` 与 `textContent` 安全渲染，外链只放行 `http`/`https`，不引入任何第三方依赖。支持关键词（标题 / 来源名 / 标签 / 分类）、标签、分类、来源、存量、判定状态的逻辑与组合筛选，条件实时同步到 URL 查询参数并可分享还原；热门标签 / 分类快捷 chip 与全量词表检索选择，每批 100 条分批加载。
+- `browse-index.json`：紧凑词典编码，`version`、`sources`、`tags`、`categories`、`entries`；仅收录可见条目（`filter_reason IS NULL`、未判 `drop`，含 `backfill=1`），按发布时间倒序。`tags` 仅取 `keep` 的 `topics`，与 `categories` 同样做大小写与空白归一、展示最常见原始写法、同条去重；非法协议 URL 置空串。
 - `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
 - `sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」标记）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」中并附理由。
-- `style.css`：响应式排版，移动端可读。
+- `style.css`：响应式排版、筛选面板、快捷 chip、状态栏与「加载更多」按钮，移动端可读。
 
-页面全部使用相对链接（`./style.css`、`./sources/...`、`../tags/...`、`../index.html`），不依赖站点根路径。含非 ASCII 或过长的标签/分类使用稳定短哈希文件名；索引和详情页均为零 JavaScript。
+页面全部使用相对链接（`./style.css`、`./sources/...`、`./browse.html`、`../index.html`），不依赖站点根路径。全站导航统一为「首页」「按源浏览」「筛选与搜索」；`index.html` 与 `sources/` 保持零 `<script>`，`browse.html` 提供 `<noscript>` 降级提示。构建时会清除 `out_dir` 中残留的 `tags/` 与 `categories/` 目录。
 
 每个源显示最近一篇距今天数、近 90 天篇数和平均发文间隔，状态规则：
 
