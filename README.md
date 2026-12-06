@@ -101,11 +101,13 @@ blog-aggregate build --db data/entries.db --out site
 输出是零 JavaScript 依赖的静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览：
 
 - `index.html`：按 `first_seen_at` 倒序、按 UTC 日分组。只显示非存量（`backfill=0`）、未被分类过滤、未被判 `drop` 的条目。未判定条目带「未判定」标记；`keep` 条目显示最多 3 个主题标签。
+- `tags/index.html` 与 `tags/<slug>.html`：按 LLM `topics` 浏览。索引按条目数倒序，长尾折叠在 `<details>`；单标签页包含所有 `keep` 条目（含 `backfill=1`，带「存量」标记），不出现 `drop`。首页和按源页的主题标签均链接到对应标签页。
+- `categories/index.html` 与 `categories/<slug>.html`：按 feed 自带分类浏览。分类名大小写和首尾空白归一合并；单分类页只展示未被分类过滤、未被判 `drop` 的条目（含 `backfill=1`，带「存量」标记）。
 - `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
 - `sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」标记）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」中并附理由。
 - `style.css`：响应式排版，移动端可读。
 
-页面全部使用相对链接（`./style.css`、`./sources/...`、`../index.html`），不依赖站点根路径。
+页面全部使用相对链接（`./style.css`、`./sources/...`、`../tags/...`、`../index.html`），不依赖站点根路径。含非 ASCII 或过长的标签/分类使用稳定短哈希文件名；索引和详情页均为零 JavaScript。
 
 每个源显示最近一篇距今天数、近 90 天篇数和平均发文间隔，状态规则：
 

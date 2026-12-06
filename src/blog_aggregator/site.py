@@ -1,8 +1,9 @@
-"""从 SQLite 生成纯静态站点：首页与按源浏览页。"""
+"""从 SQLite 生成纯静态站点：首页、按源、按标签与按分类浏览页。"""
 
 from __future__ import annotations
 
 import html
+import hashlib
 import json
 import re
 import sqlite3
@@ -91,6 +92,70 @@ class BuildResult:
     out_dir: Path
     home_entries: int
     source_pages: int
+    tag_pages: int = 0
+    category_pages: int = 0
+
+
+@dataclass(frozen=True)
+class BrowsePage:
+    name: str
+    page_name: str
+    entries: tuple[EntryRecord, ...]
+
+
+@dataclass(frozen=True)
+class SiteLinks:
+    stylesheet: str
+    home_href: str
+    sources_href: str
+    tags_href: str
+    categories_href: str
+    tag_href: str
+    category_href: str
+
+
+ROOT_LINKS = SiteLinks(
+    stylesheet="./style.css",
+    home_href="./index.html",
+    sources_href="./sources/index.html",
+    tags_href="./tags/index.html",
+    categories_href="./categories/index.html",
+    tag_href="./tags/",
+    category_href="./categories/",
+)
+
+SOURCES_LINKS = SiteLinks(
+    stylesheet="../style.css",
+    home_href="../index.html",
+    sources_href="./index.html",
+    tags_href="../tags/index.html",
+    categories_href="../categories/index.html",
+    tag_href="../tags/",
+    category_href="../categories/",
+)
+
+TAGS_LINKS = SiteLinks(
+    stylesheet="../style.css",
+    home_href="../index.html",
+    sources_href="../sources/index.html",
+    tags_href="./index.html",
+    categories_href="../categories/index.html",
+    tag_href="./",
+    category_href="../categories/",
+)
+
+CATEGORIES_LINKS = SiteLinks(
+    stylesheet="../style.css",
+    home_href="../index.html",
+    sources_href="../sources/index.html",
+    tags_href="../tags/index.html",
+    categories_href="./index.html",
+    tag_href="../tags/",
+    category_href="./",
+)
+
+INDEX_HEAD_LIMIT = 30
+SLUG_MAX_LENGTH = 48
 
 
 def safe_href(url: str | None) -> str | None:
@@ -134,6 +199,85 @@ def _source_page_names(source_ids: Sequence[str]) -> dict[str, str]:
         used.add(candidate)
         names[source_id] = f"{candidate}.html"
     return names
+
+
+def _normalize_name(name: object) -> str:
+    return str(name).strip().casefold()
+
+
+def _unique_names(names: Sequence[str]) -> list[str]:
+    seen: set[str] = set()
+    unique: list[str] = []
+    for name in names:
+        key = _normalize_name(name)
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        unique.append(name)
+    return unique
+
+
+def _slug_base(name: str) -> str:
+    if name.isascii():
+        slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+        if slug and len(slug) <= SLUG_MAX_LENGTH:
+            return slug
+    digest = hashlib.sha256(name.encode("utf-8")).hexdigest()[:10]
+    return f"n-{digest}"
+
+
+def _build_browse_index(
+    memberships: Sequence[tuple[EntryRecord, str]],
+) -> tuple[tuple[BrowsePage, ...], dict[str, str]]:
+    spellings: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    grouped: dict[str, dict[str, EntryRecord]] = defaultdict(dict)
+    order: dict[str, int] = {}
+    for entry, name in memberships:
+        key = _normalize_name(name)
+        if not key:
+            continue
+        if entry.url not in grouped[key]:
+            grouped[key][entry.url] = entry
+            spellings[key][name] += 1
+        order.setdefault(key, len(order))
+    keys = sorted(
+        grouped,
+        key=lambda key: (-len(grouped[key]), order[key], key),
+    )
+    used: set[str] = set()
+    pages: list[BrowsePage] = []
+    name_map: dict[str, str] = {}
+    for key in keys:
+        display = max(
+            spellings[key],
+            key=lambda spelling: (spellings[key][spelling], spelling),
+        )
+        base = _slug_base(key)
+        candidate = base
+        suffix = 2
+        while candidate in used:
+            candidate = f"{base}-{suffix}"
+            suffix += 1
+        used.add(candidate)
+        name_map[key] = f"{candidate}.html"
+        pages.append(
+            BrowsePage(
+                name=display,
+                page_name=name_map[key],
+                entries=tuple(
+                    sorted(
+                        grouped[key].values(),
+                        key=lambda entry: (
+                            entry.first_seen_at,
+                            entry.published_at,
+                            entry.url,
+                        ),
+                        reverse=True,
+                    )
+                ),
+            )
+        )
+    return tuple(pages), name_map
 
 
 def compute_freshness_metrics(
@@ -402,6 +546,10 @@ def build_site(
     out = Path(out_dir).expanduser()
     sources_dir = out / "sources"
     sources_dir.mkdir(parents=True, exist_ok=True)
+    tags_dir = out / "tags"
+    tags_dir.mkdir(parents=True, exist_ok=True)
+    categories_dir = out / "categories"
+    categories_dir.mkdir(parents=True, exist_ok=True)
 
     verdicts = load_verdicts(verdicts_path)
     with Store(db_path) as store:
@@ -448,32 +596,86 @@ def build_site(
             home_entries, key=lambda entry: entry.first_seen_at[:10]
         )
     )
+    tag_memberships = [
+        (entry, topic)
+        for entry in entries
+        if (verdict := verdicts.get(entry.url)) is not None
+        and verdict.verdict == "keep"
+        for topic in verdict.topics
+    ]
+    category_memberships = [
+        (entry, category)
+        for entry in entries
+        if _is_kept_visible(entry, verdicts)
+        for category in entry.categories
+    ]
+    tag_pages, tag_names = _build_browse_index(tag_memberships)
+    category_pages, category_names = _build_browse_index(
+        category_memberships
+    )
+    source_page_by_id = {view.info.id: view.page_name for view in views}
+    source_info_by_id = {view.info.id: view.info for view in views}
 
     (out / "style.css").write_text(STYLE_CSS, encoding="utf-8")
     (out / "index.html").write_text(
-        _render_home(days, views, verdicts), encoding="utf-8"
+        _render_home(days, views, verdicts, tag_names), encoding="utf-8"
     )
     (sources_dir / "index.html").write_text(
-        _render_sources_index(views), encoding="utf-8"
+        _render_sources_index(views, links=SOURCES_LINKS), encoding="utf-8"
     )
     for view in views:
         (sources_dir / view.page_name).write_text(
-            _render_source_page(view, verdicts), encoding="utf-8"
+            _render_source_page(view, verdicts, tag_names),
+            encoding="utf-8",
+        )
+    (tags_dir / "index.html").write_text(
+        _render_browse_index(tag_pages, kind="tags"),
+        encoding="utf-8",
+    )
+    (categories_dir / "index.html").write_text(
+        _render_browse_index(category_pages, kind="categories"),
+        encoding="utf-8",
+    )
+    for page in tag_pages:
+        (tags_dir / page.page_name).write_text(
+            _render_browse_page(
+                page,
+                "tags",
+                verdicts,
+                tag_names,
+                category_names,
+                source_info_by_id,
+                source_page_by_id,
+            ),
+            encoding="utf-8",
+        )
+    for page in category_pages:
+        (categories_dir / page.page_name).write_text(
+            _render_browse_page(
+                page,
+                "categories",
+                verdicts,
+                tag_names,
+                category_names,
+                source_info_by_id,
+                source_page_by_id,
+            ),
+            encoding="utf-8",
         )
 
     return BuildResult(
         out_dir=out,
         home_entries=len(home_entries),
         source_pages=len(views),
+        tag_pages=len(tag_pages),
+        category_pages=len(category_pages),
     )
 
 
 def _layout(
     *,
     title: str,
-    stylesheet: str,
-    home_href: str,
-    sources_href: str,
+    links: SiteLinks,
     active: str,
     main_html: str,
 ) -> str:
@@ -483,21 +685,31 @@ def _layout(
     sources_active = (
         ' class="active" aria-current="page"' if active == "sources" else ""
     )
+    tags_active = (
+        ' class="active" aria-current="page"' if active == "tags" else ""
+    )
+    categories_active = (
+        ' class="active" aria-current="page"'
+        if active == "categories"
+        else ""
+    )
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{_esc(title)}</title>
-<link rel="stylesheet" href="{_esc(stylesheet)}">
+<link rel="stylesheet" href="{_esc(links.stylesheet)}">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="site-title" href="{_esc(home_href)}">工程博客聚合</a>
+    <a class="site-title" href="{_esc(links.home_href)}">工程博客聚合</a>
     <nav class="nav" aria-label="主导航">
-      <a{home_active} href="{_esc(home_href)}">首页</a>
-      <a{sources_active} href="{_esc(sources_href)}">按源浏览</a>
+      <a{home_active} href="{_esc(links.home_href)}">首页</a>
+      <a{sources_active} href="{_esc(links.sources_href)}">按源浏览</a>
+      <a{tags_active} href="{_esc(links.tags_href)}">按标签检索</a>
+      <a{categories_active} href="{_esc(links.categories_href)}">按分类筛选</a>
     </nav>
   </div>
 </header>
@@ -544,7 +756,11 @@ def _timestamp_html(value: str | None) -> str:
     return f'<time datetime="{_esc(value)}">{_esc(label)}</time>'
 
 
-def _topics_html(verdict: Verdict | None) -> str:
+def _topics_html(
+    verdict: Verdict | None,
+    tag_names: dict[str, str],
+    tag_href: str,
+) -> str:
     if (
         verdict is None
         or verdict.verdict != "keep"
@@ -552,8 +768,13 @@ def _topics_html(verdict: Verdict | None) -> str:
     ):
         return ""
     topics = "".join(
-        f'<span class="topic">{_esc(topic)}</span>'
-        for topic in verdict.topics[:3]
+        (
+            f'<a class="topic" href="{_esc(tag_href + page_name)}">'
+            f"{_esc(topic)}</a>"
+            if (page_name := tag_names.get(_normalize_name(topic)))
+            else f'<span class="topic">{_esc(topic)}</span>'
+        )
+        for topic in _unique_names(verdict.topics)[:3]
     )
     return f'<span class="topics" aria-label="主题">{topics}</span>'
 
@@ -564,6 +785,10 @@ def _entry_list_item(
     *,
     source_link: tuple[str, str] | None = None,
     show_backfill: bool = False,
+    tag_names: dict[str, str] | None = None,
+    tag_href: str = ROOT_LINKS.tag_href,
+    category_names: dict[str, str] | None = None,
+    category_href: str = ROOT_LINKS.category_href,
 ) -> str:
     badges: list[str] = []
     if show_backfill and entry.backfill:
@@ -577,13 +802,21 @@ def _entry_list_item(
         meta.append(
             f'<a class="source-link" href="{_esc(href)}">{_esc(name)}</a>'
         )
+    if category_names:
+        meta.extend(
+            f'<a class="category-link" href="{_esc(category_href + page_name)}">'
+            f"{_esc(category)}</a>"
+            for category in _unique_names(entry.categories)
+            if (page_name := category_names.get(_normalize_name(category)))
+        )
     meta.append(_published_html(entry.published_at))
     meta_html = '<span class="sep">·</span>'.join(meta)
 
     return (
         '<li class="entry">'
         f'<div class="entry-main">{_external_title(entry.title, entry.url)}'
-        f'{"".join(badges)}{_topics_html(verdict)}</div>'
+        f'{"".join(badges)}{_topics_html(verdict, tag_names or {}, tag_href)}'
+        "</div>"
         f'<div class="entry-meta">{meta_html}</div>'
         "</li>"
     )
@@ -639,6 +872,7 @@ def _render_home(
     days: Sequence[tuple[str, Sequence[EntryRecord]]],
     views: Sequence[SourceView],
     verdicts: dict[str, Verdict],
+    tag_names: dict[str, str],
 ) -> str:
     info_by_id = {view.info.id: view.info for view in views}
     page_by_id = {view.info.id: view.page_name for view in views}
@@ -672,6 +906,7 @@ def _render_home(
                     entry,
                     verdicts.get(entry.url),
                     source_link=(source_name, source_href),
+                    tag_names=tag_names,
                 )
             )
         parts.append("</ol>")
@@ -679,9 +914,7 @@ def _render_home(
 
     return _layout(
         title="工程博客聚合 · 首页",
-        stylesheet="./style.css",
-        home_href="./index.html",
-        sources_href="./sources/index.html",
+        links=ROOT_LINKS,
         active="home",
         main_html="\n".join(parts),
     )
@@ -709,7 +942,11 @@ def _error_html(view: SourceView) -> str:
     return f'<span class="error-text">{_esc(view.last_error)}</span>{at}'
 
 
-def _render_sources_index(views: Sequence[SourceView]) -> str:
+def _render_sources_index(
+    views: Sequence[SourceView],
+    *,
+    links: SiteLinks,
+) -> str:
     show_freshness = any(view.freshness is not None for view in views)
     parts: list[str] = [
         "<h1>按源浏览</h1>",
@@ -750,9 +987,7 @@ def _render_sources_index(views: Sequence[SourceView]) -> str:
     )
     return _layout(
         title="工程博客聚合 · 按源浏览",
-        stylesheet="../style.css",
-        home_href="../index.html",
-        sources_href="./index.html",
+        links=links,
         active="sources",
         main_html="\n".join(parts),
     )
@@ -776,7 +1011,9 @@ def _source_links_html(info: SourceInfo) -> str:
 
 
 def _render_source_page(
-    view: SourceView, verdicts: dict[str, Verdict]
+    view: SourceView,
+    verdicts: dict[str, Verdict],
+    tag_names: dict[str, str],
 ) -> str:
     info = view.info
     parts: list[str] = [
@@ -814,6 +1051,8 @@ def _render_source_page(
                 entry,
                 verdicts.get(entry.url),
                 show_backfill=True,
+                tag_names=tag_names,
+                tag_href=SOURCES_LINKS.tag_href,
             )
             for entry in view.visible_entries
         )
@@ -839,10 +1078,127 @@ def _render_source_page(
 
     return _layout(
         title=f"工程博客聚合 · {info.name}",
-        stylesheet="../style.css",
-        home_href="../index.html",
-        sources_href="./index.html",
+        links=SOURCES_LINKS,
         active="sources",
+        main_html="\n".join(parts),
+    )
+
+
+_BROWSE_META = {
+    "tags": ("按标签检索", "标签"),
+    "categories": ("按分类筛选", "分类"),
+}
+
+
+def _browse_index_items(
+    pages: Sequence[BrowsePage],
+    href_prefix: str,
+) -> str:
+    return "".join(
+        '<li class="browse-item">'
+        f'<a href="{_esc(href_prefix + page.page_name)}">'
+        f"{_esc(page.name)}</a>"
+        f'<span class="num">{len(page.entries)}</span>'
+        "</li>"
+        for page in pages
+    )
+
+
+def _browse_index_list(
+    pages: Sequence[BrowsePage],
+    href_prefix: str,
+) -> str:
+    return (
+        f'<ol class="browse-list">'
+        f"{_browse_index_items(pages, href_prefix)}</ol>"
+    )
+
+
+def _render_browse_index(
+    pages: Sequence[BrowsePage],
+    *,
+    kind: str,
+) -> str:
+    title, noun = _BROWSE_META[kind]
+    links = TAGS_LINKS if kind == "tags" else CATEGORIES_LINKS
+    parts: list[str] = [
+        f"<h1>{_esc(title)}</h1>",
+        f'<p class="lede">共 {len(pages)} 个{noun}，按条目数倒序。</p>',
+    ]
+    href_prefix = links.tag_href if kind == "tags" else links.category_href
+    if not pages:
+        parts.append(f'<p class="empty">暂无{noun}。</p>')
+    else:
+        parts.append(
+            _browse_index_list(pages[:INDEX_HEAD_LIMIT], href_prefix)
+        )
+        if len(pages) > INDEX_HEAD_LIMIT:
+            tail = pages[INDEX_HEAD_LIMIT:]
+            parts.append('<details class="browse-tail">')
+            parts.append(
+                f"<summary>更多{noun}（{len(tail)}）</summary>"
+            )
+            parts.append(_browse_index_list(tail, href_prefix))
+            parts.append("</details>")
+    return _layout(
+        title=f"工程博客聚合 · {title}",
+        links=links,
+        active=kind,
+        main_html="\n".join(parts),
+    )
+
+
+def _render_browse_page(
+    page: BrowsePage,
+    kind: str,
+    verdicts: dict[str, Verdict],
+    tag_names: dict[str, str],
+    category_names: dict[str, str],
+    source_infos: dict[str, SourceInfo],
+    source_pages: dict[str, str],
+) -> str:
+    title, noun = _BROWSE_META[kind]
+    links = TAGS_LINKS if kind == "tags" else CATEGORIES_LINKS
+    index_href = (
+        links.tags_href if kind == "tags" else links.categories_href
+    )
+    parts: list[str] = [
+        f'<p class="breadcrumb"><a href="{_esc(links.home_href)}">首页</a> / '
+        f'<a href="{_esc(index_href)}">'
+        f"{_esc(title)}</a> / {_esc(page.name)}</p>",
+        f"<h1>{_esc(page.name)}</h1>",
+        f'<p class="lede">共 {len(page.entries)} 条目。</p>',
+    ]
+    if page.entries:
+        items = "".join(
+            _entry_list_item(
+                entry,
+                verdicts.get(entry.url),
+                source_link=(
+                    (
+                        info.name
+                        if (info := source_infos.get(entry.source_id))
+                        else entry.source_id
+                    ),
+                    f"../sources/{source_pages[entry.source_id]}"
+                    if entry.source_id in source_pages
+                    else links.home_href,
+                ),
+                show_backfill=True,
+                tag_names=tag_names,
+                tag_href=links.tag_href,
+                category_names=category_names,
+                category_href=links.category_href,
+            )
+            for entry in page.entries
+        )
+        parts.append(f'<ol class="entries">{items}</ol>')
+    else:
+        parts.append(f'<p class="empty">暂无{noun}条目。</p>')
+    return _layout(
+        title=f"工程博客聚合 · {page.name}",
+        links=links,
+        active=kind,
         main_html="\n".join(parts),
     )
 
@@ -1085,6 +1441,59 @@ h1 {
   padding: 0.03rem 0.45rem;
   font-size: 0.73rem;
   white-space: nowrap;
+}
+
+a.topic:hover {
+  text-decoration: underline;
+}
+
+.category-link {
+  border-bottom: 1px dotted var(--border);
+}
+
+.browse-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.browse-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 0.6rem 0.95rem;
+}
+
+.browse-item .num {
+  flex: none;
+}
+
+details.browse-tail {
+  margin-top: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+details.browse-tail summary {
+  cursor: pointer;
+  padding: 0.8rem 0.95rem;
+  font-weight: 600;
+}
+
+details.browse-tail .browse-list {
+  margin: 0;
+  padding: 0 0.95rem 0.95rem;
+}
+
+details.browse-tail .browse-item {
+  background: var(--bg);
 }
 
 .table-wrap {
