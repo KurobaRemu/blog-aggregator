@@ -117,7 +117,7 @@ def main(argv: list[str] | None = None) -> int:
 
     publish_parser = subparsers.add_parser(
         "publish",
-        help="同步 data 分支、抓取入库、提交推送并构建静态站点",
+        help="同步 data 分支、构建静态站点，可选推送 site 分支",
     )
     publish_parser.add_argument(
         "--repo",
@@ -136,6 +136,17 @@ def main(argv: list[str] | None = None) -> int:
         required=True,
         metavar="PATH",
         help="静态站点输出目录",
+    )
+    publish_parser.add_argument(
+        "--site-dir",
+        metavar="PATH",
+        help="检出 site 分支并发布静态站点的独立 worktree 目录",
+    )
+    publish_parser.add_argument(
+        "--site-branch",
+        default="site",
+        metavar="NAME",
+        help="静态站点分支名称；指定 --site-dir 时默认 site",
     )
     publish_parser.add_argument(
         "--summary",
@@ -383,6 +394,8 @@ def main(argv: list[str] | None = None) -> int:
                 summary_path=args.summary,
                 remote=args.remote,
                 branch=args.branch,
+                site_dir=args.site_dir,
+                site_branch=args.site_branch,
                 now=args.now,
                 max_workers=getattr(args, "max_workers", 16),
             )
@@ -398,6 +411,9 @@ def main(argv: list[str] | None = None) -> int:
             "collect_exit_code": result.collect_exit_code,
             "data_commit": result.data_commit,
             "data_branch_created": result.data_branch.created,
+            "site_branch": result.site_branch,
+            "site_commit": result.site_commit,
+            "site_branch_created": result.site_branch_created,
             "home_entries": result.build.home_entries,
             "source_pages": result.build.source_pages,
         }

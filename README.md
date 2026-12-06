@@ -98,7 +98,7 @@ blog-aggregate build --db data/entries.db --out site
 
 可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`。`--sources PATH` 可切换源配置。
 
-输出是零 JavaScript 依赖的静态目录，可直接用于 GitHub Pages 的任意子路径，也可以用 `python -m http.server` 预览：
+输出是零 JavaScript 依赖的静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览：
 
 - `index.html`：按 `first_seen_at` 倒序、按 UTC 日分组。只显示非存量（`backfill=0`）、未被分类过滤、未被判 `drop` 的条目。未判定条目带「未判定」标记；`keep` 条目显示最多 3 个主题标签。
 - `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
@@ -174,9 +174,9 @@ launchctl bootstrap gui/"$(id -u)" \
   ~/Library/LaunchAgents/com.kurobaremu.blog-aggregator.judge.plist
 ```
 
-## 定时发布到 GitHub Pages
+## 定时发布到 Cloudflare Pages
 
-`.github/workflows/publish.yml` 每天 02:00、14:00 UTC（北京时间 10:00、22:00）运行，也可在 Actions 页手动触发。并发组 `blog-aggregator-publish` 固定为排队等待（`cancel-in-progress: false`），不会中断正在推送 `data` 分支的运行。
+仓库是私有仓库，免费版 GitHub Pages 不支持，因此静态站点发布到 Cloudflare Pages。`.github/workflows/publish.yml` 每天 02:00、14:00 UTC（北京时间 10:00、22:00）运行，也可在 Actions 页手动触发。并发组 `blog-aggregator-publish` 固定为排队等待（`cancel-in-progress: false`），不会中断正在推送分支的运行。
 
 发布流程：
 
@@ -184,11 +184,18 @@ launchctl bootstrap gui/"$(id -u)" \
 2. `blog-aggregate publish` 把 `data` 分支检出到独立 worktree `data-branch/`。远端没有 `data` 时创建孤儿分支；分支只保存 `entries.db`，以及本机 LLM 任务回写的 `verdicts.jsonl`。
 3. 增量 collect 后，`entries.db` 有变化才提交并推回 `data`。单源失败等价于 `collect` 退出码 1，只写入 job summary，不中断提交和发布；配置或参数错误等价于退出码 2，才会失败。
 4. 用同一份数据库构建 `_site`，存在 `data-branch/verdicts.jsonl` 时自动合并判定。
-5. `actions/upload-pages-artifact@v3` 上传、`actions/deploy-pages@v4` 部署。`_site/.nojekyll` 只是保险，artifact 上传本身不跑 Jekyll。
+5. 把 `site` 分支检出到 `site-branch/`；远端没有时创建孤儿分支。先清空旧的受控/未受控文件，再把 `_site/` 完整镜像过去并补 `.nojekyll`，有变化才提交并推回 `site`。worktree 标记 `.blog-aggregator-data-worktree` 不会进入 `data` 或 `site` 分支。
 
-首次运行时每个源都是首抓存量（`backfill=1`），首页按设计隐藏这些条目，`sources/` 页仍可浏览；第二次运行起，新条目会出现在首页。启用方式：仓库 Settings → Pages → Source 选 **GitHub Actions**。推送 workflow 后手动运行一次，确认 `data` 分支出现 `entries.db` 提交、Pages URL 可访问。`data` 分支只由发布流程和本机判定任务写入，不要合并回 `main`。
+首次运行时每个源都是首抓存量（`backfill=1`），首页按设计隐藏这些条目，`sources/` 页仍可浏览；第二次运行起，新条目会出现在首页。先在 Actions 手动运行一次 workflow，确认 `data` 和 `site` 分支已创建，再到 Cloudflare 控制台的 Workers & Pages → Create → Pages → Connect to Git 选择本仓库：
 
-本地预演会真实推送 `data` 分支：
+- Production branch：`site`
+- Framework preset：None
+- Build command：留空
+- Build output directory：`.`（或 `/`）
+
+之后每次推送 `site` 分支都会触发 Cloudflare Pages 发布。`data` 和 `site` 分支只由发布流程与判定任务写入，不要合并回 `main`。
+
+本地只构建、不推送 `site` 分支：
 
 ```bash
 blog-aggregate publish \
@@ -198,6 +205,8 @@ blog-aggregate publish \
   --sources sources.toml \
   --summary /tmp/publish-summary.md
 ```
+
+加上 `--site-dir site-branch --site-branch site` 会同时推送 `site` 分支。
 
 ## 测试
 

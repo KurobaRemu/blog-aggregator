@@ -1,4 +1,4 @@
-"""定时发布流水线：同步 data 分支、增量抓取、提交推送并构建站点。"""
+"""定时发布流水线：同步 data/site 分支、增量抓取并发布静态站点。"""
 
 from __future__ import annotations
 
@@ -29,6 +29,8 @@ class PublishError(RuntimeError):
 
 @dataclass(frozen=True)
 class DataBranch:
+    """publish 管理的分支 worktree；data 与 site 共用同一结构。"""
+
     path: Path
     branch: str
     remote: str
@@ -43,6 +45,9 @@ class PublishResult:
     data_commit: str | None
     build: BuildResult
     summary: str
+    site_branch: str | None = None
+    site_commit: str | None = None
+    site_branch_created: bool = False
 
 
 def _git(
@@ -86,19 +91,17 @@ def _ensure_identity(worktree: Path) -> None:
             _git(["config", key, value], cwd=worktree)
 
 
-def prepare_data_branch(
+def _prepare_branch_worktree(
     repo: str | Path,
     workdir: str | Path,
     *,
-    remote: str = DEFAULT_REMOTE,
-    branch: str = DEFAULT_BRANCH,
-    create_if_missing: bool = True,
+    remote: str,
+    branch: str,
+    create_if_missing: bool,
+    purpose: str,
+    missing_hint: str,
 ) -> DataBranch:
-    """把 data 分支检出到独立 worktree。
-
-    默认在远端分支不存在时创建孤儿分支；judge 等只写任务传
-    `create_if_missing=False`，避免误建没有 `entries.db` 的空分支。
-    """
+    """把指定分支检出到独立 worktree，供 data/site 发布共用。"""
     repo_path = Path(repo).expanduser().resolve()
     worktree = Path(workdir).expanduser()
     if not worktree.is_absolute():
@@ -112,7 +115,7 @@ def prepare_data_branch(
         raise PublishError(f"{repo_path} 不是 git 工作树")
 
     if worktree == repo_path:
-        raise PublishError("data worktree 不能与主仓库工作树相同")
+        raise PublishError(f"{purpose} worktree 不能与主仓库工作树相同")
     if worktree.exists():
         if worktree not in _worktree_paths(repo_path):
             raise PublishError(
@@ -120,7 +123,7 @@ def prepare_data_branch(
             )
         if not (worktree / WORKTREE_MARKER).is_file():
             raise PublishError(
-                f"{worktree} 不是 publish 创建的 worktree"
+                f"{worktree} 不是 publish 创建的 {purpose} worktree"
                 f"（缺少 {WORKTREE_MARKER}），拒绝覆盖"
             )
         _git(
@@ -162,8 +165,7 @@ def prepare_data_branch(
     else:
         if not create_if_missing:
             raise PublishError(
-                f"远端 {remote}/{branch} 分支不存在，"
-                "请先运行 publish 创建 data 分支"
+                f"远端 {remote}/{branch} 分支不存在，{missing_hint}"
             )
         local_branch = _git(
             ["rev-parse", "--verify", "--quiet", f"refs/heads/{branch}"],
@@ -202,17 +204,67 @@ def prepare_data_branch(
     )
 
 
-def _push_with_retry(data: DataBranch, *, attempts: int = 3) -> str:
-    remote_ref = f"refs/remotes/{data.remote}/{data.branch}"
+def prepare_data_branch(
+    repo: str | Path,
+    workdir: str | Path,
+    *,
+    remote: str = DEFAULT_REMOTE,
+    branch: str = DEFAULT_BRANCH,
+    create_if_missing: bool = True,
+) -> DataBranch:
+    """把 data 分支检出到独立 worktree。
+
+    默认在远端分支不存在时创建孤儿分支；judge 等只写任务传
+    `create_if_missing=False`，避免误建没有 `entries.db` 的空分支。
+    """
+    return _prepare_branch_worktree(
+        repo,
+        workdir,
+        remote=remote,
+        branch=branch,
+        create_if_missing=create_if_missing,
+        purpose="data",
+        missing_hint="请先运行 publish 创建 data 分支",
+    )
+
+
+def _prepare_site_branch(
+    repo: str | Path,
+    workdir: str | Path,
+    *,
+    remote: str,
+    branch: str,
+) -> DataBranch:
+    return _prepare_branch_worktree(
+        repo,
+        workdir,
+        remote=remote,
+        branch=branch,
+        create_if_missing=True,
+        purpose="site",
+        missing_hint="",
+    )
+
+
+def _push_with_retry(
+    checkout: DataBranch,
+    *,
+    attempts: int = 3,
+    label: str | None = None,
+) -> str:
+    branch_label = label or f"{checkout.branch} 分支"
+    remote_ref = f"refs/remotes/{checkout.remote}/{checkout.branch}"
     last_error = ""
     for attempt in range(1, attempts + 1):
         push = _git(
-            ["push", data.remote, f"HEAD:{data.branch}"],
-            cwd=data.path,
+            ["push", checkout.remote, f"HEAD:{checkout.branch}"],
+            cwd=checkout.path,
             check=False,
         )
         if push.returncode == 0:
-            return _git(["rev-parse", "HEAD"], cwd=data.path).stdout.strip()
+            return _git(
+                ["rev-parse", "HEAD"], cwd=checkout.path
+            ).stdout.strip()
 
         last_error = (push.stderr or push.stdout).strip()
         if attempt == attempts:
@@ -221,22 +273,22 @@ def _push_with_retry(data: DataBranch, *, attempts: int = 3) -> str:
             [
                 "fetch",
                 "--no-tags",
-                data.remote,
-                f"+refs/heads/{data.branch}:{remote_ref}",
+                checkout.remote,
+                f"+refs/heads/{checkout.branch}:{remote_ref}",
             ],
-            cwd=data.path,
+            cwd=checkout.path,
             check=False,
         )
         if fetch.returncode != 0:
             continue
-        rebase = _git(["rebase", remote_ref], cwd=data.path, check=False)
+        rebase = _git(["rebase", remote_ref], cwd=checkout.path, check=False)
         if rebase.returncode != 0:
-            _git(["rebase", "--abort"], cwd=data.path, check=False)
+            _git(["rebase", "--abort"], cwd=checkout.path, check=False)
             detail = (rebase.stderr or rebase.stdout).strip()
             raise PublishError(
-                f"data 分支推送被拒，且无法 rebase 到远端: {detail}"
+                f"{branch_label}推送被拒，且无法 rebase 到远端: {detail}"
             )
-    raise PublishError(f"推送 data 分支失败: {last_error}")
+    raise PublishError(f"推送 {branch_label}失败: {last_error}")
 
 
 def commit_paths(
@@ -270,12 +322,77 @@ def commit_data_branch(data: DataBranch, *, message: str) -> str | None:
     return commit_paths(data, (DB_NAME,), message=message)
 
 
+def _clear_site_worktree(worktree: Path) -> None:
+    """清空静态站点文件，但保留 worktree 元数据与 publish 标记。"""
+    for child in worktree.iterdir():
+        if child.name in {".git", WORKTREE_MARKER}:
+            continue
+        if child.is_dir() and not child.is_symlink():
+            shutil.rmtree(child)
+        else:
+            child.unlink()
+
+
+def _mirror_site_output(site: DataBranch, out_dir: str | Path) -> None:
+    """把构建产物完整镜像到 site worktree。"""
+    out = Path(out_dir).expanduser()
+    if not out.is_dir():
+        raise PublishError(f"静态站点输出目录不存在: {out}")
+    out_path = out.resolve()
+    site_path = site.path.resolve()
+    if (
+        out_path == site_path
+        or site_path in out_path.parents
+        or out_path in site_path.parents
+    ):
+        raise PublishError("静态站点输出目录与 site worktree 不能互相包含")
+
+    _clear_site_worktree(site.path)
+    for child in out.iterdir():
+        if child.name in {".git", WORKTREE_MARKER}:
+            continue
+        target = site.path / child.name
+        if child.is_dir() and not child.is_symlink():
+            shutil.copytree(child, target, symlinks=True)
+        else:
+            shutil.copy2(child, target, follow_symlinks=False)
+    (site.path / ".nojekyll").touch()
+
+
+def _sync_site_branch(
+    site: DataBranch,
+    out_dir: str | Path,
+    *,
+    message: str,
+) -> str | None:
+    """镜像站点、提交并推送；静态产物无变化时返回 None。"""
+    _mirror_site_output(site, out_dir)
+    _git(["add", "-A", "--", "."], cwd=site.path)
+    # add -A 会看到 worktree 标记；立即移出 index，保证永不进入提交。
+    _git(
+        ["rm", "--cached", "--ignore-unmatch", "--", WORKTREE_MARKER],
+        cwd=site.path,
+        check=False,
+    )
+    changed = _git(["diff", "--cached", "--quiet"], cwd=site.path, check=False)
+    if changed.returncode == 0:
+        return None
+    if changed.returncode != 1:
+        detail = (changed.stderr or changed.stdout).strip()
+        raise PublishError(f"检查 site 分支变更失败: {detail}")
+    _git(["commit", "-m", message], cwd=site.path)
+    return _push_with_retry(site, label="site 分支")
+
+
 def render_summary(
     *,
     collect: CollectReport,
     data: DataBranch,
     data_commit: str | None,
     build: BuildResult,
+    site_branch: str | None = None,
+    site_commit: str | None = None,
+    site_branch_created: bool = False,
 ) -> str:
     ok_count = len(collect.results) - len(collect.failures)
     if data_commit is None:
@@ -283,6 +400,14 @@ def render_summary(
     else:
         action = "新建并推送" if data.created else "更新并推送"
         branch_state = f"{action} `{data_commit[:7]}`"
+
+    if site_branch is None:
+        site_state = "未启用（仅本地构建）"
+    elif site_commit is None:
+        site_state = f"`{site_branch}` 无变化"
+    else:
+        action = "新建并推送" if site_branch_created else "更新并推送"
+        site_state = f"{action} `{site_commit[:7]}`"
 
     lines = [
         "## blog-aggregator 发布",
@@ -292,6 +417,7 @@ def render_summary(
         f"| 源 | {len(collect.results)}（成功 {ok_count} / 失败 {len(collect.failures)}） |",
         f"| 条目 | 抓取 {collect.fetched_count} / 新增 {collect.added_count} |",
         f"| data 分支 | `{data.branch}` {branch_state} |",
+        f"| site 分支 | {site_state} |",
         f"| 站点 | 首页 {build.home_entries} 条 / 源页 {build.source_pages} 个 |",
         "",
         "### 失败源",
@@ -325,18 +451,28 @@ def run_publish(
     summary_path: str | Path | None = None,
     remote: str = DEFAULT_REMOTE,
     branch: str = DEFAULT_BRANCH,
+    site_dir: str | Path | None = None,
+    site_branch: str = "site",
     now: str | None = None,
     max_workers: int = 16,
     fetcher: Callable[[Source], list[Entry]] | None = None,
 ) -> PublishResult:
-    """同步 data 分支、collect、提交推送，再构建静态站点。
+    """同步 data 分支、collect、提交推送并构建站点。
 
     单源抓取失败只会写进汇总，不中断发布；只有 git、参数或构建错误
-    才会抛出 PublishError，对应 collect CLI 的退出码 >= 2。
+    才会抛出 PublishError，对应 collect CLI 的退出码 >= 2。传入
+    `site_dir` 时再把构建产物镜像并推送到 `site_branch`。
     """
     data = prepare_data_branch(
         repo, data_dir, remote=remote, branch=branch
     )
+    if site_dir is not None:
+        site_path = Path(site_dir).expanduser()
+        if not site_path.is_absolute():
+            site_path = Path.cwd() / site_path
+        if site_path.resolve() == data.path:
+            raise PublishError("site worktree 不能与 data worktree 相同")
+
     db_path = data.path / DB_NAME
     try:
         report = run_collect(
@@ -365,11 +501,33 @@ def run_publish(
         verdicts_path=verdicts_path if verdicts_path.is_file() else None,
         sources=sources,
     )
+
+    site_commit: str | None = None
+    site_branch_created = False
+    result_site_branch: str | None = None
+    if site_dir is not None:
+        site = _prepare_site_branch(
+            repo,
+            site_dir,
+            remote=remote,
+            branch=site_branch,
+        )
+        site_commit = _sync_site_branch(
+            site,
+            build.out_dir,
+            message=f"site: {fetched_at} 构建静态站点",
+        )
+        site_branch_created = site.created
+        result_site_branch = site.branch
+
     summary = render_summary(
         collect=report,
         data=data,
         data_commit=data_commit,
         build=build,
+        site_branch=result_site_branch,
+        site_commit=site_commit,
+        site_branch_created=site_branch_created,
     )
     _write_summary(summary_path, summary)
     return PublishResult(
@@ -379,4 +537,7 @@ def run_publish(
         data_commit=data_commit,
         build=build,
         summary=summary,
+        site_branch=result_site_branch,
+        site_commit=site_commit,
+        site_branch_created=site_branch_created,
     )

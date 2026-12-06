@@ -1,4 +1,4 @@
-# 保留 probe-sources.yml（8fac532）为手动探测；本 workflow 专注定时抓取与 Pages 发布。
+# 保留 probe-sources.yml（8fac532）为手动探测；本 workflow 专注定时抓取与站点发布。
 name: Publish
 
 on:
@@ -14,8 +14,6 @@ concurrency:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 jobs:
   build:
@@ -38,31 +36,13 @@ jobs:
       # publish 内部沿用 collect 的退出码语义：单源失败等价 exit 1，
       # 只记录到 job summary，不中断 data 提交、推送和站点发布；
       # 配置/参数错误等价 exit 2，才会让本步骤失败。
-      - name: Collect, commit data branch, build site
+      - name: Collect, commit data and site branches
         run: |
           blog-aggregate publish \
             --repo . \
             --data-dir data-branch \
             --sources sources.toml \
             --out _site \
+            --site-dir site-branch \
+            --site-branch site \
             --summary "$GITHUB_STEP_SUMMARY"
-
-      - name: Disable Jekyll preprocessing
-        # upload-pages-artifact 直接打包目录、不跑 Jekyll；空文件只是保险。
-        run: touch _site/.nojekyll
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4

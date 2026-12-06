@@ -105,13 +105,13 @@ judge_backfill = true
     return {"bare": bare, "repo": repo}
 
 
-def clone_data(bare: Path, dest: Path) -> Path:
+def clone_branch(bare: Path, branch: str, dest: Path) -> Path:
     git(
         [
             "clone",
             "--quiet",
             "--branch",
-            "data",
+            branch,
             "--single-branch",
             str(bare),
             str(dest),
@@ -119,6 +119,10 @@ def clone_data(bare: Path, dest: Path) -> Path:
         cwd=dest.parent,
     )
     return dest
+
+
+def clone_data(bare: Path, dest: Path) -> Path:
+    return clone_branch(bare, "data", dest)
 
 
 def entries_by_url(db_path: Path) -> dict[str, tuple[str, int]]:
@@ -140,8 +144,9 @@ def test_publish_workflow_contract() -> None:
     assert "cancel-in-progress: false" in text
     assert "cancel-in-progress: true" not in text
 
-    for permission in ("contents: write", "pages: write", "id-token: write"):
-        assert permission in text
+    assert "permissions:\n  contents: write" in text
+    assert "pages: write" not in text
+    assert "id-token: write" not in text
 
     assert "actions/checkout@v4" in text
     assert "ref: main" in text
@@ -150,11 +155,13 @@ def test_publish_workflow_contract() -> None:
     assert "pip install ." in text
     assert "blog-aggregate publish" in text
     assert "--sources sources.toml" in text
+    assert "--out _site" in text
+    assert "--site-dir site-branch" in text
+    assert "--site-branch site" in text
     assert "GITHUB_STEP_SUMMARY" in text
-    assert "actions/upload-pages-artifact@v3" in text
-    assert "actions/deploy-pages@v4" in text
-    assert "name: github-pages" in text
-    assert "touch _site/.nojekyll" in text
+    assert "actions/upload-pages-artifact" not in text
+    assert "actions/deploy-pages" not in text
+    assert "name: github-pages" not in text
 
     # 单源失败等价 collect exit 1，必须继续提交/构建；workflow 由
     # publish 统一处理，而不是直接调用会在失败时返回 1 的 collect。
@@ -163,7 +170,7 @@ def test_publish_workflow_contract() -> None:
     assert "blog-aggregate collect" not in text
 
 
-def test_publish_creates_orphan_data_branch_then_pushes_increment(
+def test_publish_creates_orphan_branches_then_pushes_increment(
     tmp_path: Path, remote_repo: dict[str, Path]
 ) -> None:
     repo = remote_repo["repo"]
@@ -177,6 +184,8 @@ def test_publish_creates_orphan_data_branch_then_pushes_increment(
         out_dir=repo / "_site",
         sources=sources,
         summary_path=summary_path,
+        site_dir=repo / "site-branch",
+        site_branch="site",
         now="2026-12-06T02:00:00Z",
         max_workers=2,
         fetcher=fetcher_for(
@@ -192,6 +201,9 @@ def test_publish_creates_orphan_data_branch_then_pushes_increment(
     assert first.collect.fetched_count == 1
     assert first.build.home_entries == 0
     assert first.build.source_pages == 2
+    assert first.site_branch == "site"
+    assert first.site_branch_created
+    assert first.site_commit is not None
 
     first_clone = clone_data(bare, tmp_path / "data-first")
     assert (first_clone / "entries.db").is_file()
@@ -203,7 +215,32 @@ def test_publish_creates_orphan_data_branch_then_pushes_increment(
         git(["rev-list", "--count", "HEAD"], cwd=first_clone).stdout.strip()
         == "1"
     )
+    assert git(
+        ["ls-tree", "-r", "--name-only", "HEAD"], cwd=first_clone
+    ).stdout.split() == ["entries.db"]
+    assert not (first_clone / ".blog-aggregator-data-worktree").exists()
     assert commit_data_branch(first.data_branch, message="noop") is None
+
+    first_site = clone_branch(bare, "site", tmp_path / "site-first")
+    first_site_files = git(
+        ["ls-tree", "-r", "--name-only", "HEAD"], cwd=first_site
+    ).stdout.split()
+    assert {
+        ".nojekyll",
+        "index.html",
+        "style.css",
+        "sources/index.html",
+        "sources/alpha.html",
+        "sources/beta.html",
+    }.issubset(first_site_files)
+    assert ".blog-aggregator-data-worktree" not in first_site_files
+    assert (
+        git(["rev-list", "--count", "HEAD"], cwd=first_site).stdout.strip()
+        == "1"
+    )
+    assert ALPHA_ONE.title in (
+        first_site / "sources" / "alpha.html"
+    ).read_text(encoding="utf-8")
 
     assert (repo / "_site" / "index.html").is_file()
     assert (repo / "_site" / "sources" / "index.html").is_file()
@@ -213,6 +250,7 @@ def test_publish_creates_orphan_data_branch_then_pushes_increment(
     first_summary = summary_path.read_text(encoding="utf-8")
     assert "| 源 | 2（成功 1 / 失败 1） |" in first_summary
     assert "| 条目 | 抓取 1 / 新增 1 |" in first_summary
+    assert "| site 分支 | 新建并推送" in first_summary
     assert "源失败: Beta Engineering: HTTP 403" in first_summary
 
     llm_clone = clone_data(bare, tmp_path / "llm-writer")
@@ -234,12 +272,24 @@ def test_publish_creates_orphan_data_branch_then_pushes_increment(
     git(["commit", "-m", "verdict"], cwd=llm_clone)
     git(["push", "origin", "HEAD:data"], cwd=llm_clone)
 
+    site_writer = clone_branch(bare, "site", tmp_path / "site-writer")
+    git(["config", "user.name", "site"], cwd=site_writer)
+    git(["config", "user.email", "site@example.com"], cwd=site_writer)
+    (site_writer / "sources" / "removed-source.html").write_text(
+        "stale\n", encoding="utf-8"
+    )
+    git(["add", "sources/removed-source.html"], cwd=site_writer)
+    git(["commit", "-m", "stale source"], cwd=site_writer)
+    git(["push", "origin", "HEAD:site"], cwd=site_writer)
+
     second = run_publish(
         repo=repo,
         data_dir=repo / "data-branch",
         out_dir=repo / "_site",
         sources=sources,
         summary_path=summary_path,
+        site_dir=repo / "site-branch",
+        site_branch="site",
         now="2026-12-07T02:00:00Z",
         max_workers=2,
         fetcher=fetcher_for(
@@ -253,6 +303,9 @@ def test_publish_creates_orphan_data_branch_then_pushes_increment(
     assert second.build.home_entries == 1
     assert second.data_commit is not None
     assert second.data_commit != first.data_commit
+    assert second.site_branch == "site"
+    assert not second.site_branch_created
+    assert second.site_commit is not None
 
     second_clone = clone_data(bare, tmp_path / "data-second")
     assert (second_clone / "verdicts.jsonl").is_file()
@@ -278,7 +331,58 @@ def test_publish_creates_orphan_data_branch_then_pushes_increment(
         encoding="utf-8"
     )
     assert "营销稿" in alpha_html
+
+    second_site = clone_branch(bare, "site", tmp_path / "site-second")
+    second_site_files = git(
+        ["ls-tree", "-r", "--name-only", "HEAD"], cwd=second_site
+    ).stdout.split()
+    assert ".blog-aggregator-data-worktree" not in second_site_files
+    assert "sources/removed-source.html" not in second_site_files
+    assert not (second_site / "sources" / "removed-source.html").exists()
+    second_home_html = (second_site / "index.html").read_text(
+        encoding="utf-8"
+    )
+    assert ALPHA_TWO.title in second_home_html
+    assert ALPHA_ONE.title not in second_home_html
+    second_alpha_html = (second_site / "sources" / "alpha.html").read_text(
+        encoding="utf-8"
+    )
+    assert "营销稿" in second_alpha_html
+    assert (
+        git(["rev-list", "--count", "HEAD"], cwd=second_site).stdout.strip()
+        == "3"
+    )
+
     second_summary = summary_path.read_text(encoding="utf-8")
     assert "| 源 | 2（成功 2 / 失败 0） |" in second_summary
     assert "| 条目 | 抓取 3 / 新增 2 |" in second_summary
     assert "data 分支 | `data` 更新并推送" in second_summary
+    assert "| site 分支 | 更新并推送" in second_summary
+
+    unchanged = run_publish(
+        repo=repo,
+        data_dir=repo / "data-branch",
+        out_dir=repo / "_site",
+        sources=sources,
+        summary_path=summary_path,
+        site_dir=repo / "site-branch",
+        site_branch="site",
+        now="2026-12-07T02:00:00Z",
+        max_workers=2,
+        fetcher=fetcher_for(
+            {"alpha": [ALPHA_ONE, ALPHA_TWO], "beta": [BETA_ONE]}
+        ),
+    )
+
+    assert unchanged.collect.added_count == 0
+    assert unchanged.site_commit is None
+    assert not unchanged.site_branch_created
+    unchanged_site = clone_branch(bare, "site", tmp_path / "site-unchanged")
+    assert (
+        git(
+            ["rev-list", "--count", "HEAD"], cwd=unchanged_site
+        ).stdout.strip()
+        == "3"
+    )
+    unchanged_summary = summary_path.read_text(encoding="utf-8")
+    assert "| site 分支 | `site` 无变化 |" in unchanged_summary
