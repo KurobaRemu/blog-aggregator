@@ -1,7 +1,10 @@
+from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from blog_aggregator.catalog import SOURCES, Source, collect_source
 from blog_aggregator.models import Entry
+
+MAX_WORKERS = 64
 
 
 def dedup(entries: list[Entry]) -> list[Entry]:
@@ -25,6 +28,7 @@ def sort_entries(entries: list[Entry]) -> list[Entry]:
 
 def merge_results(
     results: list[tuple[Source, list[Entry] | Exception]],
+    sources: Sequence[Source] = SOURCES,
 ) -> tuple[list[Entry], list[str]]:
     by_id: dict[str, list[Entry]] = {}
     error_by_id: dict[str, str] = {}
@@ -37,20 +41,37 @@ def merge_results(
         else:
             by_id[source.id] = result
     ordered: list[Entry] = []
-    for source in SOURCES:
+    for source in sources:
         ordered.extend(by_id.get(source.id, []))
-    errors = [error_by_id[source.id] for source in SOURCES if source.id in error_by_id]
+    errors = [
+        error_by_id[source.id]
+        for source in sources
+        if source.id in error_by_id
+    ]
     return sort_entries(dedup(ordered)), errors
 
 
-def aggregate() -> tuple[list[Entry], list[str]]:
+def aggregate(
+    *,
+    sources: Sequence[Source] | None = None,
+    max_workers: int = 16,
+) -> tuple[list[Entry], list[str]]:
+    ordered_sources = tuple(SOURCES if sources is None else sources)
+    if not ordered_sources:
+        return [], []
     results: list[tuple[Source, list[Entry] | Exception]] = []
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {pool.submit(collect_source, source): source for source in SOURCES}
+    worker_count = max(
+        1, min(max_workers, len(ordered_sources), MAX_WORKERS)
+    )
+    with ThreadPoolExecutor(max_workers=worker_count) as pool:
+        futures = {
+            pool.submit(collect_source, source): source
+            for source in ordered_sources
+        }
         for future in as_completed(futures):
             source = futures[future]
             try:
                 results.append((source, future.result()))
             except Exception as exc:
                 results.append((source, exc))
-    return merge_results(results)
+    return merge_results(results, ordered_sources)

@@ -1,5 +1,12 @@
-from collections.abc import Sequence
+from __future__ import annotations
+
+import os
+import sysconfig
+import tomllib
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass, replace
+from pathlib import Path
+from typing import Any
 
 from blog_aggregator.feed import parse_feed
 from blog_aggregator.models import Entry
@@ -17,6 +24,10 @@ from blog_aggregator.pages import (
 from blog_aggregator.textutil import clean_text
 
 
+class SourceCatalogError(ValueError):
+    """源配置文件不存在、格式错误或字段不合法。"""
+
+
 @dataclass(frozen=True)
 class Source:
     id: str
@@ -26,6 +37,8 @@ class Source:
     link_base: str = ""
     link_date: bool = False
     excluded_categories: tuple[str, ...] = ()
+    parser: str | None = None
+    judge_backfill: bool = False
 
     def excluded_category(self, categories: Sequence[str]) -> str | None:
         """返回命中的排除分类，保留 catalog 里配置的规范名。"""
@@ -42,52 +55,287 @@ class Source:
         return None
 
 
-SOURCES: tuple[Source, ...] = (
-    Source("netflix", "Netflix TechBlog", "feed", "https://netflixtechblog.com/feed", "https://netflixtechblog.com/"),
-    Source("meta", "Engineering at Meta", "feed", "https://engineering.fb.com/feed/", "https://engineering.fb.com/"),
-    Source("airbnb", "The Airbnb Tech Blog", "feed", "https://medium.com/feed/airbnb-engineering", "https://medium.com/"),
-    Source("pinterest", "Pinterest Engineering", "feed", "https://medium.com/feed/pinterest-engineering", "https://medium.com/"),
-    Source(
-        "databricks",
-        "Databricks Blog",
-        "feed",
-        "https://www.databricks.com/feed",
-        "https://www.databricks.com/",
-        excluded_categories=("Product", "Company", "Customers"),
-    ),
-    Source("discord", "Discord Blog", "feed", "https://discord.com/blog/rss.xml", "https://discord.com/"),
-    Source("cloudflare", "Cloudflare Blog", "feed", "https://blog.cloudflare.com/tag/engineering/rss/", "https://blog.cloudflare.com/"),
-    Source("slack", "Engineering at Slack", "feed", "https://slack.engineering/feed/", "https://slack.engineering/"),
-    Source("lyft", "Lyft Engineering", "feed", "https://eng.lyft.com/feed", "https://eng.lyft.com/"),
-    Source("dropbox", "Dropbox Tech", "feed", "https://dropbox.tech/feed", "https://dropbox.tech/"),
-    Source("google-cloud", "Google Cloud Blog", "feed", "https://cloudblog.withgoogle.com/rss/", "https://cloud.google.com/"),
-    Source("aws-architecture", "AWS Architecture Blog", "feed", "https://aws.amazon.com/blogs/architecture/feed/", "https://aws.amazon.com/"),
-    Source(
-        "aws-database",
-        "AWS Database Blog",
-        "feed",
-        "https://aws.amazon.com/blogs/database/feed/",
-        "https://aws.amazon.com/",
-        excluded_categories=("Announcements", "Thought Leadership"),
-    ),
-    Source("all-things-distributed", "All Things Distributed", "feed", "https://www.allthingsdistributed.com/atom.xml", "https://www.allthingsdistributed.com/"),
-    Source("stripe", "Stripe", "feed", "https://stripe.dev/blog/feed", "https://stripe.dev/"),
-    Source("shopify", "Shopify Engineering", "feed", "https://shopify.engineering/blog.atom", "https://shopify.engineering/"),
-    Source("aliyun-mysql-monthly", "阿里云数据库内核月报", "feed", "http://mysql.taobao.org/monthly/feed.xml", "http://mysql.taobao.org"),
-    Source("meituan", "美团技术团队", "feed", "https://tech.meituan.com/rss.xml", "https://tech.meituan.com/", True),
-    Source("uber", "Uber Engineering", "uber", "https://www.uber.com/us/en/blog/engineering/"),
-    Source("linkedin", "LinkedIn Engineering", "linkedin", "https://www.linkedin.com/blog/engineering"),
-    Source("volcengine", "字节跳动技术团队", "volcengine", "https://developer.volcengine.com/user/2772312065061673"),
-    Source("oceanbase", "OceanBase", "oceanbase", "https://www.oceanbase.com/blog/index.md"),
-    Source(
-        "jdcloud",
-        "京东技术",
-        "jdcloud",
-        "https://developer.jdcloud.com/api/article/list?pageNum=1&pageSize=20&orderByType=2&hasReadNum=2&status=0",
-    ),
-    Source("baidu-cloud", "百度智能云技术文章", "baidu", "https://cloud.baidu.com/api/bce_developer/article/list?pageNo=1&pageSize=20"),
-    Source("mimo", "小米 MiMo", "mimo", "https://mimo.xiaomi.com/zh/blog"),
-)
+PARSER_REGISTRY: dict[str, Callable[[bytes], list[Entry]]] = {
+    "parse_uber": parse_uber,
+    "parse_linkedin": parse_linkedin,
+    "parse_volcengine": parse_volcengine,
+    "parse_oceanbase": parse_oceanbase,
+    "parse_jdcloud": parse_jdcloud,
+    "parse_baidu": parse_baidu,
+    "parse_mimo_js": parse_mimo_js,
+}
+
+_KIND_PARSERS: dict[str, Callable[[bytes], list[Entry]]] = {
+    "uber": parse_uber,
+    "linkedin": parse_linkedin,
+    "volcengine": parse_volcengine,
+    "oceanbase": parse_oceanbase,
+    "jdcloud": parse_jdcloud,
+    "baidu": parse_baidu,
+    "mimo": parse_mimo_js,
+}
+
+SUPPORTED_KINDS = frozenset({"feed", "custom", *_KIND_PARSERS})
+
+_SOURCE_FIELDS = {
+    "id",
+    "name",
+    "kind",
+    "url",
+    "link_base",
+    "link_date",
+    "excluded_categories",
+    "parser",
+    "judge_backfill",
+}
+
+
+def _installed_sources_candidates() -> list[Path]:
+    candidates: list[Path] = []
+    for key in ("data", "purelib", "platlib"):
+        base = sysconfig.get_path(key)
+        if not base:
+            continue
+        root = Path(base)
+        candidates.extend(
+            (
+                root / "share" / "blog-aggregator" / "sources.toml",
+                root / "blog_aggregator" / "sources.toml",
+            )
+        )
+    return candidates
+
+
+def default_sources_path() -> Path:
+    """返回可写的主配置路径；安装后回退到打包的 data-file。"""
+    configured = os.environ.get("BLOG_AGGREGATOR_SOURCES")
+    if configured:
+        return Path(configured).expanduser()
+
+    repo_path = Path(__file__).resolve().parents[2] / "sources.toml"
+    if repo_path.is_file():
+        return repo_path
+
+    cwd_path = Path.cwd() / "sources.toml"
+    if cwd_path.is_file():
+        return cwd_path
+
+    package_path = Path(__file__).with_name("sources.toml")
+    if package_path.is_file():
+        return package_path
+
+    for candidate in _installed_sources_candidates():
+        if candidate.is_file():
+            return candidate
+    return repo_path
+
+
+def _require_string(
+    raw: Mapping[str, Any], key: str, *, source_index: int
+) -> str:
+    value = raw.get(key)
+    if not isinstance(value, str) or not value.strip():
+        raise SourceCatalogError(
+            f"sources[{source_index}].{key} 必须是非空字符串"
+        )
+    return value.strip()
+
+
+def _optional_string(
+    raw: Mapping[str, Any], key: str, *, source_index: int
+) -> str:
+    value = raw.get(key, "")
+    if not isinstance(value, str):
+        raise SourceCatalogError(
+            f"sources[{source_index}].{key} 必须是字符串"
+        )
+    return value
+
+
+def _boolean(
+    raw: Mapping[str, Any], key: str, *, source_index: int, default: bool
+) -> bool:
+    value = raw.get(key, default)
+    if not isinstance(value, bool):
+        raise SourceCatalogError(
+            f"sources[{source_index}].{key} 必须是布尔值"
+        )
+    return value
+
+
+def load_sources(path: str | Path) -> tuple[Source, ...]:
+    """读取并校验 TOML 源配置。"""
+    config_path = Path(path).expanduser()
+    try:
+        with config_path.open("rb") as file:
+            document = tomllib.load(file)
+    except FileNotFoundError as exc:
+        raise SourceCatalogError(f"源配置文件不存在: {config_path}") from exc
+    except OSError as exc:
+        raise SourceCatalogError(
+            f"无法读取源配置文件 {config_path}: {exc}"
+        ) from exc
+    except tomllib.TOMLDecodeError as exc:
+        raise SourceCatalogError(
+            f"源配置文件 TOML 无效 {config_path}: {exc}"
+        ) from exc
+
+    raw_sources = document.get("sources")
+    if not isinstance(raw_sources, list):
+        raise SourceCatalogError("sources.toml 必须包含 [[sources]] 数组")
+
+    sources: list[Source] = []
+    seen_ids: set[str] = set()
+    for index, raw in enumerate(raw_sources):
+        if not isinstance(raw, dict):
+            raise SourceCatalogError(f"sources[{index}] 必须是表")
+        unknown = set(raw) - _SOURCE_FIELDS
+        if unknown:
+            names = ", ".join(sorted(unknown))
+            raise SourceCatalogError(
+                f"sources[{index}] 含未知字段: {names}"
+            )
+
+        source_id = _require_string(raw, "id", source_index=index)
+        if source_id in seen_ids:
+            raise SourceCatalogError(f"重复的 source id: {source_id}")
+        seen_ids.add(source_id)
+
+        name = _require_string(raw, "name", source_index=index)
+        kind = _require_string(raw, "kind", source_index=index)
+        url = _require_string(raw, "url", source_index=index)
+        link_base = _optional_string(raw, "link_base", source_index=index)
+        link_date = _boolean(
+            raw, "link_date", source_index=index, default=False
+        )
+        judge_backfill = _boolean(
+            raw, "judge_backfill", source_index=index, default=False
+        )
+
+        raw_categories = raw.get("excluded_categories", [])
+        if not isinstance(raw_categories, list) or not all(
+            isinstance(item, str) for item in raw_categories
+        ):
+            raise SourceCatalogError(
+                f"sources[{index}].excluded_categories 必须是字符串数组"
+            )
+        excluded_categories = tuple(
+            item.strip() for item in raw_categories if item.strip()
+        )
+
+        parser = raw.get("parser")
+        if parser is not None and not isinstance(parser, str):
+            raise SourceCatalogError(
+                f"sources[{index}].parser 必须是字符串"
+            )
+        parser = parser.strip() if isinstance(parser, str) else None
+        if parser == "":
+            parser = None
+
+        if kind not in SUPPORTED_KINDS:
+            raise SourceCatalogError(
+                f"sources[{index}].kind 不支持: {kind}"
+            )
+        if parser is not None and parser not in PARSER_REGISTRY:
+            raise SourceCatalogError(
+                f"sources[{index}].parser 未注册: {parser}"
+            )
+        if kind == "feed" and parser is not None:
+            raise SourceCatalogError(
+                f"sources[{index}] 是 feed，不能指定 parser"
+            )
+        if kind == "custom" and parser is None:
+            raise SourceCatalogError(
+                f"sources[{index}] 的 kind=custom 必须指定 parser"
+            )
+
+        sources.append(
+            Source(
+                id=source_id,
+                name=name,
+                kind=kind,
+                url=url,
+                link_base=link_base,
+                link_date=link_date,
+                excluded_categories=excluded_categories,
+                parser=parser,
+                judge_backfill=judge_backfill,
+            )
+        )
+    return tuple(sources)
+
+
+def _toml_string(value: str) -> str:
+    escaped: list[str] = ['"']
+    replacements = {
+        "\b": "\\b",
+        "\t": "\\t",
+        "\n": "\\n",
+        "\f": "\\f",
+        "\r": "\\r",
+        '"': '\\"',
+        "\\": "\\\\",
+    }
+    for char in value:
+        replacement = replacements.get(char)
+        if replacement is not None:
+            escaped.append(replacement)
+        elif ord(char) < 0x20 or ord(char) == 0x7F:
+            escaped.append(f"\\u{ord(char):04X}")
+        else:
+            escaped.append(char)
+    escaped.append('"')
+    return "".join(escaped)
+
+
+def _toml_string_array(values: Sequence[str]) -> str:
+    return "[" + ", ".join(_toml_string(value) for value in values) + "]"
+
+
+def save_sources(path: str | Path, sources: Sequence[Source]) -> None:
+    """按稳定字段顺序写回 TOML，字符串使用标准 basic string 转义。"""
+    config_path = Path(path).expanduser()
+    config_path.parent.mkdir(parents=True, exist_ok=True)
+    lines = [
+        "# 工程博客源配置。可由 import-opml 追加新源。",
+        "",
+    ]
+    for source in sources:
+        lines.extend(
+            (
+                "[[sources]]",
+                f"id = {_toml_string(source.id)}",
+                f"name = {_toml_string(source.name)}",
+                f"kind = {_toml_string(source.kind)}",
+                f"url = {_toml_string(source.url)}",
+            )
+        )
+        if source.link_base:
+            lines.append(f"link_base = {_toml_string(source.link_base)}")
+        lines.append(f"link_date = {'true' if source.link_date else 'false'}")
+        if source.excluded_categories:
+            lines.append(
+                "excluded_categories = "
+                + _toml_string_array(source.excluded_categories)
+            )
+        if source.parser:
+            lines.append(f"parser = {_toml_string(source.parser)}")
+        lines.append(
+            "judge_backfill = "
+            + ("true" if source.judge_backfill else "false")
+        )
+        lines.append("")
+
+    temporary = config_path.with_name(f".{config_path.name}.tmp")
+    try:
+        temporary.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+        temporary.replace(config_path)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
+
+
+SOURCES: tuple[Source, ...] = load_sources(default_sources_path())
 
 
 def source_by_id(source_id: str) -> Source:
@@ -114,6 +362,18 @@ def apply_category_filters(source: Source, entries: Sequence[Entry]) -> list[Ent
     return filtered
 
 
+def _source_parser(source: Source) -> Callable[[bytes], list[Entry]]:
+    if source.parser is not None:
+        parser = PARSER_REGISTRY.get(source.parser)
+        if parser is None:
+            raise RuntimeError(f"未知解析器: {source.parser}")
+        return parser
+    parser = _KIND_PARSERS.get(source.kind)
+    if parser is None:
+        raise RuntimeError(f"未知源类型: {source.kind}")
+    return parser
+
+
 def parse_source_body(source: Source, body: bytes) -> list[Entry]:
     if source.kind == "feed":
         return parse_feed(
@@ -122,25 +382,11 @@ def parse_source_body(source: Source, body: bytes) -> list[Entry]:
             link_base=source.link_base,
             link_date=source.link_date,
         )
-    if source.kind == "uber":
-        return parse_uber(body)
-    if source.kind == "linkedin":
-        return parse_linkedin(body)
-    if source.kind == "volcengine":
-        return parse_volcengine(body)
-    if source.kind == "oceanbase":
-        return parse_oceanbase(body)
-    if source.kind == "jdcloud":
-        return parse_jdcloud(body)
-    if source.kind == "baidu":
-        return parse_baidu(body)
-    if source.kind == "mimo":
-        return parse_mimo_js(body)
-    raise RuntimeError(f"未知源类型: {source.kind}")
+    return _source_parser(source)(body)
 
 
 def collect_source(source: Source) -> list[Entry]:
     with client() as http:
-        if source.kind == "mimo":
+        if source.kind == "mimo" or source.parser == "parse_mimo_js":
             return collect_mimo(http)
         return parse_source_body(source, fetch(http, source.url))

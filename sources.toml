@@ -1,0 +1,228 @@
+# 工程博客源配置。RSS/Atom 源只需修改这里；非 feed 源通过 parser 引用已注册解析器。
+
+[[sources]]
+id = "netflix"
+name = "Netflix TechBlog"
+kind = "feed"
+url = "https://netflixtechblog.com/feed"
+link_base = "https://netflixtechblog.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "meta"
+name = "Engineering at Meta"
+kind = "feed"
+url = "https://engineering.fb.com/feed/"
+link_base = "https://engineering.fb.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "airbnb"
+name = "The Airbnb Tech Blog"
+kind = "feed"
+url = "https://medium.com/feed/airbnb-engineering"
+link_base = "https://medium.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "pinterest"
+name = "Pinterest Engineering"
+kind = "feed"
+url = "https://medium.com/feed/pinterest-engineering"
+link_base = "https://medium.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "databricks"
+name = "Databricks Blog"
+kind = "feed"
+url = "https://www.databricks.com/feed"
+link_base = "https://www.databricks.com/"
+link_date = false
+excluded_categories = ["Product", "Company", "Customers"]
+judge_backfill = true
+
+[[sources]]
+id = "discord"
+name = "Discord Blog"
+kind = "feed"
+url = "https://discord.com/blog/rss.xml"
+link_base = "https://discord.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "cloudflare"
+name = "Cloudflare Blog"
+kind = "feed"
+url = "https://blog.cloudflare.com/tag/engineering/rss/"
+link_base = "https://blog.cloudflare.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "slack"
+name = "Engineering at Slack"
+kind = "feed"
+url = "https://slack.engineering/feed/"
+link_base = "https://slack.engineering/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "lyft"
+name = "Lyft Engineering"
+kind = "feed"
+url = "https://eng.lyft.com/feed"
+link_base = "https://eng.lyft.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "dropbox"
+name = "Dropbox Tech"
+kind = "feed"
+url = "https://dropbox.tech/feed"
+link_base = "https://dropbox.tech/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "google-cloud"
+name = "Google Cloud Blog"
+kind = "feed"
+url = "https://cloudblog.withgoogle.com/rss/"
+link_base = "https://cloud.google.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "aws-architecture"
+name = "AWS Architecture Blog"
+kind = "feed"
+url = "https://aws.amazon.com/blogs/architecture/feed/"
+link_base = "https://aws.amazon.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "aws-database"
+name = "AWS Database Blog"
+kind = "feed"
+url = "https://aws.amazon.com/blogs/database/feed/"
+link_base = "https://aws.amazon.com/"
+link_date = false
+excluded_categories = ["Announcements", "Thought Leadership"]
+judge_backfill = true
+
+[[sources]]
+id = "all-things-distributed"
+name = "All Things Distributed"
+kind = "feed"
+url = "https://www.allthingsdistributed.com/atom.xml"
+link_base = "https://www.allthingsdistributed.com/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "stripe"
+name = "Stripe"
+kind = "feed"
+url = "https://stripe.dev/blog/feed"
+link_base = "https://stripe.dev/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "shopify"
+name = "Shopify Engineering"
+kind = "feed"
+url = "https://shopify.engineering/blog.atom"
+link_base = "https://shopify.engineering/"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "aliyun-mysql-monthly"
+name = "阿里云数据库内核月报"
+kind = "feed"
+url = "http://mysql.taobao.org/monthly/feed.xml"
+link_base = "http://mysql.taobao.org"
+link_date = false
+judge_backfill = true
+
+[[sources]]
+id = "meituan"
+name = "美团技术团队"
+kind = "feed"
+url = "https://tech.meituan.com/rss.xml"
+link_base = "https://tech.meituan.com/"
+link_date = true
+judge_backfill = true
+
+[[sources]]
+id = "uber"
+name = "Uber Engineering"
+kind = "uber"
+url = "https://www.uber.com/us/en/blog/engineering/"
+link_date = false
+parser = "parse_uber"
+judge_backfill = true
+
+[[sources]]
+id = "linkedin"
+name = "LinkedIn Engineering"
+kind = "linkedin"
+url = "https://www.linkedin.com/blog/engineering"
+link_date = false
+parser = "parse_linkedin"
+judge_backfill = true
+
+[[sources]]
+id = "volcengine"
+name = "字节跳动技术团队"
+kind = "volcengine"
+url = "https://developer.volcengine.com/user/2772312065061673"
+link_date = false
+parser = "parse_volcengine"
+judge_backfill = true
+
+[[sources]]
+id = "oceanbase"
+name = "OceanBase"
+kind = "oceanbase"
+url = "https://www.oceanbase.com/blog/index.md"
+link_date = false
+parser = "parse_oceanbase"
+judge_backfill = true
+
+[[sources]]
+id = "jdcloud"
+name = "京东技术"
+kind = "jdcloud"
+url = "https://developer.jdcloud.com/api/article/list?pageNum=1&pageSize=20&orderByType=2&hasReadNum=2&status=0"
+link_date = false
+parser = "parse_jdcloud"
+judge_backfill = true
+
+[[sources]]
+id = "baidu-cloud"
+name = "百度智能云技术文章"
+kind = "baidu"
+url = "https://cloud.baidu.com/api/bce_developer/article/list?pageNo=1&pageSize=20"
+link_date = false
+parser = "parse_baidu"
+judge_backfill = true
+
+[[sources]]
+id = "mimo"
+name = "小米 MiMo"
+kind = "mimo"
+url = "https://mimo.xiaomi.com/zh/blog"
+link_date = false
+parser = "parse_mimo_js"
+judge_backfill = true

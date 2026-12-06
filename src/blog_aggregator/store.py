@@ -2,12 +2,16 @@
 
 import json
 import sqlite3
-from collections.abc import Sequence
+from collections.abc import Collection, Sequence
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 from blog_aggregator.models import Entry
+
+if TYPE_CHECKING:
+    from blog_aggregator.catalog import Source
 
 SCHEMA_VERSION = 1
 
@@ -200,6 +204,35 @@ class Store:
                 "SELECT * FROM entries ORDER BY first_seen_at, url"
             ).fetchall()
         )
+
+    def judge_candidates(
+        self,
+        sources: Sequence["Source"] | None = None,
+        *,
+        judged_urls: Collection[str] = (),
+    ) -> list[sqlite3.Row]:
+        """返回未过滤、未判定且允许参与 LLM 判定的条目。
+
+        `judge_backfill=False` 的新导入源会保留首抓存量用于展示，但这些
+        `backfill=1` 行不会进入判定队列。
+        """
+        if sources is None:
+            from blog_aggregator.catalog import SOURCES
+
+            sources = SOURCES
+        source_by_id = {source.id: source for source in sources}
+        judged = set(judged_urls)
+        candidates: list[sqlite3.Row] = []
+        for row in self.entries():
+            if row["filter_reason"] is not None or row["url"] in judged:
+                continue
+            source = source_by_id.get(row["source_id"])
+            if row["backfill"] and (
+                source is None or not source.judge_backfill
+            ):
+                continue
+            candidates.append(row)
+        return candidates
 
     def source_runs(self) -> list[sqlite3.Row]:
         return list(

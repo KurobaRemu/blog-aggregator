@@ -13,11 +13,11 @@ HEADERS = {
 }
 
 
-def client() -> httpx.Client:
+def client(*, timeout: float = 40.0) -> httpx.Client:
     return httpx.Client(
         headers=HEADERS,
         follow_redirects=True,
-        timeout=httpx.Timeout(40.0, connect=15.0),
+        timeout=httpx.Timeout(timeout, connect=min(15.0, timeout)),
     )
 
 

@@ -10,6 +10,10 @@ from blog_aggregator.textutil import clean_text
 _LINK_DATE = re.compile(r"/(20\d{2})/(\d{2})/(\d{2})/")
 
 
+class EmptyFeedError(RuntimeError):
+    """feed 可读取，但没有任何可用条目。"""
+
+
 def parse_feed(
     body: bytes,
     *,
@@ -43,7 +47,7 @@ def parse_feed(
             )
         )
     if not entries:
-        raise RuntimeError("没有解析到条目")
+        raise EmptyFeedError("没有解析到条目")
     return entries
 
 

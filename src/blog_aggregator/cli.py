@@ -1,11 +1,20 @@
 import argparse
 import json
 import sys
+from pathlib import Path
 
 from blog_aggregator.aggregate import aggregate
-from blog_aggregator.collect import run_collect
+from blog_aggregator.catalog import (
+    SOURCES,
+    Source,
+    SourceCatalogError,
+    default_sources_path,
+    load_sources,
+)
+from blog_aggregator.collect import MAX_WORKERS, run_collect
 from blog_aggregator.models import Entry
 from blog_aggregator.site import build_site
+from blog_aggregator.source_import import OpmlImportError, import_opml
 
 
 def render_result(entries: list[Entry], errors: list[str]) -> int:
@@ -21,9 +30,45 @@ def render_result(entries: list[Entry], errors: list[str]) -> int:
     return 1 if errors else 0
 
 
+def _worker_count(value: str) -> int:
+    try:
+        parsed = int(value)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError("必须是整数") from exc
+    if parsed < 1:
+        raise argparse.ArgumentTypeError("必须大于 0")
+    return min(parsed, MAX_WORKERS)
+
+
+def _add_catalog_options(
+    parser: argparse.ArgumentParser, *, workers: bool = False
+) -> None:
+    parser.add_argument(
+        "--sources",
+        metavar="PATH",
+        default=argparse.SUPPRESS,
+        help=f"源 TOML 路径；默认 {default_sources_path()}",
+    )
+    if workers:
+        parser.add_argument(
+            "--max-workers",
+            type=_worker_count,
+            default=argparse.SUPPRESS,
+            metavar="N",
+            help=f"并发上限（1-{MAX_WORKERS}，默认 16）",
+        )
+
+
+def _configured_sources(args: argparse.Namespace) -> tuple[Source, ...]:
+    path = getattr(args, "sources", None)
+    return load_sources(path) if path else SOURCES
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="聚合仍可订阅的后端工程博客")
+    _add_catalog_options(parser, workers=True)
     subparsers = parser.add_subparsers(dest="command")
+
     collect_parser = subparsers.add_parser(
         "collect", help="抓取所有源并写入 SQLite"
     )
@@ -33,6 +78,8 @@ def main(argv: list[str] | None = None) -> int:
         metavar="ISO-8601",
         help="记录抓取时间；默认当前 UTC 时间",
     )
+    _add_catalog_options(collect_parser, workers=True)
+
     build_parser = subparsers.add_parser(
         "build", help="从 SQLite 生成纯静态站点"
     )
@@ -43,11 +90,61 @@ def main(argv: list[str] | None = None) -> int:
         metavar="PATH",
         help="LLM 判定 JSONL；文件不存在时按未判定处理",
     )
+    _add_catalog_options(build_parser)
+
+    import_parser = subparsers.add_parser(
+        "import-opml", help="探测 OPML 清单并追加可用 feed"
+    )
+    import_parser.add_argument(
+        "opml_source", metavar="SOURCE", help="本地 OPML 路径或 http(s) URL"
+    )
+    import_parser.add_argument(
+        "--report",
+        metavar="PATH",
+        help="写入完整报告；.json 为 JSON，其余后缀为 Markdown",
+    )
+    _add_catalog_options(import_parser, workers=True)
+
+    aggregate_parser = subparsers.add_parser(
+        "aggregate", help="抓取并输出 JSON 数组（默认命令）"
+    )
+    _add_catalog_options(aggregate_parser, workers=True)
+
     args = parser.parse_args(argv)
 
-    if args.command == "collect":
+    if args.command == "import-opml":
+        sources_path = Path(
+            getattr(args, "sources", None) or default_sources_path()
+        ).expanduser()
         try:
-            report = run_collect(args.db, now=args.now)
+            report = import_opml(
+                args.opml_source,
+                sources_path=sources_path,
+                report_path=args.report,
+                max_workers=getattr(args, "max_workers", 16),
+            )
+        except (OpmlImportError, SourceCatalogError, OSError) as exc:
+            print(f"导入失败: {exc}", file=sys.stderr)
+            return 2
+        json.dump(report.summary(), sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        return 0
+
+    if args.command == "collect":
+        collect_options: dict = {"now": args.now}
+        if hasattr(args, "sources"):
+            try:
+                collect_options["sources"] = _configured_sources(args)
+            except SourceCatalogError as exc:
+                print(f"源配置无效: {exc}", file=sys.stderr)
+                return 2
+        if hasattr(args, "max_workers"):
+            collect_options["max_workers"] = args.max_workers
+        try:
+            report = run_collect(args.db, **collect_options)
+        except SourceCatalogError as exc:
+            print(f"源配置无效: {exc}", file=sys.stderr)
+            return 2
         except ValueError as exc:
             print(f"时间格式无效: {exc}", file=sys.stderr)
             return 2
@@ -68,10 +165,19 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if report.failures else 0
 
     if args.command == "build":
+        build_options = {
+            "verdicts_path": args.verdicts,
+        }
+        if hasattr(args, "sources"):
+            try:
+                build_options["sources"] = _configured_sources(args)
+            except SourceCatalogError as exc:
+                print(f"源配置无效: {exc}", file=sys.stderr)
+                return 2
         result = build_site(
             args.db,
             args.out,
-            verdicts_path=args.verdicts,
+            **build_options,
         )
         summary = {
             "out": str(result.out_dir),
@@ -82,5 +188,17 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.write("\n")
         return 0
 
-    entries, errors = aggregate()
+    aggregate_options: dict = {}
+    if hasattr(args, "sources"):
+        try:
+            aggregate_options["sources"] = _configured_sources(args)
+        except SourceCatalogError as exc:
+            print(f"源配置无效: {exc}", file=sys.stderr)
+            return 2
+    if hasattr(args, "max_workers"):
+        aggregate_options["max_workers"] = args.max_workers
+    if aggregate_options:
+        entries, errors = aggregate(**aggregate_options)
+    else:
+        entries, errors = aggregate()
     return render_result(entries, errors)

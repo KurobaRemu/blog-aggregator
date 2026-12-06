@@ -4,6 +4,8 @@
 
 X Engineering 的列表和 RSS 都在验证页后面，订不到，这里不实现。腾讯、华为、快手不在范围内。
 
+源配置在仓库根目录的 `sources.toml`。现有 25 个源都标 `judge_backfill = true`；通过 OPML 新导入的源标 `false`，首抓存量只展示、不送 LLM 判定。
+
 ## 安装
 
 需要 Python 3.11 或更新版本。
@@ -19,6 +21,8 @@ python3 -m blog_aggregator
 ```
 
 安装后也可以直接运行 `blog-aggregate`。如果这个命令不在 `PATH` 里，用上面的模块方式。
+
+不带子命令时等价于 `blog-aggregate aggregate`，也支持 `--sources PATH` 和 `--max-workers N`。
 
 标准输出是一个 JSON 数组。每条有四个字段：
 
@@ -36,14 +40,53 @@ python3 -m blog_aggregator
 ## 增量入库
 
 ```bash
-blog-aggregate collect --db data/entries.db
+blog-aggregate collect --db data/entries.db --max-workers 16
 ```
 
-抓取所有源并写入 SQLite，标准输出是一行 JSON 汇总（`sources`、`ok`、`failed`、`added`、`fetched`）。单个源失败不影响其他源，失败原因写入 `source_runs`，退出码为 1。`--now` 可指定抓取时间（ISO-8601），用于测试。
+抓取所有源并写入 SQLite，标准输出是一行 JSON 汇总（`sources`、`ok`、`failed`、`added`、`fetched`）。单个源失败不影响其他源，失败原因写入 `source_runs`，退出码为 1。`--now` 可指定抓取时间（ISO-8601），用于测试。`--max-workers` 默认 16、范围为 1–64，抓取约 400 个源时不会无限开线程；`--sources PATH` 可切换源配置。
 
-`entries` 以 `url` 为主键，记录 `title`、`published_at`、`source_id`、`first_seen_at` 和 `backfill`。某个源首次入库的那一批条目标 `backfill=1`，之后新增的条目为 0；已存在条目的 `first_seen_at` 与 `backfill` 不变。feed 的 `tags` / `category` 写入 `categories_json`；源级排除分类在 `catalog.py` 配置，Databricks 排除 `Product`、`Company`、`Customers`，AWS Database 排除 `Announcements`、`Thought Leadership`。命中条目仍会入库，只把 `filter_reason` 记为 `category:<分类>`，不删除；其他源不受影响。`summary` 和剩余的 `filter_reason` 留给后续判定使用。`source_runs` 记录每个源每次抓取的成功/失败、错误、抓取条数和新增条数。
+`entries` 以 `url` 为主键，记录 `title`、`published_at`、`source_id`、`first_seen_at` 和 `backfill`。某个源首次入库的那一批条目标 `backfill=1`，之后新增的条目为 0；已存在条目的 `first_seen_at` 与 `backfill` 不变。feed 的 `tags` / `category` 写入 `categories_json`；源级排除分类在 `sources.toml` 配置，Databricks 排除 `Product`、`Company`、`Customers`，AWS Database 排除 `Announcements`、`Thought Leadership`。命中条目仍会入库，只把 `filter_reason` 记为 `category:<分类>`，不删除；其他源不受影响。`summary` 和剩余的 `filter_reason` 留给后续判定使用。`source_runs` 记录每个源每次抓取的成功/失败、错误、抓取条数和新增条数。
 
 不带子命令时仍输出原来的 JSON 数组。
+
+## 源配置
+
+`sources.toml` 使用 Python 3.11 标准库 `tomllib` 读取，不增加运行时依赖。RSS / Atom 源只需要字段配置；非 feed 源通过 `parser` 引用已注册解析器。
+
+```toml
+[[sources]]
+id = "example"
+name = "Example Engineering"
+kind = "feed"
+url = "https://example.com/feed"
+link_base = "https://example.com/"
+link_date = false
+excluded_categories = ["Product"]
+judge_backfill = true
+
+[[sources]]
+id = "custom-page"
+name = "Custom Page"
+kind = "custom"
+url = "https://example.com/blog"
+parser = "parse_oceanbase"
+judge_backfill = true
+```
+
+`catalog.py` 保留 `SOURCES`、`source_by_id()`，并新增 `load_sources(path)` / `save_sources(path, sources)`。`save_sources` 使用标准 TOML basic string 转义，写回是可重复的稳定顺序。
+
+## 导入 OPML
+
+```bash
+blog-aggregate import-opml engineering_blogs.opml \
+  --sources sources.toml \
+  --report reports/import.json \
+  --max-workers 16
+```
+
+`SOURCE` 可以是本地路径或 `http(s)://` URL。命令读取所有带 `xmlUrl` 的 `<outline>`，按标准化 feed URL 与 `sources.toml` 及清单内部去重；标准化会去掉首尾空白和 path 末尾斜杠，并统一 scheme/host 大小写。候选源以有界并发探测，必须 HTTP 200、`parse_feed` 可解析且至少 1 条，才追加为 `kind = "feed"`、`judge_backfill = false`。
+
+失败源不会写入配置。标准输出是一行 JSON 汇总（`total`、`passed`、`failed`、`failure_reasons`）。`--report PATH` 写完整明细；`.json` 生成 JSON，其他后缀生成 Markdown。失败原因包括 `http_status`、`timeout`、`request_error`、`parse_error`、`empty_feed`、`duplicate`。
 
 ## 静态站点
 
@@ -51,16 +94,25 @@ blog-aggregate collect --db data/entries.db
 blog-aggregate build --db data/entries.db --out site
 ```
 
-可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`。
+可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`。`--sources PATH` 可切换源配置。
 
 输出是零 JavaScript 依赖的静态目录，可直接用于 GitHub Pages 的任意子路径，也可以用 `python -m http.server` 预览：
 
 - `index.html`：按 `first_seen_at` 倒序、按 UTC 日分组。只显示非存量（`backfill=0`）、未被分类过滤、未被判 `drop` 的条目。未判定条目带「未判定」标记；`keep` 条目显示最多 3 个主题标签。
-- `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误和条目总数。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
+- `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
 - `sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」标记）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」中并附理由。
 - `style.css`：响应式排版，移动端可读。
 
-页面全部使用相对链接（`./style.css`、`./sources/...`、`../index.html`），不依赖站点根路径。源新鲜度指标（Issue 13）预留了 `compute_freshness_metrics()` 扩展点，当前不显示。
+页面全部使用相对链接（`./style.css`、`./sources/...`、`../index.html`），不依赖站点根路径。
+
+每个源显示最近一篇距今天数、近 90 天篇数和平均发文间隔，状态规则：
+
+- `入口失效`：最近 3 次抓取都失败，或最近一次成功抓取返回 0 条。
+- `疑似停更`：至少 60 天无新文，且距今天数超过平均发文间隔的 3 倍。
+- `低频`：未失效且未疑似停更，但近 90 天 0 篇、平均间隔至少 30 天，或只有单篇且已至少 45 天。
+- `正常`：其他情况；尚无抓取记录和条目时也显示正常。
+
+LLM 判定队列通过 `Store.judge_candidates(sources)` 排除分类过滤、已判定和 `judge_backfill=false` 源的首抓存量。新源之后抓到的新条目仍会正常进入判定。
 
 ## 测试
 

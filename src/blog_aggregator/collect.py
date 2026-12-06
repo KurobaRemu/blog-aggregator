@@ -15,6 +15,8 @@ from blog_aggregator.dates import iso_to_utc
 from blog_aggregator.models import Entry
 from blog_aggregator.store import SourceRun, Store, utc_now_iso
 
+MAX_WORKERS = 64
+
 
 @dataclass(frozen=True)
 class SourceResult:
@@ -60,7 +62,7 @@ def run_collect(
     sources: Sequence[Source] = SOURCES,
     fetcher: Callable[[Source], list[Entry]] | None = None,
     now: str | None = None,
-    max_workers: int = 8,
+    max_workers: int = 16,
 ) -> CollectReport:
     """抓取 sources 并 upsert 到 db_path。
 
@@ -74,7 +76,9 @@ def run_collect(
             return CollectReport(())
 
     results_by_id: dict[str, SourceResult] = {}
-    worker_count = max(1, min(max_workers, len(ordered_sources)))
+    worker_count = max(
+        1, min(max_workers, len(ordered_sources), MAX_WORKERS)
+    )
     with Store(db_path) as store:
         with ThreadPoolExecutor(max_workers=worker_count) as pool:
             futures = {

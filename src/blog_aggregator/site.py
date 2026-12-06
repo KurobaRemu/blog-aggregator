@@ -9,12 +9,12 @@ import sqlite3
 from collections import defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from itertools import groupby
 from pathlib import Path
 from urllib.parse import urlparse
 
-from blog_aggregator.catalog import SOURCES
+from blog_aggregator.catalog import SOURCES, Source
 from blog_aggregator.store import Store
 from blog_aggregator.verdicts import Verdict, load_verdicts
 
@@ -65,11 +65,9 @@ class SourceInfo:
 
 @dataclass(frozen=True)
 class FreshnessMetrics:
-    """Issue 13 的新鲜度指标占位结构。"""
-
     status: str
     latest_age_days: int | None = None
-    entries_90d: int | None = None
+    entries_90d: int = 0
     average_interval_days: float | None = None
     detail: str = ""
 
@@ -143,20 +141,154 @@ def compute_freshness_metrics(
     runs: Sequence[sqlite3.Row],
     *,
     now: datetime | None = None,
-) -> FreshnessMetrics | None:
-    """Issue 13 的接缝：在这里计算每源新鲜度。
+) -> FreshnessMetrics:
+    """按最近文章与最近抓取记录计算源健康状态。"""
+    if now is None:
+        now = datetime.now(timezone.utc)
+    elif now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    else:
+        now = now.astimezone(timezone.utc)
 
-    当前返回 None，按源列表不会渲染新鲜度列。Issue 13 只需要按
-    “正常 / 低频 / 疑似停更 / 入口失效”规则返回 FreshnessMetrics，
-    渲染层会自动增加对应列与详情。
-    """
-    return None
+    published = sorted(
+        moment
+        for entry in entries
+        if (moment := _parse_published_at(entry.published_at)) is not None
+    )
+    latest_age_days: int | None = None
+    if published:
+        latest_age_days = max(0, (now - published[-1]).days)
+    cutoff = now - timedelta(days=90)
+    entries_90d = sum(
+        1 for moment in published if cutoff <= moment <= now
+    )
+    average_interval_days = _average_interval_days(published)
+
+    ordered_runs = sorted(
+        runs,
+        key=lambda run: (
+            str(_row_value(run, "fetched_at") or ""),
+            int(_row_value(run, "id") or 0),
+        ),
+        reverse=True,
+    )
+    latest_run = ordered_runs[0] if ordered_runs else None
+    last_three = ordered_runs[:3]
+    three_consecutive_failures = (
+        len(last_three) == 3
+        and all(not _run_ok(run) for run in last_three)
+    )
+    latest_zero_entries = (
+        latest_run is not None
+        and _run_ok(latest_run)
+        and int(_row_value(latest_run, "fetched_count") or 0) == 0
+    )
+
+    if three_consecutive_failures or latest_zero_entries:
+        status = "入口失效"
+    elif (
+        latest_age_days is not None
+        and latest_age_days >= 60
+        and average_interval_days is not None
+        and (
+            (
+                average_interval_days == 0
+                and latest_age_days > 0
+            )
+            or (
+                average_interval_days > 0
+                and latest_age_days > 3 * average_interval_days
+            )
+        )
+    ):
+        status = "疑似停更"
+    elif published and (
+        entries_90d == 0
+        or (
+            average_interval_days is not None
+            and average_interval_days >= 30
+        )
+        or (
+            latest_age_days is not None
+            and latest_age_days >= 45
+            and average_interval_days is None
+        )
+    ):
+        status = "低频"
+    else:
+        status = "正常"
+
+    if latest_age_days is None:
+        detail = f"近90天 {entries_90d} 篇 · 无带日期条目"
+    else:
+        average = _format_average(average_interval_days)
+        detail = (
+            f"距今 {latest_age_days} 天 · 近90天 {entries_90d} 篇 · "
+            f"平均 {average} 天/篇"
+        )
+    return FreshnessMetrics(
+        status=status,
+        latest_age_days=latest_age_days,
+        entries_90d=entries_90d,
+        average_interval_days=average_interval_days,
+        detail=detail,
+    )
 
 
-def _source_infos(entry_source_ids: set[str]) -> list[SourceInfo]:
+def _parse_published_at(value: str) -> datetime | None:
+    text = (value or "").strip()
+    if not text:
+        return None
+    if text.endswith(("Z", "z")):
+        text = text[:-1] + "+00:00"
+    try:
+        moment = datetime.fromisoformat(text)
+    except ValueError:
+        return None
+    if moment.tzinfo is None:
+        return moment.replace(tzinfo=timezone.utc)
+    return moment.astimezone(timezone.utc)
+
+
+def _average_interval_days(
+    published: Sequence[datetime],
+) -> float | None:
+    if len(published) < 2:
+        return None
+    distinct = sorted(set(published))
+    if len(distinct) < 2:
+        return 0.0
+    elapsed = (distinct[-1] - distinct[0]).total_seconds() / 86400
+    return elapsed / (len(distinct) - 1)
+
+
+def _row_value(row: object, key: str) -> object:
+    try:
+        return row[key]  # type: ignore[index]
+    except (KeyError, IndexError, TypeError):
+        return getattr(row, key, None)
+
+
+def _run_ok(row: object) -> bool:
+    return bool(int(_row_value(row, "ok") or 0))
+
+
+def _format_average(value: float | None) -> str:
+    if value is None:
+        return "—"
+    rounded = round(value)
+    if abs(value - rounded) < 0.05:
+        return str(int(rounded))
+    return f"{value:.1f}"
+
+
+def _source_infos(
+    entry_source_ids: set[str],
+    sources: Sequence[Source] = SOURCES,
+) -> list[SourceInfo]:
     infos: list[SourceInfo] = []
     configured_ids: set[str] = set()
-    for source in SOURCES:
+    for source in sources:
         infos.append(
             SourceInfo(
                 id=source.id,
@@ -217,6 +349,7 @@ def _source_view(
     entries: Sequence[EntryRecord],
     runs: Sequence[sqlite3.Row],
     verdicts: dict[str, Verdict],
+    now: datetime | None = None,
 ) -> SourceView:
     ordered = sort_source_entries(entries)
     visible = tuple(entry for entry in ordered if _is_kept_visible(entry, verdicts))
@@ -253,7 +386,7 @@ def _source_view(
         last_ok_at=last_ok_at,
         last_error=last_error,
         last_error_at=last_error_at,
-        freshness=compute_freshness_metrics(entries, runs),
+        freshness=compute_freshness_metrics(entries, runs, now=now),
     )
 
 
@@ -262,6 +395,8 @@ def build_site(
     out_dir: str | Path,
     *,
     verdicts_path: str | Path | None = None,
+    sources: Sequence[Source] | None = None,
+    now: datetime | None = None,
 ) -> BuildResult:
     """读取 db_path，把完整静态站点写入 out_dir。"""
     out = Path(out_dir).expanduser()
@@ -281,10 +416,13 @@ def build_site(
     for run in run_rows:
         runs_by_source[run["source_id"]].append(run)
 
+    catalog_sources = tuple(SOURCES if sources is None else sources)
     source_infos = _source_infos(
-        set(entries_by_source) | set(runs_by_source)
+        set(entries_by_source) | set(runs_by_source),
+        catalog_sources,
     )
     page_names = _source_page_names([info.id for info in source_infos])
+    freshness_now = now or datetime.now(timezone.utc)
     views = [
         _source_view(
             info,
@@ -292,6 +430,7 @@ def build_site(
             entries_by_source.get(info.id, ()),
             runs_by_source.get(info.id, ()),
             verdicts,
+            freshness_now,
         )
         for info in source_infos
     ]
@@ -984,6 +1123,15 @@ tbody tr:last-child td {
 td.error-cell {
   min-width: 12rem;
   white-space: normal;
+}
+
+td.freshness {
+  min-width: 18rem;
+  white-space: normal;
+}
+
+.freshness-status {
+  font-weight: 600;
 }
 
 .error-text {
