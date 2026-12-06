@@ -1,0 +1,68 @@
+# probe-sources.yml（8fac532）不在本仓库历史中，未合并探测 workflow。
+name: Publish
+
+on:
+  schedule:
+    # 02:00 / 14:00 UTC，即北京时间 10:00 / 22:00
+    - cron: '0 2,14 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: blog-aggregator-publish
+  # 并行触发排队等待，不中断正在推送 data 分支的运行
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install package
+        run: python -m pip install .
+
+      # publish 内部沿用 collect 的退出码语义：单源失败等价 exit 1，
+      # 只记录到 job summary，不中断 data 提交、推送和站点发布；
+      # 配置/参数错误等价 exit 2，才会让本步骤失败。
+      - name: Collect, commit data branch, build site
+        run: |
+          blog-aggregate publish \
+            --repo . \
+            --data-dir data-branch \
+            --sources sources.toml \
+            --out _site \
+            --summary "$GITHUB_STEP_SUMMARY"
+
+      - name: Disable Jekyll preprocessing
+        # upload-pages-artifact 直接打包目录、不跑 Jekyll；空文件只是保险。
+        run: touch _site/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

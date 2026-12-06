@@ -13,6 +13,7 @@ from blog_aggregator.catalog import (
 )
 from blog_aggregator.collect import MAX_WORKERS, run_collect
 from blog_aggregator.models import Entry
+from blog_aggregator.publish import PublishError, run_publish
 from blog_aggregator.site import build_site
 from blog_aggregator.source_import import OpmlImportError, import_opml
 
@@ -91,6 +92,52 @@ def main(argv: list[str] | None = None) -> int:
         help="LLM 判定 JSONL；文件不存在时按未判定处理",
     )
     _add_catalog_options(build_parser)
+
+    publish_parser = subparsers.add_parser(
+        "publish",
+        help="同步 data 分支、抓取入库、提交推送并构建静态站点",
+    )
+    publish_parser.add_argument(
+        "--repo",
+        default=".",
+        metavar="PATH",
+        help="主仓库工作树；默认当前目录",
+    )
+    publish_parser.add_argument(
+        "--data-dir",
+        required=True,
+        metavar="PATH",
+        help="检出 data 分支的独立 worktree 目录",
+    )
+    publish_parser.add_argument(
+        "--out",
+        required=True,
+        metavar="PATH",
+        help="静态站点输出目录",
+    )
+    publish_parser.add_argument(
+        "--summary",
+        metavar="PATH",
+        help="追加 Markdown 汇总，通常为 $GITHUB_STEP_SUMMARY",
+    )
+    publish_parser.add_argument(
+        "--remote",
+        default="origin",
+        metavar="NAME",
+        help="远端名称；默认 origin",
+    )
+    publish_parser.add_argument(
+        "--branch",
+        default="data",
+        metavar="NAME",
+        help="数据分支名称；默认 data",
+    )
+    publish_parser.add_argument(
+        "--now",
+        metavar="ISO-8601",
+        help="记录抓取时间；默认当前 UTC 时间",
+    )
+    _add_catalog_options(publish_parser, workers=True)
 
     import_parser = subparsers.add_parser(
         "import-opml", help="探测 OPML 清单并追加可用 feed"
@@ -183,6 +230,48 @@ def main(argv: list[str] | None = None) -> int:
             "out": str(result.out_dir),
             "entries": result.home_entries,
             "sources": result.source_pages,
+        }
+        json.dump(summary, sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        return 0
+
+    if args.command == "publish":
+        sources_arg = getattr(args, "sources", None)
+        try:
+            sources = (
+                load_sources(sources_arg)
+                if sources_arg
+                else load_sources(default_sources_path())
+            )
+        except SourceCatalogError as exc:
+            print(f"源配置无效: {exc}", file=sys.stderr)
+            return 2
+        try:
+            result = run_publish(
+                repo=args.repo,
+                data_dir=args.data_dir,
+                out_dir=args.out,
+                sources=sources,
+                summary_path=args.summary,
+                remote=args.remote,
+                branch=args.branch,
+                now=args.now,
+                max_workers=getattr(args, "max_workers", 16),
+            )
+        except (PublishError, ValueError) as exc:
+            print(f"发布失败: {exc}", file=sys.stderr)
+            return 2
+        summary = {
+            "sources": len(result.collect.results),
+            "ok": len(result.collect.results) - len(result.collect.failures),
+            "failed": len(result.collect.failures),
+            "added": result.collect.added_count,
+            "fetched": result.collect.fetched_count,
+            "collect_exit_code": result.collect_exit_code,
+            "data_commit": result.data_commit,
+            "data_branch_created": result.data_branch.created,
+            "home_entries": result.build.home_entries,
+            "source_pages": result.build.source_pages,
         }
         json.dump(summary, sys.stdout, ensure_ascii=False)
         sys.stdout.write("\n")

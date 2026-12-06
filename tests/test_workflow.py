@@ -1,0 +1,284 @@
+import json
+import re
+import sqlite3
+import subprocess
+from pathlib import Path
+
+import pytest
+
+from blog_aggregator.catalog import load_sources
+from blog_aggregator.models import Entry
+from blog_aggregator.publish import commit_data_branch, run_publish
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+WORKFLOW_PATH = REPO_ROOT / ".github" / "workflows" / "publish.yml"
+
+
+def git(
+    args: list[str], cwd: Path, *, check: bool = True
+) -> subprocess.CompletedProcess[str]:
+    result = subprocess.run(
+        ["git", *args],
+        cwd=cwd,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
+    if check and result.returncode != 0:
+        raise AssertionError(
+            f"git {' '.join(args)} 失败: "
+            f"{result.stderr or result.stdout}"
+        )
+    return result
+
+
+def make_entry(title: str, url: str, source: str) -> Entry:
+    return Entry(
+        title=title,
+        url=url,
+        published_at="2026-12-01T00:00:00Z",
+        source=source,
+    )
+
+
+ALPHA_ONE = make_entry(
+    "Alpha One", "https://alpha.example/one", "Alpha Engineering"
+)
+ALPHA_TWO = make_entry(
+    "Alpha Two", "https://alpha.example/two", "Alpha Engineering"
+)
+BETA_ONE = make_entry(
+    "Beta One", "https://beta.example/one", "Beta Engineering"
+)
+
+
+def fetcher_for(
+    entries: dict[str, list[Entry]],
+    *,
+    failures: dict[str, str] | None = None,
+):
+    failures = failures or {}
+
+    def fetch(source) -> list[Entry]:
+        if source.id in failures:
+            raise RuntimeError(failures[source.id])
+        return list(entries.get(source.id, []))
+
+    return fetch
+
+
+@pytest.fixture
+def remote_repo(tmp_path: Path) -> dict[str, Path]:
+    bare = tmp_path / "remote.git"
+    repo = tmp_path / "repo"
+    git(["init", "--bare", str(bare)], cwd=tmp_path)
+    git(["init", "-b", "main", str(repo)], cwd=tmp_path)
+    git(["config", "user.name", "test"], cwd=repo)
+    git(["config", "user.email", "test@example.com"], cwd=repo)
+    if (Path("/dev/null")).exists():
+        git(["config", "core.hooksPath", "/dev/null"], cwd=repo)
+
+    (repo / "sources.toml").write_text(
+        """
+[[sources]]
+id = "alpha"
+name = "Alpha Engineering"
+kind = "feed"
+url = "https://alpha.example/feed"
+judge_backfill = true
+
+[[sources]]
+id = "beta"
+name = "Beta Engineering"
+kind = "feed"
+url = "https://beta.example/feed"
+judge_backfill = true
+""".lstrip(),
+        encoding="utf-8",
+    )
+    (repo / "README.md").write_text("test repo\n", encoding="utf-8")
+    git(["add", "."], cwd=repo)
+    git(["commit", "-m", "initial"], cwd=repo)
+    git(["remote", "add", "origin", str(bare)], cwd=repo)
+    git(["push", "origin", "main"], cwd=repo)
+    return {"bare": bare, "repo": repo}
+
+
+def clone_data(bare: Path, dest: Path) -> Path:
+    git(
+        [
+            "clone",
+            "--quiet",
+            "--branch",
+            "data",
+            "--single-branch",
+            str(bare),
+            str(dest),
+        ],
+        cwd=dest.parent,
+    )
+    return dest
+
+
+def entries_by_url(db_path: Path) -> dict[str, tuple[str, int]]:
+    with sqlite3.connect(db_path) as connection:
+        rows = connection.execute(
+            "SELECT url, title, backfill FROM entries"
+        ).fetchall()
+    return {url: (title, backfill) for url, title, backfill in rows}
+
+
+def test_publish_workflow_contract() -> None:
+    text = WORKFLOW_PATH.read_text(encoding="utf-8")
+
+    assert "schedule:" in text
+    assert re.search(r"cron:\s*'0 2,14 \* \* \*'", text)
+    assert "workflow_dispatch:" in text
+    assert "concurrency:" in text
+    assert "group: blog-aggregator-publish" in text
+    assert "cancel-in-progress: false" in text
+    assert "cancel-in-progress: true" not in text
+
+    for permission in ("contents: write", "pages: write", "id-token: write"):
+        assert permission in text
+
+    assert "actions/checkout@v4" in text
+    assert "ref: main" in text
+    assert "actions/setup-python@v5" in text
+    assert "python-version: '3.12'" in text
+    assert "pip install ." in text
+    assert "blog-aggregate publish" in text
+    assert "--sources sources.toml" in text
+    assert "GITHUB_STEP_SUMMARY" in text
+    assert "actions/upload-pages-artifact@v3" in text
+    assert "actions/deploy-pages@v4" in text
+    assert "name: github-pages" in text
+    assert "touch _site/.nojekyll" in text
+
+    # 单源失败等价 collect exit 1，必须继续提交/构建；workflow 由
+    # publish 统一处理，而不是直接调用会在失败时返回 1 的 collect。
+    assert "单源失败" in text
+    assert "exit 1" in text
+    assert "blog-aggregate collect" not in text
+
+
+def test_publish_creates_orphan_data_branch_then_pushes_increment(
+    tmp_path: Path, remote_repo: dict[str, Path]
+) -> None:
+    repo = remote_repo["repo"]
+    bare = remote_repo["bare"]
+    sources = load_sources(repo / "sources.toml")
+    summary_path = tmp_path / "summary.md"
+
+    first = run_publish(
+        repo=repo,
+        data_dir=repo / "data-branch",
+        out_dir=repo / "_site",
+        sources=sources,
+        summary_path=summary_path,
+        now="2026-12-06T02:00:00Z",
+        max_workers=2,
+        fetcher=fetcher_for(
+            {"alpha": [ALPHA_ONE]},
+            failures={"beta": "HTTP 403"},
+        ),
+    )
+
+    assert first.data_branch.created
+    assert first.data_commit is not None
+    assert first.collect_exit_code == 1
+    assert first.collect.added_count == 1
+    assert first.collect.fetched_count == 1
+    assert first.build.home_entries == 0
+    assert first.build.source_pages == 2
+
+    first_clone = clone_data(bare, tmp_path / "data-first")
+    assert (first_clone / "entries.db").is_file()
+    assert not (first_clone / "verdicts.jsonl").exists()
+    assert entries_by_url(first_clone / "entries.db") == {
+        ALPHA_ONE.url: (ALPHA_ONE.title, 1)
+    }
+    assert (
+        git(["rev-list", "--count", "HEAD"], cwd=first_clone).stdout.strip()
+        == "1"
+    )
+    assert commit_data_branch(first.data_branch, message="noop") is None
+
+    assert (repo / "_site" / "index.html").is_file()
+    assert (repo / "_site" / "sources" / "index.html").is_file()
+    assert ALPHA_ONE.title in (
+        repo / "_site" / "sources" / "alpha.html"
+    ).read_text(encoding="utf-8")
+    first_summary = summary_path.read_text(encoding="utf-8")
+    assert "| 源 | 2（成功 1 / 失败 1） |" in first_summary
+    assert "| 条目 | 抓取 1 / 新增 1 |" in first_summary
+    assert "源失败: Beta Engineering: HTTP 403" in first_summary
+
+    llm_clone = clone_data(bare, tmp_path / "llm-writer")
+    git(["config", "user.name", "llm"], cwd=llm_clone)
+    git(["config", "user.email", "llm@example.com"], cwd=llm_clone)
+    (llm_clone / "verdicts.jsonl").write_text(
+        json.dumps(
+            {
+                "url": ALPHA_ONE.url,
+                "verdict": "drop",
+                "reason": "营销稿",
+            },
+            ensure_ascii=False,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    git(["add", "verdicts.jsonl"], cwd=llm_clone)
+    git(["commit", "-m", "verdict"], cwd=llm_clone)
+    git(["push", "origin", "HEAD:data"], cwd=llm_clone)
+
+    second = run_publish(
+        repo=repo,
+        data_dir=repo / "data-branch",
+        out_dir=repo / "_site",
+        sources=sources,
+        summary_path=summary_path,
+        now="2026-12-07T02:00:00Z",
+        max_workers=2,
+        fetcher=fetcher_for(
+            {"alpha": [ALPHA_ONE, ALPHA_TWO], "beta": [BETA_ONE]}
+        ),
+    )
+
+    assert not second.data_branch.created
+    assert second.collect_exit_code == 0
+    assert second.collect.added_count == 2
+    assert second.build.home_entries == 1
+    assert second.data_commit is not None
+    assert second.data_commit != first.data_commit
+
+    second_clone = clone_data(bare, tmp_path / "data-second")
+    assert (second_clone / "verdicts.jsonl").is_file()
+    assert entries_by_url(second_clone / "entries.db") == {
+        ALPHA_ONE.url: (ALPHA_ONE.title, 1),
+        ALPHA_TWO.url: (ALPHA_TWO.title, 0),
+        BETA_ONE.url: (BETA_ONE.title, 1),
+    }
+    changed_files = git(
+        ["show", "--name-only", "--pretty=format:", "HEAD"],
+        cwd=second_clone,
+    ).stdout.split()
+    assert changed_files == ["entries.db"]
+    assert (
+        git(["rev-list", "--count", "HEAD"], cwd=second_clone).stdout.strip()
+        == "3"
+    )
+
+    home_html = (repo / "_site" / "index.html").read_text(encoding="utf-8")
+    assert ALPHA_TWO.title in home_html
+    assert ALPHA_ONE.title not in home_html
+    alpha_html = (repo / "_site" / "sources" / "alpha.html").read_text(
+        encoding="utf-8"
+    )
+    assert "营销稿" in alpha_html
+    second_summary = summary_path.read_text(encoding="utf-8")
+    assert "| 源 | 2（成功 2 / 失败 0） |" in second_summary
+    assert "| 条目 | 抓取 3 / 新增 2 |" in second_summary
+    assert "data 分支 | `data` 更新并推送" in second_summary
