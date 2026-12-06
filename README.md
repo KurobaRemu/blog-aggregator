@@ -45,6 +45,23 @@ blog-aggregate collect --db data/entries.db
 
 不带子命令时仍输出原来的 JSON 数组。
 
+## 静态站点
+
+```bash
+blog-aggregate build --db data/entries.db --out site
+```
+
+可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`。
+
+输出是零 JavaScript 依赖的静态目录，可直接用于 GitHub Pages 的任意子路径，也可以用 `python -m http.server` 预览：
+
+- `index.html`：按 `first_seen_at` 倒序、按 UTC 日分组。只显示非存量（`backfill=0`）、未被分类过滤、未被判 `drop` 的条目。未判定条目带「未判定」标记；`keep` 条目显示最多 3 个主题标签。
+- `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误和条目总数。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
+- `sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」标记）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」中并附理由。
+- `style.css`：响应式排版，移动端可读。
+
+页面全部使用相对链接（`./style.css`、`./sources/...`、`../index.html`），不依赖站点根路径。源新鲜度指标（Issue 13）预留了 `compute_freshness_metrics()` 扩展点，当前不显示。
+
 ## 测试
 
 ```bash
