@@ -47,7 +47,7 @@ UPSERT_ENTRY = """
 INSERT INTO entries (
     url, title, published_at, source_id, first_seen_at, backfill,
     summary, categories_json, filter_reason
-) VALUES (?, ?, ?, ?, ?, ?, ?, ?, NULL)
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
 ON CONFLICT(url) DO UPDATE SET
     title = excluded.title,
     published_at = CASE
@@ -55,7 +55,8 @@ ON CONFLICT(url) DO UPDATE SET
         ELSE entries.published_at
     END,
     summary = COALESCE(excluded.summary, entries.summary),
-    categories_json = COALESCE(excluded.categories_json, entries.categories_json)
+    categories_json = COALESCE(excluded.categories_json, entries.categories_json),
+    filter_reason = COALESCE(entries.filter_reason, excluded.filter_reason)
 """
 
 
@@ -182,6 +183,7 @@ class Store:
                     if entry.categories
                     else None
                 ),
+                entry.filter_reason,
             )
             for entry in entries
         ]

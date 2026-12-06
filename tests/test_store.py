@@ -64,6 +64,10 @@ def entry_rows(db_path: Path) -> dict[str, dict]:
         return {row["url"]: dict(row) for row in store.entries()}
 
 
+def category_names(row: dict) -> list[str]:
+    return json.loads(row["categories_json"]) if row["categories_json"] else []
+
+
 def run_rows(db_path: Path) -> list[dict]:
     with Store(db_path) as store:
         return [dict(row) for row in store.source_runs()]
@@ -384,6 +388,192 @@ def test_feed_summary_categories_and_filter_reason_are_preserved(tmp_path):
     assert row["filter_reason"] == "category:Product"
     assert row["first_seen_at"] == FIRST
     assert row["backfill"] == 1
+
+
+def test_databricks_excluded_categories_marked_but_kept(tmp_path):
+    db_path = tmp_path / "entries.db"
+    source = source_by_id("databricks")
+    expected = fixture_entries(source)
+
+    report = run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=fixture_fetcher,
+        now=FIRST,
+        max_workers=1,
+    )
+
+    rows = entry_rows(db_path)
+    assert len(rows) == len(expected) == 10
+    assert report.filtered_count == 3
+    filtered = {
+        row["title"]: row["filter_reason"]
+        for row in rows.values()
+        if row["filter_reason"] is not None
+    }
+    assert filtered == {
+        "How OpenAlex went from week-long batches to daily releases on Databricks": (
+            "category:Company"
+        ),
+        "How we ship terabyte LLM models 50x faster": "category:Product",
+        "Scaling oncology data extraction with Databricks": "category:Customers",
+    }
+    for row in rows.values():
+        categories = category_names(row)
+        assert categories
+        if row["filter_reason"] is not None:
+            name = row["filter_reason"].removeprefix("category:")
+            assert name in categories
+        else:
+            assert not {"Product", "Company", "Customers"} & set(categories)
+    kept = [row for row in rows.values() if row["filter_reason"] is None]
+    assert len(kept) == 7
+
+
+def test_aws_database_excluded_categories_marked_but_kept(tmp_path):
+    db_path = tmp_path / "entries.db"
+    source = source_by_id("aws-database")
+    expected = fixture_entries(source)
+
+    report = run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=fixture_fetcher,
+        now=FIRST,
+        max_workers=1,
+    )
+
+    rows = entry_rows(db_path)
+    assert len(rows) == len(expected) == 20
+    assert report.filtered_count == 8
+    reasons = [
+        row["filter_reason"]
+        for row in rows.values()
+        if row["filter_reason"] is not None
+    ]
+    assert sorted(reasons) == sorted(
+        ["category:Announcements"] * 6 + ["category:Thought Leadership"] * 2
+    )
+    for row in rows.values():
+        categories = category_names(row)
+        assert categories
+        if row["filter_reason"] is not None:
+            name = row["filter_reason"].removeprefix("category:")
+            assert name in categories
+        else:
+            assert not {
+                "Announcements",
+                "Thought Leadership",
+            } & set(categories)
+    technical = [
+        row for row in rows.values() if "Technical How-to" in category_names(row)
+    ]
+    assert technical
+    assert all(row["filter_reason"] is None for row in technical)
+    kept = [row for row in rows.values() if row["filter_reason"] is None]
+    assert len(kept) == 12
+
+
+def test_sources_without_excluded_categories_are_unaffected(tmp_path):
+    db_path = tmp_path / "entries.db"
+    sources = (
+        source_by_id("netflix"),
+        source_by_id("meta"),
+        source_by_id("aws-architecture"),
+        source_by_id("google-cloud"),
+    )
+    expected = [entry for source in sources for entry in fixture_entries(source)]
+
+    report = run_collect(
+        db_path,
+        sources=sources,
+        fetcher=fixture_fetcher,
+        now=FIRST,
+        max_workers=1,
+    )
+
+    rows = entry_rows(db_path)
+    assert len(rows) == len(expected)
+    assert report.filtered_count == 0
+    assert all(row["filter_reason"] is None for row in rows.values())
+    for entry in expected:
+        categories_json = (
+            json.dumps(list(entry.categories), ensure_ascii=False)
+            if entry.categories
+            else None
+        )
+        assert rows[entry.url]["categories_json"] == categories_json
+    architecture_categories = {
+        category
+        for row in rows.values()
+        if row["source_id"] == "aws-architecture"
+        for category in category_names(row)
+    }
+    assert {"Announcements", "Thought Leadership"} <= architecture_categories
+
+
+def test_conflict_backfills_missing_category_reason(tmp_path):
+    db_path = tmp_path / "entries.db"
+    source = source_by_id("databricks")
+    product = next(
+        entry for entry in fixture_entries(source) if "Product" in entry.categories
+    )
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=fixture_fetcher,
+        now=FIRST,
+        max_workers=1,
+    )
+    with Store(db_path) as store:
+        with store.conn:
+            store.conn.execute(
+                "UPDATE entries SET filter_reason = NULL WHERE url = ?",
+                (product.url,),
+            )
+
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=fixture_fetcher,
+        now=SECOND,
+        max_workers=1,
+    )
+
+    row = entry_rows(db_path)[product.url]
+    assert row["filter_reason"] == "category:Product"
+    assert row["first_seen_at"] == FIRST
+
+
+def test_conflict_preserves_existing_filter_reason(tmp_path):
+    db_path = tmp_path / "entries.db"
+    source = source_by_id("databricks")
+    product = next(
+        entry for entry in fixture_entries(source) if "Product" in entry.categories
+    )
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=fixture_fetcher,
+        now=FIRST,
+        max_workers=1,
+    )
+    with Store(db_path) as store:
+        with store.conn:
+            store.conn.execute(
+                "UPDATE entries SET filter_reason = ? WHERE url = ?",
+                ("manual:keep", product.url),
+            )
+
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=fixture_fetcher,
+        now=SECOND,
+        max_workers=1,
+    )
+
+    assert entry_rows(db_path)[product.url]["filter_reason"] == "manual:keep"
 
 
 def test_cli_collect_writes_db_and_prints_summary(tmp_path, monkeypatch, capsys):

@@ -41,7 +41,7 @@ blog-aggregate collect --db data/entries.db
 
 抓取所有源并写入 SQLite，标准输出是一行 JSON 汇总（`sources`、`ok`、`failed`、`added`、`fetched`）。单个源失败不影响其他源，失败原因写入 `source_runs`，退出码为 1。`--now` 可指定抓取时间（ISO-8601），用于测试。
 
-`entries` 以 `url` 为主键，记录 `title`、`published_at`、`source_id`、`first_seen_at` 和 `backfill`。某个源首次入库的那一批条目标 `backfill=1`，之后新增的条目为 0；已存在条目的 `first_seen_at` 与 `backfill` 不变。`summary`、`categories_json`、`filter_reason` 留给后续过滤与判定使用。`source_runs` 记录每个源每次抓取的成功/失败、错误、抓取条数和新增条数。
+`entries` 以 `url` 为主键，记录 `title`、`published_at`、`source_id`、`first_seen_at` 和 `backfill`。某个源首次入库的那一批条目标 `backfill=1`，之后新增的条目为 0；已存在条目的 `first_seen_at` 与 `backfill` 不变。feed 的 `tags` / `category` 写入 `categories_json`；源级排除分类在 `catalog.py` 配置，Databricks 排除 `Product`、`Company`、`Customers`，AWS Database 排除 `Announcements`、`Thought Leadership`。命中条目仍会入库，只把 `filter_reason` 记为 `category:<分类>`，不删除；其他源不受影响。`summary` 和剩余的 `filter_reason` 留给后续判定使用。`source_runs` 记录每个源每次抓取的成功/失败、错误、抓取条数和新增条数。
 
 不带子命令时仍输出原来的 JSON 数组。
 

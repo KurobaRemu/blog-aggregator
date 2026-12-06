@@ -9,6 +9,7 @@ class Entry:
     source: str
     summary: str | None = None
     categories: tuple[str, ...] = ()
+    filter_reason: str | None = None
 
     def as_dict(self) -> dict[str, str]:
         """CLI 的 JSON 输出保持原有四个字段，不暴露内部扩展字段。"""

@@ -5,7 +5,12 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from pathlib import Path
 
-from blog_aggregator.catalog import SOURCES, Source, collect_source
+from blog_aggregator.catalog import (
+    SOURCES,
+    Source,
+    apply_category_filters,
+    collect_source,
+)
 from blog_aggregator.dates import iso_to_utc
 from blog_aggregator.models import Entry
 from blog_aggregator.store import SourceRun, Store, utc_now_iso
@@ -15,6 +20,7 @@ from blog_aggregator.store import SourceRun, Store, utc_now_iso
 class SourceResult:
     source: Source
     run: SourceRun
+    filtered_count: int = 0
 
 
 @dataclass(frozen=True)
@@ -36,6 +42,10 @@ class CollectReport:
     @property
     def failures(self) -> tuple[SourceResult, ...]:
         return tuple(result for result in self.results if not result.run.ok)
+
+    @property
+    def filtered_count(self) -> int:
+        return sum(result.filtered_count for result in self.results)
 
 
 def normalize_fetched_at(value: str | None = None) -> str:
@@ -82,13 +92,24 @@ def run_collect(
                         fetched_at=fetched_at,
                         error=_error_detail(exc),
                     )
+                    filtered_count = 0
                 else:
+                    entries = apply_category_filters(source, entries)
                     run = store.save_source_result(
                         source.id,
                         entries,
                         fetched_at=fetched_at,
                     )
-                results_by_id[source.id] = SourceResult(source=source, run=run)
+                    filtered_count = sum(
+                        1
+                        for entry in entries
+                        if entry.filter_reason is not None
+                    )
+                results_by_id[source.id] = SourceResult(
+                    source=source,
+                    run=run,
+                    filtered_count=filtered_count,
+                )
 
     return CollectReport(
         results=tuple(results_by_id[source.id] for source in ordered_sources)
