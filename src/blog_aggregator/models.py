@@ -7,8 +7,11 @@ class Entry:
     url: str
     published_at: str
     source: str
+    summary: str | None = None
+    categories: tuple[str, ...] = ()
 
     def as_dict(self) -> dict[str, str]:
+        """CLI 的 JSON 输出保持原有四个字段，不暴露内部扩展字段。"""
         return {
             "title": self.title,
             "url": self.url,

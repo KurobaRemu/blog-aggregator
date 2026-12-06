@@ -33,7 +33,14 @@ def parse_feed(
             continue
         seen.add(link)
         entries.append(
-            Entry(title=title, url=link, published_at=published, source=source_name)
+            Entry(
+                title=title,
+                url=link,
+                published_at=published,
+                source=source_name,
+                summary=_summary(item),
+                categories=_categories(item),
+            )
         )
     if not entries:
         raise RuntimeError("没有解析到条目")
@@ -50,3 +57,17 @@ def _published(item, link: str, link_date: bool) -> str:
         if match is not None:
             return date_only_iso(int(match.group(1)), int(match.group(2)), int(match.group(3)))
     return ""
+
+
+def _summary(item) -> str | None:
+    text = clean_text(item.get("summary") or "")
+    return text or None
+
+
+def _categories(item) -> tuple[str, ...]:
+    categories: list[str] = []
+    for tag in item.get("tags") or []:
+        term = clean_text(tag.get("term") or "")
+        if term and term not in categories:
+            categories.append(term)
+    return tuple(categories)

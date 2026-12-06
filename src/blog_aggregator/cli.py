@@ -3,6 +3,7 @@ import json
 import sys
 
 from blog_aggregator.aggregate import aggregate
+from blog_aggregator.collect import run_collect
 from blog_aggregator.models import Entry
 
 
@@ -21,6 +22,39 @@ def render_result(entries: list[Entry], errors: list[str]) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="聚合仍可订阅的后端工程博客")
-    parser.parse_args(argv)
+    subparsers = parser.add_subparsers(dest="command")
+    collect_parser = subparsers.add_parser(
+        "collect", help="抓取所有源并写入 SQLite"
+    )
+    collect_parser.add_argument("--db", required=True, help="SQLite 数据库路径")
+    collect_parser.add_argument(
+        "--now",
+        metavar="ISO-8601",
+        help="记录抓取时间；默认当前 UTC 时间",
+    )
+    args = parser.parse_args(argv)
+
+    if args.command == "collect":
+        try:
+            report = run_collect(args.db, now=args.now)
+        except ValueError as exc:
+            print(f"时间格式无效: {exc}", file=sys.stderr)
+            return 2
+        summary = {
+            "sources": len(report.results),
+            "ok": len(report.results) - len(report.failures),
+            "failed": len(report.failures),
+            "added": report.added_count,
+            "fetched": report.fetched_count,
+        }
+        json.dump(summary, sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        for result in report.failures:
+            print(
+                f"源失败: {result.source.name}: {result.run.error}",
+                file=sys.stderr,
+            )
+        return 1 if report.failures else 0
+
     entries, errors = aggregate()
     return render_result(entries, errors)
