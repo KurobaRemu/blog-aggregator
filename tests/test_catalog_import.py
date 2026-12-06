@@ -111,13 +111,15 @@ def iso(moment: datetime) -> str:
 def test_sources_toml_migrates_all_verified_sources():
     path = ROOT / "sources.toml"
     sources = load_sources(path)
+    verified = sources[: len(EXPECTED_IDS)]
+    imported = sources[len(EXPECTED_IDS) :]
 
     assert sources == SOURCES
-    assert [source.id for source in sources] == EXPECTED_IDS
-    assert len(sources) == 25
-    assert all(source.judge_backfill for source in sources)
+    assert [source.id for source in verified] == EXPECTED_IDS
+    assert all(source.judge_backfill for source in verified)
+    assert sum(source.judge_backfill for source in sources) == len(EXPECTED_IDS)
 
-    by_id = {source.id: source for source in sources}
+    by_id = {source.id: source for source in verified}
     assert by_id["databricks"].excluded_categories == (
         "Product",
         "Company",
@@ -128,12 +130,12 @@ def test_sources_toml_migrates_all_verified_sources():
         "Thought Leadership",
     )
     assert by_id["meituan"].link_date is True
-    assert sum(source.link_date for source in sources) == 1
+    assert sum(source.link_date for source in verified) == 1
     assert by_id["netflix"].link_base == "https://netflixtechblog.com/"
 
     custom_parsers = {
         source.id: source.parser
-        for source in sources
+        for source in verified
         if source.kind != "feed"
     }
     assert custom_parsers == {
@@ -147,8 +149,14 @@ def test_sources_toml_migrates_all_verified_sources():
     }
     assert all(
         source.parser is None
-        for source in sources
+        for source in verified
         if source.kind == "feed"
+    )
+    assert all(
+        source.kind == "feed"
+        and source.parser is None
+        and source.judge_backfill is False
+        for source in imported
     )
 
 

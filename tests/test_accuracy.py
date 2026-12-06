@@ -138,19 +138,23 @@ SPECS = {
 
 
 def test_catalog_lists_every_verified_source():
-    assert [source.id for source in SOURCES] == list(SPECS)
-    assert len(SOURCES) == 25
-    for source in SOURCES:
-        spec = SPECS[source.id]
+    by_id = {source.id: source for source in SOURCES}
+    for spec_id, spec in SPECS.items():
+        assert spec_id in by_id, f"缺少已验证源: {spec_id}"
+        source = by_id[spec_id]
         assert source.name == spec["name"]
         assert source.url == spec["url"]
         assert source.kind == spec["kind"]
         assert source.link_date is spec.get("link_date", False)
-    urls = " ".join(source.url for source in SOURCES)
-    assert "blog.x.com" not in urls
-    assert "blog.twitter.com" not in urls
-    assert "huawei" not in urls.lower()
-    assert "kuaishou" not in urls.lower()
+    assert [source.id for source in SOURCES if source.id in SPECS] == list(SPECS)
+
+    for domain in ("blog.x.com", "blog.twitter.com", "huawei", "kuaishou"):
+        matches = [
+            f"{source.id}={source.url}"
+            for source in SOURCES
+            if domain in source.url.lower()
+        ]
+        assert not matches, f"仍含失效域名 {domain}: {matches}"
 
 
 def _request(url: str) -> tuple[int, bytes]:

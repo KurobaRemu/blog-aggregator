@@ -1,4 +1,4 @@
-# 工程博客源配置。RSS/Atom 源只需修改这里；非 feed 源通过 parser 引用已注册解析器。
+# 工程博客源配置。可由 import-opml 追加新源。
 
 [[sources]]
 id = "netflix"
@@ -226,3 +226,2226 @@ url = "https://mimo.xiaomi.com/zh/blog"
 link_date = false
 parser = "parse_mimo_js"
 judge_backfill = true
+
+[[sources]]
+id = "8th-light"
+name = "8th Light"
+kind = "feed"
+url = "https://8thlight.com/insights/feed/rss.xml"
+link_base = "https://8thlight.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "adroll"
+name = "AdRoll"
+kind = "feed"
+url = "http://tech.adroll.com/feed.xml"
+link_base = "http://tech.adroll.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "appnexus"
+name = "Appnexus"
+kind = "feed"
+url = "https://medium.com/feed/xandr-tech"
+link_base = "https://techblog.appnexus.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "arkency"
+name = "Arkency"
+kind = "feed"
+url = "https://blog.arkency.com/feed.xml"
+link_base = "http://blog.arkency.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "artsy"
+name = "Artsy"
+kind = "feed"
+url = "http://artsy.github.io/feed"
+link_base = "http://artsy.github.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "auth0"
+name = "Auth0"
+kind = "feed"
+url = "https://auth0.com/blog/rss.xml"
+link_base = "https://auth0.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "avenue-code"
+name = "Avenue Code"
+kind = "feed"
+url = "https://blog.avenuecode.com/rss.xml"
+link_base = "http://blog.avenuecode.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "aws"
+name = "AWS"
+kind = "feed"
+url = "https://aws.amazon.com/blogs/aws/feed/"
+link_base = "https://aws.amazon.com/blogs/aws/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "badoo"
+name = "Badoo"
+kind = "feed"
+url = "https://medium.com/feed/bumble-tech"
+link_base = "https://techblog.badoo.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "bandcamp"
+name = "Bandcamp"
+kind = "feed"
+url = "https://bandcamptech.wordpress.com/feed/"
+link_base = "https://bandcamptech.wordpress.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "bazaarvoice"
+name = "Bazaarvoice"
+kind = "feed"
+url = "https://blog.developer.bazaarvoice.com/feed/"
+link_base = "https://blog.developer.bazaarvoice.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "bbc"
+name = "BBC"
+kind = "feed"
+url = "https://medium.com/feed/bbc-product-technology"
+link_base = "https://medium.com/bbc-design-engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "benchling"
+name = "Benchling"
+kind = "feed"
+url = "https://benchling.engineering/feed"
+link_base = "https://benchling.engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "blender"
+name = "Blender"
+kind = "feed"
+url = "https://code.blender.org/rss"
+link_base = "https://code.blender.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "brandwatch"
+name = "Brandwatch"
+kind = "feed"
+url = "http://engineering.brandwatch.com/rss"
+link_base = "http://engineering.brandwatch.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "canva"
+name = "Canva"
+kind = "feed"
+url = "https://www.canva.dev/blog/engineering/feed.xml"
+link_base = "https://engineering.canva.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "capgemini"
+name = "Capgemini"
+kind = "feed"
+url = "https://capgemini.github.io/feed.xml"
+link_base = "https://capgemini.github.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "cerner"
+name = "Cerner"
+kind = "feed"
+url = "https://engineering.cerner.com/index.xml"
+link_base = "http://engineering.cerner.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "cloudflare-2"
+name = "Cloudflare"
+kind = "feed"
+url = "https://blog.cloudflare.com/rss"
+link_base = "https://blog.cloudflare.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "confluent"
+name = "Confluent"
+kind = "feed"
+url = "https://www.confluent.io/rss.xml"
+link_base = "https://www.confluent.io/blog"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "criteo"
+name = "Criteo"
+kind = "feed"
+url = "https://medium.com/feed/criteo-engineering"
+link_base = "https://medium.com/criteo-labs"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "csc-it-center-for-science-cloud-team"
+name = "CSC - IT Center For Science - Cloud Team"
+kind = "feed"
+url = "https://cloud.blog.csc.fi/feeds/posts/default"
+link_base = "https://cloud.blog.csc.fi/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "deliveroo"
+name = "Deliveroo"
+kind = "feed"
+url = "https://deliveroo.engineering/feed.xml"
+link_base = "https://deliveroo.engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ebay"
+name = "Ebay"
+kind = "feed"
+url = "https://www.ebayinc.com/stories/news/rss/"
+link_base = "https://www.ebayinc.com/stories/blogs/tech/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "efounders"
+name = "eFounders"
+kind = "feed"
+url = "https://medium.com/feed/unexpected-token"
+link_base = "https://medium.com/unexpected-token"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "evil-martians"
+name = "Evil Martians"
+kind = "feed"
+url = "https://evilmartians.com/chronicles.atom"
+link_base = "https://evilmartians.com/chronicles/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "expedia"
+name = "Expedia"
+kind = "feed"
+url = "https://medium.com/feed/expedia-group-tech"
+link_base = "https://medium.com/expedia-group-tech"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "feedzai"
+name = "Feedzai"
+kind = "feed"
+url = "https://medium.com/feed/feedzaitech"
+link_base = "https://medium.com/feedzaitech"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "findmypast"
+name = "Findmypast"
+kind = "feed"
+url = "https://tech.findmypast.com/feed.xml"
+link_base = "http://tech.findmypast.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "finn-no"
+name = "Finn.no"
+kind = "feed"
+url = "http://tech.finn.no/atom.xml"
+link_base = "http://tech.finn.no/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "flickr"
+name = "Flickr"
+kind = "feed"
+url = "https://code.flickr.net/feed/"
+link_base = "http://code.flickr.net/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "github-old"
+name = "GitHub Old"
+kind = "feed"
+url = "https://github.blog/feed/"
+link_base = "https://github.com/blog/category/engineering"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "gocardless"
+name = "GoCardless"
+kind = "feed"
+url = "https://gocardless.com/content-platform/rss/resources.xml"
+link_base = "https://gocardless.com/blog/tagged/engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "gosquared"
+name = "GoSquared"
+kind = "feed"
+url = "https://www.gosquared.com/blog/feed"
+link_base = "https://engineering.gosquared.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "grab"
+name = "Grab"
+kind = "feed"
+url = "http://engineering.grab.com/feed.xml"
+link_base = "http://engineering.grab.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "grofers"
+name = "Grofers"
+kind = "feed"
+url = "https://lambda.blinkit.com/feed"
+link_base = "https://lambda.grofers.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "groupon"
+name = "Groupon"
+kind = "feed"
+url = "https://medium.com/feed/groupon-eng"
+link_base = "https://engineering.groupon.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "haptik"
+name = "Haptik"
+kind = "feed"
+url = "https://www.haptik.ai/tech/rss.xml"
+link_base = "https://haptik.ai/tech/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "harry-s"
+name = "Harry's"
+kind = "feed"
+url = "https://medium.com/feed/harrys-engineering"
+link_base = "http://engineering.harrys.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "helpshift"
+name = "Helpshift"
+kind = "feed"
+url = "https://medium.com/feed/helpshift-engineering"
+link_base = "https://medium.com/helpshift-engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "hootsuite"
+name = "Hootsuite"
+kind = "feed"
+url = "https://medium.com/feed/hootsuite-engineering"
+link_base = "http://code.hootsuite.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "hostinger"
+name = "Hostinger"
+kind = "feed"
+url = "https://www.hostinger.com/blog/feed"
+link_base = "https://www.hostinger.com/blog/engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "housing-com"
+name = "Housing.com"
+kind = "feed"
+url = "https://medium.com/feed/engineering-housing"
+link_base = "https://medium.com/engineering-housing"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "hubspot"
+name = "HubSpot"
+kind = "feed"
+url = "https://product.hubspot.com/blog/rss.xml"
+link_base = "http://product.hubspot.com/blog/topic/engineering"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "indeed"
+name = "Indeed"
+kind = "feed"
+url = "https://engineering.indeedblog.com/feed/"
+link_base = "http://engineering.indeedblog.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "instacart"
+name = "Instacart"
+kind = "feed"
+url = "https://tech.instacart.com/feed"
+link_base = "https://tech.instacart.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jane-street"
+name = "Jane Street"
+kind = "feed"
+url = "https://blogs.janestreet.com/feed.xml"
+link_base = "https://blogs.janestreet.com/category/ocaml/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jobteaser"
+name = "JobTeaser"
+kind = "feed"
+url = "https://medium.com/feed/jobteaser-dev-team"
+link_base = "https://medium.com/jobteaser-dev-team/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "khan-academy"
+name = "Khan Academy"
+kind = "feed"
+url = "http://engineering.khanacademy.org/rss"
+link_base = "http://engineering.khanacademy.org"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "kogan-com"
+name = "Kogan.com"
+kind = "feed"
+url = "https://devblog.kogan.com/blog?format=rss"
+link_base = "https://devblog.kogan.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "localytics"
+name = "Localytics"
+kind = "feed"
+url = "https://eng.localytics.com/rss/"
+link_base = "http://eng.localytics.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "maptiler"
+name = "MapTiler"
+kind = "feed"
+url = "https://www.maptiler.com/news/feed/posts.xml"
+link_base = "https://www.maptiler.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "medium"
+name = "Medium"
+kind = "feed"
+url = "https://medium.engineering/feed"
+link_base = "https://medium.com/medium-eng"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "microsoft-python-engineering"
+name = "Microsoft Python Engineering"
+kind = "feed"
+url = "https://devblogs.microsoft.com/python/feed/"
+link_base = "https://blogs.msdn.microsoft.com/pythonengineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "new-york-times"
+name = "New York Times"
+kind = "feed"
+url = "https://open.nytimes.com/feed"
+link_base = "https://open.blogs.nytimes.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nextdoor"
+name = "Nextdoor"
+kind = "feed"
+url = "https://engblog.nextdoor.com/feed"
+link_base = "https://engblog.nextdoor.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "novoda"
+name = "Novoda"
+kind = "feed"
+url = "https://www.novoda.com/blog/rss"
+link_base = "https://www.novoda.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nvidia"
+name = "Nvidia"
+kind = "feed"
+url = "https://blogs.nvidia.com/feed/"
+link_base = "https://blogs.nvidia.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "okta"
+name = "Okta"
+kind = "feed"
+url = "https://developer.okta.com/feed.xml"
+link_base = "https://developer.okta.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "olx"
+name = "OLX"
+kind = "feed"
+url = "https://tech.olx.com/feed"
+link_base = "https://tech.olx.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "opendns"
+name = "OpenDNS"
+kind = "feed"
+url = "https://umbrella.cisco.com/feed"
+link_base = "https://engineering.opendns.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "palantir"
+name = "Palantir"
+kind = "feed"
+url = "https://blog.palantir.com/feed"
+link_base = "https://blog.palantir.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "panorama-education"
+name = "Panorama Education"
+kind = "feed"
+url = "https://medium.com/feed/building-panorama-education"
+link_base = "http://engineering.panoramaed.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "paypal"
+name = "Paypal"
+kind = "feed"
+url = "https://medium.com/feed/paypal-tech"
+link_base = "https://www.paypal-engineering.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "pinterest-2"
+name = "Pinterest"
+kind = "feed"
+url = "https://medium.com/feed/@Pinterest_Engineering"
+link_base = "https://medium.com/@Pinterest_Engineering"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "postman"
+name = "Postman"
+kind = "feed"
+url = "https://medium.com/feed/better-practices"
+link_base = "https://medium.com/better-practices"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "postmark"
+name = "Postmark"
+kind = "feed"
+url = "https://postmarkapp.com/blog/feed.atom"
+link_base = "https://postmarkapp.com/blog"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "pubnub"
+name = "PubNub:"
+kind = "feed"
+url = "https://www.pubnub.com/feed/blog/"
+link_base = "https://www.pubnub.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "rea-group"
+name = "REA Group"
+kind = "feed"
+url = "https://www.rea-group.com/category/tech/feed/"
+link_base = "https://www.rea-group.com/category/tech/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "retailmenot"
+name = "RetailMeNot"
+kind = "feed"
+url = "https://engineering.ziffmedia.com/feed"
+link_base = "https://medium.com/retailmenot-engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "rosehosting"
+name = "RoseHosting"
+kind = "feed"
+url = "https://www.rosehosting.com/blog/feed/"
+link_base = "https://www.rosehosting.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "sensible"
+name = "Sensible"
+kind = "feed"
+url = "https://blog.sensible.io/rss"
+link_base = "http://blog.sensible.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "serverless"
+name = "Serverless"
+kind = "feed"
+url = "https://www.serverless.com/blog/rss.xml"
+link_base = "https://serverless.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "sitepoint"
+name = "SitePoint"
+kind = "feed"
+url = "https://sitepoint.com/sitepoint.rss"
+link_base = "https://sitepoint.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "skyscanner"
+name = "Skyscanner"
+kind = "feed"
+url = "https://medium.com/feed/@SkyscannerEng"
+link_base = "http://codevoyagers.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "slack-2"
+name = "Slack"
+kind = "feed"
+url = "https://slack.engineering/rss"
+link_base = "https://slack.engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "small-improvements"
+name = "Small Improvements"
+kind = "feed"
+url = "https://tech.small-improvements.com/rss"
+link_base = "https://tech.small-improvements.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "soundcloud"
+name = "Soundcloud"
+kind = "feed"
+url = "https://developers.soundcloud.com/blog/blog.rss"
+link_base = "https://developers.soundcloud.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "spotify"
+name = "Spotify"
+kind = "feed"
+url = "https://engineering.atspotify.com/feed"
+link_base = "https://labs.spotify.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "squarespace"
+name = "Squarespace"
+kind = "feed"
+url = "https://engineering.squarespace.com/blog?format=rss"
+link_base = "https://engineering.squarespace.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "stack-overflow"
+name = "Stack Overflow"
+kind = "feed"
+url = "https://stackoverflow.blog/feed"
+link_base = "https://stackoverflow.blog/engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "stitch-fix"
+name = "Stitch Fix"
+kind = "feed"
+url = "https://multithreaded.stitchfix.com/feed.xml"
+link_base = "http://multithreaded.stitchfix.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "strava"
+name = "Strava"
+kind = "feed"
+url = "https://medium.com/feed/strava-engineering"
+link_base = "https://medium.com/strava-engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "stripe-stripe-com"
+name = "Stripe (stripe-com)"
+kind = "feed"
+url = "https://stripe.com/blog/feed.rss"
+link_base = "https://stripe.com/blog"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "surveymonkey"
+name = "SurveyMonkey"
+kind = "feed"
+url = "https://www.surveymonkey.com/feed/"
+link_base = "https://engineering.surveymonkey.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "target"
+name = "Target"
+kind = "feed"
+url = "https://target.github.io/feed.xml"
+link_base = "https://target.github.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "teamwork"
+name = "Teamwork"
+kind = "feed"
+url = "https://engineroom.teamwork.com/feed"
+link_base = "https://engineroom.teamwork.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "thoughtbot"
+name = "Thoughtbot"
+kind = "feed"
+url = "https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots"
+link_base = "https://robots.thoughtbot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "thumbtack"
+name = "Thumbtack"
+kind = "feed"
+url = "https://medium.com/feed/thumbtack-engineering"
+link_base = "https://www.thumbtack.com/engineering/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "tinder"
+name = "Tinder"
+kind = "feed"
+url = "https://medium.com/feed/tinder"
+link_base = "https://tech.gotinder.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "transferwise"
+name = "Transferwise"
+kind = "feed"
+url = "https://medium.com/feed/wise-engineering"
+link_base = "http://tech.transferwise.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "trivago"
+name = "Trivago"
+kind = "feed"
+url = "http://tech.trivago.com/rss.xml"
+link_base = "http://tech.trivago.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "truecar"
+name = "TrueCar"
+kind = "feed"
+url = "https://medium.com/feed/driven-by-code"
+link_base = "https://www.drivenbycode.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "tumblr"
+name = "Tumblr"
+kind = "feed"
+url = "https://engineering.tumblr.com/rss"
+link_base = "https://engineering.tumblr.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "twilio"
+name = "Twilio"
+kind = "feed"
+url = "https://www.twilio.com/blog/feed"
+link_base = "https://www.twilio.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "vinted"
+name = "Vinted"
+kind = "feed"
+url = "https://vinted.engineering//atom.xml"
+link_base = "http://engineering.vinted.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "vngrs"
+name = "VNGRS"
+kind = "feed"
+url = "https://medium.com/feed/vngrs"
+link_base = "http://blog.vngrs.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "wealthfront"
+name = "Wealthfront"
+kind = "feed"
+url = "https://eng.wealthfront.com/feed/"
+link_base = "http://eng.wealthfront.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "wemake-services"
+name = "Wemake.services"
+kind = "feed"
+url = "https://medium.com/feed/wemake-services"
+link_base = "https://medium.com/wemake-services"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "wingify"
+name = "Wingify"
+kind = "feed"
+url = "http://engineering.wingify.com/atom.xml"
+link_base = "http://engineering.wingify.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "xing"
+name = "XING"
+kind = "feed"
+url = "https://tech.new-work.se/feed"
+link_base = "https://tech.xing.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "yahoo"
+name = "Yahoo"
+kind = "feed"
+url = "https://yahooeng.tumblr.com/rss"
+link_base = "https://yahooeng.tumblr.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "yammer"
+name = "Yammer"
+kind = "feed"
+url = "https://medium.com/feed/yammer-engineering"
+link_base = "https://medium.com/yammer-engineering"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "zendesk"
+name = "Zendesk"
+kind = "feed"
+url = "https://zendesk.engineering/feed"
+link_base = "https://medium.com/zendesk-engineering"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "0xadada"
+name = "0xADADA"
+kind = "feed"
+url = "https://0xadada.pub/rss.xml"
+link_base = "https://0xadada.pub/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "aaron-patterson"
+name = "Aaron Patterson"
+kind = "feed"
+url = "http://tenderlovemaking.com/atom.xml"
+link_base = "http://tenderlovemaking.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "abu-ashraf-masnun"
+name = "Abu Ashraf Masnun"
+kind = "feed"
+url = "https://masnun.com/feed"
+link_base = "http://masnun.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "addy-osmani"
+name = "Addy Osmani"
+kind = "feed"
+url = "http://addyosmani.com/rss.xml"
+link_base = "https://addyosmani.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "alan-storm"
+name = "Alan Storm"
+kind = "feed"
+url = "https://alanastorm.com/feed/feed.xml"
+link_base = "http://alanstorm.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "amit-merchant"
+name = "Amit Merchant"
+kind = "feed"
+url = "https://www.amitmerchant.com/feed.xml"
+link_base = "https://www.amitmerchant.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ariya-hidayat"
+name = "Ariya Hidayat"
+kind = "feed"
+url = "https://ariya.io/index.xml"
+link_base = "https://ariya.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "bad-concurrency"
+name = "Bad Concurrency"
+kind = "feed"
+url = "http://bad-concurrency.blogspot.com/feeds/posts/default"
+link_base = "http://bad-concurrency.blogspot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "blundell-s-android-tutorials"
+name = "Blundell's Android Tutorials"
+kind = "feed"
+url = "https://blog.blundellapps.co.uk/feed/"
+link_base = "http://blog.blundellapps.co.uk"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "bohops"
+name = "Bohops"
+kind = "feed"
+url = "https://bohops.com/feed/"
+link_base = "https://bohops.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "brendan-eich"
+name = "Brendan Eich"
+kind = "feed"
+url = "https://brendaneich.com/feed/"
+link_base = "https://brendaneich.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "brendan-gregg"
+name = "Brendan Gregg"
+kind = "feed"
+url = "http://www.brendangregg.com/blog/rss.xml"
+link_base = "http://www.brendangregg.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "brujo-benavides"
+name = "Brujo Benavides"
+kind = "feed"
+url = "https://medium.com/feed/@elbrujohalcon"
+link_base = "https://medium.com/@elbrujohalcon"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "carlos-becker"
+name = "Carlos Becker"
+kind = "feed"
+url = "https://carlosbecker.com/index.xml"
+link_base = "https://carlosbecker.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "codrops"
+name = "Codrops"
+kind = "feed"
+url = "https://tympanus.net/codrops/feed/"
+link_base = "https://tympanus.net/codrops/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "daily-js"
+name = "Daily JS"
+kind = "feed"
+url = "https://medium.com/feed/dailyjs"
+link_base = "https://medium.com/dailyjs"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "dan-luu"
+name = "Dan Luu"
+kind = "feed"
+url = "https://danluu.com/atom.xml"
+link_base = "https://danluu.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "daniel-schmidt"
+name = "Daniel Schmidt"
+kind = "feed"
+url = "https://medium.com/feed/@dschmidt1992"
+link_base = "https://medium.com/@dschmidt1992"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "dave-cheney"
+name = "Dave Cheney"
+kind = "feed"
+url = "https://dave.cheney.net/feed"
+link_base = "https://dave.cheney.net/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "david-walsh"
+name = "David Walsh"
+kind = "feed"
+url = "https://davidwalsh.name/feed/atom"
+link_base = "https://davidwalsh.name/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "dean-hume"
+name = "Dean Hume"
+kind = "feed"
+url = "https://deanhume.com/rss/"
+link_base = "http://deanhume.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "dennis-felsing"
+name = "Dennis Felsing"
+kind = "feed"
+url = "https://hookrace.net/blog/feed/"
+link_base = "https://hookrace.net/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "dereuromark"
+name = "Dereuromark"
+kind = "feed"
+url = "https://www.dereuromark.de/feed/"
+link_base = "http://www.dereuromark.de/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "dragan-djuric"
+name = "Dragan Djuric"
+kind = "feed"
+url = "https://dragan.rocks/feed.xml"
+link_base = "http://dragan.rocks"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "drew-devault"
+name = "Drew DeVault"
+kind = "feed"
+url = "https://drewdevault.com/blog/index.xml"
+link_base = "https://drewdevault.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "edgar-aroutiounian"
+name = "Edgar Aroutiounian"
+kind = "feed"
+url = "https://hyegar.com/index.xml"
+link_base = "https://hyegar.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "eli-bendersky"
+name = "Eli Bendersky"
+kind = "feed"
+url = "https://eli.thegreenplace.net/feeds/all.atom.xml"
+link_base = "http://eli.thegreenplace.net/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "eric-elliot"
+name = "Eric Elliot"
+kind = "feed"
+url = "https://medium.com/feed/javascript-scene"
+link_base = "https://medium.com/javascript-scene/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "eric-lippert"
+name = "Eric Lippert"
+kind = "feed"
+url = "https://ericlippert.com/feed/"
+link_base = "https://ericlippert.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "erik-runyon"
+name = "Erik Runyon"
+kind = "feed"
+url = "https://erikrunyon.com/feed.xml"
+link_base = "https://erikrunyon.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "evan-hahn"
+name = "Evan Hahn"
+kind = "feed"
+url = "https://evanhahn.com/blog/index.xml"
+link_base = "http://evanhahn.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "evan-jones"
+name = "Evan Jones"
+kind = "feed"
+url = "http://www.evanjones.ca/index.rss"
+link_base = "http://www.evanjones.ca/chronological.html"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "evan-miller"
+name = "Evan Miller"
+kind = "feed"
+url = "http://www.evanmiller.org/news.xml"
+link_base = "http://www.evanmiller.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "federico-cargnelutti"
+name = "Federico Cargnelutti"
+kind = "feed"
+url = "https://blog.fedecarg.com/feed/"
+link_base = "https://blog.fedecarg.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "filippo-valsorda"
+name = "Filippo Valsorda"
+kind = "feed"
+url = "https://words.filippo.io/rss/"
+link_base = "https://blog.filippo.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "freek-van-der-herten"
+name = "Freek Van der Herten"
+kind = "feed"
+url = "https://freek.dev/feed"
+link_base = "https://murze.be/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "gleb-bahmutov"
+name = "Gleb Bahmutov"
+kind = "feed"
+url = "https://glebbahmutov.com/blog/atom.xml"
+link_base = "https://glebbahmutov.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "graham-king"
+name = "Graham King"
+kind = "feed"
+url = "https://www.darkcoding.net/index.xml"
+link_base = "https://www.darkcoding.net/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "guido-van-rossum"
+name = "Guido van Rossum"
+kind = "feed"
+url = "http://neopythonic.blogspot.com/feeds/posts/default"
+link_base = "http://neopythonic.blogspot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "henrik-warne"
+name = "Henrik Warne"
+kind = "feed"
+url = "https://henrikwarne.com/feed/"
+link_base = "https://henrikwarne.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "huon-wilson"
+name = "Huon Wilson"
+kind = "feed"
+url = "http://huonw.github.io/blog/atom.xml"
+link_base = "http://huonw.github.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "hypriot"
+name = "Hypriot"
+kind = "feed"
+url = "https://blog.hypriot.com/index.xml"
+link_base = "http://blog.hypriot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ian-hummel"
+name = "Ian Hummel"
+kind = "feed"
+url = "https://themodernlife.github.io/feed.xml"
+link_base = "https://themodernlife.github.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "idontgetoutmuch-s-weblog"
+name = "Idontgetoutmuch's Weblog"
+kind = "feed"
+url = "https://idontgetoutmuch.wordpress.com/feed/"
+link_base = "https://idontgetoutmuch.wordpress.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ilya-grigorik"
+name = "Ilya Grigorik"
+kind = "feed"
+url = "https://ilya.grigorik.com/essays/rss/"
+link_base = "https://www.igvita.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "itamar-turner-trauring"
+name = "Itamar Turner-Trauring"
+kind = "feed"
+url = "https://codewithoutrules.com/atom.xml"
+link_base = "https://codewithoutrules.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "james-hague"
+name = "James Hague"
+kind = "feed"
+url = "http://prog21.dadgum.com/atom.xml"
+link_base = "http://prog21.dadgum.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "james-long"
+name = "James Long"
+kind = "feed"
+url = "https://archive.jlongster.com/atom.xml"
+link_base = "http://jlongster.com/archive"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jamis-buck"
+name = "Jamis Buck"
+kind = "feed"
+url = "http://feeds.feedburner.com/buckblog"
+link_base = "http://weblog.jamisbuck.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jan-lelis"
+name = "Jan Lelis"
+kind = "feed"
+url = "https://idiosyncratic-ruby.com/feed.xml"
+link_base = "https://idiosyncratic-ruby.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jay-fields"
+name = "Jay Fields"
+kind = "feed"
+url = "http://blog.jayfields.com/feeds/posts/default"
+link_base = "http://blog.jayfields.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jeff-atwood"
+name = "Jeff Atwood"
+kind = "feed"
+url = "https://blog.codinghorror.com/rss/"
+link_base = "https://blog.codinghorror.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jeff-preshing"
+name = "Jeff Preshing"
+kind = "feed"
+url = "http://preshing.com/feed"
+link_base = "http://preshing.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jerry-gamblin"
+name = "Jerry Gamblin"
+kind = "feed"
+url = "https://jerrygamblin.com/feed/"
+link_base = "https://jerrygamblin.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jesal-gadhia"
+name = "Jesal Gadhia"
+kind = "feed"
+url = "https://jes.al/atom.xml"
+link_base = "https://jes.al/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jessie-frazelle"
+name = "Jessie Frazelle"
+kind = "feed"
+url = "https://blog.jessfraz.com/index.xml"
+link_base = "https://blog.jessfraz.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "joe-nelson"
+name = "Joe Nelson"
+kind = "feed"
+url = "https://begriffs.com/atom.xml"
+link_base = "https://begriffs.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "joel-spolsky"
+name = "Joel Spolsky"
+kind = "feed"
+url = "https://www.joelonsoftware.com/feed/"
+link_base = "https://www.joelonsoftware.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jon-skeet"
+name = "Jon Skeet"
+kind = "feed"
+url = "https://codeblog.jonskeet.uk/feed/"
+link_base = "https://codeblog.jonskeet.uk/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jonathan-snook"
+name = "Jonathan Snook"
+kind = "feed"
+url = "https://snook.ca/jonathan/index.rdf"
+link_base = "https://snook.ca/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "josh-sherman"
+name = "Josh Sherman"
+kind = "feed"
+url = "https://joshtronic.com/feed/"
+link_base = "https://joshtronic.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "junior-grossi"
+name = "Junior Grossi"
+kind = "feed"
+url = "https://blog.jgrossi.com/feed/"
+link_base = "https://blog.jgrossi.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "justin-weiss"
+name = "Justin Weiss"
+kind = "feed"
+url = "https://www.justinweiss.com/atom.xml"
+link_base = "https://www.justinweiss.com/articles/archives/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "k-harrison"
+name = "K. Harrison"
+kind = "feed"
+url = "https://useyourloaf.com/blog/rss.xml"
+link_base = "https://useyourloaf.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "kevin-burke"
+name = "Kevin Burke"
+kind = "feed"
+url = "https://kevin.burke.dev/feed/"
+link_base = "https://kev.inburke.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "kirill-shevchenko"
+name = "Kirill Shevchenko"
+kind = "feed"
+url = "https://medium.com/feed/@kirill_shevch"
+link_base = "https://medium.com/@kirill_shevch"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "kyle-kingsbury"
+name = "Kyle Kingsbury"
+kind = "feed"
+url = "https://aphyr.com/posts.atom"
+link_base = "https://aphyr.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "lerner-consulting-blog"
+name = "Lerner Consulting Blog"
+kind = "feed"
+url = "http://blog.lerner.co.il/feed"
+link_base = "http://blog.lerner.co.il/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "life-plus-linux"
+name = "Life Plus Linux"
+kind = "feed"
+url = "http://lifepluslinux.blogspot.com/feeds/posts/default"
+link_base = "http://lifepluslinux.blogspot.in/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "luciano-mammino"
+name = "Luciano Mammino"
+kind = "feed"
+url = "https://loige.co/rss.xml"
+link_base = "https://loige.co/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "marcelo-rinesi"
+name = "Marcelo Rinesi"
+kind = "feed"
+url = "https://blog.rinesi.com/feed/"
+link_base = "https://blog.rinesi.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "marco-pivetta"
+name = "Marco Pivetta"
+kind = "feed"
+url = "https://ocramius.github.io/atom.xml"
+link_base = "http://ocramius.github.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "marek-majkowski"
+name = "Marek Majkowski"
+kind = "feed"
+url = "https://idea.popcount.org/rss.xml"
+link_base = "https://idea.popcount.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "mark-seaborn"
+name = "Mark Seaborn"
+kind = "feed"
+url = "http://lackingrhoticity.blogspot.com/feeds/posts/default"
+link_base = "http://lackingrhoticity.blogspot.de/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "martin-fowler"
+name = "Martin Fowler"
+kind = "feed"
+url = "https://martinfowler.com/feed.atom"
+link_base = "https://martinfowler.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "mary-rose-cook"
+name = "Mary Rose Cook"
+kind = "feed"
+url = "https://maryrosecook.com/blog/feed.xml"
+link_base = "https://maryrosecook.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "matt-aimonetti"
+name = "Matt Aimonetti"
+kind = "feed"
+url = "https://matt.aimonetti.net/posts/index.xml"
+link_base = "https://matt.aimonetti.net/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "matt-might"
+name = "Matt Might"
+kind = "feed"
+url = "http://matt.might.net/articles/feed.rss"
+link_base = "http://matt.might.net/articles/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "matthew-green"
+name = "Matthew Green"
+kind = "feed"
+url = "https://blog.cryptographyengineering.com/feed/"
+link_base = "https://blog.cryptographyengineering.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "mike-ash"
+name = "Mike Ash"
+kind = "feed"
+url = "http://www.mikeash.com/pyblog/rss.py"
+link_base = "https://www.mikeash.com/pyblog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "mike-fogus"
+name = "Mike Fogus"
+kind = "feed"
+url = "http://blog.fogus.me/feed/"
+link_base = "http://blog.fogus.me/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "monica-dinculescu"
+name = "Monica Dinculescu"
+kind = "feed"
+url = "https://meowni.ca/atom.xml"
+link_base = "https://meowni.ca/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "monstermuffin"
+name = "Monstermuffin"
+kind = "feed"
+url = "https://blog.monstermuffin.org/index.xml"
+link_base = "https://blog.monstermuffin.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "mykhailo-kozik"
+name = "Mykhailo Kozik"
+kind = "feed"
+url = "http://feeds.feedburner.com/mishadoff"
+link_base = "http://mishadoff.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nick-craver"
+name = "Nick Craver"
+kind = "feed"
+url = "https://nickcraver.com/blog/feed.xml"
+link_base = "https://nickcraver.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nick-desaulniers"
+name = "Nick Desaulniers"
+kind = "feed"
+url = "https://nickdesaulniers.github.io/index.xml"
+link_base = "https://nickdesaulniers.github.io/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nicolas-liochon"
+name = "Nicolas Liochon"
+kind = "feed"
+url = "http://blog.thislongrun.com/feeds/posts/default"
+link_base = "http://blog.thislongrun.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nikola-breznjak"
+name = "Nikola Brežnjak"
+kind = "feed"
+url = "https://nikola-breznjak.com/blog/feed/atom/"
+link_base = "http://www.nikola-breznjak.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nshipster"
+name = "NSHipster"
+kind = "feed"
+url = "http://nshipster.com/feed.xml"
+link_base = "http://nshipster.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "nate-berkopec"
+name = "Nate Berkopec"
+kind = "feed"
+url = "https://www.nateberkopec.com/feed.xml"
+link_base = "http://www.nateberkopec.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ofer-zelig"
+name = "Ofer Zelig"
+kind = "feed"
+url = "https://fullstack.info/feed/"
+link_base = "https://fullstack.info"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ole-begemann"
+name = "Ole Begemann"
+kind = "feed"
+url = "https://oleb.net/blog/atom.xml"
+link_base = "https://oleb.net/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "oona-raisanen"
+name = "Oona Räisänen"
+kind = "feed"
+url = "https://www.windytan.com/feeds/posts/default"
+link_base = "http://www.windytan.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "pamela-fox"
+name = "Pamela Fox"
+kind = "feed"
+url = "http://blog.pamelafox.org/feeds/posts/default"
+link_base = "http://blog.pamelafox.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "pat-shaughnessy"
+name = "Pat Shaughnessy"
+kind = "feed"
+url = "http://feeds2.feedburner.com/patshaughnessy"
+link_base = "http://patshaughnessy.net/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "paul-irish"
+name = "Paul Irish"
+kind = "feed"
+url = "https://feeds.feedburner.com/paul-irish"
+link_base = "https://www.paulirish.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "pawe-chudzik"
+name = "Paweł Chudzik"
+kind = "feed"
+url = "https://blog.pchudzik.com/index.xml"
+link_base = "https://blog.pchudzik.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "peter-norvig"
+name = "Peter Norvig"
+kind = "feed"
+url = "http://www.norvig.com/rss-feed.xml"
+link_base = "http://norvig.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "peteris-krumins"
+name = "Peteris Krumins"
+kind = "feed"
+url = "https://catonmat.net/feed"
+link_base = "http://www.catonmat.net/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "petr-mitrichev"
+name = "Petr Mitrichev"
+kind = "feed"
+url = "https://blog.mitrichev.ch/feeds/posts/default"
+link_base = "http://petr-mitrichev.blogspot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "philip-walton"
+name = "Philip Walton"
+kind = "feed"
+url = "https://feeds.feedburner.com/philipwalton"
+link_base = "https://philipwalton.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "pony-foo"
+name = "Pony Foo"
+kind = "feed"
+url = "https://feeds.feedburner.com/ponyfoo"
+link_base = "https://ponyfoo.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "piotr-pasich"
+name = "Piotr Pasich"
+kind = "feed"
+url = "http://piotrpasich.com/feed/"
+link_base = "http://piotrpasich.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "radek-pazdera"
+name = "Radek Pazdera"
+kind = "feed"
+url = "http://radek.io/rss"
+link_base = "http://radek.io"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ramon-fried"
+name = "Ramon Fried"
+kind = "feed"
+url = "https://nativeguru.wordpress.com/feed/"
+link_base = "https://nativeguru.wordpress.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "raymond-chen"
+name = "Raymond Chen"
+kind = "feed"
+url = "https://devblogs.microsoft.com/oldnewthing/feed"
+link_base = "https://blogs.msdn.microsoft.com/oldnewthing/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "raymond-hettinger"
+name = "Raymond Hettinger"
+kind = "feed"
+url = "https://rhettinger.wordpress.com/feed/"
+link_base = "https://rhettinger.wordpress.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "reactjs-news"
+name = "ReactJS News"
+kind = "feed"
+url = "https://reactjsnews.com/feed.xml"
+link_base = "https://reactjsnews.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "real-python"
+name = "Real Python"
+kind = "feed"
+url = "https://realpython.com/atom.xml"
+link_base = "https://realpython.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "regular-geek"
+name = "Regular Geek"
+kind = "feed"
+url = "https://regulargeek.com/feed/"
+link_base = "http://regulargeek.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "rob-allen"
+name = "Rob Allen"
+kind = "feed"
+url = "https://akrabat.com/feed/"
+link_base = "https://akrabat.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "robin-ward"
+name = "Robin Ward"
+kind = "feed"
+url = "https://eviltrout.com/feed.xml"
+link_base = "https://eviltrout.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "robin-wilson"
+name = "Robin Wilson"
+kind = "feed"
+url = "https://blog.rtwilson.com/feed/"
+link_base = "http://blog.rtwilson.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "ruslan-spivak"
+name = "Ruslan Spivak"
+kind = "feed"
+url = "https://ruslanspivak.com/feeds/all.atom.xml"
+link_base = "https://ruslanspivak.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "sam-saffron"
+name = "Sam Saffron"
+kind = "feed"
+url = "http://samsaffron.com/posts.rss"
+link_base = "https://samsaffron.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "schakko"
+name = "Schakko"
+kind = "feed"
+url = "https://www.schakko.de/feed/"
+link_base = "https://schakko.de"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "scott-hanselman"
+name = "Scott Hanselman"
+kind = "feed"
+url = "http://feeds.hanselman.com/ScottHanselman"
+link_base = "http://www.hanselman.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "srinivas-tamada"
+name = "Srinivas Tamada"
+kind = "feed"
+url = "https://www.9lessons.info/feeds/posts/default"
+link_base = "https://www.9lessons.info/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "stack-abuse"
+name = "Stack Abuse"
+kind = "feed"
+url = "https://stackabuse.com/rss/"
+link_base = "http://www.stackabuse.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "stefan-parker"
+name = "Stefan Parker"
+kind = "feed"
+url = "https://codebeforethehorse.tumblr.com/rss"
+link_base = "http://codebeforethehorse.tumblr.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "stephen-colebourne"
+name = "Stephen Colebourne"
+kind = "feed"
+url = "https://blog.joda.org/feeds/posts/default"
+link_base = "http://blog.joda.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "steve-bellovin"
+name = "Steve Bellovin"
+kind = "feed"
+url = "https://www.cs.columbia.edu/~smb/blog/control/blog.xml"
+link_base = "https://www.cs.columbia.edu/~smb/blog/control/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "steve-yegge"
+name = "Steve Yegge"
+kind = "feed"
+url = "https://steve-yegge.blogspot.com/feeds/posts/default"
+link_base = "https://steve-yegge.blogspot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "the-daily-wtf"
+name = "The Daily WTF"
+kind = "feed"
+url = "https://syndication.thedailywtf.com/TheDailyWtf"
+link_base = "http://thedailywtf.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "thomas-young"
+name = "Thomas Young"
+kind = "feed"
+url = "http://upcoder.com/feed"
+link_base = "http://upcoder.com"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "tikhon-jelvis"
+name = "Tikhon Jelvis"
+kind = "feed"
+url = "http://jelv.is/blog/rss.xml"
+link_base = "http://jelv.is/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "t-j-maher"
+name = "T.J. Maher"
+kind = "feed"
+url = "https://www.tjmaher.com/feeds/posts/default"
+link_base = "http://adventuresinautomation.blogspot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "una-kravets"
+name = "Una Kravets"
+kind = "feed"
+url = "https://una.im/rss.xml"
+link_base = "https://una.im/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "vanilla-java"
+name = "Vanilla Java"
+kind = "feed"
+url = "http://blog.vanillajava.blog/feeds/posts/default"
+link_base = "http://vanillajava.blogspot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "vlad-mihalcea"
+name = "Vlad Mihalcea"
+kind = "feed"
+url = "https://vladmihalcea.com/feed/"
+link_base = "https://vladmihalcea.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "wojtek-gawronski"
+name = "Wojtek Gawroński"
+kind = "feed"
+url = "http://www.afronski.pl/feed.xml"
+link_base = "http://www.afronski.pl/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "zach-holman"
+name = "Zach Holman"
+kind = "feed"
+url = "https://zachholman.com/atom.xml"
+link_base = "https://zachholman.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "zolmeister"
+name = "Zolmeister"
+kind = "feed"
+url = "https://zolmeister.com/feeds/posts/default"
+link_base = "https://zolmeister.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "android"
+name = "Android"
+kind = "feed"
+url = "https://android-developers.googleblog.com/feeds/posts/default"
+link_base = "https://android-developers.blogspot.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "bootstrap-com"
+name = "Bootstrap.com"
+kind = "feed"
+url = "https://blog.getbootstrap.com/feed.xml"
+link_base = "https://blog.getbootstrap.com/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "crystal"
+name = "Crystal"
+kind = "feed"
+url = "https://crystal-lang.org/feed.xml"
+link_base = "https://crystal-lang.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "jooq"
+name = "jOOQ"
+kind = "feed"
+url = "https://blog.jooq.org/feed/"
+link_base = "https://blog.jooq.org/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "kotlin"
+name = "Kotlin"
+kind = "feed"
+url = "https://blog.jetbrains.com/kotlin/feed/"
+link_base = "https://blog.jetbrains.com/kotlin/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "laravel"
+name = "Laravel"
+kind = "feed"
+url = "https://feed.laravel-news.com/"
+link_base = "https://laravel-news.com/blog/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "net"
+name = ".NET"
+kind = "feed"
+url = "https://devblogs.microsoft.com/dotnet/feed/"
+link_base = "https://blogs.msdn.microsoft.com/dotnet/"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "red"
+name = "Red"
+kind = "feed"
+url = "https://www.red-lang.org/feeds/posts/default"
+link_base = "http://www.red-lang.org"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "rocksdb"
+name = "RocksDB"
+kind = "feed"
+url = "http://rocksdb.org/feed.xml"
+link_base = "http://rocksdb.org/blog"
+link_date = false
+judge_backfill = false
+
+[[sources]]
+id = "rust"
+name = "Rust"
+kind = "feed"
+url = "https://blog.rust-lang.org/feed.xml"
+link_base = "https://blog.rust-lang.org/"
+link_date = false
+judge_backfill = false
