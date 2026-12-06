@@ -12,6 +12,18 @@ from blog_aggregator.catalog import (
     load_sources,
 )
 from blog_aggregator.collect import MAX_WORKERS, run_collect
+from blog_aggregator.judge import (
+    DEFAULT_BASE_URL,
+    DEFAULT_CONCURRENCY,
+    DEFAULT_MODEL,
+    EvalDatasetError,
+    JudgeError,
+    MagpieUnavailableError,
+    eval_judge,
+    run_judge,
+    run_judge_data_branch,
+    write_eval_report,
+)
 from blog_aggregator.models import Entry
 from blog_aggregator.publish import PublishError, run_publish
 from blog_aggregator.site import build_site
@@ -39,6 +51,16 @@ def _worker_count(value: str) -> int:
     if parsed < 1:
         raise argparse.ArgumentTypeError("必须大于 0")
     return min(parsed, MAX_WORKERS)
+
+
+def _positive_count(value: str) -> int:
+    try:
+        parsed = int(value)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError("必须是整数") from exc
+    if parsed < 1:
+        raise argparse.ArgumentTypeError("必须大于 0")
+    return parsed
 
 
 def _add_catalog_options(
@@ -151,6 +173,112 @@ def main(argv: list[str] | None = None) -> int:
         help="写入完整报告；.json 为 JSON，其余后缀为 Markdown",
     )
     _add_catalog_options(import_parser, workers=True)
+
+    judge_parser = subparsers.add_parser(
+        "judge",
+        help="用本机 LLM 增量判定未处理条目并回写 verdicts.jsonl",
+    )
+    judge_parser.add_argument(
+        "--db",
+        metavar="PATH",
+        help="本地模式：SQLite 数据库路径",
+    )
+    judge_parser.add_argument(
+        "--verdicts",
+        metavar="PATH",
+        help="本地模式：verdicts.jsonl 路径",
+    )
+    judge_parser.add_argument(
+        "--repo",
+        metavar="PATH",
+        help="data 分支模式：主仓库工作树",
+    )
+    judge_parser.add_argument(
+        "--data-dir",
+        metavar="PATH",
+        help="data 分支模式：检出 data 分支的独立 worktree",
+    )
+    judge_parser.add_argument(
+        "--push",
+        action="store_true",
+        help="data 分支模式：提交 verdicts.jsonl 并推送",
+    )
+    judge_parser.add_argument(
+        "--remote",
+        default="origin",
+        metavar="NAME",
+        help="data 分支模式的远端名称；默认 origin",
+    )
+    judge_parser.add_argument(
+        "--branch",
+        default="data",
+        metavar="NAME",
+        help="data 分支模式的分支名称；默认 data",
+    )
+    judge_parser.add_argument(
+        "--model",
+        default=DEFAULT_MODEL,
+        help=f"magpie 模型；默认 {DEFAULT_MODEL}",
+    )
+    judge_parser.add_argument(
+        "--base-url",
+        default=DEFAULT_BASE_URL,
+        metavar="URL",
+        help=f"OpenAI 兼容端点；默认 {DEFAULT_BASE_URL}",
+    )
+    judge_parser.add_argument(
+        "--concurrency",
+        type=_positive_count,
+        default=DEFAULT_CONCURRENCY,
+        metavar="N",
+        help=f"并发判定数；默认 {DEFAULT_CONCURRENCY}",
+    )
+    _add_catalog_options(judge_parser)
+
+    eval_parser = subparsers.add_parser(
+        "eval-judge",
+        help="用带标签的 JSONL 评测集测量当前 prompt 准确率",
+    )
+    eval_parser.add_argument(
+        "--dataset",
+        required=True,
+        metavar="PATH",
+        help="带 label 的评测集 JSONL",
+    )
+    eval_parser.add_argument(
+        "--model",
+        default=DEFAULT_MODEL,
+        help=f"magpie 模型；默认 {DEFAULT_MODEL}",
+    )
+    eval_parser.add_argument(
+        "--base-url",
+        default=DEFAULT_BASE_URL,
+        metavar="URL",
+        help=f"OpenAI 兼容端点；默认 {DEFAULT_BASE_URL}",
+    )
+    eval_parser.add_argument(
+        "--concurrency",
+        type=_positive_count,
+        default=DEFAULT_CONCURRENCY,
+        metavar="N",
+        help=f"并发判定数；默认 {DEFAULT_CONCURRENCY}",
+    )
+    eval_parser.add_argument(
+        "--limit",
+        type=_positive_count,
+        metavar="N",
+        help="只评测前 N 条",
+    )
+    eval_parser.add_argument(
+        "--fetch-article",
+        action="store_true",
+        help="额外抓取原文；默认只用 title + summary + categories",
+    )
+    eval_parser.add_argument(
+        "--out-report",
+        metavar="PATH",
+        help="报告路径；.json 为 JSON，其余后缀为 Markdown",
+    )
 
     aggregate_parser = subparsers.add_parser(
         "aggregate", help="抓取并输出 JSON 数组（默认命令）"
@@ -276,6 +404,133 @@ def main(argv: list[str] | None = None) -> int:
         json.dump(summary, sys.stdout, ensure_ascii=False)
         sys.stdout.write("\n")
         return 0
+
+    if args.command == "judge":
+        local_mode = args.db is not None or args.verdicts is not None
+        data_mode = args.repo is not None or args.data_dir is not None
+        if local_mode and data_mode:
+            print(
+                "判定参数无效: 本地模式不能同时使用 --repo/--data-dir",
+                file=sys.stderr,
+            )
+            return 2
+        if local_mode:
+            if args.db is None or args.verdicts is None:
+                print(
+                    "判定参数无效: 本地模式需要同时提供 --db 和 --verdicts",
+                    file=sys.stderr,
+                )
+                return 2
+            if args.push:
+                print(
+                    "判定参数无效: --push 只能用于 data 分支模式",
+                    file=sys.stderr,
+                )
+                return 2
+        elif args.repo is None or args.data_dir is None:
+            print(
+                "判定参数无效: 需要 --db + --verdicts，"
+                "或 --repo + --data-dir",
+                file=sys.stderr,
+            )
+            return 2
+
+        try:
+            sources = _configured_sources(args)
+        except SourceCatalogError as exc:
+            print(f"源配置无效: {exc}", file=sys.stderr)
+            return 2
+
+        try:
+            if local_mode:
+                result = run_judge(
+                    args.db,
+                    args.verdicts,
+                    sources=sources,
+                    base_url=args.base_url,
+                    model=args.model,
+                    concurrency=args.concurrency,
+                )
+                payload = {
+                    "mode": "local",
+                    "candidates": result.candidates,
+                    "written": result.written,
+                    "errors": len(result.errors),
+                    "remaining": result.remaining,
+                    "model": result.model,
+                    "prompt_version": result.prompt_version,
+                    "verdicts": str(result.verdicts_path),
+                }
+                error_messages = result.errors
+            else:
+                data_result = run_judge_data_branch(
+                    repo=args.repo,
+                    data_dir=args.data_dir,
+                    sources=sources,
+                    remote=args.remote,
+                    branch=args.branch,
+                    push=args.push,
+                    base_url=args.base_url,
+                    model=args.model,
+                    concurrency=args.concurrency,
+                )
+                result = data_result.judge
+                payload = {
+                    "mode": "data",
+                    "candidates": result.candidates,
+                    "written": result.written,
+                    "errors": len(result.errors),
+                    "remaining": result.remaining,
+                    "model": result.model,
+                    "prompt_version": result.prompt_version,
+                    "verdicts": str(result.verdicts_path),
+                    "pushed": data_result.pushed,
+                    "data_commit": data_result.data_commit,
+                }
+                error_messages = result.errors
+        except MagpieUnavailableError as exc:
+            print(
+                f"magpie 不可用，未提交或推送判定: {exc}",
+                file=sys.stderr,
+            )
+            return 2
+        except (JudgeError, PublishError, OSError) as exc:
+            print(f"判定失败: {exc}", file=sys.stderr)
+            return 2
+
+        json.dump(payload, sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        for error in error_messages:
+            print(f"判定失败: {error}", file=sys.stderr)
+        return 1 if error_messages else 0
+
+    if args.command == "eval-judge":
+        try:
+            report = eval_judge(
+                args.dataset,
+                model=args.model,
+                base_url=args.base_url,
+                concurrency=args.concurrency,
+                limit=args.limit,
+                fetch_article=args.fetch_article,
+            )
+            if args.out_report:
+                write_eval_report(report, args.out_report)
+        except MagpieUnavailableError as exc:
+            print(f"magpie 不可用，评测未执行: {exc}", file=sys.stderr)
+            return 2
+        except (EvalDatasetError, JudgeError, OSError) as exc:
+            print(f"评测失败: {exc}", file=sys.stderr)
+            return 2
+
+        payload = report.as_dict()
+        if args.out_report:
+            payload["report"] = str(Path(args.out_report).expanduser())
+        json.dump(payload, sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        for error in report.errors:
+            print(f"评测错误: {error}", file=sys.stderr)
+        return 1 if report.errors else 0
 
     aggregate_options: dict = {}
     if hasattr(args, "sources"):

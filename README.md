@@ -116,6 +116,64 @@ blog-aggregate build --db data/entries.db --out site
 
 LLM 判定队列通过 `Store.judge_candidates(sources)` 排除分类过滤、已判定和 `judge_backfill=false` 源的首抓存量。新源之后抓到的新条目仍会正常进入判定。
 
+## 本机 LLM 判定
+
+`judge` 从 magpie 的 OpenAI 兼容接口 `http://127.0.0.1:3425/v1` 调用默认模型 `workbuddy/hy4flash`。每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。
+
+本地文件模式：
+
+```bash
+blog-aggregate judge \
+  --db data/entries.db \
+  --verdicts data/verdicts.jsonl
+```
+
+`data` 分支模式用于每日任务，先检出已有 `data` 分支，再判定并回写：
+
+```bash
+blog-aggregate judge \
+  --repo . \
+  --data-dir data-branch \
+  --sources sources.toml \
+  --concurrency 4 \
+  --push
+```
+
+`--push` 只在有新判定时提交，且只提交 `verdicts.jsonl`，随后沿用发布流程的推送失败 rebase 重试。远端 `data` 分支或其中的 `entries.db` 不存在时会报错退出，不会创建空分支或推送。
+
+可用参数还有 `--model`、`--base-url`、`--concurrency`、`--remote`、`--branch`；默认 4 路并发。每条成功结果立即追加并 flush 到 JSONL：
+
+```json
+{"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["database","storage"],"model":"workbuddy/hy4flash","prompt_version":"v1","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
+```
+
+JSONL 按 `url` 增量续跑：已写入的条目不会再判；单条调用或 JSON 解析失败只计入错误、不写行，下次重试。启动前先探测 magpie；连接失败或 5xx 时命令以退出码 2 结束，不提交、不推送。`drop` 的条目保留在库中，只在站点中折叠展示。
+
+## 判定评测
+
+评测集是带标签的 JSONL，每行包含 `url`、`title`、`source`、`categories`、`summary` 和 `label`（`keep` / `drop`）：
+
+```bash
+blog-aggregate eval-judge \
+  --dataset eval/judge.jsonl \
+  --model workbuddy/hy4flash \
+  --concurrency 4 \
+  --out-report reports/judge-eval.md
+```
+
+默认只使用 feed 元数据，方便离线、可重复比较；加 `--fetch-article` 会额外抓原文。命令输出总体准确率、keep / drop 的准确率、精确率、召回率，以及每个不一致条目的预期、预测、理由和 URL。`--limit N` 可先跑子集；`--out-report` 为 `.json` 时写 JSON，其他后缀写 Markdown。
+
+## launchd 每日判定
+
+`deploy/com.kurobaremu.blog-aggregator.judge.plist.example` 是每日 03:15 调用 `judge --push` 的模板，没有安装到 `~/Library/LaunchAgents`。使用时替换 `YOUR_USER` 和仓库路径，并确保 `~/Library/Logs`、`data-branch` 的父目录存在；模板依赖绝对路径的 `blog-aggregate`。安装 launchd 任务属于单独的系统变更，需要手动确认后执行：
+
+```bash
+cp deploy/com.kurobaremu.blog-aggregator.judge.plist.example \
+  ~/Library/LaunchAgents/com.kurobaremu.blog-aggregator.judge.plist
+launchctl bootstrap gui/"$(id -u)" \
+  ~/Library/LaunchAgents/com.kurobaremu.blog-aggregator.judge.plist
+```
+
 ## 定时发布到 GitHub Pages
 
 `.github/workflows/publish.yml` 每天 02:00、14:00 UTC（北京时间 10:00、22:00）运行，也可在 Actions 页手动触发。并发组 `blog-aggregator-publish` 固定为排队等待（`cancel-in-progress: false`），不会中断正在推送 `data` 分支的运行。
@@ -144,7 +202,7 @@ blog-aggregate publish \
 ## 测试
 
 ```bash
-python3 -m pytest
+PYTHONPATH=src:tests .venv/bin/python -m pytest
 ```
 
 默认测试完全离线。准确性测试读取 `tests/fixtures/` 里 25 个源当前实抓的原始响应作为夹具，实抓探测用例默认排除。期望的标题、链接和时间在 `tests/expect.py` 里单独提取：feed 用另一套 XML 解析，JSON 用字段路径，HTML 和 markdown 用正则。同一份 body 再交给聚合器解析，两边的 `title`、`url`、`published_at` 必须一致，而且标题和链接要能在原文里找到。日期归一化另有单元测试，不能代替这次夹具对比。

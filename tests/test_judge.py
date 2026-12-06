@@ -1,0 +1,736 @@
+import json
+import subprocess
+import threading
+import time
+from pathlib import Path
+
+import httpx
+
+import blog_aggregator.judge as judge_module
+from blog_aggregator import cli
+from blog_aggregator.catalog import Source, save_sources
+from blog_aggregator.collect import run_collect
+from blog_aggregator.judge import (
+    ArticleContent,
+    JudgeResponseError,
+    eval_judge,
+    fetch_article_text,
+    parse_judge_response,
+    run_judge,
+    write_eval_report,
+)
+from blog_aggregator.models import Entry
+from blog_aggregator.publish import (
+    DB_NAME,
+    VERDICTS_NAME,
+    commit_paths,
+    prepare_data_branch,
+)
+from blog_aggregator.site import build_site
+from blog_aggregator.store import Store
+from blog_aggregator.verdicts import load_verdicts
+
+FIRST = "2026-12-06T00:00:00Z"
+SECOND = "2026-12-07T00:00:00Z"
+
+
+class FakeLLM:
+    def __init__(
+        self,
+        *,
+        fail_urls: set[str] | None = None,
+        latency: float = 0.0,
+    ) -> None:
+        self.fail_urls = set(fail_urls or ())
+        self.latency = latency
+        self.calls: list[str] = []
+        self.active = 0
+        self.max_active = 0
+        self._lock = threading.Lock()
+
+    def ensure_available(self) -> None:
+        return None
+
+    def complete(self, *, system_prompt: str, user_prompt: str) -> str:
+        with self._lock:
+            self.calls.append(user_prompt)
+            self.active += 1
+            self.max_active = max(self.max_active, self.active)
+        try:
+            if self.latency:
+                time.sleep(self.latency)
+            if any(url in user_prompt for url in self.fail_urls):
+                raise JudgeResponseError("temporary parse failure")
+            return json.dumps(
+                {
+                    "verdict": "keep",
+                    "reason": "有深入的工程细节",
+                    "topics": ["database", "infrastructure"],
+                },
+                ensure_ascii=False,
+            )
+        finally:
+            with self._lock:
+                self.active -= 1
+
+
+def git(
+    args: list[str], cwd: Path, *, check: bool = True
+) -> subprocess.CompletedProcess[str]:
+    result = subprocess.run(
+        ["git", *args],
+        cwd=cwd,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
+    if check and result.returncode != 0:
+        raise AssertionError(
+            f"git {' '.join(args)} 失败: "
+            f"{(result.stderr or result.stdout).strip()}"
+        )
+    return result
+
+
+def make_remote_repo(
+    tmp_path: Path, source: Source
+) -> tuple[Path, Path, Path]:
+    bare = tmp_path / "remote.git"
+    repo = tmp_path / "repo"
+    git(["init", "--bare", str(bare)], cwd=tmp_path)
+    git(["init", "-b", "main", str(repo)], cwd=tmp_path)
+    git(["config", "user.name", "test"], cwd=repo)
+    git(["config", "user.email", "test@example.com"], cwd=repo)
+    if Path("/dev/null").exists():
+        git(["config", "core.hooksPath", "/dev/null"], cwd=repo)
+
+    sources_path = repo / "sources.toml"
+    save_sources(sources_path, (source,))
+    (repo / "README.md").write_text("test repo\n", encoding="utf-8")
+    git(["add", "."], cwd=repo)
+    git(["commit", "-m", "initial"], cwd=repo)
+    git(["remote", "add", "origin", str(bare)], cwd=repo)
+    git(["push", "origin", "main"], cwd=repo)
+    return bare, repo, sources_path
+
+
+def seed_data_branch(
+    repo: Path,
+    source: Source,
+    entries: list[Entry],
+    *,
+    verdicts: list[dict] | None = None,
+) -> Path:
+    data = prepare_data_branch(repo, repo / "seed-data")
+    with Store(data.path / DB_NAME) as store:
+        store.save_source_result(
+            source.id,
+            entries,
+            fetched_at=FIRST,
+        )
+    paths = [DB_NAME]
+    if verdicts is not None:
+        (data.path / VERDICTS_NAME).write_text(
+            "".join(
+                json.dumps(record, ensure_ascii=False) + "\n"
+                for record in verdicts
+            ),
+            encoding="utf-8",
+        )
+        paths.append(VERDICTS_NAME)
+    commit_paths(data, paths, message="seed data")
+    return data.path
+
+
+def remote_head(bare: Path) -> str:
+    return git(
+        ["rev-parse", "refs/heads/data"], cwd=bare
+    ).stdout.strip()
+
+
+def clone_data(bare: Path, dest: Path) -> Path:
+    git(
+        [
+            "clone",
+            "--quiet",
+            "--branch",
+            "data",
+            "--single-branch",
+            str(bare),
+            str(dest),
+        ],
+        cwd=dest.parent,
+    )
+    return dest
+
+
+def make_entry(index: int, *, source: str = "Alpha") -> Entry:
+    return Entry(
+        title=f"Article {index}",
+        url=f"https://alpha.example/{index}",
+        published_at="2026-12-01T00:00:00Z",
+        source=source,
+    )
+
+
+def test_fetch_article_text_and_feed_fallback() -> None:
+    article_html = b"""
+    <html>
+      <head>
+        <script>window.secret = "script noise";</script>
+        <style>.hidden { display: none; }</style>
+      </head>
+      <body>
+        <header>site header noise</header>
+        <nav>navigation noise</nav>
+        <article>
+          <h1>Designing a replicated database</h1>
+          <p>We compare quorum writes with asynchronous replication.</p>
+        </article>
+        <footer>footer noise</footer>
+      </body>
+    </html>
+    """
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if "http-error" in str(request.url):
+            return httpx.Response(503)
+        if "empty" in str(request.url):
+            return httpx.Response(
+                200,
+                content=b"<html><script>nothing</script></html>",
+            )
+        if "bad-encoding" in str(request.url):
+            return httpx.Response(200, content=b"\xff\xfe\xfa")
+        return httpx.Response(200, content=article_html)
+
+    http = httpx.Client(transport=httpx.MockTransport(handler))
+    content = fetch_article_text(
+        "https://example.com/article",
+        title="Replication",
+        summary="<p>Summary &amp; details</p>",
+        categories=("Databases", "Infrastructure"),
+        http_client=http,
+    )
+
+    assert content.input_source == "article"
+    assert "Designing a replicated database" in content.text
+    assert "quorum writes" in content.text
+    for noise in ("script noise", "site header noise", "navigation noise"):
+        assert noise not in content.text
+
+    for url in (
+        "https://example.com/http-error",
+        "https://example.com/empty",
+        "https://example.com/bad-encoding",
+    ):
+        fallback = fetch_article_text(
+            url,
+            title="Fallback title",
+            summary="<p>Summary &amp; details</p>",
+            categories=("Databases", "Infrastructure"),
+            http_client=http,
+        )
+        assert fallback.input_source == "feed"
+        assert "标题：Fallback title" in fallback.text
+        assert "Summary & details" in fallback.text
+        assert "Databases、Infrastructure" in fallback.text
+
+    decision = parse_judge_response(
+        """
+        ```json
+        {"verdict": "DROP", "reason": "发布公告",
+         "topics": ["release", "product", "cloud", "ignored"]}
+        ```
+        """,
+        input_source="article",
+    )
+    assert decision.verdict == "drop"
+    assert decision.topics == ("release", "product", "cloud")
+
+
+def test_run_judge_is_resumable_and_skips_imported_backfill(
+    tmp_path: Path,
+) -> None:
+    db_path = tmp_path / "entries.db"
+    verdicts_path = tmp_path / "verdicts.jsonl"
+    legacy = Source(
+        id="legacy",
+        name="Legacy",
+        kind="feed",
+        url="https://legacy.example/feed",
+        judge_backfill=True,
+    )
+    imported = Source(
+        id="imported",
+        name="Imported",
+        kind="feed",
+        url="https://imported.example/feed",
+        judge_backfill=False,
+    )
+    legacy_entries = [
+        Entry(
+            f"Legacy {index}",
+            f"https://legacy.example/{index}",
+            "2026-12-01T00:00:00Z",
+            "Legacy",
+        )
+        for index in range(6)
+    ]
+    imported_entries = [
+        Entry(
+            f"Imported {index}",
+            f"https://imported.example/{index}",
+            "2026-12-01T00:00:00Z",
+            "Imported",
+        )
+        for index in range(2)
+    ]
+
+    def fetcher(source: Source) -> list[Entry]:
+        return (
+            legacy_entries if source.id == "legacy" else imported_entries
+        )
+
+    run_collect(
+        db_path,
+        sources=(legacy, imported),
+        fetcher=fetcher,
+        now=FIRST,
+        max_workers=2,
+    )
+    bad_url = "https://legacy.example/3"
+    fake = FakeLLM(fail_urls={bad_url}, latency=0.03)
+
+    def article_fetcher(document) -> ArticleContent:
+        return ArticleContent(
+            text=f"正文 {document.url}",
+            input_source="article",
+        )
+
+    first = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(legacy, imported),
+        model="fake-model",
+        concurrency=4,
+        magpie_client=fake,
+        article_fetcher=article_fetcher,
+    )
+
+    assert first.candidates == 6
+    assert first.written == 5
+    assert len(first.errors) == 1
+    assert 2 <= fake.max_active <= 4
+    first_lines = verdicts_path.read_text(encoding="utf-8").splitlines()
+    assert len(first_lines) == 5
+    records = [json.loads(line) for line in first_lines]
+    for record in records:
+        assert record["verdict"] == "keep"
+        assert 1 <= len(record["topics"]) <= 3
+        assert record["model"] == "fake-model"
+        assert record["prompt_version"] == "v1"
+        assert record["input_source"] == "article"
+        assert record["judged_at"]
+    assert all("imported.example" not in prompt for prompt in fake.calls)
+    assert bad_url not in load_verdicts(verdicts_path)
+
+    with verdicts_path.open("a", encoding="utf-8") as handle:
+        handle.write('{"url":"interrupted-partial-line"')
+
+    fake.fail_urls.clear()
+    fake.calls.clear()
+    fake.max_active = 0
+    second = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(legacy, imported),
+        model="fake-model",
+        concurrency=4,
+        magpie_client=fake,
+        article_fetcher=article_fetcher,
+    )
+
+    assert second.candidates == 1
+    assert second.written == 1
+    assert second.errors == ()
+    assert len(fake.calls) == 1
+    assert bad_url in fake.calls[0]
+    final = load_verdicts(verdicts_path)
+    assert {verdict.url for verdict in final.values()} == {
+        entry.url for entry in legacy_entries
+    }
+    assert len(final) == 6
+    assert json.loads(verdicts_path.read_text(encoding="utf-8").splitlines()[-1])
+
+
+def test_magpie_unavailable_exits_without_push_or_verdict_change(
+    tmp_path: Path, monkeypatch, capsys
+) -> None:
+    source = Source(
+        id="alpha",
+        name="Alpha",
+        kind="feed",
+        url="https://alpha.example/feed",
+        judge_backfill=True,
+    )
+    bare, repo, sources_path = make_remote_repo(tmp_path, source)
+    first_entry = make_entry(1)
+    second_entry = make_entry(2)
+    seed = seed_data_branch(
+        repo,
+        source,
+        [first_entry, second_entry],
+        verdicts=[
+            {
+                "url": first_entry.url,
+                "verdict": "keep",
+                "reason": "工程文章",
+            }
+        ],
+    )
+    before = remote_head(bare)
+    verdicts_before = (seed / VERDICTS_NAME).read_text(encoding="utf-8")
+
+    def connect_error(request: httpx.Request) -> httpx.Response:
+        raise httpx.ConnectError("connection refused", request=request)
+
+    real_client = judge_module.MagpieClient
+    transport = httpx.MockTransport(connect_error)
+
+    def unavailable_client(**kwargs):
+        return real_client(**kwargs, transport=transport)
+
+    monkeypatch.setattr(
+        judge_module, "MagpieClient", unavailable_client
+    )
+
+    code = cli.main(
+        [
+            "judge",
+            "--repo",
+            str(repo),
+            "--data-dir",
+            str(repo / "judge-data"),
+            "--sources",
+            str(sources_path),
+            "--push",
+        ]
+    )
+
+    captured = capsys.readouterr()
+    assert code == 2
+    assert "magpie 不可用" in captured.err
+    assert remote_head(bare) == before
+    judge_worktree = repo / "judge-data"
+    assert (
+        judge_worktree / VERDICTS_NAME
+    ).read_text(encoding="utf-8") == verdicts_before
+    assert len(load_verdicts(judge_worktree / VERDICTS_NAME)) == 1
+
+
+def test_judge_data_branch_pushes_only_verdicts(
+    tmp_path: Path, monkeypatch, capsys
+) -> None:
+    source = Source(
+        id="alpha",
+        name="Alpha",
+        kind="feed",
+        url="https://alpha.example/feed",
+        judge_backfill=True,
+    )
+    bare, repo, sources_path = make_remote_repo(tmp_path, source)
+    entries = [make_entry(1), make_entry(2)]
+    seed_data_branch(repo, source, entries)
+    seed_head = remote_head(bare)
+    fake = FakeLLM()
+
+    def fake_client(**kwargs):
+        return fake
+
+    def fake_article(url, **kwargs):
+        return ArticleContent("从原文提取的工程内容", "article")
+
+    monkeypatch.setattr(judge_module, "MagpieClient", fake_client)
+    monkeypatch.setattr(
+        judge_module, "fetch_article_text", fake_article
+    )
+
+    code = cli.main(
+        [
+            "judge",
+            "--repo",
+            str(repo),
+            "--data-dir",
+            str(repo / "judge-data"),
+            "--sources",
+            str(sources_path),
+            "--push",
+        ]
+    )
+
+    captured = capsys.readouterr()
+    assert code == 0
+    payload = json.loads(captured.out)
+    assert payload["mode"] == "data"
+    assert payload["written"] == 2
+    assert payload["pushed"] is True
+    assert remote_head(bare) != seed_head
+
+    clone = clone_data(bare, tmp_path / "data-clone")
+    assert (clone / DB_NAME).is_file()
+    verdicts = load_verdicts(clone / VERDICTS_NAME)
+    assert set(verdicts) == {entry.url for entry in entries}
+    assert all(
+        verdict.input_source == "article"
+        for verdict in verdicts.values()
+    )
+    changed = git(
+        ["show", "--name-only", "--pretty=format:", "HEAD"],
+        cwd=clone,
+    ).stdout.split()
+    assert changed == [VERDICTS_NAME]
+
+
+def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
+    db_path = tmp_path / "entries.db"
+    verdicts_path = tmp_path / "verdicts.jsonl"
+    out_dir = tmp_path / "site"
+    source = Source(
+        id="alpha",
+        name="Alpha Engineering",
+        kind="feed",
+        url="https://alpha.example/feed",
+        judge_backfill=False,
+    )
+    seed = make_entry(0)
+    keep = Entry(
+        "Keep Database Internals",
+        "https://alpha.example/keep",
+        "2026-12-07T00:00:00Z",
+        "Alpha Engineering",
+        summary="B-tree and WAL implementation details.",
+        categories=("Databases",),
+    )
+    drop = Entry(
+        "Drop Product Announcement",
+        "https://alpha.example/drop",
+        "2026-12-07T01:00:00Z",
+        "Alpha Engineering",
+        summary="A shiny new product is available.",
+        categories=("Product",),
+    )
+
+    def first_fetcher(source: Source) -> list[Entry]:
+        return [seed]
+
+    def second_fetcher(source: Source) -> list[Entry]:
+        return [keep, drop]
+
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=first_fetcher,
+        now=FIRST,
+        max_workers=1,
+    )
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=second_fetcher,
+        now=SECOND,
+        max_workers=1,
+    )
+
+    class SiteLLM:
+        def ensure_available(self) -> None:
+            return None
+
+        def complete(
+            self, *, system_prompt: str, user_prompt: str
+        ) -> str:
+            if "Product Announcement" in user_prompt:
+                return json.dumps(
+                    {
+                        "verdict": "drop",
+                        "reason": "产品发布公告",
+                        "topics": ["release"],
+                    },
+                    ensure_ascii=False,
+                )
+            return json.dumps(
+                {
+                    "verdict": "keep",
+                    "reason": "数据库内核细节充分",
+                    "topics": ["database", "storage"],
+                },
+                ensure_ascii=False,
+            )
+
+    result = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(source,),
+        model="fake-model",
+        magpie_client=SiteLLM(),
+        article_fetcher=lambda document: ArticleContent(
+            text=f"{document.title} {document.summary or ''}",
+            input_source="feed",
+        ),
+    )
+    assert result.written == 2
+
+    build_site(
+        db_path,
+        out_dir,
+        verdicts_path=verdicts_path,
+        sources=(source,),
+    )
+
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert keep.title in index
+    assert drop.title not in index
+    assert "未判定" not in index
+    assert "database" in index
+    assert "storage" in index
+
+    page = (out_dir / "sources" / "alpha.html").read_text(
+        encoding="utf-8"
+    )
+    details_at = page.index("<details")
+    assert page.index(drop.title) > details_at
+    assert "产品发布公告" in page
+    assert "fake-model" in page
+    assert "v1" in page
+    assert "输入 feed" in page
+
+
+def test_eval_judge_reports_accuracy_and_mismatches(
+    tmp_path: Path,
+) -> None:
+    dataset = tmp_path / "eval.jsonl"
+    records = [
+        {
+            "url": "https://eval.example/keep-1",
+            "title": "Keep Database Internals",
+            "source": "Eval",
+            "categories": ["Databases"],
+            "summary": "Deep storage engine details.",
+            "label": "keep",
+        },
+        {
+            "url": "https://eval.example/keep-2",
+            "title": "Keep Product Marketing",
+            "source": "Eval",
+            "categories": ["Engineering"],
+            "summary": "Mostly a product launch.",
+            "label": "keep",
+        },
+        {
+            "url": "https://eval.example/drop-1",
+            "title": "Drop Release Announcement",
+            "source": "Eval",
+            "categories": ["Product"],
+            "summary": "New release is available.",
+            "label": "drop",
+        },
+        {
+            "url": "https://eval.example/drop-2",
+            "title": "Drop Changelog",
+            "source": "Eval",
+            "categories": ["Product"],
+            "summary": "Patch notes for version 2.",
+            "label": "drop",
+        },
+    ]
+    dataset.write_text(
+        "".join(
+            json.dumps(record, ensure_ascii=False) + "\n"
+            for record in records
+        ),
+        encoding="utf-8",
+    )
+
+    class EvalLLM:
+        def __init__(self) -> None:
+            self.prompts: list[str] = []
+
+        def ensure_available(self) -> None:
+            return None
+
+        def complete(
+            self, *, system_prompt: str, user_prompt: str
+        ) -> str:
+            self.prompts.append(user_prompt)
+            if "Keep Database Internals" in user_prompt:
+                return (
+                    "```json\n"
+                    '{"verdict":"keep","reason":"数据库细节",'
+                    '"topics":["database"]}\n```'
+                )
+            if "Keep Product Marketing" in user_prompt:
+                return json.dumps(
+                    {
+                        "verdict": "drop",
+                        "reason": "营销稿",
+                        "topics": ["marketing"],
+                    },
+                    ensure_ascii=False,
+                )
+            if "Drop Release Announcement" in user_prompt:
+                return json.dumps(
+                    {
+                        "verdict": "drop",
+                        "reason": "发布公告",
+                        "topics": ["release"],
+                    },
+                    ensure_ascii=False,
+                )
+            return json.dumps(
+                {
+                    "verdict": "drop",
+                    "reason": "changelog",
+                    "topics": ["release"],
+                },
+                ensure_ascii=False,
+            )
+
+    fake = EvalLLM()
+    report = eval_judge(
+        dataset,
+        model="fake-model",
+        magpie_client=fake,
+        concurrency=4,
+    )
+
+    assert report.total == 4
+    assert report.completed == 4
+    assert report.accuracy == 0.75
+    assert report.labels["keep"].accuracy == 0.5
+    assert report.labels["keep"].precision == 1.0
+    assert report.labels["keep"].recall == 0.5
+    assert report.labels["drop"].accuracy == 1.0
+    assert report.labels["drop"].precision == 2 / 3
+    assert report.labels["drop"].recall == 1.0
+    assert len(report.mismatches) == 1
+    mismatch = report.mismatches[0]
+    assert mismatch.expected == "keep"
+    assert mismatch.predicted == "drop"
+    assert mismatch.reason == "营销稿"
+    assert mismatch.title == "Keep Product Marketing"
+    assert report.errors == ()
+    assert all("摘要：" in prompt for prompt in fake.prompts)
+    assert all("分类：" in prompt for prompt in fake.prompts)
+
+    markdown_path = write_eval_report(
+        report, tmp_path / "report.md"
+    )
+    markdown = markdown_path.read_text(encoding="utf-8")
+    assert "总体准确率：75.0%" in markdown
+    assert "Keep Product Marketing" in markdown
+    assert "营销稿" in markdown
+    json_path = write_eval_report(report, tmp_path / "report.json")
+    payload = json.loads(json_path.read_text(encoding="utf-8"))
+    assert payload["accuracy"] == 0.75
+    assert payload["mismatches"][0]["expected"] == "keep"

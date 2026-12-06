@@ -92,8 +92,13 @@ def prepare_data_branch(
     *,
     remote: str = DEFAULT_REMOTE,
     branch: str = DEFAULT_BRANCH,
+    create_if_missing: bool = True,
 ) -> DataBranch:
-    """把 data 分支检出到独立 worktree；远端不存在时创建孤儿分支。"""
+    """把 data 分支检出到独立 worktree。
+
+    默认在远端分支不存在时创建孤儿分支；judge 等只写任务传
+    `create_if_missing=False`，避免误建没有 `entries.db` 的空分支。
+    """
     repo_path = Path(repo).expanduser().resolve()
     worktree = Path(workdir).expanduser()
     if not worktree.is_absolute():
@@ -155,6 +160,11 @@ def prepare_data_branch(
         )
         created = False
     else:
+        if not create_if_missing:
+            raise PublishError(
+                f"远端 {remote}/{branch} 分支不存在，"
+                "请先运行 publish 创建 data 分支"
+            )
         local_branch = _git(
             ["rev-parse", "--verify", "--quiet", f"refs/heads/{branch}"],
             cwd=repo_path,
@@ -229,16 +239,35 @@ def _push_with_retry(data: DataBranch, *, attempts: int = 3) -> str:
     raise PublishError(f"推送 data 分支失败: {last_error}")
 
 
-def commit_data_branch(data: DataBranch, *, message: str) -> str | None:
-    """只提交 entries.db；没有变化时返回 None。"""
-    _git(["add", "--", DB_NAME], cwd=data.path)
+def commit_paths(
+    data: DataBranch,
+    paths: Sequence[str | Path],
+    *,
+    message: str,
+    push: bool = True,
+) -> str | None:
+    """只提交指定路径；没有变化时返回 None。
+
+    `push=False` 时只创建本地提交，供需要分阶段处理的调用方使用。
+    """
+    relative_paths = [str(path) for path in paths]
+    if not relative_paths:
+        return None
+    _git(["add", "--", *relative_paths], cwd=data.path)
     status = _git(
-        ["status", "--porcelain", "--", DB_NAME], cwd=data.path
+        ["status", "--porcelain", "--", *relative_paths], cwd=data.path
     )
     if not status.stdout.strip():
         return None
-    _git(["commit", "-m", message, "--", DB_NAME], cwd=data.path)
+    _git(["commit", "-m", message, "--", *relative_paths], cwd=data.path)
+    if not push:
+        return _git(["rev-parse", "HEAD"], cwd=data.path).stdout.strip()
     return _push_with_retry(data)
+
+
+def commit_data_branch(data: DataBranch, *, message: str) -> str | None:
+    """只提交 entries.db；没有变化时返回 None。"""
+    return commit_paths(data, (DB_NAME,), message=message)
 
 
 def render_summary(
