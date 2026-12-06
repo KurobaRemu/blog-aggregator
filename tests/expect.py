@@ -205,7 +205,7 @@ def expect_oceanbase(body: bytes) -> list[dict[str, str]]:
     seen: set[str] = set()
     headings = list(
         re.finditer(
-            r"\[#{2,3}\s+([^\n\]]+)[^\]]*\]\((https://www\.oceanbase\.com/blog/\d+)\)",
+            r"\[#{2,3}\s+([^\n\]]+)[^\]]*\]\((https://www\.oceanbase\.com/blog/[A-Za-z0-9][A-Za-z0-9-]*)\)",
             text,
             re.S,
         )

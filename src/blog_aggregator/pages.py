@@ -33,7 +33,7 @@ _UBER_DATE = re.compile(
     r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}"
 )
 _OCEANBASE_ARTICLE = re.compile(
-    r"\[#{2,3}\s+(.+?)\]\((https://www\.oceanbase\.com/blog/\d+)\)",
+    r"\[#{2,3}\s+(.+?)\]\((https://www\.oceanbase\.com/blog/[A-Za-z0-9][A-Za-z0-9-]*)\)",
     re.S,
 )
 _CHINESE_DATE = re.compile(r"20\d{2}年\d{1,2}月\d{1,2}日")

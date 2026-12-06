@@ -39,7 +39,13 @@ python3 -m blog_aggregator
 python3 -m pytest
 ```
 
-准确性测试会自己请求每个源，把原始响应写到 `tests/captured/`。期望的标题、链接和时间在 `tests/expect.py` 里单独提取：feed 用另一套 XML 解析，JSON 用字段路径，HTML 和 markdown 用正则。同一份 body 再交给聚合器解析，两边的 `title`、`url`、`published_at` 必须一致，而且标题和链接要能在原文里找到。日期归一化另有单元测试，不能代替这次实抓对比。
+默认测试完全离线。准确性测试读取 `tests/fixtures/` 里 25 个源当前实抓的原始响应作为夹具，实抓探测用例默认排除。期望的标题、链接和时间在 `tests/expect.py` 里单独提取：feed 用另一套 XML 解析，JSON 用字段路径，HTML 和 markdown 用正则。同一份 body 再交给聚合器解析，两边的 `title`、`url`、`published_at` 必须一致，而且标题和链接要能在原文里找到。日期归一化另有单元测试，不能代替这次夹具对比。
+
+实抓探测需要显式启用，只运行需要联网的用例，并把原始响应写到 `tests/captured/`：
+
+```bash
+python3 -m pytest --live
+```
 
 站点如果返回 403、5xx 或验证页，对应用例会失败，不会改成跳过。
 

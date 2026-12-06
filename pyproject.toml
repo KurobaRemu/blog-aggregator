@@ -25,3 +25,5 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src", "tests"]
+markers = ["live: 需要联网的实抓探测"]
+addopts = "-m 'not live'"

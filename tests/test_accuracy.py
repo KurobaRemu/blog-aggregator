@@ -1,4 +1,4 @@
-"""每个源抓一次真实响应，用独立提取的期望值和聚合器解析结果对比。"""
+"""用独立提取的期望值和聚合器解析结果对比，离线读夹具，实抓需 --live。"""
 
 import html
 import re
@@ -32,6 +32,7 @@ from expect import (
     expect_volcengine,
 )
 
+FIXTURES = Path(__file__).parent / "fixtures"
 CAPTURE = Path(__file__).parent / "captured"
 HEADERS = {
     "User-Agent": (
@@ -223,26 +224,39 @@ def _readable_body(raw: str) -> str:
     return re.sub(r"\s+", " ", text)
 
 
+def _compare_mimo(spec: dict, page: bytes, bundle: bytes, script: str) -> None:
+    html_text = page.decode("utf-8", "replace")
+    assert find_mimo_script_urls(html_text)[0] == script
+    _compare(expect_mimo(bundle), parse_mimo_js(bundle), bundle, spec["name"])
+
+
 @pytest.mark.parametrize("source_id", list(SPECS))
 def test_source_accuracy(source_id: str):
     spec = SPECS[source_id]
     if spec["kind"] == "mimo":
-        _check_mimo(spec)
+        page = (FIXTURES / "mimo-page.body").read_bytes()
+        bundle = (FIXTURES / "mimo-bundle.body").read_bytes()
+        _compare_mimo(spec, page, bundle, expect_mimo_script(page.decode("utf-8", "replace")))
+        return
+    body = (FIXTURES / f"{source_id}.body").read_bytes()
+    _compare(spec["expect"](body), spec["parse"](body), body, spec["name"])
+
+
+@pytest.mark.live
+@pytest.mark.parametrize("source_id", list(SPECS))
+def test_live_source_accuracy(source_id: str):
+    spec = SPECS[source_id]
+    if spec["kind"] == "mimo":
+        status, page = _request(spec["url"])
+        _save("mimo-page", page)
+        _reject_block("mimo", status, page)
+        script = expect_mimo_script(page.decode("utf-8", "replace"))
+        bundle_status, bundle = _request(script)
+        _save("mimo-bundle", bundle)
+        _reject_block("mimo-bundle", bundle_status, bundle)
+        _compare_mimo(spec, page, bundle, script)
         return
     status, body = _request(spec["url"])
     _save(source_id, body)
     _reject_block(source_id, status, body)
     _compare(spec["expect"](body), spec["parse"](body), body, spec["name"])
-
-
-def _check_mimo(spec: dict) -> None:
-    status, page = _request(spec["url"])
-    _save("mimo-page", page)
-    _reject_block("mimo", status, page)
-    html_text = page.decode("utf-8", "replace")
-    script = expect_mimo_script(html_text)
-    assert find_mimo_script_urls(html_text)[0] == script
-    bundle_status, bundle = _request(script)
-    _save("mimo-bundle", bundle)
-    _reject_block("mimo-bundle", bundle_status, bundle)
-    _compare(expect_mimo(bundle), parse_mimo_js(bundle), bundle, spec["name"])
