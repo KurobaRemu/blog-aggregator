@@ -1008,7 +1008,12 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert keep.title in index
     assert drop.title not in index
-    assert "未判定" not in index
+    assert make_entry(0).title in index
+    assert "未判定" in index
+    assert "存量" not in index
+    assert index.count('<ol class="entries">') == 1
+    assert "day-group" not in index
+    assert "<script" not in index
     assert "database" in index
     assert "storage" in index
 

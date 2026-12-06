@@ -11,6 +11,7 @@ from blog_aggregator import cli
 from blog_aggregator.catalog import (
     SOURCES,
     Source,
+    apply_category_filters,
     parse_source_body,
     source_by_id,
 )
@@ -19,9 +20,11 @@ from blog_aggregator.models import Entry
 from blog_aggregator.site import build_site
 from blog_aggregator.site import (
     BROWSE_JS,
+    EntryRecord,
     _build_name_table,
     _normalize_name,
     sort_browse_entries,
+    sort_home_entries,
 )
 from blog_aggregator.store import Store
 from blog_aggregator.verdicts import load_verdicts
@@ -132,7 +135,7 @@ class LinkCollector(HTMLParser):
                 self.hrefs.append(value)
 
 
-def test_build_creates_pages_and_home_excludes_backfill(tmp_path):
+def test_build_creates_pages_and_home_includes_backfill(tmp_path):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
     source = source_by_id("netflix")
@@ -177,7 +180,10 @@ def test_build_creates_pages_and_home_excludes_backfill(tmp_path):
 
     result = build(db_path, out_dir)
 
-    assert result.home_entries == 1
+    backfill_titles = [
+        html.escape(entry.title, quote=True) for entry in fixture_entries(source)
+    ]
+    assert result.home_entries == len(backfill_titles) + 2
     assert (out_dir / "index.html").is_file()
     assert (out_dir / "style.css").is_file()
     assert (out_dir / "sources" / "index.html").is_file()
@@ -197,12 +203,201 @@ def test_build_creates_pages_and_home_excludes_backfill(tmp_path):
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     page = (out_dir / "sources" / "netflix.html").read_text(encoding="utf-8")
     assert "Fresh Netflix Post" in index
+    assert "Extra Source Post" in index
+    assert '<h1>全部文章</h1>' in index
+    assert f"共 {result.home_entries} 篇 · 按发布时间倒序展示全部可见文章；" in index
+    assert index.count('<ol class="entries">') == 1
+    assert "day-group" not in index
+    assert "<script" not in index
+    assert "存量" not in index
+    assert "加载更多" not in index
     assert 'href="./sources/netflix.html"' in index
     assert 'href="./sources/index.html"' in index
-    for entry in fixture_entries(source):
-        assert html.escape(entry.title, quote=True) not in index
-        assert html.escape(entry.title, quote=True) in page
+    for title in backfill_titles:
+        assert title in index
+        assert title in page
     assert "存量" in page
+
+
+def test_home_flat_timeline_order_and_visibility(tmp_path):
+    db_path = tmp_path / "entries.db"
+    out_dir = tmp_path / "site"
+    verdicts_path = tmp_path / "verdicts.jsonl"
+    with Store(db_path) as store:
+        store.save_source_result(
+            "alpha",
+            [
+                Entry(
+                    "Backfill Newest",
+                    "https://example.com/backfill-newest",
+                    "2026-12-09T00:00:00Z",
+                    "Alpha",
+                ),
+                Entry(
+                    "Backfill Same Date B",
+                    "https://example.com/backfill-same-b",
+                    "2026-12-07T00:00:00Z",
+                    "Alpha",
+                ),
+                Entry(
+                    "Backfill No Date",
+                    "https://example.com/backfill-no-date",
+                    "",
+                    "Alpha",
+                ),
+            ],
+            fetched_at=FIRST,
+        )
+        store.save_source_result(
+            "alpha",
+            [
+                Entry(
+                    "Fresh Same Date A",
+                    "https://example.com/fresh-same-a",
+                    "2026-12-07T00:00:00Z",
+                    "Alpha",
+                ),
+                Entry(
+                    "Fresh Tie A",
+                    "https://example.com/a-tie",
+                    "2026-12-06T00:00:00Z",
+                    "Alpha",
+                ),
+                Entry(
+                    "Fresh Tie B",
+                    "https://example.com/b-tie",
+                    "2026-12-06T00:00:00Z",
+                    "Alpha",
+                ),
+                Entry(
+                    "Fresh No Date",
+                    "https://example.com/fresh-no-date",
+                    "",
+                    "Alpha",
+                ),
+                Entry(
+                    "Filtered Post",
+                    "https://example.com/filtered",
+                    "2026-12-10T00:00:00Z",
+                    "Alpha",
+                    filter_reason="category:Product",
+                ),
+                Entry(
+                    "Dropped Post",
+                    "https://example.com/dropped",
+                    "2026-12-11T00:00:00Z",
+                    "Alpha",
+                ),
+            ],
+            fetched_at=SECOND,
+        )
+    verdicts_path.write_text(
+        verdict_lines(
+            {
+                "url": "https://example.com/dropped",
+                "verdict": "drop",
+                "reason": "marketing",
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    result = build(db_path, out_dir, verdicts_path)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    expected = [
+        "Backfill Newest",
+        "Fresh Same Date A",
+        "Backfill Same Date B",
+        "Fresh Tie A",
+        "Fresh Tie B",
+        "Fresh No Date",
+        "Backfill No Date",
+    ]
+    assert result.home_entries == len(expected)
+    assert result.browse_entries == len(expected)
+    positions = [index.index(title) for title in expected]
+    assert positions == sorted(positions)
+    assert 'datetime="2026-12-09T00:00:00Z"' in index
+    assert "<script" not in index
+    assert "存量" not in index
+    assert "day-group" not in index
+    assert index.count('<ol class="entries">') == 1
+    for title in ("Filtered Post", "Dropped Post"):
+        assert title not in index
+    assert "共 7 篇 · 按发布时间倒序展示全部可见文章；" in index
+    for document in (index, (out_dir / "style.css").read_text(encoding="utf-8")):
+        assert "day-group" not in document
+        assert "day-heading" not in document
+    assert "未判定" in index
+
+
+def test_home_sort_entries_stable():
+    base = dict(
+        title="",
+        source_id="alpha",
+        backfill=False,
+        summary=None,
+        categories=(),
+        filter_reason=None,
+    )
+    entries = [
+        EntryRecord(
+            url="https://example.com/no-date-old",
+            published_at="",
+            first_seen_at=FIRST,
+            **base,
+        ),
+        EntryRecord(
+            url="https://example.com/no-date-new",
+            published_at="",
+            first_seen_at=SECOND,
+            **base,
+        ),
+        EntryRecord(
+            url="https://example.com/b",
+            published_at="2026-12-08T00:00:00Z",
+            first_seen_at=FIRST,
+            **base,
+        ),
+        EntryRecord(
+            url="https://example.com/c",
+            published_at="2026-12-06T00:00:00Z",
+            first_seen_at=SECOND,
+            **base,
+        ),
+        EntryRecord(
+            url="https://example.com/z-tie",
+            published_at="2026-12-06T00:00:00Z",
+            first_seen_at=SECOND,
+            **base,
+        ),
+        EntryRecord(
+            url="https://example.com/a-tie",
+            published_at="2026-12-06T00:00:00Z",
+            first_seen_at=SECOND,
+            **base,
+        ),
+    ]
+    assert [entry.url.rsplit("/", 1)[-1] for entry in sort_home_entries(entries)] == [
+        "b",
+        "a-tie",
+        "c",
+        "z-tie",
+        "no-date-new",
+        "no-date-old",
+    ]
+
+
+def test_home_empty_state(tmp_path):
+    db_path = tmp_path / "entries.db"
+    out_dir = tmp_path / "site"
+    result = build_site(db_path, out_dir, sources=())
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert result.home_entries == 0
+    assert "<h1>全部文章</h1>" in index
+    assert "共 0 篇 · 按发布时间倒序展示全部可见文章；" in index
+    assert '<p class="empty">还没有可展示的条目。</p>' in index
+    assert '<ol class="entries">' not in index
 
 
 def test_build_removes_stale_fragment_directories(tmp_path):
@@ -320,12 +515,19 @@ def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
 
     result = build(db_path, out_dir, verdicts_path)
 
-    assert result.home_entries == 1
+    assert result.home_entries == 8
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert "ZZZ Keep This Post" in index
+    for entry in apply_category_filters(source, fixture_entries(source)):
+        if entry.filter_reason is None:
+            assert html.escape(entry.title, quote=True) in index
     assert "ZZZ Product Launch Post" not in index
     assert "ZZZ Drop This Post" not in index
-    assert "未判定" not in index
+    assert "未判定" in index
+    assert "存量" not in index
+    assert index.count('<ol class="entries">') == 1
+    assert "day-group" not in index
+    assert "<script" not in index
     assert "storage" in index
     assert "backend" in index
     assert "databricks" in index
@@ -849,6 +1051,10 @@ def test_static_pages_have_no_scripts_and_topic_links(tmp_path):
         assert "按分类筛选" not in document
         assert "tags/" not in document
         assert "categories/" not in document
+    assert "存量" not in home
+    assert "day-group" not in home
+    assert home.count('<ol class="entries">') == 1
+    assert "<h1>全部文章</h1>" in home
     encoded = quote("性能优化", safe="")
     assert f'./browse.html?tag={encoded}' in home
     assert f'../browse.html?tag={encoded}' in source_page

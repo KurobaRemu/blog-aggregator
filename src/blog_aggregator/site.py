@@ -11,7 +11,6 @@ from collections import defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
-from itertools import groupby
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
@@ -389,10 +388,10 @@ def _sort_by_url(entries: Sequence[EntryRecord]) -> list[EntryRecord]:
 
 
 def sort_home_entries(entries: Sequence[EntryRecord]) -> list[EntryRecord]:
-    """first_seen_at DESC，其次 published_at DESC，最后 url ASC。"""
+    """published_at DESC（空日期置末），其次 first_seen_at DESC，最后 url ASC。"""
     ordered = _sort_by_url(entries)
-    ordered.sort(key=lambda entry: entry.published_at, reverse=True)
     ordered.sort(key=lambda entry: entry.first_seen_at, reverse=True)
+    ordered.sort(key=lambda entry: entry.published_at, reverse=True)
     return ordered
 
 
@@ -523,20 +522,8 @@ def build_site(
         for info in source_infos
     ]
 
-    home_entries = sort_home_entries(
-        [
-            entry
-            for entry in entries
-            if not entry.backfill and _is_kept_visible(entry, verdicts)
-        ]
-    )
-    days = tuple(
-        (day, tuple(group))
-        for day, group in groupby(
-            home_entries, key=lambda entry: entry.first_seen_at[:10]
-        )
-    )
     visible = [entry for entry in entries if _is_kept_visible(entry, verdicts)]
+    home_entries = sort_home_entries(visible)
     tag_memberships = [
         (entry, topic)
         for entry in visible
@@ -564,7 +551,7 @@ def build_site(
 
     (out / "style.css").write_text(STYLE_CSS, encoding="utf-8")
     (out / "index.html").write_text(
-        _render_home(days, views, verdicts), encoding="utf-8"
+        _render_home(home_entries, views, verdicts), encoding="utf-8"
     )
     (sources_dir / "index.html").write_text(
         _render_sources_index(views, links=SOURCES_LINKS), encoding="utf-8"
@@ -832,28 +819,21 @@ def _filtered_entry_item(
 
 
 def _render_home(
-    days: Sequence[tuple[str, Sequence[EntryRecord]]],
+    entries: Sequence[EntryRecord],
     views: Sequence[SourceView],
     verdicts: dict[str, Verdict],
 ) -> str:
     info_by_id = {view.info.id: view.info for view in views}
     page_by_id = {view.info.id: view.page_name for view in views}
     parts: list[str] = [
-        "<h1>最新文章</h1>",
-        '<p class="lede">按首次发现时间（UTC）分日；存量、分类过滤和 '
-        "LLM drop 条目只在按源浏览页出现。</p>",
+        "<h1>全部文章</h1>",
+        f'<p class="lede">共 {len(entries)} 篇 · 按发布时间倒序展示全部可见文章；'
+        "分类过滤与 LLM drop 条目在按源浏览页折叠展示。</p>",
     ]
-    if not days:
+    if not entries:
         parts.append('<p class="empty">还没有可展示的条目。</p>')
-    for day, entries in days:
-        label = day or "未知日期"
-        datetime_attr = f' datetime="{_esc(day)}"' if day else ""
-        parts.append('<section class="day-group">')
-        parts.append(
-            f'<h2 class="day-heading"><time{datetime_attr}>{_esc(label)}'
-            '</time><span class="tz">UTC</span></h2>'
-        )
-        parts.append('<ol class="entries">')
+    else:
+        items: list[str] = []
         for entry in entries:
             info = info_by_id.get(entry.source_id)
             source_name = info.name if info is not None else entry.source_id
@@ -863,15 +843,14 @@ def _render_home(
                 if page_name is not None
                 else "../index.html"
             )
-            parts.append(
+            items.append(
                 _entry_list_item(
                     entry,
                     verdicts.get(entry.url),
                     source_link=(source_name, source_href),
                 )
             )
-        parts.append("</ol>")
-        parts.append("</section>")
+        parts.append(f'<ol class="entries">{"".join(items)}</ol>')
 
     return _layout(
         title="工程博客聚合 · 首页",
@@ -1568,22 +1547,6 @@ h1 {
 .note {
   margin-top: 0.9rem;
   font-size: 0.84rem;
-}
-
-.day-heading {
-  display: flex;
-  align-items: baseline;
-  gap: 0.4rem;
-  margin: 2rem 0 0.65rem;
-  color: var(--muted);
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-}
-
-.tz {
-  font-size: 0.72rem;
-  font-weight: 500;
 }
 
 .entries {

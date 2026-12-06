@@ -654,8 +654,11 @@ def test_new_imported_source_backfill_is_hidden_and_not_judged(tmp_path):
     imported_page = (out_dir / "sources" / "imported.html").read_text(
         encoding="utf-8"
     )
-    assert "Imported Backfill" not in index
-    assert "Legacy Backfill" not in index
+    assert "Imported Backfill" in index
+    assert "Legacy Backfill" in index
+    assert "存量" not in index
+    assert index.count('<ol class="entries">') == 1
+    assert "day-group" not in index
     assert "Imported Backfill" in imported_page
     assert "存量" in imported_page
 

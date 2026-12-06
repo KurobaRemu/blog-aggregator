@@ -199,7 +199,10 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
     assert first.collect_exit_code == 1
     assert first.collect.added_count == 1
     assert first.collect.fetched_count == 1
-    assert first.build.home_entries == 0
+    assert first.build.home_entries == 1
+    assert ALPHA_ONE.title in (repo / "_site" / "index.html").read_text(
+        encoding="utf-8"
+    )
     assert first.build.source_pages == 2
     assert first.site_branch == "site"
     assert first.site_branch_created
@@ -300,7 +303,7 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
     assert not second.data_branch.created
     assert second.collect_exit_code == 0
     assert second.collect.added_count == 2
-    assert second.build.home_entries == 1
+    assert second.build.home_entries == 2
     assert second.data_commit is not None
     assert second.data_commit != first.data_commit
     assert second.site_branch == "site"
@@ -326,6 +329,7 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
 
     home_html = (repo / "_site" / "index.html").read_text(encoding="utf-8")
     assert ALPHA_TWO.title in home_html
+    assert BETA_ONE.title in home_html
     assert ALPHA_ONE.title not in home_html
     alpha_html = (repo / "_site" / "sources" / "alpha.html").read_text(
         encoding="utf-8"
@@ -343,6 +347,7 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
         encoding="utf-8"
     )
     assert ALPHA_TWO.title in second_home_html
+    assert BETA_ONE.title in second_home_html
     assert ALPHA_ONE.title not in second_home_html
     second_alpha_html = (second_site / "sources" / "alpha.html").read_text(
         encoding="utf-8"

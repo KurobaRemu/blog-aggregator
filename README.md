@@ -100,7 +100,7 @@ blog-aggregate build --db data/entries.db --out site
 
 输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览；只有筛选与搜索页加载站内零依赖的原生 JS：
 
-- `index.html`：按 `first_seen_at` 倒序、按 UTC 日分组。只显示非存量（`backfill=0`）、未被分类过滤、未被判 `drop` 的条目。未判定条目带「未判定」标记；`keep` 条目显示最多 3 个主题标签。
+- `index.html`：单一 `<ol class="entries">` 扁平列表、无分页、零 `<script>`，展示全部可见条目（含 `backfill=1`，排除 `filter_reason IS NOT NULL` 与 LLM `drop`）。按 `published_at DESC` 排序（非空发布时间在前），同发布时间或均缺失时按 `first_seen_at DESC`，最后按 `url ASC` 稳定排序。标题「全部文章」，副标题给出篇数与口径；未判定条目带「未判定」标记，`keep` 条目显示最多 3 个可点击主题标签，首页不贴「存量」badge。
 - `browse.html` + `browse.js` + `browse-index.json`：筛选与搜索单页。首页与按源页的主题标签、分类链接跳转到 `browse.html?tag=...` / `browse.html?category=...`；`browse.js` 用 `document.createElement` 与 `textContent` 安全渲染，外链只放行 `http`/`https`，不引入任何第三方依赖。支持关键词（标题 / 来源名 / 标签 / 分类）、标签、分类、来源、存量、判定状态的逻辑与组合筛选，条件实时同步到 URL 查询参数并可分享还原；热门标签 / 分类快捷 chip 与全量词表检索选择，每批 100 条分批加载。
 - `browse-index.json`：紧凑词典编码，`version`、`sources`、`tags`、`categories`、`entries`；仅收录可见条目（`filter_reason IS NULL`、未判 `drop`，含 `backfill=1`），按发布时间倒序。`tags` 仅取 `keep` 的 `topics`，与 `categories` 同样做大小写与空白归一、展示最常见原始写法、同条去重；非法协议 URL 置空串。
 - `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
@@ -188,7 +188,7 @@ launchctl bootstrap gui/"$(id -u)" \
 4. 用同一份数据库构建 `_site`，存在 `data-branch/verdicts.jsonl` 时自动合并判定。
 5. 把 `site` 分支检出到 `site-branch/`；远端没有时创建孤儿分支。先清空旧的受控/未受控文件，再把 `_site/` 完整镜像过去并补 `.nojekyll`，有变化才提交并推回 `site`。worktree 标记 `.blog-aggregator-data-worktree` 不会进入 `data` 或 `site` 分支。
 
-首次运行时每个源都是首抓存量（`backfill=1`），首页按设计隐藏这些条目，`sources/` 页仍可浏览；第二次运行起，新条目会出现在首页。先在 Actions 手动运行一次 workflow，确认 `data` 和 `site` 分支已创建，再到 Cloudflare 控制台的 Workers & Pages → Create → Pages → Connect to Git 选择本仓库：
+首次运行时每个源都是首抓存量（`backfill=1`），首页按发布时间线展示这些条目，新抓到的条目也并入同一列表；`sources/` 页按源分组展示并附「存量」标记。先在 Actions 手动运行一次 workflow，确认 `data` 和 `site` 分支已创建，再到 Cloudflare 控制台的 Workers & Pages → Create → Pages → Connect to Git 选择本仓库：
 
 - Production branch：`site`
 - Framework preset：None
