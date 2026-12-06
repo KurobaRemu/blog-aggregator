@@ -16,6 +16,7 @@ from urllib.parse import quote, urlparse
 
 from blog_aggregator.catalog import SOURCES, Source
 from blog_aggregator.store import Store
+from blog_aggregator.taxonomy import normalize_topics
 from blog_aggregator.verdicts import Verdict, load_verdicts
 
 
@@ -529,7 +530,7 @@ def build_site(
         for entry in visible
         if (verdict := verdicts.get(entry.url)) is not None
         and verdict.verdict == "keep"
-        for topic in verdict.topics
+        for topic in normalize_topics(verdict.topics)
     ]
     category_memberships = [
         (entry, category)
@@ -598,7 +599,7 @@ def _browse_index(
             flags |= 4
         tag_idxs: list[int] = []
         if verdict is not None and verdict.verdict == "keep":
-            for topic in _unique_names(verdict.topics):
+            for topic in normalize_topics(verdict.topics):
                 position = tag_index.get(_normalize_name(topic))
                 if position is not None:
                     tag_idxs.append(position)
@@ -716,20 +717,17 @@ def _topics_html(
     verdict: Verdict | None,
     query_href: str,
 ) -> str:
-    if (
-        verdict is None
-        or verdict.verdict != "keep"
-        or not verdict.topics
-    ):
+    if verdict is None or verdict.verdict != "keep":
+        return ""
+    names = normalize_topics(verdict.topics)
+    if not names:
         return ""
 
     def topic_link(topic: str) -> str:
         href = query_href + "tag=" + quote(topic, safe="")
         return f'<a class="topic" href="{_esc(href)}">{_esc(topic)}</a>'
 
-    topics = "".join(
-        topic_link(topic) for topic in _unique_names(verdict.topics)[:3]
-    )
+    topics = "".join(topic_link(topic) for topic in names)
     return f'<span class="topics" aria-label="主题">{topics}</span>'
 
 

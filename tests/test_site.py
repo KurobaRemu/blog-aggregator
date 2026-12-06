@@ -496,10 +496,10 @@ def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
                         "verdict": "keep",
                         "reason": "deep engineering",
                         "topics": [
-                            "storage",
-                            "backend",
-                            "databricks",
-                            "zzz-extra-topic",
+                            "数据库",
+                            "性能优化",
+                            "Redis",
+                            "Git",
                         ],
                         "model": "hy4flash",
                         "prompt_version": "prompt-test-42",
@@ -528,10 +528,10 @@ def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
     assert index.count('<ol class="entries">') == 1
     assert "day-group" not in index
     assert "<script" not in index
-    assert "storage" in index
-    assert "backend" in index
-    assert "databricks" in index
-    assert "zzz-extra-topic" not in index
+    assert quote("数据库", safe="") in index
+    assert quote("性能优化", safe="") in index
+    assert "tag=Redis" in index
+    assert "tag=Git" not in index
 
     page = (out_dir / "sources" / "databricks.html").read_text(
         encoding="utf-8"
@@ -853,32 +853,32 @@ def test_browse_index_filters_and_encodes_entries(tmp_path):
             {
                 "url": "https://engineering.fb.com/case-merge-post/",
                 "verdict": "keep",
-                "topics": ["Storage", "性能优化"],
+                "topics": ["PostgreSQL", "性能优化"],
             },
             {
                 "url": "https://engineering.fb.com/chinese-category-post/",
                 "verdict": "keep",
-                "topics": ["storage", "STORAGE"],
+                "topics": ["postgresql", "POSTGRESQL"],
             },
             {
                 "url": "https://engineering.fb.com/excluded-category-post/",
                 "verdict": "keep",
-                "topics": ["Excluded", "UniqueTag"],
+                "topics": ["Excluded", "安全"],
             },
             {
                 "url": "https://engineering.fb.com/dropped-topic-post/",
                 "decision": "drop",
-                "topics": ["Storage", "Dropped"],
+                "topics": ["PostgreSQL", "Dropped"],
             },
             {
                 "url": fixture_entries(source)[0].url,
                 "verdict": "keep",
-                "topics": ["Storage"],
+                "topics": ["PostgreSQL"],
             },
             {
                 "url": "javascript:alert(1)",
                 "verdict": "keep",
-                "topics": ["Unsafe"],
+                "topics": ["postgres", "Unsafe"],
             },
         ),
         encoding="utf-8",
@@ -898,13 +898,12 @@ def test_browse_index_filters_and_encodes_entries(tmp_path):
     cat_index = names(index["categories"])
     assert len(index["tags"]) == result.tag_count
     assert len(index["categories"]) == result.category_count
-    assert set(tag_index) == {
-        "storage", "性能优化", "excluded", "uniquetag", "unsafe"
-    }
+    assert set(tag_index) == {"postgresql", "性能优化", "安全"}
     assert "dropped" not in tag_index
-    assert index["tags"][tag_index["storage"]][0] == "Storage"
-    assert index["tags"][tag_index["storage"]][1] == 3
-    assert [row[0] for row in index["tags"]][0] == "Storage"
+    assert "unsafe" not in tag_index
+    assert index["tags"][tag_index["postgresql"]][0] == "PostgreSQL"
+    assert index["tags"][tag_index["postgresql"]][1] == 4
+    assert [row[0] for row in index["tags"]][0] == "PostgreSQL"
     assert "性能优化" in [row[0] for row in index["categories"]]
     assert index["categories"][cat_index["engineering"]][0] == "Engineering"
     for table in (index["tags"], index["categories"]):
@@ -942,15 +941,13 @@ def test_browse_index_filters_and_encodes_entries(tmp_path):
     assert case[2] == "2026-12-06"
     assert sources[case[3]][0] == "meta"
     assert case[4] == 4
-    assert set(case[5]) == {tag_index["storage"], tag_index["性能优化"]}
+    assert set(case[5]) == {tag_index["postgresql"], tag_index["性能优化"]}
     assert case[6] == [cat_index["engineering"]]
-    assert entries["Chinese Category Post"][5] == [tag_index["storage"]]
-    assert entries["Excluded Category Post"][5] == [
-        tag_index["excluded"], tag_index["uniquetag"]
-    ]
+    assert entries["Chinese Category Post"][5] == [tag_index["postgresql"]]
+    assert entries["Excluded Category Post"][5] == [tag_index["安全"]]
     assert entries["Unsafe Protocol Post"][1] == ""
     assert entries["Unsafe Protocol Post"][4] == 4
-    assert entries["Unsafe Protocol Post"][5] == [tag_index["unsafe"]]
+    assert entries["Unsafe Protocol Post"][5] == [tag_index["postgresql"]]
     backfill = entries[fixture_entries(source)[0].title]
     assert backfill[4] == 5
     dropped_categories = entries["Chinese Category Post"][6]
@@ -1164,12 +1161,12 @@ def test_browse_js_filter_logic_with_node(tmp_path):
             {
                 "url": "https://example.com/storage",
                 "verdict": "keep",
-                "topics": ["Storage"],
+                "topics": ["PostgreSQL"],
             },
             {
                 "url": "https://example.com/backfill",
                 "verdict": "keep",
-                "topics": ["Storage"],
+                "topics": ["PostgreSQL"],
             },
         ),
         encoding="utf-8",
@@ -1210,14 +1207,12 @@ setTimeout(() => {
   assert.match(status(), /共命中 3 条 \/ 已显示 3 条/);
   set("browse-q", "STORAGE");
   document.getElementById("browse-form").dispatchEvent(new Event("input"));
-  assert.deepEqual(titles(), [
-    "Storage Engine Post", "Old Backfill Post",
-  ]);
+  assert.deepEqual(titles(), ["Storage Engine Post"]);
   assert.equal(window.location.search, "?q=STORAGE");
-  set("browse-tag", "  STORAGE ");
+  set("browse-q", "");
+  set("browse-tag", "  postgresql ");
   document.getElementById("browse-form").dispatchEvent(new Event("input"));
   assert.deepEqual(titles(), ["Storage Engine Post", "Old Backfill Post"]);
-  set("browse-q", "");
   set("browse-category", "Engineering");
   document.getElementById("browse-form").dispatchEvent(new Event("input"));
   assert.deepEqual(titles(), ["Storage Engine Post", "Old Backfill Post"]);
@@ -1255,8 +1250,8 @@ setTimeout(() => {
     assert.equal(link.rel, "noopener noreferrer");
   }
   document.querySelector("#browse-results .topic").click();
-  assert.equal(document.getElementById("browse-tag").value, "Storage");
-  assert.match(window.location.search, /tag=Storage/);
+  assert.equal(document.getElementById("browse-tag").value, "PostgreSQL");
+  assert.match(window.location.search, /tag=PostgreSQL/);
   document.querySelector("#browse-results .category-link").click();
   assert.equal(document.getElementById("browse-category").value, "Engineering");
   console.log("NODE_PROBE_OK");

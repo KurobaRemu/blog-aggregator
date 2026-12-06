@@ -82,7 +82,7 @@ class FakeLLM:
                 {
                     "verdict": "keep",
                     "reason": self.reason,
-                    "topics": ["database", "infrastructure"],
+                    "topics": ["数据库", "性能优化"],
                 },
                 ensure_ascii=False,
             )
@@ -258,13 +258,13 @@ def test_fetch_article_text_and_feed_fallback() -> None:
         """
         ```json
         {"verdict": "DROP", "reason": "发布公告",
-         "topics": ["release", "product", "cloud", "ignored"]}
+         "topics": ["postgres", "  性能优化  ", "nope", "debugging", "rails"]}
         ```
         """,
         input_source="article",
     )
     assert decision.verdict == "drop"
-    assert decision.topics == ("release", "product", "cloud")
+    assert decision.topics == ("PostgreSQL", "性能优化", "调试")
 
 
 def test_run_judge_is_resumable_and_skips_imported_backfill(
@@ -347,7 +347,7 @@ def test_run_judge_is_resumable_and_skips_imported_backfill(
         assert record["verdict"] == "keep"
         assert 1 <= len(record["topics"]) <= 3
         assert record["model"] == "fake-model"
-        assert record["prompt_version"] == "v1"
+        assert record["prompt_version"] == "v2"
         assert record["input_source"] == "article"
         assert record["judged_at"]
     assert all("imported.example" not in prompt for prompt in fake.calls)
@@ -972,7 +972,7 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
                     {
                         "verdict": "drop",
                         "reason": "产品发布公告",
-                        "topics": ["release"],
+                        "topics": ["软件工程"],
                     },
                     ensure_ascii=False,
                 )
@@ -980,7 +980,7 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
                 {
                     "verdict": "keep",
                     "reason": "数据库内核细节充分",
-                    "topics": ["database", "storage"],
+                    "topics": ["database", "性能优化"],
                 },
                 ensure_ascii=False,
             )
@@ -1014,8 +1014,8 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
     assert index.count('<ol class="entries">') == 1
     assert "day-group" not in index
     assert "<script" not in index
-    assert "database" in index
-    assert "storage" in index
+    assert "数据库" in index
+    assert "性能优化" in index
 
     page = (out_dir / "sources" / "alpha.html").read_text(
         encoding="utf-8"
@@ -1024,7 +1024,7 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
     assert page.index(drop.title) > details_at
     assert "产品发布公告" in page
     assert "fake-model" in page
-    assert "v1" in page
+    assert "v2" in page
     assert "输入 feed" in page
 
 
@@ -1089,14 +1089,14 @@ def test_eval_judge_reports_accuracy_and_mismatches(
                 return (
                     "```json\n"
                     '{"verdict":"keep","reason":"数据库细节",'
-                    '"topics":["database"]}\n```'
+                    '"topics":["数据库"]}\n```'
                 )
             if "Keep Product Marketing" in user_prompt:
                 return json.dumps(
                     {
                         "verdict": "drop",
                         "reason": "营销稿",
-                        "topics": ["marketing"],
+                        "topics": ["软件工程"],
                     },
                     ensure_ascii=False,
                 )
@@ -1105,7 +1105,7 @@ def test_eval_judge_reports_accuracy_and_mismatches(
                     {
                         "verdict": "drop",
                         "reason": "发布公告",
-                        "topics": ["release"],
+                        "topics": ["软件工程"],
                     },
                     ensure_ascii=False,
                 )
@@ -1113,7 +1113,7 @@ def test_eval_judge_reports_accuracy_and_mismatches(
                 {
                     "verdict": "drop",
                     "reason": "changelog",
-                    "topics": ["release"],
+                    "topics": ["软件工程"],
                 },
                 ensure_ascii=False,
             )
@@ -1156,3 +1156,84 @@ def test_eval_judge_reports_accuracy_and_mismatches(
     payload = json.loads(json_path.read_text(encoding="utf-8"))
     assert payload["accuracy"] == 0.75
     assert payload["mismatches"][0]["expected"] == "keep"
+
+
+def test_parse_rejects_topics_outside_taxonomy() -> None:
+    with pytest.raises(JudgeResponseError, match="受控词表"):
+        parse_judge_response(
+            '{"verdict":"drop","reason":"营销稿",'
+            '"topics":["marketing","release"]}',
+            input_source="feed",
+        )
+
+
+def test_prompt_locks_canonical_tags() -> None:
+    from blog_aggregator.judge import PROMPT_VERSION, SYSTEM_PROMPT
+    from blog_aggregator.taxonomy import CANONICAL_TAGS
+
+    assert PROMPT_VERSION == "v2"
+    assert "禁止自造词" in SYSTEM_PROMPT
+    for tag in CANONICAL_TAGS:
+        assert tag in SYSTEM_PROMPT
+
+
+def test_existing_verdict_is_not_rejudged_when_prompt_changes(
+    tmp_path: Path,
+) -> None:
+    db_path = tmp_path / "entries.db"
+    verdicts_path = tmp_path / "verdicts.jsonl"
+    source = Source(
+        id="legacy",
+        name="Legacy",
+        kind="feed",
+        url="https://legacy.example/feed",
+        judge_backfill=True,
+    )
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=lambda _source: [
+            Entry(
+                "Kept",
+                "https://legacy.example/kept",
+                "2026-12-01T00:00:00Z",
+                "Legacy",
+            )
+        ],
+        now=FIRST,
+        max_workers=1,
+    )
+    verdicts_path.write_text(
+        json.dumps(
+            {
+                "url": "https://legacy.example/kept",
+                "verdict": "keep",
+                "reason": "旧判定",
+                "topics": ["自定义旧标签"],
+                "model": "old",
+                "prompt_version": "v1",
+                "input_source": "article",
+                "judged_at": FIRST,
+            },
+            ensure_ascii=False,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    fake = FakeLLM()
+    result = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(source,),
+        magpie_client=fake,
+        article_fetcher=lambda document: ArticleContent(
+            text="正文", input_source="feed"
+        ),
+    )
+    assert result.candidates == 0
+    assert result.written == 0
+    assert fake.calls == []
+    assert result.prompt_version == "v2"
+    stored = load_verdicts(verdicts_path)
+    assert stored["https://legacy.example/kept"].prompt_version == "v1"
+    assert stored["https://legacy.example/kept"].topics == ("自定义旧标签",)

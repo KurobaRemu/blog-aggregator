@@ -100,9 +100,9 @@ blog-aggregate build --db data/entries.db --out site
 
 输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览；只有筛选与搜索页加载站内零依赖的原生 JS：
 
-- `index.html`：单一 `<ol class="entries">` 扁平列表、无分页、零 `<script>`，展示全部可见条目（含 `backfill=1`，排除 `filter_reason IS NOT NULL` 与 LLM `drop`）。按 `published_at DESC` 排序（非空发布时间在前），同发布时间或均缺失时按 `first_seen_at DESC`，最后按 `url ASC` 稳定排序。标题「全部文章」，副标题给出篇数与口径；未判定条目带「未判定」标记，`keep` 条目显示最多 3 个可点击主题标签，首页不贴「存量」badge。
+- `index.html`：单一 `<ol class="entries">` 扁平列表、无分页、零 `<script>`，展示全部可见条目（含 `backfill=1`，排除 `filter_reason IS NOT NULL` 与 LLM `drop`）。按 `published_at DESC` 排序（非空发布时间在前），同发布时间或均缺失时按 `first_seen_at DESC`，最后按 `url ASC` 稳定排序。标题「全部文章」，副标题给出篇数与口径；未判定条目带「未判定」标记，`keep` 条目显示最多 3 个可点击的标准主题标签，首页不贴「存量」badge。
 - `browse.html` + `browse.js` + `browse-index.json`：筛选与搜索单页。首页与按源页的主题标签、分类链接跳转到 `browse.html?tag=...` / `browse.html?category=...`；`browse.js` 用 `document.createElement` 与 `textContent` 安全渲染，外链只放行 `http`/`https`，不引入任何第三方依赖。支持关键词（标题 / 来源名 / 标签 / 分类）、标签、分类、来源、存量、判定状态的逻辑与组合筛选，条件实时同步到 URL 查询参数并可分享还原；热门标签 / 分类快捷 chip 与全量词表检索选择，每批 100 条分批加载。
-- `browse-index.json`：紧凑词典编码，`version`、`sources`、`tags`、`categories`、`entries`；仅收录可见条目（`filter_reason IS NULL`、未判 `drop`，含 `backfill=1`），按发布时间倒序。`tags` 仅取 `keep` 的 `topics`，与 `categories` 同样做大小写与空白归一、展示最常见原始写法、同条去重；非法协议 URL 置空串。
+- `browse-index.json`：紧凑词典编码，`version`、`sources`、`tags`、`categories`、`entries`；仅收录可见条目（`filter_reason IS NULL`、未判 `drop`，含 `backfill=1`），按发布时间倒序。`tags` 只收 `keep` 的 `topics`，构建时经 `normalize_topics()` 归到 58 个标准标签并丢弃词表外写法；`categories` 仍按大小写与空白归一、展示最常见原始写法。非法协议 URL 置空串。
 - `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
 - `sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」标记）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」中并附理由。
 - `style.css`：响应式排版、筛选面板、快捷 chip、状态栏与「加载更多」按钮，移动端可读。
@@ -120,7 +120,7 @@ LLM 判定队列通过 `Store.judge_candidates(sources)` 排除分类过滤、�
 
 ## 本机 LLM 判定
 
-`judge` 从 magpie 的 OpenAI 兼容接口 `http://127.0.0.1:3425/v1` 调用默认模型 `workbuddy/hy4flash`。每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。
+`judge` 从 magpie 的 OpenAI 兼容接口 `http://127.0.0.1:3425/v1` 调用默认模型 `workbuddy/hy4flash`。每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。提示词版本是 `v2`：`topics` 必须从 `taxonomy.py` 的 58 个标准标签里原样选择，别名会归一，全不在词表内则整条重试。续判按 `url`，不因提示词版本变化重判已有记录。
 
 本地文件模式：
 
@@ -146,10 +146,25 @@ blog-aggregate judge \
 可用参数还有 `--model`、`--base-url`、`--concurrency`、`--remote`、`--branch`；默认 4 路并发。每条成功结果立即追加并 flush 到 JSONL：
 
 ```json
-{"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["database","storage"],"model":"workbuddy/hy4flash","prompt_version":"v1","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
+{"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["数据库","存储"],"model":"workbuddy/hy4flash","prompt_version":"v2","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
 ```
 
 JSONL 按 `url` 增量续跑：已写入的条目不会再判；单条调用或 JSON 解析失败只计入错误、不写行，下次重试。启动前先探测 magpie；连接失败或 5xx 时命令以退出码 2 结束，不提交、不推送。`drop` 的条目保留在库中，只在站点中折叠展示。
+
+## 标签词表与存量清洗
+
+标准标签与别名的唯一真相源是 `src/blog_aggregator/taxonomy.py`（8 组、58 个标签）。`normalize_topics()` 按空白折叠、大小写和别名归并，丢弃词表外标签，保序去重，默认最多 3 个。`judge` 与 `build` 都走这条路径。
+
+存量 `verdicts.jsonl` 用一次性命令清洗：先按词表和别名确定性归并，未命中的旧标签按每批 80–100 个并发请求本机 magpie 映射到标准标签或 `null`，映射值再经词表校验。只改每行的 `topics`。清洗后 `topics` 变空的 `keep` 会结合 `entries.db` 的标题、摘要和原理由补打 1–3 个标准标签。magpie 不可达时命令以退出码 2 结束，不改写文件。
+
+```bash
+blog-aggregate clean-tags \
+  --verdicts data-branch/verdicts.jsonl \
+  --db data-branch/entries.db \
+  --mapping data-branch/tag-mapping.json
+```
+
+完整映射表默认写到 `verdicts.jsonl` 旁的 `tag-mapping.json`。`--concurrency` 默认 4，`--batch-size` 必须在 80–100。该命令不推送。
 
 ## 判定评测
 

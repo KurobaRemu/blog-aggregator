@@ -28,6 +28,7 @@ from blog_aggregator.models import Entry
 from blog_aggregator.publish import PublishError, run_publish
 from blog_aggregator.site import build_site
 from blog_aggregator.source_import import OpmlImportError, import_opml
+from blog_aggregator.tag_cleanup import TagCleanupError, clean_verdict_tags
 
 
 def render_result(entries: list[Entry], errors: list[str]) -> int:
@@ -51,6 +52,13 @@ def _worker_count(value: str) -> int:
     if parsed < 1:
         raise argparse.ArgumentTypeError("必须大于 0")
     return min(parsed, MAX_WORKERS)
+
+
+def _batch_size(value: str) -> int:
+    parsed = _positive_count(value)
+    if parsed < 80 or parsed > 100:
+        raise argparse.ArgumentTypeError("必须在 80 到 100 之间")
+    return parsed
 
 
 def _positive_count(value: str) -> int:
@@ -289,6 +297,53 @@ def main(argv: list[str] | None = None) -> int:
         "--out-report",
         metavar="PATH",
         help="报告路径；.json 为 JSON，其余后缀为 Markdown",
+    )
+
+    clean_parser = subparsers.add_parser(
+        "clean-tags",
+        help="把 verdicts.jsonl 的 topics 收口到受控标签词表",
+    )
+    clean_parser.add_argument(
+        "--verdicts",
+        required=True,
+        metavar="PATH",
+        help="要清洗的 verdicts.jsonl",
+    )
+    clean_parser.add_argument(
+        "--db",
+        required=True,
+        metavar="PATH",
+        help="entries.db，用于空标签 keep 的标题和摘要补打",
+    )
+    clean_parser.add_argument(
+        "--mapping",
+        metavar="PATH",
+        help="映射表输出路径；默认为 verdicts 同目录的 tag-mapping.json",
+    )
+    clean_parser.add_argument(
+        "--model",
+        default=DEFAULT_MODEL,
+        help=f"magpie 模型；默认 {DEFAULT_MODEL}",
+    )
+    clean_parser.add_argument(
+        "--base-url",
+        default=DEFAULT_BASE_URL,
+        metavar="URL",
+        help=f"OpenAI 兼容端点；默认 {DEFAULT_BASE_URL}",
+    )
+    clean_parser.add_argument(
+        "--concurrency",
+        type=_positive_count,
+        default=4,
+        metavar="N",
+        help="并发请求数；默认 4",
+    )
+    clean_parser.add_argument(
+        "--batch-size",
+        type=_batch_size,
+        default=80,
+        metavar="N",
+        help="每批送入模型的旧标签数（80–100，默认 80）",
     )
 
     aggregate_parser = subparsers.add_parser(
@@ -547,6 +602,30 @@ def main(argv: list[str] | None = None) -> int:
         for error in report.errors:
             print(f"评测错误: {error}", file=sys.stderr)
         return 1 if report.errors else 0
+
+    if args.command == "clean-tags":
+        try:
+            result = clean_verdict_tags(
+                args.verdicts,
+                args.db,
+                mapping_path=args.mapping,
+                base_url=args.base_url,
+                model=args.model,
+                concurrency=args.concurrency,
+                batch_size=args.batch_size,
+            )
+        except MagpieUnavailableError as exc:
+            print(
+                f"magpie 不可用，未改写判定: {exc}",
+                file=sys.stderr,
+            )
+            return 2
+        except (TagCleanupError, OSError) as exc:
+            print(f"标签清洗失败: {exc}", file=sys.stderr)
+            return 2
+        json.dump(result.as_dict(), sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        return 0
 
     aggregate_options: dict = {}
     if hasattr(args, "sources"):
