@@ -5,8 +5,14 @@ from __future__ import annotations
 import json
 import re
 import threading
+import time
 from collections.abc import Callable, Sequence
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import (
+    FIRST_COMPLETED,
+    Future,
+    ThreadPoolExecutor,
+    wait,
+)
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
@@ -21,12 +27,17 @@ from blog_aggregator.publish import (
     DB_NAME,
     VERDICTS_NAME,
     DataBranch,
+    WORKTREE_MARKER,
     commit_paths,
     prepare_data_branch,
 )
 from blog_aggregator.store import Store, utc_now_iso
 from blog_aggregator.textutil import clean_text
-from blog_aggregator.verdicts import DECISIONS, load_verdicts
+from blog_aggregator.verdicts import (
+    DECISIONS,
+    load_verdicts,
+    verdict_from_record,
+)
 
 DEFAULT_BASE_URL = "http://127.0.0.1:3425/v1"
 DEFAULT_MODEL = "workbuddy/hy4flash"
@@ -36,6 +47,10 @@ DEFAULT_CONCURRENCY = 4
 ARTICLE_TIMEOUT = 20.0
 ARTICLE_MAX_CHARS = 6000
 MAGPIE_TIMEOUT = 120.0
+MAGPIE_RETRY_ATTEMPTS = 2
+MAGPIE_RETRY_DELAY = 0.5
+MAGPIE_TRANSIENT_STATUSES = frozenset({500, 502, 503, 504})
+MAGPIE_UNAVAILABLE_STREAK_LIMIT = 3
 
 SYSTEM_PROMPT = """\
 你是一名严格的工程博客编辑。请判断给定文章是否值得收录到工程阅读列表。
@@ -492,12 +507,22 @@ class MagpieClient:
         timeout: float = MAGPIE_TIMEOUT,
         http_client: httpx.Client | None = None,
         transport: httpx.BaseTransport | None = None,
+        retry_attempts: int = MAGPIE_RETRY_ATTEMPTS,
+        retry_delay: float = MAGPIE_RETRY_DELAY,
+        sleep: Callable[[float], None] = time.sleep,
     ) -> None:
         if http_client is not None and transport is not None:
             raise ValueError("http_client 和 transport 只能指定一个")
+        if retry_attempts < 0:
+            raise ValueError("retry_attempts 不能小于 0")
+        if retry_delay < 0:
+            raise ValueError("retry_delay 不能小于 0")
         self.base_url = base_url.rstrip("/")
         self.model = model
         self.timeout = timeout
+        self.retry_attempts = retry_attempts
+        self.retry_delay = retry_delay
+        self._sleep = sleep
         self._owns_client = http_client is None
         self._client = http_client or httpx.Client(
             transport=transport,
@@ -549,22 +574,41 @@ class MagpieClient:
             ],
             "temperature": 0,
         }
-        try:
-            response = self._client.post(
-                self._endpoint("chat/completions"),
-                json=payload,
-                timeout=self.timeout,
-            )
-        except (httpx.ConnectError, httpx.ConnectTimeout) as exc:
-            raise MagpieUnavailableError(
-                f"无法连接 magpie {self.base_url}: {exc}"
-            ) from exc
+        for attempt in range(self.retry_attempts + 1):
+            try:
+                response = self._client.post(
+                    self._endpoint("chat/completions"),
+                    json=payload,
+                    timeout=self.timeout,
+                )
+            except httpx.ConnectError as exc:
+                raise MagpieUnavailableError(
+                    f"无法连接 magpie {self.base_url}: {exc}"
+                ) from exc
+            except httpx.ConnectTimeout as exc:
+                if attempt >= self.retry_attempts:
+                    raise MagpieUnavailableError(
+                        f"连接 magpie 超时 {self.base_url}: {exc}"
+                    ) from exc
+                self._sleep(self.retry_delay)
+                continue
 
-        if response.status_code >= 500:
-            detail = response.text[:300].strip()
-            raise MagpieUnavailableError(
-                f"magpie chat/completions HTTP {response.status_code}: {detail}"
-            )
+            if response.status_code in MAGPIE_TRANSIENT_STATUSES:
+                detail = response.text[:300].strip()
+                if attempt >= self.retry_attempts:
+                    raise MagpieUnavailableError(
+                        "magpie chat/completions HTTP "
+                        f"{response.status_code}: {detail}"
+                    )
+                self._sleep(self.retry_delay)
+                continue
+            if response.status_code >= 500:
+                detail = response.text[:300].strip()
+                raise MagpieUnavailableError(
+                    "magpie chat/completions HTTP "
+                    f"{response.status_code}: {detail}"
+                )
+            break
         if response.status_code >= 400:
             detail = response.text[:300].strip()
             raise JudgeError(
@@ -597,6 +641,90 @@ class MagpieClient:
         if not isinstance(content, str) or not content.strip():
             raise JudgeResponseError("magpie 响应缺少文本 content")
         return content
+
+
+def _resolved_workdir(workdir: str | Path) -> Path:
+    path = Path(workdir).expanduser()
+    if not path.is_absolute():
+        path = Path.cwd() / path
+    return path.resolve()
+
+
+def _read_prior_verdict_lines(workdir: str | Path) -> tuple[str, ...]:
+    """读取即将被重建的 judge worktree 中已有判定行。"""
+    path = _resolved_workdir(workdir)
+    if (
+        not path.is_dir()
+        or not (path / WORKTREE_MARKER).is_file()
+    ):
+        return ()
+    verdicts_path = path / VERDICTS_NAME
+    if not verdicts_path.is_file():
+        return ()
+    return tuple(
+        line
+        for line in verdicts_path.read_text(
+            encoding="utf-8-sig"
+        ).splitlines()
+        if line.strip()
+    )
+
+
+def _verdict_url(line: str) -> str | None:
+    try:
+        record = json.loads(line)
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(record, dict):
+        return None
+    verdict = verdict_from_record(record)
+    return verdict.url if verdict is not None else None
+
+
+def _merge_unpushed_verdicts(
+    path: Path, prior_lines: Sequence[str]
+) -> int:
+    """保留远端判定顺序，并追加本地独有的判定行。"""
+    if not prior_lines:
+        return 0
+    remote_lines: tuple[str, ...] = ()
+    if path.is_file():
+        remote_lines = tuple(
+            line
+            for line in path.read_text(
+                encoding="utf-8-sig"
+            ).splitlines()
+            if line.strip()
+        )
+
+    seen_urls: set[str] = set()
+    for line in remote_lines:
+        url = _verdict_url(line)
+        if url is not None:
+            seen_urls.add(url)
+
+    appended: list[str] = []
+    for line in prior_lines:
+        url = _verdict_url(line)
+        if url is None or url in seen_urls:
+            continue
+        seen_urls.add(url)
+        appended.append(line)
+    if not appended:
+        return 0
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    needs_newline = False
+    if path.is_file() and path.stat().st_size:
+        with path.open("rb") as handle:
+            handle.seek(-1, 2)
+            needs_newline = handle.read(1) != b"\n"
+    with path.open("a", encoding="utf-8", newline="\n") as handle:
+        if needs_newline:
+            handle.write("\n")
+        for line in appended:
+            handle.write(line + "\n")
+    return len(appended)
 
 
 class _VerdictWriter:
@@ -707,32 +835,67 @@ def _execute_judgments(
         max_workers=concurrency,
         thread_name_prefix="blog-judge",
     )
-    futures = {
-        executor.submit(
+    futures: dict[Future, int] = {}
+    next_index = 0
+
+    def submit_next() -> bool:
+        nonlocal next_index
+        if next_index >= len(documents):
+            return False
+        index = next_index
+        next_index += 1
+        future = executor.submit(
             _judge_document,
-            document,
+            documents[index],
             client=client,
             article_fetcher=article_fetcher,
-        ): index
-        for index, document in enumerate(documents)
-    }
+        )
+        futures[future] = index
+        return True
+
+    for _ in range(min(concurrency, len(documents))):
+        submit_next()
+
     errors: list[str] = []
     unavailable: MagpieUnavailableError | None = None
+    unavailable_streak = 0
     try:
-        for future in as_completed(futures):
-            index = futures[future]
-            try:
-                decision = future.result()
-            except MagpieUnavailableError as exc:
-                unavailable = exc
+        while futures:
+            completed, _ = wait(
+                tuple(futures), return_when=FIRST_COMPLETED
+            )
+            aborted = False
+            for future in completed:
+                index = futures.pop(future)
+                try:
+                    decision = future.result()
+                except MagpieUnavailableError as exc:
+                    unavailable_streak += 1
+                    if (
+                        unavailable_streak
+                        >= MAGPIE_UNAVAILABLE_STREAK_LIMIT
+                    ):
+                        unavailable = exc
+                        aborted = True
+                        break
+                    detail = str(exc).strip() or type(exc).__name__
+                    errors.append(
+                        f"{documents[index].url}: {detail}"
+                    )
+                    continue
+                except Exception as exc:
+                    unavailable_streak = 0
+                    detail = str(exc).strip() or type(exc).__name__
+                    errors.append(f"{documents[index].url}: {detail}")
+                    continue
+                unavailable_streak = 0
+                on_success(index, documents[index], decision)
+            if aborted:
                 for pending in futures:
                     pending.cancel()
                 break
-            except Exception as exc:
-                detail = str(exc).strip() or type(exc).__name__
-                errors.append(f"{documents[index].url}: {detail}")
-                continue
-            on_success(index, documents[index], decision)
+            while len(futures) < concurrency and submit_next():
+                pass
     finally:
         executor.shutdown(wait=True, cancel_futures=True)
     if unavailable is not None:
@@ -861,6 +1024,7 @@ def run_judge_data_branch(
     clock: Callable[[], str] = utc_now_iso,
 ) -> JudgeDataResult:
     """在已有 data 分支 worktree 内判定，并按需只提交 verdicts.jsonl。"""
+    prior_verdict_lines = _read_prior_verdict_lines(data_dir)
     data = prepare_data_branch(
         repo,
         data_dir,
@@ -874,6 +1038,9 @@ def run_judge_data_branch(
             f"data 分支缺少 {DB_NAME}: {data.path}"
         )
     verdicts_path = data.path / VERDICTS_NAME
+    restored = _merge_unpushed_verdicts(
+        verdicts_path, prior_verdict_lines
+    )
     result = run_judge(
         db_path,
         verdicts_path,
@@ -889,12 +1056,18 @@ def run_judge_data_branch(
 
     data_commit: str | None = None
     pushed = False
-    if push and result.written:
+    if push:
+        details: list[str] = []
+        if result.written:
+            details.append(f"新增 {result.written} 条判定")
+        if restored:
+            details.append(f"恢复 {restored} 条未推送判定")
+        detail = "，".join(details) if details else "同步判定"
         data_commit = commit_paths(
             data,
             (VERDICTS_NAME,),
             message=(
-                f"verdicts: {utc_now_iso()} 新增 {result.written} 条判定"
+                f"verdicts: {utc_now_iso()} {detail}"
             ),
         )
         pushed = data_commit is not None

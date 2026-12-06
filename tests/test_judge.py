@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 import httpx
+import pytest
 
 import blog_aggregator.judge as judge_module
 from blog_aggregator import cli
@@ -12,11 +13,15 @@ from blog_aggregator.catalog import Source, save_sources
 from blog_aggregator.collect import run_collect
 from blog_aggregator.judge import (
     ArticleContent,
+    JudgeDocument,
     JudgeResponseError,
+    MagpieClient,
+    MagpieUnavailableError,
     eval_judge,
     fetch_article_text,
     parse_judge_response,
     run_judge,
+    run_judge_data_branch,
     write_eval_report,
 )
 from blog_aggregator.models import Entry
@@ -39,10 +44,14 @@ class FakeLLM:
         self,
         *,
         fail_urls: set[str] | None = None,
+        unavailable_urls: set[str] | None = None,
         latency: float = 0.0,
+        reason: str = "有深入的工程细节",
     ) -> None:
         self.fail_urls = set(fail_urls or ())
+        self.unavailable_urls = set(unavailable_urls or ())
         self.latency = latency
+        self.reason = reason
         self.calls: list[str] = []
         self.active = 0
         self.max_active = 0
@@ -61,10 +70,18 @@ class FakeLLM:
                 time.sleep(self.latency)
             if any(url in user_prompt for url in self.fail_urls):
                 raise JudgeResponseError("temporary parse failure")
+            if any(
+                url in user_prompt
+                for url in self.unavailable_urls
+            ):
+                raise MagpieUnavailableError(
+                    "magpie chat/completions HTTP 500: "
+                    "temporarily unavailable"
+                )
             return json.dumps(
                 {
                     "verdict": "keep",
-                    "reason": "有深入的工程细节",
+                    "reason": self.reason,
                     "topics": ["database", "infrastructure"],
                 },
                 ensure_ascii=False,
@@ -365,6 +382,246 @@ def test_run_judge_is_resumable_and_skips_imported_backfill(
     assert json.loads(verdicts_path.read_text(encoding="utf-8").splitlines()[-1])
 
 
+def test_magpie_complete_retries_transient_5xx() -> None:
+    attempts = 0
+    sleeps: list[float] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal attempts
+        attempts += 1
+        if attempts < 3:
+            return httpx.Response(
+                503,
+                text="the model provider is temporarily unavailable",
+            )
+        return httpx.Response(
+            200,
+            json={"choices": [{"message": {"content": "ok"}}]},
+        )
+
+    client = MagpieClient(
+        transport=httpx.MockTransport(handler),
+        retry_delay=0.25,
+        sleep=sleeps.append,
+    )
+    with client:
+        result = client.complete(
+            system_prompt="system",
+            user_prompt="user",
+        )
+
+    assert result == "ok"
+    assert attempts == 3
+    assert sleeps == [0.25, 0.25]
+
+
+def test_magpie_complete_stops_after_transient_retries() -> None:
+    attempts = 0
+    sleeps: list[float] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal attempts
+        attempts += 1
+        return httpx.Response(500, text="temporarily unavailable")
+
+    client = MagpieClient(
+        transport=httpx.MockTransport(handler),
+        retry_delay=0.1,
+        sleep=sleeps.append,
+    )
+    with client, pytest.raises(
+        MagpieUnavailableError, match="HTTP 500"
+    ):
+        client.complete(system_prompt="system", user_prompt="user")
+
+    assert attempts == 3
+    assert sleeps == [0.1, 0.1]
+
+
+def test_magpie_complete_retries_connect_timeout() -> None:
+    attempts = 0
+    sleeps: list[float] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal attempts
+        attempts += 1
+        if attempts == 1:
+            raise httpx.ConnectTimeout(
+                "connect timed out", request=request
+            )
+        return httpx.Response(
+            200,
+            json={"choices": [{"message": {"content": "ok"}}]},
+        )
+
+    client = MagpieClient(
+        transport=httpx.MockTransport(handler),
+        retry_delay=0.1,
+        sleep=sleeps.append,
+    )
+    with client:
+        result = client.complete(
+            system_prompt="system",
+            user_prompt="user",
+        )
+
+    assert result == "ok"
+    assert attempts == 2
+    assert sleeps == [0.1]
+
+
+def test_execute_judgments_tolerates_isolated_unavailable_error() -> None:
+    class OccasionallyUnavailableLLM:
+        def ensure_available(self) -> None:
+            return None
+
+        def complete(
+            self, *, system_prompt: str, user_prompt: str
+        ) -> str:
+            if "alpha.example/0" in user_prompt:
+                raise MagpieUnavailableError(
+                    "magpie chat/completions HTTP 500: "
+                    "temporarily unavailable"
+                )
+            return json.dumps(
+                {
+                    "verdict": "keep",
+                    "reason": "工程细节",
+                    "topics": ["engineering"],
+                },
+                ensure_ascii=False,
+            )
+
+    documents = [
+        JudgeDocument(
+            url=f"https://alpha.example/{index}",
+            title=f"Article {index}",
+            source="Alpha",
+        )
+        for index in range(3)
+    ]
+    successes: list[int] = []
+
+    errors = judge_module._execute_judgments(
+        documents,
+        client=OccasionallyUnavailableLLM(),
+        article_fetcher=lambda document: ArticleContent(
+            text=f"正文 {document.url}",
+            input_source="article",
+        ),
+        concurrency=1,
+        on_success=lambda index, document, decision: successes.append(
+            index
+        ),
+    )
+
+    assert successes == [1, 2]
+    assert len(errors) == 1
+    assert errors[0].startswith("https://alpha.example/0: ")
+    assert "HTTP 500" in errors[0]
+
+
+def test_execute_judgments_aborts_on_consecutive_unavailable_errors() -> None:
+    class UnavailableLLM:
+        def __init__(self) -> None:
+            self.calls = 0
+
+        def ensure_available(self) -> None:
+            return None
+
+        def complete(
+            self, *, system_prompt: str, user_prompt: str
+        ) -> str:
+            self.calls += 1
+            raise MagpieUnavailableError(
+                "magpie chat/completions HTTP 500: "
+                "temporarily unavailable"
+            )
+
+    documents = [
+        JudgeDocument(
+            url=f"https://alpha.example/{index}",
+            title=f"Article {index}",
+            source="Alpha",
+        )
+        for index in range(5)
+    ]
+    client = UnavailableLLM()
+    successes: list[int] = []
+
+    with pytest.raises(MagpieUnavailableError, match="HTTP 500"):
+        judge_module._execute_judgments(
+            documents,
+            client=client,
+            article_fetcher=lambda document: ArticleContent(
+                text=f"正文 {document.url}",
+                input_source="article",
+            ),
+            concurrency=1,
+            on_success=(
+                lambda index, document, decision: successes.append(
+                    index
+                )
+            ),
+        )
+
+    assert client.calls == 3
+    assert successes == []
+
+
+def test_execute_judgments_resets_unavailable_streak_after_success() -> None:
+    class MostlyAvailableLLM:
+        def ensure_available(self) -> None:
+            return None
+
+        def complete(
+            self, *, system_prompt: str, user_prompt: str
+        ) -> str:
+            if any(
+                f"alpha.example/{index}" in user_prompt
+                for index in (0, 1)
+            ):
+                raise MagpieUnavailableError(
+                    "magpie chat/completions HTTP 500: "
+                    "temporarily unavailable"
+                )
+            return json.dumps(
+                {
+                    "verdict": "keep",
+                    "reason": "工程细节",
+                    "topics": ["engineering"],
+                },
+                ensure_ascii=False,
+            )
+
+    documents = [
+        JudgeDocument(
+            url=f"https://alpha.example/{index}",
+            title=f"Article {index}",
+            source="Alpha",
+        )
+        for index in range(4)
+    ]
+    successes: list[int] = []
+
+    errors = judge_module._execute_judgments(
+        documents,
+        client=MostlyAvailableLLM(),
+        article_fetcher=lambda document: ArticleContent(
+            text=f"正文 {document.url}",
+            input_source="article",
+        ),
+        concurrency=1,
+        on_success=lambda index, document, decision: successes.append(
+            index
+        ),
+    )
+
+    assert successes == [2, 3]
+    assert len(errors) == 2
+    assert all("HTTP 500" in error for error in errors)
+
+
 def test_magpie_unavailable_exits_without_push_or_verdict_change(
     tmp_path: Path, monkeypatch, capsys
 ) -> None:
@@ -491,6 +748,166 @@ def test_judge_data_branch_pushes_only_verdicts(
         cwd=clone,
     ).stdout.split()
     assert changed == [VERDICTS_NAME]
+
+
+def test_judge_data_branch_preserves_unpushed_verdicts_across_retries(
+    tmp_path: Path,
+) -> None:
+    source = Source(
+        id="alpha",
+        name="Alpha",
+        kind="feed",
+        url="https://alpha.example/feed",
+        judge_backfill=True,
+    )
+    bare, repo, _ = make_remote_repo(tmp_path, source)
+    entries = [make_entry(index) for index in range(4)]
+    seed_data_branch(repo, source, entries)
+    seed_head = remote_head(bare)
+    judge_worktree = repo / "judge-data"
+    article_fetcher = lambda document: ArticleContent(
+        text=f"正文 {document.url}",
+        input_source="article",
+    )
+
+    interrupted = FakeLLM(
+        unavailable_urls={entry.url for entry in entries[1:]},
+        reason="first run",
+    )
+    with pytest.raises(MagpieUnavailableError):
+        run_judge_data_branch(
+            repo=repo,
+            data_dir=judge_worktree,
+            sources=(source,),
+            push=True,
+            model="fake-model",
+            concurrency=1,
+            magpie_client=interrupted,
+            article_fetcher=article_fetcher,
+        )
+
+    assert remote_head(bare) == seed_head
+    assert set(
+        load_verdicts(judge_worktree / VERDICTS_NAME)
+    ) == {entries[0].url}
+
+    resumed = FakeLLM(reason="second run")
+    result = run_judge_data_branch(
+        repo=repo,
+        data_dir=judge_worktree,
+        sources=(source,),
+        push=True,
+        model="fake-model",
+        concurrency=1,
+        magpie_client=resumed,
+        article_fetcher=article_fetcher,
+    )
+
+    assert result.judge.written == 3
+    assert result.pushed is True
+    assert all(entries[0].url not in prompt for prompt in resumed.calls)
+    clone = clone_data(bare, tmp_path / "resumed-clone")
+    records = [
+        json.loads(line)
+        for line in (clone / VERDICTS_NAME).read_text(
+            encoding="utf-8"
+        ).splitlines()
+    ]
+    assert [record["url"] for record in records] == [
+        entry.url for entry in entries
+    ]
+    assert records[0]["reason"] == "first run"
+    assert all(record["reason"] == "second run" for record in records[1:])
+
+
+def test_judge_data_branch_pushes_restored_verdicts_when_nothing_new(
+    tmp_path: Path,
+) -> None:
+    source = Source(
+        id="alpha",
+        name="Alpha",
+        kind="feed",
+        url="https://alpha.example/feed",
+        judge_backfill=True,
+    )
+    bare, repo, _ = make_remote_repo(tmp_path, source)
+    first_entry = make_entry(1)
+    second_entry = make_entry(2)
+    seed_data_branch(
+        repo,
+        source,
+        [first_entry, second_entry],
+        verdicts=[
+            {
+                "url": first_entry.url,
+                "verdict": "keep",
+                "reason": "远端已有判定",
+            }
+        ],
+    )
+    seed_head = remote_head(bare)
+    judge_worktree = repo / "judge-data"
+    prepare_data_branch(repo, judge_worktree)
+    with (judge_worktree / VERDICTS_NAME).open(
+        "a", encoding="utf-8"
+    ) as handle:
+        handle.write(
+            json.dumps(
+                {
+                    "url": first_entry.url,
+                    "verdict": "drop",
+                    "reason": "本地重复判定不应覆盖远端",
+                },
+                ensure_ascii=False,
+            )
+            + "\n"
+        )
+        handle.write(
+            json.dumps(
+                {
+                    "url": second_entry.url,
+                    "verdict": "keep",
+                    "reason": "上次中断留下的未推送判定",
+                },
+                ensure_ascii=False,
+            )
+            + "\n"
+        )
+
+    fake = FakeLLM()
+    result = run_judge_data_branch(
+        repo=repo,
+        data_dir=judge_worktree,
+        sources=(source,),
+        push=True,
+        model="fake-model",
+        magpie_client=fake,
+        article_fetcher=lambda document: ArticleContent(
+            text="should not be used",
+            input_source="article",
+        ),
+    )
+
+    assert result.judge.candidates == 0
+    assert result.judge.written == 0
+    assert result.data_commit is not None
+    assert result.pushed is True
+    assert fake.calls == []
+    assert remote_head(bare) != seed_head
+
+    clone = clone_data(bare, tmp_path / "restored-clone")
+    records = [
+        json.loads(line)
+        for line in (clone / VERDICTS_NAME).read_text(
+            encoding="utf-8"
+        ).splitlines()
+    ]
+    assert [record["url"] for record in records] == [
+        first_entry.url,
+        second_entry.url,
+    ]
+    assert records[0]["reason"] == "远端已有判定"
+    assert records[1]["reason"] == "上次中断留下的未推送判定"
 
 
 def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
