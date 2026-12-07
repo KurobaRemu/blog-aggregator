@@ -169,6 +169,15 @@ BRAND_DOMAIN_OVERRIDES: dict[str, str] = {
     "tigerbeetle": "tigerbeetle.com",
     "supabase": "supabase.com",
     "planetscale": "planetscale.com",
+    "adyen": "adyen.com",
+    "myntra": "myntra.com",
+    "walmart-global-tech": "walmart.com",
+    "mercado-libre": "mercadolibre.com",
+    "microsoft-data-science": "microsoft.com",
+    "mozilla-hacks": "mozilla.org",
+    "alex-kladov": "matklad.github.io",
+    "bogdan-ionescu": "bogdanthegeek.github.io",
+    "cameron-kaiser": "oldvcr.blogspot.com",
 }
 
 GENERIC_HOST_SUFFIXES = (

@@ -81,6 +81,64 @@ CURATED_IDS = [
     "planetscale",
 ]
 
+# 第二批公司工程源、第三批 HN 2025 个人源。三段手工追加都接在 OPML 导入之后。
+BATCH2_IDS = [
+    "datadog-engineering",
+    "yelp",
+    "amazon-science",
+    "nvidia-developer",
+    "teleport",
+    "adyen",
+    "myntra",
+    "etsy",
+    "google-security",
+    "walmart-global-tech",
+    "booking",
+    "wix",
+    "mercado-libre",
+    "mozilla-hacks",
+    "microsoft-data-science",
+    "go-blog",
+    "latacora",
+]
+BATCH3_IDS = [
+    "simon-willison",
+    "jeff-geerling",
+    "salvatore-sanfilippo",
+    "maurycy",
+    "mitchell-hashimoto",
+    "ken-shirriff",
+    "armin-ronacher",
+    "dan-abramov",
+    "tim-sh",
+    "john-d-cook",
+    "giles-thomas",
+    "alex-kladov",
+    "matt-godbolt",
+    "micah-lee",
+    "chris-kqr",
+    "hillel-wayne",
+    "jayden-milne",
+    "max-woolf",
+    "doug-brown",
+    "arvin-shivram",
+    "fabien-sanglard",
+    "cameron-kaiser",
+    "bogdan-ionescu",
+    "stefano-marinelli",
+    "max-bernstein",
+    "pixelmelt",
+    "daniel-hooper",
+    "simon-tatham",
+    "michael-stapelberg",
+    "miguel-grinberg",
+    "matthew-garrett",
+    "j-b-crawford",
+]
+HAND_IDS = [*CURATED_IDS, *BATCH2_IDS, *BATCH3_IDS]
+# Medium / FeedBurner 是托管平台，多本博客共用主机，按路径区分。
+SHARED_PLATFORM_HOSTS = {"medium.com", "feeds.feedburner.com"}
+
 
 def entry_record(
     title: str,
@@ -124,17 +182,32 @@ def iso(moment: datetime) -> str:
     return moment.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def _catalog_host(url: str) -> str:
+    return (urlsplit(url).hostname or "").lower().removeprefix("www.")
+
+
 def test_sources_toml_migrates_all_verified_sources():
     path = ROOT / "sources.toml"
     sources = load_sources(path)
     verified = sources[: len(EXPECTED_IDS)]
-    curated = sources[-len(CURATED_IDS) :]
-    imported = sources[len(EXPECTED_IDS) : -len(CURATED_IDS)]
+    hand = sources[-len(HAND_IDS) :]
+    curated = hand[: len(CURATED_IDS)]
+    batch2 = hand[len(CURATED_IDS) : len(CURATED_IDS) + len(BATCH2_IDS)]
+    batch3 = hand[-len(BATCH3_IDS) :]
+    imported = sources[len(EXPECTED_IDS) : -len(HAND_IDS)]
 
     assert sources == SOURCES
+    assert len(sources) == 333
     assert [source.id for source in verified] == EXPECTED_IDS
     assert all(source.judge_backfill for source in verified)
     assert sum(source.judge_backfill for source in sources) == len(EXPECTED_IDS)
+    blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
+    assert len(blocks) == len(sources)
+    assert all(
+        "source_type =" in block and "judge_backfill =" in block for block in blocks
+    )
+    assert len({source.id for source in sources}) == len(sources)
+    assert len({normalize_feed_url(source.url) for source in sources}) == len(sources)
 
     by_id = {source.id: source for source in verified}
     assert by_id["databricks"].excluded_categories == (
@@ -175,10 +248,40 @@ def test_sources_toml_migrates_all_verified_sources():
         and source.judge_backfill is False
         for source in imported
     )
+    assert [source.id for source in hand] == HAND_IDS
     assert [source.id for source in curated] == CURATED_IDS
+    assert [source.id for source in batch2] == BATCH2_IDS
+    assert [source.id for source in batch3] == BATCH3_IDS
     assert all(
         source.judge_backfill is False and source.source_type == "company"
-        for source in curated
+        for source in (*curated, *batch2)
+    )
+    assert all(
+        source.judge_backfill is False
+        and source.source_type == "individual"
+        and source.kind == "feed"
+        and source.parser is None
+        for source in batch3
+    )
+    assert all(
+        source.kind == "feed" and source.parser is None
+        for source in batch2
+    )
+    by_hand = {source.id: source for source in hand}
+    assert by_hand["simon-willison"].url == "https://simonwillison.net/atom/entries/"
+    assert (
+        by_hand["google-security"].url
+        == "https://feeds.feedburner.com/GoogleOnlineSecurityBlog"
+    )
+    assert by_hand["myntra"].name == "Myntra Engineering"
+    earlier = sources[: -len(HAND_IDS)]
+    earlier_hosts = {_catalog_host(source.link_base or source.url) for source in earlier}
+    new_hosts = [_catalog_host(source.link_base or source.url) for source in (*batch2, *batch3)]
+    assert all(
+        new_hosts.count(host) == 1 or host in SHARED_PLATFORM_HOSTS for host in new_hosts
+    )
+    assert not (
+        {host for host in new_hosts if host not in SHARED_PLATFORM_HOSTS} & earlier_hosts
     )
     curated_by_id = {source.id: source for source in curated}
     assert curated_by_id["anthropic-engineering"].kind == "custom"
@@ -190,10 +293,10 @@ def test_sources_toml_migrates_all_verified_sources():
         for source in curated
         if source.id not in {"anthropic-engineering", "cursor"}
     )
-    earlier_ids = {source.id for source in sources[: -len(CURATED_IDS)]}
-    earlier_urls = {source.url for source in sources[: -len(CURATED_IDS)]}
-    assert not (set(CURATED_IDS) & earlier_ids)
-    assert not ({source.url for source in curated} & earlier_urls)
+    earlier_ids = {source.id for source in earlier}
+    earlier_urls = {source.url for source in earlier}
+    assert not (set(HAND_IDS) & earlier_ids)
+    assert not ({source.url for source in hand} & earlier_urls)
     assert all(source.source_type in {"company", "individual"} for source in sources)
     assert sum(1 for s in sources if s.source_type == "company") > 100
     assert sum(1 for s in sources if s.source_type == "individual") > 100
