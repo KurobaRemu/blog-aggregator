@@ -7,6 +7,8 @@
   var FLAG_PENDING = 2;
   var FLAG_KEEP = 4;
   var SAFE_URL = /^https?:\/\//i;
+  var TAG_EN = {"分布式系统":"Distributed Systems","微服务":"Microservices","事件驱动":"Event-Driven","API设计":"API Design","系统设计":"System Design","缓存":"Caching","并发编程":"Concurrency","实时通信":"Realtime","数据库":"Databases","PostgreSQL":"PostgreSQL","MySQL":"MySQL","SQL":"SQL","Redis":"Redis","数据工程":"Data Engineering","流处理":"Stream Processing","搜索与索引":"Search & Indexing","Kubernetes":"Kubernetes","Docker":"Docker","AWS":"AWS","Serverless":"Serverless","Linux":"Linux","网络与协议":"Networking","平台工程":"Platform Engineering","SRE":"SRE","性能优化":"Performance","可观测性":"Observability","事故复盘":"Incident Review","调试":"Debugging","容量与高可用":"Capacity & HA","AI工程":"AI Engineering","AI Agent":"AI Agent","LLM":"LLM","机器学习":"Machine Learning","推荐系统":"Recommendations","Go":"Go","Rust":"Rust","Python":"Python","Java":"Java","Ruby":"Ruby","JavaScript":"JavaScript","TypeScript":"TypeScript","C/C++":"C/C++","编译器与运行时":"Compilers & Runtimes","类型系统":"Type Systems","函数式编程":"Functional Programming","前端工程":"Frontend","React":"React","CSS":"CSS","Web性能":"Web Performance","iOS":"iOS","Android":"Android","CI/CD":"CI/CD","测试工程":"Testing","构建与工具链":"Build & Tooling","Git":"Git","软件工程":"Software Engineering","安全":"Security","权限与认证":"Auth & Access"};
+  var UI = {"zh":{"hit":"共命中 {total} 条 / 已显示 {shown} 条","empty":"无匹配条目，试试清除筛选条件。","more":"加载更多（剩余 {left} 条）","allSources":"全部来源","sourceOption":"{name}（{count}）","loadError":"索引加载失败：","unsupported":"不支持的链接协议","backfill":"存量","pending":"未判定","topics":"主题"},"en":{"hit":"{total} matches / showing {shown}","empty":"No matches. Try clearing filters.","more":"Load more ({left} left)","allSources":"All sources","sourceOption":"{name} ({count})","loadError":"Failed to load index: ","unsupported":"Unsupported link","backfill":"Archived","pending":"Pending","topics":"Topics"}};
 
   var form = document.getElementById("browse-form");
   var fields = {
@@ -34,6 +36,46 @@
     return String(value || "").trim().split(/\s+/).filter(Boolean).join(" ").toLowerCase();
   }
 
+  function pageLang() {
+    var node = document.documentElement;
+    var lang = node && node.lang ? String(node.lang) : "";
+    return lang.toLowerCase().indexOf("en") === 0 ? "en" : "zh";
+  }
+
+  var LANG = pageLang();
+  var COPY = UI[LANG] || UI.zh;
+
+  function tr(key) {
+    if (COPY && COPY[key]) { return COPY[key]; }
+    return UI.zh && UI.zh[key] ? UI.zh[key] : "";
+  }
+
+  function format(template, values) {
+    return String(template).replace(/\{(\w+)\}/g, function (_match, key) {
+      return values[key] === undefined || values[key] === null ? "" : String(values[key]);
+    });
+  }
+
+  var TAG_CANON_FOLD = {};
+  var TAG_EN_FOLD = {};
+  Object.keys(TAG_EN).forEach(function (canon) {
+    TAG_CANON_FOLD[normalize(canon)] = canon;
+    if (TAG_EN[canon]) { TAG_EN_FOLD[normalize(TAG_EN[canon])] = canon; }
+  });
+
+  function tagCanonical(value) {
+    var key = normalize(value);
+    if (!key) { return ""; }
+    if (TAG_CANON_FOLD[key]) { return TAG_CANON_FOLD[key]; }
+    if (TAG_EN_FOLD[key]) { return TAG_EN_FOLD[key]; }
+    return "";
+  }
+
+  function tagDisplay(canon) {
+    if (!canon) { return ""; }
+    return LANG === "en" ? (TAG_EN[canon] || canon) : canon;
+  }
+
   function element(tag, className, text) {
     var node = document.createElement(tag);
     if (className) { node.className = className; }
@@ -45,17 +87,33 @@
     while (node.firstChild) { node.removeChild(node.firstChild); }
   }
 
-  function decodeName(value, table) {
+  function matchIndex(table, text, kind) {
+    var key = normalize(text);
+    var index;
+    for (index = 0; index < table.length; index += 1) {
+      if (normalize(table[index][0]) === key) { return index; }
+    }
+    if (kind !== "tag") { return -1; }
+    var canon = tagCanonical(text);
+    if (!canon) { return -1; }
+    var folded = normalize(tagDisplay(canon));
+    for (index = 0; index < table.length; index += 1) {
+      if (normalize(table[index][0]) === folded) { return index; }
+    }
+    return -1;
+  }
+
+  function decodeName(value, table, kind) {
     var label = normalize(value);
     if (!label) { return ""; }
-    for (var index = 0; index < table.length; index += 1) {
-      if (normalize(table[index][0]) === label) { return table[index][0]; }
-    }
+    var exact = matchIndex(table, value, kind);
+    if (exact >= 0) { return table[exact][0]; }
     if (/[;,]/.test(value)) {
       return value.split(/[;,]/).map(function (part) {
         var norm = normalize(part);
         if (!norm) { return ""; }
-        return decodeName(part, table) || part.trim();
+        var found = matchIndex(table, part, kind);
+        return found >= 0 ? table[found][0] : part.trim();
       }).filter(Boolean).join(", ");
     }
     return String(value).trim();
@@ -75,8 +133,8 @@
 
   function applyState(state) {
     fields.q.value = state.q;
-    fields.tag.value = state.tag ? decodeName(state.tag, tags) : "";
-    fields.category.value = state.category ? decodeName(state.category, categories) : "";
+    fields.tag.value = state.tag ? decodeName(state.tag, tags, "tag") : "";
+    fields.category.value = state.category ? decodeName(state.category, categories, "category") : "";
     fields.source.value = state.source;
     fields.status.value = ["all", "keep", "pending"].indexOf(state.status) >= 0
       ? state.status : "all";
@@ -94,10 +152,18 @@
     };
   }
 
+  function syncLangSwitch() {
+    var link = document.getElementById("lang-switch");
+    if (!link || !link.getAttribute) { return; }
+    var base = link.getAttribute("data-lang-base");
+    if (!base) { return; }
+    link.href = base + (window.location.search || "") + (window.location.hash || "");
+  }
+
   function syncUrl(state) {
     var params = new URLSearchParams();
     if (state.q) { params.set("q", state.q); }
-    if (state.tag) { params.set("tag", state.tag); }
+    if (state.tag) { params.set("tag", tagCanonical(state.tag) || state.tag); }
     if (state.category) { params.set("category", state.category); }
     if (state.source) { params.set("source", state.source); }
     if (state.status !== "all") { params.set("status", state.status); }
@@ -105,14 +171,7 @@
     var query = params.toString();
     window.history.replaceState(null, "", window.location.pathname +
       (query ? "?" + query : "") + window.location.hash);
-  }
-
-  function matchIndex(table, text) {
-    var key = normalize(text);
-    for (var index = 0; index < table.length; index += 1) {
-      if (normalize(table[index][0]) === key) { return index; }
-    }
-    return -1;
+    syncLangSwitch();
   }
 
   function hasAll(indices, wanted) {
@@ -150,6 +209,7 @@
   function appendEntry(entry, list) {
     var item = element("li", "entry");
     var main = element("div", "entry-main");
+    var heading = element("span", "entry-heading");
     var url = entry[1];
     var title;
     if (SAFE_URL.test(url)) {
@@ -158,13 +218,17 @@
       title.rel = "noopener noreferrer";
     } else {
       title = element("span", "entry-title entry-title-plain", entry[0]);
-      title.title = "不支持的链接协议";
+      title.title = tr("unsupported");
     }
-    main.appendChild(title);
-    if (entry[4] & FLAG_BACKFILL) { appendBadge(main, "badge-backfill", "存量"); }
-    if (entry[4] & FLAG_PENDING) { appendBadge(main, "badge-pending", "未判定"); }
+    heading.appendChild(title);
+    if (entry[7]) {
+      heading.appendChild(element("span", "entry-original", entry[7]));
+    }
+    main.appendChild(heading);
+    if (entry[4] & FLAG_BACKFILL) { appendBadge(main, "badge-backfill", tr("backfill")); }
+    if (entry[4] & FLAG_PENDING) { appendBadge(main, "badge-pending", tr("pending")); }
     var topics = element("span", "topics");
-    topics.setAttribute("aria-label", "主题");
+    topics.setAttribute("aria-label", tr("topics"));
     entry[5].forEach(function (index) {
       var name = tags[index][0];
       appendChip(topics, "topic", name, function () { setTag(name); });
@@ -209,15 +273,15 @@
     return end;
   }
 
-  function wordsFor(value, table) {
+  function wordsFor(value, table, kind) {
     if (!normalize(value)) { return []; }
-    var exact = matchIndex(table, value);
+    var exact = matchIndex(table, value, kind);
     if (exact >= 0) { return [exact]; }
     var parts = value.split(/[;,]/);
     var valid = [];
     for (var index = 0; index < parts.length; index += 1) {
       if (!normalize(parts[index])) { continue; }
-      var found = matchIndex(table, parts[index]);
+      var found = matchIndex(table, parts[index], kind);
       if (found < 0) { return null; }
       valid.push(found);
     }
@@ -232,17 +296,17 @@
 
   function setStatus(total) {
     statusBar.textContent = total
-      ? "共命中 " + total + " 条 / 已显示 " + visibleCount + " 条"
-      : "无匹配条目，试试清除筛选条件。";
+      ? format(tr("hit"), { total: total, shown: visibleCount })
+      : tr("empty");
     moreButton.hidden = visibleCount >= total;
-    moreButton.textContent = "加载更多（剩余 " + (total - visibleCount) + " 条）";
+    moreButton.textContent = format(tr("more"), { left: total - visibleCount });
   }
 
   function render() {
     var state = currentState();
     syncUrl(state);
-    var tagWords = wordsFor(state.tag, tags);
-    var catWords = wordsFor(state.category, categories);
+    var tagWords = wordsFor(state.tag, tags, "tag");
+    var catWords = wordsFor(state.category, categories, "category");
     currentMatched = tagWords === null || catWords === null
       ? [] : matchedEntries(state, tagWords, catWords);
     clear(results);
@@ -261,11 +325,14 @@
   }
 
   function fillOptions() {
-    var all = element("option", "", "全部来源");
+    var all = element("option", "", tr("allSources"));
     all.value = "";
     fields.source.appendChild(all);
     sources.forEach(function (source) {
-      var option = element("option", "", source[1] + "（" + source[3] + "）");
+      var option = element("option", "", format(tr("sourceOption"), {
+        name: source[1],
+        count: source[3]
+      }));
       option.value = source[0];
       fields.source.appendChild(option);
     });
@@ -292,10 +359,17 @@
     var counts = {};
     searchTexts = entries.map(function (entry) {
       counts[entry[3]] = (counts[entry[3]] || 0) + 1;
+      var tagText = entry[5].map(function (index) {
+        var name = tags[index][0];
+        var canon = tagCanonical(name) || name;
+        return [name, canon, TAG_EN[canon] || ""].join(" ");
+      }).join(" ");
       return normalize([
         entry[0],
+        entry[7] || "",
+        entry[8] || "",
         sources[entry[3]][1],
-        entry[5].map(function (index) { return tags[index][0]; }).join(" "),
+        tagText,
         entry[6].map(function (index) { return categories[index][0]; }).join(" ")
       ].join(" "));
     });
@@ -324,6 +398,6 @@
     if (!response.ok) { throw new Error("HTTP " + response.status); }
     return response.json();
   }).then(init).catch(function (error) {
-    statusBar.textContent = "索引加载失败：" + error.message;
+    statusBar.textContent = tr("loadError") + error.message;
   });
 })();
