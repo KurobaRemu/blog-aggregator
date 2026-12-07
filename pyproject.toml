@@ -22,6 +22,9 @@ blog-aggregate = "blog_aggregator.cli:main"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+blog_aggregator = ["assets/icons/*.png"]
+
 [tool.setuptools.data-files]
 "share/blog-aggregator" = ["sources.toml"]
 

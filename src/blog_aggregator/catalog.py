@@ -39,6 +39,7 @@ class Source:
     excluded_categories: tuple[str, ...] = ()
     parser: str | None = None
     judge_backfill: bool = False
+    source_type: str = "company"
 
     def excluded_category(self, categories: Sequence[str]) -> str | None:
         """返回命中的排除分类，保留 catalog 里配置的规范名。"""
@@ -76,6 +77,7 @@ _KIND_PARSERS: dict[str, Callable[[bytes], list[Entry]]] = {
 }
 
 SUPPORTED_KINDS = frozenset({"feed", "custom", *_KIND_PARSERS})
+SOURCE_TYPES = frozenset({"company", "individual"})
 
 _SOURCE_FIELDS = {
     "id",
@@ -87,6 +89,7 @@ _SOURCE_FIELDS = {
     "excluded_categories",
     "parser",
     "judge_backfill",
+    "source_type",
 }
 
 
@@ -211,6 +214,12 @@ def load_sources(path: str | Path) -> tuple[Source, ...]:
         judge_backfill = _boolean(
             raw, "judge_backfill", source_index=index, default=False
         )
+        raw_source_type = raw.get("source_type", "company")
+        if not isinstance(raw_source_type, str) or raw_source_type.strip() not in SOURCE_TYPES:
+            raise SourceCatalogError(
+                f"sources[{index}].source_type 必须是 company 或 individual: {raw_source_type!r}"
+            )
+        source_type = raw_source_type.strip()
 
         raw_categories = raw.get("excluded_categories", [])
         if not isinstance(raw_categories, list) or not all(
@@ -260,6 +269,7 @@ def load_sources(path: str | Path) -> tuple[Source, ...]:
                 excluded_categories=excluded_categories,
                 parser=parser,
                 judge_backfill=judge_backfill,
+                source_type=source_type,
             )
         )
     return tuple(sources)
@@ -324,6 +334,7 @@ def save_sources(path: str | Path, sources: Sequence[Source]) -> None:
             "judge_backfill = "
             + ("true" if source.judge_backfill else "false")
         )
+        lines.append(f"source_type = {_toml_string(source.source_type)}")
         lines.append("")
 
     temporary = config_path.with_name(f".{config_path.name}.tmp")

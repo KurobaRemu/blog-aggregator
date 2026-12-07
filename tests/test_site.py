@@ -1266,6 +1266,15 @@ const tabHealth = new Node("button");
 tabHealth.setAttribute("data-tab", "health");
 srcApp.appendChild(tabDir);
 srcApp.appendChild(tabHealth);
+const typeAll = new Node("button");
+typeAll.setAttribute("data-source-type-btn", "");
+const typeComp = new Node("button");
+typeComp.setAttribute("data-source-type-btn", "company");
+const typeInd = new Node("button");
+typeInd.setAttribute("data-source-type-btn", "individual");
+srcApp.appendChild(typeAll);
+srcApp.appendChild(typeComp);
+srcApp.appendChild(typeInd);
 const search = reg("source-search", "input", srcApp);
 const panelDir = reg("panel-directory", "section", srcApp);
 const panelHealth = reg("panel-health", "section", srcApp);
@@ -1275,14 +1284,20 @@ emptyDir.hidden = true;
 const emptyHealth = reg("sources-empty-health", "p", srcApp);
 emptyHealth.hidden = true;
 
-for (const [name, hay] of [["Netflix", "netflix tech"], ["Stripe", "stripe payments"]]) {
+for (const [name, hay, st] of [
+  ["Netflix", "netflix tech", "company"],
+  ["Stripe", "stripe payments", "company"],
+  ["Dave Cheney", "dave cheney go", "individual"],
+]) {
   const card = new Node("article");
   card.setAttribute("data-source-item", "");
+  card.setAttribute("data-source-type", st);
   card.setAttribute("data-search", hay);
   card.textContent = name;
   panelDir.appendChild(card);
   const row = new Node("tr");
   row.setAttribute("data-source-item", "");
+  row.setAttribute("data-source-type", st);
   row.setAttribute("data-search", hay);
   panelHealth.appendChild(row);
 }
@@ -1314,6 +1329,16 @@ assert.equal(emptyDir.hidden, true);
 search.value = "nonexistent-xyz";
 search.dispatchEvent({ type: "input", target: search });
 assert.equal(emptyDir.hidden, false);
+
+search.value = "";
+search.dispatchEvent({ type: "input", target: search });
+typeInd.click();
+assert.equal(window.location.search, "?type=individual");
+const indCards = panelDir.querySelectorAll("[data-source-item]").filter((n) => !n.hidden);
+assert.equal(indCards.length, 1);
+assert.equal(indCards[0].textContent, "Dave Cheney");
+typeAll.click();
+assert.equal(window.location.search, "");
 console.log("SOURCES_TABS_OK");
 """,
         encoding="utf-8",
@@ -1326,4 +1351,217 @@ console.log("SOURCES_TABS_OK");
     )
     assert result.returncode == 0, result.stdout + result.stderr
     assert "SOURCES_TABS_OK" in result.stdout
+
+
+def test_source_type_icons_monograms_and_relative_paths(tmp_path):
+    from blog_aggregator.catalog import Source
+
+    db_path = tmp_path / "entries.db"
+    out_dir = tmp_path / "site"
+    sources = (
+        Source(
+            id="netflix",
+            name="Netflix TechBlog",
+            kind="feed",
+            url="https://netflixtechblog.com/feed",
+            link_base="https://netflixtechblog.com/",
+            source_type="company",
+        ),
+        Source(
+            id="custom-team",
+            name="Custom Eng",
+            kind="feed",
+            url="https://custom.example.com/feed",
+            link_base="https://custom.example.com/",
+            source_type="company",
+        ),
+        Source(
+            id="dave-cheney",
+            name="Dave Cheney",
+            kind="feed",
+            url="https://dave.cheney.net/feed",
+            link_base="https://dave.cheney.net/",
+            source_type="individual",
+        ),
+        Source(
+            id="solo-dev",
+            name=".Solo Dev",
+            kind="feed",
+            url="https://solo.example.com/feed",
+            link_base="https://solo.example.com/",
+            source_type="individual",
+        ),
+    )
+    with Store(db_path) as store:
+        for sid, title, dt in (
+            ("netflix", "Netflix Post", "2026-12-07T00:00:00Z"),
+            ("custom-team", "Custom Team Post", "2026-12-06T00:00:00Z"),
+            ("dave-cheney", "Dave Post", "2026-12-05T00:00:00Z"),
+            ("solo-dev", "Solo Post", "2026-12-04T00:00:00Z"),
+        ):
+            store.save_source_result(
+                sid,
+                [Entry(title, f"https://example.com/{sid}/1", dt, sid)],
+                fetched_at=FIRST,
+            )
+
+    build_site(db_path, out_dir, sources=sources)
+
+    # Local icon files copied only for sources present in catalog
+    assert (out_dir / "icons" / "netflix.png").is_file()
+    assert (out_dir / "icons" / "dave-cheney.png").is_file()
+    assert not (out_dir / "icons" / "custom-team.png").exists()
+    assert not (out_dir / "icons" / "shopify.png").exists()
+
+    zh_home = (out_dir / "index.html").read_text(encoding="utf-8")
+    en_home = (out_dir / "en" / "index.html").read_text(encoding="utf-8")
+    zh_sources = (out_dir / "sources" / "index.html").read_text(encoding="utf-8")
+    en_sources = (out_dir / "en" / "sources" / "index.html").read_text(
+        encoding="utf-8"
+    )
+    zh_detail = (out_dir / "sources" / "netflix.html").read_text(encoding="utf-8")
+    en_detail = (out_dir / "en" / "sources" / "netflix.html").read_text(
+        encoding="utf-8"
+    )
+
+    assert 'src="./icons/netflix.png"' in zh_home
+    assert 'src="../icons/netflix.png"' in en_home
+    assert 'src="../icons/netflix.png"' in zh_sources
+    assert 'src="../../icons/netflix.png"' in en_sources
+    assert 'src="../icons/netflix.png"' in zh_detail
+    assert 'src="../../icons/netflix.png"' in en_detail
+
+    # Editorial monogram fallback for iconless sources (leading dot stripped -> S)
+    assert '<span class="source-monogram" aria-hidden="true">C</span>' in zh_home
+    assert '<span class="source-monogram" aria-hidden="true">S</span>' in zh_home
+
+    # Bilingual segmented filters & restrained type badges
+    assert "公司团队" in zh_home and "个人博客" in zh_home
+    assert "Teams" in en_home and "Indie" in en_home
+    assert 'data-type-badge="company">公司</a>' in zh_home
+    assert 'data-type-badge="individual">个人</a>' in zh_home
+    assert 'data-type-badge="company">Team</a>' in en_home
+    assert 'data-type-badge="individual">Indie</a>' in en_home
+    assert 'data-source-type="company"' in zh_sources
+    assert 'data-source-type="individual"' in zh_sources
+
+    payload = json.loads(
+        (out_dir / "data" / "entries.json").read_text(encoding="utf-8")
+    )
+    by_id = {row[0]: row for row in payload["sources"]}
+    assert by_id["netflix"][3:] == ["company", 1]
+    assert by_id["custom-team"][3:] == ["company", 0]
+    assert by_id["dave-cheney"][3:] == ["individual", 1]
+    assert by_id["solo-dev"][3:] == ["individual", 0]
+
+
+def test_app_js_source_type_filter_and_monogram_with_node(tmp_path):
+    node = node_binary()
+    if node is None:
+        return
+    payload_obj = {
+        "version": 3,
+        "generated_at": "2026-12-07T00:00:00Z",
+        "sources": [
+            ["netflix", "Netflix TechBlog", "netflix.html", "company", 1],
+            ["dave-cheney", "Dave Cheney", "dave-cheney.html", "individual", 0],
+        ],
+        "domains": [
+            {
+                "id": "backend",
+                "zh": "后端与架构",
+                "en": "Backend & Architecture",
+                "short_zh": "后端架构",
+                "short_en": "Backend",
+                "tags": [0],
+            }
+        ],
+        "tags": [["分布式系统", "Distributed Systems", 2]],
+        "entries": [
+            [
+                "Netflix Distributed Post",
+                "",
+                "",
+                "https://example.com/1",
+                "2026-12-07",
+                0,
+                [0],
+                4,
+            ],
+            [
+                "Dave Go Post",
+                "",
+                "",
+                "https://example.com/2",
+                "2026-12-06",
+                1,
+                [0],
+                4,
+            ],
+        ],
+    }
+    payload = json.dumps(payload_obj, ensure_ascii=False)
+    probe = tmp_path / "type_probe.js"
+    probe.write_text(
+        r"""
+const { Node, feedApp } = global.__domHelpers;
+feedApp.setAttribute("data-icons-prefix", "../icons/");
+const btnAll = new Node("button");
+btnAll.setAttribute("data-type-btn", "");
+const btnComp = new Node("button");
+btnComp.setAttribute("data-type-btn", "company");
+const btnInd = new Node("button");
+btnInd.setAttribute("data-type-btn", "individual");
+feedApp.appendChild(btnAll);
+feedApp.appendChild(btnComp);
+feedApp.appendChild(btnInd);
+window.location.search = "?type=company";
+"""
+        + APP_JS.replace(
+            "    fetch(indexUrl)",
+            "    var PAYLOAD = "
+            + payload
+            + ";\n    fetch = function () {"
+            " return Promise.resolve({ok: true, json: function () {"
+            " return Promise.resolve(PAYLOAD); }}); };\n"
+            "    fetch(indexUrl)",
+        )
+        + r"""
+const assert = require("node:assert/strict");
+setTimeout(() => {
+  const list = document.getElementById("feed-list");
+  const titles = () => list.querySelectorAll(".feed-title").map((n) => n.textContent);
+  // Initial ?type=company filter
+  assert.deepEqual(titles(), ["Netflix Distributed Post"]);
+  const img = list.querySelector("img.source-icon");
+  assert.ok(img);
+  assert.equal(img.src, "../icons/netflix.png");
+
+  // Switch to individual via segmented button -> renders monogram fallback
+  btnInd.click();
+  assert.deepEqual(titles(), ["Dave Go Post"]);
+  assert.match(window.location.search, /type=individual/);
+  const mono = list.querySelector(".source-monogram");
+  assert.ok(mono);
+  assert.equal(mono.textContent, "D");
+
+  // Clicking active type badge toggles back to all
+  const badge = list.querySelector('[data-type-badge="individual"]');
+  badge.click();
+  assert.deepEqual(titles(), ["Netflix Distributed Post", "Dave Go Post"]);
+  assert.equal(window.location.search, "");
+  console.log("TYPE_FILTER_OK");
+}, 0);
+""",
+        encoding="utf-8",
+    )
+    result = subprocess.run(
+        [node, str(Path(__file__).parent / "dom_harness.js"), str(probe)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert "TYPE_FILTER_OK" in result.stdout
+
 

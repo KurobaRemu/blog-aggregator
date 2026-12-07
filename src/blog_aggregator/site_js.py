@@ -53,6 +53,27 @@ _APP_JS_TEMPLATE = r"""(function () {
     while (node && node.firstChild) { node.removeChild(node.firstChild); }
   }
 
+  function monogramInitial(name) {
+    var cleaned = String(name || "").replace(/^[^0-9A-Za-z\u3400-\u9FFF]+/, "");
+    return cleaned ? cleaned.charAt(0).toUpperCase() : "?";
+  }
+
+  function makeMonogram(letter, large) {
+    var span = el("span", large ? "source-monogram source-monogram-lg" : "source-monogram", letter || "?");
+    span.setAttribute("aria-hidden", "true");
+    return span;
+  }
+
+  document.addEventListener("error", function (e) {
+    var img = e && e.target;
+    if (!img || !img.classList || !img.classList.contains("source-icon")) { return; }
+    var large = img.classList.contains("source-icon-lg");
+    var letter = img.getAttribute("data-monogram") || "?";
+    if (img.parentNode) {
+      img.parentNode.replaceChild(makeMonogram(letter, large), img);
+    }
+  }, true);
+
   function syncLangSwitch() {
     var link = document.getElementById("lang-switch");
     if (!link || !link.getAttribute) { return; }
@@ -96,33 +117,55 @@ _APP_JS_TEMPLATE = r"""(function () {
     });
   }
 
-  /* ---- Sources Page (Directory / Feed Health + Search) ---- */
+  /* ---- Sources Page (Directory / Feed Health + Type + Search) ---- */
   function initSources() {
     var root = document.getElementById("sources-app");
     if (!root) { return; }
     var tabs = root.querySelectorAll("[data-tab]");
+    var typeBtns = root.querySelectorAll("[data-source-type-btn]");
     var dirPanel = document.getElementById("panel-directory");
     var healthPanel = document.getElementById("panel-health");
     var search = document.getElementById("source-search");
     var emptyDir = document.getElementById("sources-empty-dir");
     var emptyHealth = document.getElementById("sources-empty-health");
+    var activeType = "";
 
+    function normalizeType(val) {
+      return val === "company" || val === "individual" ? val : "";
+    }
+
+    function syncSourcesUrl(tabName) {
+      var params = new URLSearchParams(window.location.search);
+      if (tabName === "health") { params.set("tab", "health"); } else { params.delete("tab"); }
+      if (activeType) { params.set("type", activeType); } else { params.delete("type"); }
+      var q = params.toString();
+      window.history.replaceState(null, "", window.location.pathname + (q ? "?" + q : ""));
+      syncLangSwitch();
+    }
+
+    var currentTab = "directory";
     function setTab(name, pushUrl) {
       var isHealth = name === "health";
+      currentTab = isHealth ? "health" : "directory";
       for (var i = 0; i < tabs.length; i += 1) {
-        var active = tabs[i].getAttribute("data-tab") === (isHealth ? "health" : "directory");
+        var active = tabs[i].getAttribute("data-tab") === currentTab;
         tabs[i].classList.toggle("is-active", active);
         tabs[i].setAttribute("aria-selected", active ? "true" : "false");
       }
       if (dirPanel) { dirPanel.hidden = isHealth; }
       if (healthPanel) { healthPanel.hidden = !isHealth; }
-      if (pushUrl) {
-        var params = new URLSearchParams(window.location.search);
-        if (isHealth) { params.set("tab", "health"); } else { params.delete("tab"); }
-        var q = params.toString();
-        window.history.replaceState(null, "", window.location.pathname + (q ? "?" + q : ""));
-        syncLangSwitch();
+      if (pushUrl) { syncSourcesUrl(currentTab); }
+    }
+
+    function setSourceType(nextType, pushUrl) {
+      activeType = normalizeType(nextType);
+      for (var i = 0; i < typeBtns.length; i += 1) {
+        var active = (typeBtns[i].getAttribute("data-source-type-btn") || "") === activeType;
+        typeBtns[i].classList.toggle("is-active", active);
+        typeBtns[i].setAttribute("aria-pressed", active ? "true" : "false");
       }
+      filterSources();
+      if (pushUrl) { syncSourcesUrl(currentTab); }
     }
 
     function filterSources() {
@@ -134,7 +177,10 @@ _APP_JS_TEMPLATE = r"""(function () {
         var shown = 0;
         for (var i = 0; i < items.length; i += 1) {
           var hay = items[i].getAttribute("data-search") || "";
-          var ok = !words.length || words.every(function (w) { return hay.indexOf(w) >= 0; });
+          var itemType = items[i].getAttribute("data-source-type") || "";
+          var typeOk = !activeType || itemType === activeType;
+          var qOk = !words.length || words.every(function (w) { return hay.indexOf(w) >= 0; });
+          var ok = typeOk && qOk;
           items[i].hidden = !ok;
           if (ok) { shown += 1; }
         }
@@ -149,9 +195,16 @@ _APP_JS_TEMPLATE = r"""(function () {
         setTab(this.getAttribute("data-tab"), true);
       });
     }
+    for (var j = 0; j < typeBtns.length; j += 1) {
+      typeBtns[j].addEventListener("click", function () {
+        setSourceType(this.getAttribute("data-source-type-btn") || "", true);
+      });
+    }
     if (search) { search.addEventListener("input", filterSources); }
-    var initTab = new URLSearchParams(window.location.search).get("tab");
-    if (initTab === "health") { setTab("health", false); }
+    var initParams = new URLSearchParams(window.location.search);
+    if (initParams.get("tab") === "health") { setTab("health", false); }
+    var initType = normalizeType(initParams.get("type") || "");
+    if (initType) { setSourceType(initType, false); }
     syncLangSwitch();
   }
 
@@ -161,6 +214,7 @@ _APP_JS_TEMPLATE = r"""(function () {
     if (!app) { return; }
 
     var indexUrl = app.getAttribute("data-index-url") || "./data/entries.json";
+    var iconsPrefix = app.getAttribute("data-icons-prefix") || "./icons/";
     var initialCount = parseInt(app.getAttribute("data-initial-count") || "0", 10) || 0;
     var feedList = document.getElementById("feed-list");
     var activeBar = document.getElementById("active-filters");
@@ -191,10 +245,10 @@ _APP_JS_TEMPLATE = r"""(function () {
     var matched = [];
     var renderedCount = 0;
     var focusIndex = -1;
-    var state = { q: "", domain: "", tags: [], source: "" };
+    var state = { q: "", type: "", domain: "", tags: [], source: "" };
 
     function hasActiveFilters() {
-      return Boolean(state.q || state.domain || state.tags.length || state.source);
+      return Boolean(state.q || state.type || state.domain || state.tags.length || state.source);
     }
 
     function setSearchInputs(value) {
@@ -233,9 +287,17 @@ _APP_JS_TEMPLATE = r"""(function () {
       return "";
     }
 
+    function resolveSourceType(raw) {
+      var key = norm(raw);
+      if (key === "company" || key === "team" || key === "teams") { return "company"; }
+      if (key === "individual" || key === "indie" || key === "personal") { return "individual"; }
+      return "";
+    }
+
     function readUrlState() {
       var params = new URLSearchParams(window.location.search);
       var q = params.get("q") || "";
+      var sourceType = resolveSourceType(params.get("type") || "");
       var domain = resolveDomainId(params.get("domain") || "");
       var source = params.get("source") || "";
       if (source && !sourceById[source]) { source = ""; }
@@ -247,12 +309,13 @@ _APP_JS_TEMPLATE = r"""(function () {
           if (idx >= 0 && picked.indexOf(idx) < 0) { picked.push(idx); }
         });
       });
-      return { q: q, domain: domain, tags: picked, source: source };
+      return { q: q, type: sourceType, domain: domain, tags: picked, source: source };
     }
 
     function syncUrl() {
       var params = new URLSearchParams();
       if (state.q) { params.set("q", state.q); }
+      if (state.type) { params.set("type", state.type); }
       if (state.domain) { params.set("domain", state.domain); }
       if (state.tags.length) {
         params.set("tag", state.tags.map(function (i) { return tags[i][0]; }).join(","));
@@ -268,7 +331,9 @@ _APP_JS_TEMPLATE = r"""(function () {
       var words = qNorm ? qNorm.split(" ") : [];
       var dSet = state.domain ? domainTagSets[state.domain] : null;
       return entries.filter(function (entry, idx) {
-        if (state.source && sources[entry[5]][0] !== state.source) { return false; }
+        var src = sources[entry[5]];
+        if (state.source && src[0] !== state.source) { return false; }
+        if (state.type && (src[3] || "company") !== state.type) { return false; }
         if (dSet) {
           var hitDomain = false;
           for (var i = 0; i < entry[6].length; i += 1) {
@@ -315,9 +380,33 @@ _APP_JS_TEMPLATE = r"""(function () {
       var meta = el("div", "feed-meta");
       var origin = el("span", "meta-origin");
       var src = sources[entry[5]];
-      var srcLink = el("a", "meta-source", src[1]);
+      var srcType = src[3] || "company";
+      var hasIcon = Boolean(src[4]);
+      var srcLink = el("a", "meta-source");
       srcLink.href = "./sources/" + src[2];
+      var letter = monogramInitial(src[1]);
+      if (hasIcon) {
+        var icon = el("img", "source-icon");
+        icon.src = iconsPrefix + src[0] + ".png";
+        icon.width = 16;
+        icon.height = 16;
+        icon.alt = "";
+        icon.loading = "lazy";
+        icon.decoding = "async";
+        icon.setAttribute("data-monogram", letter);
+        srcLink.appendChild(icon);
+      } else {
+        srcLink.appendChild(makeMonogram(letter, false));
+      }
+      srcLink.appendChild(el("span", "", src[1]));
       origin.appendChild(srcLink);
+
+      var badgeLabel = srcType === "individual" ? tr("typeBadgeIndividual") : tr("typeBadgeCompany");
+      var typeBadge = el("button", "type-badge" + (state.type === srcType ? " is-active" : ""), badgeLabel);
+      typeBadge.type = "button";
+      typeBadge.setAttribute("data-type-badge", srcType);
+      origin.appendChild(typeBadge);
+
       origin.appendChild(el("span", "meta-sep", "·"));
       if (entry[4]) {
         var timeNode = el("time", "", formatShortDate(entry[4]));
@@ -394,13 +483,27 @@ _APP_JS_TEMPLATE = r"""(function () {
     }
 
     function updateControlsState() {
-      var activeCount = state.tags.length + (state.domain ? 1 : 0) + (state.source ? 1 : 0);
+      var activeCount = state.tags.length + (state.domain ? 1 : 0) + (state.source ? 1 : 0) + (state.type ? 1 : 0);
       if (mobileTagsBadge) {
         mobileTagsBadge.hidden = activeCount === 0;
         mobileTagsBadge.textContent = String(activeCount);
       }
       var allBtn = document.getElementById("sidebar-all");
       if (allBtn) { allBtn.classList.toggle("is-active", !hasActiveFilters()); }
+
+      var typeBtns = document.querySelectorAll("[data-type-btn]");
+      for (var t = 0; t < typeBtns.length; t += 1) {
+        var tVal = typeBtns[t].getAttribute("data-type-btn") || "";
+        var tActive = tVal === state.type;
+        typeBtns[t].classList.toggle("is-active", tActive);
+        typeBtns[t].setAttribute("aria-pressed", tActive ? "true" : "false");
+      }
+
+      var typeBadges = feedList ? feedList.querySelectorAll("[data-type-badge]") : [];
+      for (var b = 0; b < typeBadges.length; b += 1) {
+        var bVal = typeBadges[b].getAttribute("data-type-badge") || "";
+        typeBadges[b].classList.toggle("is-active", Boolean(state.type) && bVal === state.type);
+      }
 
       var dBtns = document.querySelectorAll("[data-domain-btn]");
       for (var i = 0; i < dBtns.length; i += 1) {
@@ -442,6 +545,13 @@ _APP_JS_TEMPLATE = r"""(function () {
         addPill(tr("filterSearch", { q: state.q }), function () {
           state.q = "";
           setSearchInputs("");
+          applyFilters();
+        });
+      }
+      if (state.type) {
+        var tName = state.type === "individual" ? tr("typeIndividual") : tr("typeCompany");
+        addPill(tr("filterType", { name: tName }), function () {
+          state.type = "";
           applyFilters();
         });
       }
@@ -499,8 +609,21 @@ _APP_JS_TEMPLATE = r"""(function () {
       applyFilters();
     }
 
+    function selectType(nextType) {
+      var resolved = resolveSourceType(nextType);
+      state.type = state.type === resolved ? "" : resolved;
+      applyFilters();
+    }
+
+    function setTypeExact(nextType) {
+      var resolved = resolveSourceType(nextType);
+      if (state.type === resolved) { return; }
+      state.type = resolved;
+      applyFilters();
+    }
+
     function resetFilters() {
-      state = { q: "", domain: "", tags: [], source: "" };
+      state = { q: "", type: "", domain: "", tags: [], source: "" };
       setSearchInputs("");
       applyFilters();
     }
@@ -556,6 +679,14 @@ _APP_JS_TEMPLATE = r"""(function () {
         });
       }
 
+      var typeBtns = document.querySelectorAll("[data-type-btn]");
+      for (var t = 0; t < typeBtns.length; t += 1) {
+        typeBtns[t].addEventListener("click", function () {
+          if (!data) { return; }
+          setTypeExact(this.getAttribute("data-type-btn") || "");
+        });
+      }
+
       var dBtns = document.querySelectorAll("[data-domain-btn]");
       for (var j = 0; j < dBtns.length; j += 1) {
         dBtns[j].addEventListener("click", function () {
@@ -576,8 +707,15 @@ _APP_JS_TEMPLATE = r"""(function () {
       }
 
       feedList.addEventListener("click", function (e) {
-        var pill = e.target && e.target.closest ? e.target.closest("a.tag-pill[data-tag]") : null;
-        if (!pill || !data) { return; }
+        if (!data || !e.target || !e.target.closest) { return; }
+        var badge = e.target.closest("[data-type-badge]");
+        if (badge) {
+          e.preventDefault();
+          selectType(badge.getAttribute("data-type-badge") || "");
+          return;
+        }
+        var pill = e.target.closest("a.tag-pill[data-tag]");
+        if (!pill) { return; }
         e.preventDefault();
         var canon = pill.getAttribute("data-tag");
         var idx = tagIndexByCanon[canon];

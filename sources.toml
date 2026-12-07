@@ -8,6 +8,7 @@ url = "https://netflixtechblog.com/feed"
 link_base = "https://netflixtechblog.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "meta"
@@ -17,6 +18,7 @@ url = "https://engineering.fb.com/feed/"
 link_base = "https://engineering.fb.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "airbnb"
@@ -26,6 +28,7 @@ url = "https://medium.com/feed/airbnb-engineering"
 link_base = "https://medium.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "pinterest"
@@ -35,6 +38,7 @@ url = "https://medium.com/feed/pinterest-engineering"
 link_base = "https://medium.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "databricks"
@@ -45,6 +49,7 @@ link_base = "https://www.databricks.com/"
 link_date = false
 excluded_categories = ["Product", "Company", "Customers"]
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "discord"
@@ -54,6 +59,7 @@ url = "https://discord.com/blog/rss.xml"
 link_base = "https://discord.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "cloudflare"
@@ -63,6 +69,7 @@ url = "https://blog.cloudflare.com/tag/engineering/rss/"
 link_base = "https://blog.cloudflare.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "slack"
@@ -72,6 +79,7 @@ url = "https://slack.engineering/feed/"
 link_base = "https://slack.engineering/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "lyft"
@@ -81,6 +89,7 @@ url = "https://eng.lyft.com/feed"
 link_base = "https://eng.lyft.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "dropbox"
@@ -90,6 +99,7 @@ url = "https://dropbox.tech/feed"
 link_base = "https://dropbox.tech/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "google-cloud"
@@ -99,6 +109,7 @@ url = "https://cloudblog.withgoogle.com/rss/"
 link_base = "https://cloud.google.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "aws-architecture"
@@ -108,6 +119,7 @@ url = "https://aws.amazon.com/blogs/architecture/feed/"
 link_base = "https://aws.amazon.com/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "aws-database"
@@ -118,6 +130,7 @@ link_base = "https://aws.amazon.com/"
 link_date = false
 excluded_categories = ["Announcements", "Thought Leadership"]
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "all-things-distributed"
@@ -127,6 +140,7 @@ url = "https://www.allthingsdistributed.com/atom.xml"
 link_base = "https://www.allthingsdistributed.com/"
 link_date = false
 judge_backfill = true
+source_type = "individual"
 
 [[sources]]
 id = "stripe"
@@ -136,6 +150,7 @@ url = "https://stripe.dev/blog/feed"
 link_base = "https://stripe.dev/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "shopify"
@@ -145,6 +160,7 @@ url = "https://shopify.engineering/blog.atom"
 link_base = "https://shopify.engineering/"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "aliyun-mysql-monthly"
@@ -154,6 +170,7 @@ url = "http://mysql.taobao.org/monthly/feed.xml"
 link_base = "http://mysql.taobao.org"
 link_date = false
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "meituan"
@@ -163,6 +180,7 @@ url = "https://tech.meituan.com/rss.xml"
 link_base = "https://tech.meituan.com/"
 link_date = true
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "uber"
@@ -172,6 +190,7 @@ url = "https://www.uber.com/us/en/blog/engineering/"
 link_date = false
 parser = "parse_uber"
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "linkedin"
@@ -181,6 +200,7 @@ url = "https://www.linkedin.com/blog/engineering"
 link_date = false
 parser = "parse_linkedin"
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "volcengine"
@@ -190,6 +210,7 @@ url = "https://developer.volcengine.com/user/2772312065061673"
 link_date = false
 parser = "parse_volcengine"
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "oceanbase"
@@ -199,6 +220,7 @@ url = "https://www.oceanbase.com/blog/index.md"
 link_date = false
 parser = "parse_oceanbase"
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "jdcloud"
@@ -208,6 +230,7 @@ url = "https://developer.jdcloud.com/api/article/list?pageNum=1&pageSize=20&orde
 link_date = false
 parser = "parse_jdcloud"
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "baidu-cloud"
@@ -217,6 +240,7 @@ url = "https://cloud.baidu.com/api/bce_developer/article/list?pageNo=1&pageSize=
 link_date = false
 parser = "parse_baidu"
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "mimo"
@@ -226,6 +250,7 @@ url = "https://mimo.xiaomi.com/zh/blog"
 link_date = false
 parser = "parse_mimo_js"
 judge_backfill = true
+source_type = "company"
 
 [[sources]]
 id = "8th-light"
@@ -235,6 +260,7 @@ url = "https://8thlight.com/insights/feed/rss.xml"
 link_base = "https://8thlight.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "adroll"
@@ -244,15 +270,17 @@ url = "http://tech.adroll.com/feed.xml"
 link_base = "http://tech.adroll.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "appnexus"
-name = "Appnexus"
+name = "AppNexus"
 kind = "feed"
 url = "https://medium.com/feed/xandr-tech"
 link_base = "https://techblog.appnexus.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "arkency"
@@ -262,6 +290,7 @@ url = "https://blog.arkency.com/feed.xml"
 link_base = "http://blog.arkency.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "artsy"
@@ -271,6 +300,7 @@ url = "http://artsy.github.io/feed"
 link_base = "http://artsy.github.io/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "auth0"
@@ -280,6 +310,7 @@ url = "https://auth0.com/blog/rss.xml"
 link_base = "https://auth0.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "avenue-code"
@@ -289,6 +320,7 @@ url = "https://blog.avenuecode.com/rss.xml"
 link_base = "http://blog.avenuecode.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "aws"
@@ -298,6 +330,7 @@ url = "https://aws.amazon.com/blogs/aws/feed/"
 link_base = "https://aws.amazon.com/blogs/aws/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "badoo"
@@ -307,6 +340,7 @@ url = "https://medium.com/feed/bumble-tech"
 link_base = "https://techblog.badoo.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "bandcamp"
@@ -316,6 +350,7 @@ url = "https://bandcamptech.wordpress.com/feed/"
 link_base = "https://bandcamptech.wordpress.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "bazaarvoice"
@@ -325,6 +360,7 @@ url = "https://blog.developer.bazaarvoice.com/feed/"
 link_base = "https://blog.developer.bazaarvoice.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "bbc"
@@ -334,6 +370,7 @@ url = "https://medium.com/feed/bbc-product-technology"
 link_base = "https://medium.com/bbc-design-engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "benchling"
@@ -343,6 +380,7 @@ url = "https://benchling.engineering/feed"
 link_base = "https://benchling.engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "blender"
@@ -352,6 +390,7 @@ url = "https://code.blender.org/rss"
 link_base = "https://code.blender.org/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "brandwatch"
@@ -361,6 +400,7 @@ url = "http://engineering.brandwatch.com/rss"
 link_base = "http://engineering.brandwatch.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "canva"
@@ -370,6 +410,7 @@ url = "https://www.canva.dev/blog/engineering/feed.xml"
 link_base = "https://engineering.canva.com"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "capgemini"
@@ -379,6 +420,7 @@ url = "https://capgemini.github.io/feed.xml"
 link_base = "https://capgemini.github.io/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "cerner"
@@ -388,6 +430,7 @@ url = "https://engineering.cerner.com/index.xml"
 link_base = "http://engineering.cerner.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "cloudflare-2"
@@ -397,6 +440,7 @@ url = "https://blog.cloudflare.com/rss"
 link_base = "https://blog.cloudflare.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "confluent"
@@ -406,6 +450,7 @@ url = "https://www.confluent.io/rss.xml"
 link_base = "https://www.confluent.io/blog"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "criteo"
@@ -415,6 +460,7 @@ url = "https://medium.com/feed/criteo-engineering"
 link_base = "https://medium.com/criteo-labs"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "csc-it-center-for-science-cloud-team"
@@ -424,6 +470,7 @@ url = "https://cloud.blog.csc.fi/feeds/posts/default"
 link_base = "https://cloud.blog.csc.fi/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "deliveroo"
@@ -433,15 +480,17 @@ url = "https://deliveroo.engineering/feed.xml"
 link_base = "https://deliveroo.engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "ebay"
-name = "Ebay"
+name = "eBay"
 kind = "feed"
 url = "https://www.ebayinc.com/stories/news/rss/"
 link_base = "https://www.ebayinc.com/stories/blogs/tech/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "efounders"
@@ -451,6 +500,7 @@ url = "https://medium.com/feed/unexpected-token"
 link_base = "https://medium.com/unexpected-token"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "evil-martians"
@@ -460,6 +510,7 @@ url = "https://evilmartians.com/chronicles.atom"
 link_base = "https://evilmartians.com/chronicles/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "expedia"
@@ -469,6 +520,7 @@ url = "https://medium.com/feed/expedia-group-tech"
 link_base = "https://medium.com/expedia-group-tech"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "feedzai"
@@ -478,6 +530,7 @@ url = "https://medium.com/feed/feedzaitech"
 link_base = "https://medium.com/feedzaitech"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "findmypast"
@@ -487,6 +540,7 @@ url = "https://tech.findmypast.com/feed.xml"
 link_base = "http://tech.findmypast.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "finn-no"
@@ -496,6 +550,7 @@ url = "http://tech.finn.no/atom.xml"
 link_base = "http://tech.finn.no/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "flickr"
@@ -505,15 +560,17 @@ url = "https://code.flickr.net/feed/"
 link_base = "http://code.flickr.net/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "github-old"
-name = "GitHub Old"
+name = "GitHub Blog"
 kind = "feed"
 url = "https://github.blog/feed/"
 link_base = "https://github.com/blog/category/engineering"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "gocardless"
@@ -523,6 +580,7 @@ url = "https://gocardless.com/content-platform/rss/resources.xml"
 link_base = "https://gocardless.com/blog/tagged/engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "gosquared"
@@ -532,6 +590,7 @@ url = "https://www.gosquared.com/blog/feed"
 link_base = "https://engineering.gosquared.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "grab"
@@ -541,6 +600,7 @@ url = "http://engineering.grab.com/feed.xml"
 link_base = "http://engineering.grab.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "grofers"
@@ -550,6 +610,7 @@ url = "https://lambda.blinkit.com/feed"
 link_base = "https://lambda.grofers.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "groupon"
@@ -559,6 +620,7 @@ url = "https://medium.com/feed/groupon-eng"
 link_base = "https://engineering.groupon.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "haptik"
@@ -568,6 +630,7 @@ url = "https://www.haptik.ai/tech/rss.xml"
 link_base = "https://haptik.ai/tech/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "harry-s"
@@ -577,6 +640,7 @@ url = "https://medium.com/feed/harrys-engineering"
 link_base = "http://engineering.harrys.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "helpshift"
@@ -586,6 +650,7 @@ url = "https://medium.com/feed/helpshift-engineering"
 link_base = "https://medium.com/helpshift-engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "hootsuite"
@@ -595,6 +660,7 @@ url = "https://medium.com/feed/hootsuite-engineering"
 link_base = "http://code.hootsuite.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "hostinger"
@@ -604,6 +670,7 @@ url = "https://www.hostinger.com/blog/feed"
 link_base = "https://www.hostinger.com/blog/engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "housing-com"
@@ -613,6 +680,7 @@ url = "https://medium.com/feed/engineering-housing"
 link_base = "https://medium.com/engineering-housing"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "hubspot"
@@ -622,6 +690,7 @@ url = "https://product.hubspot.com/blog/rss.xml"
 link_base = "http://product.hubspot.com/blog/topic/engineering"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "indeed"
@@ -631,6 +700,7 @@ url = "https://engineering.indeedblog.com/feed/"
 link_base = "http://engineering.indeedblog.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "instacart"
@@ -640,6 +710,7 @@ url = "https://tech.instacart.com/feed"
 link_base = "https://tech.instacart.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "jane-street"
@@ -649,6 +720,7 @@ url = "https://blogs.janestreet.com/feed.xml"
 link_base = "https://blogs.janestreet.com/category/ocaml/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "jobteaser"
@@ -658,6 +730,7 @@ url = "https://medium.com/feed/jobteaser-dev-team"
 link_base = "https://medium.com/jobteaser-dev-team/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "khan-academy"
@@ -667,6 +740,7 @@ url = "http://engineering.khanacademy.org/rss"
 link_base = "http://engineering.khanacademy.org"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "kogan-com"
@@ -676,6 +750,7 @@ url = "https://devblog.kogan.com/blog?format=rss"
 link_base = "https://devblog.kogan.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "localytics"
@@ -685,6 +760,7 @@ url = "https://eng.localytics.com/rss/"
 link_base = "http://eng.localytics.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "maptiler"
@@ -694,6 +770,7 @@ url = "https://www.maptiler.com/news/feed/posts.xml"
 link_base = "https://www.maptiler.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "medium"
@@ -703,6 +780,7 @@ url = "https://medium.engineering/feed"
 link_base = "https://medium.com/medium-eng"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "microsoft-python-engineering"
@@ -712,6 +790,7 @@ url = "https://devblogs.microsoft.com/python/feed/"
 link_base = "https://blogs.msdn.microsoft.com/pythonengineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "new-york-times"
@@ -721,6 +800,7 @@ url = "https://open.nytimes.com/feed"
 link_base = "https://open.blogs.nytimes.com"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "nextdoor"
@@ -730,6 +810,7 @@ url = "https://engblog.nextdoor.com/feed"
 link_base = "https://engblog.nextdoor.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "novoda"
@@ -739,15 +820,17 @@ url = "https://www.novoda.com/blog/rss"
 link_base = "https://www.novoda.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "nvidia"
-name = "Nvidia"
+name = "NVIDIA"
 kind = "feed"
 url = "https://blogs.nvidia.com/feed/"
 link_base = "https://blogs.nvidia.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "okta"
@@ -757,6 +840,7 @@ url = "https://developer.okta.com/feed.xml"
 link_base = "https://developer.okta.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "olx"
@@ -766,6 +850,7 @@ url = "https://tech.olx.com/feed"
 link_base = "https://tech.olx.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "opendns"
@@ -775,6 +860,7 @@ url = "https://umbrella.cisco.com/feed"
 link_base = "https://engineering.opendns.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "palantir"
@@ -784,6 +870,7 @@ url = "https://blog.palantir.com/feed"
 link_base = "https://blog.palantir.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "panorama-education"
@@ -793,15 +880,17 @@ url = "https://medium.com/feed/building-panorama-education"
 link_base = "http://engineering.panoramaed.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "paypal"
-name = "Paypal"
+name = "PayPal"
 kind = "feed"
 url = "https://medium.com/feed/paypal-tech"
 link_base = "https://www.paypal-engineering.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "pinterest-2"
@@ -811,6 +900,7 @@ url = "https://medium.com/feed/@Pinterest_Engineering"
 link_base = "https://medium.com/@Pinterest_Engineering"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "postman"
@@ -820,6 +910,7 @@ url = "https://medium.com/feed/better-practices"
 link_base = "https://medium.com/better-practices"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "postmark"
@@ -829,15 +920,17 @@ url = "https://postmarkapp.com/blog/feed.atom"
 link_base = "https://postmarkapp.com/blog"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "pubnub"
-name = "PubNub:"
+name = "PubNub"
 kind = "feed"
 url = "https://www.pubnub.com/feed/blog/"
 link_base = "https://www.pubnub.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "rea-group"
@@ -847,6 +940,7 @@ url = "https://www.rea-group.com/category/tech/feed/"
 link_base = "https://www.rea-group.com/category/tech/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "retailmenot"
@@ -856,6 +950,7 @@ url = "https://engineering.ziffmedia.com/feed"
 link_base = "https://medium.com/retailmenot-engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "rosehosting"
@@ -865,6 +960,7 @@ url = "https://www.rosehosting.com/blog/feed/"
 link_base = "https://www.rosehosting.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "sensible"
@@ -874,6 +970,7 @@ url = "https://blog.sensible.io/rss"
 link_base = "http://blog.sensible.io/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "serverless"
@@ -883,6 +980,7 @@ url = "https://www.serverless.com/blog/rss.xml"
 link_base = "https://serverless.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "sitepoint"
@@ -892,6 +990,7 @@ url = "https://sitepoint.com/sitepoint.rss"
 link_base = "https://sitepoint.com"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "skyscanner"
@@ -901,6 +1000,7 @@ url = "https://medium.com/feed/@SkyscannerEng"
 link_base = "http://codevoyagers.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "slack-2"
@@ -910,6 +1010,7 @@ url = "https://slack.engineering/rss"
 link_base = "https://slack.engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "small-improvements"
@@ -919,15 +1020,17 @@ url = "https://tech.small-improvements.com/rss"
 link_base = "https://tech.small-improvements.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "soundcloud"
-name = "Soundcloud"
+name = "SoundCloud"
 kind = "feed"
 url = "https://developers.soundcloud.com/blog/blog.rss"
 link_base = "https://developers.soundcloud.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "spotify"
@@ -937,6 +1040,7 @@ url = "https://engineering.atspotify.com/feed"
 link_base = "https://labs.spotify.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "squarespace"
@@ -946,6 +1050,7 @@ url = "https://engineering.squarespace.com/blog?format=rss"
 link_base = "https://engineering.squarespace.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "stack-overflow"
@@ -955,6 +1060,7 @@ url = "https://stackoverflow.blog/feed"
 link_base = "https://stackoverflow.blog/engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "stitch-fix"
@@ -964,6 +1070,7 @@ url = "https://multithreaded.stitchfix.com/feed.xml"
 link_base = "http://multithreaded.stitchfix.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "strava"
@@ -973,15 +1080,17 @@ url = "https://medium.com/feed/strava-engineering"
 link_base = "https://medium.com/strava-engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "stripe-stripe-com"
-name = "Stripe (stripe-com)"
+name = "Stripe Blog"
 kind = "feed"
 url = "https://stripe.com/blog/feed.rss"
 link_base = "https://stripe.com/blog"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "surveymonkey"
@@ -991,6 +1100,7 @@ url = "https://www.surveymonkey.com/feed/"
 link_base = "https://engineering.surveymonkey.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "target"
@@ -1000,6 +1110,7 @@ url = "https://target.github.io/feed.xml"
 link_base = "https://target.github.io/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "teamwork"
@@ -1009,6 +1120,7 @@ url = "https://engineroom.teamwork.com/feed"
 link_base = "https://engineroom.teamwork.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "thoughtbot"
@@ -1018,6 +1130,7 @@ url = "https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots"
 link_base = "https://robots.thoughtbot.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "thumbtack"
@@ -1027,6 +1140,7 @@ url = "https://medium.com/feed/thumbtack-engineering"
 link_base = "https://www.thumbtack.com/engineering/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "tinder"
@@ -1036,15 +1150,17 @@ url = "https://medium.com/feed/tinder"
 link_base = "https://tech.gotinder.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "transferwise"
-name = "Transferwise"
+name = "Wise"
 kind = "feed"
 url = "https://medium.com/feed/wise-engineering"
 link_base = "http://tech.transferwise.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "trivago"
@@ -1054,6 +1170,7 @@ url = "http://tech.trivago.com/rss.xml"
 link_base = "http://tech.trivago.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "truecar"
@@ -1063,6 +1180,7 @@ url = "https://medium.com/feed/driven-by-code"
 link_base = "https://www.drivenbycode.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "tumblr"
@@ -1072,6 +1190,7 @@ url = "https://engineering.tumblr.com/rss"
 link_base = "https://engineering.tumblr.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "twilio"
@@ -1081,6 +1200,7 @@ url = "https://www.twilio.com/blog/feed"
 link_base = "https://www.twilio.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "vinted"
@@ -1090,6 +1210,7 @@ url = "https://vinted.engineering//atom.xml"
 link_base = "http://engineering.vinted.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "vngrs"
@@ -1099,6 +1220,7 @@ url = "https://medium.com/feed/vngrs"
 link_base = "http://blog.vngrs.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "wealthfront"
@@ -1108,6 +1230,7 @@ url = "https://eng.wealthfront.com/feed/"
 link_base = "http://eng.wealthfront.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "wemake-services"
@@ -1117,6 +1240,7 @@ url = "https://medium.com/feed/wemake-services"
 link_base = "https://medium.com/wemake-services"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "wingify"
@@ -1126,6 +1250,7 @@ url = "http://engineering.wingify.com/atom.xml"
 link_base = "http://engineering.wingify.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "xing"
@@ -1135,6 +1260,7 @@ url = "https://tech.new-work.se/feed"
 link_base = "https://tech.xing.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "yahoo"
@@ -1144,6 +1270,7 @@ url = "https://yahooeng.tumblr.com/rss"
 link_base = "https://yahooeng.tumblr.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "yammer"
@@ -1153,6 +1280,7 @@ url = "https://medium.com/feed/yammer-engineering"
 link_base = "https://medium.com/yammer-engineering"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "zendesk"
@@ -1162,6 +1290,7 @@ url = "https://zendesk.engineering/feed"
 link_base = "https://medium.com/zendesk-engineering"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "0xadada"
@@ -1171,6 +1300,7 @@ url = "https://0xadada.pub/rss.xml"
 link_base = "https://0xadada.pub/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "aaron-patterson"
@@ -1180,6 +1310,7 @@ url = "http://tenderlovemaking.com/atom.xml"
 link_base = "http://tenderlovemaking.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "abu-ashraf-masnun"
@@ -1189,6 +1320,7 @@ url = "https://masnun.com/feed"
 link_base = "http://masnun.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "addy-osmani"
@@ -1198,6 +1330,7 @@ url = "http://addyosmani.com/rss.xml"
 link_base = "https://addyosmani.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "alan-storm"
@@ -1207,6 +1340,7 @@ url = "https://alanastorm.com/feed/feed.xml"
 link_base = "http://alanstorm.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "amit-merchant"
@@ -1216,6 +1350,7 @@ url = "https://www.amitmerchant.com/feed.xml"
 link_base = "https://www.amitmerchant.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "ariya-hidayat"
@@ -1225,6 +1360,7 @@ url = "https://ariya.io/index.xml"
 link_base = "https://ariya.io/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "bad-concurrency"
@@ -1234,6 +1370,7 @@ url = "http://bad-concurrency.blogspot.com/feeds/posts/default"
 link_base = "http://bad-concurrency.blogspot.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "blundell-s-android-tutorials"
@@ -1243,6 +1380,7 @@ url = "https://blog.blundellapps.co.uk/feed/"
 link_base = "http://blog.blundellapps.co.uk"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "bohops"
@@ -1252,6 +1390,7 @@ url = "https://bohops.com/feed/"
 link_base = "https://bohops.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "brendan-eich"
@@ -1261,6 +1400,7 @@ url = "https://brendaneich.com/feed/"
 link_base = "https://brendaneich.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "brendan-gregg"
@@ -1270,6 +1410,7 @@ url = "http://www.brendangregg.com/blog/rss.xml"
 link_base = "http://www.brendangregg.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "brujo-benavides"
@@ -1279,6 +1420,7 @@ url = "https://medium.com/feed/@elbrujohalcon"
 link_base = "https://medium.com/@elbrujohalcon"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "carlos-becker"
@@ -1288,6 +1430,7 @@ url = "https://carlosbecker.com/index.xml"
 link_base = "https://carlosbecker.com"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "codrops"
@@ -1297,6 +1440,7 @@ url = "https://tympanus.net/codrops/feed/"
 link_base = "https://tympanus.net/codrops/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "daily-js"
@@ -1306,6 +1450,7 @@ url = "https://medium.com/feed/dailyjs"
 link_base = "https://medium.com/dailyjs"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "dan-luu"
@@ -1315,6 +1460,7 @@ url = "https://danluu.com/atom.xml"
 link_base = "https://danluu.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "daniel-schmidt"
@@ -1324,6 +1470,7 @@ url = "https://medium.com/feed/@dschmidt1992"
 link_base = "https://medium.com/@dschmidt1992"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "dave-cheney"
@@ -1333,6 +1480,7 @@ url = "https://dave.cheney.net/feed"
 link_base = "https://dave.cheney.net/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "david-walsh"
@@ -1342,6 +1490,7 @@ url = "https://davidwalsh.name/feed/atom"
 link_base = "https://davidwalsh.name/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "dean-hume"
@@ -1351,6 +1500,7 @@ url = "https://deanhume.com/rss/"
 link_base = "http://deanhume.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "dennis-felsing"
@@ -1360,6 +1510,7 @@ url = "https://hookrace.net/blog/feed/"
 link_base = "https://hookrace.net/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "dereuromark"
@@ -1369,6 +1520,7 @@ url = "https://www.dereuromark.de/feed/"
 link_base = "http://www.dereuromark.de/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "dragan-djuric"
@@ -1378,6 +1530,7 @@ url = "https://dragan.rocks/feed.xml"
 link_base = "http://dragan.rocks"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "drew-devault"
@@ -1387,6 +1540,7 @@ url = "https://drewdevault.com/blog/index.xml"
 link_base = "https://drewdevault.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "edgar-aroutiounian"
@@ -1396,6 +1550,7 @@ url = "https://hyegar.com/index.xml"
 link_base = "https://hyegar.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "eli-bendersky"
@@ -1405,6 +1560,7 @@ url = "https://eli.thegreenplace.net/feeds/all.atom.xml"
 link_base = "http://eli.thegreenplace.net/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "eric-elliot"
@@ -1414,6 +1570,7 @@ url = "https://medium.com/feed/javascript-scene"
 link_base = "https://medium.com/javascript-scene/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "eric-lippert"
@@ -1423,6 +1580,7 @@ url = "https://ericlippert.com/feed/"
 link_base = "https://ericlippert.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "erik-runyon"
@@ -1432,6 +1590,7 @@ url = "https://erikrunyon.com/feed.xml"
 link_base = "https://erikrunyon.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "evan-hahn"
@@ -1441,6 +1600,7 @@ url = "https://evanhahn.com/blog/index.xml"
 link_base = "http://evanhahn.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "evan-jones"
@@ -1450,6 +1610,7 @@ url = "http://www.evanjones.ca/index.rss"
 link_base = "http://www.evanjones.ca/chronological.html"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "evan-miller"
@@ -1459,6 +1620,7 @@ url = "http://www.evanmiller.org/news.xml"
 link_base = "http://www.evanmiller.org/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "federico-cargnelutti"
@@ -1468,6 +1630,7 @@ url = "https://blog.fedecarg.com/feed/"
 link_base = "https://blog.fedecarg.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "filippo-valsorda"
@@ -1477,6 +1640,7 @@ url = "https://words.filippo.io/rss/"
 link_base = "https://blog.filippo.io/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "freek-van-der-herten"
@@ -1486,6 +1650,7 @@ url = "https://freek.dev/feed"
 link_base = "https://murze.be/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "gleb-bahmutov"
@@ -1495,6 +1660,7 @@ url = "https://glebbahmutov.com/blog/atom.xml"
 link_base = "https://glebbahmutov.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "graham-king"
@@ -1504,6 +1670,7 @@ url = "https://www.darkcoding.net/index.xml"
 link_base = "https://www.darkcoding.net/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "guido-van-rossum"
@@ -1513,6 +1680,7 @@ url = "http://neopythonic.blogspot.com/feeds/posts/default"
 link_base = "http://neopythonic.blogspot.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "henrik-warne"
@@ -1522,6 +1690,7 @@ url = "https://henrikwarne.com/feed/"
 link_base = "https://henrikwarne.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "huon-wilson"
@@ -1531,6 +1700,7 @@ url = "http://huonw.github.io/blog/atom.xml"
 link_base = "http://huonw.github.io/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "hypriot"
@@ -1540,6 +1710,7 @@ url = "https://blog.hypriot.com/index.xml"
 link_base = "http://blog.hypriot.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "ian-hummel"
@@ -1549,6 +1720,7 @@ url = "https://themodernlife.github.io/feed.xml"
 link_base = "https://themodernlife.github.io/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "idontgetoutmuch-s-weblog"
@@ -1558,6 +1730,7 @@ url = "https://idontgetoutmuch.wordpress.com/feed/"
 link_base = "https://idontgetoutmuch.wordpress.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "ilya-grigorik"
@@ -1567,6 +1740,7 @@ url = "https://ilya.grigorik.com/essays/rss/"
 link_base = "https://www.igvita.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "itamar-turner-trauring"
@@ -1576,6 +1750,7 @@ url = "https://codewithoutrules.com/atom.xml"
 link_base = "https://codewithoutrules.com"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "james-hague"
@@ -1585,6 +1760,7 @@ url = "http://prog21.dadgum.com/atom.xml"
 link_base = "http://prog21.dadgum.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "james-long"
@@ -1594,6 +1770,7 @@ url = "https://archive.jlongster.com/atom.xml"
 link_base = "http://jlongster.com/archive"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jamis-buck"
@@ -1603,6 +1780,7 @@ url = "http://feeds.feedburner.com/buckblog"
 link_base = "http://weblog.jamisbuck.org/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jan-lelis"
@@ -1612,6 +1790,7 @@ url = "https://idiosyncratic-ruby.com/feed.xml"
 link_base = "https://idiosyncratic-ruby.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jay-fields"
@@ -1621,6 +1800,7 @@ url = "http://blog.jayfields.com/feeds/posts/default"
 link_base = "http://blog.jayfields.com"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jeff-atwood"
@@ -1630,6 +1810,7 @@ url = "https://blog.codinghorror.com/rss/"
 link_base = "https://blog.codinghorror.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jeff-preshing"
@@ -1639,6 +1820,7 @@ url = "http://preshing.com/feed"
 link_base = "http://preshing.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jerry-gamblin"
@@ -1648,6 +1830,7 @@ url = "https://jerrygamblin.com/feed/"
 link_base = "https://jerrygamblin.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jesal-gadhia"
@@ -1657,6 +1840,7 @@ url = "https://jes.al/atom.xml"
 link_base = "https://jes.al/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jessie-frazelle"
@@ -1666,6 +1850,7 @@ url = "https://blog.jessfraz.com/index.xml"
 link_base = "https://blog.jessfraz.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "joe-nelson"
@@ -1675,6 +1860,7 @@ url = "https://begriffs.com/atom.xml"
 link_base = "https://begriffs.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "joel-spolsky"
@@ -1684,6 +1870,7 @@ url = "https://www.joelonsoftware.com/feed/"
 link_base = "https://www.joelonsoftware.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jon-skeet"
@@ -1693,6 +1880,7 @@ url = "https://codeblog.jonskeet.uk/feed/"
 link_base = "https://codeblog.jonskeet.uk/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "jonathan-snook"
@@ -1702,6 +1890,7 @@ url = "https://snook.ca/jonathan/index.rdf"
 link_base = "https://snook.ca/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "josh-sherman"
@@ -1711,6 +1900,7 @@ url = "https://joshtronic.com/feed/"
 link_base = "https://joshtronic.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "junior-grossi"
@@ -1720,6 +1910,7 @@ url = "https://blog.jgrossi.com/feed/"
 link_base = "https://blog.jgrossi.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "justin-weiss"
@@ -1729,6 +1920,7 @@ url = "https://www.justinweiss.com/atom.xml"
 link_base = "https://www.justinweiss.com/articles/archives/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "k-harrison"
@@ -1738,6 +1930,7 @@ url = "https://useyourloaf.com/blog/rss.xml"
 link_base = "https://useyourloaf.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "kevin-burke"
@@ -1747,6 +1940,7 @@ url = "https://kevin.burke.dev/feed/"
 link_base = "https://kev.inburke.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "kirill-shevchenko"
@@ -1756,6 +1950,7 @@ url = "https://medium.com/feed/@kirill_shevch"
 link_base = "https://medium.com/@kirill_shevch"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "kyle-kingsbury"
@@ -1765,6 +1960,7 @@ url = "https://aphyr.com/posts.atom"
 link_base = "https://aphyr.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "lerner-consulting-blog"
@@ -1774,6 +1970,7 @@ url = "http://blog.lerner.co.il/feed"
 link_base = "http://blog.lerner.co.il/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "life-plus-linux"
@@ -1783,6 +1980,7 @@ url = "http://lifepluslinux.blogspot.com/feeds/posts/default"
 link_base = "http://lifepluslinux.blogspot.in/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "luciano-mammino"
@@ -1792,6 +1990,7 @@ url = "https://loige.co/rss.xml"
 link_base = "https://loige.co/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "marcelo-rinesi"
@@ -1801,6 +2000,7 @@ url = "https://blog.rinesi.com/feed/"
 link_base = "https://blog.rinesi.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "marco-pivetta"
@@ -1810,6 +2010,7 @@ url = "https://ocramius.github.io/atom.xml"
 link_base = "http://ocramius.github.io/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "marek-majkowski"
@@ -1819,6 +2020,7 @@ url = "https://idea.popcount.org/rss.xml"
 link_base = "https://idea.popcount.org/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "mark-seaborn"
@@ -1828,6 +2030,7 @@ url = "http://lackingrhoticity.blogspot.com/feeds/posts/default"
 link_base = "http://lackingrhoticity.blogspot.de/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "martin-fowler"
@@ -1837,6 +2040,7 @@ url = "https://martinfowler.com/feed.atom"
 link_base = "https://martinfowler.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "mary-rose-cook"
@@ -1846,6 +2050,7 @@ url = "https://maryrosecook.com/blog/feed.xml"
 link_base = "https://maryrosecook.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "matt-aimonetti"
@@ -1855,6 +2060,7 @@ url = "https://matt.aimonetti.net/posts/index.xml"
 link_base = "https://matt.aimonetti.net/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "matt-might"
@@ -1864,6 +2070,7 @@ url = "http://matt.might.net/articles/feed.rss"
 link_base = "http://matt.might.net/articles/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "matthew-green"
@@ -1873,6 +2080,7 @@ url = "https://blog.cryptographyengineering.com/feed/"
 link_base = "https://blog.cryptographyengineering.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "mike-ash"
@@ -1882,6 +2090,7 @@ url = "http://www.mikeash.com/pyblog/rss.py"
 link_base = "https://www.mikeash.com/pyblog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "mike-fogus"
@@ -1891,6 +2100,7 @@ url = "http://blog.fogus.me/feed/"
 link_base = "http://blog.fogus.me/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "monica-dinculescu"
@@ -1900,6 +2110,7 @@ url = "https://meowni.ca/atom.xml"
 link_base = "https://meowni.ca/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "monstermuffin"
@@ -1909,6 +2120,7 @@ url = "https://blog.monstermuffin.org/index.xml"
 link_base = "https://blog.monstermuffin.org/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "mykhailo-kozik"
@@ -1918,6 +2130,7 @@ url = "http://feeds.feedburner.com/mishadoff"
 link_base = "http://mishadoff.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "nick-craver"
@@ -1927,6 +2140,7 @@ url = "https://nickcraver.com/blog/feed.xml"
 link_base = "https://nickcraver.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "nick-desaulniers"
@@ -1936,6 +2150,7 @@ url = "https://nickdesaulniers.github.io/index.xml"
 link_base = "https://nickdesaulniers.github.io/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "nicolas-liochon"
@@ -1945,6 +2160,7 @@ url = "http://blog.thislongrun.com/feeds/posts/default"
 link_base = "http://blog.thislongrun.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "nikola-breznjak"
@@ -1954,6 +2170,7 @@ url = "https://nikola-breznjak.com/blog/feed/atom/"
 link_base = "http://www.nikola-breznjak.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "nshipster"
@@ -1963,6 +2180,7 @@ url = "http://nshipster.com/feed.xml"
 link_base = "http://nshipster.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "nate-berkopec"
@@ -1972,6 +2190,7 @@ url = "https://www.nateberkopec.com/feed.xml"
 link_base = "http://www.nateberkopec.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "ofer-zelig"
@@ -1981,6 +2200,7 @@ url = "https://fullstack.info/feed/"
 link_base = "https://fullstack.info"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "ole-begemann"
@@ -1990,6 +2210,7 @@ url = "https://oleb.net/blog/atom.xml"
 link_base = "https://oleb.net/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "oona-raisanen"
@@ -1999,6 +2220,7 @@ url = "https://www.windytan.com/feeds/posts/default"
 link_base = "http://www.windytan.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "pamela-fox"
@@ -2008,6 +2230,7 @@ url = "http://blog.pamelafox.org/feeds/posts/default"
 link_base = "http://blog.pamelafox.org/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "pat-shaughnessy"
@@ -2017,6 +2240,7 @@ url = "http://feeds2.feedburner.com/patshaughnessy"
 link_base = "http://patshaughnessy.net/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "paul-irish"
@@ -2026,6 +2250,7 @@ url = "https://feeds.feedburner.com/paul-irish"
 link_base = "https://www.paulirish.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "pawe-chudzik"
@@ -2035,6 +2260,7 @@ url = "https://blog.pchudzik.com/index.xml"
 link_base = "https://blog.pchudzik.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "peter-norvig"
@@ -2044,6 +2270,7 @@ url = "http://www.norvig.com/rss-feed.xml"
 link_base = "http://norvig.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "peteris-krumins"
@@ -2053,6 +2280,7 @@ url = "https://catonmat.net/feed"
 link_base = "http://www.catonmat.net/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "petr-mitrichev"
@@ -2062,6 +2290,7 @@ url = "https://blog.mitrichev.ch/feeds/posts/default"
 link_base = "http://petr-mitrichev.blogspot.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "philip-walton"
@@ -2071,6 +2300,7 @@ url = "https://feeds.feedburner.com/philipwalton"
 link_base = "https://philipwalton.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "pony-foo"
@@ -2080,6 +2310,7 @@ url = "https://feeds.feedburner.com/ponyfoo"
 link_base = "https://ponyfoo.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "piotr-pasich"
@@ -2089,6 +2320,7 @@ url = "http://piotrpasich.com/feed/"
 link_base = "http://piotrpasich.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "radek-pazdera"
@@ -2098,6 +2330,7 @@ url = "http://radek.io/rss"
 link_base = "http://radek.io"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "ramon-fried"
@@ -2107,6 +2340,7 @@ url = "https://nativeguru.wordpress.com/feed/"
 link_base = "https://nativeguru.wordpress.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "raymond-chen"
@@ -2116,6 +2350,7 @@ url = "https://devblogs.microsoft.com/oldnewthing/feed"
 link_base = "https://blogs.msdn.microsoft.com/oldnewthing/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "raymond-hettinger"
@@ -2125,6 +2360,7 @@ url = "https://rhettinger.wordpress.com/feed/"
 link_base = "https://rhettinger.wordpress.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "reactjs-news"
@@ -2134,6 +2370,7 @@ url = "https://reactjsnews.com/feed.xml"
 link_base = "https://reactjsnews.com"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "real-python"
@@ -2143,6 +2380,7 @@ url = "https://realpython.com/atom.xml"
 link_base = "https://realpython.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "regular-geek"
@@ -2152,6 +2390,7 @@ url = "https://regulargeek.com/feed/"
 link_base = "http://regulargeek.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "rob-allen"
@@ -2161,6 +2400,7 @@ url = "https://akrabat.com/feed/"
 link_base = "https://akrabat.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "robin-ward"
@@ -2170,6 +2410,7 @@ url = "https://eviltrout.com/feed.xml"
 link_base = "https://eviltrout.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "robin-wilson"
@@ -2179,6 +2420,7 @@ url = "https://blog.rtwilson.com/feed/"
 link_base = "http://blog.rtwilson.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "ruslan-spivak"
@@ -2188,6 +2430,7 @@ url = "https://ruslanspivak.com/feeds/all.atom.xml"
 link_base = "https://ruslanspivak.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "sam-saffron"
@@ -2197,6 +2440,7 @@ url = "http://samsaffron.com/posts.rss"
 link_base = "https://samsaffron.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "schakko"
@@ -2206,6 +2450,7 @@ url = "https://www.schakko.de/feed/"
 link_base = "https://schakko.de"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "scott-hanselman"
@@ -2215,6 +2460,7 @@ url = "http://feeds.hanselman.com/ScottHanselman"
 link_base = "http://www.hanselman.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "srinivas-tamada"
@@ -2224,6 +2470,7 @@ url = "https://www.9lessons.info/feeds/posts/default"
 link_base = "https://www.9lessons.info/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "stack-abuse"
@@ -2233,6 +2480,7 @@ url = "https://stackabuse.com/rss/"
 link_base = "http://www.stackabuse.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "stefan-parker"
@@ -2242,6 +2490,7 @@ url = "https://codebeforethehorse.tumblr.com/rss"
 link_base = "http://codebeforethehorse.tumblr.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "stephen-colebourne"
@@ -2251,6 +2500,7 @@ url = "https://blog.joda.org/feeds/posts/default"
 link_base = "http://blog.joda.org/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "steve-bellovin"
@@ -2260,6 +2510,7 @@ url = "https://www.cs.columbia.edu/~smb/blog/control/blog.xml"
 link_base = "https://www.cs.columbia.edu/~smb/blog/control/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "steve-yegge"
@@ -2269,6 +2520,7 @@ url = "https://steve-yegge.blogspot.com/feeds/posts/default"
 link_base = "https://steve-yegge.blogspot.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "the-daily-wtf"
@@ -2278,6 +2530,7 @@ url = "https://syndication.thedailywtf.com/TheDailyWtf"
 link_base = "http://thedailywtf.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "thomas-young"
@@ -2287,6 +2540,7 @@ url = "http://upcoder.com/feed"
 link_base = "http://upcoder.com"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "tikhon-jelvis"
@@ -2296,6 +2550,7 @@ url = "http://jelv.is/blog/rss.xml"
 link_base = "http://jelv.is/blog/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "t-j-maher"
@@ -2305,6 +2560,7 @@ url = "https://www.tjmaher.com/feeds/posts/default"
 link_base = "http://adventuresinautomation.blogspot.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "una-kravets"
@@ -2314,6 +2570,7 @@ url = "https://una.im/rss.xml"
 link_base = "https://una.im/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "vanilla-java"
@@ -2323,6 +2580,7 @@ url = "http://blog.vanillajava.blog/feeds/posts/default"
 link_base = "http://vanillajava.blogspot.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "vlad-mihalcea"
@@ -2332,6 +2590,7 @@ url = "https://vladmihalcea.com/feed/"
 link_base = "https://vladmihalcea.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "wojtek-gawronski"
@@ -2341,6 +2600,7 @@ url = "http://www.afronski.pl/feed.xml"
 link_base = "http://www.afronski.pl/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "zach-holman"
@@ -2350,6 +2610,7 @@ url = "https://zachholman.com/atom.xml"
 link_base = "https://zachholman.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "zolmeister"
@@ -2359,6 +2620,7 @@ url = "https://zolmeister.com/feeds/posts/default"
 link_base = "https://zolmeister.com/"
 link_date = false
 judge_backfill = false
+source_type = "individual"
 
 [[sources]]
 id = "android"
@@ -2368,15 +2630,17 @@ url = "https://android-developers.googleblog.com/feeds/posts/default"
 link_base = "https://android-developers.blogspot.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "bootstrap-com"
-name = "Bootstrap.com"
+name = "Bootstrap"
 kind = "feed"
 url = "https://blog.getbootstrap.com/feed.xml"
 link_base = "https://blog.getbootstrap.com/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "crystal"
@@ -2386,6 +2650,7 @@ url = "https://crystal-lang.org/feed.xml"
 link_base = "https://crystal-lang.org/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "jooq"
@@ -2395,6 +2660,7 @@ url = "https://blog.jooq.org/feed/"
 link_base = "https://blog.jooq.org/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "kotlin"
@@ -2404,6 +2670,7 @@ url = "https://blog.jetbrains.com/kotlin/feed/"
 link_base = "https://blog.jetbrains.com/kotlin/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "laravel"
@@ -2413,6 +2680,7 @@ url = "https://feed.laravel-news.com/"
 link_base = "https://laravel-news.com/blog/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "net"
@@ -2422,6 +2690,7 @@ url = "https://devblogs.microsoft.com/dotnet/feed/"
 link_base = "https://blogs.msdn.microsoft.com/dotnet/"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "red"
@@ -2431,6 +2700,7 @@ url = "https://www.red-lang.org/feeds/posts/default"
 link_base = "http://www.red-lang.org"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "rocksdb"
@@ -2440,6 +2710,7 @@ url = "http://rocksdb.org/feed.xml"
 link_base = "http://rocksdb.org/blog"
 link_date = false
 judge_backfill = false
+source_type = "company"
 
 [[sources]]
 id = "rust"
@@ -2449,3 +2720,4 @@ url = "https://blog.rust-lang.org/feed.xml"
 link_base = "https://blog.rust-lang.org/"
 link_date = false
 judge_backfill = false
+source_type = "company"

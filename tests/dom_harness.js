@@ -35,6 +35,7 @@ class Node {
   get firstChild() { return this.children[0] || null; }
   get lastChild() { return this.children[this.children.length - 1] || null; }
   get lastElementChild() { return this.lastChild; }
+  get parentNode() { return this.parent; }
   appendChild(child) {
     if (child.tagName === "#FRAGMENT") {
       child.children.slice().forEach((item) => this.appendChild(item));
@@ -43,6 +44,15 @@ class Node {
     this.children.push(child);
     child.parent = this;
     return child;
+  }
+  replaceChild(next, old) {
+    const idx = this.children.indexOf(old);
+    if (idx >= 0) {
+      this.children[idx] = next;
+      next.parent = this;
+      old.parent = null;
+    }
+    return old;
   }
   removeChild(child) {
     this.children = this.children.filter((item) => item !== child);

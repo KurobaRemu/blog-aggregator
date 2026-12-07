@@ -158,6 +158,23 @@ def test_sources_toml_migrates_all_verified_sources():
         and source.judge_backfill is False
         for source in imported
     )
+    assert all(source.source_type in {"company", "individual"} for source in sources)
+    assert sum(1 for s in sources if s.source_type == "company") > 100
+    assert sum(1 for s in sources if s.source_type == "individual") > 100
+
+
+def test_load_sources_rejects_invalid_source_type(tmp_path):
+    from blog_aggregator.catalog import SourceCatalogError
+    import pytest
+
+    bad = tmp_path / "bad.toml"
+    bad.write_text(
+        '[[sources]]\nid = "x"\nname = "X"\nkind = "feed"\n'
+        'url = "https://example.com/feed"\nsource_type = "agency"\n',
+        encoding="utf-8",
+    )
+    with pytest.raises(SourceCatalogError, match="source_type"):
+        load_sources(bad)
 
 
 def test_sources_toml_round_trip_escapes_strings(tmp_path):

@@ -38,6 +38,8 @@ from blog_aggregator.taxonomy import (
 from blog_aggregator.verdicts import Verdict, load_verdicts
 
 INITIAL_FEED_LIMIT = 60
+ICONS_DIR = Path(__file__).resolve().parent / "assets" / "icons"
+_MONOGRAM_STRIP = re.compile(r"^[^0-9A-Za-z\u3400-\u9FFF]+")
 
 _SEARCH_SVG = (
     '<svg class="search-icon" viewBox="0 0 16 16" fill="none" '
@@ -115,6 +117,8 @@ class SourceInfo:
     name: str
     feed_url: str | None
     homepage_url: str | None
+    source_type: str = "company"
+    has_icon: bool = False
 
 
 @dataclass(frozen=True)
@@ -155,6 +159,7 @@ class SiteLinks:
     stylesheet: str
     script: str
     index_json: str
+    icons_prefix: str
     home_href: str
     sources_href: str
     feed_query_href: str
@@ -164,6 +169,7 @@ ROOT_LINKS = SiteLinks(
     stylesheet="./style.css",
     script="./app.js",
     index_json="./data/entries.json",
+    icons_prefix="./icons/",
     home_href="./index.html",
     sources_href="./sources/index.html",
     feed_query_href="./index.html?",
@@ -173,6 +179,7 @@ SOURCES_LINKS = SiteLinks(
     stylesheet="../style.css",
     script="../app.js",
     index_json="../data/entries.json",
+    icons_prefix="../icons/",
     home_href="../index.html",
     sources_href="./index.html",
     feed_query_href="../index.html?",
@@ -187,6 +194,7 @@ def links_for(lang: str, scope: str) -> SiteLinks:
             stylesheet=f"{prefix}style.css",
             script=f"{prefix}app.js",
             index_json=f"{prefix}data/entries.json",
+            icons_prefix=f"{prefix}icons/",
             home_href="./index.html",
             sources_href="./sources/index.html",
             feed_query_href="./index.html?",
@@ -196,6 +204,7 @@ def links_for(lang: str, scope: str) -> SiteLinks:
         stylesheet=f"{prefix}style.css",
         script=f"{prefix}app.js",
         index_json=f"{prefix}data/entries.json",
+        icons_prefix=f"{prefix}icons/",
         home_href="../index.html",
         sources_href="./index.html",
         feed_query_href="../index.html?",
@@ -434,10 +443,83 @@ def _format_average(value: float | None) -> str:
     return f"{value:.1f}"
 
 
+def _available_icon_ids(icons_dir: Path = ICONS_DIR) -> set[str]:
+    if not icons_dir.is_dir():
+        return set()
+    return {path.stem for path in icons_dir.glob("*.png") if path.is_file()}
+
+
+def _copy_site_icons(
+    out_dir: Path,
+    source_ids: Sequence[str],
+    icons_dir: Path = ICONS_DIR,
+) -> set[str]:
+    target = out_dir / "icons"
+    if not icons_dir.is_dir():
+        if target.is_dir():
+            shutil.rmtree(target)
+        return set()
+    wanted = {sid for sid in source_ids if (icons_dir / f"{sid}.png").is_file()}
+    if not wanted:
+        if target.is_dir():
+            shutil.rmtree(target)
+        return set()
+    target.mkdir(parents=True, exist_ok=True)
+    for existing in target.glob("*.png"):
+        if existing.stem not in wanted:
+            existing.unlink()
+    for sid in sorted(wanted):
+        src = icons_dir / f"{sid}.png"
+        dst = target / f"{sid}.png"
+        if not dst.is_file() or dst.read_bytes() != src.read_bytes():
+            shutil.copyfile(src, dst)
+    return wanted
+
+
+def _monogram_initial(name: str) -> str:
+    cleaned = _MONOGRAM_STRIP.sub("", name or "").strip()
+    return cleaned[0].upper() if cleaned else "?"
+
+
+def _source_icon_html(
+    info: SourceInfo, icons_prefix: str, *, large: bool = False
+) -> str:
+    letter = _monogram_initial(info.name)
+    if info.has_icon:
+        cls = "source-icon source-icon-lg" if large else "source-icon"
+        size = 26 if large else 16
+        return (
+            f'<img class="{cls}" src="{_esc(icons_prefix + info.id + ".png")}" '
+            f'width="{size}" height="{size}" alt="" loading="lazy" decoding="async" '
+            f'data-monogram="{_esc(letter)}">'
+        )
+    cls = "source-monogram source-monogram-lg" if large else "source-monogram"
+    return f'<span class="{cls}" aria-hidden="true">{_esc(letter)}</span>'
+
+
+def _type_badge_html(
+    source_type: str,
+    *,
+    lang: str,
+    query_href: str | None = None,
+) -> str:
+    key = "type_badge_individual" if source_type == "individual" else "type_badge_company"
+    label = _esc(t(lang, key))
+    if query_href is not None:
+        href = f"{query_href}type={quote(source_type, safe='')}"
+        return (
+            f'<a class="type-badge" href="{_esc(href)}" '
+            f'data-type-badge="{_esc(source_type)}">{label}</a>'
+        )
+    return f'<span class="type-badge type-badge-static">{label}</span>'
+
+
 def _source_infos(
     entry_source_ids: set[str],
     sources: Sequence[Source] = SOURCES,
+    available_icons: set[str] | None = None,
 ) -> list[SourceInfo]:
+    icon_ids = available_icons if available_icons is not None else _available_icon_ids()
     infos: list[SourceInfo] = []
     configured_ids: set[str] = set()
     for source in sources:
@@ -447,6 +529,8 @@ def _source_infos(
                 name=source.name,
                 feed_url=safe_href(source.url),
                 homepage_url=safe_href(source.link_base),
+                source_type=source.source_type,
+                has_icon=source.id in icon_ids,
             )
         )
         configured_ids.add(source.id)
@@ -457,6 +541,8 @@ def _source_infos(
                 name=source_id,
                 feed_url=None,
                 homepage_url=None,
+                source_type="company",
+                has_icon=source_id in icon_ids,
             )
         )
     return infos
@@ -644,7 +730,14 @@ def _entries_json_payload(
         "version": 3,
         "generated_at": generated_at,
         "sources": [
-            [view.info.id, view.info.name, view.page_name] for view in views
+            [
+                view.info.id,
+                view.info.name,
+                view.page_name,
+                view.info.source_type,
+                1 if view.info.has_icon else 0,
+            ]
+            for view in views
         ],
         "domains": domains,
         "tags": [
@@ -825,13 +918,40 @@ def _render_tag_pills(
     )
 
 
+def _render_type_segmented(
+    total_count: int,
+    company_count: int,
+    individual_count: int,
+    *,
+    lang: str,
+    attr: str = "data-type-btn",
+) -> str:
+    items = (
+        ("", t(lang, "type_all"), total_count, True),
+        ("company", t(lang, "type_company"), company_count, False),
+        ("individual", t(lang, "type_individual"), individual_count, False),
+    )
+    buttons = "".join(
+        f'<button type="button" class="type-seg-btn{" is-active" if active else ""}" '
+        f'{attr}="{_esc(val)}" aria-pressed="{"true" if active else "false"}">'
+        f"<span>{_esc(label)}</span>"
+        f'<span class="count">{cnt:,}</span></button>'
+        for val, label, cnt, active in items
+    )
+    return (
+        f'<div class="type-seg" role="group" '
+        f'aria-label="{_esc(t(lang, "type_filter_label"))}">{buttons}</div>'
+    )
+
+
 def _render_feed_row(
     entry: EntryRecord,
     verdict: Verdict | None,
     *,
     lang: str,
     query_href: str,
-    source_link: tuple[str, str] | None = None,
+    source_meta: tuple[SourceInfo, str] | None = None,
+    icons_prefix: str = "./icons/",
     short_date: bool = True,
 ) -> str:
     shown = _entry_title_view(entry, verdict, lang)
@@ -851,10 +971,15 @@ def _render_feed_row(
         date_html = "<span>—</span>"
 
     origin_parts: list[str] = []
-    if source_link is not None:
-        name, href = source_link
+    if source_meta is not None:
+        src_info, href = source_meta
         origin_parts.append(
-            f'<a class="meta-source" href="{_esc(href)}">{_esc(name)}</a>'
+            f'<a class="meta-source" href="{_esc(href)}">'
+            f"{_source_icon_html(src_info, icons_prefix)}"
+            f"<span>{_esc(src_info.name)}</span></a>"
+        )
+        origin_parts.append(
+            _type_badge_html(src_info.source_type, lang=lang, query_href=query_href)
         )
         origin_parts.append('<span class="meta-sep">·</span>')
     origin_parts.append(date_html)
@@ -889,6 +1014,7 @@ def _render_domain_rail(lang: str) -> str:
 
 def _render_sidebar(
     total_entries: int,
+    type_counts: dict[str, int],
     tag_counts: dict[str, int],
     domain_counts: dict[str, int],
     *,
@@ -900,6 +1026,12 @@ def _render_sidebar(
         f'<span>{_esc(t(lang, "all_posts"))}</span>',
         f'<span class="count">{total_entries:,}</span>',
         "</button>",
+        _render_type_segmented(
+            total_entries,
+            type_counts.get("company", 0),
+            type_counts.get("individual", 0),
+            lang=lang,
+        ),
     ]
     for idx, (group_zh, group_tags) in enumerate(CANONICAL_GROUPS):
         meta = domain_meta(group_zh)
@@ -935,12 +1067,22 @@ def _render_sidebar(
 
 def _render_mobile_drawer(
     total_entries: int,
+    type_counts: dict[str, int],
     tag_counts: dict[str, int],
     domain_counts: dict[str, int],
     *,
     lang: str,
 ) -> str:
-    blocks: list[str] = []
+    blocks: list[str] = [
+        '<div class="drawer-type-wrap">'
+        + _render_type_segmented(
+            total_entries,
+            type_counts.get("company", 0),
+            type_counts.get("individual", 0),
+            lang=lang,
+        )
+        + "</div>"
+    ]
     for group_zh, group_tags in CANONICAL_GROUPS:
         meta = domain_meta(group_zh)
         d_label = meta.en if lang == "en" else meta.zh
@@ -998,14 +1140,24 @@ def _render_date_groups(
         date_key = date_iso or "__undated__"
         date_label = date_iso or t(lang, "undated")
         view = views_by_id.get(entry.source_id)
-        src_name = view.info.name if view else entry.source_id
+        src_info = (
+            view.info
+            if view
+            else SourceInfo(
+                id=entry.source_id,
+                name=entry.source_id,
+                feed_url=None,
+                homepage_url=None,
+            )
+        )
         src_href = f"./sources/{view.page_name}" if view else links.home_href
         row_html = _render_feed_row(
             entry,
             verdicts.get(entry.url),
             lang=lang,
             query_href=links.feed_query_href,
-            source_link=(src_name, src_href),
+            source_meta=(src_info, src_href),
+            icons_prefix=links.icons_prefix,
             short_date=True,
         )
         if not grouped or grouped[-1][0] != date_key:
@@ -1034,6 +1186,11 @@ def _render_home(
     updated_label: str,
 ) -> str:
     views_by_id = {view.info.id: view for view in views}
+    type_counts = {"company": 0, "individual": 0}
+    for entry in entries:
+        view = views_by_id.get(entry.source_id)
+        st = view.info.source_type if view else "company"
+        type_counts[st] = type_counts.get(st, 0) + 1
     initial = entries[:INITIAL_FEED_LIMIT]
     remaining = max(0, len(entries) - len(initial))
     feed_groups = _render_date_groups(
@@ -1054,13 +1211,25 @@ def _render_home(
     )
     end_hidden = "" if entries and remaining == 0 else " hidden"
     end_label = t(lang, "end_of_feed", total=len(entries)) if entries else ""
+    mobile_type_bar = (
+        '<div class="mobile-type-bar">'
+        + _render_type_segmented(
+            len(entries),
+            type_counts["company"],
+            type_counts["individual"],
+            lang=lang,
+        )
+        + "</div>"
+    )
 
     main_html = (
         f'<div id="feed-app" class="feed-shell" '
         f'data-index-url="{_esc(links.index_json)}" '
+        f'data-icons-prefix="{_esc(links.icons_prefix)}" '
         f'data-initial-count="{len(initial)}">\n'
-        f"{_render_sidebar(len(entries), tag_counts, domain_counts, lang=lang)}\n"
+        f"{_render_sidebar(len(entries), type_counts, tag_counts, domain_counts, lang=lang)}\n"
         '<section class="feed-main">\n'
+        f"{mobile_type_bar}\n"
         '<div id="active-filters" class="active-filters" hidden></div>\n'
         f'<div id="feed-list">{feed_groups}</div>\n'
         f"{noscript_note}\n"
@@ -1072,7 +1241,7 @@ def _render_home(
         "</div>\n"
         "</section>\n"
         "</div>\n"
-        f"{_render_mobile_drawer(len(entries), tag_counts, domain_counts, lang=lang)}"
+        f"{_render_mobile_drawer(len(entries), type_counts, tag_counts, domain_counts, lang=lang)}"
     )
     return _layout(
         title=t(lang, "home_title"),
@@ -1234,10 +1403,16 @@ def _render_sources_index(
             else ""
         )
         cards.append(
-            f'<article class="source-card" data-source-item data-search="{_esc(search_blob)}">'
+            f'<article class="source-card" data-source-item '
+            f'data-source-type="{_esc(view.info.source_type)}" '
+            f'data-search="{_esc(search_blob)}">'
             '<div class="source-card-top">'
+            '<span class="source-card-head">'
+            f"{_source_icon_html(view.info, links.icons_prefix)}"
             f'<a class="source-card-name" href="./{_esc(view.page_name)}">'
             f"{_esc(view.info.name)}</a>"
+            f"{_type_badge_html(view.info.source_type, lang=lang)}"
+            "</span>"
             f'<span class="source-card-count num">{_esc(count_text)}</span>'
             "</div>"
             f'<div class="source-card-meta num">{meta_html}</div>'
@@ -1283,9 +1458,11 @@ def _render_sources_index(
             )
         )
         health_rows.append(
-            f'<tr data-source-item data-search="{_esc(search_blob)}">'
-            f'<td data-label="{col_source}"><a href="./{_esc(view.page_name)}">'
-            f"{_esc(view.info.name)}</a></td>"
+            f'<tr data-source-item data-source-type="{_esc(view.info.source_type)}" '
+            f'data-search="{_esc(search_blob)}">'
+            f'<td data-label="{col_source}"><a class="health-source-link" href="./{_esc(view.page_name)}">'
+            f"{_source_icon_html(view.info, links.icons_prefix)}"
+            f"<span>{_esc(view.info.name)}</span></a></td>"
             f'<td data-label="{col_status}">{_status_pill_html(view.freshness, lang=lang)}</td>'
             f'<td data-label="{col_cadence}" class="num muted-cell">{_esc(detail_text)}</td>'
             f'<td data-label="{col_last_ok}" class="num">{_timestamp_html(view.last_ok_at)}</td>'
@@ -1293,6 +1470,19 @@ def _render_sources_index(
             f'<td data-label="{col_count}" class="num">{len(view.entries)}</td>'
             "</tr>"
         )
+
+    company_sources = sum(1 for v in views if v.info.source_type == "company")
+    individual_sources = sum(1 for v in views if v.info.source_type == "individual")
+    type_tabs = (
+        f'<div class="segmented-tabs" role="group" aria-label="{_esc(t(lang, "type_filter_label"))}">'
+        f'<button type="button" class="seg-tab is-active" data-source-type-btn="" aria-pressed="true">'
+        f'{_esc(t(lang, "type_all"))} <span class="count">{len(views)}</span></button>'
+        f'<button type="button" class="seg-tab" data-source-type-btn="company" aria-pressed="false">'
+        f'{_esc(t(lang, "type_company"))} <span class="count">{company_sources}</span></button>'
+        f'<button type="button" class="seg-tab" data-source-type-btn="individual" aria-pressed="false">'
+        f'{_esc(t(lang, "type_individual"))} <span class="count">{individual_sources}</span></button>'
+        "</div>"
+    )
 
     main_html = f"""\
 <div id="sources-app" class="page-shell">
@@ -1307,9 +1497,12 @@ def _render_sources_index(
       {_SEARCH_SVG}
       <input id="source-search" class="search-input" type="search" autocomplete="off" placeholder="{_esc(t(lang, "source_search_ph"))}" aria-label="{_esc(t(lang, "source_search_aria"))}">
     </div>
-    <div class="segmented-tabs" role="tablist">
-      <button type="button" class="seg-tab is-active" role="tab" aria-selected="true" data-tab="directory">{_esc(t(lang, "tab_directory"))}</button>
-      <button type="button" class="seg-tab" role="tab" aria-selected="false" data-tab="health">{_esc(t(lang, "tab_health"))}</button>
+    <div class="sources-controls-right">
+      {type_tabs}
+      <div class="segmented-tabs" role="tablist">
+        <button type="button" class="seg-tab is-active" role="tab" aria-selected="true" data-tab="directory">{_esc(t(lang, "tab_directory"))}</button>
+        <button type="button" class="seg-tab" role="tab" aria-selected="false" data-tab="health">{_esc(t(lang, "tab_health"))}</button>
+      </div>
     </div>
   </div>
   <section id="panel-directory" role="tabpanel">
@@ -1436,7 +1629,8 @@ def _render_source_page(
                 verdicts.get(entry.url),
                 lang=lang,
                 query_href=links.feed_query_href,
-                source_link=None,
+                source_meta=None,
+                icons_prefix=links.icons_prefix,
                 short_date=False,
             )
             for entry in view.visible_entries
@@ -1483,7 +1677,11 @@ def _render_source_page(
 <div class="detail-shell">
   <a class="back-link" href="{_esc(links.sources_href)}">{_esc(t(lang, "back_to_sources"))}</a>
   <header class="source-hero">
-    <h1>{_esc(info.name)}</h1>
+    <div class="source-hero-title">
+      {_source_icon_html(info, links.icons_prefix, large=True)}
+      <h1>{_esc(info.name)}</h1>
+      {_type_badge_html(info.source_type, lang=lang, query_href=links.feed_query_href)}
+    </div>
     <div class="source-hero-meta num">
       <span>{" · ".join(meta_bits)}</span>
       {ext_html}
@@ -1560,9 +1758,15 @@ def build_site(
         runs_by_source[run["source_id"]].append(run)
 
     catalog_sources = tuple(SOURCES if sources is None else sources)
+    all_source_ids = [s.id for s in catalog_sources] + sorted(
+        (set(entries_by_source) | set(runs_by_source))
+        - {s.id for s in catalog_sources}
+    )
+    copied_icons = _copy_site_icons(out, all_source_ids)
     source_infos = _source_infos(
         set(entries_by_source) | set(runs_by_source),
         catalog_sources,
+        available_icons=copied_icons,
     )
     page_names = _source_page_names([info.id for info in source_infos])
     freshness_now = now or datetime.now(timezone.utc)
