@@ -1,0 +1,47 @@
+# HTML。目录 URL、无扩展名路径与 .html 是不同请求。
+# /sources/* 覆盖 /sources/、/sources/index.html 与各来源页。
+# 规则互不重叠，避免同一 URL 拼上多条 Cache-Control。
+/
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/index.html
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/browse
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/browse.html
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/en/
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/en/index.html
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/en/browse
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/en/browse.html
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/sources/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/en/sources/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+# 文章索引
+/data/entries.json
+  Cache-Control: public, max-age=1800, stale-while-revalidate=86400
+
+# 内容哈希的 JS/CSS。不使用 /*.js 或 /*.css，否则会同时命中这些文件。
+/app.3fe308e2.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/style.5899aed0.css
+  Cache-Control: public, max-age=31536000, immutable
+
+# 自托管图标
+/icons/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
