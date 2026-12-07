@@ -4,9 +4,15 @@ import sqlite3
 import subprocess
 from pathlib import Path
 
+import httpx
 import pytest
 
 from blog_aggregator.catalog import load_sources
+from blog_aggregator.judge import (
+    ArticleContent,
+    JudgeCredentialError,
+    MagpieClient,
+)
 from blog_aggregator.models import Entry
 from blog_aggregator.publish import commit_data_branch, run_publish
 
@@ -168,6 +174,17 @@ def test_publish_workflow_contract() -> None:
     assert "单源失败" in text
     assert "exit 1" in text
     assert "blog-aggregate collect" not in text
+    assert text.count("jobs:") == 1
+    assert text.count("group: blog-aggregator-publish") == 1
+    assert "name: Collect, judge, commit data and site branches" in text
+    assert "--judge" in text
+    assert "JUDGE_API_KEY: ${{ secrets.JUDGE_API_KEY }}" in text
+    assert "JUDGE_BASE_URL: https://api.deepseek.com" in text
+    assert "JUDGE_MODEL: deepseek-flash" in text
+    assert 'JUDGE_DISABLE_THINKING: "1"' in text
+    assert 'JUDGE_MAX_TOKENS: "512"' in text
+    assert 'JUDGE_CONCURRENCY: "4"' in text
+    assert "不让本步骤失败" in text
 
 
 def test_publish_creates_orphan_branches_then_pushes_increment(
@@ -391,3 +408,266 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
     )
     unchanged_summary = summary_path.read_text(encoding="utf-8")
     assert "| site 分支 | `site` 无变化 |" in unchanged_summary
+    assert "| 判定 | 未启用 |" in unchanged_summary
+
+
+def _feed_fetcher(document):
+    return ArticleContent(text=document.title, input_source="feed")
+
+
+class _KeepJudge:
+    def __init__(self) -> None:
+        self.prompts: list[str] = []
+
+    def ensure_available(self) -> None:
+        return None
+
+    def complete(self, *, system_prompt: str, user_prompt: str) -> str:
+        self.prompts.append(user_prompt)
+        return json.dumps(
+            {
+                "verdict": "keep",
+                "reason": "有深入的工程细节",
+                "topics": ["数据库"],
+                "title_zh": "阿尔法的数据库实践",
+            },
+            ensure_ascii=False,
+        )
+
+    def close(self) -> None:
+        return None
+
+
+def test_publish_judges_new_entries_before_building_site(
+    tmp_path: Path, remote_repo: dict[str, Path]
+) -> None:
+    repo = remote_repo["repo"]
+    bare = remote_repo["bare"]
+    sources = load_sources(repo / "sources.toml")
+    judge = _KeepJudge()
+
+    result = run_publish(
+        repo=repo,
+        data_dir=repo / "data-branch",
+        out_dir=repo / "_site",
+        sources=sources,
+        summary_path=tmp_path / "summary.md",
+        site_dir=repo / "site-branch",
+        site_branch="site",
+        now="2026-12-07T02:00:00Z",
+        max_workers=2,
+        fetcher=fetcher_for({"alpha": [ALPHA_ONE], "beta": []}),
+        judge=True,
+        judge_model="deepseek-flash",
+        judge_client=judge,
+        judge_article_fetcher=_feed_fetcher,
+    )
+
+    assert result.judge_attempted
+    assert result.judge_written == 1
+    assert result.judge_warning is None
+    assert result.data_commit is not None
+    assert result.verdicts_commit is not None
+    assert result.verdicts_commit != result.data_commit
+    assert any(ALPHA_ONE.url in prompt for prompt in judge.prompts)
+
+    cloned = clone_data(bare, tmp_path / "judged-data")
+    messages = git(
+        ["log", "--format=%s"], cwd=cloned
+    ).stdout.splitlines()
+    assert messages[0].startswith("verdicts:")
+    assert messages[1].startswith("data:")
+    names = set(
+        git(
+            ["ls-tree", "-r", "--name-only", "HEAD"], cwd=cloned
+        ).stdout.split()
+    )
+    assert names == {"entries.db", "verdicts.jsonl"}
+    record = json.loads(
+        (cloned / "verdicts.jsonl").read_text(encoding="utf-8")
+    )
+    assert record["url"] == ALPHA_ONE.url
+    assert record["topics"] == ["数据库"]
+    assert record["title_zh"] == "阿尔法的数据库实践"
+    assert record["model"] == "deepseek-flash"
+    assert record["prompt_version"] == "v3"
+
+    site = clone_branch(bare, "site", tmp_path / "judged-site")
+    home = (site / "index.html").read_text(encoding="utf-8")
+    assert "阿尔法的数据库实践" in home
+    assert "数据库" in home
+    assert "未判定" not in home
+    summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    assert "| 判定 | 新增 1 条 |" in summary
+    assert f"verdicts 提交 `{result.verdicts_commit[:7]}`" in summary
+
+
+def test_publish_keeps_partial_verdicts_when_judge_returns_402(
+    tmp_path: Path, remote_repo: dict[str, Path], monkeypatch
+) -> None:
+    repo = remote_repo["repo"]
+    bare = remote_repo["bare"]
+    sources = load_sources(repo / "sources.toml")
+    secret = "sk-test-secret-value"
+    monkeypatch.delenv("JUDGE_API_KEY", raising=False)
+    posts = {"n": 0}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert request.headers["Authorization"] == f"Bearer {secret}"
+        if request.method == "GET":
+            return httpx.Response(200, json={"data": []})
+        body = json.loads(request.content.decode())
+        assert body["thinking"] == {"type": "disabled"}
+        assert body["max_tokens"] == 512
+        posts["n"] += 1
+        if posts["n"] == 1:
+            content = json.dumps(
+                {
+                    "verdict": "keep",
+                    "reason": "工程细节充分",
+                    "topics": ["数据库"],
+                    "title_zh": "第一篇译题",
+                },
+                ensure_ascii=False,
+            )
+            return httpx.Response(
+                200,
+                json={"choices": [{"message": {"content": content}}]},
+            )
+        return httpx.Response(402, text=f"payment required {secret}")
+
+    client = MagpieClient(
+        base_url="https://api.deepseek.com",
+        model="deepseek-flash",
+        api_key=secret,
+        disable_thinking=True,
+        max_tokens=512,
+        transport=httpx.MockTransport(handler),
+    )
+    result = run_publish(
+        repo=repo,
+        data_dir=repo / "data-branch",
+        out_dir=repo / "_site",
+        sources=sources,
+        summary_path=tmp_path / "summary.md",
+        site_dir=repo / "site-branch",
+        now="2026-12-07T02:00:00Z",
+        max_workers=2,
+        fetcher=fetcher_for(
+            {"alpha": [ALPHA_ONE, ALPHA_TWO], "beta": []}
+        ),
+        judge=True,
+        judge_concurrency=1,
+        judge_client=client,
+        judge_article_fetcher=_feed_fetcher,
+    )
+
+    assert result.data_commit is not None
+    assert result.judge_written == 1
+    assert result.verdicts_commit is not None
+    assert result.judge_warning is not None
+    assert "HTTP 402" in result.judge_warning
+    assert secret not in result.judge_warning
+    assert secret not in result.summary
+    assert result.site_commit is not None
+
+    cloned = clone_data(bare, tmp_path / "partial-data")
+    lines = [
+        line
+        for line in (cloned / "verdicts.jsonl")
+        .read_text(encoding="utf-8")
+        .splitlines()
+        if line.strip()
+    ]
+    assert len(lines) == 1
+    assert entries_by_url(cloned / "entries.db")[ALPHA_TWO.url][0] == (
+        ALPHA_TWO.title
+    )
+    home = (repo / "_site" / "index.html").read_text(encoding="utf-8")
+    assert "第一篇译题" in home
+    assert "未判定" in home
+    summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    assert secret not in summary
+    assert "LLM 判定中止" in summary
+
+
+def test_publish_skips_remote_judge_when_api_key_missing(
+    tmp_path: Path, remote_repo: dict[str, Path], monkeypatch
+) -> None:
+    repo = remote_repo["repo"]
+    bare = remote_repo["bare"]
+    sources = load_sources(repo / "sources.toml")
+    monkeypatch.delenv("JUDGE_API_KEY", raising=False)
+    monkeypatch.delenv("JUDGE_BASE_URL", raising=False)
+
+    def boom(*args, **kwargs):
+        raise AssertionError("missing key must not construct a client")
+
+    monkeypatch.setattr("blog_aggregator.judge.MagpieClient", boom)
+    result = run_publish(
+        repo=repo,
+        data_dir=repo / "data-branch",
+        out_dir=repo / "_site",
+        sources=sources,
+        summary_path=tmp_path / "summary.md",
+        site_dir=repo / "site-branch",
+        now="2026-12-07T02:00:00Z",
+        max_workers=2,
+        fetcher=fetcher_for({"alpha": [ALPHA_ONE], "beta": []}),
+        judge=True,
+        judge_base_url="https://api.deepseek.com",
+        judge_api_key=None,
+    )
+
+    assert result.data_commit is not None
+    assert result.verdicts_commit is None
+    assert result.judge_attempted is False
+    assert result.judge_warning is not None
+    assert "JUDGE_API_KEY 未配置" in result.judge_warning
+    assert result.site_commit is not None
+    assert result.build.home_entries == 1
+    cloned = clone_data(bare, tmp_path / "skipped-data")
+    assert (cloned / "entries.db").is_file()
+    assert not (cloned / "verdicts.jsonl").exists()
+    home = (repo / "_site" / "index.html").read_text(encoding="utf-8")
+    assert "未判定" in home
+    summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    assert "JUDGE_API_KEY 未配置" in summary
+
+
+def test_publish_continues_when_judge_probe_is_unauthorized(
+    tmp_path: Path, remote_repo: dict[str, Path]
+) -> None:
+    repo = remote_repo["repo"]
+    sources = load_sources(repo / "sources.toml")
+
+    class Rejecting:
+        def ensure_available(self) -> None:
+            raise JudgeCredentialError(
+                "magpie 不可用（https://api.deepseek.com）: HTTP 401: unauthorized"
+            )
+
+        def complete(self, *, system_prompt: str, user_prompt: str) -> str:
+            raise AssertionError("probe failure must not judge entries")
+
+        def close(self) -> None:
+            return None
+
+    result = run_publish(
+        repo=repo,
+        data_dir=repo / "data-branch",
+        out_dir=repo / "_site",
+        sources=sources,
+        now="2026-12-07T02:00:00Z",
+        max_workers=2,
+        fetcher=fetcher_for({"alpha": [ALPHA_ONE], "beta": []}),
+        judge=True,
+        judge_client=Rejecting(),
+    )
+
+    assert result.data_commit is not None
+    assert result.judge_written == 0
+    assert result.verdicts_commit is None
+    assert result.judge_warning is not None
+    assert "HTTP 401" in result.judge_warning
+    assert result.build.home_entries == 1

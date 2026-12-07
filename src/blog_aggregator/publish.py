@@ -48,6 +48,19 @@ class PublishResult:
     site_branch: str | None = None
     site_commit: str | None = None
     site_branch_created: bool = False
+    judge_attempted: bool = False
+    judge_written: int = 0
+    judge_errors: int = 0
+    judge_warning: str | None = None
+    verdicts_commit: str | None = None
+
+
+@dataclass(frozen=True)
+class _JudgeStep:
+    attempted: bool
+    written: int
+    errors: int
+    warning: str | None
 
 
 def _git(
@@ -384,6 +397,19 @@ def _sync_site_branch(
     return _push_with_retry(site, label="site 分支")
 
 
+def _judge_summary_line(step: _JudgeStep | None) -> str:
+    if step is None or (not step.attempted and not step.warning):
+        return "未启用"
+    if not step.attempted:
+        return "已跳过"
+    detail = f"新增 {step.written} 条"
+    if step.errors:
+        detail += f"，跳过 {step.errors} 条"
+    if step.warning:
+        detail += "，有告警"
+    return detail
+
+
 def render_summary(
     *,
     collect: CollectReport,
@@ -393,6 +419,8 @@ def render_summary(
     site_branch: str | None = None,
     site_commit: str | None = None,
     site_branch_created: bool = False,
+    judge: _JudgeStep | None = None,
+    verdicts_commit: str | None = None,
 ) -> str:
     ok_count = len(collect.results) - len(collect.failures)
     if data_commit is None:
@@ -419,9 +447,21 @@ def render_summary(
         f"| data 分支 | `{data.branch}` {branch_state} |",
         f"| site 分支 | {site_state} |",
         f"| 站点 | 首页 {build.home_entries} 条 / 源页 {build.source_pages} 个 |",
+        f"| 判定 | {_judge_summary_line(judge)} |",
         "",
-        "### 失败源",
+        "### 判定",
     ]
+    if verdicts_commit:
+        lines.append(f"verdicts 提交 `{verdicts_commit[:7]}`。")
+    if judge is not None and judge.attempted:
+        lines.append(
+            f"本轮写入 {judge.written} 条判定，跳过 {judge.errors} 条。"
+        )
+    if judge is not None and judge.warning:
+        lines.append(judge.warning)
+    elif judge is None or not judge.attempted:
+        lines.append("本轮没有调用 LLM 判定。")
+    lines.extend(["", "### 失败源"])
     if collect.failures:
         lines.extend(
             f"- 源失败: {result.source.name}: {result.run.error}"
@@ -442,6 +482,123 @@ def _write_summary(path: str | Path | None, markdown: str) -> None:
         handle.write(markdown)
 
 
+def _same_endpoint(left: str, right: str) -> bool:
+    return left.rstrip("/") == right.rstrip("/")
+
+
+def _append_warning(current: str | None, extra: str) -> str:
+    if not current:
+        return extra
+    return f"{current}；{extra}"
+
+
+def _judge_before_build(
+    data: DataBranch,
+    *,
+    sources: Sequence[Source],
+    fetched_at: str,
+    judge: bool | None,
+    base_url: str | None,
+    model: str | None,
+    concurrency: int | None,
+    api_key: str | None,
+    max_tokens: int | None,
+    disable_thinking: bool | None,
+    client: object | None,
+    article_fetcher: Callable[..., object] | None,
+) -> tuple[_JudgeStep, str | None]:
+    """在已更新的 data worktree 上判定，不重新检出分支。
+
+    密钥缺失、余额不足、限流或接口异常都不抛出。已写入的判定行会尝试
+    提交；提交失败同样留下告警，交给随后的站点构建使用本地文件。
+    """
+    from blog_aggregator.judge import (
+        DEFAULT_BASE_URL,
+        JudgeCredentialError,
+        JudgeError,
+        MagpieUnavailableError,
+        redact_secret,
+        resolve_judge_config,
+        run_judge,
+    )
+    from blog_aggregator.verdicts import load_verdicts
+
+    config = resolve_judge_config(
+        base_url=base_url,
+        model=model,
+        concurrency=concurrency,
+        api_key=api_key,
+        max_tokens=max_tokens,
+        disable_thinking=disable_thinking,
+    )
+    enabled = judge if judge is not None else bool(config.api_key)
+    if not enabled:
+        return _JudgeStep(False, 0, 0, None), None
+    if (
+        client is None
+        and not config.api_key
+        and not _same_endpoint(config.base_url, DEFAULT_BASE_URL)
+    ):
+        warning = (
+            "JUDGE_API_KEY 未配置，跳过 LLM 判定；"
+            "未判定文章以 pending 发布。"
+        )
+        return _JudgeStep(False, 0, 0, warning), None
+
+    verdicts_path = data.path / VERDICTS_NAME
+    before = len(load_verdicts(verdicts_path))
+    warning: str | None = None
+    written = 0
+    errors = 0
+    try:
+        result = run_judge(
+            data.path / DB_NAME,
+            verdicts_path,
+            sources=sources,
+            base_url=config.base_url,
+            model=config.model,
+            concurrency=config.concurrency,
+            api_key=config.api_key,
+            max_tokens=config.max_tokens,
+            disable_thinking=config.disable_thinking,
+            magpie_client=client,
+            article_fetcher=article_fetcher,
+        )
+        written = result.written
+        errors = len(result.errors)
+        if result.errors:
+            warning = f"{errors} 条判定失败已跳过，不阻塞发布"
+    except (JudgeCredentialError, MagpieUnavailableError, JudgeError) as exc:
+        written = max(0, len(load_verdicts(verdicts_path)) - before)
+        warning = (
+            f"LLM 判定中止，已保留 {written} 条新判定并继续发布: {exc}"
+        )
+    if warning:
+        warning = redact_secret(warning, config.api_key)
+
+    verdicts_commit: str | None = None
+    if verdicts_path.is_file():
+        try:
+            verdicts_commit = commit_paths(
+                data,
+                (VERDICTS_NAME,),
+                message=f"verdicts: {fetched_at} 新增 {written} 条判定",
+            )
+        except PublishError as exc:
+            warning = redact_secret(
+                _append_warning(
+                    warning,
+                    "verdicts.jsonl 未能提交，已保留本地判定并继续构建: "
+                    f"{exc}",
+                ),
+                config.api_key,
+            )
+    return (
+        _JudgeStep(True, written, errors, warning),
+        verdicts_commit,
+    )
+
+
 def run_publish(
     *,
     repo: str | Path,
@@ -456,12 +613,23 @@ def run_publish(
     now: str | None = None,
     max_workers: int = 16,
     fetcher: Callable[[Source], list[Entry]] | None = None,
+    judge: bool | None = None,
+    judge_base_url: str | None = None,
+    judge_model: str | None = None,
+    judge_concurrency: int | None = None,
+    judge_api_key: str | None = None,
+    judge_max_tokens: int | None = None,
+    judge_disable_thinking: bool | None = None,
+    judge_client: object | None = None,
+    judge_article_fetcher: Callable[..., object] | None = None,
 ) -> PublishResult:
-    """同步 data 分支、collect、提交推送并构建站点。
+    """同步 data 分支、collect、可选判定、提交推送并构建站点。
 
     单源抓取失败只会写进汇总，不中断发布；只有 git、参数或构建错误
-    才会抛出 PublishError，对应 collect CLI 的退出码 >= 2。传入
-    `site_dir` 时再把构建产物镜像并推送到 `site_branch`。
+    才会抛出 PublishError，对应 collect CLI 的退出码 >= 2。判定在
+    entries.db 提交之后、站点构建之前进行，并且复用当前 worktree。
+    密钥缺失、余额不足、限流或接口异常只产生告警，不阻断 data 提交和
+    站点发布。传入 `site_dir` 时再把构建产物镜像并推送到 `site_branch`。
     """
     data = prepare_data_branch(
         repo, data_dir, remote=remote, branch=branch
@@ -494,6 +662,20 @@ def run_publish(
     )
     data_commit = commit_data_branch(data, message=message)
 
+    judge_step, verdicts_commit = _judge_before_build(
+        data,
+        sources=sources,
+        fetched_at=fetched_at,
+        judge=judge,
+        base_url=judge_base_url,
+        model=judge_model,
+        concurrency=judge_concurrency,
+        api_key=judge_api_key,
+        max_tokens=judge_max_tokens,
+        disable_thinking=judge_disable_thinking,
+        client=judge_client,
+        article_fetcher=judge_article_fetcher,
+    )
     verdicts_path = data.path / VERDICTS_NAME
     build = build_site(
         db_path,
@@ -528,6 +710,8 @@ def run_publish(
         site_branch=result_site_branch,
         site_commit=site_commit,
         site_branch_created=site_branch_created,
+        judge=judge_step,
+        verdicts_commit=verdicts_commit,
     )
     _write_summary(summary_path, summary)
     return PublishResult(
@@ -540,4 +724,9 @@ def run_publish(
         site_branch=result_site_branch,
         site_commit=site_commit,
         site_branch_created=site_branch_created,
+        judge_attempted=judge_step.attempted,
+        judge_written=judge_step.written,
+        judge_errors=judge_step.errors,
+        judge_warning=judge_step.warning,
+        verdicts_commit=verdicts_commit,
     )

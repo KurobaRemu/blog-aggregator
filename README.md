@@ -119,9 +119,13 @@ blog-aggregate build --db data/entries.db --out site
 
 LLM 判定队列通过 `Store.judge_candidates(sources)` 排除分类过滤、已判定和 `judge_backfill=false` 源的首抓存量。新源之后抓到的新条目仍会正常进入判定。
 
-## 本机 LLM 判定
+## LLM 判定
 
-`judge` 从 magpie 的 OpenAI 兼容接口 `http://127.0.0.1:3425/v1` 调用默认模型 `workbuddy/hy4flash`。每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。提示词版本是 `v3`：`topics` 必须从 `taxonomy.py` 的 58 个标准标签里原样选择，别名会归一，全不在词表内则整条重试。非中文原题同时给 `title_zh`，中文原题给 `title_en`；译文为空或非法时丢掉译文，保留判定。续判按 `url`，不因提示词版本变化重判已有记录。
+`judge` 默认仍走本机 magpie 的 OpenAI 兼容接口 `http://127.0.0.1:3425/v1`，模型 `workbuddy/hy4flash`。命令行参数优先于环境变量；都没设置时不会改这组默认值，也不会发送 `Authorization`、`max_tokens` 或 `thinking`。需要改用 DeepSeek 等远程接口时，设置 `JUDGE_BASE_URL`、`JUDGE_MODEL`、`JUDGE_API_KEY`，以及按服务需要设置 `JUDGE_DISABLE_THINKING=1` 和 `JUDGE_MAX_TOKENS`（例如 512）。对应的命令行是 `--base-url`、`--model`、`--api-key`、`--disable-thinking` / `--no-disable-thinking`、`--max-tokens`、`--concurrency`（`JUDGE_CONCURRENCY`）。密钥只放在环境变量或 GitHub Actions secret `JUDGE_API_KEY` 里，异常文本和日志会把密钥抹成 `[REDACTED]`。
+
+`deepseek-flash` 默认会思考。Publish 使用的配置会带上 `thinking: {"type": "disabled"}`，让 512 个生成 token 留给判定 JSON。本机 magpie 不传这个字段。
+
+每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。提示词版本是 `v3`：`topics` 必须从 `taxonomy.py` 的 58 个标准标签里原样选择，别名会归一，全不在词表内则整条重试。非中文原题同时给 `title_zh`，中文原题给 `title_en`；译文为空或非法时丢掉译文，保留判定。续判按 `url`，不因提示词版本变化重判已有记录。
 
 本地文件模式：
 
@@ -144,13 +148,13 @@ blog-aggregate judge \
 
 `--push` 只在有新判定时提交，且只提交 `verdicts.jsonl`，随后沿用发布流程的推送失败 rebase 重试。远端 `data` 分支或其中的 `entries.db` 不存在时会报错退出，不会创建空分支或推送。
 
-可用参数还有 `--model`、`--base-url`、`--concurrency`、`--remote`、`--branch`；默认 4 路并发。每条成功结果立即追加并 flush 到 JSONL：
+可用参数还有 `--model`、`--base-url`、`--api-key`、`--max-tokens`、`--disable-thinking`、`--concurrency`、`--remote`、`--branch`；默认 4 路并发。每条成功结果立即追加并 flush 到 JSONL：
 
 ```json
 {"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["数据库","PostgreSQL"],"title_zh":"可选的中文译题","model":"workbuddy/hy4flash","prompt_version":"v3","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
 ```
 
-JSONL 按 `url` 增量续跑：已写入的条目不会再判；单条调用或 JSON 解析失败只计入错误、不写行，下次重试。启动前先探测 magpie；连接失败或 5xx 时命令以退出码 2 结束，不提交、不推送。`drop` 的条目保留在库中，只在站点中折叠展示。
+JSONL 按 `url` 增量续跑：已写入的条目不会再判；单条调用或 JSON 解析失败只计入错误、不写行，下次重试。HTTP 429 会按 `Retry-After` 退避，没有这个头时按指数退避，单次等待不超过 30 秒；重试仍失败则跳过该条。401 或 402 立即中止整批。连接失败、5xx，或连续 3 次不可用时，单独的 `judge` 命令以退出码 2 结束，不提交、不推送。`publish` 里的判定不会因此失败，见下面的定时发布。`drop` 的条目保留在库中，只在站点中折叠展示。
 
 ## 标签词表与存量清洗
 
@@ -195,7 +199,14 @@ blog-aggregate eval-judge \
 
 ## launchd 每日判定
 
-`deploy/com.kurobaremu.blog-aggregator.judge.plist.example` 是每日 03:15 调用 `judge --push` 的模板，没有安装到 `~/Library/LaunchAgents`。使用时替换 `YOUR_USER` 和仓库路径，并确保 `~/Library/Logs`、`data-branch` 的父目录存在；模板依赖绝对路径的 `blog-aggregate`。安装 launchd 任务属于单独的系统变更，需要手动确认后执行：
+`deploy/com.kurobaremu.blog-aggregator.judge.plist.example` 是每日 03:15 调用 `judge --push` 的模板。定时发布改到 GitHub Actions 里的 DeepSeek 判定之后，本机这条任务会和 Publish 同时写 `data` 分支。Actions 判定确认可用后，停用已加载的任务：
+
+```bash
+launchctl bootout gui/"$(id -u)" \
+  ~/Library/LaunchAgents/com.kurobaremu.blog-aggregator.judge.plist
+```
+
+模板本身仍可供没有 Actions secret 的本机使用。使用时替换 `YOUR_USER` 和仓库路径，并确保 `~/Library/Logs`、`data-branch` 的父目录存在；模板依赖绝对路径的 `blog-aggregate`。安装 launchd 任务属于单独的系统变更，需要手动确认后执行：
 
 ```bash
 cp deploy/com.kurobaremu.blog-aggregator.judge.plist.example \
@@ -208,13 +219,15 @@ launchctl bootstrap gui/"$(id -u)" \
 
 仓库是私有仓库，免费版 GitHub Pages 不支持，因此静态站点发布到 Cloudflare Pages。`.github/workflows/publish.yml` 每天 02:00、14:00 UTC（北京时间 10:00、22:00）运行，也可在 Actions 页手动触发。并发组 `blog-aggregator-publish` 固定为排队等待（`cancel-in-progress: false`），不会中断正在推送分支的运行。
 
-发布流程：
+发布流程在同一个 `build` job、同一个并发组 `blog-aggregator-publish` 里完成，不会另开一个写 `data` 分支的 job：
 
 1. 检出 `main`，`pip install .` 安装包，并用仓库根目录的 `sources.toml` 抓取。
-2. `blog-aggregate publish` 把 `data` 分支检出到独立 worktree `data-branch/`。远端没有 `data` 时创建孤儿分支；分支只保存 `entries.db`，以及本机 LLM 任务回写的 `verdicts.jsonl`。
+2. `blog-aggregate publish --judge` 把 `data` 分支检出到独立 worktree `data-branch/`。远端没有 `data` 时创建孤儿分支；分支保存 `entries.db` 和 `verdicts.jsonl`。
 3. 增量 collect 后，`entries.db` 有变化才提交并推回 `data`。单源失败等价于 `collect` 退出码 1，只写入 job summary，不中断提交和发布；配置或参数错误等价于退出码 2，才会失败。
-4. 用同一份数据库构建 `_site`，存在 `data-branch/verdicts.jsonl` 时自动合并判定。
-5. 把 `site` 分支检出到 `site-branch/`；远端没有时创建孤儿分支。先清空旧的受控/未受控文件，再把 `_site/` 完整镜像过去并补 `.nojekyll`，有变化才提交并推回 `site`。worktree 标记 `.blog-aggregator-data-worktree` 不会进入 `data` 或 `site` 分支。
+4. 用同一份 worktree 里刚更新的 `entries.db` 做增量判定，把新抓到的文章写成带 58 个标准标签和中英标题的 `verdicts.jsonl` 行，有变化再单独提交并推回 `data`。模型是 `deepseek-flash`，`JUDGE_BASE_URL=https://api.deepseek.com`，思考关闭，`max_tokens=512`，并发 4。密钥来自 Actions secret `JUDGE_API_KEY`。
+5. 密钥未配置、余额不足（HTTP 402）、鉴权失败（HTTP 401）、限流重试后仍失败，或其他判定异常时，已经写入的判定行保留并尽量提交；命令继续用现有 `verdicts.jsonl` 构建和发布站点。未判定文章仍显示「未判定」。job summary 和 Actions 日志里会有 `判定告警`。
+6. 用同一份数据库和判定文件构建 `_site`。
+7. 把 `site` 分支检出到 `site-branch/`；远端没有时创建孤儿分支。先清空旧的受控/未受控文件，再把 `_site/` 完整镜像过去并补 `.nojekyll`，有变化才提交并推回 `site`。worktree 标记 `.blog-aggregator-data-worktree` 不会进入 `data` 或 `site` 分支。
 
 首次运行时每个源都是首抓存量（`backfill=1`），首页按发布时间线展示这些条目，新抓到的条目也并入同一列表；`sources/` 页按源分组展示并附「存量」标记。先在 Actions 手动运行一次 workflow，确认 `data` 和 `site` 分支已创建，再到 Cloudflare 控制台的 Workers & Pages → Create → Pages → Connect to Git 选择本仓库：
 
@@ -236,7 +249,7 @@ blog-aggregate publish \
   --summary /tmp/publish-summary.md
 ```
 
-加上 `--site-dir site-branch --site-branch site` 会同时推送 `site` 分支。
+加上 `--site-dir site-branch --site-branch site` 会同时推送 `site` 分支。不带 `--judge`、也没有 `JUDGE_API_KEY` 时，本地发布不调用模型。加上 `--judge` 后，判定发生在 `entries.db` 提交之后、站点构建之前；本机 magpie 不可用时只告警，站点仍然生成。
 
 ## 测试
 

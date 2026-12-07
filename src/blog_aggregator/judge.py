@@ -1,12 +1,19 @@
-"""本机 LLM 判定、增量回写与评测集运行器。"""
+"""LLM 判定、增量回写与评测集运行器。
+
+默认仍指向本机 magpie。设置 Bearer token、base URL 或模型后，
+同一个客户端也可以调用 DeepSeek 等 OpenAI 兼容接口。
+"""
 
 from __future__ import annotations
 
 import json
+import os
 import re
 import threading
 import time
 from collections.abc import Callable, Sequence
+from datetime import timezone
+from email.utils import parsedate_to_datetime
 from concurrent.futures import (
     FIRST_COMPLETED,
     Future,
@@ -55,6 +62,9 @@ MAGPIE_RETRY_ATTEMPTS = 2
 MAGPIE_RETRY_DELAY = 0.5
 MAGPIE_TRANSIENT_STATUSES = frozenset({500, 502, 503, 504})
 MAGPIE_UNAVAILABLE_STREAK_LIMIT = 3
+RATE_LIMIT_ATTEMPTS = 3
+MAX_RETRY_DELAY = 30.0
+_TRUE_ENV_VALUES = frozenset({"1", "true", "yes", "on"})
 
 SYSTEM_PROMPT = f"""\
 你是一名严格的工程博客编辑。请判断给定文章是否值得收录到工程阅读列表。
@@ -95,12 +105,122 @@ class MagpieUnavailableError(JudgeError):
     """magpie 连接失败或网关不可用。"""
 
 
+class JudgeCredentialError(MagpieUnavailableError):
+    """401/402：密钥无效或余额不足，整批立即中止。"""
+
+
 class JudgeResponseError(JudgeError):
     """模型响应不是合法的判定 JSON。"""
 
 
 class EvalDatasetError(JudgeError):
     """评测集文件缺字段或格式非法。"""
+
+
+def redact_secret(text: str, secret: str | None) -> str:
+    """从对外文本中去掉密钥。空密钥原样返回。"""
+    if not text or not secret:
+        return text or ""
+    return text.replace(secret, "[REDACTED]")
+
+
+def env_text(name: str) -> str | None:
+    value = os.environ.get(name, "").strip()
+    return value or None
+
+
+def env_positive(name: str) -> int | None:
+    raw = env_text(name)
+    if raw is None:
+        return None
+    try:
+        parsed = int(raw)
+    except ValueError:
+        return None
+    return parsed if parsed > 0 else None
+
+
+def env_flag(name: str) -> bool:
+    return (env_text(name) or "").lower() in _TRUE_ENV_VALUES
+
+
+def _first_text(*values: str | None) -> str | None:
+    for value in values:
+        if value is None:
+            continue
+        text = str(value).strip()
+        if text:
+            return text
+    return None
+
+
+def _parse_retry_after(value: str, *, now: float) -> float | None:
+    text = value.strip()
+    if not text:
+        return None
+    try:
+        return float(text)
+    except ValueError:
+        pass
+    try:
+        moment = parsedate_to_datetime(text)
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return None
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    return moment.timestamp() - now
+
+
+@dataclass(frozen=True)
+class JudgeClientConfig:
+    base_url: str
+    model: str
+    concurrency: int
+    api_key: str | None
+    max_tokens: int | None
+    disable_thinking: bool
+
+
+def resolve_judge_config(
+    *,
+    base_url: str | None = None,
+    model: str | None = None,
+    concurrency: int | None = None,
+    api_key: str | None = None,
+    max_tokens: int | None = None,
+    disable_thinking: bool | None = None,
+) -> JudgeClientConfig:
+    """显式参数优先，其次环境变量，最后回到本机 magpie 默认值。"""
+    resolved_concurrency = (
+        concurrency
+        if concurrency is not None
+        else (env_positive("JUDGE_CONCURRENCY") or DEFAULT_CONCURRENCY)
+    )
+    if resolved_concurrency < 1:
+        raise JudgeError("concurrency 必须大于 0")
+    if max_tokens is None:
+        resolved_max = env_positive("JUDGE_MAX_TOKENS")
+    else:
+        if max_tokens < 1:
+            raise JudgeError("max_tokens 必须大于 0")
+        resolved_max = max_tokens
+    resolved_thinking = (
+        env_flag("JUDGE_DISABLE_THINKING")
+        if disable_thinking is None
+        else bool(disable_thinking)
+    )
+    return JudgeClientConfig(
+        base_url=_first_text(
+            base_url, env_text("JUDGE_BASE_URL"), DEFAULT_BASE_URL
+        )
+        or DEFAULT_BASE_URL,
+        model=_first_text(model, env_text("JUDGE_MODEL"), DEFAULT_MODEL)
+        or DEFAULT_MODEL,
+        concurrency=resolved_concurrency,
+        api_key=_first_text(api_key, env_text("JUDGE_API_KEY")),
+        max_tokens=resolved_max,
+        disable_thinking=resolved_thinking,
+    )
 
 
 class LLMClient(Protocol):
@@ -521,7 +641,11 @@ def parse_judge_response(
 
 
 class MagpieClient:
-    """magpie 的 OpenAI 兼容 chat completions 客户端。"""
+    """OpenAI 兼容 chat completions 客户端。
+
+    不传 api_key、max_tokens 和关闭思考参数时，请求体与本机 magpie 相同。
+    异常文本会抹掉 api_key，调用方也不应记录请求头。
+    """
 
     def __init__(
         self,
@@ -534,6 +658,12 @@ class MagpieClient:
         retry_attempts: int = MAGPIE_RETRY_ATTEMPTS,
         retry_delay: float = MAGPIE_RETRY_DELAY,
         sleep: Callable[[float], None] = time.sleep,
+        now: Callable[[], float] = time.time,
+        api_key: str | None = None,
+        max_tokens: int | None = None,
+        disable_thinking: bool = False,
+        rate_limit_attempts: int = RATE_LIMIT_ATTEMPTS,
+        max_retry_delay: float = MAX_RETRY_DELAY,
     ) -> None:
         if http_client is not None and transport is not None:
             raise ValueError("http_client 和 transport 只能指定一个")
@@ -541,16 +671,36 @@ class MagpieClient:
             raise ValueError("retry_attempts 不能小于 0")
         if retry_delay < 0:
             raise ValueError("retry_delay 不能小于 0")
+        if rate_limit_attempts < 0:
+            raise ValueError("rate_limit_attempts 不能小于 0")
+        if max_retry_delay < 0:
+            raise ValueError("max_retry_delay 不能小于 0")
+        if max_tokens is not None and max_tokens < 1:
+            raise ValueError("max_tokens 必须大于 0")
+        secret = (api_key or "").strip() or None
         self.base_url = base_url.rstrip("/")
         self.model = model
         self.timeout = timeout
         self.retry_attempts = retry_attempts
         self.retry_delay = retry_delay
+        self.rate_limit_attempts = rate_limit_attempts
+        self.max_retry_delay = max_retry_delay
+        self.max_tokens = max_tokens
+        self.disable_thinking = disable_thinking
         self._sleep = sleep
+        self._now = now
+        self._api_key = secret
         self._owns_client = http_client is None
         self._client = http_client or httpx.Client(
             transport=transport,
             timeout=httpx.Timeout(timeout, connect=min(10.0, timeout)),
+        )
+
+    def __repr__(self) -> str:
+        auth = "set" if self._api_key else "unset"
+        return (
+            f"MagpieClient(base_url={self.base_url!r}, "
+            f"model={self.model!r}, api_key={auth})"
         )
 
     def __enter__(self) -> "MagpieClient":
@@ -566,31 +716,100 @@ class MagpieClient:
     def _endpoint(self, path: str) -> str:
         return f"{self.base_url}/{path.lstrip('/')}"
 
+    def _headers(self) -> dict[str, str]:
+        if not self._api_key:
+            return {}
+        return {"Authorization": f"Bearer {self._api_key}"}
+
+    def _redact(self, text: str) -> str:
+        return redact_secret(text, self._api_key)
+
+    def _status_detail(self, response: httpx.Response) -> str:
+        return self._redact(response.text[:300].strip())
+
+    def _completion_error(
+        self,
+        response: httpx.Response,
+        *,
+        fatal: bool = False,
+    ) -> JudgeError:
+        detail = self._status_detail(response)
+        message = (
+            "magpie chat/completions HTTP "
+            f"{response.status_code}: {detail}"
+        )
+        if fatal or response.status_code in {401, 402}:
+            return JudgeCredentialError(message)
+        if (
+            response.status_code in MAGPIE_TRANSIENT_STATUSES
+            or response.status_code == 429
+            or response.status_code >= 500
+        ):
+            return MagpieUnavailableError(message)
+        return JudgeError(message)
+
+    def _backoff(self, response: httpx.Response, attempt: int) -> float:
+        header = response.headers.get("Retry-After", "")
+        parsed = _parse_retry_after(header, now=self._now()) if header else None
+        if parsed is None:
+            parsed = self.retry_delay * (2**attempt)
+        if parsed < 0:
+            parsed = 0.0
+        return min(self.max_retry_delay, parsed)
+
     def ensure_available(self) -> None:
-        """探测 magpie；连接失败或全部端点 5xx 时抛不可用错误。"""
+        """探测服务；连接失败或全部端点 5xx 时抛不可用错误。
+
+        401/402 立即中止，不把鉴权失败当成可用。
+        """
         failures: list[str] = []
         probe_timeout = min(10.0, self.timeout)
+        headers = self._headers()
         for endpoint in (
             self._endpoint("models"),
             self.base_url,
         ):
-            try:
-                response = self._client.get(
-                    endpoint, timeout=probe_timeout
+            rate_attempt = 0
+            while True:
+                try:
+                    response = self._client.get(
+                        endpoint,
+                        headers=headers,
+                        timeout=probe_timeout,
+                    )
+                except httpx.TransportError as exc:
+                    failures.append(
+                        self._redact(
+                            f"{endpoint}: {type(exc).__name__}: {exc}"
+                        )
+                    )
+                    break
+                if response.status_code in {401, 402}:
+                    detail = self._status_detail(response)
+                    raise JudgeCredentialError(
+                        f"magpie 不可用（{self.base_url}）: "
+                        f"HTTP {response.status_code}: {detail}"
+                    )
+                if (
+                    response.status_code == 429
+                    and rate_attempt < self.rate_limit_attempts
+                ):
+                    self._sleep(self._backoff(response, rate_attempt))
+                    rate_attempt += 1
+                    continue
+                if response.status_code < 500 and response.status_code != 429:
+                    return
+                failures.append(
+                    f"{endpoint}: HTTP {response.status_code}"
                 )
-            except httpx.TransportError as exc:
-                failures.append(f"{endpoint}: {type(exc).__name__}: {exc}")
-                continue
-            if response.status_code < 500:
-                return
-            failures.append(f"{endpoint}: HTTP {response.status_code}")
-        detail = "; ".join(failures)
+                break
+        detail = self._redact("; ".join(failures))
         raise MagpieUnavailableError(
             f"magpie 不可用（{self.base_url}）: {detail}"
         )
 
     def complete(self, *, system_prompt: str, user_prompt: str) -> str:
-        payload = {
+        payload: dict[str, Any] = {
             "model": self.model,
             "messages": [
                 {"role": "system", "content": system_prompt},
@@ -598,46 +817,60 @@ class MagpieClient:
             ],
             "temperature": 0,
         }
-        for attempt in range(self.retry_attempts + 1):
+        if self.max_tokens is not None:
+            payload["max_tokens"] = self.max_tokens
+        if self.disable_thinking:
+            payload["thinking"] = {"type": "disabled"}
+        headers = self._headers()
+        transient_attempt = 0
+        rate_attempt = 0
+        response: httpx.Response | None = None
+        while True:
             try:
                 response = self._client.post(
                     self._endpoint("chat/completions"),
                     json=payload,
+                    headers=headers,
                     timeout=self.timeout,
                 )
             except httpx.ConnectError as exc:
                 raise MagpieUnavailableError(
-                    f"无法连接 magpie {self.base_url}: {exc}"
+                    self._redact(f"无法连接 magpie {self.base_url}: {exc}")
                 ) from exc
             except httpx.ConnectTimeout as exc:
-                if attempt >= self.retry_attempts:
+                if transient_attempt >= self.retry_attempts:
                     raise MagpieUnavailableError(
-                        f"连接 magpie 超时 {self.base_url}: {exc}"
+                        self._redact(
+                            f"连接 magpie 超时 {self.base_url}: {exc}"
+                        )
                     ) from exc
+                transient_attempt += 1
                 self._sleep(self.retry_delay)
                 continue
 
+            if response.status_code in {401, 402}:
+                raise self._completion_error(response, fatal=True)
+            if response.status_code == 429:
+                if rate_attempt >= self.rate_limit_attempts:
+                    raise self._completion_error(response)
+                self._sleep(self._backoff(response, rate_attempt))
+                rate_attempt += 1
+                continue
             if response.status_code in MAGPIE_TRANSIENT_STATUSES:
-                detail = response.text[:300].strip()
-                if attempt >= self.retry_attempts:
-                    raise MagpieUnavailableError(
-                        "magpie chat/completions HTTP "
-                        f"{response.status_code}: {detail}"
-                    )
+                if transient_attempt >= self.retry_attempts:
+                    raise self._completion_error(response)
+                transient_attempt += 1
                 self._sleep(self.retry_delay)
                 continue
             if response.status_code >= 500:
-                detail = response.text[:300].strip()
-                raise MagpieUnavailableError(
-                    "magpie chat/completions HTTP "
-                    f"{response.status_code}: {detail}"
-                )
+                raise self._completion_error(response)
             break
-        if response.status_code >= 400:
-            detail = response.text[:300].strip()
-            raise JudgeError(
-                f"magpie chat/completions HTTP {response.status_code}: {detail}"
-            )
+        if response is None or response.status_code >= 400:
+            if response is None:
+                raise MagpieUnavailableError(
+                    f"magpie 不可用（{self.base_url}）: 没有响应"
+                )
+            raise self._completion_error(response)
         try:
             data = response.json()
         except ValueError as exc:
@@ -893,6 +1126,10 @@ def _execute_judgments(
                 index = futures.pop(future)
                 try:
                     decision = future.result()
+                except JudgeCredentialError as exc:
+                    unavailable = exc
+                    aborted = True
+                    break
                 except MagpieUnavailableError as exc:
                     unavailable_streak += 1
                     if (
@@ -935,6 +1172,9 @@ def run_judge(
     base_url: str = DEFAULT_BASE_URL,
     model: str = DEFAULT_MODEL,
     concurrency: int = DEFAULT_CONCURRENCY,
+    api_key: str | None = None,
+    max_tokens: int | None = None,
+    disable_thinking: bool = False,
     magpie_client: LLMClient | None = None,
     article_fetcher: Callable[[JudgeDocument], ArticleContent] | None = None,
     article_client: httpx.Client | None = None,
@@ -972,6 +1212,9 @@ def run_judge(
     client: LLMClient = magpie_client or MagpieClient(
         base_url=base_url,
         model=model,
+        api_key=api_key,
+        max_tokens=max_tokens,
+        disable_thinking=disable_thinking,
     )
     owned_article: httpx.Client | None = None
     try:
@@ -1045,6 +1288,9 @@ def run_judge_data_branch(
     base_url: str = DEFAULT_BASE_URL,
     model: str = DEFAULT_MODEL,
     concurrency: int = DEFAULT_CONCURRENCY,
+    api_key: str | None = None,
+    max_tokens: int | None = None,
+    disable_thinking: bool = False,
     magpie_client: LLMClient | None = None,
     article_fetcher: Callable[[JudgeDocument], ArticleContent] | None = None,
     article_client: httpx.Client | None = None,
@@ -1075,6 +1321,9 @@ def run_judge_data_branch(
         base_url=base_url,
         model=model,
         concurrency=concurrency,
+        api_key=api_key,
+        max_tokens=max_tokens,
+        disable_thinking=disable_thinking,
         magpie_client=magpie_client,
         article_fetcher=article_fetcher,
         article_client=article_client,
@@ -1180,6 +1429,9 @@ def eval_judge(
     concurrency: int = DEFAULT_CONCURRENCY,
     limit: int | None = None,
     fetch_article: bool = False,
+    api_key: str | None = None,
+    max_tokens: int | None = None,
+    disable_thinking: bool = False,
     magpie_client: LLMClient | None = None,
     article_fetcher: Callable[[JudgeDocument], ArticleContent] | None = None,
 ) -> EvalReport:
@@ -1206,6 +1458,9 @@ def eval_judge(
     client: LLMClient = magpie_client or MagpieClient(
         base_url=base_url,
         model=model,
+        api_key=api_key,
+        max_tokens=max_tokens,
+        disable_thinking=disable_thinking,
     )
     owned_article: httpx.Client | None = None
     predictions: list[JudgeDecision | None] = [None] * len(items)

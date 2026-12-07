@@ -1,5 +1,6 @@
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -19,7 +20,11 @@ from blog_aggregator.judge import (
     EvalDatasetError,
     JudgeError,
     MagpieUnavailableError,
+    env_flag,
+    env_positive,
+    env_text,
     eval_judge,
+    redact_secret,
     run_judge,
     run_judge_data_branch,
     write_eval_report,
@@ -97,6 +102,66 @@ def _add_catalog_options(
 def _configured_sources(args: argparse.Namespace) -> tuple[Source, ...]:
     path = getattr(args, "sources", None)
     return load_sources(path) if path else SOURCES
+
+
+def _add_judge_client_options(parser: argparse.ArgumentParser) -> None:
+    """判定客户端参数：命令行优先，环境变量兜底，默认仍是本机 magpie。"""
+    parser.add_argument(
+        "--model",
+        default=env_text("JUDGE_MODEL") or DEFAULT_MODEL,
+        help=f"模型；环境变量 JUDGE_MODEL，默认 {DEFAULT_MODEL}",
+    )
+    parser.add_argument(
+        "--base-url",
+        default=env_text("JUDGE_BASE_URL") or DEFAULT_BASE_URL,
+        metavar="URL",
+        help=(
+            "OpenAI 兼容端点；环境变量 JUDGE_BASE_URL，"
+            f"默认 {DEFAULT_BASE_URL}"
+        ),
+    )
+    parser.add_argument(
+        "--concurrency",
+        type=_positive_count,
+        default=env_positive("JUDGE_CONCURRENCY") or DEFAULT_CONCURRENCY,
+        metavar="N",
+        help=(
+            "并发判定数；环境变量 JUDGE_CONCURRENCY，"
+            f"默认 {DEFAULT_CONCURRENCY}"
+        ),
+    )
+    parser.add_argument(
+        "--api-key",
+        default=env_text("JUDGE_API_KEY"),
+        help="可选 Bearer token；优先用环境变量 JUDGE_API_KEY，不会写入日志",
+    )
+    parser.add_argument(
+        "--max-tokens",
+        type=_positive_count,
+        default=env_positive("JUDGE_MAX_TOKENS"),
+        metavar="N",
+        help="可选生成上限；环境变量 JUDGE_MAX_TOKENS。未设置时不传该字段",
+    )
+    parser.add_argument(
+        "--disable-thinking",
+        action=argparse.BooleanOptionalAction,
+        default=env_flag("JUDGE_DISABLE_THINKING"),
+        help=(
+            "关闭服务端思考；环境变量 JUDGE_DISABLE_THINKING=1。"
+            "默认不传该字段"
+        ),
+    )
+
+
+def _safe_detail(exc: BaseException, secret: str | None) -> str:
+    return redact_secret(str(exc), secret)
+
+
+def _emit_judge_warning(message: str, secret: str | None = None) -> None:
+    text = redact_secret(" ".join(message.split()), secret)
+    print(f"判定告警: {text}", file=sys.stderr)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        print(f"::warning::{text}", file=sys.stderr)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -182,6 +247,16 @@ def main(argv: list[str] | None = None) -> int:
         metavar="ISO-8601",
         help="记录抓取时间；默认当前 UTC 时间",
     )
+    publish_parser.add_argument(
+        "--judge",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help=(
+            "抓取并提交 entries.db 之后、构建站点之前做增量判定。"
+            "省略时仅在 JUDGE_API_KEY 有值时启用"
+        ),
+    )
+    _add_judge_client_options(publish_parser)
     _add_catalog_options(publish_parser, workers=True)
 
     import_parser = subparsers.add_parser(
@@ -199,7 +274,7 @@ def main(argv: list[str] | None = None) -> int:
 
     judge_parser = subparsers.add_parser(
         "judge",
-        help="用本机 LLM 增量判定未处理条目并回写 verdicts.jsonl",
+        help="增量判定未处理条目并回写 verdicts.jsonl",
     )
     judge_parser.add_argument(
         "--db",
@@ -238,24 +313,7 @@ def main(argv: list[str] | None = None) -> int:
         metavar="NAME",
         help="data 分支模式的分支名称；默认 data",
     )
-    judge_parser.add_argument(
-        "--model",
-        default=DEFAULT_MODEL,
-        help=f"magpie 模型；默认 {DEFAULT_MODEL}",
-    )
-    judge_parser.add_argument(
-        "--base-url",
-        default=DEFAULT_BASE_URL,
-        metavar="URL",
-        help=f"OpenAI 兼容端点；默认 {DEFAULT_BASE_URL}",
-    )
-    judge_parser.add_argument(
-        "--concurrency",
-        type=_positive_count,
-        default=DEFAULT_CONCURRENCY,
-        metavar="N",
-        help=f"并发判定数；默认 {DEFAULT_CONCURRENCY}",
-    )
+    _add_judge_client_options(judge_parser)
     _add_catalog_options(judge_parser)
 
     eval_parser = subparsers.add_parser(
@@ -268,24 +326,7 @@ def main(argv: list[str] | None = None) -> int:
         metavar="PATH",
         help="带 label 的评测集 JSONL",
     )
-    eval_parser.add_argument(
-        "--model",
-        default=DEFAULT_MODEL,
-        help=f"magpie 模型；默认 {DEFAULT_MODEL}",
-    )
-    eval_parser.add_argument(
-        "--base-url",
-        default=DEFAULT_BASE_URL,
-        metavar="URL",
-        help=f"OpenAI 兼容端点；默认 {DEFAULT_BASE_URL}",
-    )
-    eval_parser.add_argument(
-        "--concurrency",
-        type=_positive_count,
-        default=DEFAULT_CONCURRENCY,
-        metavar="N",
-        help=f"并发判定数；默认 {DEFAULT_CONCURRENCY}",
-    )
+    _add_judge_client_options(eval_parser)
     eval_parser.add_argument(
         "--limit",
         type=_positive_count,
@@ -499,9 +540,19 @@ def main(argv: list[str] | None = None) -> int:
                 site_branch=args.site_branch,
                 now=args.now,
                 max_workers=getattr(args, "max_workers", 16),
+                judge=args.judge,
+                judge_base_url=args.base_url,
+                judge_model=args.model,
+                judge_concurrency=args.concurrency,
+                judge_api_key=args.api_key,
+                judge_max_tokens=args.max_tokens,
+                judge_disable_thinking=args.disable_thinking,
             )
         except (PublishError, ValueError) as exc:
-            print(f"发布失败: {exc}", file=sys.stderr)
+            print(
+                f"发布失败: {_safe_detail(exc, args.api_key)}",
+                file=sys.stderr,
+            )
             return 2
         summary = {
             "sources": len(result.collect.results),
@@ -517,9 +568,19 @@ def main(argv: list[str] | None = None) -> int:
             "site_branch_created": result.site_branch_created,
             "home_entries": result.build.home_entries,
             "source_pages": result.build.source_pages,
+            "judge_attempted": result.judge_attempted,
+            "judge_written": result.judge_written,
+            "judge_errors": result.judge_errors,
+            "judge_warning": redact_secret(
+                result.judge_warning or "", args.api_key
+            )
+            or None,
+            "verdicts_commit": result.verdicts_commit,
         }
         json.dump(summary, sys.stdout, ensure_ascii=False)
         sys.stdout.write("\n")
+        if result.judge_warning:
+            _emit_judge_warning(result.judge_warning, args.api_key)
         return 0
 
     if args.command == "judge":
@@ -567,6 +628,9 @@ def main(argv: list[str] | None = None) -> int:
                     base_url=args.base_url,
                     model=args.model,
                     concurrency=args.concurrency,
+                    api_key=args.api_key,
+                    max_tokens=args.max_tokens,
+                    disable_thinking=args.disable_thinking,
                 )
                 payload = {
                     "mode": "local",
@@ -590,6 +654,9 @@ def main(argv: list[str] | None = None) -> int:
                     base_url=args.base_url,
                     model=args.model,
                     concurrency=args.concurrency,
+                    api_key=args.api_key,
+                    max_tokens=args.max_tokens,
+                    disable_thinking=args.disable_thinking,
                 )
                 result = data_result.judge
                 payload = {
@@ -607,18 +674,25 @@ def main(argv: list[str] | None = None) -> int:
                 error_messages = result.errors
         except MagpieUnavailableError as exc:
             print(
-                f"magpie 不可用，未提交或推送判定: {exc}",
+                "magpie 不可用，未提交或推送判定: "
+                f"{_safe_detail(exc, args.api_key)}",
                 file=sys.stderr,
             )
             return 2
         except (JudgeError, PublishError, OSError) as exc:
-            print(f"判定失败: {exc}", file=sys.stderr)
+            print(
+                f"判定失败: {_safe_detail(exc, args.api_key)}",
+                file=sys.stderr,
+            )
             return 2
 
         json.dump(payload, sys.stdout, ensure_ascii=False)
         sys.stdout.write("\n")
         for error in error_messages:
-            print(f"判定失败: {error}", file=sys.stderr)
+            print(
+                f"判定失败: {redact_secret(error, args.api_key)}",
+                file=sys.stderr,
+            )
         return 1 if error_messages else 0
 
     if args.command == "eval-judge":
@@ -630,14 +704,24 @@ def main(argv: list[str] | None = None) -> int:
                 concurrency=args.concurrency,
                 limit=args.limit,
                 fetch_article=args.fetch_article,
+                api_key=args.api_key,
+                max_tokens=args.max_tokens,
+                disable_thinking=args.disable_thinking,
             )
             if args.out_report:
                 write_eval_report(report, args.out_report)
         except MagpieUnavailableError as exc:
-            print(f"magpie 不可用，评测未执行: {exc}", file=sys.stderr)
+            print(
+                "magpie 不可用，评测未执行: "
+                f"{_safe_detail(exc, args.api_key)}",
+                file=sys.stderr,
+            )
             return 2
         except (EvalDatasetError, JudgeError, OSError) as exc:
-            print(f"评测失败: {exc}", file=sys.stderr)
+            print(
+                f"评测失败: {_safe_detail(exc, args.api_key)}",
+                file=sys.stderr,
+            )
             return 2
 
         payload = report.as_dict()
@@ -646,7 +730,10 @@ def main(argv: list[str] | None = None) -> int:
         json.dump(payload, sys.stdout, ensure_ascii=False)
         sys.stdout.write("\n")
         for error in report.errors:
-            print(f"评测错误: {error}", file=sys.stderr)
+            print(
+                f"评测错误: {redact_secret(error, args.api_key)}",
+                file=sys.stderr,
+            )
         return 1 if report.errors else 0
 
     if args.command == "clean-tags":

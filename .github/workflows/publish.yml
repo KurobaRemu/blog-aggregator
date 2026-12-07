@@ -36,7 +36,17 @@ jobs:
       # publish 内部沿用 collect 的退出码语义：单源失败等价 exit 1，
       # 只记录到 job summary，不中断 data 提交、推送和站点发布；
       # 配置/参数错误等价 exit 2，才会让本步骤失败。
-      - name: Collect, commit data and site branches
+      # judge 在同一个 job、同一并发组里跑：先提交 entries.db，再判定，
+      # 然后才构建站点。JUDGE_API_KEY 缺失、余额不足、限流或接口异常
+      # 只打告警，保留已写入的 verdicts.jsonl，不让本步骤失败。
+      - name: Collect, judge, commit data and site branches
+        env:
+          JUDGE_API_KEY: ${{ secrets.JUDGE_API_KEY }}
+          JUDGE_BASE_URL: https://api.deepseek.com
+          JUDGE_MODEL: deepseek-flash
+          JUDGE_DISABLE_THINKING: "1"
+          JUDGE_MAX_TOKENS: "512"
+          JUDGE_CONCURRENCY: "4"
         run: |
           blog-aggregate publish \
             --repo . \
@@ -45,4 +55,5 @@ jobs:
             --out _site \
             --site-dir site-branch \
             --site-branch site \
+            --judge \
             --summary "$GITHUB_STEP_SUMMARY"

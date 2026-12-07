@@ -1,7 +1,9 @@
 import json
+import logging
 import subprocess
 import threading
 import time
+from email.utils import formatdate
 from pathlib import Path
 
 import httpx
@@ -12,14 +14,20 @@ from blog_aggregator import cli
 from blog_aggregator.catalog import Source, save_sources
 from blog_aggregator.collect import run_collect
 from blog_aggregator.judge import (
+    DEFAULT_BASE_URL,
+    DEFAULT_CONCURRENCY,
+    DEFAULT_MODEL,
     ArticleContent,
+    JudgeCredentialError,
     JudgeDocument,
     JudgeResponseError,
+    JudgeRunResult,
     MagpieClient,
     MagpieUnavailableError,
     eval_judge,
     fetch_article_text,
     parse_judge_response,
+    resolve_judge_config,
     run_judge,
     run_judge_data_branch,
     write_eval_report,
@@ -1255,3 +1263,305 @@ def test_existing_verdict_is_not_rejudged_when_prompt_changes(
     stored = load_verdicts(verdicts_path)
     assert stored["https://legacy.example/kept"].prompt_version == "v1"
     assert stored["https://legacy.example/kept"].topics == ("自定义旧标签",)
+
+
+def _completion(content: str, status: int = 200, **kwargs) -> httpx.Response:
+    return httpx.Response(
+        status,
+        json={"choices": [{"message": {"content": content}}]},
+        **kwargs,
+    )
+
+
+def test_resolve_judge_config_keeps_local_magpie_defaults(monkeypatch) -> None:
+    for name in (
+        "JUDGE_API_KEY",
+        "JUDGE_BASE_URL",
+        "JUDGE_MODEL",
+        "JUDGE_CONCURRENCY",
+        "JUDGE_MAX_TOKENS",
+        "JUDGE_DISABLE_THINKING",
+    ):
+        monkeypatch.delenv(name, raising=False)
+
+    config = resolve_judge_config()
+
+    assert config.base_url == DEFAULT_BASE_URL
+    assert config.model == DEFAULT_MODEL
+    assert config.concurrency == DEFAULT_CONCURRENCY
+    assert config.api_key is None
+    assert config.max_tokens is None
+    assert config.disable_thinking is False
+
+
+def test_resolve_judge_config_prefers_explicit_arguments(monkeypatch) -> None:
+    monkeypatch.setenv("JUDGE_MODEL", "from-env")
+    monkeypatch.setenv("JUDGE_BASE_URL", "https://env.example/v1")
+    monkeypatch.setenv("JUDGE_API_KEY", "sk-env")
+    monkeypatch.setenv("JUDGE_DISABLE_THINKING", "1")
+    monkeypatch.setenv("JUDGE_MAX_TOKENS", "256")
+    monkeypatch.setenv("JUDGE_CONCURRENCY", "8")
+
+    config = resolve_judge_config(
+        model="from-cli",
+        base_url="https://cli.example/v1",
+        api_key="sk-cli",
+        max_tokens=128,
+        disable_thinking=False,
+        concurrency=2,
+    )
+
+    assert config.model == "from-cli"
+    assert config.base_url == "https://cli.example/v1"
+    assert config.api_key == "sk-cli"
+    assert config.max_tokens == 128
+    assert config.disable_thinking is False
+    assert config.concurrency == 2
+
+
+def test_magpie_default_request_omits_auth_thinking_and_max_tokens() -> None:
+    seen: dict[str, object] = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen["body"] = json.loads(request.content.decode())
+        seen["auth"] = request.headers.get("Authorization")
+        return _completion("ok")
+
+    client = MagpieClient(transport=httpx.MockTransport(handler))
+    with client:
+        assert client.complete(system_prompt="system", user_prompt="user") == "ok"
+
+    body = seen["body"]
+    assert isinstance(body, dict)
+    assert "thinking" not in body
+    assert "max_tokens" not in body
+    assert seen["auth"] is None
+    assert repr(client) == (
+        "MagpieClient(base_url='http://127.0.0.1:3425/v1', "
+        "model='workbuddy/hy4flash', api_key=unset)"
+    )
+
+
+def test_magpie_sends_bearer_disable_thinking_and_max_tokens() -> None:
+    secret = "sk-test-secret-value"
+    seen: dict[str, object] = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen["body"] = json.loads(request.content.decode())
+        seen["auth"] = request.headers.get("Authorization")
+        return _completion("ok")
+
+    client = MagpieClient(
+        api_key=secret,
+        disable_thinking=True,
+        max_tokens=512,
+        transport=httpx.MockTransport(handler),
+    )
+    with client:
+        client.complete(system_prompt="system", user_prompt="user")
+
+    assert seen["auth"] == f"Bearer {secret}"
+    assert seen["body"]["thinking"] == {"type": "disabled"}
+    assert seen["body"]["max_tokens"] == 512
+    assert secret not in repr(client)
+
+
+def test_magpie_retries_429_using_retry_after() -> None:
+    attempts = 0
+    sleeps: list[float] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal attempts
+        attempts += 1
+        if attempts < 3:
+            return httpx.Response(
+                429,
+                headers={"Retry-After": "1.5"},
+                text="slow down",
+            )
+        return _completion("ok")
+
+    client = MagpieClient(
+        transport=httpx.MockTransport(handler),
+        retry_delay=0.2,
+        rate_limit_attempts=3,
+        sleep=sleeps.append,
+    )
+    with client:
+        assert client.complete(system_prompt="s", user_prompt="u") == "ok"
+
+    assert attempts == 3
+    assert sleeps == [1.5, 1.5]
+
+
+def test_magpie_retries_429_with_exponential_backoff_and_cap() -> None:
+    attempts = 0
+    sleeps: list[float] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal attempts
+        attempts += 1
+        if attempts == 1:
+            return httpx.Response(429, text="later")
+        if attempts == 2:
+            when = formatdate(1_700_000_000 + 90, usegmt=True)
+            return httpx.Response(
+                429,
+                headers={"Retry-After": when},
+                text="later",
+            )
+        return _completion("ok")
+
+    client = MagpieClient(
+        transport=httpx.MockTransport(handler),
+        retry_delay=0.5,
+        rate_limit_attempts=3,
+        max_retry_delay=8,
+        now=lambda: 1_700_000_000,
+        sleep=sleeps.append,
+    )
+    with client:
+        assert client.complete(system_prompt="s", user_prompt="u") == "ok"
+
+    assert attempts == 3
+    assert sleeps == [0.5, 8.0]
+
+
+def test_magpie_aborts_401_and_402_without_retry_or_leaking_key(
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    secret = "sk-test-secret-value"
+    caplog.set_level(logging.DEBUG, logger="blog_aggregator")
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert request.headers["Authorization"] == f"Bearer {secret}"
+        status = 401 if request.url.path.endswith("/chat/completions") else 200
+        if request.method == "GET":
+            return httpx.Response(401, text=f"denied {secret}")
+        return httpx.Response(status, text=f"denied {secret}")
+
+    client = MagpieClient(
+        base_url="https://api.example.test",
+        api_key=secret,
+        transport=httpx.MockTransport(handler),
+        sleep=lambda delay: (_ for _ in ()).throw(AssertionError(delay)),
+    )
+    with client, pytest.raises(JudgeCredentialError, match="HTTP 401") as caught:
+        client.ensure_available()
+    assert secret not in str(caught.value)
+    assert "[REDACTED]" in str(caught.value)
+
+    posts = {"n": 0}
+
+    def post_handler(request: httpx.Request) -> httpx.Response:
+        posts["n"] += 1
+        return httpx.Response(402, text=f"balance {secret}")
+
+    client = MagpieClient(
+        api_key=secret,
+        transport=httpx.MockTransport(post_handler),
+        sleep=lambda delay: (_ for _ in ()).throw(AssertionError(delay)),
+    )
+    with client, pytest.raises(JudgeCredentialError, match="HTTP 402") as caught:
+        client.complete(system_prompt="s", user_prompt="u")
+    assert posts["n"] == 1
+    assert secret not in str(caught.value)
+    assert secret not in caplog.text
+
+
+def test_execute_judgments_aborts_immediately_on_credential_error() -> None:
+    class FatalLLM:
+        def __init__(self) -> None:
+            self.calls = 0
+
+        def ensure_available(self) -> None:
+            return None
+
+        def complete(self, *, system_prompt: str, user_prompt: str) -> str:
+            self.calls += 1
+            raise JudgeCredentialError(
+                "magpie chat/completions HTTP 401: unauthorized"
+            )
+
+    documents = [
+        JudgeDocument(
+            url=f"https://alpha.example/{index}",
+            title=f"Article {index}",
+            source="Alpha",
+        )
+        for index in range(4)
+    ]
+    client = FatalLLM()
+    with pytest.raises(JudgeCredentialError, match="HTTP 401"):
+        judge_module._execute_judgments(
+            documents,
+            client=client,
+            article_fetcher=lambda document: ArticleContent(
+                text="正文",
+                input_source="feed",
+            ),
+            concurrency=1,
+            on_success=lambda index, document, decision: None,
+        )
+    assert client.calls == 1
+
+
+def test_judge_cli_prefers_flags_and_hides_api_key(
+    monkeypatch, capsys
+) -> None:
+    secret = "sk-test-secret-value"
+    monkeypatch.setenv("JUDGE_MODEL", "env-model")
+    monkeypatch.setenv("JUDGE_BASE_URL", "https://env.example/v1")
+    monkeypatch.setenv("JUDGE_API_KEY", secret)
+    monkeypatch.setenv("JUDGE_DISABLE_THINKING", "1")
+    monkeypatch.setenv("JUDGE_MAX_TOKENS", "512")
+    monkeypatch.setenv("JUDGE_CONCURRENCY", "3")
+    captured: dict[str, object] = {}
+
+    def fake_run_judge(*args, **kwargs):
+        captured.update(kwargs)
+        return JudgeRunResult(
+            verdicts_path=Path("verdicts.jsonl"),
+            candidates=0,
+            written=0,
+            errors=(),
+            model=kwargs["model"],
+            prompt_version="v3",
+        )
+
+    monkeypatch.setattr(cli, "run_judge", fake_run_judge)
+    code = cli.main(
+        [
+            "judge",
+            "--db",
+            "entries.db",
+            "--verdicts",
+            "verdicts.jsonl",
+            "--model",
+            "cli-model",
+            "--no-disable-thinking",
+        ]
+    )
+    output = capsys.readouterr()
+    assert code == 0
+    assert captured["model"] == "cli-model"
+    assert captured["base_url"] == "https://env.example/v1"
+    assert captured["api_key"] == secret
+    assert captured["max_tokens"] == 512
+    assert captured["concurrency"] == 3
+    assert captured["disable_thinking"] is False
+    assert secret not in output.out
+    assert secret not in output.err
+
+
+def test_publish_cli_warning_redacts_api_key(monkeypatch, capsys) -> None:
+    from blog_aggregator.cli import _emit_judge_warning
+
+    secret = "sk-test-secret-value"
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    _emit_judge_warning(f"upstream said {secret}", secret)
+    err = capsys.readouterr().err
+    assert secret not in err
+    assert "[REDACTED]" in err
+    assert "判定告警:" in err
+    assert "::warning::" in err
