@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -165,34 +166,53 @@ class SiteLinks:
     feed_query_href: str
 
 
-ROOT_LINKS = SiteLinks(
-    stylesheet="./style.css",
-    script="./app.js",
-    index_json="./data/entries.json",
-    icons_prefix="./icons/",
-    home_href="./index.html",
-    sources_href="./sources/index.html",
-    feed_query_href="./index.html?",
+HTML_CACHE_CONTROL = "public, max-age=300, stale-while-revalidate=3600"
+ENTRIES_CACHE_CONTROL = "public, max-age=1800, stale-while-revalidate=86400"
+HASHED_ASSET_CACHE_CONTROL = "public, max-age=31536000, immutable"
+PLAIN_ASSET_CACHE_CONTROL = (
+    "public, max-age=3600, stale-while-revalidate=86400"
+)
+ICON_CACHE_CONTROL = "public, max-age=604800, stale-while-revalidate=2592000"
+
+# 这些路径两两不会命中同一 URL。`/sources/*` 的 `*` 含空匹配，因此同时覆盖
+# `/sources/`、`/sources/index.html` 和来源页；再单列前两个会把 Cache-Control 拼成两条。
+# Pages 会把 `/browse.html` 重定向到 `/browse`，所以无扩展名路径也要单独列出。
+_HTML_CACHE_PATHS = (
+    "/",
+    "/index.html",
+    "/browse",
+    "/browse.html",
+    "/en/",
+    "/en/index.html",
+    "/en/browse",
+    "/en/browse.html",
+    "/sources/*",
+    "/en/sources/*",
 )
 
-SOURCES_LINKS = SiteLinks(
-    stylesheet="../style.css",
-    script="../app.js",
-    index_json="../data/entries.json",
-    icons_prefix="../icons/",
-    home_href="../index.html",
-    sources_href="./index.html",
-    feed_query_href="../index.html?",
-)
+
+def content_fingerprint(content: str) -> str:
+    """内容的 SHA-256 前 8 位十六进制，用作静态资源文件名。"""
+    return hashlib.sha256(content.encode("utf-8")).hexdigest()[:8]
 
 
-def links_for(lang: str, scope: str) -> SiteLinks:
+def fingerprinted_filename(stem: str, extension: str, content: str) -> str:
+    return f"{stem}.{content_fingerprint(content)}.{extension}"
+
+
+def links_for(
+    lang: str,
+    scope: str,
+    *,
+    stylesheet: str,
+    script: str,
+) -> SiteLinks:
     """同一语言目录内的相对链接。英文站比中文站多一层 `en/`。"""
     if scope == "root":
         prefix = "./" if lang == "zh" else "../"
         return SiteLinks(
-            stylesheet=f"{prefix}style.css",
-            script=f"{prefix}app.js",
+            stylesheet=f"{prefix}{stylesheet}",
+            script=f"{prefix}{script}",
             index_json=f"{prefix}data/entries.json",
             icons_prefix=f"{prefix}icons/",
             home_href="./index.html",
@@ -201,14 +221,77 @@ def links_for(lang: str, scope: str) -> SiteLinks:
         )
     prefix = "../" if lang == "zh" else "../../"
     return SiteLinks(
-        stylesheet=f"{prefix}style.css",
-        script=f"{prefix}app.js",
+        stylesheet=f"{prefix}{stylesheet}",
+        script=f"{prefix}{script}",
         index_json=f"{prefix}data/entries.json",
         icons_prefix=f"{prefix}icons/",
         home_href="../index.html",
         sources_href="./index.html",
         feed_query_href="../index.html?",
     )
+
+
+def _plain_asset_names(
+    names: Sequence[str],
+    *,
+    hashed: set[str],
+) -> tuple[str, ...]:
+    """未哈希的根目录 JS/CSS。确切路径，避免 `/*.js` 再命中带哈希文件。"""
+    chosen: list[str] = []
+    for name in names:
+        if name in hashed or "/" in name or "\\" in name:
+            continue
+        if name.endswith(".js") or name.endswith(".css"):
+            chosen.append(name)
+    return tuple(sorted(set(chosen)))
+
+
+def render_headers(
+    *,
+    stylesheet: str,
+    script: str,
+    plain_assets: Sequence[str] = (),
+) -> str:
+    """生成 Cloudflare Pages `_headers`。每条 URL 最多命中一条 Cache-Control。"""
+    lines = [
+        "# HTML。目录 URL、无扩展名路径与 .html 是不同请求。",
+        "# /sources/* 覆盖 /sources/、/sources/index.html 与各来源页。",
+        "# 规则互不重叠，避免同一 URL 拼上多条 Cache-Control。",
+    ]
+
+    def add(path: str, value: str) -> None:
+        lines.extend((path, f"  Cache-Control: {value}", ""))
+
+    for path in _HTML_CACHE_PATHS:
+        add(path, HTML_CACHE_CONTROL)
+    lines.append("# 文章索引")
+    add("/data/entries.json", ENTRIES_CACHE_CONTROL)
+    lines.append(
+        "# 内容哈希的 JS/CSS。不使用 /*.js 或 /*.css，否则会同时命中这些文件。"
+    )
+    add(f"/{script}", HASHED_ASSET_CACHE_CONTROL)
+    add(f"/{stylesheet}", HASHED_ASSET_CACHE_CONTROL)
+    plain = _plain_asset_names(plain_assets, hashed={stylesheet, script})
+    if plain:
+        lines.append("# 未带内容哈希的 JS/CSS，只写确切路径。")
+        for name in plain:
+            add(f"/{name}", PLAIN_ASSET_CACHE_CONTROL)
+    lines.append("# 自托管图标")
+    add("/icons/*", ICON_CACHE_CONTROL)
+    return "\n".join(lines)
+
+
+def _write_fingerprinted_assets(out: Path) -> tuple[str, str]:
+    """写出带内容哈希的 CSS/JS，并删掉根目录里过期的同类文件。"""
+    css_name = fingerprinted_filename("style", "css", STYLE_CSS)
+    js_name = fingerprinted_filename("app", "js", APP_JS)
+    keep = {css_name, js_name}
+    for stale in list(out.glob("*.css")) + list(out.glob("*.js")):
+        if stale.name not in keep:
+            stale.unlink()
+    (out / css_name).write_text(STYLE_CSS, encoding="utf-8")
+    (out / js_name).write_text(APP_JS, encoding="utf-8")
+    return css_name, js_name
 
 
 def language_switch(lang: str, page: str) -> tuple[str, str, str]:
@@ -1736,7 +1819,7 @@ def build_site(
     sources: Sequence[Source] | None = None,
     now: datetime | None = None,
 ) -> BuildResult:
-    """读取 db_path，把中文站和 `/en/` 英文站写入 out_dir。"""
+    """读取 db_path，把中文站、`/en/` 英文站、哈希资源和 `_headers` 写入 out_dir。"""
     out = Path(out_dir).expanduser()
     out.mkdir(parents=True, exist_ok=True)
     for stale_root in (out, out / "en"):
@@ -1791,8 +1874,11 @@ def build_site(
     )
     active_tag_count = sum(1 for count in tag_counts.values() if count > 0)
 
-    (out / "style.css").write_text(STYLE_CSS, encoding="utf-8")
-    (out / "app.js").write_text(APP_JS, encoding="utf-8")
+    css_name, js_name = _write_fingerprinted_assets(out)
+    (out / "_headers").write_text(
+        render_headers(stylesheet=css_name, script=js_name),
+        encoding="utf-8",
+    )
 
     data_dir = out / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
@@ -1808,8 +1894,12 @@ def build_site(
         root = out if lang == "zh" else out / "en"
         sources_dir = root / "sources"
         sources_dir.mkdir(parents=True, exist_ok=True)
-        root_links = links_for(lang, "root")
-        source_links = links_for(lang, "sources")
+        root_links = links_for(
+            lang, "root", stylesheet=css_name, script=js_name
+        )
+        source_links = links_for(
+            lang, "sources", stylesheet=css_name, script=js_name
+        )
         (root / "index.html").write_text(
             _render_home(
                 home_entries,

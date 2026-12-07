@@ -247,12 +247,32 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
     ).stdout.split()
     assert {
         ".nojekyll",
+        "_headers",
         "index.html",
-        "style.css",
         "sources/index.html",
         "sources/alpha.html",
         "sources/beta.html",
-    }.issubset(first_site_files)
+    }.issubset(set(first_site_files))
+    css_names = [
+        name
+        for name in first_site_files
+        if re.fullmatch(r"style\.[0-9a-f]{8}\.css", name)
+    ]
+    js_names = [
+        name
+        for name in first_site_files
+        if re.fullmatch(r"app\.[0-9a-f]{8}\.js", name)
+    ]
+    assert css_names == [css_names[0]]
+    assert js_names == [js_names[0]]
+    assert "style.css" not in first_site_files
+    assert "app.js" not in first_site_files
+    published_home = (first_site / "index.html").read_text(encoding="utf-8")
+    assert f'href="./{css_names[0]}"' in published_home
+    assert f'src="./{js_names[0]}"' in published_home
+    published_headers = (first_site / "_headers").read_text(encoding="utf-8")
+    assert f"/{css_names[0]}\n" in published_headers
+    assert f"/{js_names[0]}\n" in published_headers
     assert ".blog-aggregator-data-worktree" not in first_site_files
     assert (
         git(["rev-list", "--count", "HEAD"], cwd=first_site).stdout.strip()
@@ -359,6 +379,9 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
     ).stdout.split()
     assert ".blog-aggregator-data-worktree" not in second_site_files
     assert "sources/removed-source.html" not in second_site_files
+    assert "_headers" in second_site_files
+    assert "style.css" not in second_site_files
+    assert "app.js" not in second_site_files
     assert not (second_site / "sources" / "removed-source.html").exists()
     second_home_html = (second_site / "index.html").read_text(
         encoding="utf-8"

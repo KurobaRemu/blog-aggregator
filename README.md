@@ -98,7 +98,7 @@ blog-aggregate build --db data/entries.db --out site
 
 可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`，以及可选的 `title_zh`、`title_en`。`--sources PATH` 可切换源配置。
 
-输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览。根路径是中文站，`en/` 是完整英文站。全站采用纸墨极简排版（日间 `#FAF9F5` / 夜间 `#121210`，头部内联防闪烁主题脚本 + 手动日夜切换），共享根目录的 `style.css`、`app.js` 与 `data/entries.json`：
+输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览。根路径是中文站，`en/` 是完整英文站。全站采用纸墨极简排版（日间 `#FAF9F5` / 夜间 `#121210`，头部内联防闪烁主题脚本 + 手动日夜切换），共享根目录的 `style.<8位sha256>.css`、`app.<8位sha256>.js` 与 `data/entries.json`：
 
 - `index.html` 与 `en/index.html`：静态优先预渲染最新 60 篇可见文章（按日期分组，排除 `filter_reason IS NOT NULL` 与 LLM `drop`），桌面端为 236px  sticky 侧栏（8 大领域折叠手风琴 + 58 个标准标签）+ 740px 阅读流；移动端（`< 960px`）为双行吸顶导航、单行 8 领域快选条与底部滑出标签抽屉。滚动到底自动经 `IntersectionObserver` 每批追加 40 篇（附回退按钮与 `<noscript>` 提示），支持 `/` 聚焦搜索、`j`/`k`/`Enter`/`o` 键盘导航、`Esc` 复位，以及 `?q=&domain=&tag=&source=` URL 同步与语言切换参数保留。
 - 阅读视图严格降噪：全站读者视图只展示 58 个受控标准标签，不展示 1,449 个原始 RSS `categories`，也不暴露「存量」「未判定」「LLM drop」等内部运维词。
@@ -107,9 +107,10 @@ blog-aggregate build --db data/entries.db --out site
 - `browse.html` 与 `en/browse.html`：轻量兼容跳转页，将既有 `?q=...&tag=...&source=...` 书签链接无损转发至同语言 `./index.html`。
 - `sources/index.html` 与 `en/sources/index.html`：顶部内联搜索 + 分段切换「阅读目录」（默认，响应式来源卡片展示域名、最新日期、最新译题与 Top 3 标准标签）与「运维健康」（桌面表格 / `< 768px` 堆叠状态卡，展示四态新鲜度、近 90 天统计、最近成功与最近错误）。
 - `sources/<source_id>.html` 与 `en/sources/<source_id>.html`：简洁来源页头（主页 / RSS 链接、域名、可见篇数与最新日期）+ 细线分隔的文章列表；分类过滤与 LLM `drop` 条目以及抓取诊断信息折叠在页底低对比度 `<details>` 中。
-- `style.css` 与 `app.js`：纯原生 CSS + 零依赖 JS（仅用 `document.createElement` / `textContent` 安全渲染，外链二次校验 `^https?://`）。
+- `style.<hash>.css` 与 `app.<hash>.js`：纯原生 CSS + 零依赖 JS（仅用 `document.createElement` / `textContent` 安全渲染，外链二次校验 `^https?://`）。哈希取文件内容 SHA-256 的前 8 位；内容不变时文件名不变。
+- `_headers`：Cloudflare Pages 缓存规则。HTML 为 5 分钟，`data/entries.json` 为 30 分钟，带哈希的 JS/CSS 为一年且 `immutable`，`icons/*` 为 7 天。路径互不重叠，避免同一 URL 带上多条 `Cache-Control`。Publish 把构建目录原样镜像到 `site` 分支，这个文件会一起发布。
 
-页面全部使用相对链接（中文站 `./style.css`、`./app.js`、`./data/entries.json`、`./sources/...`、`./en/index.html`；英文站 `../style.css`、`../app.js`、`../data/entries.json`、`../index.html`），不依赖站点根路径。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/` 目录。
+页面全部使用相对链接（中文站 `./style.<hash>.css`、`./app.<hash>.js`、`./data/entries.json`、`./sources/...`、`./en/index.html`；英文站 `../style.<hash>.css`、`../app.<hash>.js`、`../data/entries.json`、`../index.html`），不依赖站点根路径。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/` 目录，并删掉根目录里过期的 `*.js` / `*.css`。
 
 每个源显示最近一篇距今天数、近 90 天篇数和平均发文间隔，状态规则：
 

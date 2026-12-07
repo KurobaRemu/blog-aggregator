@@ -1,5 +1,7 @@
+import hashlib
 import html
 import json
+import re
 import shutil
 import subprocess
 from html.parser import HTMLParser
@@ -19,12 +21,18 @@ from blog_aggregator.collect import run_collect
 from blog_aggregator.models import Entry
 from blog_aggregator.site import (
     APP_JS,
+    ENTRIES_CACHE_CONTROL,
+    HASHED_ASSET_CACHE_CONTROL,
+    HTML_CACHE_CONTROL,
+    ICON_CACHE_CONTROL,
     INITIAL_FEED_LIMIT,
+    PLAIN_ASSET_CACHE_CONTROL,
     STYLE_CSS,
     EntryRecord,
     _build_name_table,
     _normalize_name,
     build_site,
+    render_headers,
     sort_browse_entries,
     sort_home_entries,
 )
@@ -128,17 +136,78 @@ def node_binary() -> str | None:
     return shutil.which("node")
 
 
+def fingerprinted_assets(out_dir: Path) -> tuple[Path, Path]:
+    css = sorted(out_dir.glob("style.*.css"))
+    js = sorted(out_dir.glob("app.*.js"))
+    assert len(css) == 1, css
+    assert len(js) == 1, js
+    assert re.fullmatch(r"style\.[0-9a-f]{8}\.css", css[0].name)
+    assert re.fullmatch(r"app\.[0-9a-f]{8}\.js", js[0].name)
+    assert {path.name for path in out_dir.glob("*.css")} == {css[0].name}
+    assert {path.name for path in out_dir.glob("*.js")} == {js[0].name}
+    return css[0], js[0]
+
+
+def _header_rules(text: str) -> list[tuple[str, str]]:
+    """按 Cloudflare Pages 的块语法解析，每条规则只有一个 Cache-Control。"""
+    rules: list[tuple[str, str]] = []
+    path: str | None = None
+    value: str | None = None
+
+    def flush() -> None:
+        nonlocal path, value
+        if path is None:
+            return
+        assert value is not None, path
+        rules.append((path, value))
+        path = None
+        value = None
+
+    for raw in text.splitlines():
+        stripped = raw.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        if raw[:1] in {" ", "\t"}:
+            name, header_value = stripped.split(":", 1)
+            assert name.strip() == "Cache-Control", raw
+            assert value is None, f"同一规则出现多个 Cache-Control: {path}"
+            value = header_value.strip()
+            continue
+        flush()
+        assert stripped.startswith("/"), raw
+        path = stripped
+    flush()
+    return rules
+
+
+def _header_pattern(pattern: str) -> re.Pattern[str]:
+    # 与 workers-sdk 一致：`*` 换成 `.*`（可为空），`:name` 只匹配一段路径。
+    body = ".*".join(re.escape(part) for part in pattern.split("*"))
+    body = re.sub(r":([A-Za-z]\w*)", r"[^/]+", body)
+    return re.compile(f"^{body}$")
+
+
+def _matching_headers(
+    rules: list[tuple[str, str]], url: str
+) -> list[tuple[str, str]]:
+    return [
+        (pattern, value)
+        for pattern, value in rules
+        if _header_pattern(pattern).fullmatch(url)
+    ]
+
+
 class LinkCollector(HTMLParser):
     def __init__(self):
         super().__init__()
         self.hrefs: list[str] = []
 
     def handle_starttag(self, tag, attrs):
-        if tag not in {"a", "link"}:
-            return
-        for name, value in attrs:
-            if name == "href" and value:
-                self.hrefs.append(value)
+        attrs = dict(attrs)
+        if tag in {"a", "link"} and attrs.get("href"):
+            self.hrefs.append(attrs["href"])
+        elif tag == "script" and attrs.get("src"):
+            self.hrefs.append(attrs["src"])
 
 
 def test_build_creates_editorial_pages_and_hygiene(tmp_path):
@@ -193,8 +262,9 @@ def test_build_creates_editorial_pages_and_hygiene(tmp_path):
     assert result.home_entries == len(backfill_titles) + 2
     assert (out_dir / "index.html").is_file()
     assert (out_dir / "en" / "index.html").is_file()
-    assert (out_dir / "style.css").is_file()
-    assert (out_dir / "app.js").is_file()
+    css_path, js_path = fingerprinted_assets(out_dir)
+    assert not (out_dir / "style.css").exists()
+    assert not (out_dir / "app.js").exists()
     assert (out_dir / "data" / "entries.json").is_file()
     assert (out_dir / "sources" / "index.html").is_file()
     assert (out_dir / "en" / "sources" / "index.html").is_file()
@@ -209,7 +279,11 @@ def test_build_creates_editorial_pages_and_hygiene(tmp_path):
 
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     page = (out_dir / "sources" / "netflix.html").read_text(encoding="utf-8")
-    css = (out_dir / "style.css").read_text(encoding="utf-8")
+    css = css_path.read_text(encoding="utf-8")
+    assert f'href="./{css_path.name}"' in index
+    assert f'src="./{js_path.name}"' in index
+    assert f'href="../{css_path.name}"' in page
+    assert f'src="../{js_path.name}"' in page
 
     # Palette & Theme System checks
     for token in ("#FAF9F5", "#121210", "#8C3B1F", "#D98A63"):
@@ -800,13 +874,15 @@ def test_cli_build_relative_links_and_browse_redirect(tmp_path):
     zh_browse = (out_dir / "browse.html").read_text(encoding="utf-8")
     en_browse = (out_dir / "en" / "browse.html").read_text(encoding="utf-8")
 
-    assert 'href="./style.css"' in index
-    assert 'src="./app.js"' in index
+    css_path, js_path = fingerprinted_assets(out_dir)
+    css_name, js_name = css_path.name, js_path.name
+    assert f'href="./{css_name}"' in index
+    assert f'src="./{js_name}"' in index
     assert 'href="./sources/index.html"' in index
-    assert 'href="../style.css"' in sources_index
+    assert f'href="../{css_name}"' in sources_index
     assert 'href="../index.html"' in sources_index
     assert 'href="./netflix.html"' in sources_index
-    assert 'href="../style.css"' in source_page
+    assert f'href="../{css_name}"' in source_page
     assert 'href="../index.html"' in source_page
     assert 'href="./index.html"' in source_page
 
@@ -825,8 +901,8 @@ def test_cli_build_relative_links_and_browse_redirect(tmp_path):
     handler.directory = str(out_dir)
     for url_path in (
         "/",
-        "/style.css",
-        "/app.js",
+        f"/{css_name}",
+        f"/{js_name}",
         "/data/entries.json",
         "/browse.html",
         "/en/",
@@ -992,7 +1068,8 @@ def test_app_js_syntax_and_safety(tmp_path):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
     build_site(db_path, out_dir, sources=())
-    script = (out_dir / "app.js").read_text(encoding="utf-8")
+    script_path = fingerprinted_assets(out_dir)[1]
+    script = script_path.read_text(encoding="utf-8")
 
     assert "BATCH_SIZE = 40" in script
     assert "IntersectionObserver" in script
@@ -1009,7 +1086,7 @@ def test_app_js_syntax_and_safety(tmp_path):
     if node is None:
         return
     subprocess.run(
-        [node, "--check", str(out_dir / "app.js")],
+        [node, "--check", str(script_path)],
         check=True,
         capture_output=True,
     )
@@ -1563,5 +1640,203 @@ setTimeout(() => {
     )
     assert result.returncode == 0, result.stdout + result.stderr
     assert "TYPE_FILTER_OK" in result.stdout
+
+
+_HTML_CACHE_URLS = (
+    "/",
+    "/index.html",
+    "/browse",
+    "/browse.html",
+    "/en/",
+    "/en/index.html",
+    "/en/browse",
+    "/en/browse.html",
+    "/sources/",
+    "/sources/index.html",
+    "/sources/netflix",
+    "/sources/netflix.html",
+    "/en/sources/",
+    "/en/sources/index.html",
+    "/en/sources/alpha",
+    "/en/sources/alpha.html",
+)
+
+
+def test_headers_and_fingerprinted_assets(tmp_path):
+    assert HTML_CACHE_CONTROL == (
+        "public, max-age=300, stale-while-revalidate=3600"
+    )
+    assert ENTRIES_CACHE_CONTROL == (
+        "public, max-age=1800, stale-while-revalidate=86400"
+    )
+    assert HASHED_ASSET_CACHE_CONTROL == (
+        "public, max-age=31536000, immutable"
+    )
+    assert ICON_CACHE_CONTROL == (
+        "public, max-age=604800, stale-while-revalidate=2592000"
+    )
+    assert PLAIN_ASSET_CACHE_CONTROL == (
+        "public, max-age=3600, stale-while-revalidate=86400"
+    )
+
+    db_path = tmp_path / "entries.db"
+    out_dir = tmp_path / "site"
+    build_site(db_path, out_dir, sources=())
+    css_path, js_path = fingerprinted_assets(out_dir)
+    assert css_path.read_text(encoding="utf-8") == STYLE_CSS
+    assert js_path.read_text(encoding="utf-8") == APP_JS
+    assert css_path.name == (
+        "style."
+        + hashlib.sha256(css_path.read_bytes()).hexdigest()[:8]
+        + ".css"
+    )
+    assert js_path.name == (
+        "app."
+        + hashlib.sha256(js_path.read_bytes()).hexdigest()[:8]
+        + ".js"
+    )
+    assert not (out_dir / "style.css").exists()
+    assert not (out_dir / "app.js").exists()
+    assert list(out_dir.rglob("_headers")) == [out_dir / "_headers"]
+
+    pages = {
+        out_dir / "index.html": ("./", False),
+        out_dir / "browse.html": ("./", True),
+        out_dir / "en" / "index.html": ("../", False),
+        out_dir / "en" / "browse.html": ("../", True),
+        out_dir / "sources" / "index.html": ("../", False),
+        out_dir / "en" / "sources" / "index.html": ("../../", False),
+    }
+    for path, (prefix, is_browse) in pages.items():
+        text = path.read_text(encoding="utf-8")
+        assert f'href="{prefix}{css_path.name}"' in text
+        if is_browse:
+            assert js_path.name not in text
+        else:
+            assert f'src="{prefix}{js_path.name}"' in text
+        assert "style.css" not in text
+        assert "app.js" not in text
+    relative_links(out_dir)
+
+    rules = _header_rules((out_dir / "_headers").read_text(encoding="utf-8"))
+    assert len(rules) <= 100
+    assert len({path for path, _ in rules}) == len(rules)
+    assert {value for _, value in rules} == {
+        HTML_CACHE_CONTROL,
+        ENTRIES_CACHE_CONTROL,
+        HASHED_ASSET_CACHE_CONTROL,
+        ICON_CACHE_CONTROL,
+    }
+    assert PLAIN_ASSET_CACHE_CONTROL not in {
+        value for _, value in rules
+    }
+
+    expected = {url: HTML_CACHE_CONTROL for url in _HTML_CACHE_URLS}
+    expected["/data/entries.json"] = ENTRIES_CACHE_CONTROL
+    expected[f"/{js_path.name}"] = HASHED_ASSET_CACHE_CONTROL
+    expected[f"/{css_path.name}"] = HASHED_ASSET_CACHE_CONTROL
+    expected["/icons/example.png"] = ICON_CACHE_CONTROL
+    for url, cache_control in expected.items():
+        matched = _matching_headers(rules, url)
+        assert len(matched) == 1, url
+        assert matched[0][1] == cache_control, url
+
+    probed = set(expected)
+    for path in out_dir.rglob("*"):
+        if not path.is_file() or path.name == "_headers":
+            continue
+        probed.add("/" + path.relative_to(out_dir).as_posix())
+        if path.name == "index.html":
+            parent = path.parent.relative_to(out_dir).as_posix()
+            probed.add("/" if parent == "." else f"/{parent}/")
+    for url in probed:
+        assert len(_matching_headers(rules, url)) <= 1, url
+
+
+def test_plain_asset_cache_rule_does_not_overlap_hashed_files():
+    script = "app.0123abcd.js"
+    stylesheet = "style.89abcdef.css"
+    text = render_headers(
+        stylesheet=stylesheet,
+        script=script,
+        plain_assets=("vendor.js", "theme.css", script, "nested/skip.js"),
+    )
+    rules = _header_rules(text)
+    assert _matching_headers(rules, "/vendor.js") == [
+        ("/vendor.js", PLAIN_ASSET_CACHE_CONTROL)
+    ]
+    assert _matching_headers(rules, "/theme.css") == [
+        ("/theme.css", PLAIN_ASSET_CACHE_CONTROL)
+    ]
+    assert _matching_headers(rules, f"/{script}") == [
+        (f"/{script}", HASHED_ASSET_CACHE_CONTROL)
+    ]
+    assert _matching_headers(rules, f"/{stylesheet}") == [
+        (f"/{stylesheet}", HASHED_ASSET_CACHE_CONTROL)
+    ]
+    assert sum(1 for path, _ in rules if path == f"/{script}") == 1
+    assert all(path != "/nested/skip.js" for path, _ in rules)
+    probed = [
+        "/",
+        "/index.html",
+        "/browse",
+        "/browse.html",
+        "/en/",
+        "/en/index.html",
+        "/sources/",
+        "/sources/index.html",
+        "/sources/netflix.html",
+        "/en/sources/alpha",
+        "/data/entries.json",
+        f"/{script}",
+        f"/{stylesheet}",
+        "/vendor.js",
+        "/theme.css",
+        "/icons/netflix.png",
+    ]
+    for url in probed:
+        assert len(_matching_headers(rules, url)) <= 1, url
+
+
+def test_asset_hash_changes_with_content_and_drops_stale_files(
+    tmp_path, monkeypatch
+):
+    from blog_aggregator import site as site_module
+
+    db_path = tmp_path / "entries.db"
+    out_dir = tmp_path / "site"
+    build_site(db_path, out_dir, sources=())
+    first_js = fingerprinted_assets(out_dir)[1].name
+    first_css = fingerprinted_assets(out_dir)[0].name
+    (out_dir / "app.js").write_text("stale", encoding="utf-8")
+    (out_dir / "style.css").write_text("stale", encoding="utf-8")
+    (out_dir / "app.deadbeef.js").write_text("old", encoding="utf-8")
+    (out_dir / "style.cafebabe.css").write_text("old", encoding="utf-8")
+
+    monkeypatch.setattr(
+        site_module,
+        "APP_JS",
+        site_module.APP_JS + "\n/* cache-bust */\n",
+    )
+    build_site(db_path, out_dir, sources=())
+
+    css_path, js_path = fingerprinted_assets(out_dir)
+    assert js_path.name != first_js
+    assert css_path.name == first_css
+    assert js_path.read_text(encoding="utf-8").endswith("/* cache-bust */\n")
+    assert not (out_dir / "app.js").exists()
+    assert not (out_dir / "style.css").exists()
+    assert not (out_dir / "app.deadbeef.js").exists()
+    assert not (out_dir / "style.cafebabe.css").exists()
+    assert not (out_dir / first_js).exists()
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    en_index = (out_dir / "en" / "index.html").read_text(encoding="utf-8")
+    headers = (out_dir / "_headers").read_text(encoding="utf-8")
+    assert f'src="./{js_path.name}"' in index
+    assert first_js not in index
+    assert f'src="../{js_path.name}"' in en_index
+    assert f"/{js_path.name}\n" in headers
+    assert f"/{first_js}\n" not in headers
+    assert f"/{css_path.name}\n" in headers
 
 
