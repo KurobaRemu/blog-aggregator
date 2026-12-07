@@ -3,74 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>工程博客聚合 · 筛选与搜索</title>
+<title>正在跳转 · 工程博客聚合</title>
+<meta http-equiv="refresh" content="0; url=./index.html">
+<script data-theme-init>(function(){try{var t=localStorage.getItem("ba_theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
 <link rel="stylesheet" href="./style.css">
+<script data-browse-redirect>(function(){var target="./index.html"+(window.location.search||"")+(window.location.hash||"");window.location.replace(target);})();</script>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="site-title" href="./index.html">工程博客聚合</a>
-    <nav class="nav" aria-label="主导航">
-      <a href="./index.html">首页</a>
-      <a href="./sources/index.html">按源浏览</a>
-      <a class="active" aria-current="page" href="./browse.html">筛选与搜索</a>
-      <a id="lang-switch" class="lang-switch" href="./en/browse.html" data-lang-base="./en/browse.html" hreflang="en" lang="en">EN</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-<h1>筛选与搜索</h1>
-<p class="lede">按关键词、标签、分类、来源、存量与判定状态组合筛选全站可见条目。</p>
-<noscript><p class="empty">本页需要 JavaScript 加载索引并渲染结果；首页与按源浏览页无需 JavaScript。</p></noscript>
-<form class="browse-panel" id="browse-form" autocomplete="off">
-  <div class="field">
-    <label for="browse-q">关键词</label>
-    <input id="browse-q" name="q" type="search" placeholder="标题、来源名、标签或分类">
-  </div>
-  <div class="field-row">
-    <div class="field">
-      <label for="browse-tag">标签</label>
-      <input id="browse-tag" name="tag" type="search" list="browse-tag-list" placeholder="全部标签">
-      <datalist id="browse-tag-list"></datalist>
-      <div class="chip-row" id="browse-tag-chips" aria-label="热门标签"></div>
-    </div>
-    <div class="field">
-      <label for="browse-category">分类</label>
-      <input id="browse-category" name="category" type="search" list="browse-category-list" placeholder="全部分类">
-      <datalist id="browse-category-list"></datalist>
-      <div class="chip-row" id="browse-category-chips" aria-label="热门分类"></div>
-    </div>
-  </div>
-  <div class="field-row">
-    <div class="field">
-      <label for="browse-source">来源</label>
-      <select id="browse-source" name="source"></select>
-    </div>
-    <div class="field">
-      <label for="browse-status">判定状态</label>
-      <select id="browse-status" name="status">
-        <option value="all">全部</option>
-        <option value="keep">仅 keep</option>
-        <option value="pending">仅未判定</option>
-      </select>
-    </div>
-    <div class="field field-check">
-      <label for="browse-backfill"><input id="browse-backfill" name="backfill" type="checkbox" checked> 包含存量</label>
-    </div>
-  </div>
-  <div class="browse-actions">
-    <button type="button" id="browse-reset">清除筛选</button>
-  </div>
-</form>
-<div class="browse-status" id="browse-status-bar" role="status">正在加载索引…</div>
-<ol class="entries" id="browse-results"></ol>
-<div class="browse-more-wrap"><button type="button" id="browse-more" hidden>加载更多</button></div>
-
+<main class="detail-shell">
+  <p>筛选与搜索已整合至文章首页，正在跳转…</p>
+  <p><a href="./index.html">前往文章首页</a></p>
 </main>
-<footer class="site-footer">
-  <div class="wrap">纯静态托管 · 筛选与搜索页由原生 JavaScript 驱动 · 由 blog-aggregator 生成</div>
-</footer>
-<script src="./browse.js" defer></script>
-
 </body>
 </html>

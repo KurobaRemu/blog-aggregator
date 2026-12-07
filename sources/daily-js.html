@@ -3,44 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>工程博客聚合 · Daily JS</title>
+<title>Daily JS · 工程博客聚合</title>
+<script data-theme-init>(function(){try{var t=localStorage.getItem("ba_theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header class="site-header">
-  <div class="wrap">
-    <a class="site-title" href="../index.html">工程博客聚合</a>
+  <div class="header-inner">
+    <div class="brand-group">
+      <a class="site-title" href="../index.html">工程博客聚合</a>
+      <span class="site-meta">3,704 篇 · 272 源</span>
+    </div>
     <nav class="nav" aria-label="主导航">
-      <a href="../index.html">首页</a>
-      <a class="active" aria-current="page" href="./index.html">按源浏览</a>
-      <a href="../browse.html">筛选与搜索</a>
-      <a id="lang-switch" class="lang-switch" href="../en/sources/daily-js.html" data-lang-base="../en/sources/daily-js.html" hreflang="en" lang="en">EN</a>
+      <a href="../index.html">文章</a>
+      <a class="active" aria-current="page" href="./index.html">来源</a>
     </nav>
+    <div class="header-tools">
+      
+      <a id="lang-switch" class="tool-btn" href="../en/sources/daily-js.html" data-lang-base="../en/sources/daily-js.html" hreflang="en" lang="en">EN</a>
+      <button type="button" id="theme-toggle" class="tool-btn" aria-label="切换日间或夜间主题" aria-pressed="false"><svg class="theme-icon" data-icon="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke-linecap="round"/></svg><svg class="theme-icon" data-icon="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13.2 9.9A5.5 5.5 0 0 1 6.1 2.8a5.5 5.5 0 1 0 7.1 7.1Z" stroke-linejoin="round"/></svg><span class="theme-label">夜间</span></button>
+    </div>
   </div>
+  
 </header>
-<main class="wrap">
-<p class="breadcrumb"><a href="../index.html">首页</a> / <a href="./index.html">按源浏览</a> / Daily JS</p>
-<h1>Daily JS</h1>
-<dl class="source-meta">
-<div><dt>链接</dt><dd><span class="source-links"><a href="https://medium.com/dailyjs" rel="noopener noreferrer">主页</a> · <a href="https://medium.com/feed/dailyjs" rel="noopener noreferrer">Feed / 入口</a></span></dd></div>
-<div><dt>最新文章</dt><dd><span class="published muted">—</span></dd></div>
-<div><dt>最近成功抓取</dt><dd><span class="muted">—</span></dd></div>
-<div><dt>最近错误</dt><dd class="error-cell"><span class="error-text">HTTP 429 https://medium.com/feed/dailyjs</span> <span class="muted">（2026-12-07T11:00:29Z）</span></dd></div>
-<div><dt>条目总数</dt><dd class="num">0</dd></div>
-<div><dt>新鲜度</dt><dd><span class="freshness-status">入口失效</span> <span class="muted">近90天 0 篇 · 无带日期条目</span></dd></div>
-</dl>
-<h2 class="section-title">条目</h2>
-<p class="empty">暂无可见条目。</p>
-<details class="filtered">
-<summary>已过滤条目（0）</summary>
-<div class="filtered-body">
-<p class="muted">暂无已过滤条目。</p>
+
+<main class="site-main">
+<div class="detail-shell">
+  <a class="back-link" href="./index.html">← 来源目录</a>
+  <header class="source-hero">
+    <div class="source-hero-title">
+      <img class="source-icon source-icon-lg" src="../icons/daily-js.png" width="26" height="26" alt="" loading="lazy" decoding="async" data-monogram="D">
+      <h1>Daily JS</h1>
+      <a class="type-badge" href="../index.html?type=company" data-type-badge="company">公司</a>
+    </div>
+    <div class="source-hero-meta num">
+      <span>medium.com · 0 篇文章</span>
+      <span class="source-ext-links"><a href="https://medium.com/dailyjs" target="_blank" rel="noopener noreferrer">主页 ↗</a><a href="https://medium.com/feed/dailyjs" target="_blank" rel="noopener noreferrer">RSS ↗</a></span>
+    </div>
+  </header>
+  <p class="empty-state">该来源暂无可展示的文章。</p>
+  <div class="disclosure-group">
+    <details class="low-disclosure"><summary>抓取状态与诊断</summary><div class="disclosure-body"><dl class="ops-kv"><div><dt>活跃状态</dt><dd class="num"><span class="status-pill"><span class="status-dot dot-down" aria-hidden="true"></span><span>入口失效</span></span> · 近90天 0 篇 · 无带日期条目</dd></div><div><dt>最近成功抓取</dt><dd class="num"><span class="muted-cell">—</span></dd></div><div><dt>最近错误</dt><dd><span class="error-text">HTTP 429 https://medium.com/feed/dailyjs</span> <span class="muted-cell">（2026-12-07T14:32）</span></dd></div><div><dt>入库总数</dt><dd class="num">0</dd></div></dl></div></details>
+  </div>
 </div>
-</details>
 </main>
 <footer class="site-footer">
-  <div class="wrap">纯静态页面 · 无 JavaScript · 由 blog-aggregator 生成</div>
+  <div class="footer-inner">
+    <span>工程博客聚合 · 精选工程技术文章</span>
+    <span class="num">更新于 2026-12-07 14:32 UTC</span>
+  </div>
 </footer>
-
+<script src="../app.js" defer></script>
 </body>
 </html>
