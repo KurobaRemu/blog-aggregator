@@ -756,7 +756,7 @@ def test_cli_build_relative_links_and_local_http_serving(tmp_path):
             assert translated.is_file()
 
     html_files = sorted(out_dir.rglob("*.html"))
-    assert len(html_files) == len(SOURCES) + 3
+    assert len(html_files) == 2 * (len(SOURCES) + 3)
     relative_links(out_dir)
 
 
@@ -887,7 +887,7 @@ def test_browse_index_filters_and_encodes_entries(tmp_path):
     result = build(db_path, out_dir, verdicts_path)
     index = browse_index(out_dir)
 
-    assert index["version"] == 1
+    assert index["version"] == 2
     assert set(index) == {"version", "sources", "tags", "categories", "entries"}
     sources = index["sources"]
     assert [row[0] for row in sources] == [source.id for source in SOURCES]
@@ -925,7 +925,9 @@ def test_browse_index_filters_and_encodes_entries(tmp_path):
     assert "Chinese Category Post" in entries
     assert fixture_entries(source)[0].title in entries
     for row in index["entries"]:
-        assert len(row) == 7
+        assert len(row) == 9
+        assert row[7] == ""
+        assert row[8] == ""
         assert row[2] == row[2][:10]
         assert isinstance(row[3], int) and 0 <= row[3] < len(sources)
         assert row[4] in {0, 1, 2, 3, 4, 5, 6, 7}
@@ -1209,6 +1211,10 @@ setTimeout(() => {
   document.getElementById("browse-form").dispatchEvent(new Event("input"));
   assert.deepEqual(titles(), ["Storage Engine Post"]);
   assert.equal(window.location.search, "?q=STORAGE");
+  assert.equal(
+    document.getElementById("lang-switch").getAttribute("href"),
+    "./en/browse.html?q=STORAGE"
+  );
   set("browse-q", "");
   set("browse-tag", "  postgresql ");
   document.getElementById("browse-form").dispatchEvent(new Event("input"));
@@ -1239,6 +1245,10 @@ setTimeout(() => {
     "Pending Beta Post", "Storage Engine Post", "Old Backfill Post",
   ]);
   assert.equal(window.location.search, "");
+  assert.equal(
+    document.getElementById("lang-switch").getAttribute("href"),
+    "./en/browse.html"
+  );
   set("browse-category", "Security, Identity, & Compliance");
   document.getElementById("browse-form").dispatchEvent(new Event("input"));
   assert.deepEqual(titles(), ["Old Backfill Post"]);

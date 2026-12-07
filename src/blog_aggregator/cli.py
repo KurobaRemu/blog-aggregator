@@ -29,6 +29,10 @@ from blog_aggregator.publish import PublishError, run_publish
 from blog_aggregator.site import build_site
 from blog_aggregator.source_import import OpmlImportError, import_opml
 from blog_aggregator.tag_cleanup import TagCleanupError, clean_verdict_tags
+from blog_aggregator.title_translate import (
+    TitleTranslateError,
+    translate_titles,
+)
 
 
 def render_result(entries: list[Entry], errors: list[str]) -> int:
@@ -346,6 +350,48 @@ def main(argv: list[str] | None = None) -> int:
         help="每批送入模型的旧标签数（80–100，默认 80）",
     )
 
+    translate_parser = subparsers.add_parser(
+        "translate-titles",
+        help="为 keep 条目补齐 title_zh / title_en，不改动既有判定字段",
+    )
+    translate_parser.add_argument(
+        "--verdicts",
+        required=True,
+        metavar="PATH",
+        help="要回写的 verdicts.jsonl",
+    )
+    translate_parser.add_argument(
+        "--db",
+        required=True,
+        metavar="PATH",
+        help="entries.db，用于读取原题",
+    )
+    translate_parser.add_argument(
+        "--model",
+        default=DEFAULT_MODEL,
+        help=f"magpie 模型；默认 {DEFAULT_MODEL}",
+    )
+    translate_parser.add_argument(
+        "--base-url",
+        default=DEFAULT_BASE_URL,
+        metavar="URL",
+        help=f"OpenAI 兼容端点；默认 {DEFAULT_BASE_URL}",
+    )
+    translate_parser.add_argument(
+        "--concurrency",
+        type=_positive_count,
+        default=8,
+        metavar="N",
+        help="并发请求数；默认 8",
+    )
+    translate_parser.add_argument(
+        "--batch-size",
+        type=_positive_count,
+        default=16,
+        metavar="N",
+        help="每批送入模型的标题数；默认 16",
+    )
+
     aggregate_parser = subparsers.add_parser(
         "aggregate", help="抓取并输出 JSON 数组（默认命令）"
     )
@@ -626,6 +672,31 @@ def main(argv: list[str] | None = None) -> int:
         json.dump(result.as_dict(), sys.stdout, ensure_ascii=False)
         sys.stdout.write("\n")
         return 0
+
+    if args.command == "translate-titles":
+        try:
+            translated = translate_titles(
+                args.verdicts,
+                args.db,
+                base_url=args.base_url,
+                model=args.model,
+                concurrency=args.concurrency,
+                batch_size=args.batch_size,
+            )
+        except MagpieUnavailableError as exc:
+            print(
+                f"magpie 不可用，标题翻译未完成: {exc}",
+                file=sys.stderr,
+            )
+            return 2
+        except (TitleTranslateError, OSError) as exc:
+            print(f"标题翻译失败: {exc}", file=sys.stderr)
+            return 2
+        json.dump(translated.as_dict(), sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        for error in translated.errors:
+            print(f"翻译失败: {error}", file=sys.stderr)
+        return 1 if translated.errors else 0
 
     aggregate_options: dict = {}
     if hasattr(args, "sources"):

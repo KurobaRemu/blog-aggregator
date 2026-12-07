@@ -117,6 +117,68 @@ CANONICAL_TAGS: tuple[str, ...] = tuple(
 )
 CANONICAL_TAG_SET: frozenset[str] = frozenset(CANONICAL_TAGS)
 
+# 展示层英文名。规范 key 仍是 CANONICAL_TAGS；专有名词保持原写法。
+TAG_LABELS_EN: dict[str, str] = {
+    "分布式系统": "Distributed Systems",
+    "微服务": "Microservices",
+    "事件驱动": "Event-Driven",
+    "API设计": "API Design",
+    "系统设计": "System Design",
+    "缓存": "Caching",
+    "并发编程": "Concurrency",
+    "实时通信": "Realtime",
+    "数据库": "Databases",
+    "PostgreSQL": "PostgreSQL",
+    "MySQL": "MySQL",
+    "SQL": "SQL",
+    "Redis": "Redis",
+    "数据工程": "Data Engineering",
+    "流处理": "Stream Processing",
+    "搜索与索引": "Search & Indexing",
+    "Kubernetes": "Kubernetes",
+    "Docker": "Docker",
+    "AWS": "AWS",
+    "Serverless": "Serverless",
+    "Linux": "Linux",
+    "网络与协议": "Networking",
+    "平台工程": "Platform Engineering",
+    "SRE": "SRE",
+    "性能优化": "Performance",
+    "可观测性": "Observability",
+    "事故复盘": "Incident Review",
+    "调试": "Debugging",
+    "容量与高可用": "Capacity & HA",
+    "AI工程": "AI Engineering",
+    "AI Agent": "AI Agent",
+    "LLM": "LLM",
+    "机器学习": "Machine Learning",
+    "推荐系统": "Recommendations",
+    "Go": "Go",
+    "Rust": "Rust",
+    "Python": "Python",
+    "Java": "Java",
+    "Ruby": "Ruby",
+    "JavaScript": "JavaScript",
+    "TypeScript": "TypeScript",
+    "C/C++": "C/C++",
+    "编译器与运行时": "Compilers & Runtimes",
+    "类型系统": "Type Systems",
+    "函数式编程": "Functional Programming",
+    "前端工程": "Frontend",
+    "React": "React",
+    "CSS": "CSS",
+    "Web性能": "Web Performance",
+    "iOS": "iOS",
+    "Android": "Android",
+    "CI/CD": "CI/CD",
+    "测试工程": "Testing",
+    "构建与工具链": "Build & Tooling",
+    "Git": "Git",
+    "软件工程": "Software Engineering",
+    "安全": "Security",
+    "权限与认证": "Auth & Access",
+}
+
 # 别名按目标分组。键是人类可读写法；查找时再做折叠。
 _ALIASES_BY_TAG: tuple[tuple[str, tuple[str, ...]], ...] = (
     (
@@ -1008,3 +1070,61 @@ def format_taxonomy_for_prompt() -> str:
     for group, tags in CANONICAL_GROUPS:
         lines.append(f"- {group}：" + "、".join(tags))
     return "\n".join(lines)
+
+
+def tag_label(tag: str, lang: str = "zh") -> str:
+    """按语言取标准标签的展示名。未知写法原样返回。"""
+    if not isinstance(tag, str):
+        return ""
+    canonical, _via = topic_resolution(tag)
+    key = canonical or tag
+    if str(lang).lower().startswith("en"):
+        return TAG_LABELS_EN.get(key, key)
+    if key in CANONICAL_TAG_SET:
+        return key
+    return tag
+
+
+def resolve_tag_query(value: str) -> str | None:
+    """把规范 key、中文名或英文展示名解析回标准标签。
+
+    只做空白折叠和大小写归一，不走别名表。
+    """
+    if not isinstance(value, str):
+        return None
+    folded = _fold(value)
+    if not folded:
+        return None
+    canonical = _CANONICAL_BY_FOLD.get(folded)
+    if canonical is not None:
+        return canonical
+    for tag, label in TAG_LABELS_EN.items():
+        if _fold(label) == folded:
+            return tag
+    return None
+
+
+def _validate_english_labels() -> None:
+    if set(TAG_LABELS_EN) != CANONICAL_TAG_SET:
+        missing = [tag for tag in CANONICAL_TAGS if tag not in TAG_LABELS_EN]
+        extra = [tag for tag in TAG_LABELS_EN if tag not in CANONICAL_TAG_SET]
+        raise ValueError(
+            f"英文标签名未覆盖标准词表 missing={missing} extra={extra}"
+        )
+    folded: dict[str, str] = {}
+    for tag, label in TAG_LABELS_EN.items():
+        if not isinstance(label, str) or not label.strip() or label != label.strip():
+            raise ValueError(f"英文标签名空白: {tag}")
+        key = _fold(label)
+        owner = folded.get(key)
+        if owner is not None:
+            raise ValueError(f"英文标签名冲突: {label!r} -> {owner} / {tag}")
+        folded[key] = tag
+        canonical_owner = _CANONICAL_BY_FOLD.get(key)
+        if canonical_owner is not None and canonical_owner != tag:
+            raise ValueError(
+                f"英文名 {label!r} 折叠后撞上标准标签 {canonical_owner}"
+            )
+
+
+_validate_english_labels()

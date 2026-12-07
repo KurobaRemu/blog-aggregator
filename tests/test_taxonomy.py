@@ -5,8 +5,11 @@ from blog_aggregator.taxonomy import (
     CANONICAL_TAGS,
     CANONICAL_TAG_SET,
     TAG_ALIASES,
+    TAG_LABELS_EN,
     format_taxonomy_for_prompt,
     normalize_topics,
+    resolve_tag_query,
+    tag_label,
     topic_resolution,
 )
 
@@ -66,6 +69,21 @@ def test_normalize_topics_filters_dedupes_and_limits() -> None:
     assert normalize_topics(["完全未知", ""]) == ()
     assert normalize_topics(["PostgreSQL", "Redis"], limit=1) == ("PostgreSQL",)
     assert normalize_topics("postgres") == ("PostgreSQL",)
+
+
+def test_english_labels_cover_canonical_tags_and_resolve() -> None:
+    assert set(TAG_LABELS_EN) == set(CANONICAL_TAGS)
+    assert len({label.casefold() for label in TAG_LABELS_EN.values()}) == 58
+    for tag, label in TAG_LABELS_EN.items():
+        assert label.strip() == label
+        assert tag_label(tag, "zh") == tag
+        assert tag_label(tag, "en") == label
+        assert resolve_tag_query(tag) == tag
+        assert resolve_tag_query(f"  {label.upper()}  ") == tag
+    assert resolve_tag_query("distributed systems") == "分布式系统"
+    assert resolve_tag_query("  api   design ") == "API设计"
+    assert resolve_tag_query("完全未知") is None
+    assert tag_label("postgres", "en") == "PostgreSQL"
 
 
 def test_format_taxonomy_for_prompt_lists_every_tag() -> None:

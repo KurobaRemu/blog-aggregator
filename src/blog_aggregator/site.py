@@ -15,8 +15,20 @@ from pathlib import Path
 from urllib.parse import quote, urlparse
 
 from blog_aggregator.catalog import SOURCES, Source
+from blog_aggregator.i18n import (
+    FRESHNESS_STATUS_KEYS,
+    TitleDisplay,
+    browse_js_messages,
+    html_lang,
+    t,
+    title_display,
+)
 from blog_aggregator.store import Store
-from blog_aggregator.taxonomy import normalize_topics
+from blog_aggregator.taxonomy import (
+    TAG_LABELS_EN,
+    normalize_topics,
+    tag_label,
+)
 from blog_aggregator.verdicts import Verdict, load_verdicts
 
 
@@ -121,6 +133,40 @@ SOURCES_LINKS = SiteLinks(
     browse_href="../browse.html",
     browse_query_href="../browse.html?",
 )
+
+
+def links_for(lang: str, scope: str) -> SiteLinks:
+    """同一语言目录内的相对链接。英文站比中文站多一层 `en/`。"""
+    if scope == "root":
+        stylesheet = "./style.css" if lang == "zh" else "../style.css"
+        return SiteLinks(
+            stylesheet=stylesheet,
+            home_href="./index.html",
+            sources_href="./sources/index.html",
+            browse_href="./browse.html",
+            browse_query_href="./browse.html?",
+        )
+    stylesheet = "../style.css" if lang == "zh" else "../../style.css"
+    return SiteLinks(
+        stylesheet=stylesheet,
+        home_href="../index.html",
+        sources_href="./index.html",
+        browse_href="../browse.html",
+        browse_query_href="../browse.html?",
+    )
+
+
+def language_switch(lang: str, page: str) -> tuple[str, str, str]:
+    """返回另一语言同页的相对链接、链接文字和 hreflang。"""
+    if lang == "zh":
+        href = f"../en/{page}" if page.startswith("sources/") else f"./en/{page}"
+        return href, "EN", "en"
+    href = f"../../{page}" if page.startswith("sources/") else f"../{page}"
+    return href, "中文", "zh-CN"
+
+
+def browse_script_src(lang: str) -> str:
+    return "./browse.js" if lang == "zh" else "../browse.js"
 
 
 def safe_href(url: str | None) -> str | None:
@@ -483,13 +529,13 @@ def build_site(
     sources: Sequence[Source] | None = None,
     now: datetime | None = None,
 ) -> BuildResult:
-    """读取 db_path，把完整静态站点写入 out_dir。"""
+    """读取 db_path，把中文站和 `/en/` 英文站写入 out_dir。"""
     out = Path(out_dir).expanduser()
-    sources_dir = out / "sources"
-    sources_dir.mkdir(parents=True, exist_ok=True)
-    for stale in (out / "tags", out / "categories"):
-        if stale.is_dir():
-            shutil.rmtree(stale)
+    out.mkdir(parents=True, exist_ok=True)
+    for stale_root in (out, out / "en"):
+        for stale in (stale_root / "tags", stale_root / "categories"):
+            if stale.is_dir():
+                shutil.rmtree(stale)
 
     verdicts = load_verdicts(verdicts_path)
     with Store(db_path) as store:
@@ -540,34 +586,57 @@ def build_site(
     tags, tag_index = _build_name_table(tag_memberships)
     categories, category_index = _build_name_table(category_memberships)
     browse_entries = sort_browse_entries(visible)
-    browse_index = _browse_index(
-        browse_entries,
-        views,
-        verdicts,
-        tags,
-        tag_index,
-        categories,
-        category_index,
-    )
 
     (out / "style.css").write_text(STYLE_CSS, encoding="utf-8")
-    (out / "index.html").write_text(
-        _render_home(home_entries, views, verdicts), encoding="utf-8"
-    )
-    (sources_dir / "index.html").write_text(
-        _render_sources_index(views, links=SOURCES_LINKS), encoding="utf-8"
-    )
-    for view in views:
-        (sources_dir / view.page_name).write_text(
-            _render_source_page(view, verdicts),
+    (out / "browse.js").write_text(BROWSE_JS, encoding="utf-8")
+    for lang in ("zh", "en"):
+        root = out if lang == "zh" else out / "en"
+        sources_dir = root / "sources"
+        sources_dir.mkdir(parents=True, exist_ok=True)
+        root_links = links_for(lang, "root")
+        source_links = links_for(lang, "sources")
+        (root / "index.html").write_text(
+            _render_home(
+                home_entries,
+                views,
+                verdicts,
+                lang=lang,
+                links=root_links,
+            ),
             encoding="utf-8",
         )
-    (out / "browse.html").write_text(BROWSE_HTML, encoding="utf-8")
-    (out / "browse.js").write_text(BROWSE_JS, encoding="utf-8")
-    (out / "browse-index.json").write_text(
-        json.dumps(browse_index, ensure_ascii=False, separators=(",", ":")),
-        encoding="utf-8",
-    )
+        (sources_dir / "index.html").write_text(
+            _render_sources_index(views, lang=lang, links=source_links),
+            encoding="utf-8",
+        )
+        for view in views:
+            (sources_dir / view.page_name).write_text(
+                _render_source_page(
+                    view,
+                    verdicts,
+                    lang=lang,
+                    links=source_links,
+                ),
+                encoding="utf-8",
+            )
+        (root / "browse.html").write_text(
+            _render_browse(lang, root_links),
+            encoding="utf-8",
+        )
+        browse_index = _browse_index(
+            browse_entries,
+            views,
+            verdicts,
+            tags,
+            tag_index,
+            categories,
+            category_index,
+            lang=lang,
+        )
+        (root / "browse-index.json").write_text(
+            json.dumps(browse_index, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
 
     return BuildResult(
         out_dir=out,
@@ -579,6 +648,19 @@ def build_site(
     )
 
 
+def _entry_title_view(
+    entry: EntryRecord,
+    verdict: Verdict | None,
+    lang: str,
+) -> TitleDisplay:
+    return title_display(
+        entry.title,
+        None if verdict is None else verdict.title_zh,
+        None if verdict is None else verdict.title_en,
+        lang,
+    )
+
+
 def _browse_index(
     entries: Sequence[EntryRecord],
     views: Sequence[SourceView],
@@ -587,6 +669,8 @@ def _browse_index(
     tag_index: dict[str, int],
     categories: list[list[object]],
     category_index: dict[str, int],
+    *,
+    lang: str,
 ) -> dict[str, object]:
     source_idx = {view.info.id: index for index, view in enumerate(views)}
     records: list[list[object]] = []
@@ -610,23 +694,28 @@ def _browse_index(
                 cat_idxs.append(position)
         tag_idxs.sort()
         cat_idxs.sort()
+        shown = _entry_title_view(entry, verdict, lang)
         records.append(
             [
-                entry.title,
+                shown.primary,
                 safe_href(entry.url) or "",
                 entry.published_at[:10],
                 source_idx[entry.source_id],
                 flags,
                 tag_idxs,
                 cat_idxs,
+                shown.subtitle,
+                shown.search_extra,
             ]
         )
     return {
-        "version": 1,
+        "version": 2,
         "sources": [
             [view.info.id, view.info.name, view.page_name] for view in views
         ],
-        "tags": tags,
+        "tags": [
+            [tag_label(str(row[0]), lang), row[1]] for row in tags
+        ],
         "categories": categories,
         "entries": records,
     }
@@ -638,7 +727,9 @@ def _layout(
     links: SiteLinks,
     active: str,
     main_html: str,
-    footer: str = "纯静态页面 · 无 JavaScript · 由 blog-aggregator 生成",
+    lang: str,
+    page: str,
+    footer: str | None = None,
     extra_body: str = "",
 ) -> str:
     home_active = (
@@ -650,8 +741,11 @@ def _layout(
     browse_active = (
         ' class="active" aria-current="page"' if active == "browse" else ""
     )
+    if footer is None:
+        footer = t(lang, "footer_static")
+    switch_href, switch_label, switch_lang = language_switch(lang, page)
     return f"""<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="{html_lang(lang)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -661,11 +755,12 @@ def _layout(
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="site-title" href="{_esc(links.home_href)}">工程博客聚合</a>
-    <nav class="nav" aria-label="主导航">
-      <a{home_active} href="{_esc(links.home_href)}">首页</a>
-      <a{sources_active} href="{_esc(links.sources_href)}">按源浏览</a>
-      <a{browse_active} href="{_esc(links.browse_href)}">筛选与搜索</a>
+    <a class="site-title" href="{_esc(links.home_href)}">{_esc(t(lang, "site_title"))}</a>
+    <nav class="nav" aria-label="{_esc(t(lang, "nav_label"))}">
+      <a{home_active} href="{_esc(links.home_href)}">{_esc(t(lang, "nav_home"))}</a>
+      <a{sources_active} href="{_esc(links.sources_href)}">{_esc(t(lang, "nav_sources"))}</a>
+      <a{browse_active} href="{_esc(links.browse_href)}">{_esc(t(lang, "nav_browse"))}</a>
+      <a id="lang-switch" class="lang-switch" href="{_esc(switch_href)}" data-lang-base="{_esc(switch_href)}" hreflang="{_esc(switch_lang)}" lang="{_esc(switch_lang)}">{_esc(switch_label)}</a>
     </nav>
   </div>
 </header>
@@ -681,17 +776,29 @@ def _layout(
 """
 
 
-def _external_title(title: str, url: str) -> str:
+def _external_title(title: str, url: str, *, lang: str) -> str:
     href = safe_href(url)
     if href is None:
         return (
             '<span class="entry-title entry-title-plain" '
-            'title="不支持的链接协议">'
+            f'title="{_esc(t(lang, "unsupported"))}">'
             f"{_esc(title)}</span>"
         )
     return (
         f'<a class="entry-title" href="{_esc(href)}" '
         f'rel="noopener noreferrer">{_esc(title)}</a>'
+    )
+
+
+def _title_block(shown: TitleDisplay, url: str, *, lang: str) -> str:
+    title_html = _external_title(shown.primary, url, lang=lang)
+    if not shown.subtitle:
+        return f'<span class="entry-heading">{title_html}</span>'
+    return (
+        '<span class="entry-heading">'
+        f"{title_html}"
+        f'<span class="entry-original">{_esc(shown.subtitle)}</span>'
+        "</span>"
     )
 
 
@@ -716,6 +823,8 @@ def _timestamp_html(value: str | None) -> str:
 def _topics_html(
     verdict: Verdict | None,
     query_href: str,
+    *,
+    lang: str,
 ) -> str:
     if verdict is None or verdict.verdict != "keep":
         return ""
@@ -725,25 +834,36 @@ def _topics_html(
 
     def topic_link(topic: str) -> str:
         href = query_href + "tag=" + quote(topic, safe="")
-        return f'<a class="topic" href="{_esc(href)}">{_esc(topic)}</a>'
+        return (
+            f'<a class="topic" href="{_esc(href)}">'
+            f"{_esc(tag_label(topic, lang))}</a>"
+        )
 
     topics = "".join(topic_link(topic) for topic in names)
-    return f'<span class="topics" aria-label="主题">{topics}</span>'
+    label = t(lang, "topics_label")
+    return f'<span class="topics" aria-label="{_esc(label)}">{topics}</span>'
 
 
 def _entry_list_item(
     entry: EntryRecord,
     verdict: Verdict | None,
     *,
+    lang: str,
     source_link: tuple[str, str] | None = None,
     show_backfill: bool = False,
     query_href: str = ROOT_LINKS.browse_query_href,
 ) -> str:
     badges: list[str] = []
     if show_backfill and entry.backfill:
-        badges.append('<span class="badge badge-backfill">存量</span>')
+        badges.append(
+            '<span class="badge badge-backfill">'
+            f"{_esc(t(lang, 'badge_backfill'))}</span>"
+        )
     if verdict is None:
-        badges.append('<span class="badge badge-pending">未判定</span>')
+        badges.append(
+            '<span class="badge badge-pending">'
+            f"{_esc(t(lang, 'badge_pending'))}</span>"
+        )
 
     meta: list[str] = []
     if source_link is not None:
@@ -759,11 +879,12 @@ def _entry_list_item(
         )
     meta.append(_published_html(entry.published_at))
     meta_html = '<span class="sep">·</span>'.join(meta)
+    shown = _entry_title_view(entry, verdict, lang)
 
     return (
         '<li class="entry">'
-        f'<div class="entry-main">{_external_title(entry.title, entry.url)}'
-        f'{"".join(badges)}{_topics_html(verdict, query_href)}'
+        f'<div class="entry-main">{_title_block(shown, entry.url, lang=lang)}'
+        f'{"".join(badges)}{_topics_html(verdict, query_href, lang=lang)}'
         "</div>"
         f'<div class="entry-meta">{meta_html}</div>'
         "</li>"
@@ -771,44 +892,60 @@ def _entry_list_item(
 
 
 def _filtered_entry_item(
-    entry: EntryRecord, verdict: Verdict | None
+    entry: EntryRecord,
+    verdict: Verdict | None,
+    *,
+    lang: str,
 ) -> str:
     badges: list[str] = []
     if entry.backfill:
-        badges.append('<span class="badge badge-backfill">存量</span>')
+        badges.append(
+            '<span class="badge badge-backfill">'
+            f"{_esc(t(lang, 'badge_backfill'))}</span>"
+        )
     if entry.filter_reason is not None:
-        badges.append('<span class="badge badge-filtered">分类过滤</span>')
+        badges.append(
+            '<span class="badge badge-filtered">'
+            f"{_esc(t(lang, 'badge_filtered'))}</span>"
+        )
     if verdict is not None and verdict.verdict == "drop":
-        badges.append('<span class="badge badge-drop">LLM drop</span>')
+        badges.append(
+            '<span class="badge badge-drop">'
+            f"{_esc(t(lang, 'badge_drop'))}</span>"
+        )
 
     reasons: list[str] = []
     if entry.filter_reason is not None:
         reasons.append(
-            '<span class="reason reason-filter">分类过滤：'
+            '<span class="reason reason-filter">'
+            f"{_esc(t(lang, 'reason_filter'))}"
             f"<code>{_esc(entry.filter_reason)}</code></span>"
         )
     if verdict is not None and verdict.verdict == "drop":
         reason = verdict.reason or "—"
         reasons.append(
             '<span class="reason reason-verdict">'
-            f"LLM drop：{_esc(reason)}</span>"
+            f"{_esc(t(lang, 'reason_drop'))}{_esc(reason)}</span>"
         )
         details = []
         if verdict.model:
-            details.append(f"模型 {verdict.model}")
+            details.append(t(lang, "meta_model", model=verdict.model))
         if verdict.prompt_version:
-            details.append(f"prompt {verdict.prompt_version}")
+            details.append(
+                t(lang, "meta_prompt", version=verdict.prompt_version)
+            )
         if verdict.input_source:
-            details.append(f"输入 {verdict.input_source}")
+            details.append(t(lang, "meta_input", source=verdict.input_source))
         if details:
             reasons.append(
                 f'<span class="verdict-meta muted">'
                 f"{_esc(' · '.join(details))}</span>"
             )
 
+    shown = _entry_title_view(entry, verdict, lang)
     return (
         '<li class="entry entry-filtered">'
-        f'<div class="entry-main">{_external_title(entry.title, entry.url)}'
+        f'<div class="entry-main">{_title_block(shown, entry.url, lang=lang)}'
         f'{"".join(badges)}</div>'
         f'<div class="entry-meta">{_published_html(entry.published_at)}</div>'
         f'<div class="entry-reasons">{"".join(reasons)}</div>'
@@ -820,16 +957,18 @@ def _render_home(
     entries: Sequence[EntryRecord],
     views: Sequence[SourceView],
     verdicts: dict[str, Verdict],
+    *,
+    lang: str,
+    links: SiteLinks,
 ) -> str:
     info_by_id = {view.info.id: view.info for view in views}
     page_by_id = {view.info.id: view.page_name for view in views}
     parts: list[str] = [
-        "<h1>全部文章</h1>",
-        f'<p class="lede">共 {len(entries)} 篇 · 按发布时间倒序展示全部可见文章；'
-        "分类过滤与 LLM drop 条目在按源浏览页折叠展示。</p>",
+        f"<h1>{_esc(t(lang, 'home_h1'))}</h1>",
+        f'<p class="lede">{_esc(t(lang, "home_lede", count=len(entries)))}</p>',
     ]
     if not entries:
-        parts.append('<p class="empty">还没有可展示的条目。</p>')
+        parts.append(f'<p class="empty">{_esc(t(lang, "home_empty"))}</p>')
     else:
         items: list[str] = []
         for entry in entries:
@@ -839,41 +978,64 @@ def _render_home(
             source_href = (
                 f"./sources/{page_name}"
                 if page_name is not None
-                else "../index.html"
+                else links.home_href
             )
             items.append(
                 _entry_list_item(
                     entry,
                     verdicts.get(entry.url),
+                    lang=lang,
                     source_link=(source_name, source_href),
+                    query_href=links.browse_query_href,
                 )
             )
         parts.append(f'<ol class="entries">{"".join(items)}</ol>')
 
     return _layout(
-        title="工程博客聚合 · 首页",
-        links=ROOT_LINKS,
+        title=t(lang, "home_title"),
+        links=links,
         active="home",
+        lang=lang,
+        page="index.html",
         main_html="\n".join(parts),
     )
 
 
-def _freshness_html(metrics: FreshnessMetrics | None) -> str:
+def _freshness_text(metrics: FreshnessMetrics, lang: str) -> tuple[str, str]:
+    if lang != "en":
+        return metrics.status, metrics.detail
+    status = t(lang, FRESHNESS_STATUS_KEYS[metrics.status])
+    if metrics.latest_age_days is None:
+        detail = t(lang, "freshness_undated", count=metrics.entries_90d)
+    else:
+        detail = t(
+            lang,
+            "freshness_dated",
+            days=metrics.latest_age_days,
+            count=metrics.entries_90d,
+            avg=_format_average(metrics.average_interval_days),
+        )
+    return status, detail
+
+
+def _freshness_html(metrics: FreshnessMetrics | None, *, lang: str) -> str:
     if metrics is None:
         return '<span class="muted">—</span>'
-    detail = (
-        f' <span class="muted">{_esc(metrics.detail)}</span>'
-        if metrics.detail
-        else ""
+    status, detail = _freshness_text(metrics, lang)
+    detail_html = (
+        f' <span class="muted">{_esc(detail)}</span>' if detail else ""
     )
-    return f'<span class="freshness-status">{_esc(metrics.status)}</span>{detail}'
+    return (
+        f'<span class="freshness-status">{_esc(status)}</span>{detail_html}'
+    )
 
 
-def _error_html(view: SourceView) -> str:
+def _error_html(view: SourceView, *, lang: str) -> str:
     if view.last_error is None:
         return '<span class="muted">—</span>'
+    opener, closer = ("(", ")") if lang == "en" else ("（", "）")
     at = (
-        f' <span class="muted">（{_esc(view.last_error_at)}）</span>'
+        f' <span class="muted">{opener}{_esc(view.last_error_at)}{closer}</span>'
         if view.last_error_at
         else ""
     )
@@ -883,23 +1045,33 @@ def _error_html(view: SourceView) -> str:
 def _render_sources_index(
     views: Sequence[SourceView],
     *,
+    lang: str,
     links: SiteLinks,
 ) -> str:
     show_freshness = any(view.freshness is not None for view in views)
+    headers = "".join(
+        f"<th>{_esc(t(lang, key))}</th>"
+        for key in (
+            "col_source",
+            "col_latest",
+            "col_last_ok",
+            "col_last_error",
+        )
+    )
+    headers += f'<th class="num">{_esc(t(lang, "col_count"))}</th>'
+    if show_freshness:
+        headers += f"<th>{_esc(t(lang, 'col_freshness'))}</th>"
     parts: list[str] = [
-        "<h1>按源浏览</h1>",
-        f'<p class="lede">共 {len(views)} 个源。点击源名查看该源全部条目。</p>',
+        f"<h1>{_esc(t(lang, 'sources_h1'))}</h1>",
+        f'<p class="lede">{_esc(t(lang, "sources_lede", count=len(views)))}</p>',
         '<div class="table-wrap">',
         '<table class="source-table">',
-        "<thead><tr><th>源</th><th>最新文章</th><th>最近成功抓取</th>"
-        '<th>最近错误</th><th class="num">条目数</th>'
-        + ("<th>新鲜度</th>" if show_freshness else "")
-        + "</tr></thead>",
+        f"<thead><tr>{headers}</tr></thead>",
         "<tbody>",
     ]
     for view in views:
         freshness_cell = (
-            f'<td class="freshness">{_freshness_html(view.freshness)}</td>'
+            f'<td class="freshness">{_freshness_html(view.freshness, lang=lang)}</td>'
             if show_freshness
             else ""
         )
@@ -909,7 +1081,7 @@ def _render_sources_index(
             f"{_esc(view.info.name)}</a></td>"
             f"<td>{_published_html(view.latest_published_at)}</td>"
             f"<td>{_timestamp_html(view.last_ok_at)}</td>"
-            f'<td class="error-cell">{_error_html(view)}</td>'
+            f'<td class="error-cell">{_error_html(view, lang=lang)}</td>'
             f'<td class="num">{len(view.entries)}</td>'
             f"{freshness_cell}"
             "</tr>"
@@ -919,29 +1091,30 @@ def _render_sources_index(
             "</tbody>",
             "</table>",
             "</div>",
-            '<p class="note">「最近错误」显示最近一次失败抓取的原因；'
-            "之后即使抓取成功也会保留展示。</p>",
+            f'<p class="note">{_esc(t(lang, "sources_note"))}</p>',
         ]
     )
     return _layout(
-        title="工程博客聚合 · 按源浏览",
+        title=t(lang, "sources_title"),
         links=links,
         active="sources",
+        lang=lang,
+        page="sources/index.html",
         main_html="\n".join(parts),
     )
 
 
-def _source_links_html(info: SourceInfo) -> str:
+def _source_links_html(info: SourceInfo, *, lang: str) -> str:
     links: list[str] = []
     if info.homepage_url:
         links.append(
             f'<a href="{_esc(info.homepage_url)}" '
-            'rel="noopener noreferrer">主页</a>'
+            f'rel="noopener noreferrer">{_esc(t(lang, "link_home"))}</a>'
         )
     if info.feed_url and info.feed_url != info.homepage_url:
         links.append(
             f'<a href="{_esc(info.feed_url)}" '
-            'rel="noopener noreferrer">Feed / 入口</a>'
+            f'rel="noopener noreferrer">{_esc(t(lang, "link_feed"))}</a>'
         )
     if not links:
         return '<span class="muted">—</span>'
@@ -951,34 +1124,38 @@ def _source_links_html(info: SourceInfo) -> str:
 def _render_source_page(
     view: SourceView,
     verdicts: dict[str, Verdict],
+    *,
+    lang: str,
+    links: SiteLinks,
 ) -> str:
     info = view.info
     parts: list[str] = [
-        '<p class="breadcrumb"><a href="../index.html">首页</a> / '
-        '<a href="./index.html">按源浏览</a> / '
+        '<p class="breadcrumb">'
+        f'<a href="{_esc(links.home_href)}">{_esc(t(lang, "nav_home"))}</a> / '
+        f'<a href="{_esc(links.sources_href)}">{_esc(t(lang, "nav_sources"))}</a> / '
         f"{_esc(info.name)}</p>",
         f"<h1>{_esc(info.name)}</h1>",
         '<dl class="source-meta">',
-        '<div><dt>链接</dt>'
-        f"<dd>{_source_links_html(info)}</dd></div>",
-        '<div><dt>最新文章</dt>'
+        f'<div><dt>{_esc(t(lang, "meta_links"))}</dt>'
+        f"<dd>{_source_links_html(info, lang=lang)}</dd></div>",
+        f'<div><dt>{_esc(t(lang, "meta_latest"))}</dt>'
         f"<dd>{_published_html(view.latest_published_at)}</dd></div>",
-        '<div><dt>最近成功抓取</dt>'
+        f'<div><dt>{_esc(t(lang, "meta_last_ok"))}</dt>'
         f"<dd>{_timestamp_html(view.last_ok_at)}</dd></div>",
-        '<div><dt>最近错误</dt>'
-        f'<dd class="error-cell">{_error_html(view)}</dd></div>',
-        '<div><dt>条目总数</dt>'
+        f'<div><dt>{_esc(t(lang, "meta_last_error"))}</dt>'
+        f'<dd class="error-cell">{_error_html(view, lang=lang)}</dd></div>',
+        f'<div><dt>{_esc(t(lang, "meta_count"))}</dt>'
         f'<dd class="num">{len(view.entries)}</dd></div>',
     ]
     if view.freshness is not None:
         parts.append(
-            "<div><dt>新鲜度</dt>"
-            f"<dd>{_freshness_html(view.freshness)}</dd></div>"
+            f'<div><dt>{_esc(t(lang, "meta_freshness"))}</dt>'
+            f"<dd>{_freshness_html(view.freshness, lang=lang)}</dd></div>"
         )
     parts.extend(
         [
             "</dl>",
-            '<h2 class="section-title">条目</h2>',
+            f'<h2 class="section-title">{_esc(t(lang, "section_entries"))}</h2>',
         ]
     )
 
@@ -987,97 +1164,111 @@ def _render_source_page(
             _entry_list_item(
                 entry,
                 verdicts.get(entry.url),
+                lang=lang,
                 show_backfill=True,
-                query_href=SOURCES_LINKS.browse_query_href,
+                query_href=links.browse_query_href,
             )
             for entry in view.visible_entries
         )
         parts.append(f'<ol class="entries">{items}</ol>')
     else:
-        parts.append('<p class="empty">暂无可见条目。</p>')
+        parts.append(f'<p class="empty">{_esc(t(lang, "empty_visible"))}</p>')
 
     parts.append('<details class="filtered">')
     parts.append(
-        f"<summary>已过滤条目（{len(view.filtered_entries)}）</summary>"
+        "<summary>"
+        f"{_esc(t(lang, 'filtered_summary', count=len(view.filtered_entries)))}"
+        "</summary>"
     )
     parts.append('<div class="filtered-body">')
     if view.filtered_entries:
         items = "".join(
-            _filtered_entry_item(entry, verdicts.get(entry.url))
+            _filtered_entry_item(
+                entry, verdicts.get(entry.url), lang=lang
+            )
             for entry in view.filtered_entries
         )
         parts.append(f'<ol class="entries">{items}</ol>')
     else:
-        parts.append('<p class="muted">暂无已过滤条目。</p>')
+        parts.append(
+            f'<p class="muted">{_esc(t(lang, "empty_filtered"))}</p>'
+        )
     parts.append("</div>")
     parts.append("</details>")
 
     return _layout(
-        title=f"工程博客聚合 · {info.name}",
-        links=SOURCES_LINKS,
+        title=t(lang, "source_title", name=info.name),
+        links=links,
         active="sources",
+        lang=lang,
+        page=f"sources/{view.page_name}",
         main_html="\n".join(parts),
     )
 
 
-BROWSE_HTML = _layout(
-    title="工程博客聚合 · 筛选与搜索",
-    links=ROOT_LINKS,
-    active="browse",
-    main_html="""\
-<h1>筛选与搜索</h1>
-<p class="lede">按关键词、标签、分类、来源、存量与判定状态组合筛选全站可见条目。</p>
-<noscript><p class="empty">本页需要 JavaScript 加载索引并渲染结果；首页与按源浏览页无需 JavaScript。</p></noscript>
+def _render_browse(lang: str, links: SiteLinks) -> str:
+    main_html = f"""\
+<h1>{_esc(t(lang, "browse_h1"))}</h1>
+<p class="lede">{_esc(t(lang, "browse_lede"))}</p>
+<noscript><p class="empty">{_esc(t(lang, "noscript"))}</p></noscript>
 <form class="browse-panel" id="browse-form" autocomplete="off">
   <div class="field">
-    <label for="browse-q">关键词</label>
-    <input id="browse-q" name="q" type="search" placeholder="标题、来源名、标签或分类">
+    <label for="browse-q">{_esc(t(lang, "label_q"))}</label>
+    <input id="browse-q" name="q" type="search" placeholder="{_esc(t(lang, "ph_q"))}">
   </div>
   <div class="field-row">
     <div class="field">
-      <label for="browse-tag">标签</label>
-      <input id="browse-tag" name="tag" type="search" list="browse-tag-list" placeholder="全部标签">
+      <label for="browse-tag">{_esc(t(lang, "label_tag"))}</label>
+      <input id="browse-tag" name="tag" type="search" list="browse-tag-list" placeholder="{_esc(t(lang, "ph_tag"))}">
       <datalist id="browse-tag-list"></datalist>
-      <div class="chip-row" id="browse-tag-chips" aria-label="热门标签"></div>
+      <div class="chip-row" id="browse-tag-chips" aria-label="{_esc(t(lang, "aria_tags"))}"></div>
     </div>
     <div class="field">
-      <label for="browse-category">分类</label>
-      <input id="browse-category" name="category" type="search" list="browse-category-list" placeholder="全部分类">
+      <label for="browse-category">{_esc(t(lang, "label_category"))}</label>
+      <input id="browse-category" name="category" type="search" list="browse-category-list" placeholder="{_esc(t(lang, "ph_category"))}">
       <datalist id="browse-category-list"></datalist>
-      <div class="chip-row" id="browse-category-chips" aria-label="热门分类"></div>
+      <div class="chip-row" id="browse-category-chips" aria-label="{_esc(t(lang, "aria_categories"))}"></div>
     </div>
   </div>
   <div class="field-row">
     <div class="field">
-      <label for="browse-source">来源</label>
+      <label for="browse-source">{_esc(t(lang, "label_source"))}</label>
       <select id="browse-source" name="source"></select>
     </div>
     <div class="field">
-      <label for="browse-status">判定状态</label>
+      <label for="browse-status">{_esc(t(lang, "label_status"))}</label>
       <select id="browse-status" name="status">
-        <option value="all">全部</option>
-        <option value="keep">仅 keep</option>
-        <option value="pending">仅未判定</option>
+        <option value="all">{_esc(t(lang, "status_all"))}</option>
+        <option value="keep">{_esc(t(lang, "status_keep"))}</option>
+        <option value="pending">{_esc(t(lang, "status_pending"))}</option>
       </select>
     </div>
     <div class="field field-check">
-      <label for="browse-backfill"><input id="browse-backfill" name="backfill" type="checkbox" checked> 包含存量</label>
+      <label for="browse-backfill"><input id="browse-backfill" name="backfill" type="checkbox" checked> {_esc(t(lang, "label_backfill"))}</label>
     </div>
   </div>
   <div class="browse-actions">
-    <button type="button" id="browse-reset">清除筛选</button>
+    <button type="button" id="browse-reset">{_esc(t(lang, "reset"))}</button>
   </div>
 </form>
-<div class="browse-status" id="browse-status-bar" role="status">正在加载索引…</div>
+<div class="browse-status" id="browse-status-bar" role="status">{_esc(t(lang, "loading"))}</div>
 <ol class="entries" id="browse-results"></ol>
-<div class="browse-more-wrap"><button type="button" id="browse-more" hidden>加载更多</button></div>
-""",
-    footer="纯静态托管 · 筛选与搜索页由原生 JavaScript 驱动 · 由 blog-aggregator 生成",
-    extra_body='<script src="./browse.js" defer></script>\n',
-)
+<div class="browse-more-wrap"><button type="button" id="browse-more" hidden>{_esc(t(lang, "more"))}</button></div>
+"""
+    return _layout(
+        title=t(lang, "browse_title"),
+        links=links,
+        active="browse",
+        lang=lang,
+        page="browse.html",
+        main_html=main_html,
+        footer=t(lang, "footer_browse"),
+        extra_body=f'<script src="{browse_script_src(lang)}" defer></script>\n',
+    )
 
 
-BROWSE_JS = r"""(function () {
+
+_BROWSE_JS_TEMPLATE = r"""(function () {
   "use strict";
 
   var PAGE_SIZE = 100;
@@ -1086,6 +1277,8 @@ BROWSE_JS = r"""(function () {
   var FLAG_PENDING = 2;
   var FLAG_KEEP = 4;
   var SAFE_URL = /^https?:\/\//i;
+  var TAG_EN = __TAG_EN_JSON__;
+  var UI = __UI_JSON__;
 
   var form = document.getElementById("browse-form");
   var fields = {
@@ -1113,6 +1306,46 @@ BROWSE_JS = r"""(function () {
     return String(value || "").trim().split(/\s+/).filter(Boolean).join(" ").toLowerCase();
   }
 
+  function pageLang() {
+    var node = document.documentElement;
+    var lang = node && node.lang ? String(node.lang) : "";
+    return lang.toLowerCase().indexOf("en") === 0 ? "en" : "zh";
+  }
+
+  var LANG = pageLang();
+  var COPY = UI[LANG] || UI.zh;
+
+  function tr(key) {
+    if (COPY && COPY[key]) { return COPY[key]; }
+    return UI.zh && UI.zh[key] ? UI.zh[key] : "";
+  }
+
+  function format(template, values) {
+    return String(template).replace(/\{(\w+)\}/g, function (_match, key) {
+      return values[key] === undefined || values[key] === null ? "" : String(values[key]);
+    });
+  }
+
+  var TAG_CANON_FOLD = {};
+  var TAG_EN_FOLD = {};
+  Object.keys(TAG_EN).forEach(function (canon) {
+    TAG_CANON_FOLD[normalize(canon)] = canon;
+    if (TAG_EN[canon]) { TAG_EN_FOLD[normalize(TAG_EN[canon])] = canon; }
+  });
+
+  function tagCanonical(value) {
+    var key = normalize(value);
+    if (!key) { return ""; }
+    if (TAG_CANON_FOLD[key]) { return TAG_CANON_FOLD[key]; }
+    if (TAG_EN_FOLD[key]) { return TAG_EN_FOLD[key]; }
+    return "";
+  }
+
+  function tagDisplay(canon) {
+    if (!canon) { return ""; }
+    return LANG === "en" ? (TAG_EN[canon] || canon) : canon;
+  }
+
   function element(tag, className, text) {
     var node = document.createElement(tag);
     if (className) { node.className = className; }
@@ -1124,17 +1357,33 @@ BROWSE_JS = r"""(function () {
     while (node.firstChild) { node.removeChild(node.firstChild); }
   }
 
-  function decodeName(value, table) {
+  function matchIndex(table, text, kind) {
+    var key = normalize(text);
+    var index;
+    for (index = 0; index < table.length; index += 1) {
+      if (normalize(table[index][0]) === key) { return index; }
+    }
+    if (kind !== "tag") { return -1; }
+    var canon = tagCanonical(text);
+    if (!canon) { return -1; }
+    var folded = normalize(tagDisplay(canon));
+    for (index = 0; index < table.length; index += 1) {
+      if (normalize(table[index][0]) === folded) { return index; }
+    }
+    return -1;
+  }
+
+  function decodeName(value, table, kind) {
     var label = normalize(value);
     if (!label) { return ""; }
-    for (var index = 0; index < table.length; index += 1) {
-      if (normalize(table[index][0]) === label) { return table[index][0]; }
-    }
+    var exact = matchIndex(table, value, kind);
+    if (exact >= 0) { return table[exact][0]; }
     if (/[;,]/.test(value)) {
       return value.split(/[;,]/).map(function (part) {
         var norm = normalize(part);
         if (!norm) { return ""; }
-        return decodeName(part, table) || part.trim();
+        var found = matchIndex(table, part, kind);
+        return found >= 0 ? table[found][0] : part.trim();
       }).filter(Boolean).join(", ");
     }
     return String(value).trim();
@@ -1154,8 +1403,8 @@ BROWSE_JS = r"""(function () {
 
   function applyState(state) {
     fields.q.value = state.q;
-    fields.tag.value = state.tag ? decodeName(state.tag, tags) : "";
-    fields.category.value = state.category ? decodeName(state.category, categories) : "";
+    fields.tag.value = state.tag ? decodeName(state.tag, tags, "tag") : "";
+    fields.category.value = state.category ? decodeName(state.category, categories, "category") : "";
     fields.source.value = state.source;
     fields.status.value = ["all", "keep", "pending"].indexOf(state.status) >= 0
       ? state.status : "all";
@@ -1173,10 +1422,18 @@ BROWSE_JS = r"""(function () {
     };
   }
 
+  function syncLangSwitch() {
+    var link = document.getElementById("lang-switch");
+    if (!link || !link.getAttribute) { return; }
+    var base = link.getAttribute("data-lang-base");
+    if (!base) { return; }
+    link.href = base + (window.location.search || "") + (window.location.hash || "");
+  }
+
   function syncUrl(state) {
     var params = new URLSearchParams();
     if (state.q) { params.set("q", state.q); }
-    if (state.tag) { params.set("tag", state.tag); }
+    if (state.tag) { params.set("tag", tagCanonical(state.tag) || state.tag); }
     if (state.category) { params.set("category", state.category); }
     if (state.source) { params.set("source", state.source); }
     if (state.status !== "all") { params.set("status", state.status); }
@@ -1184,14 +1441,7 @@ BROWSE_JS = r"""(function () {
     var query = params.toString();
     window.history.replaceState(null, "", window.location.pathname +
       (query ? "?" + query : "") + window.location.hash);
-  }
-
-  function matchIndex(table, text) {
-    var key = normalize(text);
-    for (var index = 0; index < table.length; index += 1) {
-      if (normalize(table[index][0]) === key) { return index; }
-    }
-    return -1;
+    syncLangSwitch();
   }
 
   function hasAll(indices, wanted) {
@@ -1229,6 +1479,7 @@ BROWSE_JS = r"""(function () {
   function appendEntry(entry, list) {
     var item = element("li", "entry");
     var main = element("div", "entry-main");
+    var heading = element("span", "entry-heading");
     var url = entry[1];
     var title;
     if (SAFE_URL.test(url)) {
@@ -1237,13 +1488,17 @@ BROWSE_JS = r"""(function () {
       title.rel = "noopener noreferrer";
     } else {
       title = element("span", "entry-title entry-title-plain", entry[0]);
-      title.title = "不支持的链接协议";
+      title.title = tr("unsupported");
     }
-    main.appendChild(title);
-    if (entry[4] & FLAG_BACKFILL) { appendBadge(main, "badge-backfill", "存量"); }
-    if (entry[4] & FLAG_PENDING) { appendBadge(main, "badge-pending", "未判定"); }
+    heading.appendChild(title);
+    if (entry[7]) {
+      heading.appendChild(element("span", "entry-original", entry[7]));
+    }
+    main.appendChild(heading);
+    if (entry[4] & FLAG_BACKFILL) { appendBadge(main, "badge-backfill", tr("backfill")); }
+    if (entry[4] & FLAG_PENDING) { appendBadge(main, "badge-pending", tr("pending")); }
     var topics = element("span", "topics");
-    topics.setAttribute("aria-label", "主题");
+    topics.setAttribute("aria-label", tr("topics"));
     entry[5].forEach(function (index) {
       var name = tags[index][0];
       appendChip(topics, "topic", name, function () { setTag(name); });
@@ -1288,15 +1543,15 @@ BROWSE_JS = r"""(function () {
     return end;
   }
 
-  function wordsFor(value, table) {
+  function wordsFor(value, table, kind) {
     if (!normalize(value)) { return []; }
-    var exact = matchIndex(table, value);
+    var exact = matchIndex(table, value, kind);
     if (exact >= 0) { return [exact]; }
     var parts = value.split(/[;,]/);
     var valid = [];
     for (var index = 0; index < parts.length; index += 1) {
       if (!normalize(parts[index])) { continue; }
-      var found = matchIndex(table, parts[index]);
+      var found = matchIndex(table, parts[index], kind);
       if (found < 0) { return null; }
       valid.push(found);
     }
@@ -1311,17 +1566,17 @@ BROWSE_JS = r"""(function () {
 
   function setStatus(total) {
     statusBar.textContent = total
-      ? "共命中 " + total + " 条 / 已显示 " + visibleCount + " 条"
-      : "无匹配条目，试试清除筛选条件。";
+      ? format(tr("hit"), { total: total, shown: visibleCount })
+      : tr("empty");
     moreButton.hidden = visibleCount >= total;
-    moreButton.textContent = "加载更多（剩余 " + (total - visibleCount) + " 条）";
+    moreButton.textContent = format(tr("more"), { left: total - visibleCount });
   }
 
   function render() {
     var state = currentState();
     syncUrl(state);
-    var tagWords = wordsFor(state.tag, tags);
-    var catWords = wordsFor(state.category, categories);
+    var tagWords = wordsFor(state.tag, tags, "tag");
+    var catWords = wordsFor(state.category, categories, "category");
     currentMatched = tagWords === null || catWords === null
       ? [] : matchedEntries(state, tagWords, catWords);
     clear(results);
@@ -1340,11 +1595,14 @@ BROWSE_JS = r"""(function () {
   }
 
   function fillOptions() {
-    var all = element("option", "", "全部来源");
+    var all = element("option", "", tr("allSources"));
     all.value = "";
     fields.source.appendChild(all);
     sources.forEach(function (source) {
-      var option = element("option", "", source[1] + "（" + source[3] + "）");
+      var option = element("option", "", format(tr("sourceOption"), {
+        name: source[1],
+        count: source[3]
+      }));
       option.value = source[0];
       fields.source.appendChild(option);
     });
@@ -1371,10 +1629,17 @@ BROWSE_JS = r"""(function () {
     var counts = {};
     searchTexts = entries.map(function (entry) {
       counts[entry[3]] = (counts[entry[3]] || 0) + 1;
+      var tagText = entry[5].map(function (index) {
+        var name = tags[index][0];
+        var canon = tagCanonical(name) || name;
+        return [name, canon, TAG_EN[canon] || ""].join(" ");
+      }).join(" ");
       return normalize([
         entry[0],
+        entry[7] || "",
+        entry[8] || "",
         sources[entry[3]][1],
-        entry[5].map(function (index) { return tags[index][0]; }).join(" "),
+        tagText,
         entry[6].map(function (index) { return categories[index][0]; }).join(" ")
       ].join(" "));
     });
@@ -1403,11 +1668,23 @@ BROWSE_JS = r"""(function () {
     if (!response.ok) { throw new Error("HTTP " + response.status); }
     return response.json();
   }).then(init).catch(function (error) {
-    statusBar.textContent = "索引加载失败：" + error.message;
+    statusBar.textContent = tr("loadError") + error.message;
   });
 })();
 """
 
+
+def _browse_js_source() -> str:
+    tag_en = json.dumps(TAG_LABELS_EN, ensure_ascii=False, separators=(",", ":"))
+    ui = json.dumps(browse_js_messages(), ensure_ascii=False, separators=(",", ":"))
+    return (
+        _BROWSE_JS_TEMPLATE.replace("__TAG_EN_JSON__", tag_en).replace(
+            "__UI_JSON__", ui
+        )
+    )
+
+
+BROWSE_JS = _browse_js_source()
 
 STYLE_CSS = """\
 :root {
@@ -1517,6 +1794,25 @@ a:hover {
   text-decoration: none;
 }
 
+.nav a.lang-switch {
+  margin-left: 0.25rem;
+  padding: 0.05rem 0.5rem;
+  border: 1px solid var(--border);
+  border-bottom-color: var(--border);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+.nav a.lang-switch:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
 main {
   padding-block: 2rem 3rem;
 }
@@ -1567,6 +1863,21 @@ h1 {
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.45rem;
+}
+
+.entry-heading {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 16rem;
+  min-width: min(100%, 12rem);
+  max-width: 100%;
+}
+
+.entry-original {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.35;
 }
 
 .entry-title {

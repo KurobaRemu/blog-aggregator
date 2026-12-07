@@ -347,7 +347,7 @@ def test_run_judge_is_resumable_and_skips_imported_backfill(
         assert record["verdict"] == "keep"
         assert 1 <= len(record["topics"]) <= 3
         assert record["model"] == "fake-model"
-        assert record["prompt_version"] == "v2"
+        assert record["prompt_version"] == "v3"
         assert record["input_source"] == "article"
         assert record["judged_at"]
     assert all("imported.example" not in prompt for prompt in fake.calls)
@@ -1024,7 +1024,7 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
     assert page.index(drop.title) > details_at
     assert "产品发布公告" in page
     assert "fake-model" in page
-    assert "v2" in page
+    assert "v3" in page
     assert "输入 feed" in page
 
 
@@ -1171,10 +1171,28 @@ def test_prompt_locks_canonical_tags() -> None:
     from blog_aggregator.judge import PROMPT_VERSION, SYSTEM_PROMPT
     from blog_aggregator.taxonomy import CANONICAL_TAGS
 
-    assert PROMPT_VERSION == "v2"
+    assert PROMPT_VERSION == "v3"
     assert "禁止自造词" in SYSTEM_PROMPT
+    assert "title_zh" in SYSTEM_PROMPT
+    assert "title_en" in SYSTEM_PROMPT
     for tag in CANONICAL_TAGS:
         assert tag in SYSTEM_PROMPT
+
+
+def test_parse_keeps_optional_title_translations() -> None:
+    decision = parse_judge_response(
+        '{"verdict":"keep","reason":"内核细节充分","topics":["PostgreSQL"],'
+        '"title_zh":"  PostgreSQL 的缓冲管理  ","title_en": 12}',
+        input_source="feed",
+    )
+    assert decision.title_zh == "PostgreSQL 的缓冲管理"
+    assert decision.title_en is None
+    omitted = parse_judge_response(
+        '{"verdict":"drop","reason":"发布公告","topics":["软件工程"]}',
+        input_source="article",
+    )
+    assert omitted.title_zh is None
+    assert omitted.title_en is None
 
 
 def test_existing_verdict_is_not_rejudged_when_prompt_changes(
@@ -1233,7 +1251,7 @@ def test_existing_verdict_is_not_rejudged_when_prompt_changes(
     assert result.candidates == 0
     assert result.written == 0
     assert fake.calls == []
-    assert result.prompt_version == "v2"
+    assert result.prompt_version == "v3"
     stored = load_verdicts(verdicts_path)
     assert stored["https://legacy.example/kept"].prompt_version == "v1"
     assert stored["https://legacy.example/kept"].topics == ("自定义旧标签",)

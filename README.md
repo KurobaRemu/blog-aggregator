@@ -96,18 +96,19 @@ blog-aggregate import-opml engineering_blogs.opml \
 blog-aggregate build --db data/entries.db --out site
 ```
 
-可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`。`--sources PATH` 可切换源配置。
+可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`，以及可选的 `title_zh`、`title_en`。`--sources PATH` 可切换源配置。
 
-输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览；只有筛选与搜索页加载站内零依赖的原生 JS：
+输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览。根路径是中文站，`en/` 是完整英文站。`style.css` 和 `browse.js` 只放在站点根；只有筛选页加载这份站内零依赖的原生 JS：
 
-- `index.html`：单一 `<ol class="entries">` 扁平列表、无分页、零 `<script>`，展示全部可见条目（含 `backfill=1`，排除 `filter_reason IS NOT NULL` 与 LLM `drop`）。按 `published_at DESC` 排序（非空发布时间在前），同发布时间或均缺失时按 `first_seen_at DESC`，最后按 `url ASC` 稳定排序。标题「全部文章」，副标题给出篇数与口径；未判定条目带「未判定」标记，`keep` 条目显示最多 3 个可点击的标准主题标签，首页不贴「存量」badge。
-- `browse.html` + `browse.js` + `browse-index.json`：筛选与搜索单页。首页与按源页的主题标签、分类链接跳转到 `browse.html?tag=...` / `browse.html?category=...`；`browse.js` 用 `document.createElement` 与 `textContent` 安全渲染，外链只放行 `http`/`https`，不引入任何第三方依赖。支持关键词（标题 / 来源名 / 标签 / 分类）、标签、分类、来源、存量、判定状态的逻辑与组合筛选，条件实时同步到 URL 查询参数并可分享还原；热门标签 / 分类快捷 chip 与全量词表检索选择，每批 100 条分批加载。
-- `browse-index.json`：紧凑词典编码，`version`、`sources`、`tags`、`categories`、`entries`；仅收录可见条目（`filter_reason IS NULL`、未判 `drop`，含 `backfill=1`），按发布时间倒序。`tags` 只收 `keep` 的 `topics`，构建时经 `normalize_topics()` 归到 58 个标准标签并丢弃词表外写法；`categories` 仍按大小写与空白归一、展示最常见原始写法。非法协议 URL 置空串。
-- `sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。
-- `sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」标记）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」中并附理由。
-- `style.css`：响应式排版、筛选面板、快捷 chip、状态栏与「加载更多」按钮，移动端可读。
+- `index.html` 与 `en/index.html`：单一 `<ol class="entries">` 扁平列表、无分页、零 `<script>`，展示全部可见条目（含 `backfill=1`，排除 `filter_reason IS NOT NULL` 与 LLM `drop`）。按 `published_at DESC` 排序（非空发布时间在前），同发布时间或均缺失时按 `first_seen_at DESC`，最后按 `url ASC` 稳定排序。中文标题是「全部文章」，英文是 “All posts”。未判定条目带「未判定」/ Pending。`keep` 条目显示最多 3 个可点击的标准主题标签，首页不贴「存量」/ Archived。
+- 标题展示：中文站里，英文原题用中文译题做主链接，并在下方小字附原题；原题本身是中文，或还没有译文时，只显示原题。英文站直接显示英文原题；中文原题显示 `title_en`，没有则回退原题。
+- `browse.html`、`en/browse.html` 和各自的 `browse-index.json`：筛选与搜索。英文页的脚本是 `../browse.js`。主题标签和分类链接跳到同语言的 `browse.html?tag=...` / `browse.html?category=...`，`tag` 参数始终是 58 个标准标签的规范 key。`browse.js` 用 `document.createElement` 与 `textContent` 安全渲染，外链只放行 `http`/`https`。关键词同时匹配主标题、小字原题、另一种语言的附加文本、来源名、标签和分类。标签参数接受规范 key、中文名或英文名，大小写和空白会归一，再写回规范 key。筛选变化会同步到 URL，并把同一 query 接到语言开关上。热门 chip、全量词表、每批 100 条和空态文案都随语言切换。
+- `browse-index.json`：`version` 为 2，顶层仍是 `sources`、`tags`、`categories`、`entries`。只收录可见条目。中文索引的标签展示名是规范 key，英文索引用英文展示名。每条 9 列：主标题、url、日期、源下标、flags、标签下标、分类下标、小字原题、搜索附加文本。flags 为 `1` 存量、`2` 未判定、`4` keep。非法协议 URL 置空串。
+- `sources/index.html` 与 `en/sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。英文页的四态是 Feed down、Likely inactive、Infrequent、Active。
+- `sources/<source_id>.html` 与 `en/sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」/ Archived）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」/ Filtered 中。理由正文不翻译。
+- `style.css`：响应式排版、语言开关、译题小字、筛选面板、快捷 chip、状态栏与「加载更多」按钮，移动端可读。
 
-页面全部使用相对链接（`./style.css`、`./sources/...`、`./browse.html`、`../index.html`），不依赖站点根路径。全站导航统一为「首页」「按源浏览」「筛选与搜索」；`index.html` 与 `sources/` 保持零 `<script>`，`browse.html` 提供 `<noscript>` 降级提示。构建时会清除 `out_dir` 中残留的 `tags/` 与 `categories/` 目录。
+页面全部使用相对链接（中文站 `./style.css`、`./sources/...`、`./en/index.html`；英文站 `../style.css`、`../index.html`），不依赖站点根路径。导航在中文站是「首页」「按源浏览」「筛选与搜索」，英文站是 Home、Sources、Browse，旁边是 `EN` 或「中文」。`index.html` 与 `sources/` 两种语言都保持零 `<script>`，`browse.html` 提供 `<noscript>` 降级提示。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/` 目录。
 
 每个源显示最近一篇距今天数、近 90 天篇数和平均发文间隔，状态规则：
 
@@ -120,7 +121,7 @@ LLM 判定队列通过 `Store.judge_candidates(sources)` 排除分类过滤、�
 
 ## 本机 LLM 判定
 
-`judge` 从 magpie 的 OpenAI 兼容接口 `http://127.0.0.1:3425/v1` 调用默认模型 `workbuddy/hy4flash`。每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。提示词版本是 `v2`：`topics` 必须从 `taxonomy.py` 的 58 个标准标签里原样选择，别名会归一，全不在词表内则整条重试。续判按 `url`，不因提示词版本变化重判已有记录。
+`judge` 从 magpie 的 OpenAI 兼容接口 `http://127.0.0.1:3425/v1` 调用默认模型 `workbuddy/hy4flash`。每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。提示词版本是 `v3`：`topics` 必须从 `taxonomy.py` 的 58 个标准标签里原样选择，别名会归一，全不在词表内则整条重试。非中文原题同时给 `title_zh`，中文原题给 `title_en`；译文为空或非法时丢掉译文，保留判定。续判按 `url`，不因提示词版本变化重判已有记录。
 
 本地文件模式：
 
@@ -146,14 +147,14 @@ blog-aggregate judge \
 可用参数还有 `--model`、`--base-url`、`--concurrency`、`--remote`、`--branch`；默认 4 路并发。每条成功结果立即追加并 flush 到 JSONL：
 
 ```json
-{"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["数据库","存储"],"model":"workbuddy/hy4flash","prompt_version":"v2","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
+{"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["数据库","PostgreSQL"],"title_zh":"可选的中文译题","model":"workbuddy/hy4flash","prompt_version":"v3","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
 ```
 
 JSONL 按 `url` 增量续跑：已写入的条目不会再判；单条调用或 JSON 解析失败只计入错误、不写行，下次重试。启动前先探测 magpie；连接失败或 5xx 时命令以退出码 2 结束，不提交、不推送。`drop` 的条目保留在库中，只在站点中折叠展示。
 
 ## 标签词表与存量清洗
 
-标准标签与别名的唯一真相源是 `src/blog_aggregator/taxonomy.py`（8 组、58 个标签）。`normalize_topics()` 按空白折叠、大小写和别名归并，丢弃词表外标签，保序去重，默认最多 3 个。`judge` 与 `build` 都走这条路径。
+标准标签与别名的唯一真相源是 `src/blog_aggregator/taxonomy.py`（8 组、58 个标签）。`normalize_topics()` 按空白折叠、大小写和别名归并，丢弃词表外标签，保序去重，默认最多 3 个。`judge` 与 `build` 都走这条路径。`TAG_LABELS_EN` 给每个标准标签一个英文展示名；URL 和 `topics` 仍写规范 key。`tag_label()` 按语言取展示名，`resolve_tag_query()` 把规范 key、中文名或英文名还原成 key。
 
 存量 `verdicts.jsonl` 用一次性命令清洗：先按词表和别名确定性归并，未命中的旧标签按每批 80–100 个并发请求本机 magpie 映射到标准标签或 `null`，映射值再经词表校验。只改每行的 `topics`。清洗后 `topics` 变空的 `keep` 会结合 `entries.db` 的标题、摘要和原理由补打 1–3 个标准标签。magpie 不可达时命令以退出码 2 结束，不改写文件。
 
@@ -165,6 +166,18 @@ blog-aggregate clean-tags \
 ```
 
 完整映射表默认写到 `verdicts.jsonl` 旁的 `tag-mapping.json`。`--concurrency` 默认 4，`--batch-size` 必须在 80–100。该命令不推送。
+
+## 标题译文
+
+`translate-titles` 给已有 `keep` 补标题，不改判定。原题不含汉字时补 `title_zh`，含汉字时补 `title_en`。已经有非空译文的条目会跳过，所以可以中断后续跑。
+
+```bash
+blog-aggregate translate-titles \
+  --verdicts data-branch/verdicts.jsonl \
+  --db data-branch/entries.db
+```
+
+默认模型 `workbuddy/hy4flash`，`--concurrency` 默认 8，`--batch-size` 默认 16。回写只新增或更新 `title_zh` / `title_en`，行数、顺序和既有判定字段保持不变。magpie 不可达时退出码 2，不改文件。该命令不推送。
 
 ## 判定评测
 

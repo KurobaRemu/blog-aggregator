@@ -76,6 +76,7 @@ const ids = {
   "browse-reset": "button", "browse-tag-list": "datalist",
   "browse-category-list": "datalist", "browse-tag-chips": "div",
   "browse-category-chips": "div",
+  "lang-switch": "a",
 };
 const registry = {};
 for (const [id, tag] of Object.entries(ids)) {
@@ -84,6 +85,8 @@ for (const [id, tag] of Object.entries(ids)) {
   registry[id] = node;
 }
 registry["browse-backfill"].type = "checkbox";
+registry["lang-switch"].setAttribute("data-lang-base", "./en/browse.html");
+registry["lang-switch"].setAttribute("href", "./en/browse.html");
 const root = new Node("body");
 Object.values(registry).forEach((node) => root.appendChild(node));
 global.document = {
