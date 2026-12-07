@@ -157,6 +157,18 @@ BRAND_DOMAIN_OVERRIDES: dict[str, str] = {
     "medium": "medium.com",
     "csc-it-center-for-science-cloud-team": "csc.fi",
     "daily-js": "medium.com",
+    "openai-engineering": "openai.com",
+    "anthropic-engineering": "anthropic.com",
+    "google-deepmind": "deepmind.google",
+    "huggingface": "huggingface.co",
+    "langchain": "langchain.com",
+    "cursor": "cursor.com",
+    "vercel": "vercel.com",
+    "fly-io": "fly.io",
+    "clickhouse": "clickhouse.com",
+    "tigerbeetle": "tigerbeetle.com",
+    "supabase": "supabase.com",
+    "planetscale": "planetscale.com",
 }
 
 GENERIC_HOST_SUFFIXES = (

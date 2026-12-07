@@ -13,7 +13,9 @@ from blog_aggregator.models import Entry
 from blog_aggregator.net import client, fetch
 from blog_aggregator.pages import (
     collect_mimo,
+    parse_anthropic,
     parse_baidu,
+    parse_cursor,
     parse_jdcloud,
     parse_linkedin,
     parse_mimo_js,
@@ -59,6 +61,8 @@ class Source:
 PARSER_REGISTRY: dict[str, Callable[[bytes], list[Entry]]] = {
     "parse_uber": parse_uber,
     "parse_linkedin": parse_linkedin,
+    "parse_anthropic": parse_anthropic,
+    "parse_cursor": parse_cursor,
     "parse_volcengine": parse_volcengine,
     "parse_oceanbase": parse_oceanbase,
     "parse_jdcloud": parse_jdcloud,

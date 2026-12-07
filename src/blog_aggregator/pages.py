@@ -3,6 +3,7 @@
 import json
 import re
 from html.parser import HTMLParser
+from urllib.parse import urlsplit
 
 import httpx
 
@@ -10,6 +11,7 @@ from blog_aggregator.dates import (
     calendar_day_to_iso,
     chinese_date_to_iso,
     english_date_to_iso,
+    iso_to_utc,
     unix_millis_to_iso,
     unix_seconds_to_iso,
 )
@@ -19,6 +21,18 @@ from blog_aggregator.textutil import clean_text
 
 UBER_NAME = "Uber Engineering"
 LINKEDIN_NAME = "LinkedIn Engineering"
+ANTHROPIC_NAME = "Anthropic Engineering"
+ANTHROPIC_ORIGIN = "https://www.anthropic.com"
+CURSOR_NAME = "Cursor"
+CURSOR_ORIGIN = "https://cursor.com"
+_CURSOR_POST = re.compile(r"^/blog/([A-Za-z0-9][A-Za-z0-9-]*)$")
+_CURSOR_TITLE_SKIP = frozenset(
+    {
+        "text-theme-text-sec",
+        "text-theme-text-mid",
+        "text-theme-text-tertiary",
+    }
+)
 VOLC_NAME = "字节跳动技术团队"
 OCEANBASE_NAME = "OceanBase"
 JD_NAME = "京东技术"
@@ -121,6 +135,242 @@ class _LinkedInHTML(HTMLParser):
 
 def parse_linkedin(body: bytes) -> list[Entry]:
     parser = _LinkedInHTML()
+    parser.feed(body.decode("utf-8", "replace"))
+    entries: list[Entry] = []
+    seen: set[str] = set()
+    for entry in parser.entries:
+        if entry.url in seen:
+            continue
+        seen.add(entry.url)
+        entries.append(entry)
+    if not entries:
+        raise RuntimeError("没有解析到条目")
+    return entries
+
+
+def _research_article_url(href: str) -> str | None:
+    """工程文章路径。排除 `/research/team/...` 团队页。"""
+    raw = href.strip()
+    if raw.startswith(("http://", "https://")):
+        parts = urlsplit(raw)
+        if parts.netloc not in {"www.anthropic.com", "anthropic.com"}:
+            return None
+        path = parts.path
+    elif raw.startswith("/"):
+        path = raw
+    else:
+        return None
+    path = path.split("?", 1)[0].split("#", 1)[0].rstrip("/")
+    if not path.startswith("/research/"):
+        return None
+    slug = path[len("/research/") :]
+    if not slug or slug == "team" or slug.startswith("team/"):
+        return None
+    return ANTHROPIC_ORIGIN + path
+
+
+def _dated_text(text: str, datetime_attr: str, *, prefer_attr: bool = False) -> str:
+    stamp = datetime_attr.strip()
+    visible = clean_text(text)
+    if prefer_attr and stamp:
+        try:
+            return iso_to_utc(stamp)
+        except ValueError:
+            pass
+    if visible:
+        try:
+            return english_date_to_iso(visible)
+        except ValueError:
+            pass
+    if stamp:
+        try:
+            return iso_to_utc(stamp)
+        except ValueError:
+            return ""
+    return ""
+
+
+class _AnthropicHTML(HTMLParser):
+    """一篇 `<article>` 里的 `/research/...` 链接、标题和 `<time>`。"""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.entries: list[Entry] = []
+        self._article_depth = 0
+        self._links: list[tuple[str, str]] = []
+        self._link_href = ""
+        self._link_depth = 0
+        self._link_buf: list[str] = []
+        self._in_time = False
+        self._time_buf: list[str] = []
+        self._time_attr = ""
+        self._saw_time = False
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = {key: value or "" for key, value in attrs}
+        if tag == "article":
+            if self._article_depth == 0:
+                self._links = []
+                self._saw_time = False
+                self._time_buf = []
+                self._time_attr = ""
+            self._article_depth += 1
+        if self._article_depth == 0:
+            return
+        if tag == "a":
+            if self._link_depth == 0:
+                self._link_href = values.get("href", "")
+                self._link_buf = []
+            self._link_depth += 1
+        elif tag == "time" and not self._saw_time:
+            self._in_time = True
+            self._time_buf = []
+            self._time_attr = values.get("datetime", "")
+
+    def handle_data(self, data: str) -> None:
+        if self._link_depth:
+            self._link_buf.append(data)
+        if self._in_time:
+            self._time_buf.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "a" and self._link_depth:
+            self._link_depth -= 1
+            if self._link_depth == 0 and self._article_depth:
+                self._links.append((self._link_href, clean_text("".join(self._link_buf))))
+                self._link_href = ""
+                self._link_buf = []
+        elif tag == "time" and self._in_time:
+            self._in_time = False
+            self._saw_time = True
+        elif tag == "article" and self._article_depth:
+            self._article_depth -= 1
+            if self._article_depth == 0:
+                self._flush_article()
+
+    def _flush_article(self) -> None:
+        url = ""
+        title = ""
+        for href, text in self._links:
+            resolved = _research_article_url(href)
+            if resolved and text:
+                url = resolved
+                title = text
+                break
+        if not url or not title or not self._saw_time:
+            return
+        published = _dated_text("".join(self._time_buf), self._time_attr)
+        if not published:
+            return
+        self.entries.append(Entry(title, url, published, ANTHROPIC_NAME))
+
+
+def parse_anthropic(body: bytes) -> list[Entry]:
+    parser = _AnthropicHTML()
+    parser.feed(body.decode("utf-8", "replace"))
+    entries: list[Entry] = []
+    seen: set[str] = set()
+    for entry in parser.entries:
+        if entry.url in seen:
+            continue
+        seen.add(entry.url)
+        entries.append(entry)
+    if not entries:
+        raise RuntimeError("没有解析到条目")
+    return entries
+
+
+def _cursor_post_url(href: str) -> str | None:
+    raw = href.strip()
+    if raw.startswith(("http://", "https://")):
+        parts = urlsplit(raw)
+        if parts.netloc not in {"cursor.com", "www.cursor.com"}:
+            return None
+        path = parts.path
+    elif raw.startswith("/"):
+        path = raw
+    else:
+        return None
+    path = path.split("?", 1)[0].split("#", 1)[0].rstrip("/")
+    if _CURSOR_POST.match(path) is None:
+        return None
+    return CURSOR_ORIGIN + path
+
+
+def _cursor_title_class(class_attr: str) -> bool:
+    parts = set(class_attr.split())
+    if parts & _CURSOR_TITLE_SKIP:
+        return False
+    return "text-theme-text" in parts
+
+
+class _CursorHTML(HTMLParser):
+    """单页里的 `/blog/<slug>`：`<time datetime>` 加标题段落。"""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.entries: list[Entry] = []
+        self._href = ""
+        self._depth = 0
+        self._title = ""
+        self._in_p = False
+        self._p_class = ""
+        self._p_buf: list[str] = []
+        self._in_time = False
+        self._time_attr = ""
+        self._time_buf: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = {key: value or "" for key, value in attrs}
+        if tag == "a":
+            if self._depth == 0:
+                self._href = values.get("href", "")
+                self._title = ""
+                self._time_attr = ""
+                self._time_buf = []
+            self._depth += 1
+        elif self._depth and tag == "time" and not self._time_attr and not self._time_buf:
+            self._in_time = True
+            self._time_attr = values.get("datetime", "")
+            self._time_buf = []
+        elif self._depth and tag == "p" and not self._title:
+            self._in_p = True
+            self._p_class = values.get("class", "")
+            self._p_buf = []
+
+    def handle_data(self, data: str) -> None:
+        if self._in_p:
+            self._p_buf.append(data)
+        if self._in_time:
+            self._time_buf.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "p" and self._in_p:
+            text = clean_text("".join(self._p_buf))
+            if text and _cursor_title_class(self._p_class):
+                self._title = text
+            self._in_p = False
+            self._p_buf = []
+        elif tag == "time" and self._in_time:
+            self._in_time = False
+        elif tag == "a" and self._depth:
+            self._depth -= 1
+            if self._depth == 0:
+                self._flush_link()
+
+    def _flush_link(self) -> None:
+        url = _cursor_post_url(self._href)
+        published = _dated_text(
+            "".join(self._time_buf), self._time_attr, prefer_attr=True
+        )
+        if url and self._title and published:
+            self.entries.append(Entry(self._title, url, published, CURSOR_NAME))
+        self._href = ""
+        self._title = ""
+
+
+def parse_cursor(body: bytes) -> list[Entry]:
+    parser = _CursorHTML()
     parser.feed(body.decode("utf-8", "replace"))
     entries: list[Entry] = []
     seen: set[str] = set()

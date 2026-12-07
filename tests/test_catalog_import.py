@@ -65,6 +65,22 @@ EXPECTED_IDS = [
     "mimo",
 ]
 
+# 手工追加的第一批扩源。OPML 导入段仍夹在原始 25 源和这一段之间。
+CURATED_IDS = [
+    "openai-engineering",
+    "anthropic-engineering",
+    "google-deepmind",
+    "huggingface",
+    "langchain",
+    "cursor",
+    "vercel",
+    "fly-io",
+    "clickhouse",
+    "tigerbeetle",
+    "supabase",
+    "planetscale",
+]
+
 
 def entry_record(
     title: str,
@@ -112,7 +128,8 @@ def test_sources_toml_migrates_all_verified_sources():
     path = ROOT / "sources.toml"
     sources = load_sources(path)
     verified = sources[: len(EXPECTED_IDS)]
-    imported = sources[len(EXPECTED_IDS) :]
+    curated = sources[-len(CURATED_IDS) :]
+    imported = sources[len(EXPECTED_IDS) : -len(CURATED_IDS)]
 
     assert sources == SOURCES
     assert [source.id for source in verified] == EXPECTED_IDS
@@ -158,6 +175,25 @@ def test_sources_toml_migrates_all_verified_sources():
         and source.judge_backfill is False
         for source in imported
     )
+    assert [source.id for source in curated] == CURATED_IDS
+    assert all(
+        source.judge_backfill is False and source.source_type == "company"
+        for source in curated
+    )
+    curated_by_id = {source.id: source for source in curated}
+    assert curated_by_id["anthropic-engineering"].kind == "custom"
+    assert curated_by_id["anthropic-engineering"].parser == "parse_anthropic"
+    assert curated_by_id["cursor"].kind == "custom"
+    assert curated_by_id["cursor"].parser == "parse_cursor"
+    assert all(
+        source.kind == "feed" and source.parser is None
+        for source in curated
+        if source.id not in {"anthropic-engineering", "cursor"}
+    )
+    earlier_ids = {source.id for source in sources[: -len(CURATED_IDS)]}
+    earlier_urls = {source.url for source in sources[: -len(CURATED_IDS)]}
+    assert not (set(CURATED_IDS) & earlier_ids)
+    assert not ({source.url for source in curated} & earlier_urls)
     assert all(source.source_type in {"company", "individual"} for source in sources)
     assert sum(1 for s in sources if s.source_type == "company") > 100
     assert sum(1 for s in sources if s.source_type == "individual") > 100
