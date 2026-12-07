@@ -98,17 +98,18 @@ blog-aggregate build --db data/entries.db --out site
 
 可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`，以及可选的 `title_zh`、`title_en`。`--sources PATH` 可切换源配置。
 
-输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览。根路径是中文站，`en/` 是完整英文站。`style.css` 和 `browse.js` 只放在站点根；只有筛选页加载这份站内零依赖的原生 JS：
+输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览。根路径是中文站，`en/` 是完整英文站。全站采用纸墨极简排版（日间 `#FAF9F5` / 夜间 `#121210`，头部内联防闪烁主题脚本 + 手动日夜切换），共享根目录的 `style.css`、`app.js` 与 `data/entries.json`：
 
-- `index.html` 与 `en/index.html`：单一 `<ol class="entries">` 扁平列表、无分页、零 `<script>`，展示全部可见条目（含 `backfill=1`，排除 `filter_reason IS NOT NULL` 与 LLM `drop`）。按 `published_at DESC` 排序（非空发布时间在前），同发布时间或均缺失时按 `first_seen_at DESC`，最后按 `url ASC` 稳定排序。中文标题是「全部文章」，英文是 “All posts”。未判定条目带「未判定」/ Pending。`keep` 条目显示最多 3 个可点击的标准主题标签，首页不贴「存量」/ Archived。
-- 标题展示：中文站里，英文原题用中文译题做主链接，并在下方小字附原题；原题本身是中文，或还没有译文时，只显示原题。英文站直接显示英文原题；中文原题显示 `title_en`，没有则回退原题。
-- `browse.html`、`en/browse.html` 和各自的 `browse-index.json`：筛选与搜索。英文页的脚本是 `../browse.js`。主题标签和分类链接跳到同语言的 `browse.html?tag=...` / `browse.html?category=...`，`tag` 参数始终是 58 个标准标签的规范 key。`browse.js` 用 `document.createElement` 与 `textContent` 安全渲染，外链只放行 `http`/`https`。关键词同时匹配主标题、小字原题、另一种语言的附加文本、来源名、标签和分类。标签参数接受规范 key、中文名或英文名，大小写和空白会归一，再写回规范 key。筛选变化会同步到 URL，并把同一 query 接到语言开关上。热门 chip、全量词表、每批 100 条和空态文案都随语言切换。
-- `browse-index.json`：`version` 为 2，顶层仍是 `sources`、`tags`、`categories`、`entries`。只收录可见条目。中文索引的标签展示名是规范 key，英文索引用英文展示名。每条 9 列：主标题、url、日期、源下标、flags、标签下标、分类下标、小字原题、搜索附加文本。flags 为 `1` 存量、`2` 未判定、`4` keep。非法协议 URL 置空串。
-- `sources/index.html` 与 `en/sources/index.html`：所有配置源（以及数据库中额外出现的源），显示最新文章日期、最近一次成功抓取、最近错误、条目总数和新鲜度。「最近错误」取最近一次失败抓取的原因，之后抓取成功也不会清除该展示。英文页的四态是 Feed down、Likely inactive、Infrequent、Active。
-- `sources/<source_id>.html` 与 `en/sources/<source_id>.html`：该源全部可见条目（含 `backfill=1`，带「存量」/ Archived）；分类过滤和 LLM `drop` 条目折叠在「已过滤条目」/ Filtered 中。理由正文不翻译。
-- `style.css`：响应式排版、语言开关、译题小字、筛选面板、快捷 chip、状态栏与「加载更多」按钮，移动端可读。
+- `index.html` 与 `en/index.html`：静态优先预渲染最新 60 篇可见文章（按日期分组，排除 `filter_reason IS NOT NULL` 与 LLM `drop`），桌面端为 236px  sticky 侧栏（8 大领域折叠手风琴 + 58 个标准标签）+ 740px 阅读流；移动端（`< 960px`）为双行吸顶导航、单行 8 领域快选条与底部滑出标签抽屉。滚动到底自动经 `IntersectionObserver` 每批追加 40 篇（附回退按钮与 `<noscript>` 提示），支持 `/` 聚焦搜索、`j`/`k`/`Enter`/`o` 键盘导航、`Esc` 复位，以及 `?q=&domain=&tag=&source=` URL 同步与语言切换参数保留。
+- 阅读视图严格降噪：全站读者视图只展示 58 个受控标准标签，不展示 1,449 个原始 RSS `categories`，也不暴露「存量」「未判定」「LLM drop」等内部运维词。
+- 标题展示：中文站里，英文原题用中文译题做主链接，并在下方附英文原题小字；原题本身是中文或尚无译文时只显示原题。英文站直接显示英文原题；中文原题显示 `title_en`，没有则回退原题。
+- `data/entries.json`：`version` 为 3，全站共享一份紧凑双语 JSON 索引（`/` 走 `./data/entries.json`，`/en/` 走 `../data/entries.json`），顶层包含 `version`、`generated_at`、`sources`、`domains`、`tags`、`entries`，只含 58 个标准标签与可见条目，不含原始分类。
+- `browse.html` 与 `en/browse.html`：轻量兼容跳转页，将既有 `?q=...&tag=...&source=...` 书签链接无损转发至同语言 `./index.html`。
+- `sources/index.html` 与 `en/sources/index.html`：顶部内联搜索 + 分段切换「阅读目录」（默认，响应式来源卡片展示域名、最新日期、最新译题与 Top 3 标准标签）与「运维健康」（桌面表格 / `< 768px` 堆叠状态卡，展示四态新鲜度、近 90 天统计、最近成功与最近错误）。
+- `sources/<source_id>.html` 与 `en/sources/<source_id>.html`：简洁来源页头（主页 / RSS 链接、域名、可见篇数与最新日期）+ 细线分隔的文章列表；分类过滤与 LLM `drop` 条目以及抓取诊断信息折叠在页底低对比度 `<details>` 中。
+- `style.css` 与 `app.js`：纯原生 CSS + 零依赖 JS（仅用 `document.createElement` / `textContent` 安全渲染，外链二次校验 `^https?://`）。
 
-页面全部使用相对链接（中文站 `./style.css`、`./sources/...`、`./en/index.html`；英文站 `../style.css`、`../index.html`），不依赖站点根路径。导航在中文站是「首页」「按源浏览」「筛选与搜索」，英文站是 Home、Sources、Browse，旁边是 `EN` 或「中文」。`index.html` 与 `sources/` 两种语言都保持零 `<script>`，`browse.html` 提供 `<noscript>` 降级提示。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/` 目录。
+页面全部使用相对链接（中文站 `./style.css`、`./app.js`、`./data/entries.json`、`./sources/...`、`./en/index.html`；英文站 `../style.css`、`../app.js`、`../data/entries.json`、`../index.html`），不依赖站点根路径。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/` 目录。
 
 每个源显示最近一篇距今天数、近 90 天篇数和平均发文间隔，状态规则：
 

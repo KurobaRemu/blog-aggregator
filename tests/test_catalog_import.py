@@ -591,7 +591,7 @@ def test_build_site_renders_freshness_statuses(tmp_path):
         page = (out_dir / "sources" / f"{source_id}.html").read_text(
             encoding="utf-8"
         )
-        assert '<dt>新鲜度</dt>' in page
+        assert "<dt>活跃状态</dt>" in page
         assert status in page
 
 
@@ -657,10 +657,8 @@ def test_new_imported_source_backfill_is_hidden_and_not_judged(tmp_path):
     assert "Imported Backfill" in index
     assert "Legacy Backfill" in index
     assert "存量" not in index
-    assert index.count('<ol class="entries">') == 1
-    assert "day-group" not in index
     assert "Imported Backfill" in imported_page
-    assert "存量" in imported_page
+    assert "存量" not in imported_page
 
     fresh = Entry(
         "Imported Fresh",

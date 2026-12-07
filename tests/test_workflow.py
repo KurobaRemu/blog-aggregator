@@ -585,7 +585,13 @@ def test_publish_keeps_partial_verdicts_when_judge_returns_402(
     )
     home = (repo / "_site" / "index.html").read_text(encoding="utf-8")
     assert "第一篇译题" in home
-    assert "未判定" in home
+    assert ALPHA_TWO.title in home
+    assert "未判定" not in home
+    entries_payload = json.loads(
+        (repo / "_site" / "data" / "entries.json").read_text(encoding="utf-8")
+    )
+    by_title = {row[0]: row for row in entries_payload["entries"]}
+    assert by_title[ALPHA_TWO.title][7] & 2
     summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
     assert secret not in summary
     assert "LLM 判定中止" in summary
@@ -630,7 +636,12 @@ def test_publish_skips_remote_judge_when_api_key_missing(
     assert (cloned / "entries.db").is_file()
     assert not (cloned / "verdicts.jsonl").exists()
     home = (repo / "_site" / "index.html").read_text(encoding="utf-8")
-    assert "未判定" in home
+    assert ALPHA_ONE.title in home
+    assert "未判定" not in home
+    entries_payload = json.loads(
+        (repo / "_site" / "data" / "entries.json").read_text(encoding="utf-8")
+    )
+    assert entries_payload["entries"][0][7] & 2
     summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
     assert "JUDGE_API_KEY 未配置" in summary
 

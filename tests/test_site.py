@@ -17,22 +17,34 @@ from blog_aggregator.catalog import (
 )
 from blog_aggregator.collect import run_collect
 from blog_aggregator.models import Entry
-from blog_aggregator.site import build_site
 from blog_aggregator.site import (
-    BROWSE_JS,
+    APP_JS,
+    INITIAL_FEED_LIMIT,
+    STYLE_CSS,
     EntryRecord,
     _build_name_table,
     _normalize_name,
+    build_site,
     sort_browse_entries,
     sort_home_entries,
 )
 from blog_aggregator.store import Store
+from blog_aggregator.taxonomy import CANONICAL_GROUPS, CANONICAL_TAGS
 from blog_aggregator.verdicts import load_verdicts
 
 FIXTURES = Path(__file__).parent / "fixtures"
 FIRST = "2026-12-06T00:00:00Z"
 SECOND = "2026-12-07T00:00:00Z"
 THIRD = "2026-12-08T00:00:00Z"
+
+FORBIDDEN_READER_TERMS = (
+    "存量",
+    "未判定",
+    "LLM drop",
+    "legacy",
+    "pending",
+    "verdicts",
+)
 
 
 def fixture_entries(source: Source) -> list[Entry]:
@@ -83,9 +95,10 @@ def build(db_path: Path, out_dir: Path, verdicts: Path | None = None):
 
 
 def verdict_lines(*records: dict) -> str:
-    return "\n".join(
-        json.dumps(record, ensure_ascii=False) for record in records
-    ) + "\n"
+    return (
+        "\n".join(json.dumps(record, ensure_ascii=False) for record in records)
+        + "\n"
+    )
 
 
 def relative_links(out_dir: Path):
@@ -99,23 +112,16 @@ def relative_links(out_dir: Path):
                 assert parts.scheme in {"http", "https"}
                 continue
             assert not parts.fragment
-            if parts.query:
-                assert parts.path.endswith("browse.html"), href
-                continue
             target = (html_file.parent / parts.path).resolve()
             if parts.path.endswith("/"):
                 target = target / "index.html"
             assert target.is_file(), f"{html_file} 的链接无法解析: {href}"
 
 
-def browse_index(out_dir: Path) -> dict:
+def entries_payload(out_dir: Path) -> dict:
     return json.loads(
-        (out_dir / "browse-index.json").read_text(encoding="utf-8")
+        (out_dir / "data" / "entries.json").read_text(encoding="utf-8")
     )
-
-
-def names(table: list) -> dict[str, int]:
-    return {_normalize_name(row[0]): index for index, row in enumerate(table)}
 
 
 def node_binary() -> str | None:
@@ -135,7 +141,7 @@ class LinkCollector(HTMLParser):
                 self.hrefs.append(value)
 
 
-def test_build_creates_pages_and_home_includes_backfill(tmp_path):
+def test_build_creates_editorial_pages_and_hygiene(tmp_path):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
     source = source_by_id("netflix")
@@ -150,6 +156,7 @@ def test_build_creates_pages_and_home_includes_backfill(tmp_path):
         "Fresh Netflix Post",
         "https://netflixtechblog.com/fresh-netflix-post",
         "Sun, 06 Dec 2026 00:00:00 +0000",
+        "RawUncleanedRssTag",
     )
     run_collect(
         db_path,
@@ -185,41 +192,61 @@ def test_build_creates_pages_and_home_includes_backfill(tmp_path):
     ]
     assert result.home_entries == len(backfill_titles) + 2
     assert (out_dir / "index.html").is_file()
+    assert (out_dir / "en" / "index.html").is_file()
     assert (out_dir / "style.css").is_file()
+    assert (out_dir / "app.js").is_file()
+    assert (out_dir / "data" / "entries.json").is_file()
     assert (out_dir / "sources" / "index.html").is_file()
+    assert (out_dir / "en" / "sources" / "index.html").is_file()
     assert (out_dir / "sources" / "netflix.html").is_file()
     assert (out_dir / "sources" / "extra-source.html").is_file()
     assert (out_dir / "sources" / "extra-failed.html").is_file()
     assert (out_dir / "sources" / "meta.html").is_file()
     assert (out_dir / "browse.html").is_file()
-    assert (out_dir / "browse.js").is_file()
-    assert (out_dir / "browse-index.json").is_file()
+    assert (out_dir / "en" / "browse.html").is_file()
     assert not (out_dir / "tags").exists()
     assert not (out_dir / "categories").exists()
-    assert result.browse_entries > 0
-    assert result.tag_count == 0
-    assert result.category_count >= 1
 
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     page = (out_dir / "sources" / "netflix.html").read_text(encoding="utf-8")
+    css = (out_dir / "style.css").read_text(encoding="utf-8")
+
+    # Palette & Theme System checks
+    for token in ("#FAF9F5", "#121210", "#8C3B1F", "#D98A63"):
+        assert token in css
+    assert 'data-theme="dark"' in css
+    assert "prefers-color-scheme: dark" in css
+    assert "data-theme-init" in index
+    assert "ba_theme" in index
+    assert 'id="theme-toggle"' in index
+
+    # Reader-first information hygiene
     assert "Fresh Netflix Post" in index
     assert "Extra Source Post" in index
-    assert '<h1>全部文章</h1>' in index
-    assert f"共 {result.home_entries} 篇 · 按发布时间倒序展示全部可见文章；" in index
-    assert index.count('<ol class="entries">') == 1
-    assert "day-group" not in index
-    assert "<script" not in index
-    assert "存量" not in index
-    assert "加载更多" not in index
+    assert "RawUncleanedRssTag" not in index
+    assert "RawUncleanedRssTag" not in page
+    for term in FORBIDDEN_READER_TERMS:
+        assert term not in index
+        assert term not in page
+
+    # 8-domain sidebar + mobile drawer + swipeable rail
+    assert 'class="sidebar"' in index
+    assert 'class="domain-rail"' in index
+    assert 'id="tag-drawer"' in index
+    for group_zh, _tags in CANONICAL_GROUPS:
+        assert group_zh in index
+    for tag in CANONICAL_TAGS:
+        assert f'data-tag-btn="{html.escape(tag, quote=True)}"' in index
+
+    assert f"{result.home_entries:,} 篇 · {result.source_pages:,} 源" in index
     assert 'href="./sources/netflix.html"' in index
     assert 'href="./sources/index.html"' in index
     for title in backfill_titles:
         assert title in index
         assert title in page
-    assert "存量" in page
 
 
-def test_home_flat_timeline_order_and_visibility(tmp_path):
+def test_home_timeline_order_visibility_and_static_limit(tmp_path):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
     verdicts_path = tmp_path / "verdicts.jsonl"
@@ -314,21 +341,43 @@ def test_home_flat_timeline_order_and_visibility(tmp_path):
         "Backfill No Date",
     ]
     assert result.home_entries == len(expected)
-    assert result.browse_entries == len(expected)
     positions = [index.index(title) for title in expected]
     assert positions == sorted(positions)
-    assert 'datetime="2026-12-09T00:00:00Z"' in index
-    assert "<script" not in index
-    assert "存量" not in index
-    assert "day-group" not in index
-    assert index.count('<ol class="entries">') == 1
+    assert '<h2 class="date-heading">2026-12-09</h2>' in index
+    assert '<h2 class="date-heading">更早</h2>' in index
     for title in ("Filtered Post", "Dropped Post"):
         assert title not in index
-    assert "共 7 篇 · 按发布时间倒序展示全部可见文章；" in index
-    for document in (index, (out_dir / "style.css").read_text(encoding="utf-8")):
-        assert "day-group" not in document
-        assert "day-heading" not in document
-    assert "未判定" in index
+    for term in FORBIDDEN_READER_TERMS:
+        assert term not in index
+
+
+def test_home_prerenders_only_initial_batch_and_writes_all_to_json(tmp_path):
+    db_path = tmp_path / "entries.db"
+    out_dir = tmp_path / "site"
+    total = INITIAL_FEED_LIMIT + 35
+    with Store(db_path) as store:
+        store.save_source_result(
+            "alpha",
+            [
+                Entry(
+                    f"Post Number {i:03d}",
+                    f"https://example.com/post-{i:03d}",
+                    f"2026-11-{(i % 28) + 1:02d}T{i % 24:02d}:00:00Z",
+                    "Alpha",
+                )
+                for i in range(total)
+            ],
+            fetched_at=FIRST,
+        )
+    result = build_site(db_path, out_dir, sources=())
+    assert result.home_entries == total
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert f'data-initial-count="{INITIAL_FEED_LIMIT}"' in index
+    assert index.count('<li class="feed-row">') == INITIAL_FEED_LIMIT
+    assert "加载下一批" in index
+    assert "<noscript>" in index
+    payload = entries_payload(out_dir)
+    assert len(payload["entries"]) == total
 
 
 def test_home_sort_entries_stable():
@@ -378,7 +427,9 @@ def test_home_sort_entries_stable():
             **base,
         ),
     ]
-    assert [entry.url.rsplit("/", 1)[-1] for entry in sort_home_entries(entries)] == [
+    assert [
+        entry.url.rsplit("/", 1)[-1] for entry in sort_home_entries(entries)
+    ] == [
         "b",
         "a-tie",
         "c",
@@ -394,10 +445,8 @@ def test_home_empty_state(tmp_path):
     result = build_site(db_path, out_dir, sources=())
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert result.home_entries == 0
-    assert "<h1>全部文章</h1>" in index
-    assert "共 0 篇 · 按发布时间倒序展示全部可见文章；" in index
-    assert '<p class="empty">还没有可展示的条目。</p>' in index
-    assert '<ol class="entries">' not in index
+    assert '<p class="empty-state">暂无可展示的文章。</p>' in index
+    assert '<li class="feed-row">' not in index
 
 
 def test_build_removes_stale_fragment_directories(tmp_path):
@@ -428,10 +477,12 @@ def test_build_removes_stale_fragment_directories(tmp_path):
 
     assert not (out_dir / "tags").exists()
     assert not (out_dir / "categories").exists()
-    assert (out_dir / "browse-index.json").is_file()
+    assert (out_dir / "data" / "entries.json").is_file()
 
 
-def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
+def test_filtered_and_dropped_entries_are_collapsed_at_bottom_of_source_page(
+    tmp_path,
+):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
     verdicts_path = tmp_path / "verdicts.jsonl"
@@ -495,12 +546,7 @@ def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
                         ),
                         "verdict": "keep",
                         "reason": "deep engineering",
-                        "topics": [
-                            "数据库",
-                            "性能优化",
-                            "Redis",
-                            "Git",
-                        ],
+                        "topics": ["数据库", "性能优化", "Redis", "Git"],
                         "model": "hy4flash",
                         "prompt_version": "prompt-test-42",
                         "input_source": "feed",
@@ -514,7 +560,6 @@ def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
     )
 
     result = build(db_path, out_dir, verdicts_path)
-
     assert result.home_entries == 8
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert "ZZZ Keep This Post" in index
@@ -523,11 +568,6 @@ def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
             assert html.escape(entry.title, quote=True) in index
     assert "ZZZ Product Launch Post" not in index
     assert "ZZZ Drop This Post" not in index
-    assert "未判定" in index
-    assert "存量" not in index
-    assert index.count('<ol class="entries">') == 1
-    assert "day-group" not in index
-    assert "<script" not in index
     assert quote("数据库", safe="") in index
     assert quote("性能优化", safe="") in index
     assert "tag=Redis" in index
@@ -537,22 +577,22 @@ def test_filtered_and_dropped_entries_are_collapsed_with_reasons(tmp_path):
         encoding="utf-8"
     )
     details_at = page.index("<details")
-    assert "已过滤条目" in page
-    assert "<details class=\"filtered\" open" not in page
+    assert "已收起未收录条目" in page
+    assert '<details class="low-disclosure" open' not in page
     assert page.index("ZZZ Keep This Post") < details_at
     assert page.index("ZZZ Product Launch Post") > details_at
     assert page.index("ZZZ Drop This Post") > details_at
     assert "category:Product" in page
     assert "marketing fluff" in page
-    assert "LLM drop" in page
     assert "hy4flash" in page
     assert "prompt-test-42" in page
     assert "article" in page
 
 
-def test_source_pages_show_health_and_include_backfill(tmp_path):
+def test_sources_directory_and_ops_health_tabs(tmp_path):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
+    verdicts_path = tmp_path / "verdicts.jsonl"
     source = source_by_id("meta")
     run_collect(
         db_path,
@@ -572,32 +612,62 @@ def test_source_pages_show_health_and_include_backfill(tmp_path):
         now=SECOND,
         max_workers=1,
     )
-
-    build(db_path, out_dir)
-
     entries = fixture_entries(source)
+    verdicts_path.write_text(
+        verdict_lines(
+            {
+                "url": entries[0].url,
+                "verdict": "keep",
+                "topics": ["分布式系统", "数据库"],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    build(db_path, out_dir, verdicts_path)
+
     latest = max(entry.published_at for entry in entries if entry.published_at)
     sources_index = (out_dir / "sources" / "index.html").read_text(
         encoding="utf-8"
     )
+    en_sources_index = (out_dir / "en" / "sources" / "index.html").read_text(
+        encoding="utf-8"
+    )
     page = (out_dir / "sources" / "meta.html").read_text(encoding="utf-8")
 
-    assert source.name in sources_index
-    assert latest[:10] in sources_index
-    assert FIRST in sources_index
-    assert SECOND in sources_index
-    assert "HTTP 503" in sources_index
-    assert f">{len(entries)}<" in sources_index
+    # Directory is default, Health is secondary hidden tab
+    assert 'data-tab="directory"' in sources_index
+    assert 'data-tab="health"' in sources_index
+    assert "阅读目录" in sources_index
+    assert "运维健康" in sources_index
+    assert "Directory" in en_sources_index
+    assert "Feed Health" in en_sources_index
+    assert '<section id="panel-directory" role="tabpanel">' in sources_index
+    assert '<section id="panel-health" role="tabpanel" hidden>' in sources_index
 
+    # Directory card contains canonical tags, source name, host, count
+    dir_section = sources_index.split('id="panel-health"')[0]
+    assert source.name in dir_section
+    assert "engineering.fb.com" in dir_section
+    assert "分布式系统" in dir_section
+    assert f"{len(entries)} 篇" in dir_section
+    assert "HTTP 503" not in dir_section
+
+    # Health panel contains fetch diagnostics
+    health_section = sources_index.split('id="panel-health"')[1]
+    assert FIRST in health_section
+    assert "HTTP 503" in health_section
+    assert 'data-label="状态"' in health_section
+
+    # Source detail page
     assert source.name in page
     assert latest[:10] in page
     assert FIRST in page
-    assert SECOND in page
     assert "HTTP 503" in page
-    assert f">{len(entries)}<" in page
+    assert "← 来源目录" in page
     for entry in entries:
         assert html.escape(entry.title, quote=True) in page
-    assert page.count("存量") == len(entries)
+    assert "存量" not in page
 
 
 def test_html_escaping_and_unsafe_links(tmp_path):
@@ -647,7 +717,7 @@ def test_html_escaping_and_unsafe_links(tmp_path):
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     page = (out_dir / "sources" / "meta.html").read_text(encoding="utf-8")
     for document in (index, page):
-        assert "<script>" not in document
+        assert "<script>alert" not in document
         assert "<img src=x" not in document
         assert 'href="javascript:' not in document
         assert unsafe_url not in document
@@ -683,7 +753,7 @@ def test_load_verdicts_accepts_both_fields_and_missing_file(tmp_path):
     assert verdicts["https://example.com/b"].reason == "noise"
 
 
-def test_cli_build_relative_links_and_local_http_serving(tmp_path):
+def test_cli_build_relative_links_and_browse_redirect(tmp_path):
     db_path = tmp_path / "cli.db"
     out_dir = tmp_path / "site"
     source = source_by_id("netflix")
@@ -727,7 +797,11 @@ def test_cli_build_relative_links_and_local_http_serving(tmp_path):
     source_page = (out_dir / "sources" / "netflix.html").read_text(
         encoding="utf-8"
     )
+    zh_browse = (out_dir / "browse.html").read_text(encoding="utf-8")
+    en_browse = (out_dir / "en" / "browse.html").read_text(encoding="utf-8")
+
     assert 'href="./style.css"' in index
+    assert 'src="./app.js"' in index
     assert 'href="./sources/index.html"' in index
     assert 'href="../style.css"' in sources_index
     assert 'href="../index.html"' in sources_index
@@ -735,19 +809,32 @@ def test_cli_build_relative_links_and_local_http_serving(tmp_path):
     assert 'href="../style.css"' in source_page
     assert 'href="../index.html"' in source_page
     assert 'href="./index.html"' in source_page
+
+    # /browse.html and /en/browse.html lightweight query-preserving redirects
+    for redirect_doc in (zh_browse, en_browse):
+        assert "window.location.search" in redirect_doc
+        assert 'window.location.replace(target)' in redirect_doc
+        assert 'href="./index.html"' in redirect_doc
+        assert 'http-equiv="refresh"' in redirect_doc
+
     for document in (index, sources_index, source_page):
         assert str(tmp_path) not in document
         assert "file://" not in document
 
-    # 沙箱不允许绑定本地端口，因此按 SimpleHTTPRequestHandler 的路径解析
-    # 逻辑做结构断言，并校验所有页面内的相对链接都能落到真实文件。
     handler = SimpleHTTPRequestHandler.__new__(SimpleHTTPRequestHandler)
     handler.directory = str(out_dir)
     for url_path in (
         "/",
         "/style.css",
+        "/app.js",
+        "/data/entries.json",
+        "/browse.html",
+        "/en/",
+        "/en/browse.html",
         "/sources/",
         "/sources/netflix.html",
+        "/en/sources/",
+        "/en/sources/netflix.html",
     ):
         translated = Path(handler.translate_path(url_path))
         if url_path.endswith("/"):
@@ -763,7 +850,6 @@ def test_cli_build_relative_links_and_local_http_serving(tmp_path):
 def test_name_normalization_and_dictionary_table():
     assert _normalize_name("  AI   Agent ") == _normalize_name("ai agent")
     assert _normalize_name("性能优化") == "性能优化"
-    from blog_aggregator.site import EntryRecord
 
     record = EntryRecord(
         url="https://example.com/a",
@@ -784,9 +870,7 @@ def test_name_normalization_and_dictionary_table():
     assert _normalize_name(table[index["storage"]][0]) == "storage"
 
 
-
-
-def test_browse_index_filters_and_encodes_entries(tmp_path):
+def test_entries_json_canonical_only_and_safe_urls(tmp_path):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
     verdicts_path = tmp_path / "verdicts.jsonl"
@@ -797,44 +881,21 @@ def test_browse_index_filters_and_encodes_entries(tmp_path):
         fetcher=fixture_fetcher,
         now=FIRST,
     )
-    case_item = rss_item(
-        "Case Merge Post",
-        "https://engineering.fb.com/case-merge-post/",
-        "Sun, 06 Dec 2026 04:00:00 +0000",
-        "Engineering",
-    )
-    chinese_item = rss_item(
-        "Chinese Category Post",
-        "https://engineering.fb.com/chinese-category-post/",
-        "Sun, 06 Dec 2026 05:00:00 +0000",
-        "性能优化",
-    )
-    excluded_item = rss_item(
-        "Excluded Category Post",
-        "https://engineering.fb.com/excluded-category-post/",
-        "Sun, 06 Dec 2026 06:00:00 +0000",
-        "Excluded",
-    )
-    drop_item = rss_item(
-        "Dropped Topic Post",
-        "https://engineering.fb.com/dropped-topic-post/",
-        "Sun, 06 Dec 2026 07:00:00 +0000",
-        "Engineering",
-    )
-    run_collect(
-        db_path,
-        sources=(source,),
-        fetcher=fetcher_with_items("meta", case_item, chinese_item, excluded_item, drop_item),
-        now=SECOND,
-    )
     with Store(db_path) as store:
         store.save_source_result(
             "meta",
             [
                 Entry(
+                    "Canonical Tag Post",
+                    "https://engineering.fb.com/canonical-post/",
+                    "2026-12-06T08:00:00Z",
+                    "Engineering at Meta",
+                    categories=("RawRSSCategory",),
+                ),
+                Entry(
                     "Filtered Category Post",
                     "https://engineering.fb.com/filtered-category-post/",
-                    "2026-12-06T08:00:00Z",
+                    "2026-12-06T08:30:00Z",
                     "Engineering at Meta",
                     categories=("Engineering",),
                     filter_reason="category:Engineering",
@@ -851,120 +912,52 @@ def test_browse_index_filters_and_encodes_entries(tmp_path):
     verdicts_path.write_text(
         verdict_lines(
             {
-                "url": "https://engineering.fb.com/case-merge-post/",
+                "url": "https://engineering.fb.com/canonical-post/",
                 "verdict": "keep",
-                "topics": ["PostgreSQL", "性能优化"],
-            },
-            {
-                "url": "https://engineering.fb.com/chinese-category-post/",
-                "verdict": "keep",
-                "topics": ["postgresql", "POSTGRESQL"],
-            },
-            {
-                "url": "https://engineering.fb.com/excluded-category-post/",
-                "verdict": "keep",
-                "topics": ["Excluded", "安全"],
-            },
-            {
-                "url": "https://engineering.fb.com/dropped-topic-post/",
-                "decision": "drop",
-                "topics": ["PostgreSQL", "Dropped"],
-            },
-            {
-                "url": fixture_entries(source)[0].url,
-                "verdict": "keep",
-                "topics": ["PostgreSQL"],
+                "topics": ["postgres", "性能优化", "UnknownTagNoise"],
+                "title_zh": "规范标签文章",
             },
             {
                 "url": "javascript:alert(1)",
                 "verdict": "keep",
-                "topics": ["postgres", "Unsafe"],
+                "topics": ["PostgreSQL"],
             },
         ),
         encoding="utf-8",
     )
 
     result = build(db_path, out_dir, verdicts_path)
-    index = browse_index(out_dir)
+    payload = entries_payload(out_dir)
 
-    assert index["version"] == 2
-    assert set(index) == {"version", "sources", "tags", "categories", "entries"}
-    sources = index["sources"]
-    assert [row[0] for row in sources] == [source.id for source in SOURCES]
-    assert sources[0][0] == SOURCES[0].id
-    assert sources[0][1] == SOURCES[0].name
-    assert all(len(row) == 3 for row in sources)
-    tag_index = names(index["tags"])
-    cat_index = names(index["categories"])
-    assert len(index["tags"]) == result.tag_count
-    assert len(index["categories"]) == result.category_count
-    assert set(tag_index) == {"postgresql", "性能优化", "安全"}
-    assert "dropped" not in tag_index
-    assert "unsafe" not in tag_index
-    assert index["tags"][tag_index["postgresql"]][0] == "PostgreSQL"
-    assert index["tags"][tag_index["postgresql"]][1] == 4
-    assert [row[0] for row in index["tags"]][0] == "PostgreSQL"
-    assert "性能优化" in [row[0] for row in index["categories"]]
-    assert index["categories"][cat_index["engineering"]][0] == "Engineering"
-    for table in (index["tags"], index["categories"]):
-        assert all(len(row) == 2 for row in table)
-        counts = [row[1] for row in table]
-        assert counts == sorted(counts, reverse=True)
-        assert [
-            _normalize_name(row[0]) for row in table
-        ] == sorted(
-            [_normalize_name(row[0]) for row in table],
-            key=lambda key: (-table[[_normalize_name(r[0]) for r in table].index(key)][1], key),
-        )
+    assert payload["version"] == 3
+    assert set(payload) == {
+        "version",
+        "generated_at",
+        "sources",
+        "domains",
+        "tags",
+        "entries",
+    }
+    assert "categories" not in payload
+    assert len(payload["domains"]) == 8
+    assert len(payload["tags"]) == 58
+    assert result.tag_count == 2
+    assert result.category_count == 0
 
-    entries = {row[0]: row for row in index["entries"]}
-    assert len(entries) == len(index["entries"]) == result.browse_entries
-    assert "Dropped Topic Post" not in entries
-    assert "Filtered Category Post" not in entries
-    assert "Case Merge Post" in entries
-    assert "Chinese Category Post" in entries
-    assert fixture_entries(source)[0].title in entries
-    for row in index["entries"]:
-        assert len(row) == 9
-        assert row[7] == ""
-        assert row[8] == ""
-        assert row[2] == row[2][:10]
-        assert isinstance(row[3], int) and 0 <= row[3] < len(sources)
-        assert row[4] in {0, 1, 2, 3, 4, 5, 6, 7}
-        assert row[1] == "" or urlsplit(row[1]).scheme in {"http", "https"}
-        assert row[5] == sorted(set(row[5]))
-        assert row[6] == sorted(set(row[6]))
-        assert all(0 <= item < len(index["tags"]) for item in row[5])
-        assert all(0 <= item < len(index["categories"]) for item in row[6])
-        if not (row[4] & 4):
-            assert row[5] == []
-    case = entries["Case Merge Post"]
-    assert case[1] == "https://engineering.fb.com/case-merge-post/"
-    assert case[2] == "2026-12-06"
-    assert sources[case[3]][0] == "meta"
-    assert case[4] == 4
-    assert set(case[5]) == {tag_index["postgresql"], tag_index["性能优化"]}
-    assert case[6] == [cat_index["engineering"]]
-    assert entries["Chinese Category Post"][5] == [tag_index["postgresql"]]
-    assert entries["Excluded Category Post"][5] == [tag_index["安全"]]
-    assert entries["Unsafe Protocol Post"][1] == ""
-    assert entries["Unsafe Protocol Post"][4] == 4
-    assert entries["Unsafe Protocol Post"][5] == [tag_index["postgresql"]]
-    backfill = entries[fixture_entries(source)[0].title]
-    assert backfill[4] == 5
-    dropped_categories = entries["Chinese Category Post"][6]
-    assert dropped_categories == [cat_index["性能优化"]]
-    dates = [row[2] for row in index["entries"]]
-    assert dates == sorted(dates, reverse=True)
-    raw = (out_dir / "browse-index.json").read_text(encoding="utf-8")
-    assert "性能优化" in raw
-    assert '":' in raw and ',"' in raw
-    assert json.dumps(index, ensure_ascii=False, separators=(",", ":")) == raw
+    tag_map = {row[0]: i for i, row in enumerate(payload["tags"])}
+    by_orig = {row[0]: row for row in payload["entries"]}
+    assert "Filtered Category Post" not in by_orig
+    assert "RawRSSCategory" not in json.dumps(payload, ensure_ascii=False)
+
+    canon_row = by_orig["Canonical Tag Post"]
+    assert canon_row[1] == "规范标签文章"
+    assert canon_row[3] == "https://engineering.fb.com/canonical-post/"
+    assert canon_row[4] == "2026-12-06"
+    assert set(canon_row[6]) == {tag_map["PostgreSQL"], tag_map["性能优化"]}
+    assert by_orig["Unsafe Protocol Post"][3] == ""
 
 
 def test_browse_index_sort_order_stable():
-    from blog_aggregator.site import EntryRecord
-
     base = dict(
         title="",
         source_id="alpha",
@@ -976,8 +969,16 @@ def test_browse_index_sort_order_stable():
     )
     entries = [
         EntryRecord(url="https://example.com/a", published_at="", **base),
-        EntryRecord(url="https://example.com/b", published_at="2026-12-08T00:00:00Z", **base),
-        EntryRecord(url="https://example.com/c", published_at="2026-12-06T00:00:00Z", **base),
+        EntryRecord(
+            url="https://example.com/b",
+            published_at="2026-12-08T00:00:00Z",
+            **base,
+        ),
+        EntryRecord(
+            url="https://example.com/c",
+            published_at="2026-12-06T00:00:00Z",
+            **base,
+        ),
     ]
     ordered = sort_browse_entries(entries)
     assert [entry.url for entry in ordered] == [
@@ -987,137 +988,34 @@ def test_browse_index_sort_order_stable():
     ]
 
 
-def test_static_pages_have_no_scripts_and_topic_links(tmp_path):
-    db_path = tmp_path / "entries.db"
-    out_dir = tmp_path / "site"
-    verdicts_path = tmp_path / "verdicts.jsonl"
-    with Store(db_path) as store:
-        store.save_source_result(
-            "alpha",
-            [
-                Entry(
-                    "Alpha Post",
-                    "https://example.com/alpha",
-                    "2026-12-06T00:00:00Z",
-                    "Alpha",
-                    categories=("性能优化", "  AI  Agent "),
-                )
-            ],
-            fetched_at=FIRST,
-        )
-        store.save_source_result(
-            "alpha",
-            [
-                Entry(
-                    "Alpha Topic Post",
-                    "https://example.com/alpha-topic",
-                    "2026-12-07T00:00:00Z",
-                    "Alpha",
-                    categories=("性能优化",),
-                )
-            ],
-            fetched_at=SECOND,
-        )
-    verdicts_path.write_text(
-        verdict_lines(
-            {
-                "url": "https://example.com/alpha",
-                "verdict": "keep",
-                "topics": ["性能优化"],
-            },
-            {
-                "url": "https://example.com/alpha-topic",
-                "verdict": "keep",
-                "topics": ["性能优化"],
-            }
-        ),
-        encoding="utf-8",
-    )
-    build_site(db_path, out_dir, verdicts_path=verdicts_path, sources=())
-    home = (out_dir / "index.html").read_text(encoding="utf-8")
-    sources_index = (out_dir / "sources" / "index.html").read_text(
-        encoding="utf-8"
-    )
-    source_page = (out_dir / "sources" / "alpha.html").read_text(
-        encoding="utf-8"
-    )
-    for document in (home, sources_index, source_page):
-        assert "<script" not in document
-        assert 'href="./browse.html">筛选与搜索</a>' in document or (
-            'href="../browse.html">筛选与搜索</a>' in document
-        )
-        assert "按标签检索" not in document
-        assert "按分类筛选" not in document
-        assert "tags/" not in document
-        assert "categories/" not in document
-    assert "存量" not in home
-    assert "day-group" not in home
-    assert home.count('<ol class="entries">') == 1
-    assert "<h1>全部文章</h1>" in home
-    encoded = quote("性能优化", safe="")
-    assert f'./browse.html?tag={encoded}' in home
-    assert f'../browse.html?tag={encoded}' in source_page
-    for document, expected in (
-        (home, "./browse.html"),
-        (sources_index, "../browse.html"),
-        (source_page, "../browse.html"),
-    ):
-        assert f'href="{expected}"' in document
-    assert 'href="./style.css"' in home
-    assert 'href="../style.css"' in source_page
-    assert "无 JavaScript" in home
-    relative_links(out_dir)
-
-
-def test_browse_html_and_js_structure(tmp_path):
+def test_app_js_syntax_and_safety(tmp_path):
     db_path = tmp_path / "entries.db"
     out_dir = tmp_path / "site"
     build_site(db_path, out_dir, sources=())
-    document = (out_dir / "browse.html").read_text(encoding="utf-8")
-    script = (out_dir / "browse.js").read_text(encoding="utf-8")
+    script = (out_dir / "app.js").read_text(encoding="utf-8")
 
-    assert '<script src="./browse.js" defer></script>' in document
-    assert 'href="./style.css"' in document
-    assert 'href="./index.html">首页</a>' in document
-    assert 'href="./sources/index.html">按源浏览</a>' in document
-    assert 'href="./browse.html">筛选与搜索</a>' in document
-    assert "<noscript>" in document
-    assert "无 JavaScript" not in document
-    assert "./browse-index.json" in script
-    for identifier in (
-        "browse-q", "browse-tag", "browse-category", "browse-source",
-        "browse-backfill", "browse-status", "browse-tag-chips",
-        "browse-category-chips", "browse-more", "browse-tag-list",
-        "browse-category-list",
-    ):
-        assert identifier in document
-    assert "加载更多" in document
-    for parameter in ("q", "tag", "category", "source", "backfill", "status"):
-        assert parameter in script
+    assert "BATCH_SIZE = 40" in script
+    assert "IntersectionObserver" in script
     assert "history.replaceState" in script
     assert "document.createElement" in script
     assert "textContent" in script
     assert "innerHTML" not in script
     assert "/^https?:\\/\\//i" in script
     assert 'rel = "noopener noreferrer"' in script
-    assert "PAGE_SIZE = 100" in script
-    assert "共命中 " in script
-    assert "无匹配条目" in script
-    assert "fetch(" in script
-    assert "datalist" in document
+    assert "ba_theme" in script
     relative_links(out_dir)
 
     node = node_binary()
     if node is None:
         return
     subprocess.run(
-        [node, "--check", str(out_dir / "browse.js")],
+        [node, "--check", str(out_dir / "app.js")],
         check=True,
         capture_output=True,
     )
 
 
-def test_browse_js_filter_logic_with_node(tmp_path):
+def test_app_js_filtering_pagination_shortcuts_and_theme_with_node(tmp_path):
     node = node_binary()
     if node is None:
         return
@@ -1129,142 +1027,135 @@ def test_browse_js_filter_logic_with_node(tmp_path):
             "alpha",
             [
                 Entry(
-                    "Old Backfill Post",
-                    "https://example.com/backfill",
-                    "2026-12-05T00:00:00Z",
+                    "Distributed Raft Notes",
+                    "https://example.com/raft",
+                    "2026-12-07T00:00:00Z",
                     "Alpha",
-                    categories=("Engineering", "Security, Identity, & Compliance"),
+                ),
+                Entry(
+                    "PostgreSQL Vacuum Deep Dive",
+                    "https://example.com/pg",
+                    "2026-12-06T00:00:00Z",
+                    "Alpha",
                 ),
             ],
             fetched_at=FIRST,
         )
         store.save_source_result(
-            "alpha",
+            "beta",
             [
                 Entry(
-                    "Storage Engine Post",
-                    "https://example.com/storage",
-                    "2026-12-06T00:00:00Z",
-                    "Alpha",
-                    categories=("Engineering",),
+                    "React Compiler Internals",
+                    "https://example.com/react",
+                    "2026-12-05T00:00:00Z",
+                    "Beta",
                 ),
-                Entry(
-                    "Pending Beta Post",
-                    "https://example.com/pending",
-                    "2026-12-07T00:00:00Z",
-                    "Alpha",
-                    categories=("性能优化",),
-                )
             ],
             fetched_at=SECOND,
         )
     verdicts_path.write_text(
         verdict_lines(
             {
-                "url": "https://example.com/storage",
+                "url": "https://example.com/raft",
+                "verdict": "keep",
+                "topics": ["分布式系统", "PostgreSQL"],
+                "title_zh": "分布式 Raft 笔记",
+            },
+            {
+                "url": "https://example.com/pg",
                 "verdict": "keep",
                 "topics": ["PostgreSQL"],
             },
             {
-                "url": "https://example.com/backfill",
+                "url": "https://example.com/react",
                 "verdict": "keep",
-                "topics": ["PostgreSQL"],
+                "topics": ["React"],
             },
         ),
         encoding="utf-8",
     )
     build_site(db_path, out_dir, verdicts_path=verdicts_path, sources=())
-    index = browse_index(out_dir)
-    payload = json.dumps(index, ensure_ascii=False)
+    payload = json.dumps(entries_payload(out_dir), ensure_ascii=False)
     probe = tmp_path / "probe.js"
     probe.write_text(
-        BROWSE_JS.replace(
-            '  fetch("./browse-index.json")',
-            "  var PAYLOAD = " + payload + ";\n  fetch = function () {"
+        APP_JS.replace(
+            "    fetch(indexUrl)",
+            "    var PAYLOAD = "
+            + payload
+            + ";\n    fetch = function () {"
             " return Promise.resolve({ok: true, json: function () {"
             " return Promise.resolve(PAYLOAD); }}); };\n"
-            '  fetch("./browse-index.json")',
+            "    fetch(indexUrl)",
         )
         + r"""
 const assert = require("node:assert/strict");
-function set(name, value) {
-  const field = document.getElementById(name);
-  if (field.type === "checkbox") {
-    field.checked = value === "1";
-  } else {
-    field.value = value;
-  }
-}
 function titles() {
-  return [...document.querySelectorAll("#browse-results .entry-title")]
-    .map((node) => node.textContent);
-}
-function status() {
-  return document.getElementById("browse-status-bar").textContent;
+  return [...document.querySelectorAll("#feed-list .feed-title")]
+    .map((n) => n.textContent);
 }
 setTimeout(() => {
+  // Theme toggle
+  const themeBtn = document.getElementById("theme-toggle");
+  themeBtn.click();
+  assert.equal(document.documentElement.dataset.theme, "dark");
+  assert.equal(localStorage.getItem("ba_theme"), "dark");
+  themeBtn.click();
+  assert.equal(document.documentElement.dataset.theme, "light");
+
+  // Trigger initial load-more since data-initial-count=0 in harness
+  document.getElementById("feed-load-more").click();
   assert.deepEqual(titles(), [
-    "Pending Beta Post", "Storage Engine Post", "Old Backfill Post",
+    "分布式 Raft 笔记",
+    "PostgreSQL Vacuum Deep Dive",
+    "React Compiler Internals",
   ]);
-  assert.match(status(), /共命中 3 条 \/ 已显示 3 条/);
-  set("browse-q", "STORAGE");
-  document.getElementById("browse-form").dispatchEvent(new Event("input"));
-  assert.deepEqual(titles(), ["Storage Engine Post"]);
-  assert.equal(window.location.search, "?q=STORAGE");
-  assert.equal(
-    document.getElementById("lang-switch").getAttribute("href"),
-    "./en/browse.html?q=STORAGE"
-  );
-  set("browse-q", "");
-  set("browse-tag", "  postgresql ");
-  document.getElementById("browse-form").dispatchEvent(new Event("input"));
-  assert.deepEqual(titles(), ["Storage Engine Post", "Old Backfill Post"]);
-  set("browse-category", "Engineering");
-  document.getElementById("browse-form").dispatchEvent(new Event("input"));
-  assert.deepEqual(titles(), ["Storage Engine Post", "Old Backfill Post"]);
-  set("browse-backfill", "0");
-  document.getElementById("browse-form").dispatchEvent(new Event("change"));
-  assert.deepEqual(titles(), ["Storage Engine Post"]);
-  assert.match(window.location.search, /backfill=0/);
-  set("browse-status", "pending");
-  document.getElementById("browse-form").dispatchEvent(new Event("change"));
-  assert.deepEqual(titles(), []);
-  assert.match(status(), /无匹配条目/);
-  set("browse-source", "alpha");
-  document.getElementById("browse-form").dispatchEvent(new Event("change"));
-  assert.deepEqual(titles(), []);
-  set("browse-tag", "");
-  set("browse-category", "");
-  set("browse-status", "all");
-  document.getElementById("browse-form").dispatchEvent(new Event("change"));
+
+  // Search query filtering + URL sync
+  const search = document.getElementById("feed-search");
+  search.value = "vacuum";
+  search.dispatchEvent({ type: "input", target: search });
+  assert.deepEqual(titles(), ["PostgreSQL Vacuum Deep Dive"]);
+  assert.equal(window.location.search, "?q=vacuum");
+  assert.equal(document.getElementById("active-filters").hidden, false);
+
+  // Keyboard Esc clears active filters
+  document.dispatchEvent({ type: "keydown", key: "Escape", target: document.body });
   assert.deepEqual(titles(), [
-    "Pending Beta Post", "Storage Engine Post",
-  ]);
-  document.getElementById("browse-reset").click();
-  assert.deepEqual(titles(), [
-    "Pending Beta Post", "Storage Engine Post", "Old Backfill Post",
+    "分布式 Raft 笔记",
+    "PostgreSQL Vacuum Deep Dive",
+    "React Compiler Internals",
   ]);
   assert.equal(window.location.search, "");
-  assert.equal(
-    document.getElementById("lang-switch").getAttribute("href"),
-    "./en/browse.html"
-  );
-  set("browse-category", "Security, Identity, & Compliance");
-  document.getElementById("browse-form").dispatchEvent(new Event("input"));
-  assert.deepEqual(titles(), ["Old Backfill Post"]);
-  document.getElementById("browse-reset").click();
-  const links = [...document.querySelectorAll("#browse-results .entry-title[href]")];
-  assert.equal(links.length, 3);
-  for (const link of links) {
-    assert.match(link.getAttribute("href"), /^https?:\/\//i);
-    assert.equal(link.rel, "noopener noreferrer");
-  }
-  document.querySelector("#browse-results .topic").click();
-  assert.equal(document.getElementById("browse-tag").value, "PostgreSQL");
+
+  // Keyboard j / k / Enter navigation
+  document.dispatchEvent({ type: "keydown", key: "j", target: document.body });
+  document.dispatchEvent({ type: "keydown", key: "j", target: document.body });
+  const focused = document.querySelectorAll("#feed-list .feed-row.is-focused");
+  assert.equal(focused.length, 1);
+  assert.equal(focused[0].querySelector(".feed-title").textContent, "PostgreSQL Vacuum Deep Dive");
+  document.dispatchEvent({ type: "keydown", key: "o", target: document.body });
+  assert.deepEqual(global.__openedUrls, ["https://example.com/pg"]);
+
+  // Clicking a tag pill toggles tag filter
+  const tagBtn = document.querySelector('#feed-list .tag-pill[data-tag="PostgreSQL"]');
+  tagBtn.click();
+  assert.deepEqual(titles(), ["分布式 Raft 笔记", "PostgreSQL Vacuum Deep Dive"]);
   assert.match(window.location.search, /tag=PostgreSQL/);
-  document.querySelector("#browse-results .category-link").click();
-  assert.equal(document.getElementById("browse-category").value, "Engineering");
-  console.log("NODE_PROBE_OK");
+
+  // Multi-tag AND filter
+  const secondTag = document.querySelector('#feed-list .tag-pill[data-tag="分布式系统"]');
+  secondTag.click();
+  assert.deepEqual(titles(), ["分布式 Raft 笔记"]);
+
+  // Mobile drawer open/close locks and unlocks body scroll
+  document.getElementById("mobile-tags-btn").click();
+  assert.equal(document.getElementById("tag-drawer").hidden, false);
+  assert.equal(document.body.classList.contains("drawer-open"), true);
+  document.dispatchEvent({ type: "keydown", key: "Escape", target: document.body });
+  assert.equal(document.getElementById("tag-drawer").hidden, true);
+  assert.equal(document.body.classList.contains("drawer-open"), false);
+
+  console.log("NODE_FEED_OK");
 }, 0);
 """,
         encoding="utf-8",
@@ -1276,82 +1167,70 @@ setTimeout(() => {
         check=False,
     )
     assert result.returncode == 0, result.stdout + result.stderr
-    assert "NODE_PROBE_OK" in result.stdout
-
-    unknown_probe = tmp_path / "unknown_probe.js"
-    unknown_probe.write_text(
-        'window.location.search = "?tag=nonexistent";\n'
-        + BROWSE_JS.replace(
-            '  fetch("./browse-index.json")',
-            "  var PAYLOAD = " + payload + ";\n  fetch = function () {"
-            " return Promise.resolve({ok: true, json: function () {"
-            " return Promise.resolve(PAYLOAD); }}); };\n"
-            '  fetch("./browse-index.json")',
-        )
-        + r"""
-const assert = require("node:assert/strict");
-setTimeout(() => {
-  assert.equal(document.getElementById("browse-tag").value, "nonexistent");
-  assert.equal(document.querySelectorAll("#browse-results .entry").length, 0);
-  assert.match(document.getElementById("browse-status-bar").textContent, /无匹配条目/);
-  console.log("UNKNOWN_TAG_OK");
-}, 0);
-""",
-        encoding="utf-8",
-    )
-    unknown_result = subprocess.run(
-        [node, str(Path(__file__).parent / "dom_harness.js"), str(unknown_probe)],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    assert unknown_result.returncode == 0, (
-        unknown_result.stdout + unknown_result.stderr
-    )
-    assert "UNKNOWN_TAG_OK" in unknown_result.stdout
+    assert "NODE_FEED_OK" in result.stdout
 
 
-def test_browse_js_batches_large_result_set(tmp_path):
+def test_app_js_batches_40_entries_per_step(tmp_path):
     node = node_binary()
     if node is None:
         return
-    out_dir = tmp_path / "site"
-    out_dir.mkdir()
-    index = {
-        "version": 1,
+    payload_obj = {
+        "version": 3,
+        "generated_at": "2026-12-07T00:00:00Z",
         "sources": [["alpha", "Alpha", "alpha.html"]],
-        "tags": [["Storage", 250]],
-        "categories": [["Engineering", 250]],
+        "domains": [
+            {
+                "id": "data",
+                "zh": "数据与存储",
+                "en": "Data & Storage",
+                "short_zh": "数据存储",
+                "short_en": "Data",
+                "tags": [0],
+            }
+        ],
+        "tags": [["PostgreSQL", "PostgreSQL", 95]],
         "entries": [
-            ["Post " + str(number), "https://example.com/" + str(number),
-             "2026-12-06", 0, 6, [0], [0]]
-            for number in range(250)
+            [
+                f"Post {i}",
+                "",
+                "",
+                f"https://example.com/{i}",
+                "2026-12-07",
+                0,
+                [0],
+                4,
+            ]
+            for i in range(95)
         ],
     }
-    payload = json.dumps(index, ensure_ascii=False)
-    probe = tmp_path / "probe.js"
+    payload = json.dumps(payload_obj, ensure_ascii=False)
+    probe = tmp_path / "batch_probe.js"
     probe.write_text(
-        BROWSE_JS.replace(
-            '  fetch("./browse-index.json")',
-            "  var PAYLOAD = " + payload + ";\n  fetch = function () {"
+        'window.location.search = "?domain=data";\n'
+        + APP_JS.replace(
+            "    fetch(indexUrl)",
+            "    var PAYLOAD = "
+            + payload
+            + ";\n    fetch = function () {"
             " return Promise.resolve({ok: true, json: function () {"
             " return Promise.resolve(PAYLOAD); }}); };\n"
-            '  fetch("./browse-index.json")',
+            "    fetch(indexUrl)",
         )
         + r"""
 const assert = require("node:assert/strict");
 setTimeout(() => {
-  const list = document.getElementById("browse-results");
-  assert.equal(list.querySelectorAll(".entry").length, 100);
-  assert.match(document.getElementById("browse-status-bar").textContent,
-    /共命中 250 条 \/ 已显示 100 条/);
-  assert.equal(document.getElementById("browse-more").hidden, false);
-  document.getElementById("browse-more").click();
-  assert.equal(list.querySelectorAll(".entry").length, 200);
-  document.getElementById("browse-more").click();
-  assert.equal(list.querySelectorAll(".entry").length, 250);
-  assert.equal(document.getElementById("browse-more").hidden, true);
-  console.log("BATCH_OK");
+  const list = document.getElementById("feed-list");
+  assert.equal(list.querySelectorAll(".feed-row").length, 40);
+  assert.equal(document.getElementById("feed-load-more").hidden, false);
+  document.getElementById("feed-load-more").click();
+  assert.equal(list.querySelectorAll(".feed-row").length, 80);
+  document.getElementById("feed-load-more").click();
+  assert.equal(list.querySelectorAll(".feed-row").length, 95);
+  assert.equal(document.getElementById("feed-load-more").hidden, true);
+  assert.equal(document.getElementById("feed-end").hidden, false);
+  // Same-date entries merge into a single date-group heading
+  assert.equal(list.querySelectorAll(".date-group").length, 1);
+  console.log("BATCH_40_OK");
 }, 0);
 """,
         encoding="utf-8",
@@ -1363,4 +1242,88 @@ setTimeout(() => {
         check=False,
     )
     assert result.returncode == 0, result.stdout + result.stderr
-    assert "BATCH_OK" in result.stdout
+    assert "BATCH_40_OK" in result.stdout
+
+
+def test_app_js_sources_tabs_and_search_with_node(tmp_path):
+    node = node_binary()
+    if node is None:
+        return
+    probe = tmp_path / "sources_probe.js"
+    probe.write_text(
+        r"""
+const { Node, reg, registry, body, feedApp } = global.__domHelpers;
+// Remove feedApp so only initTheme & initSources execute
+body.removeChild(feedApp);
+delete registry["feed-app"];
+window.location.pathname = "/sources/index.html";
+registry["lang-switch"].setAttribute("data-lang-base", "../en/sources/index.html");
+
+const srcApp = reg("sources-app", "div", body);
+const tabDir = new Node("button");
+tabDir.setAttribute("data-tab", "directory");
+const tabHealth = new Node("button");
+tabHealth.setAttribute("data-tab", "health");
+srcApp.appendChild(tabDir);
+srcApp.appendChild(tabHealth);
+const search = reg("source-search", "input", srcApp);
+const panelDir = reg("panel-directory", "section", srcApp);
+const panelHealth = reg("panel-health", "section", srcApp);
+panelHealth.hidden = true;
+const emptyDir = reg("sources-empty-dir", "p", srcApp);
+emptyDir.hidden = true;
+const emptyHealth = reg("sources-empty-health", "p", srcApp);
+emptyHealth.hidden = true;
+
+for (const [name, hay] of [["Netflix", "netflix tech"], ["Stripe", "stripe payments"]]) {
+  const card = new Node("article");
+  card.setAttribute("data-source-item", "");
+  card.setAttribute("data-search", hay);
+  card.textContent = name;
+  panelDir.appendChild(card);
+  const row = new Node("tr");
+  row.setAttribute("data-source-item", "");
+  row.setAttribute("data-search", hay);
+  panelHealth.appendChild(row);
+}
+"""
+        + APP_JS
+        + r"""
+const assert = require("node:assert/strict");
+assert.equal(panelDir.hidden, false);
+assert.equal(panelHealth.hidden, true);
+tabHealth.click();
+assert.equal(panelDir.hidden, true);
+assert.equal(panelHealth.hidden, false);
+assert.equal(window.location.search, "?tab=health");
+assert.equal(
+  document.getElementById("lang-switch").getAttribute("href"),
+  "../en/sources/index.html?tab=health"
+);
+tabDir.click();
+assert.equal(panelDir.hidden, false);
+assert.equal(window.location.search, "");
+
+search.value = "stripe";
+search.dispatchEvent({ type: "input", target: search });
+const visibleCards = panelDir.querySelectorAll("[data-source-item]").filter((n) => !n.hidden);
+assert.equal(visibleCards.length, 1);
+assert.equal(visibleCards[0].textContent, "Stripe");
+assert.equal(emptyDir.hidden, true);
+
+search.value = "nonexistent-xyz";
+search.dispatchEvent({ type: "input", target: search });
+assert.equal(emptyDir.hidden, false);
+console.log("SOURCES_TABS_OK");
+""",
+        encoding="utf-8",
+    )
+    result = subprocess.run(
+        [node, str(Path(__file__).parent / "dom_harness.js"), str(probe)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert "SOURCES_TABS_OK" in result.stdout
+
