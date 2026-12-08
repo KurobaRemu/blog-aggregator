@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 个人博客</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们留下的链接</title>
+      <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:51:00 GMT</pubDate>
+      <description>文章详细记录了为静态博客恢复旧 WordPress 链接的工程实践，包括 URL 映射、nginx 重定向配置和 curl 验证，属于可迁移的实践经验。</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>网络与协议</category>
+      <category>软件工程</category>
+      <category>infra</category>
+      <category>eng</category>
+      <source url="https://it-notes.dragas.net/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>一个通过 Cohere Transcribe 2 运行实时转写的 Web 应用</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
+      <description>文章介绍了用 Claude Code 构建语音转写 Web 应用，并详细说明了通过检测停顿、分段重处理来实现实时转写的工程技巧，具有可迁移的 AI 工程实践价值。</description>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>前端工程</category>
+      <category>ai</category>
+      <category>frontend</category>
+      <source url="https://simonwillison.net/">Simon Willison</source>
+    </item>
+    <item>
+      <title>Goldilocks 素数 与 Solinas 素数</title>
+      <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:05:48 GMT</pubDate>
+      <description>文章深入解释了 Goldilocks 与 Solinas 素数的数学结构及其在椭圆曲线密码学中加速模运算的工程动机，属于有技术细节的密码学工程内容。</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category>编译器与运行时</category>
+      <category>lang</category>
+      <category>eng</category>
+      <source url="https://www.johndcook.com/blog/">John D. Cook</source>
+    </item>
+    <item>
+      <title>Raspberry Pi 5 终于可以休眠了</title>
+      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
+      <description>作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Linux</category>
+      <category>性能优化</category>
+      <category>平台工程</category>
+      <category>infra</category>
+      <category>perf</category>
+      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>Rust 中的整数也可以拥有方法</title>
+      <link>https://freek.dev/3258-integers-can-have-methods-in-rust</link>
+      <guid isPermaLink="true">https://freek.dev/3258-integers-can-have-methods-in-rust</guid>
+      <pubDate>Mon, 07 Dec 2026 15:34:36 GMT</pubDate>
+      <description>文章通过 Rust 中整数方法调用的具体案例，深入讲解了 trait 为内置类型实现方法、宏生成实现以及 prelude 导入机制，属于有技术细节的语言特性解析。</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>类型系统</category>
+      <category>lang</category>
+      <source url="https://murze.be/">Freek Van der Herten</source>
+    </item>
+    <item>
+      <title>API 设计笔记：避开互斥锁陷阱</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Raymond Chen 的 API 设计笔记，深入讨论了错误状态传递的设计取舍（一次性通知 vs 粘性状态），并类比 Win32 mutex 的 WAIT_ABANDONED，具有可迁移的工程经验。</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>并发编程</category>
+      <category>系统设计</category>
+      <category>backend</category>
+      <source url="https://blogs.msdn.microsoft.com/oldnewthing/">Raymond Chen</source>
+    </item>
+    <item>
+      <title>廉价 Altera USB Blaster 克隆后续：它们的 CPLD 位流从何而来？</title>
+      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
+      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
+      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
+      <description>文章详细记录了用 LLM 辅助逆向 CPLD 位流、还原 HDL 并发现 GPL 违规的完整工程过程，技术细节和取舍分析充分。</description>
+      <dc:creator>Doug Brown</dc:creator>
+      <category>编译器与运行时</category>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category>ai</category>
+      <category>lang</category>
+      <category>eng</category>
+      <source url="https://www.downtowndougbrown.com/">Doug Brown</source>
+    </item>
+    <item>
+      <title>TinyGo 的冒险：//go:inline</title>
+      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
+      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
+      <description>深入分析 TinyGo 中 //go:inline 编译指示与优化级别对 LLVM 内联决策的影响，属于编译器与运行时层面的技术细节文章。</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Go</category>
+      <category>性能优化</category>
+      <category>perf</category>
+      <category>lang</category>
+      <source url="https://dave.cheney.net/">Dave Cheney</source>
+    </item>
+    <item>
+      <title>时钟在零日之前就已启动</title>
+      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
+      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
+      <description>以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。</description>
+      <dc:creator>Jerry Gamblin</dc:creator>
+      <category>安全</category>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category>infra</category>
+      <category>perf</category>
+      <category>eng</category>
+      <source url="https://jerrygamblin.com/">Jerry Gamblin</source>
+    </item>
+    <item>
+      <title>Goldilocks 与椭圆曲线密码学</title>
+      <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:49:36 GMT</pubDate>
+      <description>文章围绕椭圆曲线密码学中曲线选型的工程取舍展开，讨论了安全强度、性能、实现安全性与后门风险，属于有技术深度的安全分析。</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category>eng</category>
+      <source url="https://www.johndcook.com/blog/">John D. Cook</source>
+    </item>
+    <item>
+      <title>用 NixOS 与 Nix Flakes 构建身份提供者</title>
+      <link>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</link>
+      <guid isPermaLink="true">https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章详细记录了用 NixOS 与 Nix Flakes 自建身份提供者的架构选型、安全取舍与可复现部署实践，具备可迁移的工程细节。</description>
+      <dc:creator>Marco Pivetta</dc:creator>
+      <category>平台工程</category>
+      <category>安全</category>
+      <category>Linux</category>
+      <category>infra</category>
+      <category>eng</category>
+      <source url="http://ocramius.github.io/">Marco Pivetta</source>
+    </item>
+    <item>
+      <title>片段：12 月 5 日</title>
+      <link>https://martinfowler.com/fragments/2026-12-05.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
+      <pubDate>Sat, 05 Dec 2026 14:40:00 GMT</pubDate>
+      <description>虽为碎片合集且夹杂非技术评论，但主要内容包含 LLM 辅助开发、测试护栏、系统一致性与 agentic engineering 的可迁移工程洞察。</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>LLM</category>
+      <category>系统设计</category>
+      <category>AI Agent</category>
+      <category>backend</category>
+      <category>ai</category>
+      <source url="https://martinfowler.com/">Martin Fowler</source>
+    </item>
+    <item>
+      <title>我们该如何处理密钥？</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</link>
+      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</guid>
+      <pubDate>Fri, 04 Dec 2026 19:42:04 GMT</pubDate>
+      <description>文章深入分析了 NSA 密码算法建议与 Chrome/Mozilla 证书信任策略变化，涉及密钥算法安全等级、证书链信任与迁移取舍，属于有技术深度的安全工程分析。</description>
+      <dc:creator>Matthew Garrett</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>网络与协议</category>
+      <category>infra</category>
+      <category>eng</category>
+      <source url="https://codon.org.uk/~mjg59/blog/">Matthew Garrett</source>
+    </item>
+    <item>
+      <title>GradScaler 内爆：被过滤掉的 NaN 梯度如何变成 NaN 权重</title>
+      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
+      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <description>深入剖析 PyTorch AMP GradScaler 在退化状态下将有限梯度变成 NaN 权重的机制，属于有调试细节和可迁移经验的 AI 工程文章。</description>
+      <dc:creator>Giles Thomas</dc:creator>
+      <category>AI工程</category>
+      <category>调试</category>
+      <category>Python</category>
+      <category>perf</category>
+      <category>ai</category>
+      <category>lang</category>
+      <source url="https://www.gilesthomas.com/">Giles Thomas</source>
+    </item>
+    <item>
+      <title>NSA 关于加密算法的新建议</title>
+      <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
+      <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
+      <description>文章对NSA后量子密码建议、椭圆曲线/RSA取舍及威胁模型做了技术分析和工程迁移解读。</description>
+      <dc:creator>Steve Bellovin</dc:creator>
+      <category>安全</category>
+      <category>eng</category>
+      <source url="https://www.cs.columbia.edu/~smb/blog/control/">Steve Bellovin</source>
+    </item>
+    <item>
+      <title>冷知识：HTML DOM addEventListener 会丢弃重复项</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
+      <description>文章基于 DOM 规范解释 addEventListener 的重复监听器去重行为，并给出可迁移的注册与清理实践。</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>前端工程</category>
+      <category>JavaScript</category>
+      <category>lang</category>
+      <category>frontend</category>
+      <source url="https://blogs.msdn.microsoft.com/oldnewthing/">Raymond Chen</source>
+    </item>
+    <item>
+      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
+      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
+      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
+      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
+      <description>文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>实时通信</category>
+      <category>系统设计</category>
+      <category>backend</category>
+      <category>lang</category>
+      <source url="https://murze.be/">Freek Van der Herten</source>
+    </item>
+    <item>
+      <title>Windows 的“POSIX 风格删除”是什么意思，如何启用它？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+      <description>深入解释了 Windows POSIX 风格删除的 API、句柄语义、目录项移除与磁盘空间延迟回收，具有系统工程参考价值。</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>平台工程</category>
+      <category>Linux</category>
+      <category>infra</category>
+      <source url="https://blogs.msdn.microsoft.com/oldnewthing/">Raymond Chen</source>
+    </item>
+    <item>
+      <title>持续重塑：恰到好处的规模</title>
+      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
+      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
+      <description>深入讲述 EBS 从卷元数据、分区修复到 Adaptive Volumes 的架构演进与可靠性取舍，属于存储与分布式系统工程文章。</description>
+      <dc:creator>All Things Distributed</dc:creator>
+      <category>数据库</category>
+      <category>分布式系统</category>
+      <category>SRE</category>
+      <category>backend</category>
+      <category>data</category>
+      <category>infra</category>
+      <source url="https://www.allthingsdistributed.com/">All Things Distributed</source>
+    </item>
+    <item>
+      <title>一条曲线的正名</title>
+      <link>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:01:50 GMT</pubDate>
+      <description>文章围绕 NIST 椭圆曲线 P-384 的种子来源争议展开，结合 Snowden 事件后的后门疑虑与 Anthropic 逆向工程验证，属于有技术纵深和叙事价值的密码学工程分析。</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category>ai</category>
+      <category>eng</category>
+      <source url="https://www.johndcook.com/blog/">John D. Cook</source>
+    </item>
+    <item>
+      <title>如何看待 NSA 的安全通告</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:03:44 GMT</pubDate>
+      <description>对NSA后量子密码公告做了面向密码工程实践的深入解读，包含算法风险评估、迁移优先级和具体工程建议。</description>
+      <dc:creator>Filippo Valsorda</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>eng</category>
+      <source url="https://blog.filippo.io/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>对话管理器不记得资源 ID，但这并不妨碍你留下自己的面包屑线索</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+      <description>文章围绕 Win32 对话框不保留资源 ID 的限制，给出 DialogBoxParam、SetProp 和隐藏自定义控件等具体可迁移实现技巧。</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>前端工程</category>
+      <category>backend</category>
+      <category>frontend</category>
+      <source url="https://blogs.msdn.microsoft.com/oldnewthing/">Raymond Chen</source>
+    </item>
+    <item>
+      <title>用已合并的 PR 指导 AI 代码审查</title>
+      <link>https://glebbahmutov.com/blog/use-merged-pull-requests/</link>
+      <guid isPermaLink="true">https://glebbahmutov.com/blog/use-merged-pull-requests/</guid>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 GMT</pubDate>
+      <description>给出了利用已合并 PR 指导 AI 代码审查的具体 agent 指令和回退策略，属于可迁移的 AI 工程实践经验。</description>
+      <dc:creator>Gleb Bahmutov</dc:creator>
+      <category>AI工程</category>
+      <category>Git</category>
+      <category>AI Agent</category>
+      <category>ai</category>
+      <category>eng</category>
+      <source url="https://glebbahmutov.com/blog/">Gleb Bahmutov</source>
+    </item>
+    <item>
+      <title>如果 AI 能写 Rust，为什么还需要 Laravel Rust？</title>
+      <link>https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章围绕 AI 生成代码时代仍需约定式 Web 框架展开分析，并讨论了 Laravel Rust 的设计取舍与基础组件标准化价值。</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>Rust</category>
+      <category>软件工程</category>
+      <category>AI工程</category>
+      <category>ai</category>
+      <category>lang</category>
+      <category>eng</category>
+      <source url="https://www.amitmerchant.com/">Amit Merchant</source>
+    </item>
+    <item>
+      <title>为什么 Windows Explorer 会显示与 Roblox 的软件冲突提示？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+      <description>文章解释了 Windows 通知来源归因、Explorer 注入与反作弊误报机制，并给出了正确的通知设计实践。</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>平台工程</category>
+      <category>安全</category>
+      <category>系统设计</category>
+      <category>backend</category>
+      <category>infra</category>
+      <category>eng</category>
+      <source url="https://blogs.msdn.microsoft.com/oldnewthing/">Raymond Chen</source>
+    </item>
+  </channel>
+</rss>
