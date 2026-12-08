@@ -839,9 +839,315 @@ _APP_JS_TEMPLATE = r"""(function () {
     });
   }
 
+  /* ---- Subscribe & AI Hub ---- */
+  function initSubscribe() {
+    var app = document.getElementById("subscribe-app");
+    if (!app) { return; }
+    var dataNode = document.getElementById("subscribe-data");
+    if (!dataNode) { return; }
+
+    var manifest;
+    try {
+      manifest = JSON.parse(dataNode.textContent || "{}");
+    } catch (e) {
+      return;
+    }
+    var links = manifest.links || {};
+    var domains = manifest.domains || [];
+    var domainById = {};
+    domains.forEach(function (d) { domainById[d.id] = d; });
+
+    function flashCopied(btn, ok) {
+      var orig = btn.getAttribute("data-label-orig") || btn.textContent || "";
+      if (!btn.getAttribute("data-label-orig")) {
+        btn.setAttribute("data-label-orig", orig);
+      }
+      if (btn._copyTimer) { clearTimeout(btn._copyTimer); }
+      btn.textContent = ok ? tr("copiedBtn") : tr("copyFailed");
+      btn.classList.toggle("is-copied", Boolean(ok));
+      btn._copyTimer = setTimeout(function () {
+        btn.textContent = orig;
+        btn.classList.remove("is-copied");
+        btn._copyTimer = null;
+      }, 1800);
+    }
+
+    function fallbackCopy(text) {
+      if (!document.createElement || !document.body || !document.execCommand) {
+        return false;
+      }
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try { ok = Boolean(document.execCommand("copy")); } catch (e) { ok = false; }
+      document.body.removeChild(area);
+      return ok;
+    }
+
+    function copyText(text, btn) {
+      if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          function () { flashCopied(btn, true); },
+          function () { flashCopied(btn, fallbackCopy(text)); }
+        );
+        return;
+      }
+      flashCopied(btn, fallbackCopy(text));
+    }
+
+    app.addEventListener("click", function (e) {
+      var target = e && e.target && e.target.closest ? e.target.closest("[data-copy-text]") : null;
+      if (!target) { return; }
+      var text = target.getAttribute("data-copy-text") || "";
+      copyText(text, target);
+    });
+
+    /* ---- Interactive AI Prompt Builder ---- */
+    var promptOutput = document.getElementById("prompt-output");
+    var promptSummary = document.getElementById("prompt-summary");
+    var promptCopyBtn = document.getElementById("prompt-copy-btn");
+    var promptDomainBtns = app.querySelectorAll("[data-prompt-domain]");
+    var promptFmtBtns = app.querySelectorAll("[data-prompt-format]");
+    var pickedDomains = [];
+    var promptFmt = "md";
+
+    function orderedPickedDomains() {
+      return domains.filter(function (d) { return pickedDomains.indexOf(d.id) >= 0; });
+    }
+
+    function buildPromptText() {
+      var llms = links["meta-llms"] ? links["meta-llms"].url : "";
+      var fresh = links["digest-fresh"] ? links["digest-fresh"].url : "";
+      var fmtName = promptFmt === "json" ? "JSON" : "Markdown";
+      var chosen = orderedPickedDomains();
+
+      if (!chosen.length) {
+        var winId = "digest-window-48h-" + promptFmt;
+        var winUrl = links[winId] ? links[winId].url : "";
+        if (LANG === "en") {
+          return [
+            "Generate a daily Engineering Blogs briefing at 10:30 Asia/Shanghai:",
+            "1. Read the agent index first: " + llms,
+            '2. Check freshness at ' + fresh + ' — if snapshot_id matches your last run, reply "No new posts" and stop.',
+            "3. Fetch the last 48 hours digest (" + fmtName + "): " + winUrl,
+            "4. Skip any post whose canonical URL (id) you already reported, pick up to 8 high-signal posts, and list: title, source, a short takeaway (note: editor notes in the feed are in Chinese), and link.",
+            "5. Never fetch /data/entries.json (full browser positional index, ~340k tokens)."
+          ].join("\n");
+        }
+        return [
+          "请每天北京时间 10:30 为我生成「工程博客聚合」每日技术简报：",
+          "1. 先打开说明文件：" + llms,
+          "2. 检查新鲜度：" + fresh + " ；若 snapshot_id 与上次相同，直接回复「今日无新文章」并结束。",
+          "3. 读取最近 48 小时摘要（" + fmtName + "）：" + winUrl,
+          "4. 仅挑选文章规范链接（id）不在你已推送记录中的新文章，精选不超过 8 篇，逐条输出：中文标题、来源、一句话编辑理由、原文链接。",
+          "5. 不要读取 /data/entries.json（浏览器全量位置数组，约 34 万 token）。"
+        ].join("\n");
+      }
+
+      var names = chosen.map(function (d) { return LANG === "en" ? d.en : d.zh; });
+      var lines = chosen.map(function (d) {
+        var lid = "digest-domain-" + d.id + "-7d-" + promptFmt;
+        var url = links[lid] ? links[lid].url : "";
+        return "   - " + (LANG === "en" ? d.en : d.zh) + ": " + url;
+      });
+      if (LANG === "en") {
+        return [
+          "Generate a daily Engineering Blogs briefing at 10:30 Asia/Shanghai (Topics: " + names.join(", ") + "):",
+          "1. Read the agent index first: " + llms,
+          '2. Check freshness at ' + fresh + ' — if snapshot_id matches your last run, reply "No new posts" and stop.',
+          "3. Fetch these 7-day domain digests (" + fmtName + "):",
+          lines.join("\n"),
+          "4. Merge and deduplicate by canonical article URL (id), skip previously reported items, pick up to 8 high-signal posts, and list: title, source, a short takeaway (note: editor notes are in Chinese), and link.",
+          "5. Never fetch /data/entries.json (full browser positional index, ~340k tokens)."
+        ].join("\n");
+      }
+      return [
+        "请每天北京时间 10:30 为我生成「工程博客聚合」定向技术简报（关注领域：" + names.join("、") + "）：",
+        "1. 先打开说明文件：" + llms,
+        "2. 检查新鲜度：" + fresh + " ；若 snapshot_id 与上次相同，直接回复「今日无新文章」并结束。",
+        "3. 分别读取以下领域 7 天摘要（" + fmtName + "）：",
+        lines.join("\n"),
+        "4. 合并多份结果并按文章规范链接（id）去重，跳过已推送记录，精选不超过 8 篇，逐条输出：中文标题、来源、一句话编辑理由、原文链接。",
+        "5. 不要读取 /data/entries.json（浏览器全量位置数组，约 34 万 token）。"
+      ].join("\n");
+    }
+
+    function renderPrompt() {
+      var fmtName = promptFmt === "json" ? "JSON" : "Markdown";
+      for (var i = 0; i < promptDomainBtns.length; i += 1) {
+        var dId = promptDomainBtns[i].getAttribute("data-prompt-domain") || "";
+        var active = dId === "" ? pickedDomains.length === 0 : pickedDomains.indexOf(dId) >= 0;
+        promptDomainBtns[i].classList.toggle("is-active", active);
+        promptDomainBtns[i].setAttribute("aria-pressed", active ? "true" : "false");
+      }
+      for (var j = 0; j < promptFmtBtns.length; j += 1) {
+        var fVal = promptFmtBtns[j].getAttribute("data-prompt-format") || "";
+        var fActive = fVal === promptFmt;
+        promptFmtBtns[j].classList.toggle("is-active", fActive);
+        promptFmtBtns[j].setAttribute("aria-pressed", fActive ? "true" : "false");
+      }
+      var text = buildPromptText();
+      if (promptOutput) {
+        promptOutput.value = text;
+        promptOutput.textContent = text;
+      }
+      if (promptCopyBtn) {
+        promptCopyBtn.setAttribute("data-copy-text", text);
+      }
+      if (promptSummary) {
+        promptSummary.textContent = pickedDomains.length
+          ? tr("promptSummaryDomains", { count: pickedDomains.length, fmt: fmtName })
+          : tr("promptSummaryAll", { fmt: fmtName });
+      }
+    }
+
+    for (var p = 0; p < promptDomainBtns.length; p += 1) {
+      promptDomainBtns[p].addEventListener("click", function () {
+        var dId = this.getAttribute("data-prompt-domain") || "";
+        if (!dId) {
+          pickedDomains = [];
+        } else {
+          var pos = pickedDomains.indexOf(dId);
+          if (pos >= 0) { pickedDomains.splice(pos, 1); } else { pickedDomains.push(dId); }
+        }
+        renderPrompt();
+      });
+    }
+    for (var q = 0; q < promptFmtBtns.length; q += 1) {
+      promptFmtBtns[q].addEventListener("click", function () {
+        promptFmt = this.getAttribute("data-prompt-format") === "json" ? "json" : "md";
+        renderPrompt();
+      });
+    }
+
+    /* ---- Interactive Custom Feed Builder ---- */
+    var scopeBtns = app.querySelectorAll("[data-builder-scope]");
+    var fmtBtns = app.querySelectorAll("[data-builder-format]");
+    var langBtns = app.querySelectorAll("[data-builder-lang]");
+    var builderUrl = document.getElementById("builder-url");
+    var builderLabel = document.getElementById("builder-label");
+    var builderMime = document.getElementById("builder-mime");
+    var builderHint = document.getElementById("builder-hint");
+    var builderNote = document.getElementById("builder-note");
+    var builderLangNote = document.getElementById("builder-lang-note");
+    var builderCopyBtn = document.getElementById("builder-copy-btn");
+    var builderOpenLink = document.getElementById("builder-open-link");
+
+    var bScope = "all";
+    var bFormat = "rss";
+    var bLang = LANG;
+
+    var HINT_KEYS = {
+      rss: "builderHintRss",
+      atom: "builderHintAtom",
+      json_feed: "builderHintJsonFeed",
+      digest_md: "builderHintDigestMd",
+      digest_json: "builderHintDigestJson"
+    };
+
+    function formatSupportedForScope(scope, fmt) {
+      if (scope === "all") { return true; }
+      if (scope === "company" || scope === "individual") {
+        return fmt === "rss" || fmt === "json_feed";
+      }
+      return fmt !== "atom";
+    }
+
+    function resolveBuilder(scope, fmt, lang) {
+      if (scope === "all") {
+        if (fmt === "rss") { return { id: "feed-rss-" + lang, eff: "rss", usesLang: true, fallback: "" }; }
+        if (fmt === "atom") { return { id: "feed-atom-" + lang, eff: "atom", usesLang: true, fallback: "" }; }
+        if (fmt === "json_feed") { return { id: "feed-json-" + lang, eff: "json_feed", usesLang: true, fallback: "" }; }
+        if (fmt === "digest_md") { return { id: "digest-window-48h-md", eff: "digest_md", usesLang: false, fallback: "" }; }
+        return { id: "digest-window-48h-json", eff: "digest_json", usesLang: false, fallback: "" };
+      }
+      if (scope === "company" || scope === "individual") {
+        if (fmt === "rss") { return { id: "feed-rss-" + lang + "-type-" + scope, eff: "rss", usesLang: true, fallback: "" }; }
+        if (fmt === "json_feed") { return { id: "feed-json-" + lang + "-type-" + scope, eff: "json_feed", usesLang: true, fallback: "" }; }
+        if (fmt === "atom") {
+          return { id: "feed-rss-" + lang + "-type-" + scope, eff: "rss", usesLang: true, fallback: "builderFallbackAtom" };
+        }
+        var dId = fmt === "digest_md" ? "digest-window-48h-md" : "digest-window-48h-json";
+        return { id: dId, eff: fmt, usesLang: false, fallback: "builderFallbackTypeDigest" };
+      }
+      if (fmt === "rss") { return { id: "feed-rss-" + lang + "-domain-" + scope, eff: "rss", usesLang: true, fallback: "" }; }
+      if (fmt === "json_feed") { return { id: "feed-json-" + lang + "-domain-" + scope, eff: "json_feed", usesLang: true, fallback: "" }; }
+      if (fmt === "digest_md") { return { id: "digest-domain-" + scope + "-7d-md", eff: "digest_md", usesLang: false, fallback: "" }; }
+      if (fmt === "digest_json") { return { id: "digest-domain-" + scope + "-7d-json", eff: "digest_json", usesLang: false, fallback: "" }; }
+      return { id: "feed-rss-" + lang + "-domain-" + scope, eff: "rss", usesLang: true, fallback: "builderFallbackAtom" };
+    }
+
+    function renderBuilder() {
+      var res = resolveBuilder(bScope, bFormat, bLang);
+      var item = links[res.id];
+      if (!item) { return; }
+
+      for (var i = 0; i < scopeBtns.length; i += 1) {
+        var sVal = scopeBtns[i].getAttribute("data-builder-scope") || "";
+        var sAct = sVal === bScope;
+        scopeBtns[i].classList.toggle("is-active", sAct);
+        scopeBtns[i].setAttribute("aria-pressed", sAct ? "true" : "false");
+      }
+      for (var j = 0; j < fmtBtns.length; j += 1) {
+        var fVal = fmtBtns[j].getAttribute("data-builder-format") || "";
+        var fAct = fVal === bFormat;
+        fmtBtns[j].classList.toggle("is-active", fAct);
+        fmtBtns[j].classList.toggle("is-muted", !formatSupportedForScope(bScope, fVal));
+        fmtBtns[j].setAttribute("aria-pressed", fAct ? "true" : "false");
+      }
+      for (var k = 0; k < langBtns.length; k += 1) {
+        var lVal = langBtns[k].getAttribute("data-builder-lang") || "";
+        var lAct = lVal === bLang;
+        langBtns[k].classList.toggle("is-active", lAct);
+        langBtns[k].classList.toggle("is-muted", !res.usesLang);
+        langBtns[k].setAttribute("aria-pressed", lAct ? "true" : "false");
+      }
+
+      if (builderLangNote) { builderLangNote.hidden = res.usesLang; }
+      if (builderUrl) { builderUrl.textContent = item.url; }
+      if (builderLabel) { builderLabel.textContent = LANG === "en" ? item.label_en : item.label_zh; }
+      if (builderMime) { builderMime.textContent = item.media_type; }
+      if (builderCopyBtn) { builderCopyBtn.setAttribute("data-copy-text", item.url); }
+      if (builderOpenLink && SAFE_URL.test(item.url)) { builderOpenLink.href = item.url; }
+      if (builderHint) { builderHint.textContent = tr(HINT_KEYS[res.eff] || "builderHintRss"); }
+      if (builderNote) {
+        builderNote.hidden = !res.fallback;
+        builderNote.textContent = res.fallback ? tr(res.fallback) : "";
+      }
+    }
+
+    for (var s = 0; s < scopeBtns.length; s += 1) {
+      scopeBtns[s].addEventListener("click", function () {
+        bScope = this.getAttribute("data-builder-scope") || "all";
+        renderBuilder();
+      });
+    }
+    for (var f = 0; f < fmtBtns.length; f += 1) {
+      fmtBtns[f].addEventListener("click", function () {
+        bFormat = this.getAttribute("data-builder-format") || "rss";
+        renderBuilder();
+      });
+    }
+    for (var l = 0; l < langBtns.length; l += 1) {
+      langBtns[l].addEventListener("click", function () {
+        bLang = this.getAttribute("data-builder-lang") === "en" ? "en" : "zh";
+        renderBuilder();
+      });
+    }
+
+    renderPrompt();
+    renderBuilder();
+  }
+
   initTheme();
   initSources();
   initFeed();
+  initSubscribe();
 })();
 """
 

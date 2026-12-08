@@ -919,6 +919,10 @@ def test_cli_build_relative_links_and_browse_redirect(tmp_path):
         "/sources/netflix.html",
         "/en/sources/",
         "/en/sources/netflix.html",
+        "/subscribe/",
+        "/subscribe/index.html",
+        "/en/subscribe/",
+        "/en/subscribe/index.html",
     ):
         translated = Path(handler.translate_path(url_path))
         if url_path.endswith("/"):
@@ -927,7 +931,7 @@ def test_cli_build_relative_links_and_browse_redirect(tmp_path):
             assert translated.is_file()
 
     html_files = sorted(out_dir.rglob("*.html"))
-    assert len(html_files) == 2 * (len(SOURCES) + 3)
+    assert len(html_files) == 2 * (len(SOURCES) + 4)
     relative_links(out_dir)
 
 
@@ -1667,6 +1671,12 @@ _HTML_CACHE_URLS = (
     "/en/sources/index.html",
     "/en/sources/alpha",
     "/en/sources/alpha.html",
+    "/subscribe",
+    "/subscribe/",
+    "/subscribe/index.html",
+    "/en/subscribe",
+    "/en/subscribe/",
+    "/en/subscribe/index.html",
 )
 
 
@@ -1714,6 +1724,8 @@ def test_headers_and_fingerprinted_assets(tmp_path):
         out_dir / "en" / "browse.html": ("../", True),
         out_dir / "sources" / "index.html": ("../", False),
         out_dir / "en" / "sources" / "index.html": ("../../", False),
+        out_dir / "subscribe" / "index.html": ("../", False),
+        out_dir / "en" / "subscribe" / "index.html": ("../../", False),
     }
     for path, (prefix, is_browse) in pages.items():
         text = path.read_text(encoding="utf-8")
@@ -1849,5 +1861,259 @@ def test_asset_hash_changes_with_content_and_drops_stale_files(
     assert f"/{js_path.name}\n" in headers
     assert f"/{first_js}\n" not in headers
     assert f"/{css_path.name}\n" in headers
+
+
+def test_subscribe_pages_manifest_nav_sitemap_and_headers(tmp_path):
+    from blog_aggregator.syndication import (
+        ARCHIVE_SPECS,
+        SUBSCRIBE_PAGE_FILES,
+        subscribe_links,
+        subscribe_manifest,
+    )
+
+    origin = "https://custom.pages.example"
+    db_path = tmp_path / "entries.db"
+    out_dir = tmp_path / "site"
+    with Store(db_path) as store:
+        store.save_source_result(
+            "netflix",
+            [
+                Entry(
+                    "Distributed Cache Post",
+                    "https://netflixtechblog.com/cache",
+                    "2026-12-07T08:00:00Z",
+                    "Netflix TechBlog",
+                )
+            ],
+            fetched_at=THIRD,
+        )
+
+    build_site(db_path, out_dir, sources=(source_by_id("netflix"),), site_origin=origin)
+
+    zh_sub_path = out_dir / SUBSCRIBE_PAGE_FILES["zh"]
+    en_sub_path = out_dir / SUBSCRIBE_PAGE_FILES["en"]
+    assert zh_sub_path.is_file()
+    assert en_sub_path.is_file()
+
+    zh_home = (out_dir / "index.html").read_text(encoding="utf-8")
+    en_home = (out_dir / "en" / "index.html").read_text(encoding="utf-8")
+    zh_sub = zh_sub_path.read_text(encoding="utf-8")
+    en_sub = en_sub_path.read_text(encoding="utf-8")
+
+    # Navigation entries & bilingual switching
+    assert 'href="./subscribe/index.html"' in zh_home
+    assert "订阅 / AI" in zh_home
+    assert 'href="./subscribe/index.html"' in en_home
+    assert "Subscribe / AI" in en_home
+    assert 'href="../en/subscribe/index.html"' in zh_sub
+    assert 'href="../../subscribe/index.html"' in en_sub
+    assert 'href="../index.html"' in zh_sub
+    assert 'href="../sources/index.html"' in zh_sub
+    assert 'href="../index.html"' in en_sub
+    assert 'href="../sources/index.html"' in en_sub
+
+    # Single source of truth from syndication manifest & archive specs
+    manifest = subscribe_manifest(origin)
+    for link in subscribe_links():
+        if link.group == "page":
+            continue
+        expected_url = link.url(origin)
+        assert expected_url in zh_sub, link.id
+        assert expected_url in en_sub, link.id
+    for spec in ARCHIVE_SPECS:
+        for key in ("path_md", "path_json"):
+            expected_tpl = origin + str(spec[key])
+            assert expected_tpl in zh_sub
+            assert expected_tpl in en_sub
+    assert manifest["origin"] == origin
+
+    # Embedded manifest payload matches syndication links
+    m_zh = re.search(
+        r'<script type="application/json" id="subscribe-data">(.*?)</script>',
+        zh_sub,
+        re.DOTALL,
+    )
+    assert m_zh is not None
+    embedded = json.loads(m_zh.group(1))
+    assert embedded["origin"] == origin
+    assert set(embedded["links"]) == {link.id for link in subscribe_links()}
+
+    # Reader hygiene on subscribe pages
+    for doc in (zh_sub, en_sub):
+        for term in FORBIDDEN_READER_TERMS:
+            assert term not in doc
+        assert "Archived" not in doc
+        assert "Pending" not in doc
+
+    # Sitemap includes both subscribe pages automatically
+    sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
+    assert f"<loc>{origin}/subscribe/</loc>" in sitemap
+    assert f"<loc>{origin}/en/subscribe/</loc>" in sitemap
+
+    # Zero broken relative links across entire site
+    relative_links(out_dir)
+
+    # _headers compliance: no duplicates, no CORS, exact match for subscribe paths
+    headers_text = (out_dir / "_headers").read_text(encoding="utf-8")
+    rules = _header_rules(headers_text)
+    assert len(rules) == len({p for p, _ in rules})
+    assert len(rules) <= 100
+    for url in (
+        "/subscribe",
+        "/subscribe/",
+        "/subscribe/index.html",
+        "/en/subscribe",
+        "/en/subscribe/",
+        "/en/subscribe/index.html",
+    ):
+        matched = _matching_headers(rules, url)
+        assert len(matched) == 1, url
+        assert matched[0][1] == HTML_CACHE_CONTROL, url
+
+
+def test_app_js_subscribe_prompt_builder_and_copy_with_node(tmp_path):
+    node = node_binary()
+    if node is None:
+        return
+    from blog_aggregator.syndication import subscribe_manifest
+
+    origin = "https://hub.example"
+    manifest = subscribe_manifest(origin)
+    client_payload = {
+        "origin": origin,
+        "domains": [
+            {"id": "ai", "zh": "AI 与机器学习", "en": "AI & Machine Learning", "short_zh": "AI / ML", "short_en": "AI & ML"},
+            {"id": "infra", "zh": "基础设施与云原生", "en": "Infra & Cloud Native", "short_zh": "基础设施", "short_en": "Infra"},
+        ],
+        "links": {
+            str(item["id"]): {
+                "url": item["url"],
+                "path": item["path"],
+                "media_type": str(item["media_type"]).split(";", 1)[0],
+                "label_zh": item["label_zh"],
+                "label_en": item["label_en"],
+            }
+            for item in manifest["links"]
+        },
+    }
+    probe = tmp_path / "subscribe_probe.js"
+    probe.write_text(
+        "const { Node, reg, registry, body, feedApp } = global.__domHelpers;\n"
+        "body.removeChild(feedApp);\n"
+        'delete registry["feed-app"];\n'
+        "const copied = [];\n"
+        'Object.defineProperty(global, "navigator", { value: { clipboard: { writeText: (t) => { copied.push(t); return Promise.resolve(); } } }, configurable: true });\n'
+        'const subApp = reg("subscribe-app", "div", body);\n'
+        'const dataNode = reg("subscribe-data", "script", subApp);\n'
+        "dataNode.textContent = " + json.dumps(json.dumps(client_payload, ensure_ascii=False)) + ";\n"
+        r"""
+function mkBtn(parent, attr, val) {
+  const b = new Node("button");
+  b.setAttribute(attr, val);
+  parent.appendChild(b);
+  return b;
+}
+const pAll = mkBtn(subApp, "data-prompt-domain", "");
+const pAi = mkBtn(subApp, "data-prompt-domain", "ai");
+const pInfra = mkBtn(subApp, "data-prompt-domain", "infra");
+const pMd = mkBtn(subApp, "data-prompt-format", "md");
+const pJson = mkBtn(subApp, "data-prompt-format", "json");
+const promptSummary = reg("prompt-summary", "span", subApp);
+const promptOutput = reg("prompt-output", "textarea", subApp);
+const promptCopyBtn = reg("prompt-copy-btn", "button", subApp);
+promptCopyBtn.setAttribute("data-label-orig", "复制提示词");
+
+const sAll = mkBtn(subApp, "data-builder-scope", "all");
+const sCompany = mkBtn(subApp, "data-builder-scope", "company");
+const sAi = mkBtn(subApp, "data-builder-scope", "ai");
+const fRss = mkBtn(subApp, "data-builder-format", "rss");
+const fAtom = mkBtn(subApp, "data-builder-format", "atom");
+const fJsonFeed = mkBtn(subApp, "data-builder-format", "json_feed");
+const fDigestMd = mkBtn(subApp, "data-builder-format", "digest_md");
+const fDigestJson = mkBtn(subApp, "data-builder-format", "digest_json");
+const lZh = mkBtn(subApp, "data-builder-lang", "zh");
+const lEn = mkBtn(subApp, "data-builder-lang", "en");
+const builderUrl = reg("builder-url", "code", subApp);
+const builderLabel = reg("builder-label", "strong", subApp);
+const builderMime = reg("builder-mime", "span", subApp);
+const builderHint = reg("builder-hint", "p", subApp);
+const builderNote = reg("builder-note", "p", subApp);
+const builderLangNote = reg("builder-lang-note", "span", subApp);
+const builderCopyBtn = reg("builder-copy-btn", "button", subApp);
+builderCopyBtn.setAttribute("data-label-orig", "复制地址");
+const builderOpenLink = reg("builder-open-link", "a", subApp);
+"""
+        + APP_JS
+        + r"""
+const assert = require("node:assert/strict");
+
+// Initial prompt: all domains + 48h Markdown
+assert.match(promptOutput.value, /https:\/\/hub\.example\/digest\/window\/48h\.md/);
+assert.match(promptOutput.value, /https:\/\/hub\.example\/llms\.txt/);
+assert.match(promptOutput.value, /https:\/\/hub\.example\/digest\/fresh\.json/);
+
+// Select AI + Infra + JSON -> switches to 7d domain JSON endpoints & dedupe
+pAi.click();
+pInfra.click();
+pJson.click();
+assert.match(promptOutput.value, /https:\/\/hub\.example\/digest\/domain\/ai\/7d\.json/);
+assert.match(promptOutput.value, /https:\/\/hub\.example\/digest\/domain\/infra\/7d\.json/);
+assert.match(promptOutput.value, /去重/);
+assert.equal(pAll.classList.contains("is-active"), false);
+assert.equal(pAi.classList.contains("is-active"), true);
+
+// Clicking All resets back to 48h JSON
+pAll.click();
+assert.match(promptOutput.value, /https:\/\/hub\.example\/digest\/window\/48h\.json/);
+
+// Custom Feed Builder: default all + rss + zh
+assert.equal(builderUrl.textContent, "https://hub.example/feed/rss/zh.xml");
+assert.equal(builderOpenLink.href, "https://hub.example/feed/rss/zh.xml");
+assert.equal(builderNote.hidden, true);
+assert.equal(builderLangNote.hidden, true);
+
+// Switch to AI + Markdown digest -> language-agnostic digest URL
+sAi.click();
+fDigestMd.click();
+assert.equal(builderUrl.textContent, "https://hub.example/digest/domain/ai/7d.md");
+assert.equal(builderLangNote.hidden, false);
+assert.equal(builderNote.hidden, true);
+
+// Switch to Atom on AI domain -> honest fallback to AI RSS feed
+fAtom.click();
+assert.equal(builderUrl.textContent, "https://hub.example/feed/rss/zh/domain/ai.xml");
+assert.equal(builderNote.hidden, false);
+
+// Switch to company + JSON Feed + EN
+sCompany.click();
+fJsonFeed.click();
+lEn.click();
+assert.equal(builderUrl.textContent, "https://hub.example/feed/json/en/type/company.json");
+assert.equal(builderNote.hidden, true);
+
+// Switch to digest on company -> honest fallback to 48h digest
+fDigestJson.click();
+assert.equal(builderUrl.textContent, "https://hub.example/digest/window/48h.json");
+assert.equal(builderNote.hidden, false);
+
+// Copy button triggers clipboard & visual feedback
+builderCopyBtn.click();
+setTimeout(() => {
+  assert.deepEqual(copied, ["https://hub.example/digest/window/48h.json"]);
+  assert.equal(builderCopyBtn.classList.contains("is-copied"), true);
+  console.log("SUBSCRIBE_UI_OK");
+}, 0);
+""",
+        encoding="utf-8",
+    )
+    result = subprocess.run(
+        [node, str(Path(__file__).parent / "dom_harness.js"), str(probe)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert "SUBSCRIBE_UI_OK" in result.stdout
+
 
 

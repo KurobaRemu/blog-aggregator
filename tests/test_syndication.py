@@ -534,12 +534,13 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     assert "Sitemap: https://feed.test/sitemap.xml" in robots
     sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
     assert "https://feed.test/llms.txt" in sitemap
-    assert "https://feed.test/subscribe/" not in sitemap
+    assert "https://feed.test/subscribe/" in sitemap
+    assert "https://feed.test/en/subscribe/" in sitemap
     feeds = _load(out_dir / "digest/feeds.json")
     for link in feeds["links"]:
         assert link["url"].startswith(ORIGIN + "/")
         if link["group"] == "page":
-            assert not (out_dir / link["path"].lstrip("/")).exists()
+            assert (out_dir / link["path"].lstrip("/") / "index.html").is_file(), link["path"]
             continue
         assert (out_dir / link["path"].lstrip("/")).is_file(), link["path"]
     sources = _load(out_dir / "digest/sources.json")

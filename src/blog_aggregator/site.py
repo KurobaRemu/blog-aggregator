@@ -28,7 +28,12 @@ from blog_aggregator.i18n import (
 )
 from blog_aggregator.site_css import STYLE_CSS
 from blog_aggregator.site_js import APP_JS, BROWSE_JS, THEME_INIT_JS
-from blog_aggregator.syndication import syndication_header_specs, write_syndication
+from blog_aggregator.subscribe_page import render_subscribe_main
+from blog_aggregator.syndication import (
+    SUBSCRIBE_PAGE_FILES,
+    syndication_header_specs,
+    write_syndication,
+)
 from blog_aggregator.store import Store
 from blog_aggregator.taxonomy import (
     CANONICAL_GROUPS,
@@ -164,6 +169,7 @@ class SiteLinks:
     icons_prefix: str
     home_href: str
     sources_href: str
+    subscribe_href: str
     feed_query_href: str
     feed_rss: str
     feed_atom: str
@@ -237,12 +243,27 @@ def links_for(
             icons_prefix=f"{prefix}icons/",
             home_href="./index.html",
             sources_href="./sources/index.html",
+            subscribe_href="./subscribe/index.html",
             feed_query_href="./index.html?",
             feed_rss=feed_rss,
             feed_atom=feed_atom,
             feed_json=feed_json,
         )
     prefix = "../" if lang == "zh" else "../../"
+    if scope == "subscribe":
+        return SiteLinks(
+            stylesheet=f"{prefix}{stylesheet}",
+            script=f"{prefix}{script}",
+            index_json=f"{prefix}data/entries.json",
+            icons_prefix=f"{prefix}icons/",
+            home_href="../index.html",
+            sources_href="../sources/index.html",
+            subscribe_href="./index.html",
+            feed_query_href="../index.html?",
+            feed_rss=feed_rss,
+            feed_atom=feed_atom,
+            feed_json=feed_json,
+        )
     return SiteLinks(
         stylesheet=f"{prefix}{stylesheet}",
         script=f"{prefix}{script}",
@@ -250,6 +271,7 @@ def links_for(
         icons_prefix=f"{prefix}icons/",
         home_href="../index.html",
         sources_href="./index.html",
+        subscribe_href="../subscribe/index.html",
         feed_query_href="../index.html?",
         feed_rss=feed_rss,
         feed_atom=feed_atom,
@@ -333,10 +355,11 @@ def _write_fingerprinted_assets(out: Path) -> tuple[str, str]:
 
 def language_switch(lang: str, page: str) -> tuple[str, str, str]:
     """返回另一语言同页的相对链接、链接文字和 hreflang。"""
+    nested = "/" in page
     if lang == "zh":
-        href = f"../en/{page}" if page.startswith("sources/") else f"./en/{page}"
+        href = f"../en/{page}" if nested else f"./en/{page}"
         return href, "EN", "en"
-    href = f"../../{page}" if page.startswith("sources/") else f"../{page}"
+    href = f"../../{page}" if nested else f"../{page}"
     return href, "中文", "zh-CN"
 
 
@@ -943,6 +966,9 @@ def _layout(
     src_cls = (
         ' class="active" aria-current="page"' if active == "sources" else ""
     )
+    sub_cls = (
+        ' class="active" aria-current="page"' if active == "subscribe" else ""
+    )
     switch_href, switch_label, switch_lang = language_switch(lang, page)
     meta_text = t(lang, "site_meta", posts=post_count, sources=source_count)
 
@@ -993,6 +1019,7 @@ def _layout(
     <nav class="nav" aria-label="{_esc(t(lang, "nav_label"))}">
       <a{home_cls} href="{_esc(links.home_href)}">{_esc(t(lang, "nav_home"))}</a>
       <a{src_cls} href="{_esc(links.sources_href)}">{_esc(t(lang, "nav_sources"))}</a>
+      <a{sub_cls} href="{_esc(links.subscribe_href)}">{_esc(t(lang, "nav_subscribe"))}</a>
     </nav>
     <div class="header-tools">
       {desktop_search}
@@ -1008,7 +1035,11 @@ def _layout(
 </main>
 <footer class="site-footer">
   <div class="footer-inner">
-    <span>{_esc(t(lang, "footer_brand"))}</span>
+    <span class="footer-left">
+      <span>{_esc(t(lang, "footer_brand"))}</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a class="footer-link" href="{_esc(links.subscribe_href)}">{_esc(t(lang, "nav_subscribe"))}</a>
+    </span>
     <span class="num">{_esc(t(lang, "footer_updated", time=updated_label))}</span>
   </div>
 </footer>
@@ -1840,6 +1871,28 @@ def _render_source_page(
     )
 
 
+def _render_subscribe(
+    total_visible: int,
+    total_sources: int,
+    *,
+    lang: str,
+    links: SiteLinks,
+    updated_label: str,
+    site_origin: str | None = None,
+) -> str:
+    return _layout(
+        title=t(lang, "subscribe_title"),
+        links=links,
+        active="subscribe",
+        lang=lang,
+        page="subscribe/index.html",
+        post_count=total_visible,
+        source_count=total_sources,
+        updated_label=updated_label,
+        main_html=render_subscribe_main(lang=lang, origin=site_origin),
+    )
+
+
 def _render_browse_redirect(lang: str, links: SiteLinks) -> str:
     return f"""<!DOCTYPE html>
 <html lang="{html_lang(lang)}">
@@ -1952,6 +2005,9 @@ def build_site(
         source_links = links_for(
             lang, "sources", stylesheet=css_name, script=js_name
         )
+        subscribe_links_obj = links_for(
+            lang, "subscribe", stylesheet=css_name, script=js_name
+        )
         (root / "index.html").write_text(
             _render_home(
                 home_entries,
@@ -1991,6 +2047,19 @@ def build_site(
             )
         (root / "browse.html").write_text(
             _render_browse_redirect(lang, root_links),
+            encoding="utf-8",
+        )
+        subscribe_path = out / SUBSCRIBE_PAGE_FILES[lang]
+        subscribe_path.parent.mkdir(parents=True, exist_ok=True)
+        subscribe_path.write_text(
+            _render_subscribe(
+                len(home_entries),
+                len(views),
+                lang=lang,
+                links=subscribe_links_obj,
+                updated_label=updated_label,
+                site_origin=site_origin,
+            ),
             encoding="utf-8",
         )
 
