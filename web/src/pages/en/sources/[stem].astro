@@ -1,0 +1,15 @@
+---
+import SourceDetail from "../../../components/SourceDetail.astro";
+import { loadSourceStems } from "../../../lib/contract";
+
+export function getStaticPaths() {
+  return loadSourceStems().map((stem) => ({ params: { stem } }));
+}
+
+const { stem } = Astro.params;
+if (!stem) {
+  throw new Error("missing source stem");
+}
+---
+
+<SourceDetail lang="en" stem={stem} />

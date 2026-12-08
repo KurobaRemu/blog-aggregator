@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadSubscribe, t, type Lang } from "../lib/contract";
+import { linksFor } from "../lib/paths";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const subscribe = loadSubscribe();
+const links = linksFor(lang, "subscribe", "subscribe/index.html");
+const label = lang === "en" ? "label_en" : "label_zh";
+---
+
+<Base lang={lang} scope="subscribe" page="subscribe/index.html" title={t(lang, "subscribe_title")}>
+  <ul>
+    {
+      subscribe.links.map((link) => (
+        <li>
+          <a href={`${links.prefix}${link.path.replace(/^\//, "")}`}>{link[label]}</a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

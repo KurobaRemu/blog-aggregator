@@ -1,0 +1,49 @@
+---
+import Base from "../layouts/Base.astro";
+import ShellMark from "../islands/ShellMark";
+import { loadHomeInitial, t, type Lang } from "../lib/contract";
+import { linksFor } from "../lib/paths";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const home = loadHomeInitial();
+const links = linksFor(lang, "root", "index.html");
+---
+
+<Base lang={lang} scope="root" page="index.html" title={t(lang, "home_title")}>
+  <link
+    slot="head"
+    rel="alternate"
+    type="application/rss+xml"
+    href={links.feedRss}
+  />
+  <div
+    id="feed-app"
+    data-index-url={links.entriesJson}
+    data-icons-prefix={links.icons}
+    data-initial-count={home.entries.length}
+    data-visible-count={home.visible_count}
+  >
+    <ShellMark client:idle />
+    <ol class="space-y-4">
+      {
+        home.entries.map((entry) => (
+          <li>
+            {entry.url ? (
+              <a href={entry.url}>{entry.title[lang].primary}</a>
+            ) : (
+              <span>{entry.title[lang].primary}</span>
+            )}
+            {entry.title[lang].subtitle ? (
+              <div>{entry.title[lang].subtitle}</div>
+            ) : null}
+            {entry.reason ? <p>{entry.reason}</p> : null}
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</Base>

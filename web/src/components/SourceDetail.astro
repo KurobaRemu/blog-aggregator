@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadSourcePage, type Lang } from "../lib/contract";
+
+interface Props {
+  lang: Lang;
+  stem: string;
+}
+
+const { lang, stem } = Astro.props;
+const source = loadSourcePage(stem);
+---
+
+<Base lang={lang} scope="sources" page={`sources/${source.page_name}`} title={source.name}>
+  <h1>{source.name}</h1>
+  <ol>
+    {
+      source.visible.map((entry) => (
+        <li>
+          {entry.url ? (
+            <a href={entry.url}>{entry.title[lang].primary}</a>
+          ) : (
+            <span>{entry.title[lang].primary}</span>
+          )}
+          {entry.reason ? <p>{entry.reason}</p> : null}
+        </li>
+      ))
+    }
+  </ol>
+</Base>

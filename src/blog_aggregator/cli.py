@@ -32,6 +32,7 @@ from blog_aggregator.judge import (
 from blog_aggregator.models import Entry
 from blog_aggregator.publish import PublishError, run_publish
 from blog_aggregator.site import build_site
+from blog_aggregator.site_export import export_site
 from blog_aggregator.source_import import OpmlImportError, import_opml
 from blog_aggregator.tag_cleanup import TagCleanupError, clean_verdict_tags
 from blog_aggregator.title_translate import (
@@ -225,6 +226,39 @@ def main(argv: list[str] | None = None) -> int:
         help="订阅流绝对地址的站点根；默认 https://blog-aggregator.pages.dev",
     )
     _add_catalog_options(build_parser)
+
+    export_parser = subparsers.add_parser(
+        "export-site",
+        help="导出 Astro contract v1，不写 HTML、不推送",
+    )
+    export_parser.add_argument("--db", required=True, help="SQLite 数据库路径")
+    export_parser.add_argument(
+        "--out",
+        required=True,
+        help="contract v1 目录，例如 web/.generated",
+    )
+    export_parser.add_argument(
+        "--verdicts",
+        metavar="PATH",
+        help="LLM 判定 JSONL；文件不存在时按未判定处理",
+    )
+    export_parser.add_argument(
+        "--preview-dir",
+        metavar="PATH",
+        help="额外写入 data/entries.json 与 icons/，供 astro dev 预览",
+    )
+    export_parser.add_argument(
+        "--site-origin",
+        default=None,
+        metavar="URL",
+        help="订阅流绝对地址的站点根；默认 https://blog-aggregator.pages.dev",
+    )
+    export_parser.add_argument(
+        "--now",
+        metavar="ISO-8601",
+        help="新鲜度计算的当前时间；默认当前 UTC",
+    )
+    _add_catalog_options(export_parser)
 
     publish_parser = subparsers.add_parser(
         "publish",
@@ -558,6 +592,34 @@ def main(argv: list[str] | None = None) -> int:
             "out": str(result.out_dir),
             "entries": result.home_entries,
             "sources": result.source_pages,
+        }
+        json.dump(summary, sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        return 0
+
+    if args.command == "export-site":
+        export_options: dict = {
+            "verdicts_path": args.verdicts,
+            "now": args.now,
+            "site_origin": args.site_origin,
+            "preview_dir": args.preview_dir,
+        }
+        if hasattr(args, "sources"):
+            try:
+                export_options["sources"] = _configured_sources(args)
+            except SourceCatalogError as exc:
+                print(f"源配置无效: {exc}", file=sys.stderr)
+                return 2
+        try:
+            result = export_site(args.db, args.out, **export_options)
+        except ValueError as exc:
+            print(f"导出参数无效: {exc}", file=sys.stderr)
+            return 2
+        summary = {
+            "out": str(result.out_dir),
+            "entries": result.visible_count,
+            "sources": result.source_count,
+            "preview": None if result.preview_dir is None else str(result.preview_dir),
         }
         json.dump(summary, sys.stdout, ensure_ascii=False)
         sys.stdout.write("\n")

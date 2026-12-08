@@ -1,0 +1,54 @@
+---
+import "../styles/global.css";
+import { linksFor, type Lang, type Scope } from "../lib/paths";
+import { t } from "../lib/contract";
+
+interface Props {
+  title: string;
+  lang: Lang;
+  scope: Scope;
+  page: string;
+}
+
+const { title, lang, scope, page } = Astro.props;
+const links = linksFor(lang, scope, page);
+---
+
+<html lang={lang === "en" ? "en" : "zh-CN"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <script is:inline>
+      (function () {
+        try {
+          var theme = localStorage.getItem("ba_theme");
+          if (theme === "light" || theme === "dark") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch (error) {}
+      })();
+    </script>
+    <slot name="head" />
+  </head>
+  <body class="bg-white text-neutral-900">
+    <header class="border-b border-neutral-200">
+      <nav class="mx-auto flex max-w-5xl gap-4 px-4 py-3 text-sm">
+        <a href={links.home}>{t(lang, "nav_home")}</a>
+        <a href={links.sources}>{t(lang, "nav_sources")}</a>
+        <a href={links.subscribe}>{t(lang, "nav_subscribe")}</a>
+        <a
+          id="lang-switch"
+          href={links.langSwitchHref}
+          data-lang-base={links.langSwitchHref}
+          hreflang={links.langSwitchHreflang}
+        >
+          {links.langSwitchLabel}
+        </a>
+      </nav>
+    </header>
+    <main class="mx-auto max-w-5xl px-4 py-8">
+      <slot />
+    </main>
+  </body>
+</html>

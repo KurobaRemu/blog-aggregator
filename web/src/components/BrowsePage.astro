@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+import { t, type Lang } from "../lib/contract";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+---
+
+<Base lang={lang} scope="root" page="browse.html" title={t(lang, "browse_redirect_title")}>
+  <meta slot="head" http-equiv="refresh" content="0; url=./index.html" />
+  <script is:inline slot="head">
+    var target =
+      "./index.html" + (window.location.search || "") + (window.location.hash || "");
+    window.location.replace(target);
+  </script>
+  <p>
+    {t(lang, "browse_redirect_msg")}
+    <a href="./index.html">{t(lang, "browse_redirect_link")}</a>
+  </p>
+</Base>

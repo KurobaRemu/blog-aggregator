@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadSources, t, type Lang } from "../lib/contract";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const sources = loadSources();
+---
+
+<Base lang={lang} scope="sources" page="sources/index.html" title={t(lang, "sources_title")}>
+  <ul>
+    {
+      sources.map((source) => (
+        <li>
+          <a href={`./${source.page_name}`}>{source.name}</a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>
