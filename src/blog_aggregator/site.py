@@ -296,9 +296,10 @@ def _plain_asset_names(
 
 def render_headers(
     *,
-    stylesheet: str,
-    script: str,
+    stylesheet: str = "",
+    script: str = "",
     plain_assets: Sequence[str] = (),
+    renderer: str = "python",
 ) -> str:
     """生成 Cloudflare Pages `_headers`。每条 URL 最多命中一条 Cache-Control。"""
     lines = [
@@ -318,16 +319,22 @@ def render_headers(
         add(path, HTML_CACHE_CONTROL)
     lines.append("# 文章索引")
     add("/data/entries.json", ENTRIES_CACHE_CONTROL)
-    lines.append(
-        "# 内容哈希的 JS/CSS。不使用 /*.js 或 /*.css，否则会同时命中这些文件。"
-    )
-    add(f"/{script}", HASHED_ASSET_CACHE_CONTROL)
-    add(f"/{stylesheet}", HASHED_ASSET_CACHE_CONTROL)
-    plain = _plain_asset_names(plain_assets, hashed={stylesheet, script})
-    if plain:
-        lines.append("# 未带内容哈希的 JS/CSS，只写确切路径。")
-        for name in plain:
-            add(f"/{name}", PLAIN_ASSET_CACHE_CONTROL)
+    if renderer == "astro":
+        lines.append(
+            "# Astro 内容哈希资源。一条 /_astro/* 覆盖全部 chunk，不写逐文件规则。"
+        )
+        add("/_astro/*", HASHED_ASSET_CACHE_CONTROL)
+    else:
+        lines.append(
+            "# 内容哈希的 JS/CSS。不使用 /*.js 或 /*.css，否则会同时命中这些文件。"
+        )
+        add(f"/{script}", HASHED_ASSET_CACHE_CONTROL)
+        add(f"/{stylesheet}", HASHED_ASSET_CACHE_CONTROL)
+        plain = _plain_asset_names(plain_assets, hashed={stylesheet, script})
+        if plain:
+            lines.append("# 未带内容哈希的 JS/CSS，只写确切路径。")
+            for name in plain:
+                add(f"/{name}", PLAIN_ASSET_CACHE_CONTROL)
     lines.append("# 自托管图标")
     add("/icons/*", ICON_CACHE_CONTROL)
     lines.append("# 订阅流、摘要与归档。路径与上面的规则不重叠，也不写 CORS。")
@@ -1923,8 +1930,34 @@ def build_site(
     sources: Sequence[Source] | None = None,
     now: datetime | None = None,
     site_origin: str | None = None,
+    renderer: str | None = None,
+    web_dir: str | Path | None = None,
 ) -> BuildResult:
-    """读取 db_path，把中文站、`/en/` 英文站、哈希资源和 `_headers` 写入 out_dir。"""
+    """读取 db_path，把阅读页、索引、订阅产物和 `_headers` 写入 out_dir。
+
+    `renderer` 为 astro（默认，或 SITE_RENDERER）时先构建 web/，失败则抛错，
+    调用方不得把输出目录同步到 site 分支。python 保留旧模板，供回滚。
+    """
+    from blog_aggregator.site_renderer import (
+        build_astro_dist,
+        merge_astro_dist,
+        resolve_renderer,
+        resolve_web_dir,
+    )
+
+    chosen = resolve_renderer(renderer)
+    freshness_now = now or datetime.now(timezone.utc)
+    astro_dist: Path | None = None
+    if chosen == "astro":
+        astro_dist = build_astro_dist(
+            db_path,
+            resolve_web_dir(web_dir),
+            verdicts_path=verdicts_path,
+            sources=sources,
+            now=freshness_now,
+            site_origin=site_origin,
+        )
+
     out = Path(out_dir).expanduser()
     out.mkdir(parents=True, exist_ok=True)
     for stale_root in (out, out / "en"):
@@ -1957,7 +1990,6 @@ def build_site(
         available_icons=copied_icons,
     )
     page_names = _source_page_names([info.id for info in source_infos])
-    freshness_now = now or datetime.now(timezone.utc)
     generated_iso = _latest_data_timestamp(run_rows, entries, now)
     updated_label = _format_updated_label(generated_iso)
     views = [
@@ -1979,11 +2011,10 @@ def build_site(
     )
     active_tag_count = sum(1 for count in tag_counts.values() if count > 0)
 
-    css_name, js_name = _write_fingerprinted_assets(out)
-    (out / "_headers").write_text(
-        render_headers(stylesheet=css_name, script=js_name),
-        encoding="utf-8",
-    )
+    css_name = ""
+    js_name = ""
+    if chosen == "python":
+        css_name, js_name = _write_fingerprinted_assets(out)
 
     data_dir = out / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
@@ -1995,73 +2026,85 @@ def build_site(
         encoding="utf-8",
     )
 
-    for lang in ("zh", "en"):
-        root = out if lang == "zh" else out / "en"
-        sources_dir = root / "sources"
-        sources_dir.mkdir(parents=True, exist_ok=True)
-        root_links = links_for(
-            lang, "root", stylesheet=css_name, script=js_name
-        )
-        source_links = links_for(
-            lang, "sources", stylesheet=css_name, script=js_name
-        )
-        subscribe_links_obj = links_for(
-            lang, "subscribe", stylesheet=css_name, script=js_name
-        )
-        (root / "index.html").write_text(
-            _render_home(
-                home_entries,
-                views,
-                verdicts,
-                tag_counts,
-                domain_counts,
-                lang=lang,
-                links=root_links,
-                updated_label=updated_label,
-            ),
-            encoding="utf-8",
-        )
-        (sources_dir / "index.html").write_text(
-            _render_sources_index(
-                views,
-                verdicts,
-                len(home_entries),
-                lang=lang,
-                links=source_links,
-                updated_label=updated_label,
-            ),
-            encoding="utf-8",
-        )
-        for view in views:
-            (sources_dir / view.page_name).write_text(
-                _render_source_page(
-                    view,
+    if chosen == "python":
+        for lang in ("zh", "en"):
+            root = out if lang == "zh" else out / "en"
+            sources_dir = root / "sources"
+            sources_dir.mkdir(parents=True, exist_ok=True)
+            root_links = links_for(
+                lang, "root", stylesheet=css_name, script=js_name
+            )
+            source_links = links_for(
+                lang, "sources", stylesheet=css_name, script=js_name
+            )
+            subscribe_links_obj = links_for(
+                lang, "subscribe", stylesheet=css_name, script=js_name
+            )
+            (root / "index.html").write_text(
+                _render_home(
+                    home_entries,
+                    views,
+                    verdicts,
+                    tag_counts,
+                    domain_counts,
+                    lang=lang,
+                    links=root_links,
+                    updated_label=updated_label,
+                ),
+                encoding="utf-8",
+            )
+            (sources_dir / "index.html").write_text(
+                _render_sources_index(
+                    views,
                     verdicts,
                     len(home_entries),
-                    len(views),
                     lang=lang,
                     links=source_links,
                     updated_label=updated_label,
                 ),
                 encoding="utf-8",
             )
-        (root / "browse.html").write_text(
-            _render_browse_redirect(lang, root_links),
+            for view in views:
+                (sources_dir / view.page_name).write_text(
+                    _render_source_page(
+                        view,
+                        verdicts,
+                        len(home_entries),
+                        len(views),
+                        lang=lang,
+                        links=source_links,
+                        updated_label=updated_label,
+                    ),
+                    encoding="utf-8",
+                )
+            (root / "browse.html").write_text(
+                _render_browse_redirect(lang, root_links),
+                encoding="utf-8",
+            )
+            subscribe_path = out / SUBSCRIBE_PAGE_FILES[lang]
+            subscribe_path.parent.mkdir(parents=True, exist_ok=True)
+            subscribe_path.write_text(
+                _render_subscribe(
+                    len(home_entries),
+                    len(views),
+                    lang=lang,
+                    links=subscribe_links_obj,
+                    updated_label=updated_label,
+                    site_origin=site_origin,
+                ),
+                encoding="utf-8",
+            )
+    else:
+        assert astro_dist is not None
+        merge_astro_dist(astro_dist, out)
+        # 合并可能换掉 icons/ 之外的目录；索引和图标以这次 Python 计算为准。
+        copied_icons = _copy_site_icons(out, all_source_ids)
+        data_dir.mkdir(parents=True, exist_ok=True)
+        (data_dir / "entries.json").write_text(
+            json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
-        subscribe_path = out / SUBSCRIBE_PAGE_FILES[lang]
-        subscribe_path.parent.mkdir(parents=True, exist_ok=True)
-        subscribe_path.write_text(
-            _render_subscribe(
-                len(home_entries),
-                len(views),
-                lang=lang,
-                links=subscribe_links_obj,
-                updated_label=updated_label,
-                site_origin=site_origin,
-            ),
-            encoding="utf-8",
-        )
+        del copied_icons
 
     write_syndication(
         out,
@@ -2071,6 +2114,14 @@ def build_site(
         generated_at=generated_iso,
         now=freshness_now,
         origin=site_origin,
+    )
+    (out / "_headers").write_text(
+        render_headers(
+            stylesheet=css_name,
+            script=js_name,
+            renderer=chosen,
+        ),
+        encoding="utf-8",
     )
 
     return BuildResult(

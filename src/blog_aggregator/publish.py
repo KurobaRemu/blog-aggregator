@@ -640,6 +640,8 @@ def run_publish(
     judge_limit: int | None = None,
     judge_max_minutes: float | None = None,
     site_origin: str | None = None,
+    renderer: str | None = None,
+    web_dir: str | Path | None = None,
 ) -> PublishResult:
     """同步 data 分支、collect、可选判定、提交推送并构建站点。
 
@@ -704,6 +706,8 @@ def run_publish(
             verdicts_path=verdicts_path if verdicts_path.is_file() else None,
             sources=sources,
             site_origin=site_origin,
+            renderer=renderer,
+            web_dir=web_dir,
         )
     except ValueError as exc:
         raise PublishError(str(exc)) from exc

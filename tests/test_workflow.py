@@ -14,7 +14,7 @@ from blog_aggregator.judge import (
     MagpieClient,
 )
 from blog_aggregator.models import Entry
-from blog_aggregator.publish import commit_data_branch, run_publish
+from blog_aggregator.publish import PublishError, commit_data_branch, run_publish
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW_PATH = REPO_ROOT / ".github" / "workflows" / "publish.yml"
@@ -159,6 +159,15 @@ def test_publish_workflow_contract() -> None:
     assert "actions/setup-python@v5" in text
     assert "python-version: '3.12'" in text
     assert "pip install ." in text
+    assert "pnpm/action-setup@v4" in text
+    assert "version: 10.33.4" in text
+    assert "actions/setup-node@v4" in text
+    assert "node-version: '22'" in text
+    assert "cache: pnpm" in text
+    assert "cache-dependency-path: web/pnpm-lock.yaml" in text
+    assert "pnpm --dir web install --frozen-lockfile" in text
+    assert "SITE_RENDERER: astro" in text
+    assert "SITE_WEB_DIR: ${{ github.workspace }}/web" in text
     assert "blog-aggregate publish" in text
     assert "--sources sources.toml" in text
     assert "--out _site" in text
@@ -190,6 +199,20 @@ def test_publish_workflow_contract() -> None:
     assert "|| '400'" in text
     assert "|| '15'" in text
     assert "不让本步骤失败" in text
+
+
+def test_ci_workflow_is_read_only() -> None:
+    text = (REPO_ROOT / ".github" / "workflows" / "ci.yml").read_text(
+        encoding="utf-8"
+    )
+    assert "contents: read" in text
+    assert "contents: write" not in text
+    assert "site-branch" not in text
+    assert "blog-aggregate publish" not in text
+    assert "python -m pytest" in text
+    assert "pnpm --dir web check" in text
+    assert "pnpm --dir web test" in text
+    assert "pnpm --dir web build" in text
 
 
 def test_publish_creates_orphan_branches_then_pushes_increment(
@@ -710,3 +733,31 @@ def test_publish_continues_when_judge_probe_is_unauthorized(
     assert result.judge_warning is not None
     assert "HTTP 401" in result.judge_warning
     assert result.build.home_entries == 1
+
+
+def test_publish_stops_before_site_sync_when_astro_build_fails(
+    tmp_path: Path, remote_repo: dict[str, Path], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    repo = remote_repo["repo"]
+    bare = remote_repo["bare"]
+    sources = load_sources(repo / "sources.toml")
+
+    def boom(*_args, **_kwargs):
+        raise ValueError("Astro 构建失败（退出码 1），已中止，不会发布残缺站点")
+
+    monkeypatch.setattr("blog_aggregator.publish.build_site", boom)
+    with pytest.raises(PublishError, match="不会发布残缺站点"):
+        run_publish(
+            repo=repo,
+            data_dir=repo / "data-branch",
+            out_dir=repo / "_site",
+            sources=sources,
+            site_dir=repo / "site-branch",
+            site_branch="site",
+            now="2026-12-07T02:00:00Z",
+            max_workers=2,
+            fetcher=fetcher_for({"alpha": [ALPHA_ONE], "beta": []}),
+            renderer="astro",
+        )
+    assert not (bare / "refs" / "heads" / "site").exists()
+    assert not (repo / "_site" / "index.html").exists()

@@ -435,6 +435,7 @@ def syndication_header_specs() -> tuple[tuple[str, str, str | None], ...]:
         ("/robots.txt", "live", MIME_TEXT),
         ("/sitemap.xml", "live", MIME_XML),
         ("/skill/SKILL.md", "live", MIME_TEXT),
+        ("/feed.xml", "live", MIME_RSS),
         ("/feed/rss/*", "live", MIME_RSS),
         ("/feed/atom/*", "live", MIME_ATOM),
         ("/feed/json/*", "live", MIME_JSON_FEED),
@@ -699,6 +700,9 @@ def write_syndication(
     _write_text(out / "robots.txt", render_robots(base))
     _write_text(out / "sitemap.xml", render_sitemap(base, views, generated, out))
     _write_text(out / "skill" / "SKILL.md", render_skill(base))
+    zh_rss = out / "feed" / "rss" / "zh.xml"
+    if zh_rss.is_file():
+        shutil.copyfile(zh_rss, out / "feed.xml")
 
 
 def build_items(
