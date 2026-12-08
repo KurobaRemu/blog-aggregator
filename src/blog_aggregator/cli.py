@@ -70,6 +70,34 @@ def _batch_size(value: str) -> int:
     return parsed
 
 
+def _positive_minutes(value: str) -> float:
+    try:
+        parsed = float(value)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError("必须是数字") from exc
+    if parsed <= 0:
+        raise argparse.ArgumentTypeError("必须大于 0")
+    return parsed
+
+
+def _add_judge_budget_options(parser: argparse.ArgumentParser) -> None:
+    """单轮评审的条数上限和时间预算。不传则一次判完当前队列。"""
+    parser.add_argument(
+        "--judge-limit",
+        type=_positive_count,
+        default=None,
+        metavar="N",
+        help="本轮最多判定 N 条，按发布时间从新到旧截取；其余留到下轮",
+    )
+    parser.add_argument(
+        "--judge-max-minutes",
+        type=_positive_minutes,
+        default=None,
+        metavar="MINUTES",
+        help="本轮判定时间预算。到点后不再派发，在途请求收尾后正常返回",
+    )
+
+
 def _positive_count(value: str) -> int:
     try:
         parsed = int(value)
@@ -257,6 +285,7 @@ def main(argv: list[str] | None = None) -> int:
         ),
     )
     _add_judge_client_options(publish_parser)
+    _add_judge_budget_options(publish_parser)
     _add_catalog_options(publish_parser, workers=True)
 
     import_parser = subparsers.add_parser(
@@ -314,6 +343,7 @@ def main(argv: list[str] | None = None) -> int:
         help="data 分支模式的分支名称；默认 data",
     )
     _add_judge_client_options(judge_parser)
+    _add_judge_budget_options(judge_parser)
     _add_catalog_options(judge_parser)
 
     eval_parser = subparsers.add_parser(
@@ -547,6 +577,8 @@ def main(argv: list[str] | None = None) -> int:
                 judge_api_key=args.api_key,
                 judge_max_tokens=args.max_tokens,
                 judge_disable_thinking=args.disable_thinking,
+                judge_limit=args.judge_limit,
+                judge_max_minutes=args.judge_max_minutes,
             )
         except (PublishError, ValueError) as exc:
             print(
@@ -571,6 +603,7 @@ def main(argv: list[str] | None = None) -> int:
             "judge_attempted": result.judge_attempted,
             "judge_written": result.judge_written,
             "judge_errors": result.judge_errors,
+            "judge_deferred": result.judge_deferred,
             "judge_warning": redact_secret(
                 result.judge_warning or "", args.api_key
             )
@@ -631,6 +664,8 @@ def main(argv: list[str] | None = None) -> int:
                     api_key=args.api_key,
                     max_tokens=args.max_tokens,
                     disable_thinking=args.disable_thinking,
+                    limit=args.judge_limit,
+                    max_minutes=args.judge_max_minutes,
                 )
                 payload = {
                     "mode": "local",
@@ -638,6 +673,7 @@ def main(argv: list[str] | None = None) -> int:
                     "written": result.written,
                     "errors": len(result.errors),
                     "remaining": result.remaining,
+                    "deferred": result.deferred,
                     "model": result.model,
                     "prompt_version": result.prompt_version,
                     "verdicts": str(result.verdicts_path),
@@ -657,6 +693,8 @@ def main(argv: list[str] | None = None) -> int:
                     api_key=args.api_key,
                     max_tokens=args.max_tokens,
                     disable_thinking=args.disable_thinking,
+                    limit=args.judge_limit,
+                    max_minutes=args.judge_max_minutes,
                 )
                 result = data_result.judge
                 payload = {
@@ -665,6 +703,7 @@ def main(argv: list[str] | None = None) -> int:
                     "written": result.written,
                     "errors": len(result.errors),
                     "remaining": result.remaining,
+                    "deferred": result.deferred,
                     "model": result.model,
                     "prompt_version": result.prompt_version,
                     "verdicts": str(result.verdicts_path),

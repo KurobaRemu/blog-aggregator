@@ -53,6 +53,7 @@ class PublishResult:
     judge_errors: int = 0
     judge_warning: str | None = None
     verdicts_commit: str | None = None
+    judge_deferred: int = 0
 
 
 @dataclass(frozen=True)
@@ -61,6 +62,7 @@ class _JudgeStep:
     written: int
     errors: int
     warning: str | None
+    deferred: int = 0
 
 
 def _git(
@@ -405,6 +407,8 @@ def _judge_summary_line(step: _JudgeStep | None) -> str:
     detail = f"新增 {step.written} 条"
     if step.errors:
         detail += f"，跳过 {step.errors} 条"
+    if step.deferred:
+        detail += f"，队列剩余 {step.deferred} 条"
     if step.warning:
         detail += "，有告警"
     return detail
@@ -455,7 +459,12 @@ def render_summary(
         lines.append(f"verdicts 提交 `{verdicts_commit[:7]}`。")
     if judge is not None and judge.attempted:
         lines.append(
-            f"本轮写入 {judge.written} 条判定，跳过 {judge.errors} 条。"
+            f"本轮写入 {judge.written} 条判定，跳过 {judge.errors} 条"
+            + (
+                f"，队列剩余 {judge.deferred} 条。"
+                if judge.deferred
+                else "。"
+            )
         )
     if judge is not None and judge.warning:
         lines.append(judge.warning)
@@ -506,6 +515,8 @@ def _judge_before_build(
     disable_thinking: bool | None,
     client: object | None,
     article_fetcher: Callable[..., object] | None,
+    limit: int | None,
+    max_minutes: float | None,
 ) -> tuple[_JudgeStep, str | None]:
     """在已更新的 data worktree 上判定，不重新检出分支。
 
@@ -550,6 +561,7 @@ def _judge_before_build(
     warning: str | None = None
     written = 0
     errors = 0
+    deferred = 0
     try:
         result = run_judge(
             data.path / DB_NAME,
@@ -563,9 +575,12 @@ def _judge_before_build(
             disable_thinking=config.disable_thinking,
             magpie_client=client,
             article_fetcher=article_fetcher,
+            limit=limit,
+            max_minutes=max_minutes,
         )
         written = result.written
         errors = len(result.errors)
+        deferred = result.deferred
         if result.errors:
             warning = f"{errors} 条判定失败已跳过，不阻塞发布"
     except (JudgeCredentialError, MagpieUnavailableError, JudgeError) as exc:
@@ -594,7 +609,7 @@ def _judge_before_build(
                 config.api_key,
             )
     return (
-        _JudgeStep(True, written, errors, warning),
+        _JudgeStep(True, written, errors, warning, deferred),
         verdicts_commit,
     )
 
@@ -622,6 +637,8 @@ def run_publish(
     judge_disable_thinking: bool | None = None,
     judge_client: object | None = None,
     judge_article_fetcher: Callable[..., object] | None = None,
+    judge_limit: int | None = None,
+    judge_max_minutes: float | None = None,
 ) -> PublishResult:
     """同步 data 分支、collect、可选判定、提交推送并构建站点。
 
@@ -675,6 +692,8 @@ def run_publish(
         disable_thinking=judge_disable_thinking,
         client=judge_client,
         article_fetcher=judge_article_fetcher,
+        limit=judge_limit,
+        max_minutes=judge_max_minutes,
     )
     verdicts_path = data.path / VERDICTS_NAME
     build = build_site(
@@ -729,4 +748,5 @@ def run_publish(
         judge_errors=judge_step.errors,
         judge_warning=judge_step.warning,
         verdicts_commit=verdicts_commit,
+        judge_deferred=judge_step.deferred,
     )

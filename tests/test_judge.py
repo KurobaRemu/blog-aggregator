@@ -390,6 +390,193 @@ def test_run_judge_is_resumable_and_skips_imported_backfill(
     assert json.loads(verdicts_path.read_text(encoding="utf-8").splitlines()[-1])
 
 
+def test_order_judge_candidates_puts_newest_first_and_undated_last() -> None:
+    rows = [
+        {"url": "https://example.com/old", "published_at": "2020-01-01T00:00:00Z"},
+        {"url": "https://example.com/none", "published_at": ""},
+        {"url": "https://example.com/new", "published_at": "2026-12-01T00:00:00Z"},
+        {"url": "https://example.com/missing", "published_at": None},
+        {"url": "https://example.com/mid", "published_at": "2024-06-01T00:00:00Z"},
+    ]
+    ordered = judge_module.order_judge_candidates(rows)
+    assert [row["url"] for row in ordered] == [
+        "https://example.com/new",
+        "https://example.com/mid",
+        "https://example.com/old",
+        "https://example.com/missing",
+        "https://example.com/none",
+    ]
+
+
+def _budget_source() -> Source:
+    return Source(
+        id="budget",
+        name="Budget",
+        kind="feed",
+        url="https://budget.example/feed",
+        judge_backfill=True,
+    )
+
+
+def _collect_dated(db_path: Path, posts: list[tuple[str, str]]) -> None:
+    source = _budget_source()
+    entries = [
+        Entry(url.rsplit("/", 1)[-1], url, published_at, "Budget")
+        for url, published_at in posts
+    ]
+    run_collect(
+        db_path,
+        sources=(source,),
+        fetcher=lambda _source: entries,
+        now=FIRST,
+        max_workers=1,
+    )
+
+
+def test_run_judge_limit_takes_newest_and_resumes(tmp_path: Path) -> None:
+    db_path = tmp_path / "entries.db"
+    verdicts_path = tmp_path / "verdicts.jsonl"
+    posts = [
+        ("https://budget.example/old", "2020-01-01T00:00:00Z"),
+        ("https://budget.example/undated", ""),
+        ("https://budget.example/new", "2026-12-01T00:00:00Z"),
+        ("https://budget.example/mid", "2024-06-01T00:00:00Z"),
+    ]
+    _collect_dated(db_path, posts)
+    source = _budget_source()
+    fake = FakeLLM()
+
+    def article_fetcher(document) -> ArticleContent:
+        return ArticleContent(text=f"正文 {document.url}", input_source="article")
+
+    first = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(source,),
+        model="fake-model",
+        concurrency=2,
+        limit=2,
+        magpie_client=fake,
+        article_fetcher=article_fetcher,
+    )
+    assert first.candidates == 2
+    assert first.written == 2
+    assert first.eligible == 4
+    assert first.deferred == 2
+    judged = {verdict.url for verdict in load_verdicts(verdicts_path).values()}
+    assert judged == {
+        "https://budget.example/new",
+        "https://budget.example/mid",
+    }
+
+    second = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(source,),
+        model="fake-model",
+        concurrency=2,
+        limit=2,
+        magpie_client=fake,
+        article_fetcher=article_fetcher,
+    )
+    assert second.written == 2
+    assert second.deferred == 0
+    assert {verdict.url for verdict in load_verdicts(verdicts_path).values()} == {
+        url for url, _published in posts
+    }
+
+
+def test_run_judge_time_budget_keeps_inflight_verdicts(tmp_path: Path) -> None:
+    db_path = tmp_path / "entries.db"
+    verdicts_path = tmp_path / "verdicts.jsonl"
+    posts = [
+        ("https://budget.example/2026", "2026-12-01T00:00:00Z"),
+        ("https://budget.example/2025", "2025-06-01T00:00:00Z"),
+        ("https://budget.example/2024", "2024-01-01T00:00:00Z"),
+        ("https://budget.example/undated", ""),
+    ]
+    _collect_dated(db_path, posts)
+    state = {"now": 0.0}
+    clock_lock = threading.Lock()
+    both_started = threading.Event()
+
+    class HoldLLM:
+        def __init__(self) -> None:
+            self.started = 0
+            self.lock = threading.Lock()
+
+        def ensure_available(self) -> None:
+            return None
+
+        def complete(self, *, system_prompt: str, user_prompt: str) -> str:
+            del system_prompt
+            with self.lock:
+                self.started += 1
+                if self.started >= 2:
+                    both_started.set()
+            assert both_started.wait(5)
+            with clock_lock:
+                state["now"] = 20 * 60
+            return json.dumps(
+                {
+                    "verdict": "keep",
+                    "reason": "有深入的工程细节",
+                    "topics": ["数据库"],
+                },
+                ensure_ascii=False,
+            )
+
+    def clock() -> float:
+        with clock_lock:
+            return state["now"]
+
+    first = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(_budget_source(),),
+        model="fake-model",
+        concurrency=2,
+        max_minutes=15,
+        magpie_client=HoldLLM(),
+        article_fetcher=lambda document: ArticleContent(
+            text=f"正文 {document.url}",
+            input_source="article",
+        ),
+        monotonic=clock,
+    )
+    assert first.written == 2
+    assert first.errors == ()
+    assert first.deferred == 2
+    kept = {verdict.url for verdict in load_verdicts(verdicts_path).values()}
+    assert kept == {
+        "https://budget.example/2026",
+        "https://budget.example/2025",
+    }
+    lines = [
+        line
+        for line in verdicts_path.read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+    assert len(lines) == 2
+
+    second = run_judge(
+        db_path,
+        verdicts_path,
+        sources=(_budget_source(),),
+        model="fake-model",
+        concurrency=2,
+        magpie_client=FakeLLM(),
+        article_fetcher=lambda document: ArticleContent(
+            text=f"正文 {document.url}",
+            input_source="article",
+        ),
+    )
+    assert second.written == 2
+    assert {verdict.url for verdict in load_verdicts(verdicts_path).values()} == {
+        url for url, _published in posts
+    }
+
+
 def test_magpie_complete_retries_transient_5xx() -> None:
     attempts = 0
     sleeps: list[float] = []

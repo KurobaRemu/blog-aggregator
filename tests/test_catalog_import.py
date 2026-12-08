@@ -135,7 +135,9 @@ BATCH3_IDS = [
     "matthew-garrett",
     "j-b-crawford",
 ]
-HAND_IDS = [*CURATED_IDS, *BATCH2_IDS, *BATCH3_IDS]
+# 国内本机 TLS 不稳定，交给美区 Actions 抓取。
+EXTRA_IDS = ["tailscale", "neon"]
+HAND_IDS = [*CURATED_IDS, *BATCH2_IDS, *BATCH3_IDS, *EXTRA_IDS]
 # Medium / FeedBurner 是托管平台，多本博客共用主机，按路径区分。
 SHARED_PLATFORM_HOSTS = {"medium.com", "feeds.feedburner.com"}
 
@@ -193,17 +195,20 @@ def test_sources_toml_migrates_all_verified_sources():
     hand = sources[-len(HAND_IDS) :]
     curated = hand[: len(CURATED_IDS)]
     batch2 = hand[len(CURATED_IDS) : len(CURATED_IDS) + len(BATCH2_IDS)]
-    batch3 = hand[-len(BATCH3_IDS) :]
+    batch3 = hand[
+        len(CURATED_IDS) + len(BATCH2_IDS) : -len(EXTRA_IDS)
+    ]
+    extra = hand[-len(EXTRA_IDS) :]
     imported = sources[len(EXPECTED_IDS) : -len(HAND_IDS)]
 
     assert sources == SOURCES
-    assert len(sources) == 333
+    assert len(sources) == 335
     assert [source.id for source in verified] == EXPECTED_IDS
     assert all(source.judge_backfill for source in verified)
     assert sum(source.judge_backfill for source in sources) == (
         len(EXPECTED_IDS) + len(HAND_IDS)
     )
-    assert sum(source.judge_backfill for source in sources) == 86
+    assert sum(source.judge_backfill for source in sources) == 88
     assert sum(not source.judge_backfill for source in sources) == 247
     blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
     assert len(blocks) == len(sources)
@@ -256,9 +261,10 @@ def test_sources_toml_migrates_all_verified_sources():
     assert [source.id for source in curated] == CURATED_IDS
     assert [source.id for source in batch2] == BATCH2_IDS
     assert [source.id for source in batch3] == BATCH3_IDS
+    assert [source.id for source in extra] == EXTRA_IDS
     assert all(
         source.judge_backfill is True and source.source_type == "company"
-        for source in (*curated, *batch2)
+        for source in (*curated, *batch2, *extra)
     )
     assert all(
         source.judge_backfill is True
@@ -269,7 +275,7 @@ def test_sources_toml_migrates_all_verified_sources():
     )
     assert all(
         source.kind == "feed" and source.parser is None
-        for source in batch2
+        for source in (*batch2, *extra)
     )
     by_hand = {source.id: source for source in hand}
     assert by_hand["simon-willison"].url == "https://simonwillison.net/atom/entries/"
@@ -278,9 +284,16 @@ def test_sources_toml_migrates_all_verified_sources():
         == "https://feeds.feedburner.com/GoogleOnlineSecurityBlog"
     )
     assert by_hand["myntra"].name == "Myntra Engineering"
+    assert by_hand["tailscale"].url == "https://tailscale.com/blog/index.xml"
+    assert by_hand["neon"].url == "https://neon.com/blog/rss.xml"
+    assert by_hand["tailscale"].name == "Tailscale"
+    assert by_hand["neon"].name == "Neon"
     earlier = sources[: -len(HAND_IDS)]
     earlier_hosts = {_catalog_host(source.link_base or source.url) for source in earlier}
-    new_hosts = [_catalog_host(source.link_base or source.url) for source in (*batch2, *batch3)]
+    new_hosts = [
+        _catalog_host(source.link_base or source.url)
+        for source in (*batch2, *batch3, *extra)
+    ]
     assert all(
         new_hosts.count(host) == 1 or host in SHARED_PLATFORM_HOSTS for host in new_hosts
     )
@@ -302,8 +315,8 @@ def test_sources_toml_migrates_all_verified_sources():
     assert not (set(HAND_IDS) & earlier_ids)
     assert not ({source.url for source in hand} & earlier_urls)
     assert all(source.source_type in {"company", "individual"} for source in sources)
-    assert sum(1 for s in sources if s.source_type == "company") > 100
-    assert sum(1 for s in sources if s.source_type == "individual") > 100
+    assert sum(1 for s in sources if s.source_type == "company") == 177
+    assert sum(1 for s in sources if s.source_type == "individual") == 158
 
 
 def test_load_sources_rejects_invalid_source_type(tmp_path):

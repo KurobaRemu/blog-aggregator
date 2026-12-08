@@ -183,7 +183,12 @@ def test_publish_workflow_contract() -> None:
     assert "JUDGE_MODEL: deepseek-flash" in text
     assert 'JUDGE_DISABLE_THINKING: "1"' in text
     assert 'JUDGE_MAX_TOKENS: "512"' in text
-    assert 'JUDGE_CONCURRENCY: "4"' in text
+    assert 'JUDGE_CONCURRENCY: "8"' in text
+    assert "--judge-limit" in text
+    assert "--judge-max-minutes" in text
+    assert "judge_limit" in text
+    assert "|| '400'" in text
+    assert "|| '15'" in text
     assert "不让本步骤失败" in text
 
 

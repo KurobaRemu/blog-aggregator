@@ -3344,3 +3344,27 @@ link_base = "https://computer.rip/"
 link_date = false
 judge_backfill = true
 source_type = "individual"
+
+
+# Tailscale 与 Neon 在国内本机 TLS 不稳定，交给美区 Actions 抓取。
+# judge_backfill=true，与三批扩源一样进入分批评审。
+
+[[sources]]
+id = "tailscale"
+name = "Tailscale"
+kind = "feed"
+url = "https://tailscale.com/blog/index.xml"
+link_base = "https://tailscale.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "neon"
+name = "Neon"
+kind = "feed"
+url = "https://neon.com/blog/rss.xml"
+link_base = "https://neon.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"

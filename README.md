@@ -4,7 +4,7 @@
 
 X Engineering 的列表和 RSS 都在验证页后面，订不到，这里不实现。腾讯、华为、快手不在范围内。
 
-源配置在仓库根目录的 `sources.toml`。最初 25 个源和 2026-12 三批手工追加的 61 个源标 `judge_backfill = true`；OPML 导入的 247 个源标 `false`。抓取没有条数上限，也不按日期截断。某个源第一次入库的整批是存量：写入后按发布时间进首页。`judge_backfill = true` 的源会把这批存量送去 LLM 判定；标 `false` 的源不送。
+源配置在仓库根目录的 `sources.toml`。最初 25 个源、2026-12 三批手工追加的 61 个源，以及 Tailscale、Neon，共 88 个源标 `judge_backfill = true`；OPML 导入的 247 个源标 `false`。抓取没有条数上限，也不按日期截断。某个源第一次入库的整批是存量：写入后按发布时间进首页。`judge_backfill = true` 的源会把这批存量送去 LLM 判定；标 `false` 的源不送。
 
 ## 安装
 
@@ -150,7 +150,7 @@ blog-aggregate judge \
 
 `--push` 只在有新判定时提交，且只提交 `verdicts.jsonl`，随后沿用发布流程的推送失败 rebase 重试。远端 `data` 分支或其中的 `entries.db` 不存在时会报错退出，不会创建空分支或推送。
 
-可用参数还有 `--model`、`--base-url`、`--api-key`、`--max-tokens`、`--disable-thinking`、`--concurrency`、`--remote`、`--branch`；默认 4 路并发。每条成功结果立即追加并 flush 到 JSONL：
+可用参数还有 `--model`、`--base-url`、`--api-key`、`--max-tokens`、`--disable-thinking`、`--concurrency`、`--judge-limit`、`--judge-max-minutes`、`--remote`、`--branch`。`judge` 与 `publish --judge` 都不传这两个上限时一次判完当前队列。传入后按发布时间从新到旧取前 N 条，或在时间预算到达后停止派发；在途请求会跑完，成功结果照常写入。每条成功结果立即追加并 flush 到 JSONL：
 
 ```json
 {"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["数据库","PostgreSQL"],"title_zh":"可选的中文译题","model":"workbuddy/hy4flash","prompt_version":"v3","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
@@ -226,7 +226,7 @@ launchctl bootstrap gui/"$(id -u)" \
 1. 检出 `main`，`pip install .` 安装包，并用仓库根目录的 `sources.toml` 抓取。
 2. `blog-aggregate publish --judge` 把 `data` 分支检出到独立 worktree `data-branch/`。远端没有 `data` 时创建孤儿分支；分支保存 `entries.db` 和 `verdicts.jsonl`。
 3. 增量 collect 后，`entries.db` 有变化才提交并推回 `data`。单源失败等价于 `collect` 退出码 1，只写入 job summary，不中断提交和发布；配置或参数错误等价于退出码 2，才会失败。
-4. 用同一份 worktree 里刚更新的 `entries.db` 做增量判定，把新抓到的文章写成带 58 个标准标签和中英标题的 `verdicts.jsonl` 行，有变化再单独提交并推回 `data`。模型是 `deepseek-flash`，`JUDGE_BASE_URL=https://api.deepseek.com`，思考关闭，`max_tokens=512`，并发 4。密钥来自 Actions secret `JUDGE_API_KEY`。
+4. 用同一份 worktree 里刚更新的 `entries.db` 做增量判定，把新抓到的文章写成带 58 个标准标签和中英标题的 `verdicts.jsonl` 行，有变化再单独提交并推回 `data`。模型是 `deepseek-flash`，`JUDGE_BASE_URL=https://api.deepseek.com`，思考关闭，`max_tokens=512`，并发 8。单轮默认 `--judge-limit 400`、`--judge-max-minutes 15`，按发布时间从新到旧截取；到点或到条数后停止派发，在途请求收尾，然后照常提交 `verdicts.jsonl` 并构建站点。手动触发可以覆写这两个输入。密钥来自 Actions secret `JUDGE_API_KEY`。
 5. 密钥未配置、余额不足（HTTP 402）、鉴权失败（HTTP 401）、限流重试后仍失败，或其他判定异常时，已经写入的判定行保留并尽量提交；命令继续用现有 `verdicts.jsonl` 构建和发布站点。未判定文章仍显示「未判定」。job summary 和 Actions 日志里会有 `判定告警`。
 6. 用同一份数据库和判定文件构建 `_site`。
 7. 把 `site` 分支检出到 `site-branch/`；远端没有时创建孤儿分支。先清空旧的受控/未受控文件，再把 `_site/` 完整镜像过去并补 `.nojekyll`，有变化才提交并推回 `site`。worktree 标记 `.blog-aggregator-data-worktree` 不会进入 `data` 或 `site` 分支。

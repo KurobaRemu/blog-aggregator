@@ -263,9 +263,18 @@ class JudgeRunResult:
     model: str
     prompt_version: str
 
+    eligible: int = 0
+
     @property
     def remaining(self) -> int:
         return self.candidates - self.written - len(self.errors)
+
+    @property
+    def deferred(self) -> int:
+        """本轮开始时排队、结束后仍未写入判定的条数。"""
+        if self.eligible <= 0:
+            return self.remaining
+        return max(0, self.eligible - self.written)
 
 
 @dataclass(frozen=True)
@@ -1077,6 +1086,21 @@ def _judge_document(
     )
 
 
+def order_judge_candidates(rows: Sequence[Any]) -> list[Any]:
+    """最新文章在前。没有 `published_at` 的条目排在最后，同日按 URL 稳定排序。"""
+    dated: list[Any] = []
+    undated: list[Any] = []
+    for row in rows:
+        if str(row["published_at"] or "").strip():
+            dated.append(row)
+        else:
+            undated.append(row)
+    dated.sort(key=lambda row: row["url"])
+    dated.sort(key=lambda row: str(row["published_at"]), reverse=True)
+    undated.sort(key=lambda row: row["url"])
+    return dated + undated
+
+
 def _execute_judgments(
     documents: Sequence[JudgeDocument],
     *,
@@ -1084,10 +1108,17 @@ def _execute_judgments(
     article_fetcher: Callable[[JudgeDocument], ArticleContent],
     concurrency: int,
     on_success: Callable[[int, JudgeDocument, JudgeDecision], None],
+    deadline: float | None = None,
+    monotonic: Callable[[], float] | None = None,
 ) -> list[str]:
-    """并发执行判定，成功结果只在主线程回调。"""
+    """并发执行判定，成功结果只在主线程回调。
+
+    `deadline` 到达后不再派发新任务。已经发出的请求会跑完，成功的
+    判定仍通过 `on_success` 落盘。
+    """
     if concurrency < 1:
         raise JudgeError("concurrency 必须大于 0")
+    now = monotonic or time.monotonic
     executor = ThreadPoolExecutor(
         max_workers=concurrency,
         thread_name_prefix="blog-judge",
@@ -1098,6 +1129,8 @@ def _execute_judgments(
     def submit_next() -> bool:
         nonlocal next_index
         if next_index >= len(documents):
+            return False
+        if deadline is not None and now() >= deadline:
             return False
         index = next_index
         next_index += 1
@@ -1110,8 +1143,8 @@ def _execute_judgments(
         futures[future] = index
         return True
 
-    for _ in range(min(concurrency, len(documents))):
-        submit_next()
+    while submit_next() and len(futures) < min(concurrency, len(documents)):
+        pass
 
     errors: list[str] = []
     unavailable: MagpieUnavailableError | None = None
@@ -1175,12 +1208,24 @@ def run_judge(
     api_key: str | None = None,
     max_tokens: int | None = None,
     disable_thinking: bool = False,
+    limit: int | None = None,
+    max_minutes: float | None = None,
     magpie_client: LLMClient | None = None,
     article_fetcher: Callable[[JudgeDocument], ArticleContent] | None = None,
     article_client: httpx.Client | None = None,
     clock: Callable[[], str] = utc_now_iso,
+    monotonic: Callable[[], float] | None = None,
 ) -> JudgeRunResult:
-    """增量判定本地 SQLite，并把每条成功结果立即追加到 JSONL。"""
+    """增量判定本地 SQLite，并把每条成功结果立即追加到 JSONL。
+
+    候选按发布时间从新到旧排列，没有日期的垫底。`limit` 只取这一轮的
+    前 N 条；`max_minutes` 到点后停止派发，在途请求收尾后正常返回。
+    两种上限都不会取消已经写进 JSONL 的判定。
+    """
+    if limit is not None and limit < 1:
+        raise JudgeError("judge_limit 必须大于 0")
+    if max_minutes is not None and max_minutes <= 0:
+        raise JudgeError("judge_max_minutes 必须大于 0")
     source_list = tuple(SOURCES if sources is None else sources)
     sources_by_id = {source.id: source for source in source_list}
     database = Path(db_path).expanduser()
@@ -1190,13 +1235,18 @@ def run_judge(
     existing = load_verdicts(target)
 
     with Store(database) as store:
-        candidates = store.judge_candidates(
-            source_list,
-            judged_urls=existing.keys(),
+        queued = order_judge_candidates(
+            store.judge_candidates(
+                source_list,
+                judged_urls=existing.keys(),
+            )
         )
-        documents = [
-            _document_from_row(row, sources_by_id) for row in candidates
-        ]
+    eligible = len(queued)
+    if limit is not None:
+        queued = queued[:limit]
+    documents = [
+        _document_from_row(row, sources_by_id) for row in queued
+    ]
 
     if not documents:
         return JudgeRunResult(
@@ -1206,6 +1256,7 @@ def run_judge(
             errors=(),
             model=model,
             prompt_version=PROMPT_VERSION,
+            eligible=eligible,
         )
 
     owned_magpie = magpie_client is None
@@ -1254,12 +1305,20 @@ def run_judge(
                 writer.append(record)
                 written += 1
 
+            tick = monotonic or time.monotonic
+            deadline = (
+                None
+                if max_minutes is None
+                else tick() + max_minutes * 60
+            )
             errors = _execute_judgments(
                 documents,
                 client=client,
                 article_fetcher=active_fetcher,
                 concurrency=concurrency,
                 on_success=on_success,
+                deadline=deadline,
+                monotonic=tick,
             )
     finally:
         if owned_article is not None:
@@ -1274,6 +1333,7 @@ def run_judge(
         errors=tuple(errors),
         model=model,
         prompt_version=PROMPT_VERSION,
+        eligible=eligible,
     )
 
 
@@ -1295,6 +1355,9 @@ def run_judge_data_branch(
     article_fetcher: Callable[[JudgeDocument], ArticleContent] | None = None,
     article_client: httpx.Client | None = None,
     clock: Callable[[], str] = utc_now_iso,
+    limit: int | None = None,
+    max_minutes: float | None = None,
+    monotonic: Callable[[], float] | None = None,
 ) -> JudgeDataResult:
     """在已有 data 分支 worktree 内判定，并按需只提交 verdicts.jsonl。"""
     prior_verdict_lines = _read_prior_verdict_lines(data_dir)
@@ -1328,6 +1391,9 @@ def run_judge_data_branch(
         article_fetcher=article_fetcher,
         article_client=article_client,
         clock=clock,
+        limit=limit,
+        max_minutes=max_minutes,
+        monotonic=monotonic,
     )
 
     data_commit: str | None = None

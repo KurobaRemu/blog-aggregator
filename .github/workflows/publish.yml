@@ -6,6 +6,17 @@ on:
     # 02:00 / 14:00 UTC，即北京时间 10:00 / 22:00
     - cron: '0 2,14 * * *'
   workflow_dispatch:
+    inputs:
+      judge_limit:
+        description: 单轮评审条数上限
+        required: false
+        default: "400"
+        type: string
+      judge_max_minutes:
+        description: 单轮评审时间预算（分钟）
+        required: false
+        default: "15"
+        type: string
 
 concurrency:
   group: blog-aggregator-publish
@@ -46,8 +57,11 @@ jobs:
           JUDGE_MODEL: deepseek-flash
           JUDGE_DISABLE_THINKING: "1"
           JUDGE_MAX_TOKENS: "512"
-          JUDGE_CONCURRENCY: "4"
+          JUDGE_CONCURRENCY: "8"
         run: |
+          # 定时触发没有 inputs，用默认 400 条 / 15 分钟。手动触发可覆写。
+          JUDGE_LIMIT="${{ github.event.inputs.judge_limit || '400' }}"
+          JUDGE_MINUTES="${{ github.event.inputs.judge_max_minutes || '15' }}"
           blog-aggregate publish \
             --repo . \
             --data-dir data-branch \
@@ -56,4 +70,6 @@ jobs:
             --site-dir site-branch \
             --site-branch site \
             --judge \
+            --judge-limit "$JUDGE_LIMIT" \
+            --judge-max-minutes "$JUDGE_MINUTES" \
             --summary "$GITHUB_STEP_SUMMARY"
