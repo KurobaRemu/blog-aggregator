@@ -1,66 +1,85 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Auth0 · 工程博客聚合</title>
-<script data-theme-init>(function(){try{var t=localStorage.getItem("ba_theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
-<link rel="stylesheet" href="../style.4959d63c.css">
-<link rel="alternate" type="application/rss+xml" title="工程博客聚合" href="../feed/rss/zh.xml">
-<link rel="alternate" type="application/atom+xml" title="工程博客聚合" href="../feed/atom/zh.xml">
-<link rel="alternate" type="application/feed+json" title="工程博客聚合" href="../feed/json/zh.json">
-</head>
-<body>
-<header class="site-header">
-  <div class="header-inner">
-    <div class="brand-group">
-      <a class="site-title" href="../index.html">工程博客聚合</a>
-      <span class="site-meta">6,201 篇 · 335 源</span>
-    </div>
-    <nav class="nav" aria-label="主导航">
-      <a href="../index.html">文章</a>
-      <a class="active" aria-current="page" href="./index.html">来源</a>
-      <a href="../subscribe/index.html">订阅 / AI</a>
-    </nav>
-    <div class="header-tools">
-      
-      <a id="lang-switch" class="tool-btn" href="../en/sources/auth0.html" data-lang-base="../en/sources/auth0.html" hreflang="en" lang="en">EN</a>
-      <button type="button" id="theme-toggle" class="tool-btn" aria-label="切换日间或夜间主题" aria-pressed="false"><svg class="theme-icon" data-icon="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke-linecap="round"/></svg><svg class="theme-icon" data-icon="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13.2 9.9A5.5 5.5 0 0 1 6.1 2.8a5.5 5.5 0 1 0 7.1 7.1Z" stroke-linejoin="round"/></svg><span class="theme-label">夜间</span></button>
-    </div>
-  </div>
-  
-</header>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Crect x='1.5' y='2' width='17' height='16' rx='3.5' fill='%23111315'/%3E%3Cpath d='M5 7h10M5 10.5h7M5 14h4.5' stroke='%23F9F9F7' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='14.5' cy='13.5' r='1.6' fill='%2360A5FA'/%3E%3C/svg%3E"><title>Auth0 · 工程博客聚合</title><script data-theme-init>
+      (function () {
+        try {
+          var t = localStorage.getItem("ba_theme");
+          if (t === "light" || t === "dark") {
+            document.documentElement.dataset.theme = t;
+          }
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="../_astro/style.CHefLz8H.css"></head><body class="bg-canvas text-ink antialiased selection:bg-accent-soft selection:text-ink"><a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-50 focus:rounded-md focus:bg-active-bg focus:px-3 focus:py-2 focus:text-xs focus:font-medium focus:text-active-fg focus:shadow-float">跳至正文内容</a><header class="sticky top-0 z-30 border-b border-line bg-header backdrop-blur-md"><div class="mx-auto flex h-[52px] max-w-[1200px] items-center justify-between gap-3 px-4 md:px-6 lg:h-[56px]"><!-- Left: Brand + Primary Nav --><div class="flex min-w-0 items-center gap-4 lg:gap-6"><div class="flex min-w-0 items-center gap-2.5"><a href="../index.html" class="inline-flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink no-underline hover:text-accent transition-colors"><svg class="h-[18px] w-[18px] shrink-0 text-ink" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="2.5" width="16" height="15" rx="3" stroke="currentColor" stroke-width="1.6"></rect><path d="M5.5 7h9M5.5 10.5h6.5M5.5 14h4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><circle cx="14.5" cy="13.5" r="1.4" fill="var(--brand-accent)"></circle></svg><span class="truncate">工程博客聚合</span></a><span class="hidden items-center rounded-md bg-surface-subtle px-2 py-0.5 text-[11.5px] font-medium text-ink-muted num xl:inline-flex">6,201 篇 · 335 源</span></div><nav aria-label="主导航" class="flex h-[52px] items-stretch gap-1 sm:gap-2 lg:h-[56px]"><a href="../index.html" class="relative inline-flex items-center px-2 text-[13.5px] transition-colors no-underline font-medium text-ink-muted hover:text-ink">文章</a><a href="./index.html" aria-current="page" class="relative inline-flex items-center px-2 text-[13.5px] transition-colors no-underline font-semibold text-ink after:absolute after:inset-x-1.5 after:bottom-0 after:h-[2px] after:rounded-full after:bg-ink">来源</a><a href="../subscribe/index.html" class="relative inline-flex items-center px-2 text-[13.5px] transition-colors no-underline whitespace-nowrap font-medium text-ink-muted hover:text-ink">订阅 / AI</a></nav></div><!-- Right: Search (home desktop) + Language + Theme --><div class="flex shrink-0 items-center gap-2"><a id="lang-switch" href="../en/sources/auth0.html" data-lang-base="../en/sources/auth0.html" hreflang="en" lang="en" class="inline-flex h-8 items-center justify-center rounded-md border border-line bg-surface px-2.5 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:border-line-strong hover:bg-surface-hover hover:text-ink">EN</a><button type="button" id="theme-toggle" aria-label="切换日间或夜间主题" aria-pressed="false" data-dark-label="夜间" data-light-label="日间" class="inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md border border-line bg-surface px-2.5 text-[12.5px] font-medium text-ink-secondary transition-colors hover:border-line-strong hover:bg-surface-hover hover:text-ink"><svg data-icon="sun" class="h-3.5 w-3.5 shrink-0" style="display:none" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="3"></circle><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke-linecap="round"></path></svg><svg data-icon="moon" class="h-3.5 w-3.5 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13.2 9.9A5.5 5.5 0 0 1 6.1 2.8a5.5 5.5 0 1 0 7.1 7.1Z" stroke-linejoin="round"></path></svg><span class="theme-label hidden md:inline">夜间</span></button></div></div></header><main id="main-content" class="mx-auto w-full max-w-[1200px] flex-1 px-4 py-6 md:px-6 lg:py-8"><div class="mx-auto max-w-[760px]"><!-- Breadcrumb Back Link --><a href="./index.html" class="inline-flex items-center gap-1 text-[13px] font-medium text-ink-muted no-underline transition-colors hover:text-ink">← 来源目录</a><!-- Source Archive Hero Card --><header class="mt-3 mb-7 rounded-xl border border-line bg-surface p-5 shadow-card sm:p-6"><div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between"><div class="flex min-w-0 items-start gap-3.5"><span class="icon-frame icon-frame-lg" aria-hidden="true"><img class="source-icon" src="../icons/auth0.png" width="32" height="32" alt="" loading="lazy" decoding="async" data-monogram="A" data-size="lg"></span><div class="min-w-0"><div class="flex flex-wrap items-center gap-2"><h1 class="text-[22px] font-semibold tracking-tight text-ink sm:text-[26px]">Auth0</h1><a href="../index.html?type=company" class="type-badge">公司</a><span class="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11.5px] font-medium bg-status-ok-soft text-status-ok"><span class="h-1.5 w-1.5 rounded-full bg-status-ok" aria-hidden="true"></span><span>正常</span></span></div><p class="num mt-1.5 text-[13px] text-ink-muted">auth0.com · 2 篇文章 · 2026-11-23</p></div></div><div class="flex shrink-0 flex-wrap items-center gap-2"><a href="https://auth0.com/blog/" target="_blank" rel="noopener noreferrer" class="inline-flex h-8 items-center gap-1 rounded-md border border-line-strong bg-surface px-3 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:bg-surface-hover hover:text-ink">主页 ↗</a><a href="https://auth0.com/blog/rss.xml" target="_blank" rel="noopener noreferrer" class="inline-flex h-8 items-center gap-1 rounded-md border border-line-strong bg-surface px-3 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:bg-surface-hover hover:text-ink">RSS ↗</a><a href="../index.html?source=auth0" class="inline-flex h-8 items-center gap-1 rounded-md border border-line bg-surface-subtle px-3 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:border-line-strong hover:text-ink">在首页筛选此源</a></div></div></header><!-- Full Visible Timeline --><section aria-label="Auth0"><ol class="feed-rows"><li class="feed-row"><div><a class="feed-title" href="https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/" target="_blank" rel="noopener noreferrer">在 Auth0 中使用 CIMD 注册 MCP 客户端</a><div class="feed-subtitle">Registering MCP Clients with CIMD in Auth0</div></div><p class="feed-reason">文章深入讲解 CIMD 相对 DCR 的动机、OAuth 授权流程中的运行时发现与校验，以及 SSRF 和信任模型等工程取舍。</p><div class="feed-meta"><span class="meta-origin"><time datetime="2026-11-23" title="2026-11-23">2026-11-23</time></span><div class="feed-tags" aria-label="主题标签"><a class="tag-pill" href="../index.html?tag=%E6%9D%83%E9%99%90%E4%B8%8E%E8%AE%A4%E8%AF%81" data-tag="权限与认证"><span class="domain-dot" style="background-color:var(--domain-eng)" aria-hidden="true"></span><span>权限与认证</span></a><a class="tag-pill" href="../index.html?tag=AI%20Agent" data-tag="AI Agent"><span class="domain-dot" style="background-color:var(--domain-ai)" aria-hidden="true"></span><span>AI Agent</span></a><a class="tag-pill" href="../index.html?tag=CI%2FCD" data-tag="CI/CD"><span class="domain-dot" style="background-color:var(--domain-eng)" aria-hidden="true"></span><span>CI/CD</span></a></div></div></li><li class="feed-row"><div><a class="feed-title" href="https://auth0.com/blog/authentication-and-authorization-what-s-new-in-net-11/" target="_blank" rel="noopener noreferrer">身份验证与授权：.NET 11 新特性</a><div class="feed-subtitle">Authentication and Authorization: What&#39;s New in .NET 11</div></div><p class="feed-reason">文章深入讲解 .NET 11 中 SignalR 长连接认证刷新、跨编程模型授权元数据和 Passkey 命名改进，包含配置、校验边界和可迁移实践。</p><div class="feed-meta"><span class="meta-origin"><time datetime="2026-11-09" title="2026-11-09">2026-11-09</time></span><div class="feed-tags" aria-label="主题标签"><a class="tag-pill" href="../index.html?tag=%E7%BC%96%E8%AF%91%E5%99%A8%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6" data-tag="编译器与运行时"><span class="domain-dot" style="background-color:var(--domain-lang)" aria-hidden="true"></span><span>编译器与运行时</span></a><a class="tag-pill" href="../index.html?tag=%E6%9D%83%E9%99%90%E4%B8%8E%E8%AE%A4%E8%AF%81" data-tag="权限与认证"><span class="domain-dot" style="background-color:var(--domain-eng)" aria-hidden="true"></span><span>权限与认证</span></a></div></div></li></ol></section><!-- Low-contrast Native Disclosures --><div class="mt-8 flex flex-col gap-3"><details class="group rounded-xl border border-line bg-surface-subtle/60"><summary class="flex cursor-pointer list-none items-center justify-between px-4 py-3 text-[13px] font-medium text-ink-secondary select-none hover:text-ink"><span>已收起未收录条目（8）</span><svg class="h-3.5 w-3.5 text-ink-muted transition-transform duration-150 group-open:rotate-90" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4.2 2.4 7.8 6 4.2 9.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="border-t border-line px-4 py-3"><ol class="divide-y divide-line/80"><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">Choosing the Right Auth0 Plan for Production Security</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-12-02</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：文章本质是 Auth0 付费套餐升级的厂商营销，虽涉及认证安全与日志流等功能点，但缺少独立的深入工程分析或可迁移实践。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/new-add-ons-self-service-enterprise/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">More Ways to Scale: New Add-Ons Come to Auth0 Self-Service Enterprise</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-11-24</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：这是 Auth0 自助企业套餐新增附加能力的产品发布公告，缺少深入工程细节、设计取舍或可迁移实践经验。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/auth0-security-agent-early-access/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">Protecting Your Brand Starts with Security Agent</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-11-19</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：这是 Auth0 Security Agent 早期访问的产品发布与营销稿，主要讲业务价值和产品能力，缺少深入工程细节。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/auth-for-personal-agents-beta-release/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">Securing Your Newest Customer Channel with Auth for Personal Agents</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-11-18</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：这是 Auth0 对 Poppy 支持与 Beta 计划的产品发布/营销稿，仅概述身份协议概念，缺少深入工程实现或实践取舍。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/legacy-factors-fail-in-ciam-passkeys-are-the-answer/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">Legacy Factors Fail in CIAM. Passkeys Are the Answer</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-11-18</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：厂商营销导向明显，虽涉及抗钓鱼认证原理，但主要是推广 Auth0 方案，缺少深入工程实现、迁移路径或可迁移实践。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/secure-and-convenient-is-the-real-killer-app/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">Secure and Convenient is the Real Killer App</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-11-03</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：文章主要是 Auth0/Okta 调查报告与身份平台营销宣传，缺乏深入工程细节、设计取舍或可迁移实践。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/trust-puts-customer-identity-in-the-spotlight/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">Trust Puts Customer Identity in the Spotlight</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-11-03</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：这是 Auth0 基于调查报告的营销型行业观点，仅泛谈客户身份与外部平台价值，缺乏可迁移的工程实现或架构细节。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="py-3 first:pt-1 last:pb-1"><div class="text-[13.5px] font-medium text-ink-secondary"><a href="https://auth0.com/blog/who-will-consumers-trust-to-act-shop-pay-on-their-behalf/" target="_blank" rel="noopener noreferrer" class="text-ink-secondary no-underline hover:text-accent hover:underline">Who Will Consumers Trust to Act, Shop, and Pay on Their Behalf?</a></div><div class="num mt-1 text-[12px] text-ink-muted">2026-11-03</div><div class="mt-1.5 flex flex-col gap-1 text-[12px] text-ink-muted"><span>筛除原因：文章主要是零售 AI 代理趋势与 Auth0 身份平台营销解读，缺乏可迁移的工程实现细节或深入架构分析。</span><span class="font-mono text-[11px] text-ink-faint">模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li></ol></div></details><details class="group rounded-xl border border-line bg-surface-subtle/60"><summary class="flex cursor-pointer list-none items-center justify-between px-4 py-3 text-[13px] font-medium text-ink-secondary select-none hover:text-ink"><span>抓取状态与诊断</span><svg class="h-3.5 w-3.5 text-ink-muted transition-transform duration-150 group-open:rotate-90" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4.2 2.4 7.8 6 4.2 9.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="border-t border-line px-4 py-4"><dl class="grid grid-cols-1 gap-4 text-[13px] sm:grid-cols-2"><div><dt class="text-[11.5px] font-medium text-ink-muted">活跃状态</dt><dd class="num mt-1 text-ink-secondary">正常 · 距今 6 天 · 近90天 10 篇 · 平均 4.9 天/篇</dd></div><div><dt class="text-[11.5px] font-medium text-ink-muted">最近成功抓取</dt><dd class="num mt-1 text-ink-secondary">2026-12-08 11:50 UTC</dd></div><div><dt class="text-[11.5px] font-medium text-ink-muted">最近错误</dt><dd class="mt-1 font-mono text-[12px] text-status-down">—</dd></div><div><dt class="text-[11.5px] font-medium text-ink-muted">入库总数</dt><dd class="num mt-1 font-medium text-ink-secondary">10</dd></div></dl></div></details></div></div></main><footer class="mt-10 border-t border-line bg-canvas"><div class="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-2 px-4 py-5 text-[12.5px] text-ink-muted sm:flex-row sm:items-center md:px-6"><div class="flex flex-wrap items-center gap-x-2 gap-y-1"><span>工程博客聚合 · 精选工程技术文章</span><span class="text-ink-faint" aria-hidden="true">·</span><a href="../subscribe/index.html" class="text-ink-secondary no-underline hover:text-accent hover:underline">订阅 / AI</a><span class="text-ink-faint" aria-hidden="true">·</span><a href="../llms.txt" class="font-mono text-[12px] text-ink-secondary no-underline hover:text-accent hover:underline">llms.txt</a></div><span class="num text-ink-muted">更新于 2026-12-08 11:50 UTC</span></div></footer><div id="a11y-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div><!-- 轻量全局内联脚本：主题切换 + 语言链接保留参数 + 破损图标回退首字母 --><script>
+      (function () {
+        function syncLang() {
+          var link = document.getElementById("lang-switch");
+          if (!link) return;
+          var base = link.getAttribute("data-lang-base");
+          if (!base) return;
+          link.href = base + (window.location.search || "") + (window.location.hash || "");
+        }
+        syncLang();
 
-<main class="site-main">
-<div class="detail-shell">
-  <a class="back-link" href="./index.html">← 来源目录</a>
-  <header class="source-hero">
-    <div class="source-hero-title">
-      <img class="source-icon source-icon-lg" src="../icons/auth0.png" width="26" height="26" alt="" loading="lazy" decoding="async" data-monogram="A">
-      <h1>Auth0</h1>
-      <a class="type-badge" href="../index.html?type=company" data-type-badge="company">公司</a>
-    </div>
-    <div class="source-hero-meta num">
-      <span>auth0.com · 2 篇文章 · <time datetime="2026-11-23">2026-11-23</time></span>
-      <span class="source-ext-links"><a href="https://auth0.com/blog/" target="_blank" rel="noopener noreferrer">主页 ↗</a><a href="https://auth0.com/blog/rss.xml" target="_blank" rel="noopener noreferrer">RSS ↗</a></span>
-    </div>
-  </header>
-  <ol class="feed-rows"><li class="feed-row"><a class="feed-title" href="https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/" target="_blank" rel="noopener noreferrer">在 Auth0 中使用 CIMD 注册 MCP 客户端</a><div class="feed-subtitle">Registering MCP Clients with CIMD in Auth0</div><div class="feed-meta"><span class="meta-origin"><time datetime="2026-11-23" title="2026-11-23">2026-11-23</time></span><div class="feed-tags" aria-label="主题标签"><a class="tag-pill" href="../index.html?tag=%E6%9D%83%E9%99%90%E4%B8%8E%E8%AE%A4%E8%AF%81" data-tag="权限与认证">权限与认证</a><a class="tag-pill" href="../index.html?tag=AI%20Agent" data-tag="AI Agent">AI Agent</a><a class="tag-pill" href="../index.html?tag=CI%2FCD" data-tag="CI/CD">CI/CD</a></div></div></li><li class="feed-row"><a class="feed-title" href="https://auth0.com/blog/authentication-and-authorization-what-s-new-in-net-11/" target="_blank" rel="noopener noreferrer">身份验证与授权：.NET 11 新特性</a><div class="feed-subtitle">Authentication and Authorization: What&#x27;s New in .NET 11</div><div class="feed-meta"><span class="meta-origin"><time datetime="2026-11-09" title="2026-11-09">2026-11-09</time></span><div class="feed-tags" aria-label="主题标签"><a class="tag-pill" href="../index.html?tag=%E7%BC%96%E8%AF%91%E5%99%A8%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6" data-tag="编译器与运行时">编译器与运行时</a><a class="tag-pill" href="../index.html?tag=%E6%9D%83%E9%99%90%E4%B8%8E%E8%AE%A4%E8%AF%81" data-tag="权限与认证">权限与认证</a></div></div></li></ol>
-  <div class="disclosure-group">
-    <details class="low-disclosure"><summary>已收起未收录条目（8）</summary><div class="disclosure-body"><ol class="filtered-list"><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/" target="_blank" rel="noopener noreferrer">Choosing the Right Auth0 Plan for Production Security</a><div class="feed-meta num"><span>2026-12-02</span></div><div class="filtered-reasons"><span>筛除原因：文章本质是 Auth0 付费套餐升级的厂商营销，虽涉及认证安全与日志流等功能点，但缺少独立的深入工程分析或可迁移实践。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/new-add-ons-self-service-enterprise/" target="_blank" rel="noopener noreferrer">More Ways to Scale: New Add-Ons Come to Auth0 Self-Service Enterprise</a><div class="feed-meta num"><span>2026-11-24</span></div><div class="filtered-reasons"><span>筛除原因：这是 Auth0 自助企业套餐新增附加能力的产品发布公告，缺少深入工程细节、设计取舍或可迁移实践经验。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/auth0-security-agent-early-access/" target="_blank" rel="noopener noreferrer">Protecting Your Brand Starts with Security Agent</a><div class="feed-meta num"><span>2026-11-19</span></div><div class="filtered-reasons"><span>筛除原因：这是 Auth0 Security Agent 早期访问的产品发布与营销稿，主要讲业务价值和产品能力，缺少深入工程细节。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/auth-for-personal-agents-beta-release/" target="_blank" rel="noopener noreferrer">Securing Your Newest Customer Channel with Auth for Personal Agents</a><div class="feed-meta num"><span>2026-11-18</span></div><div class="filtered-reasons"><span>筛除原因：这是 Auth0 对 Poppy 支持与 Beta 计划的产品发布/营销稿，仅概述身份协议概念，缺少深入工程实现或实践取舍。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/legacy-factors-fail-in-ciam-passkeys-are-the-answer/" target="_blank" rel="noopener noreferrer">Legacy Factors Fail in CIAM. Passkeys Are the Answer</a><div class="feed-meta num"><span>2026-11-18</span></div><div class="filtered-reasons"><span>筛除原因：厂商营销导向明显，虽涉及抗钓鱼认证原理，但主要是推广 Auth0 方案，缺少深入工程实现、迁移路径或可迁移实践。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/secure-and-convenient-is-the-real-killer-app/" target="_blank" rel="noopener noreferrer">Secure and Convenient is the Real Killer App</a><div class="feed-meta num"><span>2026-11-03</span></div><div class="filtered-reasons"><span>筛除原因：文章主要是 Auth0/Okta 调查报告与身份平台营销宣传，缺乏深入工程细节、设计取舍或可迁移实践。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/trust-puts-customer-identity-in-the-spotlight/" target="_blank" rel="noopener noreferrer">Trust Puts Customer Identity in the Spotlight</a><div class="feed-meta num"><span>2026-11-03</span></div><div class="filtered-reasons"><span>筛除原因：这是 Auth0 基于调查报告的营销型行业观点，仅泛谈客户身份与外部平台价值，缺乏可迁移的工程实现或架构细节。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li><li class="filtered-item"><a class="feed-title" href="https://auth0.com/blog/who-will-consumers-trust-to-act-shop-pay-on-their-behalf/" target="_blank" rel="noopener noreferrer">Who Will Consumers Trust to Act, Shop, and Pay on Their Behalf?</a><div class="feed-meta num"><span>2026-11-03</span></div><div class="filtered-reasons"><span>筛除原因：文章主要是零售 AI 代理趋势与 Auth0 身份平台营销解读，缺乏可迁移的工程实现细节或深入架构分析。</span><span>模型 workbuddy/hy4flash · prompt v1 · 输入 article</span></div></li></ol></div></details><details class="low-disclosure"><summary>抓取状态与诊断</summary><div class="disclosure-body"><dl class="ops-kv"><div><dt>活跃状态</dt><dd class="num"><span class="status-pill"><span class="status-dot dot-ok" aria-hidden="true"></span><span>正常</span></span> · 距今 6 天 · 近90天 10 篇 · 平均 4.9 天/篇</dd></div><div><dt>最近成功抓取</dt><dd class="num"><time datetime="2026-12-08T11:50:24Z">2026-12-08 11:50 UTC</time></dd></div><div><dt>最近错误</dt><dd><span class="muted-cell">—</span></dd></div><div><dt>入库总数</dt><dd class="num">10</dd></div></dl></div></details>
-  </div>
-</div>
-</main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <span class="footer-left">
-      <span>工程博客聚合 · 精选工程技术文章</span>
-      <span class="footer-sep" aria-hidden="true">·</span>
-      <a class="footer-link" href="../subscribe/index.html">订阅 / AI</a>
-    </span>
-    <span class="num">更新于 2026-12-08 11:50 UTC</span>
-  </div>
-</footer>
-<script src="../app.47d55ca3.js" defer></script>
-</body>
-</html>
+        function effectiveTheme() {
+          var explicit = document.documentElement.dataset.theme;
+          if (explicit === "dark" || explicit === "light") return explicit;
+          if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            return "dark";
+          }
+          return "light";
+        }
+
+        function syncThemeBtn() {
+          var btn = document.getElementById("theme-toggle");
+          if (!btn) return;
+          var dark = effectiveTheme() === "dark";
+          btn.setAttribute("aria-pressed", dark ? "true" : "false");
+          var label = btn.querySelector(".theme-label");
+          if (label) {
+            label.textContent = dark
+              ? btn.getAttribute("data-light-label") || "Light"
+              : btn.getAttribute("data-dark-label") || "Dark";
+          }
+          var sun = btn.querySelector('[data-icon="sun"]');
+          var moon = btn.querySelector('[data-icon="moon"]');
+          if (sun) sun.style.display = dark ? "" : "none";
+          if (moon) moon.style.display = dark ? "none" : "";
+        }
+
+        var btn = document.getElementById("theme-toggle");
+        if (btn) {
+          syncThemeBtn();
+          btn.addEventListener("click", function () {
+            var next = effectiveTheme() === "dark" ? "light" : "dark";
+            document.documentElement.dataset.theme = next;
+            try {
+              localStorage.setItem("ba_theme", next);
+            } catch (e) {}
+            syncThemeBtn();
+          });
+          if (window.matchMedia) {
+            var mq = window.matchMedia("(prefers-color-scheme: dark)");
+            if (mq.addEventListener) mq.addEventListener("change", syncThemeBtn);
+          }
+        }
+
+        document.addEventListener(
+          "error",
+          function (e) {
+            var img = e && e.target;
+            if (!img || !img.classList || !img.classList.contains("source-icon")) return;
+            var size = img.getAttribute("data-size") || "sm";
+            var letter = img.getAttribute("data-monogram") || "?";
+            var span = document.createElement("span");
+            span.className = "source-monogram source-monogram-" + size;
+            span.setAttribute("aria-hidden", "true");
+            span.textContent = letter;
+            var frame = img.closest(".icon-frame");
+            if (frame && frame.parentNode) {
+              frame.parentNode.replaceChild(span, frame);
+            } else if (img.parentNode) {
+              img.parentNode.replaceChild(span, img);
+            }
+          },
+          true
+        );
+      })();
+    </script></body></html>
