@@ -78,6 +78,12 @@ STYLE_CSS = """\
   box-sizing: border-box;
 }
 
+/* 作者样式里的 display（来源卡片是 flex，窄屏健康表是 block）会盖掉
+   浏览器对 hidden 的默认 display:none，切 tab 时列表看起来不刷新。 */
+[hidden] {
+  display: none !important;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   background: var(--bg);

@@ -1334,6 +1334,14 @@ setTimeout(() => {
     assert "BATCH_40_OK" in result.stdout
 
 
+def test_hidden_attribute_overrides_author_display():
+    """来源卡片和窄屏健康行的 display 不能盖掉 hidden。"""
+    assert re.search(
+        r"\[hidden\]\s*\{\s*display:\s*none\s*!important\s*;\s*\}",
+        STYLE_CSS,
+    )
+
+
 def test_app_js_sources_tabs_and_search_with_node(tmp_path):
     node = node_binary()
     if node is None:
@@ -1440,6 +1448,145 @@ console.log("SOURCES_TABS_OK");
     )
     assert result.returncode == 0, result.stdout + result.stderr
     assert "SOURCES_TABS_OK" in result.stdout
+
+
+def test_app_js_sources_query_type_switches_list_counts_and_url(tmp_path):
+    """从 /sources/?type=company 切类型和目录/健康 tab，列表、计数、激活态、URL 一起变。"""
+    node = node_binary()
+    if node is None:
+        return
+    probe = tmp_path / "sources_query_probe.js"
+    probe.write_text(
+        r"""
+const { Node, reg, registry, body, feedApp } = global.__domHelpers;
+body.removeChild(feedApp);
+delete registry["feed-app"];
+window.location.pathname = "/sources/";
+window.location.search = "?type=company";
+registry["lang-switch"].setAttribute("data-lang-base", "../en/sources/");
+
+const srcApp = reg("sources-app", "div", body);
+function typeBtn(val, count) {
+  const btn = new Node("button");
+  btn.setAttribute("data-source-type-btn", val);
+  const span = new Node("span");
+  span.className = "count";
+  span.textContent = String(count);
+  btn.appendChild(span);
+  srcApp.appendChild(btn);
+  return btn;
+}
+const typeAll = typeBtn("", 3);
+const typeComp = typeBtn("company", 2);
+const typeInd = typeBtn("individual", 1);
+const tabDir = new Node("button");
+tabDir.setAttribute("data-tab", "directory");
+const tabHealth = new Node("button");
+tabHealth.setAttribute("data-tab", "health");
+srcApp.appendChild(tabDir);
+srcApp.appendChild(tabHealth);
+const panelDir = reg("panel-directory", "section", srcApp);
+const panelHealth = reg("panel-health", "section", srcApp);
+panelHealth.hidden = true;
+const emptyDir = reg("sources-empty-dir", "p", srcApp);
+emptyDir.hidden = true;
+const emptyHealth = reg("sources-empty-health", "p", srcApp);
+emptyHealth.hidden = true;
+for (const [name, st] of [
+  ["Netflix", "company"],
+  ["Stripe", "company"],
+  ["Dave Cheney", "individual"],
+]) {
+  for (const panel of [panelDir, panelHealth]) {
+    const card = new Node(panel === panelDir ? "article" : "tr");
+    card.setAttribute("data-source-item", "");
+    card.setAttribute("data-source-type", st);
+    card.setAttribute("data-search", name.toLowerCase());
+    card.textContent = name;
+    panel.appendChild(card);
+  }
+}
+"""
+        + APP_JS
+        + r"""
+const assert = require("node:assert/strict");
+function visible(panel) {
+  return panel.querySelectorAll("[data-source-item]").filter((n) => !n.hidden);
+}
+function names(panel) {
+  return visible(panel).map((n) => n.textContent).sort();
+}
+function activeType() {
+  return Array.from(srcApp.querySelectorAll("[data-source-type-btn]"))
+    .filter((n) => n.classList.contains("is-active"))
+    .map((n) => n.getAttribute("data-source-type-btn"));
+}
+function countText(btn) {
+  return btn.querySelector(".count").textContent;
+}
+
+assert.deepEqual(names(panelDir), ["Netflix", "Stripe"]);
+assert.deepEqual(names(panelHealth), ["Netflix", "Stripe"]);
+assert.deepEqual(activeType(), ["company"]);
+assert.equal(typeComp.getAttribute("aria-pressed"), "true");
+assert.equal(typeAll.getAttribute("aria-pressed"), "false");
+assert.equal(typeInd.getAttribute("aria-pressed"), "false");
+assert.equal(window.location.search, "?type=company");
+assert.equal(countText(typeAll), "3");
+assert.equal(countText(typeComp), "2");
+assert.equal(countText(typeInd), "1");
+assert.equal(visible(panelDir).length, Number(countText(typeComp)));
+assert.equal(
+  document.getElementById("lang-switch").getAttribute("href"),
+  "../en/sources/?type=company"
+);
+
+typeInd.click();
+assert.equal(window.location.search, "?type=individual");
+assert.deepEqual(names(panelDir), ["Dave Cheney"]);
+assert.deepEqual(names(panelHealth), ["Dave Cheney"]);
+assert.deepEqual(activeType(), ["individual"]);
+assert.equal(typeInd.getAttribute("aria-pressed"), "true");
+assert.equal(visible(panelDir).length, Number(countText(typeInd)));
+assert.equal(countText(typeAll), "3");
+
+typeAll.click();
+assert.equal(window.location.search, "");
+assert.equal(visible(panelDir).length, 3);
+assert.equal(visible(panelHealth).length, 3);
+assert.deepEqual(activeType(), [""]);
+assert.equal(typeAll.getAttribute("aria-pressed"), "true");
+assert.equal(visible(panelDir).length, Number(countText(typeAll)));
+
+typeComp.click();
+tabHealth.click();
+assert.equal(window.location.search, "?type=company&tab=health");
+assert.equal(panelDir.hidden, true);
+assert.equal(panelHealth.hidden, false);
+assert.equal(tabHealth.classList.contains("is-active"), true);
+assert.equal(tabHealth.getAttribute("aria-selected"), "true");
+assert.equal(tabDir.getAttribute("aria-selected"), "false");
+assert.deepEqual(names(panelHealth), ["Netflix", "Stripe"]);
+assert.equal(visible(panelHealth).length, Number(countText(typeComp)));
+
+tabDir.click();
+assert.equal(window.location.search, "?type=company");
+assert.equal(panelDir.hidden, false);
+assert.equal(panelHealth.hidden, true);
+assert.equal(tabDir.classList.contains("is-active"), true);
+assert.deepEqual(names(panelDir), ["Netflix", "Stripe"]);
+console.log("SOURCES_QUERY_TABS_OK");
+""",
+        encoding="utf-8",
+    )
+    result = subprocess.run(
+        [node, str(Path(__file__).parent / "dom_harness.js"), str(probe)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert "SOURCES_QUERY_TABS_OK" in result.stdout
 
 
 def test_source_type_icons_monograms_and_relative_paths(tmp_path):
