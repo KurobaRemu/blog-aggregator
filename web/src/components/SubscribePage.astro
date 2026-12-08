@@ -1,7 +1,15 @@
 ---
 import Base from "../layouts/Base.astro";
-import { loadSubscribe, t, type Lang } from "../lib/contract";
-import { linksFor } from "../lib/paths";
+import SubscribeStudio from "../islands/SubscribeStudio";
+import { domainColor } from "../lib/domainStyles";
+import {
+  loadI18n,
+  loadSubscribe,
+  t,
+  tf,
+  type Lang,
+  type SubscribeLink,
+} from "../lib/contract";
 
 interface Props {
   lang: Lang;
@@ -9,18 +17,640 @@ interface Props {
 
 const { lang } = Astro.props;
 const subscribe = loadSubscribe();
-const links = linksFor(lang, "subscribe", "subscribe/index.html");
-const label = lang === "en" ? "label_en" : "label_zh";
+const i18n = loadI18n();
+const domains = i18n.domains;
+
+const byId: Record<string, SubscribeLink> = {};
+for (const item of subscribe.links) {
+  byId[item.id] = item;
+}
+
+const dailyArchive = subscribe.archives.find((a) => a.id === "archive-daily");
+const weeklyArchive = subscribe.archives.find((a) => a.id === "archive-weekly");
+const dailyDays = dailyArchive?.retain ?? 90;
+const weeklyWeeks = weeklyArchive?.retain ?? 26;
+
+const copyLabel = t(lang, "copy_btn");
+const copyUrlLabel = t(lang, "copy_url_btn");
+const openLabel = t(lang, "open_btn");
+
+const featuredSpecs = [
+  {
+    id: "meta-llms",
+    badgeKey: "sub_badge_start",
+    descKey: "sub_desc_llms",
+    primary: true,
+  },
+  {
+    id: "digest-window-48h-md",
+    badgeKey: "sub_badge_llm",
+    descKey: "sub_desc_48h_md",
+    primary: false,
+  },
+  {
+    id: "digest-window-48h-json",
+    badgeKey: "sub_badge_cron",
+    descKey: "sub_desc_48h_json",
+    primary: false,
+  },
+  {
+    id: "meta-skill",
+    badgeKey: "sub_badge_skill",
+    descKey: "sub_desc_skill",
+    primary: false,
+  },
+] as const;
+
+const freshItem = byId["digest-fresh"];
+const dailyItem = byId["daily-latest-md"];
+
+const globalRowsSpec: ReadonlyArray<{
+  label: string;
+  items: ReadonlyArray<{ id: string; chip: string }>;
+}> = [
+  {
+    label: t(lang, "sub_global_feeds_row"),
+    items: [
+      { id: "feed-rss-zh", chip: "ZH RSS" },
+      { id: "feed-atom-zh", chip: "ZH Atom" },
+      { id: "feed-json-zh", chip: "ZH JSON" },
+      { id: "feed-rss-en", chip: "EN RSS" },
+      { id: "feed-atom-en", chip: "EN Atom" },
+      { id: "feed-json-en", chip: "EN JSON" },
+    ],
+  },
+  {
+    label: t(lang, "sub_type_company_row"),
+    items: [
+      { id: "feed-rss-zh-type-company", chip: "ZH RSS" },
+      { id: "feed-json-zh-type-company", chip: "ZH JSON" },
+      { id: "feed-rss-en-type-company", chip: "EN RSS" },
+      { id: "feed-json-en-type-company", chip: "EN JSON" },
+    ],
+  },
+  {
+    label: t(lang, "sub_type_individual_row"),
+    items: [
+      { id: "feed-rss-zh-type-individual", chip: "ZH RSS" },
+      { id: "feed-json-zh-type-individual", chip: "ZH JSON" },
+      { id: "feed-rss-en-type-individual", chip: "EN RSS" },
+      { id: "feed-json-en-type-individual", chip: "EN JSON" },
+    ],
+  },
+  {
+    label: t(lang, "sub_win_24h"),
+    items: [
+      { id: "digest-window-24h-md", chip: "Markdown" },
+      { id: "digest-window-24h-json", chip: "JSON" },
+    ],
+  },
+  {
+    label: t(lang, "sub_win_48h"),
+    items: [
+      { id: "digest-window-48h-md", chip: "Markdown" },
+      { id: "digest-window-48h-json", chip: "JSON" },
+    ],
+  },
+  {
+    label: t(lang, "sub_win_7d"),
+    items: [
+      { id: "digest-window-7d-md", chip: "Markdown" },
+      { id: "digest-window-7d-json", chip: "JSON" },
+    ],
+  },
+  {
+    label: t(lang, "sub_win_daily"),
+    items: [
+      { id: "daily-latest-md", chip: "Markdown" },
+      { id: "daily-latest-json", chip: "JSON" },
+    ],
+  },
+  {
+    label: t(lang, "sub_win_weekly"),
+    items: [
+      { id: "weekly-latest-md", chip: "Markdown" },
+      { id: "weekly-latest-json", chip: "JSON" },
+    ],
+  },
+];
+
+const metaSpecs = [
+  { id: "digest-fresh", descKey: "sub_meta_fresh" },
+  { id: "digest-feeds", descKey: "sub_meta_feeds" },
+  { id: "digest-sources", descKey: "sub_meta_sources" },
+  { id: "digest-taxonomy", descKey: "sub_meta_taxonomy" },
+  { id: "meta-llms", descKey: "sub_meta_llms" },
+  { id: "meta-skill", descKey: "sub_meta_skill" },
+  { id: "meta-robots", descKey: "sub_meta_robots" },
+  { id: "meta-sitemap", descKey: "sub_meta_sitemap" },
+] as const;
+
+const colScope = t(lang, "sub_col_scope");
+const colLinks = t(lang, "sub_col_links");
+const colDomain = t(lang, "sub_col_domain");
+const colDigest = t(lang, "sub_col_digest_7d");
+const colFeedZh = t(lang, "sub_col_feed_zh");
+const colFeedEn = t(lang, "sub_col_feed_en");
+const colEndpoint = t(lang, "sub_col_endpoint");
+const colPurpose = t(lang, "sub_col_purpose");
+
+const navAiLabel =
+  lang === "en" ? "AI Agent & Prompt" : "AI Agent / Prompt 接入";
+const navHumanLabel =
+  lang === "en" ? "Human RSS & Builder" : "人类 RSS / 自定义拼装";
+const navRefLabel =
+  lang === "en" ? "All Endpoints & Archives" : "完整接口与归档速查";
 ---
 
-<Base lang={lang} scope="subscribe" page="subscribe/index.html" title={t(lang, "subscribe_title")}>
-  <ul>
-    {
-      subscribe.links.map((link) => (
-        <li>
-          <a href={`${links.prefix}${link.path.replace(/^\//, "")}`}>{link[label]}</a>
-        </li>
-      ))
-    }
-  </ul>
+<Base
+  lang={lang}
+  scope="subscribe"
+  page="subscribe/index.html"
+  active="subscribe"
+  title={t(lang, "subscribe_title")}
+>
+  <div id="subscribe-app" class="mx-auto max-w-[980px] space-y-10">
+    <!-- Hero + Dual-Track Anchor Nav + Anti-Bloat Guard -->
+    <header class="space-y-4">
+      <div>
+        {
+          t(lang, "subscribe_kicker") !== t(lang, "subscribe_h1") && (
+            <p class="font-mono text-[11.5px] font-semibold uppercase tracking-wider text-accent">
+              {t(lang, "subscribe_kicker")}
+            </p>
+          )
+        }
+        <h1 class="mt-1 text-[24px] font-semibold tracking-tight text-ink sm:text-[30px]">
+          {t(lang, "subscribe_h1")}
+        </h1>
+        <p class="mt-2 max-w-[68ch] text-[14.5px] leading-relaxed text-ink-secondary">
+          {t(lang, "subscribe_lede")}
+        </p>
+      </div>
+
+      <div class="num flex flex-wrap items-center gap-2 text-[12px] text-ink-muted">
+        <span class="rounded-md bg-surface-subtle px-2.5 py-1 font-medium text-ink-secondary">
+          {t(lang, "subscribe_meta_window")}
+        </span>
+        <span class="rounded-md bg-surface-subtle px-2.5 py-1 font-medium text-ink-secondary">
+          {tf(lang, "subscribe_meta_daily", { days: dailyDays })}
+        </span>
+        <span class="rounded-md bg-surface-subtle px-2.5 py-1 font-medium text-ink-secondary">
+          {tf(lang, "subscribe_meta_weekly", { weeks: weeklyWeeks })}
+        </span>
+      </div>
+
+      <!-- Dual-Track Quick Jump Nav -->
+      <nav
+        aria-label={t(lang, "subscribe_h1")}
+        class="flex flex-wrap items-center gap-2 pt-1"
+      >
+        <a
+          href="#connect-ai"
+          class="inline-flex h-8 items-center rounded-md border border-line bg-surface px-3 text-[12.5px] font-medium text-ink-secondary no-underline shadow-card transition-colors hover:border-line-strong hover:text-ink"
+        >
+          {navAiLabel}
+        </a>
+        <a
+          href="#human-feeds"
+          class="inline-flex h-8 items-center rounded-md border border-line bg-surface px-3 text-[12.5px] font-medium text-ink-secondary no-underline shadow-card transition-colors hover:border-line-strong hover:text-ink"
+        >
+          {navHumanLabel}
+        </a>
+        <a
+          href="#endpoints-reference"
+          class="inline-flex h-8 items-center rounded-md border border-line bg-surface px-3 text-[12.5px] font-medium text-ink-secondary no-underline shadow-card transition-colors hover:border-line-strong hover:text-ink"
+        >
+          {navRefLabel}
+        </a>
+      </nav>
+
+      <!-- Anti-bloat Guardrail Banner -->
+      <div class="rounded-lg border border-status-stale/25 border-l-[3px] border-l-status-stale bg-status-stale-soft/75 px-4 py-2.5 text-[13px] leading-relaxed text-ink">
+        {t(lang, "subscribe_guard")}
+      </div>
+    </header>
+
+    <!-- Section 1A: Featured AI Cards + Check-First Strip -->
+    <section id="connect-ai" class="scroll-mt-20 space-y-5">
+      <div>
+        <h2 class="text-[19px] font-semibold tracking-tight text-ink">
+          {t(lang, "sub_ai_heading")}
+        </h2>
+        <p class="mt-1 text-[13.5px] text-ink-secondary">
+          {t(lang, "sub_ai_sub")}
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+        {
+          featuredSpecs.map((spec) => {
+            const item = byId[spec.id];
+            if (!item) return null;
+            const title = lang === "en" ? item.label_en : item.label_zh;
+            return (
+              <article
+                class:list={[
+                  "flex flex-col justify-between rounded-xl border bg-surface p-4 shadow-card sm:p-5",
+                  spec.primary
+                    ? "border-accent/45 ring-1 ring-accent/15"
+                    : "border-line",
+                ]}
+              >
+                <div>
+                  <div class="flex items-start justify-between gap-2">
+                    <h3 class="text-[15px] font-semibold text-ink">{title}</h3>
+                    <span
+                      class:list={[
+                        "shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-semibold",
+                        spec.primary
+                          ? "bg-accent-soft text-accent"
+                          : "bg-surface-subtle text-ink-muted",
+                      ]}
+                    >
+                      {t(lang, spec.badgeKey)}
+                    </span>
+                  </div>
+                  <p class="mt-2 text-[13px] leading-relaxed text-ink-secondary">
+                    {t(lang, spec.descKey)}
+                  </p>
+                  <div class="mt-3 overflow-x-auto rounded-md border border-line bg-surface-subtle px-2.5 py-1.5">
+                    <code class="font-mono text-[12px] text-ink whitespace-nowrap select-all">
+                      {item.url}
+                    </code>
+                  </div>
+                </div>
+
+                <div class="mt-4 flex items-center gap-2">
+                  <button
+                    type="button"
+                    data-copy-text={item.url}
+                    data-label-orig={copyUrlLabel}
+                    class:list={[
+                      "inline-flex h-8.5 cursor-pointer items-center justify-center rounded-md border px-3 text-[12.5px] font-medium transition-colors",
+                      spec.primary
+                        ? "border-transparent bg-active-bg text-active-fg hover:opacity-90"
+                        : "border-line-strong bg-surface text-ink hover:bg-surface-hover",
+                    ]}
+                  >
+                    {copyUrlLabel}
+                  </button>
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex h-8.5 items-center justify-center rounded-md border border-line px-3 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:border-line-strong hover:bg-surface-hover hover:text-ink"
+                  >
+                    {openLabel} ↗
+                  </a>
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+
+      <!-- Check-First 2-Hop Strip -->
+      {
+        freshItem && dailyItem && (
+          <div class="flex flex-wrap items-center gap-2 rounded-lg border border-line bg-surface px-4 py-2.5 text-[12.5px]">
+            <span class="font-semibold text-ink-muted">
+              {t(lang, "sub_quick_strip_label")}
+            </span>
+            <span class="inline-flex items-center overflow-hidden rounded-md border border-line bg-surface-subtle">
+              <a
+                href={freshItem.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={freshItem.url}
+                class="px-2.5 py-1 font-mono text-[12px] text-ink-secondary no-underline hover:text-accent"
+              >
+                {freshItem.path}
+              </a>
+              <button
+                type="button"
+                data-copy-text={freshItem.url}
+                data-label-orig={copyLabel}
+                aria-label={`${copyLabel} ${freshItem.path}`}
+                class="cursor-pointer border-l border-line px-2 py-1 text-[11.5px] font-medium text-ink-muted hover:bg-surface-hover hover:text-ink"
+              >
+                {copyLabel}
+              </button>
+            </span>
+            <span class="text-ink-faint" aria-hidden="true">→</span>
+            <span class="inline-flex items-center overflow-hidden rounded-md border border-line bg-surface-subtle">
+              <a
+                href={dailyItem.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={dailyItem.url}
+                class="px-2.5 py-1 font-mono text-[12px] text-ink-secondary no-underline hover:text-accent"
+              >
+                {dailyItem.path}
+              </a>
+              <button
+                type="button"
+                data-copy-text={dailyItem.url}
+                data-label-orig={copyLabel}
+                aria-label={`${copyLabel} ${dailyItem.path}`}
+                class="cursor-pointer border-l border-line px-2 py-1 text-[11.5px] font-medium text-ink-muted hover:bg-surface-hover hover:text-ink"
+              >
+                {copyLabel}
+              </button>
+            </span>
+          </div>
+        )
+      }
+
+      <!-- Section 1B + Section 2: Interactive React Island -->
+      <SubscribeStudio
+        client:idle
+        lang={lang}
+        domains={domains}
+        links={subscribe.links}
+        strings={i18n.strings[lang]}
+        jsMessages={i18n.js_messages[lang]}
+      />
+    </section>
+
+    <!-- Section 3: Complete Endpoints & Archives Reference -->
+    <section id="endpoints-reference" class="scroll-mt-20 space-y-8">
+      <div>
+        <h2 class="text-[19px] font-semibold tracking-tight text-ink">
+          {t(lang, "sub_ref_heading")}
+        </h2>
+        <p class="mt-1 text-[13.5px] text-ink-secondary">
+          {t(lang, "sub_ref_sub")}
+        </p>
+      </div>
+
+      <!-- 3.1 Global Feeds, Types & Windows -->
+      <div class="space-y-3">
+        <h3 class="text-[14.5px] font-semibold text-ink">
+          {t(lang, "sub_ref_global")}
+        </h3>
+        <div class="md:overflow-hidden md:rounded-xl md:border md:border-line md:bg-surface md:shadow-card">
+          <table class="sub-matrix-table w-full border-collapse text-left text-[13px]">
+            <thead class="border-b border-line bg-surface-subtle/75 text-[11.5px] font-semibold uppercase tracking-wide text-ink-muted">
+              <tr>
+                <th class="w-[220px] px-4 py-2.5">{colScope}</th>
+                <th class="px-4 py-2.5">{colLinks}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line">
+              {
+                globalRowsSpec.map((row) => (
+                  <tr>
+                    <td
+                      data-label={colScope}
+                      class="px-4 py-3 font-medium text-ink"
+                    >
+                      {row.label}
+                    </td>
+                    <td data-label={colLinks} class="px-4 py-3">
+                      <div class="flex flex-wrap gap-1.5">
+                        {row.items.map((spec) => {
+                          const link = byId[spec.id];
+                          if (!link) return null;
+                          return (
+                            <span class="inline-flex items-center overflow-hidden rounded-md border border-line bg-surface-subtle text-[12px]">
+                              <a
+                                href={link.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                title={link.url}
+                                class="px-2 py-1 font-medium text-ink-secondary no-underline hover:text-accent"
+                              >
+                                {spec.chip}
+                              </a>
+                              <button
+                                type="button"
+                                data-copy-text={link.url}
+                                data-label-orig={copyLabel}
+                                aria-label={`${copyLabel} ${spec.chip}`}
+                                class="cursor-pointer border-l border-line px-2 py-1 text-[11px] font-medium text-ink-muted hover:bg-surface-hover hover:text-ink"
+                              >
+                                {copyLabel}
+                              </button>
+                            </span>
+                          );
+                        })}
+                      </div>
+                    </td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 3.2 8 Domain Feeds & 7d Digests Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-[14.5px] font-semibold text-ink">
+          {t(lang, "sub_ref_domains")}
+        </h3>
+        <div class="md:overflow-hidden md:rounded-xl md:border md:border-line md:bg-surface md:shadow-card">
+          <table class="sub-matrix-table w-full border-collapse text-left text-[13px]">
+            <thead class="border-b border-line bg-surface-subtle/75 text-[11.5px] font-semibold uppercase tracking-wide text-ink-muted">
+              <tr>
+                <th class="px-4 py-2.5">{colDomain}</th>
+                <th class="px-3 py-2.5">{colDigest}</th>
+                <th class="px-3 py-2.5">{colFeedZh}</th>
+                <th class="px-3 py-2.5">{colFeedEn}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line">
+              {
+                domains.map((domain) => {
+                  const dTitle = lang === "en" ? domain.en : domain.zh;
+                  const digestLinks = [
+                    { id: `digest-domain-${domain.id}-7d-md`, chip: "MD" },
+                    { id: `digest-domain-${domain.id}-7d-json`, chip: "JSON" },
+                  ];
+                  const zhLinks = [
+                    { id: `feed-rss-zh-domain-${domain.id}`, chip: "RSS" },
+                    { id: `feed-json-zh-domain-${domain.id}`, chip: "JSON" },
+                  ];
+                  const enLinks = [
+                    { id: `feed-rss-en-domain-${domain.id}`, chip: "RSS" },
+                    { id: `feed-json-en-domain-${domain.id}`, chip: "JSON" },
+                  ];
+
+                  return (
+                    <tr>
+                      <td data-label={colDomain} class="px-4 py-3 font-medium text-ink">
+                        <span class="inline-flex items-center gap-2">
+                          <span
+                            class="domain-dot"
+                            style={`background-color:${domainColor(domain.id)}`}
+                            aria-hidden="true"
+                          />
+                          <span>{dTitle}</span>
+                          <code class="rounded-xs bg-surface-subtle px-1.5 py-0.5 font-mono text-[11px] text-ink-muted">
+                            {domain.id}
+                          </code>
+                        </span>
+                      </td>
+                      {[
+                        { col: colDigest, list: digestLinks },
+                        { col: colFeedZh, list: zhLinks },
+                        { col: colFeedEn, list: enLinks },
+                      ].map(({ col, list }) => (
+                        <td data-label={col} class="px-3 py-3">
+                          <div class="flex flex-wrap gap-1.5">
+                            {list.map((spec) => {
+                              const link = byId[spec.id];
+                              if (!link) return null;
+                              return (
+                                <span class="inline-flex items-center overflow-hidden rounded-md border border-line bg-surface-subtle text-[12px]">
+                                  <a
+                                    href={link.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    title={link.url}
+                                    class="px-2 py-0.5 font-medium text-ink-secondary no-underline hover:text-accent"
+                                  >
+                                    {spec.chip}
+                                  </a>
+                                  <button
+                                    type="button"
+                                    data-copy-text={link.url}
+                                    data-label-orig={copyLabel}
+                                    aria-label={`${copyLabel} ${dTitle} ${spec.chip}`}
+                                    class="cursor-pointer border-l border-line px-2 py-0.5 text-[11px] font-medium text-ink-muted hover:bg-surface-hover hover:text-ink"
+                                  >
+                                    {copyLabel}
+                                  </button>
+                                </span>
+                              );
+                            })}
+                          </div>
+                        </td>
+                      ))}
+                    </tr>
+                  );
+                })
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 3.3 Archive Rules -->
+      <div class="space-y-3">
+        <h3 class="text-[14.5px] font-semibold text-ink">
+          {t(lang, "sub_ref_archives")}
+        </h3>
+        <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+          {
+            subscribe.archives.map((spec) => {
+              const isDaily = spec.id === "archive-daily";
+              const label = lang === "en" ? spec.label_en : spec.label_zh;
+              const rule = tf(
+                lang,
+                isDaily ? "sub_archive_daily_rule" : "sub_archive_weekly_rule",
+                { retain: spec.retain },
+              );
+              const badge = tf(
+                lang,
+                isDaily
+                  ? "sub_archive_retain_days"
+                  : "sub_archive_retain_weeks",
+                { retain: spec.retain },
+              );
+              const mdTpl = `${subscribe.origin}${spec.path_md}`;
+              const jsonTpl = `${subscribe.origin}${spec.path_json}`;
+              return (
+                <article class="rounded-xl border border-line bg-surface p-4 shadow-card">
+                  <div class="flex items-center justify-between gap-2">
+                    <h4 class="text-[14.5px] font-semibold text-ink">{label}</h4>
+                    <span class="num rounded-full bg-surface-subtle px-2.5 py-0.5 text-[11px] font-medium text-ink-muted">
+                      {badge}
+                    </span>
+                  </div>
+                  <p class="mt-2 text-[12.5px] leading-relaxed text-ink-secondary">
+                    {rule}
+                  </p>
+                  <div class="mt-3 flex flex-col gap-2">
+                    {[mdTpl, jsonTpl].map((tpl) => (
+                      <div class="flex items-center gap-2">
+                        <code class="flex-1 overflow-x-auto rounded-md border border-line bg-surface-subtle px-2.5 py-1.5 font-mono text-[11.5px] text-ink whitespace-nowrap">
+                          {tpl}
+                        </code>
+                        <button
+                          type="button"
+                          data-copy-text={tpl}
+                          data-label-orig={copyLabel}
+                          class="h-8 shrink-0 cursor-pointer rounded-md border border-line bg-surface px-2.5 text-[12px] font-medium text-ink-secondary hover:border-line-strong hover:text-ink"
+                        >
+                          {copyLabel}
+                        </button>
+                      </div>
+                    ))}
+                  </div>
+                </article>
+              );
+            })
+          }
+        </div>
+      </div>
+
+      <!-- 3.4 Metadata & Discovery Endpoints -->
+      <div class="space-y-3">
+        <h3 class="text-[14.5px] font-semibold text-ink">
+          {t(lang, "sub_ref_meta")}
+        </h3>
+        <div class="md:overflow-hidden md:rounded-xl md:border md:border-line md:bg-surface md:shadow-card">
+          <table class="sub-matrix-table w-full border-collapse text-left text-[13px]">
+            <thead class="border-b border-line bg-surface-subtle/75 text-[11.5px] font-semibold uppercase tracking-wide text-ink-muted">
+              <tr>
+                <th class="px-4 py-2.5">{colEndpoint}</th>
+                <th class="px-4 py-2.5">{colPurpose}</th>
+                <th class="w-[88px] px-4 py-2.5 text-right"></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line">
+              {
+                metaSpecs.map((spec) => {
+                  const item = byId[spec.id];
+                  if (!item) return null;
+                  return (
+                    <tr>
+                      <td data-label={colEndpoint} class="px-4 py-3">
+                        <a
+                          href={item.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="font-mono text-[12.5px] font-medium text-accent no-underline hover:underline"
+                        >
+                          {item.path}
+                        </a>
+                      </td>
+                      <td
+                        data-label={colPurpose}
+                        class="px-4 py-3 text-[12.5px] text-ink-secondary"
+                      >
+                        {t(lang, spec.descKey)}
+                      </td>
+                      <td class="px-4 py-3 text-right">
+                        <button
+                          type="button"
+                          data-copy-text={item.url}
+                          data-label-orig={copyLabel}
+                          class="h-7.5 cursor-pointer rounded-md border border-line bg-surface px-2.5 text-[12px] font-medium text-ink-secondary hover:border-line-strong hover:text-ink"
+                        >
+                          {copyLabel}
+                        </button>
+                      </td>
+                    </tr>
+                  );
+                })
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
 </Base>

@@ -1,0 +1,44 @@
+---
+import { monogramInitial } from "../lib/feedState";
+
+interface Props {
+  sourceId: string;
+  sourceName: string;
+  hasIcon: boolean;
+  iconsPrefix: string;
+  size?: "sm" | "md" | "lg";
+}
+
+const {
+  sourceId,
+  sourceName,
+  hasIcon,
+  iconsPrefix,
+  size = "sm",
+} = Astro.props;
+
+const letter = monogramInitial(sourceName);
+const imgPx = size === "sm" ? 18 : size === "md" ? 28 : 32;
+---
+
+{
+  hasIcon ? (
+    <span class={`icon-frame icon-frame-${size}`} aria-hidden="true">
+      <img
+        class="source-icon"
+        src={`${iconsPrefix}${sourceId}.png`}
+        width={imgPx}
+        height={imgPx}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        data-monogram={letter}
+        data-size={size}
+      />
+    </span>
+  ) : (
+    <span class={`source-monogram source-monogram-${size}`} aria-hidden="true">
+      {letter}
+    </span>
+  )
+}

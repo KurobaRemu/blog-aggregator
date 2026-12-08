@@ -1,0 +1,158 @@
+---
+import { domainColor } from "../lib/domainStyles";
+import { t, tf, type Lang, type TaxonomyGroup } from "../lib/contract";
+
+interface Props {
+  lang: Lang;
+  totalEntries: number;
+  typeCounts: Record<string, number>;
+  domainCounts: Record<string, number>;
+  tagCounts: Record<string, number>;
+  groups: TaxonomyGroup[];
+}
+
+const {
+  lang,
+  totalEntries,
+  typeCounts,
+  domainCounts,
+  tagCounts,
+  groups,
+} = Astro.props;
+
+const companyCount = typeCounts.company ?? 0;
+const individualCount = typeCounts.individual ?? 0;
+---
+
+<div
+  id="tag-drawer"
+  role="dialog"
+  aria-modal="true"
+  aria-label={t(lang, "drawer_title")}
+  hidden
+  class="fixed inset-0 z-50 flex flex-col justify-end lg:hidden"
+>
+  <div
+    id="drawer-backdrop"
+    class="absolute inset-0 bg-scrim backdrop-blur-[2px]"
+  >
+  </div>
+
+  <div class="relative z-10 flex max-h-[85vh] flex-col rounded-t-xl border-t border-line bg-surface shadow-sheet">
+    <div class="flex items-center justify-between border-b border-line px-4 py-3">
+      <h2 class="text-[15px] font-semibold text-ink">
+        {t(lang, "drawer_title")}
+      </h2>
+      <button
+        type="button"
+        id="drawer-close"
+        aria-label={t(lang, "drawer_close")}
+        class="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-md text-lg text-ink-muted hover:bg-surface-hover hover:text-ink"
+      >
+        ×
+      </button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-4 py-4">
+      <div
+        role="group"
+        aria-label={t(lang, "type_filter_label")}
+        class="mb-4 grid grid-cols-3 gap-1 rounded-lg bg-surface-subtle p-1"
+      >
+        <button
+          type="button"
+          data-type-btn=""
+          aria-pressed="true"
+          class="type-seg-btn is-active flex cursor-pointer items-center justify-center gap-1 rounded-sm bg-surface px-2 py-1.5 text-[12px] font-medium text-ink shadow-card"
+        >
+          <span>{t(lang, "type_all")}</span>
+          <span class="num text-[11px] text-ink-muted">{totalEntries}</span>
+        </button>
+        <button
+          type="button"
+          data-type-btn="company"
+          aria-pressed="false"
+          class="type-seg-btn flex cursor-pointer items-center justify-center gap-1 rounded-sm px-2 py-1.5 text-[12px] font-medium text-ink-muted"
+        >
+          <span>{t(lang, "type_badge_company")}</span>
+          <span class="num text-[11px] opacity-80">{companyCount}</span>
+        </button>
+        <button
+          type="button"
+          data-type-btn="individual"
+          aria-pressed="false"
+          class="type-seg-btn flex cursor-pointer items-center justify-center gap-1 rounded-sm px-2 py-1.5 text-[12px] font-medium text-ink-muted"
+        >
+          <span>{t(lang, "type_badge_individual")}</span>
+          <span class="num text-[11px] opacity-80">{individualCount}</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-4">
+        {
+          groups.map((group) => {
+            const dLabel = lang === "en" ? group.en : group.zh;
+            const dColor = domainColor(group.id);
+            return (
+              <div>
+                <div class="mb-2 flex items-center justify-between">
+                  <button
+                    type="button"
+                    data-domain-btn={group.id}
+                    class="drawer-domain-btn inline-flex cursor-pointer items-center gap-2 rounded-sm px-1.5 py-0.5 text-[13px] font-semibold text-ink hover:text-accent"
+                  >
+                    <span
+                      class="domain-dot"
+                      style={`background-color:${dColor}`}
+                      aria-hidden="true"
+                    />
+                    <span>{dLabel}</span>
+                  </button>
+                  <span class="num text-[12px] text-ink-muted">
+                    {domainCounts[group.id] ?? 0}
+                  </span>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  {group.tags.map((tag) => {
+                    const cnt = tagCounts[tag.zh] ?? tag.count ?? 0;
+                    const label = lang === "en" ? tag.en : tag.zh;
+                    return (
+                      <button
+                        type="button"
+                        data-tag-btn={tag.zh}
+                        class:list={[
+                          "drawer-tag inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-line bg-surface-subtle px-2.5 py-1 text-[12px] transition-colors",
+                          cnt === 0 ? "text-ink-faint" : "text-ink-secondary",
+                        ]}
+                      >
+                        <span>{label}</span>
+                        <span class="num text-[11px] text-ink-muted">{cnt}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2.5 border-t border-line bg-surface px-4 py-3">
+      <button
+        type="button"
+        id="drawer-clear"
+        class="h-10 cursor-pointer rounded-lg border border-line bg-surface px-4 text-[13px] font-medium text-ink-secondary hover:bg-surface-hover hover:text-ink"
+      >
+        {t(lang, "clear_filters")}
+      </button>
+      <button
+        type="button"
+        id="drawer-apply"
+        class="h-10 flex-1 cursor-pointer rounded-lg bg-active-bg px-4 text-[13px] font-medium text-active-fg transition-opacity hover:opacity-90"
+      >
+        {tf(lang, "show_results", { count: totalEntries })}
+      </button>
+    </div>
+  </div>
+</div>

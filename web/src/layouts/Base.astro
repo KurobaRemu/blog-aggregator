@@ -1,54 +1,409 @@
 ---
 import "../styles/global.css";
-import { linksFor, type Lang, type Scope } from "../lib/paths";
-import { t } from "../lib/contract";
+import { loadManifest, t, tf, type Lang } from "../lib/contract";
+import { linksFor, type Scope } from "../lib/paths";
 
 interface Props {
   title: string;
   lang: Lang;
   scope: Scope;
   page: string;
+  active: "home" | "sources" | "subscribe";
+  showFeedSearch?: boolean;
 }
 
-const { title, lang, scope, page } = Astro.props;
+const {
+  title,
+  lang,
+  scope,
+  page,
+  active,
+  showFeedSearch = false,
+} = Astro.props;
+
+const manifest = loadManifest();
 const links = linksFor(lang, scope, page);
+const htmlLang = lang === "en" ? "en" : "zh-CN";
+const metaText = tf(lang, "site_meta", {
+  posts: manifest.visible_count,
+  sources: manifest.source_count,
+});
+const searchPlaceholder = t(lang, "search_placeholder");
+const searchAria = t(lang, "search_aria");
+const skipText = lang === "en" ? "Skip to content" : "跳至正文内容";
+const updatedText = tf(lang, "footer_updated", {
+  time: manifest.updated_label,
+});
+const llmsHref = `${links.prefix}llms.txt`;
 ---
 
-<html lang={lang === "en" ? "en" : "zh-CN"}>
+<!DOCTYPE html>
+<html lang={htmlLang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Crect x='1.5' y='2' width='17' height='16' rx='3.5' fill='%23111315'/%3E%3Cpath d='M5 7h10M5 10.5h7M5 14h4.5' stroke='%23F9F9F7' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='14.5' cy='13.5' r='1.6' fill='%2360A5FA'/%3E%3C/svg%3E"
+    />
     <title>{title}</title>
-    <script is:inline>
+    <script is:inline data-theme-init>
       (function () {
         try {
-          var theme = localStorage.getItem("ba_theme");
-          if (theme === "light" || theme === "dark") {
-            document.documentElement.dataset.theme = theme;
+          var t = localStorage.getItem("ba_theme");
+          if (t === "light" || t === "dark") {
+            document.documentElement.dataset.theme = t;
           }
-        } catch (error) {}
+        } catch (e) {}
       })();
     </script>
     <slot name="head" />
   </head>
-  <body class="bg-white text-neutral-900">
-    <header class="border-b border-neutral-200">
-      <nav class="mx-auto flex max-w-5xl gap-4 px-4 py-3 text-sm">
-        <a href={links.home}>{t(lang, "nav_home")}</a>
-        <a href={links.sources}>{t(lang, "nav_sources")}</a>
-        <a href={links.subscribe}>{t(lang, "nav_subscribe")}</a>
-        <a
-          id="lang-switch"
-          href={links.langSwitchHref}
-          data-lang-base={links.langSwitchHref}
-          hreflang={links.langSwitchHreflang}
-        >
-          {links.langSwitchLabel}
-        </a>
-      </nav>
+  <body class="bg-canvas text-ink antialiased selection:bg-accent-soft selection:text-ink">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-50 focus:rounded-md focus:bg-active-bg focus:px-3 focus:py-2 focus:text-xs focus:font-medium focus:text-active-fg focus:shadow-float"
+    >
+      {skipText}
+    </a>
+
+    <header class="sticky top-0 z-30 border-b border-line bg-header backdrop-blur-md">
+      <div class="mx-auto flex h-[52px] max-w-[1200px] items-center justify-between gap-3 px-4 md:px-6 lg:h-[56px]">
+        <!-- Left: Brand + Primary Nav -->
+        <div class="flex min-w-0 items-center gap-4 lg:gap-6">
+          <div class="flex min-w-0 items-center gap-2.5">
+            <a
+              href={links.home}
+              class="inline-flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink no-underline hover:text-accent transition-colors"
+            >
+              <svg
+                class="h-[18px] w-[18px] shrink-0 text-ink"
+                viewBox="0 0 20 20"
+                fill="none"
+                aria-hidden="true"
+              >
+                <rect
+                  x="2"
+                  y="2.5"
+                  width="16"
+                  height="15"
+                  rx="3"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M5.5 7h9M5.5 10.5h6.5M5.5 14h4.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <circle cx="14.5" cy="13.5" r="1.4" fill="var(--brand-accent)" />
+              </svg>
+              <span class="truncate">{t(lang, "site_title")}</span>
+            </a>
+            <span class="hidden items-center rounded-md bg-surface-subtle px-2 py-0.5 text-[11.5px] font-medium text-ink-muted num xl:inline-flex">
+              {metaText}
+            </span>
+          </div>
+
+          <nav
+            aria-label={t(lang, "nav_label")}
+            class="flex h-[52px] items-stretch gap-1 sm:gap-2 lg:h-[56px]"
+          >
+            <a
+              href={links.home}
+              aria-current={active === "home" ? "page" : undefined}
+              class:list={[
+                "relative inline-flex items-center px-2 text-[13.5px] transition-colors no-underline",
+                active === "home"
+                  ? "font-semibold text-ink after:absolute after:inset-x-1.5 after:bottom-0 after:h-[2px] after:rounded-full after:bg-ink"
+                  : "font-medium text-ink-muted hover:text-ink",
+              ]}
+            >
+              {t(lang, "nav_home")}
+            </a>
+            <a
+              href={links.sources}
+              aria-current={active === "sources" ? "page" : undefined}
+              class:list={[
+                "relative inline-flex items-center px-2 text-[13.5px] transition-colors no-underline",
+                active === "sources"
+                  ? "font-semibold text-ink after:absolute after:inset-x-1.5 after:bottom-0 after:h-[2px] after:rounded-full after:bg-ink"
+                  : "font-medium text-ink-muted hover:text-ink",
+              ]}
+            >
+              {t(lang, "nav_sources")}
+            </a>
+            <a
+              href={links.subscribe}
+              aria-current={active === "subscribe" ? "page" : undefined}
+              class:list={[
+                "relative inline-flex items-center px-2 text-[13.5px] transition-colors no-underline whitespace-nowrap",
+                active === "subscribe"
+                  ? "font-semibold text-ink after:absolute after:inset-x-1.5 after:bottom-0 after:h-[2px] after:rounded-full after:bg-ink"
+                  : "font-medium text-ink-muted hover:text-ink",
+              ]}
+            >
+              {t(lang, "nav_subscribe")}
+            </a>
+          </nav>
+        </div>
+
+        <!-- Right: Search (home desktop) + Language + Theme -->
+        <div class="flex shrink-0 items-center gap-2">
+          {
+            showFeedSearch && (
+              <div class="relative hidden lg:flex lg:items-center">
+                <svg
+                  class="pointer-events-none absolute left-2.5 h-3.5 w-3.5 text-ink-muted"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <circle cx="7" cy="7" r="4.8" />
+                  <path d="M10.8 10.8 14 14" stroke-linecap="round" />
+                </svg>
+                <input
+                  id="feed-search"
+                  type="search"
+                  autocomplete="off"
+                  placeholder={searchPlaceholder}
+                  aria-label={searchAria}
+                  class="h-8 w-[240px] rounded-md border border-line bg-surface-subtle pl-8 pr-8 text-[13px] text-ink placeholder:text-ink-muted transition-[width,background-color,border-color] duration-150 focus:w-[300px] focus:bg-surface"
+                />
+                <kbd
+                  aria-hidden="true"
+                  class="pointer-events-none absolute right-2 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-xs border border-line-strong bg-surface px-1 font-mono text-[10px] font-medium text-ink-muted"
+                >
+                  /
+                </kbd>
+              </div>
+            )
+          }
+
+          <a
+            id="lang-switch"
+            href={links.langSwitchHref}
+            data-lang-base={links.langSwitchHref}
+            hreflang={links.langSwitchHreflang}
+            lang={links.langSwitchHreflang}
+            class="inline-flex h-8 items-center justify-center rounded-md border border-line bg-surface px-2.5 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:border-line-strong hover:bg-surface-hover hover:text-ink"
+          >
+            {links.langSwitchLabel}
+          </a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            aria-label={t(lang, "theme_toggle_aria")}
+            aria-pressed="false"
+            data-dark-label={t(lang, "theme_to_dark")}
+            data-light-label={t(lang, "theme_to_light")}
+            class="inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md border border-line bg-surface px-2.5 text-[12.5px] font-medium text-ink-secondary transition-colors hover:border-line-strong hover:bg-surface-hover hover:text-ink"
+          >
+            <svg
+              data-icon="sun"
+              class="h-3.5 w-3.5 shrink-0"
+              style="display:none"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <circle cx="8" cy="8" r="3" />
+              <path
+                d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg
+              data-icon="moon"
+              class="h-3.5 w-3.5 shrink-0"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <path
+                d="M13.2 9.9A5.5 5.5 0 0 1 6.1 2.8a5.5 5.5 0 1 0 7.1 7.1Z"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="theme-label hidden md:inline">{t(lang, "theme_to_dark")}</span>
+          </button>
+        </div>
+      </div>
+
+      {
+        showFeedSearch && (
+          <div class="border-t border-line/80 px-4 py-2 lg:hidden">
+            <div class="mx-auto flex max-w-[1200px] items-center gap-2">
+              <div class="relative flex flex-1 items-center">
+                <svg
+                  class="pointer-events-none absolute left-2.5 h-3.5 w-3.5 text-ink-muted"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <circle cx="7" cy="7" r="4.8" />
+                  <path d="M10.8 10.8 14 14" stroke-linecap="round" />
+                </svg>
+                <input
+                  id="feed-search-mobile"
+                  type="search"
+                  autocomplete="off"
+                  placeholder={searchPlaceholder}
+                  aria-label={searchAria}
+                  class="h-9 w-full rounded-md border border-line bg-surface pl-8 pr-3 text-[13.5px] text-ink placeholder:text-ink-muted"
+                />
+              </div>
+              <button
+                type="button"
+                id="mobile-tags-btn"
+                class="inline-flex h-9 shrink-0 cursor-pointer items-center gap-1.5 rounded-md border border-line bg-surface px-3 text-[13px] font-medium text-ink-secondary transition-colors hover:border-line-strong hover:text-ink"
+              >
+                <svg
+                  class="h-3.5 w-3.5"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <path d="M2.5 4h11M4.5 8h7M6.5 12h3" stroke-linecap="round" />
+                </svg>
+                <span>{t(lang, "tags_btn")}</span>
+                <span
+                  id="mobile-tags-badge"
+                  hidden
+                  class="inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-active-bg px-1 text-[11px] font-semibold text-active-fg num"
+                >
+                  0
+                </span>
+              </button>
+            </div>
+          </div>
+        )
+      }
     </header>
-    <main class="mx-auto max-w-5xl px-4 py-8">
+
+    <slot name="sub-header" />
+
+    <main
+      id="main-content"
+      class="mx-auto w-full max-w-[1200px] flex-1 px-4 py-6 md:px-6 lg:py-8"
+    >
       <slot />
     </main>
+
+    <footer class="mt-10 border-t border-line bg-canvas">
+      <div class="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-2 px-4 py-5 text-[12.5px] text-ink-muted sm:flex-row sm:items-center md:px-6">
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <span>{t(lang, "footer_brand")}</span>
+          <span class="text-ink-faint" aria-hidden="true">·</span>
+          <a
+            href={links.subscribe}
+            class="text-ink-secondary no-underline hover:text-accent hover:underline"
+          >
+            {t(lang, "nav_subscribe")}
+          </a>
+          <span class="text-ink-faint" aria-hidden="true">·</span>
+          <a
+            href={llmsHref}
+            class="font-mono text-[12px] text-ink-secondary no-underline hover:text-accent hover:underline"
+          >
+            llms.txt
+          </a>
+        </div>
+        <span class="num text-ink-muted">{updatedText}</span>
+      </div>
+    </footer>
+
+    <div id="a11y-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- 轻量全局内联脚本：主题切换 + 语言链接保留参数 + 破损图标回退首字母 -->
+    <script is:inline>
+      (function () {
+        function syncLang() {
+          var link = document.getElementById("lang-switch");
+          if (!link) return;
+          var base = link.getAttribute("data-lang-base");
+          if (!base) return;
+          link.href = base + (window.location.search || "") + (window.location.hash || "");
+        }
+        syncLang();
+
+        function effectiveTheme() {
+          var explicit = document.documentElement.dataset.theme;
+          if (explicit === "dark" || explicit === "light") return explicit;
+          if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            return "dark";
+          }
+          return "light";
+        }
+
+        function syncThemeBtn() {
+          var btn = document.getElementById("theme-toggle");
+          if (!btn) return;
+          var dark = effectiveTheme() === "dark";
+          btn.setAttribute("aria-pressed", dark ? "true" : "false");
+          var label = btn.querySelector(".theme-label");
+          if (label) {
+            label.textContent = dark
+              ? btn.getAttribute("data-light-label") || "Light"
+              : btn.getAttribute("data-dark-label") || "Dark";
+          }
+          var sun = btn.querySelector('[data-icon="sun"]');
+          var moon = btn.querySelector('[data-icon="moon"]');
+          if (sun) sun.style.display = dark ? "" : "none";
+          if (moon) moon.style.display = dark ? "none" : "";
+        }
+
+        var btn = document.getElementById("theme-toggle");
+        if (btn) {
+          syncThemeBtn();
+          btn.addEventListener("click", function () {
+            var next = effectiveTheme() === "dark" ? "light" : "dark";
+            document.documentElement.dataset.theme = next;
+            try {
+              localStorage.setItem("ba_theme", next);
+            } catch (e) {}
+            syncThemeBtn();
+          });
+          if (window.matchMedia) {
+            var mq = window.matchMedia("(prefers-color-scheme: dark)");
+            if (mq.addEventListener) mq.addEventListener("change", syncThemeBtn);
+          }
+        }
+
+        document.addEventListener(
+          "error",
+          function (e) {
+            var img = e && e.target;
+            if (!img || !img.classList || !img.classList.contains("source-icon")) return;
+            var size = img.getAttribute("data-size") || "sm";
+            var letter = img.getAttribute("data-monogram") || "?";
+            var span = document.createElement("span");
+            span.className = "source-monogram source-monogram-" + size;
+            span.setAttribute("aria-hidden", "true");
+            span.textContent = letter;
+            var frame = img.closest(".icon-frame");
+            if (frame && frame.parentNode) {
+              frame.parentNode.replaceChild(span, frame);
+            } else if (img.parentNode) {
+              img.parentNode.replaceChild(span, img);
+            }
+          },
+          true
+        );
+      })();
+    </script>
   </body>
 </html>

@@ -1,5 +1,5 @@
 ---
-import Base from "../layouts/Base.astro";
+import "../styles/global.css";
 import { t, type Lang } from "../lib/contract";
 
 interface Props {
@@ -7,17 +7,52 @@ interface Props {
 }
 
 const { lang } = Astro.props;
+const htmlLang = lang === "en" ? "en" : "zh-CN";
 ---
 
-<Base lang={lang} scope="root" page="browse.html" title={t(lang, "browse_redirect_title")}>
-  <meta slot="head" http-equiv="refresh" content="0; url=./index.html" />
-  <script is:inline slot="head">
-    var target =
-      "./index.html" + (window.location.search || "") + (window.location.hash || "");
-    window.location.replace(target);
-  </script>
-  <p>
-    {t(lang, "browse_redirect_msg")}
-    <a href="./index.html">{t(lang, "browse_redirect_link")}</a>
-  </p>
-</Base>
+<!DOCTYPE html>
+<html lang={htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Crect x='1.5' y='2' width='17' height='16' rx='3.5' fill='%23111315'/%3E%3Cpath d='M5 7h10M5 10.5h7M5 14h4.5' stroke='%23F9F9F7' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='14.5' cy='13.5' r='1.6' fill='%2360A5FA'/%3E%3C/svg%3E"
+    />
+    <title>{t(lang, "browse_redirect_title")}</title>
+    <meta http-equiv="refresh" content="0; url=./index.html" />
+    <script is:inline data-theme-init>
+      (function () {
+        try {
+          var t = localStorage.getItem("ba_theme");
+          if (t === "light" || t === "dark") {
+            document.documentElement.dataset.theme = t;
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script is:inline data-browse-redirect>
+      (function () {
+        var target =
+          "./index.html" +
+          (window.location.search || "") +
+          (window.location.hash || "");
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body class="flex min-h-screen items-center justify-center bg-canvas px-4 text-ink">
+    <main class="w-full max-w-md rounded-xl border border-line bg-surface p-6 text-center shadow-card">
+      <p class="text-[14px] text-ink-secondary">{t(lang, "browse_redirect_msg")}</p>
+      <p class="mt-4">
+        <a
+          href="./index.html"
+          class="inline-flex h-9 items-center justify-center rounded-md bg-active-bg px-4 text-[13px] font-medium text-active-fg no-underline hover:opacity-90"
+        >
+          {t(lang, "browse_redirect_link")}
+        </a>
+      </p>
+    </main>
+  </body>
+</html>

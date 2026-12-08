@@ -1,23 +1,458 @@
 ---
 import Base from "../layouts/Base.astro";
-import { loadSources, t, type Lang } from "../lib/contract";
+import SourceIcon from "./SourceIcon.astro";
+import SourcesController from "../islands/SourcesController";
+import { domainColor, freshnessStyle } from "../lib/domainStyles";
+import { formatUtcTimestamp } from "../lib/feedState";
+import {
+  buildTagMaps,
+  loadI18n,
+  loadSourcesFile,
+  loadTaxonomy,
+  t,
+  tf,
+  type Lang,
+} from "../lib/contract";
+import { linksFor } from "../lib/paths";
 
 interface Props {
   lang: Lang;
 }
 
 const { lang } = Astro.props;
-const sources = loadSources();
+const sourcesFile = loadSourcesFile();
+const sources = sourcesFile.sources;
+const i18n = loadI18n();
+const taxonomy = loadTaxonomy();
+const links = linksFor(lang, "sources", "sources/index.html");
+const { tagToDomain, tagLabelEn } = buildTagMaps(taxonomy);
+
+const directorySources = [...sources].sort(
+  (a, b) => a.directory_rank - b.directory_rank,
+);
+const healthSources = [...sources].sort(
+  (a, b) => a.catalog_index - b.catalog_index,
+);
+
+const companyCount = sources.filter((s) => s.source_type === "company").length;
+const individualCount = sources.filter(
+  (s) => s.source_type === "individual",
+).length;
+
+const statusOrder = ["正常", "低频", "疑似停更", "入口失效"] as const;
+const statusCounts: Record<string, number> = {
+  正常: 0,
+  低频: 0,
+  疑似停更: 0,
+  入口失效: 0,
+};
+for (const src of sources) {
+  const st = src.freshness?.status;
+  if (st && st in statusCounts) {
+    statusCounts[st] += 1;
+  }
+}
+const totalForBar = Math.max(1, sources.length);
+
+const colSource = t(lang, "col_source");
+const colStatus = t(lang, "col_status");
+const colCadence = t(lang, "col_cadence");
+const colLastOk = t(lang, "col_last_ok");
+const colLastError = t(lang, "col_last_error");
+const colCount = t(lang, "col_count");
+
+function statusLabel(status: string): string {
+  const key = i18n.freshness_status_keys[status];
+  return key ? t(lang, key) : status;
+}
 ---
 
-<Base lang={lang} scope="sources" page="sources/index.html" title={t(lang, "sources_title")}>
-  <ul>
-    {
-      sources.map((source) => (
-        <li>
-          <a href={`./${source.page_name}`}>{source.name}</a>
-        </li>
-      ))
-    }
-  </ul>
+<Base
+  lang={lang}
+  scope="sources"
+  page="sources/index.html"
+  active="sources"
+  title={t(lang, "sources_title")}
+>
+  <div id="sources-app">
+    <!-- Page Header -->
+    <header class="mb-6 flex flex-col gap-1.5">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h1 class="text-[24px] font-semibold tracking-tight text-ink sm:text-[28px]">
+          {t(lang, "sources_h1")}
+        </h1>
+        <span
+          id="sources-match-count"
+          hidden
+          class="num rounded-md bg-accent-soft px-2.5 py-0.5 text-[12px] font-medium text-accent"
+        >
+        </span>
+      </div>
+      <p class="num text-[13.5px] text-ink-muted">
+        {
+          tf(lang, "sources_lede", {
+            count: sources.length,
+            active: sourcesFile.active_count,
+          })
+        }
+      </p>
+    </header>
+
+    <!-- Unified Controls Bar -->
+    <div class="mb-6 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+      <div class="relative w-full md:max-w-[340px]">
+        <svg
+          class="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted"
+          viewBox="0 0 16 16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          aria-hidden="true"
+        >
+          <circle cx="7" cy="7" r="4.8" />
+          <path d="M10.8 10.8 14 14" stroke-linecap="round" />
+        </svg>
+        <input
+          id="source-search"
+          type="search"
+          autocomplete="off"
+          placeholder={t(lang, "source_search_ph")}
+          aria-label={t(lang, "source_search_aria")}
+          class="h-9.5 w-full rounded-lg border border-line bg-surface pl-9 pr-3 text-[13.5px] text-ink placeholder:text-ink-muted shadow-card"
+        />
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <!-- Type Segmented Filter -->
+        <div
+          role="group"
+          aria-label={t(lang, "type_filter_label")}
+          class="inline-flex max-w-full flex-wrap rounded-lg bg-surface-subtle p-1"
+        >
+          <button
+            type="button"
+            data-source-type-btn=""
+            aria-pressed="true"
+            class="seg-tab is-active inline-flex cursor-pointer items-center gap-1 rounded-sm bg-surface px-2 py-1 text-[12px] font-medium text-ink shadow-card transition-colors sm:gap-1.5 sm:px-2.5 sm:text-[12.5px]"
+          >
+            <span>{t(lang, "type_all")}</span>
+            <span class="num text-[11px] text-ink-muted">{sources.length}</span>
+          </button>
+          <button
+            type="button"
+            data-source-type-btn="company"
+            aria-pressed="false"
+            class="seg-tab inline-flex cursor-pointer items-center gap-1 rounded-sm px-2 py-1 text-[12px] font-medium text-ink-muted transition-colors hover:text-ink sm:gap-1.5 sm:px-2.5 sm:text-[12.5px]"
+          >
+            <span>{t(lang, "type_company")}</span>
+            <span class="num text-[11px] opacity-80">{companyCount}</span>
+          </button>
+          <button
+            type="button"
+            data-source-type-btn="individual"
+            aria-pressed="false"
+            class="seg-tab inline-flex cursor-pointer items-center gap-1 rounded-sm px-2 py-1 text-[12px] font-medium text-ink-muted transition-colors hover:text-ink sm:gap-1.5 sm:px-2.5 sm:text-[12.5px]"
+          >
+            <span>{t(lang, "type_individual")}</span>
+            <span class="num text-[11px] opacity-80">{individualCount}</span>
+          </button>
+        </div>
+
+        <!-- View Tab Switch -->
+        <div
+          role="tablist"
+          class="inline-flex rounded-lg bg-surface-subtle p-1"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-tab="directory"
+            class="seg-tab is-active cursor-pointer rounded-sm bg-surface px-3 py-1 text-[12.5px] font-medium text-ink shadow-card transition-colors"
+          >
+            {t(lang, "tab_directory")}
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-tab="health"
+            class="seg-tab cursor-pointer rounded-sm px-3 py-1 text-[12.5px] font-medium text-ink-muted transition-colors hover:text-ink"
+          >
+            {t(lang, "tab_health")}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel A: Directory Grid -->
+    <section id="panel-directory" role="tabpanel">
+      <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          directorySources.map((src) => {
+            const typeKey =
+              src.source_type === "individual"
+                ? "type_badge_individual"
+                : "type_badge_company";
+            const countText = src.has_visible
+              ? tf(lang, "source_posts_count", { count: src.visible_count })
+              : t(lang, "source_no_posts");
+            const metaBits = [src.host, src.latest_day].filter(Boolean);
+            const latestTitle = src.latest_title[lang];
+
+            return (
+              <article
+                data-source-item
+                data-source-type={src.source_type}
+                data-search={src.search.directory[lang]}
+                class="group flex flex-col justify-between rounded-xl border border-line bg-surface p-4 shadow-card transition-colors hover:border-line-strong"
+              >
+                <div>
+                  <div class="flex items-start justify-between gap-2.5">
+                    <div class="flex min-w-0 items-center gap-2.5">
+                      <SourceIcon
+                        sourceId={src.id}
+                        sourceName={src.name}
+                        hasIcon={src.has_icon}
+                        iconsPrefix={links.icons}
+                        size="md"
+                      />
+                      <div class="min-w-0">
+                        <div class="flex flex-wrap items-center gap-1.5">
+                          <a
+                            href={`./${src.page_name}`}
+                            class="truncate text-[14.5px] font-semibold text-ink no-underline group-hover:text-accent hover:underline underline-offset-3"
+                          >
+                            {src.name}
+                          </a>
+                          <span class="type-badge type-badge-static">
+                            {t(lang, typeKey)}
+                          </span>
+                        </div>
+                        <div class="num mt-0.5 truncate text-[12px] text-ink-muted">
+                          {metaBits.length > 0 ? metaBits.join(" · ") : "—"}
+                        </div>
+                      </div>
+                    </div>
+
+                    <span
+                      class:list={[
+                        "num shrink-0 rounded-md px-2 py-0.5 text-[11.5px] font-medium",
+                        src.has_visible
+                          ? "bg-surface-subtle text-ink-secondary"
+                          : "text-ink-faint",
+                      ]}
+                    >
+                      {countText}
+                    </span>
+                  </div>
+
+                  {latestTitle ? (
+                    <p class="mt-3 line-clamp-2 text-[13px] leading-[1.48] text-ink-secondary">
+                      {latestTitle}
+                    </p>
+                  ) : null}
+                </div>
+
+                {src.top_tags.length > 0 ? (
+                  <div class="mt-3 flex flex-wrap gap-1.5 border-t border-line/70 pt-3">
+                    {src.top_tags.map((canon) => {
+                      const label =
+                        lang === "en" ? (tagLabelEn[canon] ?? canon) : canon;
+                      return (
+                        <a
+                          href={`${links.feedQuery}tag=${encodeURIComponent(canon)}`}
+                          class="tag-pill"
+                        >
+                          <span
+                            class="domain-dot"
+                            style={`background-color:${domainColor(tagToDomain[canon])}`}
+                            aria-hidden="true"
+                          />
+                          <span>{label}</span>
+                        </a>
+                      );
+                    })}
+                  </div>
+                ) : null}
+              </article>
+            );
+          })
+        }
+      </div>
+
+      <p
+        id="sources-empty-dir"
+        hidden
+        class="my-6 rounded-xl border border-dashed border-line-strong bg-surface/60 px-6 py-12 text-center text-[14px] text-ink-secondary"
+      >
+        {t(lang, "sources_empty_match")}
+      </p>
+    </section>
+
+    <!-- Panel B: Feed Health Monitor -->
+    <section id="panel-health" role="tabpanel" hidden>
+      <!-- 4-State Health Summary + Distribution Bar -->
+      <div class="mb-5 rounded-xl border border-line bg-surface p-4 shadow-card">
+        <div class="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {
+            statusOrder.map((key) => {
+              const st = freshnessStyle(key);
+              const count = statusCounts[key] ?? 0;
+              return (
+                <div class="flex items-center justify-between rounded-lg bg-surface-subtle/70 px-3 py-2.5">
+                  <span class="inline-flex items-center gap-2 text-[12.5px] font-medium text-ink-secondary">
+                    <span
+                      class={`h-2 w-2 rounded-full ${st.dotClass}`}
+                      aria-hidden="true"
+                    />
+                    <span>{statusLabel(key)}</span>
+                  </span>
+                  <strong class="num text-[16px] font-semibold text-ink">
+                    {count}
+                  </strong>
+                </div>
+              );
+            })
+          }
+        </div>
+        <div
+          class="mt-3 flex h-1.5 w-full overflow-hidden rounded-full bg-surface-subtle"
+          aria-hidden="true"
+        >
+          {
+            statusOrder.map((key) => {
+              const count = statusCounts[key] ?? 0;
+              if (count === 0) return null;
+              const pct = ((count / totalForBar) * 100).toFixed(2);
+              const st = freshnessStyle(key);
+              return (
+                <span class={st.barClass} style={`width:${pct}%`}></span>
+              );
+            })
+          }
+        </div>
+      </div>
+
+      <!-- Responsive Table (desktop table / <768px stacked cards) -->
+      <div class="md:overflow-hidden md:rounded-xl md:border md:border-line md:bg-surface md:shadow-card">
+        <table class="health-table w-full border-collapse text-left text-[13px]">
+          <thead class="border-b border-line bg-surface-subtle/75 text-[11.5px] font-semibold uppercase tracking-wide text-ink-muted">
+            <tr>
+              <th class="px-4 py-3">{colSource}</th>
+              <th class="px-3 py-3">{colStatus}</th>
+              <th class="px-3 py-3">{colCadence}</th>
+              <th class="px-3 py-3">{colLastOk}</th>
+              <th class="px-3 py-3">{colLastError}</th>
+              <th class="px-4 py-3 text-right">{colCount}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line">
+            {
+              healthSources.map((src) => {
+                const fresh = src.freshness;
+                const stStyle = freshnessStyle(fresh?.status);
+                const errAt = src.last_error_at
+                  ? src.last_error_at.slice(0, 16)
+                  : "";
+                return (
+                  <tr
+                    data-source-item
+                    data-source-type={src.source_type}
+                    data-search={src.search.health[lang]}
+                    class="transition-colors hover:bg-surface-hover/50"
+                  >
+                    <td data-label={colSource} class="px-4 py-3">
+                      <a
+                        href={`./${src.page_name}`}
+                        class="inline-flex items-center gap-2 font-medium text-ink no-underline hover:text-accent hover:underline"
+                      >
+                        <SourceIcon
+                          sourceId={src.id}
+                          sourceName={src.name}
+                          hasIcon={src.has_icon}
+                          iconsPrefix={links.icons}
+                          size="sm"
+                        />
+                        <span>{src.name}</span>
+                      </a>
+                    </td>
+                    <td data-label={colStatus} class="px-3 py-3 whitespace-nowrap">
+                      {fresh ? (
+                        <span
+                          class={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11.5px] font-medium ${stStyle.pillClass}`}
+                        >
+                          <span
+                            class={`h-1.5 w-1.5 rounded-full ${stStyle.dotClass}`}
+                            aria-hidden="true"
+                          />
+                          <span>{statusLabel(fresh.status)}</span>
+                        </span>
+                      ) : (
+                        <span class="text-ink-faint">—</span>
+                      )}
+                    </td>
+                    <td
+                      data-label={colCadence}
+                      class="num px-3 py-3 text-[12.5px] text-ink-muted"
+                    >
+                      {fresh ? fresh.detail[lang] : "—"}
+                    </td>
+                    <td
+                      data-label={colLastOk}
+                      class="num px-3 py-3 whitespace-nowrap text-[12.5px] text-ink-secondary"
+                    >
+                      {src.last_ok_at ? (
+                        <time datetime={src.last_ok_at}>
+                          {formatUtcTimestamp(src.last_ok_at)}
+                        </time>
+                      ) : (
+                        <span class="text-ink-faint">—</span>
+                      )}
+                    </td>
+                    <td
+                      data-label={colLastError}
+                      class="col-err px-3 py-3 text-[12px] md:max-w-[260px]"
+                    >
+                      {src.last_error ? (
+                        <span
+                          class="line-clamp-2 break-all font-mono text-status-down"
+                          title={src.last_error}
+                        >
+                          {src.last_error}
+                          {errAt ? (
+                            <span class="ml-1 text-ink-muted">({errAt})</span>
+                          ) : null}
+                        </span>
+                      ) : (
+                        <span class="text-ink-faint">—</span>
+                      )}
+                    </td>
+                    <td
+                      data-label={colCount}
+                      class="num px-4 py-3 text-right font-medium text-ink-secondary"
+                    >
+                      {src.total_count}
+                    </td>
+                  </tr>
+                );
+              })
+            }
+          </tbody>
+        </table>
+      </div>
+
+      <p
+        id="sources-empty-health"
+        hidden
+        class="my-6 rounded-xl border border-dashed border-line-strong bg-surface/60 px-6 py-12 text-center text-[14px] text-ink-secondary"
+      >
+        {t(lang, "sources_empty_match")}
+      </p>
+
+      <p class="mt-3 text-[12px] text-ink-muted">{t(lang, "sources_note")}</p>
+    </section>
+  </div>
+
+  <SourcesController client:idle totalSources={sources.length} />
 </Base>

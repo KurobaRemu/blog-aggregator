@@ -1,7 +1,21 @@
 ---
 import Base from "../layouts/Base.astro";
-import ShellMark from "../islands/ShellMark";
-import { loadHomeInitial, t, type Lang } from "../lib/contract";
+import FeedRow from "./FeedRow.astro";
+import FeedSidebar from "./FeedSidebar.astro";
+import MobileDrawer from "./MobileDrawer.astro";
+import FeedController from "../islands/FeedController";
+import { domainColor } from "../lib/domainStyles";
+import {
+  buildTagMaps,
+  loadHomeInitial,
+  loadI18n,
+  loadManifest,
+  loadTaxonomy,
+  t,
+  tf,
+  type HomeEntry,
+  type Lang,
+} from "../lib/contract";
 import { linksFor } from "../lib/paths";
 
 interface Props {
@@ -9,41 +23,272 @@ interface Props {
 }
 
 const { lang } = Astro.props;
+const manifest = loadManifest();
+const i18n = loadI18n();
+const taxonomy = loadTaxonomy();
 const home = loadHomeInitial();
 const links = linksFor(lang, "root", "index.html");
+const { tagToDomain, tagLabelEn } = buildTagMaps(taxonomy);
+
+// Group initial entries by UTC day preserving exact order
+const dateGroups: Array<{ key: string; label: string; entries: HomeEntry[] }> = [];
+for (const entry of home.entries) {
+  const key = entry.published_day || "__undated__";
+  const label = entry.published_day || t(lang, "undated");
+  const last = dateGroups[dateGroups.length - 1];
+  if (!last || last.key !== key) {
+    dateGroups.push({ key, label, entries: [entry] });
+  } else {
+    last.entries.push(entry);
+  }
+}
+
+const initialCount = home.entries.length;
+const totalVisible = home.visible_count;
+const remaining = Math.max(0, totalVisible - initialCount);
+const companyCount = home.type_counts.company ?? 0;
+const individualCount = home.type_counts.individual ?? 0;
+const siteTitle = t(lang, "site_title");
 ---
 
-<Base lang={lang} scope="root" page="index.html" title={t(lang, "home_title")}>
-  <link
-    slot="head"
-    rel="alternate"
-    type="application/rss+xml"
-    href={links.feedRss}
-  />
+<Base
+  lang={lang}
+  scope="root"
+  page="index.html"
+  active="home"
+  title={t(lang, "home_title")}
+  showFeedSearch={true}
+>
+  <Fragment slot="head">
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title={siteTitle}
+      href={links.feedRss}
+    />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title={siteTitle}
+      href={links.feedAtom}
+    />
+    <link
+      rel="alternate"
+      type="application/feed+json"
+      title={siteTitle}
+      href={links.feedJson}
+    />
+  </Fragment>
+
+  <!-- Mobile Horizontal Domain Rail -->
+  <nav
+    slot="sub-header"
+    aria-label={t(lang, "domains_label")}
+    class="border-b border-line bg-canvas lg:hidden"
+  >
+    <div class="no-scrollbar mx-auto flex max-w-[1200px] items-center gap-1.5 overflow-x-auto px-4 py-2 md:px-6">
+      <button
+        type="button"
+        data-domain-btn=""
+        aria-pressed="true"
+        class="rail-pill is-active shrink-0 cursor-pointer rounded-md border border-transparent bg-active-bg px-2.5 py-1 text-[12px] font-medium text-active-fg transition-colors"
+      >
+        {t(lang, "all_short")}
+      </button>
+      {
+        taxonomy.groups.map((group) => (
+          <button
+            type="button"
+            data-domain-btn={group.id}
+            aria-pressed="false"
+            class="rail-pill inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-md border border-line bg-surface px-2.5 py-1 text-[12px] font-medium text-ink-secondary transition-colors hover:border-line-strong hover:text-ink"
+          >
+            <span
+              class="domain-dot"
+              style={`background-color:${domainColor(group.id)}`}
+              aria-hidden="true"
+            />
+            <span>{lang === "en" ? group.short_en : group.short_zh}</span>
+          </button>
+        ))
+      }
+    </div>
+  </nav>
+
   <div
     id="feed-app"
     data-index-url={links.entriesJson}
     data-icons-prefix={links.icons}
-    data-initial-count={home.entries.length}
-    data-visible-count={home.visible_count}
+    data-initial-count={initialCount}
+    data-visible-count={totalVisible}
+    class="grid grid-cols-1 gap-8 lg:grid-cols-[248px_minmax(0,820px)] lg:items-start lg:gap-10"
   >
-    <ShellMark client:idle />
-    <ol class="space-y-4">
+    <FeedSidebar
+      lang={lang}
+      totalEntries={totalVisible}
+      typeCounts={home.type_counts}
+      domainCounts={home.domain_counts}
+      tagCounts={home.tag_counts}
+      groups={taxonomy.groups}
+    />
+
+    <section class="min-w-0">
+      <!-- Mobile Type Segmented Filter -->
+      <div
+        role="group"
+        aria-label={t(lang, "type_filter_label")}
+        class="mb-4 grid grid-cols-3 gap-1 rounded-lg bg-surface-subtle p-1 lg:hidden"
+      >
+        <button
+          type="button"
+          data-type-btn=""
+          aria-pressed="true"
+          class="type-seg-btn is-active flex cursor-pointer items-center justify-center gap-1.5 rounded-sm bg-surface px-2 py-1.5 text-[12px] font-medium text-ink shadow-card"
+        >
+          <span>{t(lang, "type_all")}</span>
+          <span class="num text-[11px] text-ink-muted">
+            {totalVisible.toLocaleString("en-US")}
+          </span>
+        </button>
+        <button
+          type="button"
+          data-type-btn="company"
+          aria-pressed="false"
+          class="type-seg-btn flex cursor-pointer items-center justify-center gap-1.5 rounded-sm px-2 py-1.5 text-[12px] font-medium text-ink-muted"
+        >
+          <span>{t(lang, "type_badge_company")}</span>
+          <span class="num text-[11px] opacity-80">
+            {companyCount.toLocaleString("en-US")}
+          </span>
+        </button>
+        <button
+          type="button"
+          data-type-btn="individual"
+          aria-pressed="false"
+          class="type-seg-btn flex cursor-pointer items-center justify-center gap-1.5 rounded-sm px-2 py-1.5 text-[12px] font-medium text-ink-muted"
+        >
+          <span>{t(lang, "type_badge_individual")}</span>
+          <span class="num text-[11px] opacity-80">
+            {individualCount.toLocaleString("en-US")}
+          </span>
+        </button>
+      </div>
+
+      <!-- Active Filters Bar -->
+      <div
+        id="active-filters"
+        hidden
+        class="mb-4 flex flex-wrap items-center gap-2 rounded-lg border border-line bg-surface px-3 py-2 shadow-card"
+      >
+      </div>
+
+      <!-- Initial 60 SSR Entries -->
+      <div id="feed-list">
+        {
+          dateGroups.length === 0 ? (
+            <div class="rounded-xl border border-dashed border-line-strong bg-surface/60 px-6 py-12 text-center text-[14px] text-ink-secondary">
+              {t(lang, "home_empty")}
+            </div>
+          ) : (
+            dateGroups.map((group) => (
+              <section class="date-group mb-4" data-date={group.key}>
+                <h2 class="date-heading num">{group.label}</h2>
+                <ol class="feed-rows">
+                  {group.entries.map((entry) => (
+                    <FeedRow
+                      url={entry.url}
+                      title={entry.title[lang]}
+                      publishedDay={entry.published_day}
+                      tags={entry.tags}
+                      reason={entry.reason}
+                      lang={lang}
+                      queryHref={links.feedQuery}
+                      tagToDomain={tagToDomain}
+                      tagLabelEn={tagLabelEn}
+                      source={{
+                        id: entry.source_id,
+                        name: entry.source_name,
+                        href: entry.page_name
+                          ? `./sources/${entry.page_name}`
+                          : links.home,
+                        sourceType: entry.source_type,
+                        hasIcon: entry.has_icon,
+                        iconsPrefix: links.icons,
+                      }}
+                      shortDate={true}
+                    />
+                  ))}
+                </ol>
+              </section>
+            ))
+          )
+        }
+      </div>
+
       {
-        home.entries.map((entry) => (
-          <li>
-            {entry.url ? (
-              <a href={entry.url}>{entry.title[lang].primary}</a>
-            ) : (
-              <span>{entry.title[lang].primary}</span>
-            )}
-            {entry.title[lang].subtitle ? (
-              <div>{entry.title[lang].subtitle}</div>
-            ) : null}
-            {entry.reason ? <p>{entry.reason}</p> : null}
-          </li>
-        ))
+        remaining > 0 && (
+          <noscript>
+            <p class="mt-4 rounded-lg border border-line bg-surface-subtle px-4 py-3 text-[13px] text-ink-secondary">
+              {tf(lang, "noscript_more", {
+                shown: initialCount,
+                total: totalVisible,
+              })}
+            </p>
+          </noscript>
+        )
       }
-    </ol>
+
+      <!-- Footer Pagination Controls -->
+      <div class="mt-6 flex flex-col items-center gap-3">
+        <div id="feed-sentinel" aria-hidden="true" class="h-1 w-full"></div>
+        <button
+          type="button"
+          id="feed-load-more"
+          hidden={remaining === 0}
+          class="inline-flex h-10 w-full max-w-xs cursor-pointer items-center justify-center rounded-lg border border-line-strong bg-surface px-4 text-[13px] font-medium text-ink-secondary shadow-card transition-colors hover:border-ink/40 hover:bg-surface-hover hover:text-ink num"
+        >
+          {
+            remaining > 0
+              ? tf(lang, "load_next_left", {
+                  left: remaining.toLocaleString("en-US"),
+                })
+              : t(lang, "load_next")
+          }
+        </button>
+        <div
+          id="feed-end"
+          hidden={!(totalVisible > 0 && remaining === 0)}
+          class="py-2 text-center text-[12.5px] text-ink-muted num"
+        >
+          {
+            totalVisible > 0
+              ? tf(lang, "end_of_feed", {
+                  total: totalVisible.toLocaleString("en-US"),
+                })
+              : ""
+          }
+        </div>
+      </div>
+    </section>
   </div>
+
+  <MobileDrawer
+    lang={lang}
+    totalEntries={totalVisible}
+    typeCounts={home.type_counts}
+    domainCounts={home.domain_counts}
+    tagCounts={home.tag_counts}
+    groups={taxonomy.groups}
+  />
+
+  <FeedController
+    client:idle
+    lang={lang}
+    indexUrl={links.entriesJson}
+    iconsPrefix={links.icons}
+    initialCount={initialCount}
+    batchSize={manifest.feed_batch_size}
+    messages={i18n.js_messages[lang]}
+    tagToDomain={tagToDomain}
+  />
 </Base>

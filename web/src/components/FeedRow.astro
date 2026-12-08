@@ -1,0 +1,151 @@
+---
+import SourceIcon from "./SourceIcon.astro";
+import { domainColor } from "../lib/domainStyles";
+import { formatShortDate, isSafeHttpUrl } from "../lib/feedState";
+import { t, type Lang, type TitlePair } from "../lib/contract";
+
+interface Props {
+  url: string;
+  title: TitlePair;
+  publishedDay: string;
+  tags: string[];
+  reason: string | null;
+  lang: Lang;
+  queryHref: string;
+  tagToDomain: Record<string, string>;
+  tagLabelEn: Record<string, string>;
+  source?: {
+    id: string;
+    name: string;
+    href: string;
+    sourceType: string;
+    hasIcon: boolean;
+    iconsPrefix: string;
+  };
+  shortDate?: boolean;
+}
+
+const {
+  url,
+  title,
+  publishedDay,
+  tags,
+  reason,
+  lang,
+  queryHref,
+  tagToDomain,
+  tagLabelEn,
+  source,
+  shortDate = true,
+} = Astro.props;
+
+const safe = isSafeHttpUrl(url);
+const dateDisplay = publishedDay
+  ? shortDate
+    ? formatShortDate(publishedDay)
+    : publishedDay
+  : "—";
+const typeKey =
+  source?.sourceType === "individual"
+    ? "type_badge_individual"
+    : "type_badge_company";
+---
+
+<li class="feed-row">
+  <div>
+    {
+      safe ? (
+        <a
+          class="feed-title"
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {title.primary}
+        </a>
+      ) : (
+        <span
+          class="feed-title feed-title-plain"
+          title={t(lang, "unsupported")}
+        >
+          {title.primary}
+        </span>
+      )
+    }
+    {title.subtitle ? <div class="feed-subtitle">{title.subtitle}</div> : null}
+  </div>
+
+  {
+    reason ? (
+      <p class="feed-reason">
+        {lang === "en" ? <span class="feed-reason-badge">ZH</span> : null}
+        {reason}
+      </p>
+    ) : null
+  }
+
+  <div class="feed-meta">
+    <span class="meta-origin">
+      {
+        source ? (
+          <>
+            <a class="meta-source" href={source.href}>
+              <SourceIcon
+                sourceId={source.id}
+                sourceName={source.name}
+                hasIcon={source.hasIcon}
+                iconsPrefix={source.iconsPrefix}
+                size="sm"
+              />
+              <span>{source.name}</span>
+            </a>
+            <a
+              class="type-badge"
+              href={`${queryHref}type=${encodeURIComponent(source.sourceType)}`}
+              data-type-badge={source.sourceType}
+            >
+              {t(lang, typeKey)}
+            </a>
+            <span class="meta-sep" aria-hidden="true">
+              ·
+            </span>
+          </>
+        ) : null
+      }
+      {
+        publishedDay ? (
+          <time datetime={publishedDay} title={publishedDay}>
+            {dateDisplay}
+          </time>
+        ) : (
+          <span>—</span>
+        )
+      }
+    </span>
+
+    {
+      tags.length > 0 ? (
+        <div class="feed-tags" aria-label={t(lang, "topics_label")}>
+          {tags.map((canon) => {
+            const label = lang === "en" ? (tagLabelEn[canon] ?? canon) : canon;
+            const dColor = domainColor(tagToDomain[canon]);
+            return (
+              <a
+                class="tag-pill"
+                href={`${queryHref}tag=${encodeURIComponent(canon)}`}
+                data-tag={canon}
+              >
+                <span
+                  class="domain-dot"
+                  style={`background-color:${dColor}`}
+                  aria-hidden="true"
+                />
+                <span>{label}</span>
+              </a>
+            );
+          })}
+        </div>
+      ) : null
+    }
+  </div>
+</li>
