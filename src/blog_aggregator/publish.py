@@ -639,6 +639,7 @@ def run_publish(
     judge_article_fetcher: Callable[..., object] | None = None,
     judge_limit: int | None = None,
     judge_max_minutes: float | None = None,
+    site_origin: str | None = None,
 ) -> PublishResult:
     """同步 data 分支、collect、可选判定、提交推送并构建站点。
 
@@ -696,12 +697,16 @@ def run_publish(
         max_minutes=judge_max_minutes,
     )
     verdicts_path = data.path / VERDICTS_NAME
-    build = build_site(
-        db_path,
-        out_dir,
-        verdicts_path=verdicts_path if verdicts_path.is_file() else None,
-        sources=sources,
-    )
+    try:
+        build = build_site(
+            db_path,
+            out_dir,
+            verdicts_path=verdicts_path if verdicts_path.is_file() else None,
+            sources=sources,
+            site_origin=site_origin,
+        )
+    except ValueError as exc:
+        raise PublishError(str(exc)) from exc
 
     site_commit: str | None = None
     site_branch_created = False

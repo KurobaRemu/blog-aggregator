@@ -28,6 +28,7 @@ from blog_aggregator.i18n import (
 )
 from blog_aggregator.site_css import STYLE_CSS
 from blog_aggregator.site_js import APP_JS, BROWSE_JS, THEME_INIT_JS
+from blog_aggregator.syndication import syndication_header_specs, write_syndication
 from blog_aggregator.store import Store
 from blog_aggregator.taxonomy import (
     CANONICAL_GROUPS,
@@ -164,6 +165,9 @@ class SiteLinks:
     home_href: str
     sources_href: str
     feed_query_href: str
+    feed_rss: str
+    feed_atom: str
+    feed_json: str
 
 
 HTML_CACHE_CONTROL = "public, max-age=300, stale-while-revalidate=3600"
@@ -173,6 +177,8 @@ PLAIN_ASSET_CACHE_CONTROL = (
     "public, max-age=3600, stale-while-revalidate=86400"
 )
 ICON_CACHE_CONTROL = "public, max-age=604800, stale-while-revalidate=2592000"
+# 日期归档可被后来的存量补录改写，所以是 1 小时，不是 immutable。
+ARCHIVE_CACHE_CONTROL = "public, max-age=3600, stale-while-revalidate=86400"
 
 # 这些路径两两不会命中同一 URL。`/sources/*` 的 `*` 含空匹配，因此同时覆盖
 # `/sources/`、`/sources/index.html` 和来源页；再单列前两个会把 Cache-Control 拼成两条。
@@ -200,6 +206,19 @@ def fingerprinted_filename(stem: str, extension: str, content: str) -> str:
     return f"{stem}.{content_fingerprint(content)}.{extension}"
 
 
+def _feed_hrefs(lang: str, scope: str) -> tuple[str, str, str]:
+    """RSS、Atom、JSON Feed 的相对地址。"""
+    if scope == "root":
+        prefix = "./" if lang == "zh" else "../"
+    else:
+        prefix = "../" if lang == "zh" else "../../"
+    return (
+        f"{prefix}feed/rss/{lang}.xml",
+        f"{prefix}feed/atom/{lang}.xml",
+        f"{prefix}feed/json/{lang}.json",
+    )
+
+
 def links_for(
     lang: str,
     scope: str,
@@ -208,6 +227,7 @@ def links_for(
     script: str,
 ) -> SiteLinks:
     """同一语言目录内的相对链接。英文站比中文站多一层 `en/`。"""
+    feed_rss, feed_atom, feed_json = _feed_hrefs(lang, scope)
     if scope == "root":
         prefix = "./" if lang == "zh" else "../"
         return SiteLinks(
@@ -218,6 +238,9 @@ def links_for(
             home_href="./index.html",
             sources_href="./sources/index.html",
             feed_query_href="./index.html?",
+            feed_rss=feed_rss,
+            feed_atom=feed_atom,
+            feed_json=feed_json,
         )
     prefix = "../" if lang == "zh" else "../../"
     return SiteLinks(
@@ -228,6 +251,9 @@ def links_for(
         home_href="../index.html",
         sources_href="./index.html",
         feed_query_href="../index.html?",
+        feed_rss=feed_rss,
+        feed_atom=feed_atom,
+        feed_json=feed_json,
     )
 
 
@@ -259,8 +285,12 @@ def render_headers(
         "# 规则互不重叠，避免同一 URL 拼上多条 Cache-Control。",
     ]
 
-    def add(path: str, value: str) -> None:
-        lines.extend((path, f"  Cache-Control: {value}", ""))
+    def add(path: str, value: str, content_type: str | None = None) -> None:
+        lines.append(path)
+        lines.append(f"  Cache-Control: {value}")
+        if content_type:
+            lines.append(f"  Content-Type: {content_type}")
+        lines.append("")
 
     for path in _HTML_CACHE_PATHS:
         add(path, HTML_CACHE_CONTROL)
@@ -278,6 +308,13 @@ def render_headers(
             add(f"/{name}", PLAIN_ASSET_CACHE_CONTROL)
     lines.append("# 自托管图标")
     add("/icons/*", ICON_CACHE_CONTROL)
+    lines.append("# 订阅流、摘要与归档。路径与上面的规则不重叠，也不写 CORS。")
+    cache_slots = {
+        "live": HTML_CACHE_CONTROL,
+        "archive": ARCHIVE_CACHE_CONTROL,
+    }
+    for path, slot, content_type in syndication_header_specs():
+        add(path, cache_slots[slot], content_type)
     return "\n".join(lines)
 
 
@@ -875,6 +912,19 @@ def _theme_toggle_html(lang: str) -> str:
     )
 
 
+def _alternate_links(links: SiteLinks, lang: str) -> str:
+    title = _esc(t(lang, "site_title"))
+    specs = (
+        ("application/rss+xml", links.feed_rss),
+        ("application/atom+xml", links.feed_atom),
+        ("application/feed+json", links.feed_json),
+    )
+    return "\n".join(
+        f'<link rel="alternate" type="{mime}" title="{title}" href="{_esc(href)}">'
+        for mime, href in specs
+    )
+
+
 def _layout(
     *,
     title: str,
@@ -931,6 +981,7 @@ def _layout(
 <title>{_esc(title)}</title>
 <script data-theme-init>{THEME_INIT_JS}</script>
 <link rel="stylesheet" href="{_esc(links.stylesheet)}">
+{_alternate_links(links, lang)}
 </head>
 <body>
 <header class="site-header">
@@ -1818,6 +1869,7 @@ def build_site(
     verdicts_path: str | Path | None = None,
     sources: Sequence[Source] | None = None,
     now: datetime | None = None,
+    site_origin: str | None = None,
 ) -> BuildResult:
     """读取 db_path，把中文站、`/en/` 英文站、哈希资源和 `_headers` 写入 out_dir。"""
     out = Path(out_dir).expanduser()
@@ -1941,6 +1993,16 @@ def build_site(
             _render_browse_redirect(lang, root_links),
             encoding="utf-8",
         )
+
+    write_syndication(
+        out,
+        entries=entries,
+        verdicts=verdicts,
+        views=views,
+        generated_at=generated_iso,
+        now=freshness_now,
+        origin=site_origin,
+    )
 
     return BuildResult(
         out_dir=out,

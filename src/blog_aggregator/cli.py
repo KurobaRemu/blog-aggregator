@@ -218,6 +218,12 @@ def main(argv: list[str] | None = None) -> int:
         metavar="PATH",
         help="LLM 判定 JSONL；文件不存在时按未判定处理",
     )
+    build_parser.add_argument(
+        "--site-origin",
+        default=None,
+        metavar="URL",
+        help="订阅流绝对地址的站点根；默认 https://blog-aggregator.pages.dev",
+    )
     _add_catalog_options(build_parser)
 
     publish_parser = subparsers.add_parser(
@@ -283,6 +289,12 @@ def main(argv: list[str] | None = None) -> int:
             "抓取并提交 entries.db 之后、构建站点之前做增量判定。"
             "省略时仅在 JUDGE_API_KEY 有值时启用"
         ),
+    )
+    publish_parser.add_argument(
+        "--site-origin",
+        default=None,
+        metavar="URL",
+        help="订阅流绝对地址的站点根；默认 https://blog-aggregator.pages.dev",
     )
     _add_judge_client_options(publish_parser)
     _add_judge_budget_options(publish_parser)
@@ -532,11 +544,16 @@ def main(argv: list[str] | None = None) -> int:
             except SourceCatalogError as exc:
                 print(f"源配置无效: {exc}", file=sys.stderr)
                 return 2
-        result = build_site(
-            args.db,
-            args.out,
-            **build_options,
-        )
+        try:
+            result = build_site(
+                args.db,
+                args.out,
+                site_origin=args.site_origin,
+                **build_options,
+            )
+        except ValueError as exc:
+            print(f"站点地址无效: {exc}", file=sys.stderr)
+            return 2
         summary = {
             "out": str(result.out_dir),
             "entries": result.home_entries,
@@ -579,6 +596,7 @@ def main(argv: list[str] | None = None) -> int:
                 judge_disable_thinking=args.disable_thinking,
                 judge_limit=args.judge_limit,
                 judge_max_minutes=args.judge_max_minutes,
+                site_origin=args.site_origin,
             )
         except (PublishError, ValueError) as exc:
             print(

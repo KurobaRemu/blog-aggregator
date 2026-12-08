@@ -24,6 +24,7 @@ from blog_aggregator.site import (
     ENTRIES_CACHE_CONTROL,
     HASHED_ASSET_CACHE_CONTROL,
     HTML_CACHE_CONTROL,
+    ARCHIVE_CACHE_CONTROL,
     ICON_CACHE_CONTROL,
     INITIAL_FEED_LIMIT,
     PLAIN_ASSET_CACHE_CONTROL,
@@ -148,8 +149,12 @@ def fingerprinted_assets(out_dir: Path) -> tuple[Path, Path]:
     return css[0], js[0]
 
 
+_ALLOWED_HEADER_NAMES = {"Cache-Control", "Content-Type"}
+
+
 def _header_rules(text: str) -> list[tuple[str, str]]:
     """按 Cloudflare Pages 的块语法解析，每条规则只有一个 Cache-Control。"""
+    assert "access-control-allow-origin" not in text.lower()
     rules: list[tuple[str, str]] = []
     path: str | None = None
     value: str | None = None
@@ -169,6 +174,9 @@ def _header_rules(text: str) -> list[tuple[str, str]]:
             continue
         if raw[:1] in {" ", "\t"}:
             name, header_value = stripped.split(":", 1)
+            assert name.strip() in _ALLOWED_HEADER_NAMES, raw
+            if name.strip() == "Content-Type":
+                continue
             assert name.strip() == "Cache-Control", raw
             assert value is None, f"同一规则出现多个 Cache-Control: {path}"
             value = header_value.strip()
@@ -1721,15 +1729,18 @@ def test_headers_and_fingerprinted_assets(tmp_path):
     rules = _header_rules((out_dir / "_headers").read_text(encoding="utf-8"))
     assert len(rules) <= 100
     assert len({path for path, _ in rules}) == len(rules)
+    assert ARCHIVE_CACHE_CONTROL == (
+        "public, max-age=3600, stale-while-revalidate=86400"
+    )
     assert {value for _, value in rules} == {
         HTML_CACHE_CONTROL,
         ENTRIES_CACHE_CONTROL,
         HASHED_ASSET_CACHE_CONTROL,
         ICON_CACHE_CONTROL,
+        ARCHIVE_CACHE_CONTROL,
     }
-    assert PLAIN_ASSET_CACHE_CONTROL not in {
-        value for _, value in rules
-    }
+    assert len(rules) < 100
+    assert all(path != "/vendor.js" for path, _ in rules)
 
     expected = {url: HTML_CACHE_CONTROL for url in _HTML_CACHE_URLS}
     expected["/data/entries.json"] = ENTRIES_CACHE_CONTROL
