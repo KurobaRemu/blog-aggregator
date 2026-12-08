@@ -2722,8 +2722,8 @@ link_date = false
 judge_backfill = false
 source_type = "company"
 
-# 2026-12 第一批扩源：AI 实验室与现代基建。judge_backfill=false，
-# 与 OPML 导入相同：首抓整批入库并按发布时间进首页，不送 LLM。
+# 2026-12 第一批扩源：AI 实验室与现代基建。judge_backfill=true，
+# 首抓整批入库、按发布时间进首页，并送 LLM 判定。
 # 抓取没有条数上限，也不按日期截断。
 
 [[sources]]
@@ -2733,7 +2733,7 @@ kind = "feed"
 url = "https://openai.com/news/engineering/rss.xml"
 link_base = "https://openai.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2743,7 +2743,7 @@ kind = "custom"
 url = "https://www.anthropic.com/engineering"
 link_date = false
 parser = "parse_anthropic"
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2753,7 +2753,7 @@ kind = "feed"
 url = "https://deepmind.google/blog/rss.xml"
 link_base = "https://deepmind.google/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2763,7 +2763,7 @@ kind = "feed"
 url = "https://huggingface.co/blog/feed.xml"
 link_base = "https://huggingface.co/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2773,7 +2773,7 @@ kind = "feed"
 url = "https://www.langchain.com/blog/rss.xml"
 link_base = "https://www.langchain.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2783,7 +2783,7 @@ kind = "custom"
 url = "https://cursor.com/blog"
 link_date = false
 parser = "parse_cursor"
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2793,7 +2793,7 @@ kind = "feed"
 url = "https://vercel.com/atom"
 link_base = "https://vercel.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2803,7 +2803,7 @@ kind = "feed"
 url = "https://fly.io/blog/feed.xml"
 link_base = "https://fly.io/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2813,7 +2813,7 @@ kind = "feed"
 url = "https://clickhouse.com/rss.xml"
 link_base = "https://clickhouse.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2823,7 +2823,7 @@ kind = "feed"
 url = "https://tigerbeetle.com/blog/atom.xml"
 link_base = "https://tigerbeetle.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2833,7 +2833,7 @@ kind = "feed"
 url = "https://supabase.com/blog/rss.xml"
 link_base = "https://supabase.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2843,12 +2843,12 @@ kind = "feed"
 url = "https://planetscale.com/blog/rss.xml"
 link_base = "https://planetscale.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 
 # 2026-12 第二批：公司工程博客（engblogs 精选）。与第一批相同，
-# judge_backfill=false，首抓按发布时间进首页，不送 LLM，不截断条数。
+# judge_backfill=true，首抓按发布时间进首页并送 LLM，不截断条数。
 # Google Online Security 使用实测可用的 HTTPS FeedBurner 地址。
 # Myntra 展示名为 Myntra Engineering。
 
@@ -2859,7 +2859,7 @@ kind = "feed"
 url = "https://www.datadoghq.com/blog/engineering/index.xml"
 link_base = "https://www.datadoghq.com/blog/engineering/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2869,7 +2869,7 @@ kind = "feed"
 url = "https://engineeringblog.yelp.com/feed.xml"
 link_base = "https://engineeringblog.yelp.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2879,7 +2879,7 @@ kind = "feed"
 url = "https://www.amazon.science/index.rss"
 link_base = "https://www.amazon.science/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2889,7 +2889,7 @@ kind = "feed"
 url = "https://developer.nvidia.com/blog/feed/"
 link_base = "https://developer.nvidia.com/blog/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2899,7 +2899,7 @@ kind = "feed"
 url = "https://goteleport.com/blog/rss.xml"
 link_base = "https://goteleport.com/blog/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2909,7 +2909,7 @@ kind = "feed"
 url = "https://medium.com/feed/adyen"
 link_base = "https://medium.com/adyen/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2919,7 +2919,7 @@ kind = "feed"
 url = "https://medium.com/feed/myntra-engineering"
 link_base = "https://medium.com/myntra-engineering/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2929,7 +2929,7 @@ kind = "feed"
 url = "https://codeascraft.com/feed/"
 link_base = "https://codeascraft.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2939,7 +2939,7 @@ kind = "feed"
 url = "https://feeds.feedburner.com/GoogleOnlineSecurityBlog"
 link_base = "https://security.googleblog.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2949,7 +2949,7 @@ kind = "feed"
 url = "https://medium.com/feed/walmartglobaltech"
 link_base = "https://medium.com/walmartglobaltech/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2959,7 +2959,7 @@ kind = "feed"
 url = "https://booking.ai/feed"
 link_base = "https://booking.ai/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2969,7 +2969,7 @@ kind = "feed"
 url = "https://www.wix.engineering/blog-feed.xml"
 link_base = "https://www.wix.engineering/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2979,7 +2979,7 @@ kind = "feed"
 url = "https://medium.com/feed/mercadolibre-tech"
 link_base = "https://medium.com/mercadolibre-tech/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2989,7 +2989,7 @@ kind = "feed"
 url = "https://hacks.mozilla.org/feed/"
 link_base = "https://hacks.mozilla.org/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -2999,7 +2999,7 @@ kind = "feed"
 url = "https://medium.com/feed/data-science-at-microsoft"
 link_base = "https://medium.com/data-science-at-microsoft/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -3009,7 +3009,7 @@ kind = "feed"
 url = "https://go.dev/blog/feed.atom"
 link_base = "https://go.dev/blog/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -3019,7 +3019,7 @@ kind = "feed"
 url = "https://latacora.micro.blog/feed.xml"
 link_base = "https://latacora.singles/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 # 2026-12 第三批：HN Popularity Contest 2025 个人工程博客。
@@ -3032,7 +3032,7 @@ kind = "feed"
 url = "https://simonwillison.net/atom/entries/"
 link_base = "https://simonwillison.net/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3042,7 +3042,7 @@ kind = "feed"
 url = "https://www.jeffgeerling.com/blog.xml"
 link_base = "https://www.jeffgeerling.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3052,7 +3052,7 @@ kind = "feed"
 url = "https://antirez.com/rss"
 link_base = "https://antirez.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3062,7 +3062,7 @@ kind = "feed"
 url = "https://maurycyz.com/index.xml"
 link_base = "https://maurycyz.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3072,7 +3072,7 @@ kind = "feed"
 url = "https://mitchellh.com/feed.xml"
 link_base = "https://mitchellh.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3082,7 +3082,7 @@ kind = "feed"
 url = "https://www.righto.com/feeds/posts/default"
 link_base = "https://www.righto.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3092,7 +3092,7 @@ kind = "feed"
 url = "https://lucumr.pocoo.org/feed.atom"
 link_base = "https://lucumr.pocoo.org/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3102,7 +3102,7 @@ kind = "feed"
 url = "https://overreacted.io/rss.xml"
 link_base = "https://overreacted.io/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3112,7 +3112,7 @@ kind = "feed"
 url = "https://timsh.org/rss/"
 link_base = "https://timsh.org/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3122,7 +3122,7 @@ kind = "feed"
 url = "https://www.johndcook.com/blog/feed/"
 link_base = "https://www.johndcook.com/blog/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3132,7 +3132,7 @@ kind = "feed"
 url = "https://www.gilesthomas.com/feed/rss.xml"
 link_base = "https://www.gilesthomas.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3142,7 +3142,7 @@ kind = "feed"
 url = "https://matklad.github.io/feed.xml"
 link_base = "https://matklad.github.io/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3152,7 +3152,7 @@ kind = "feed"
 url = "https://xania.org/feed"
 link_base = "https://xania.org/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3162,7 +3162,7 @@ kind = "feed"
 url = "https://micahflee.com/rss/"
 link_base = "https://micahflee.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3172,7 +3172,7 @@ kind = "feed"
 url = "https://entropicthoughts.com/feed.xml"
 link_base = "https://entropicthoughts.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3182,7 +3182,7 @@ kind = "feed"
 url = "https://buttondown.com/hillelwayne/rss"
 link_base = "https://buttondown.com/hillelwayne/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3192,7 +3192,7 @@ kind = "feed"
 url = "https://jayd.ml/feed.xml"
 link_base = "https://jayd.ml/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3202,7 +3202,7 @@ kind = "feed"
 url = "https://minimaxir.com/index.xml"
 link_base = "https://minimaxir.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3212,7 +3212,7 @@ kind = "feed"
 url = "https://www.downtowndougbrown.com/feed/"
 link_base = "https://www.downtowndougbrown.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3222,7 +3222,7 @@ kind = "feed"
 url = "https://brutecat.com/rss.xml"
 link_base = "https://brutecat.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3232,7 +3232,7 @@ kind = "feed"
 url = "https://fabiensanglard.net/rss.xml"
 link_base = "https://fabiensanglard.net/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3242,7 +3242,7 @@ kind = "feed"
 url = "https://oldvcr.blogspot.com/feeds/posts/default"
 link_base = "https://oldvcr.blogspot.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3252,7 +3252,7 @@ kind = "feed"
 url = "https://bogdanthegeek.github.io/blog/index.xml"
 link_base = "https://bogdanthegeek.github.io/blog/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3262,7 +3262,7 @@ kind = "feed"
 url = "https://it-notes.dragas.net/feed/"
 link_base = "https://it-notes.dragas.net/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3272,7 +3272,7 @@ kind = "feed"
 url = "https://bernsteinbear.com/feed.xml"
 link_base = "https://bernsteinbear.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3282,7 +3282,7 @@ kind = "feed"
 url = "https://blog.pixelmelt.dev/rss/"
 link_base = "https://blog.pixelmelt.dev/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3292,7 +3292,7 @@ kind = "feed"
 url = "https://danielchasehooper.com/feed.xml"
 link_base = "https://danielchasehooper.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3302,7 +3302,7 @@ kind = "feed"
 url = "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml"
 link_base = "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3312,7 +3312,7 @@ kind = "feed"
 url = "https://michael.stapelberg.ch/feed.xml"
 link_base = "https://michael.stapelberg.ch/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3322,7 +3322,7 @@ kind = "feed"
 url = "https://blog.miguelgrinberg.com/feed"
 link_base = "https://blog.miguelgrinberg.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3332,7 +3332,7 @@ kind = "feed"
 url = "https://www.codon.org.uk/~mjg59/blog/index.xml"
 link_base = "https://codon.org.uk/~mjg59/blog/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -3342,5 +3342,5 @@ kind = "feed"
 url = "https://computer.rip/rss.xml"
 link_base = "https://computer.rip/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"

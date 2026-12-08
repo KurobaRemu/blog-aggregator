@@ -4,7 +4,7 @@
 
 X Engineering 的列表和 RSS 都在验证页后面，订不到，这里不实现。腾讯、华为、快手不在范围内。
 
-源配置在仓库根目录的 `sources.toml`。最初 25 个源标 `judge_backfill = true`；OPML 导入和后来手工追加的源标 `false`。抓取没有条数上限，也不按日期截断。某个源第一次入库的整批是存量：写入后按发布时间进首页，但不送 LLM 判定。
+源配置在仓库根目录的 `sources.toml`。最初 25 个源和 2026-12 三批手工追加的 61 个源标 `judge_backfill = true`；OPML 导入的 247 个源标 `false`。抓取没有条数上限，也不按日期截断。某个源第一次入库的整批是存量：写入后按发布时间进首页。`judge_backfill = true` 的源会把这批存量送去 LLM 判定；标 `false` 的源不送。
 
 ## 安装
 

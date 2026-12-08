@@ -200,7 +200,11 @@ def test_sources_toml_migrates_all_verified_sources():
     assert len(sources) == 333
     assert [source.id for source in verified] == EXPECTED_IDS
     assert all(source.judge_backfill for source in verified)
-    assert sum(source.judge_backfill for source in sources) == len(EXPECTED_IDS)
+    assert sum(source.judge_backfill for source in sources) == (
+        len(EXPECTED_IDS) + len(HAND_IDS)
+    )
+    assert sum(source.judge_backfill for source in sources) == 86
+    assert sum(not source.judge_backfill for source in sources) == 247
     blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
     assert len(blocks) == len(sources)
     assert all(
@@ -253,11 +257,11 @@ def test_sources_toml_migrates_all_verified_sources():
     assert [source.id for source in batch2] == BATCH2_IDS
     assert [source.id for source in batch3] == BATCH3_IDS
     assert all(
-        source.judge_backfill is False and source.source_type == "company"
+        source.judge_backfill is True and source.source_type == "company"
         for source in (*curated, *batch2)
     )
     assert all(
-        source.judge_backfill is False
+        source.judge_backfill is True
         and source.source_type == "individual"
         and source.kind == "feed"
         and source.parser is None
