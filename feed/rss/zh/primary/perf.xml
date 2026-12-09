@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>公民评估者：公民开发者缺失的另一半</title>
+      <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
+      <pubDate>Wed, 09 Dec 2026 05:04:01 GMT</pubDate>
+      <description xml:lang="zh-CN">文章提出并论证了 AI Agent 开发中“Citizen Evaluator”这一角色，深入讨论了 SME 与工程师在评估与可观测性上的分工，属于 AI 工程实践与组织协作的设计分析。
+原题：The Citizen Evaluator: the missing half of the Citizen Developer</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>Google 弄坏了自家的硬件安全密钥吗？</title>
       <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
@@ -67,6 +82,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>如何评估 Agent trace</title>
+      <link>https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解如何基于 trace 评估 AI Agent 的失败模式，涵盖通用与领域特定检查、代码评估器与 LLM 评判的取舍，属于可迁移的 AI 工程实践。
+原题：How to evaluate agent traces</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
     </item>
     <item>
       <title>为 Rubin 重新编程内核</title>
@@ -382,36 +411,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>谁杀死了这台机器？一个关于 AI Agent、错误嫌疑人和 198 个 pull request 的黑色侦探故事</title>
-      <link>https://www.hostinger.com/blog/ai-coding-agents-parallel/</link>
-      <guid isPermaLink="true">https://www.hostinger.com/blog/ai-coding-agents-parallel/</guid>
-      <pubDate>Wed, 02 Dec 2026 13:33:47 GMT</pubDate>
-      <description xml:lang="zh-CN">文章讲述并行 AI coding agents 在大规模组件迁移中的故障排查、隔离验证与恢复流程，包含可迁移的工程实践经验。
-原题：Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</description>
-      <dc:creator>Hostinger</dc:creator>
-      <category>AI Agent</category>
-      <category>调试</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>向价值链上游迈进：Docusign CTO 如何衡量 AI 影响并为弃用而设计</title>
-      <link>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</guid>
-      <pubDate>Wed, 02 Dec 2026 05:40:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这篇访谈虽偏工程领导力，但围绕 AI 影响度量、概率模型护栏、人在回路验证和面向废弃的设计给出了可迁移的工程实践。
-原题：Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
   </channel>
 </rss>

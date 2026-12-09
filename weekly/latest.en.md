@@ -1,9 +1,57 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-09T05:35:04Z (Asia/Shanghai 2026-12-09 13:35)
-Count: 180
-snapshot_id: 52744e69b59714c7
+Generated: 2026-12-09T14:19:17Z (Asia/Shanghai 2026-12-09 22:19)
+Count: 178
+snapshot_id: f9f75125ad155dda
 Editor notes are in English.
+
+## The Workflow/Activity boundary, explained through trial and error
+- Source: Temporal (Teams)
+- Time: 2026-12-09T14:19:17Z (Asia/Shanghai 2026-12-09 22:19)
+- Tags: Distributed Systems, Debugging, TypeScript
+- Domains: Backend & Architecture, Observability & Perf, Languages & Systems
+- Link: https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error
+- Editor note: A concrete incident walkthrough that explains Temporal's deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.
+
+## Spec-Driven Development With AI: A Hands-on OpenSpec Guide
+- Source: Real Python (Teams)
+- Time: 2026-12-09T14:00:00Z (Asia/Shanghai 2026-12-09 22:00)
+- Tags: AI Engineering, AI Agent, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://realpython.com/sdd-openspec/
+- Editor note: A detailed hands-on guide to spec-driven development with AI coding agents, covering the OpenSpec workflow and when the trade-offs actually pay off.
+
+## Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them
+- Source: PingCAP (Teams)
+- Time: 2026-12-09T09:40:52Z (Asia/Shanghai 2026-12-09 17:40)
+- Tags: System Design, AI Agent, Databases
+- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
+- Link: https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/
+- Editor note: It explains the new million-instance workload shape created by AI agent platforms and details TiDB X's compute-storage and compute-compute separation trade-offs with concrete latency data.
+
+## The Citizen Evaluator: the missing half of the Citizen Developer
+- Source: LangChain (Teams)
+- Time: 2026-12-09T05:04:01Z (Asia/Shanghai 2026-12-09 13:04)
+- Tags: AI Engineering, AI Agent, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/citizen-evaluator-developer
+- Editor note: It argues for a Citizen Evaluator role in agent development and details how SMEs and engineers should split evaluation and observability work, offering transferable AI engineering practice.
+
+## dbshare.town publishes SQLite databases via AT Protocol and Bluesky
+- Source: Simon Willison (Indie)
+- Time: 2026-12-09T04:01:29Z (Asia/Shanghai 2026-12-09 12:01)
+- Tags: Databases, Networking, System Design
+- Domains: Backend & Architecture, Data & Storage, Infra & Cloud Native
+- Link: https://simonwillison.net/2026/Dec/9/dbshare-town/
+- Editor note: A detailed technical walkthrough of how dbshare.town stores SQLite databases on AT Protocol PDS using scoped OAuth, Spaces, and CORS-enabled blob uploads, with useful notes on outsourcing hosting liability.
+
+## Building Twist, a multimodal content understanding platform
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-09T02:00:00Z (Asia/Shanghai 2026-12-09 10:00)
+- Tags: AI Engineering, System Design, LLM
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/
+- Editor note: An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…
 
 ## How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform
 - Source: ClickHouse (Teams)
@@ -19,7 +67,7 @@ Editor notes are in English.
 - Tags: AI Engineering, AI Agent, Testing
 - Domains: AI & Machine Learning, Eng & Security
 - Link: https://engineering.grab.com/part-1-grading-an-analytics-agent
-- Editor note: From Grab. Domain: AI & Machine Learning, Eng & Security. Tags: AI Engineering, AI Agent, Testing.
+- Editor note: Teams across Grab ask an artificial intelligence (AI) agent about fulfilment metrics, and its answers read confidently whether or not they are right. We measure that reliability with an exam written by the analysts who own each topic, a triage rule that routes each failure to the person who can fix it, and a human…
 
 ## Spark is now the best engine for batch and real-time processing
 - Source: Databricks Blog (Teams)
@@ -109,14 +157,6 @@ Editor notes are in English.
 - Link: https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/
 - Editor note: For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…
 
-## Building Twist, a multimodal content understanding platform
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-08T17:00:00Z (Asia/Shanghai 2026-12-09 01:00)
-- Tags: AI Engineering, System Design, LLM
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/
-- Editor note: An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…
-
 ## Building a bug-fixing agent that proves its patches and gets better as it learns
 - Source: Google Cloud Blog (Teams)
 - Time: 2026-12-08T17:00:00Z (Asia/Shanghai 2026-12-09 01:00)
@@ -189,6 +229,14 @@ Editor notes are in English.
 - Link: https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4
 - Editor note: Expedia Group Technology — Engineering How Expedia Group Builds, Ships and Operates AI Agents with EGen Why we bet on open standards and replaceable layers instead of a single framework Photo by Spencer Davis on Unsplash Agents are in production across Expedia Group ™. For example, travelers use them to ask about a…
 
+## A patching playbook built from 500+ merged fixes
+- Source: Trail of Bits (Teams)
+- Time: 2026-12-08T12:00:00Z (Asia/Shanghai 2026-12-08 20:00)
+- Tags: Security, AI Agent, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
+- Editor note: A detailed, battle-tested playbook from Trail of Bits on using AI agents to threat-model, reproduce, and verify security patches, distilled from over 500 merged upstream fixes.
+
 ## Our PRs doubled every 45 days. Here's how code review kept up.
 - Source: claude.dev Blog (Teams)
 - Time: 2026-12-08T12:00:00Z (Asia/Shanghai 2026-12-08 20:00)
@@ -244,6 +292,22 @@ Editor notes are in English.
 - Domains: Data & Storage, AI & Machine Learning
 - Link: https://allenai.org/blog/specter3
 - Editor note: SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.
+
+## Correct Software II: What Went Wrong
+- Source: Marc Brooker (Indie)
+- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
+- Tags: Distributed Systems, Testing, Incident Review
+- Domains: Backend & Architecture, Observability & Perf, Eng & Security
+- Link: http://brooker.co.za/blog/2026/12/08/incorrectness.html
+- Editor note: A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.
+
+## How to evaluate agent traces
+- Source: Langfuse (Teams)
+- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
+- Tags: AI Agent, AI Engineering, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces
+- Editor note: A detailed engineering guide on evaluating AI agent traces, covering generic and domain-specific failure checks plus code evaluators versus LLM judges.
 
 ## Third-Party Extension Repositories for DuckDB
 - Source: DuckDB (Teams)
@@ -799,7 +863,7 @@ Editor notes are in English.
 
 ## Commitment tuning: Training reasoning models without annotated rationales
 - Source: Google Research (Teams)
-- Time: 2026-12-04T16:05:12Z (Asia/Shanghai 2026-12-05 00:05)
+- Time: 2026-12-04T16:05:00Z (Asia/Shanghai 2026-12-05 00:05)
 - Tags: AI Engineering, LLM, Machine Learning
 - Domains: AI & Machine Learning
 - Link: https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/
@@ -1365,83 +1429,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning, Languages & Systems
 - Link: https://shopify.engineering/treewalker
 - Editor note: Our open-source Rust inference engine scored Shopify's delivery model nearly 4x faster than our current evaluator.
-
-## Agents & Findings: How Honeycomb Uses Goal Agents to Keep Honeycomb Healthy
-- Source: Honeycomb (Teams)
-- Time: 2026-12-02T14:00:00Z (Asia/Shanghai 2026-12-02 22:00)
-- Tags: AI Agent, Observability, SRE
-- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
-- Link: https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy
-- Editor note: Honeycomb dogfoods its own Goal Agents to stay healthy as a company. This post walks through real Findings we've surfaced.
-
-## What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser
-- Source: Codrops (Teams)
-- Time: 2026-12-02T13:47:58Z (Asia/Shanghai 2026-12-02 21:47)
-- Tags: Frontend, Compilers & Runtimes
-- Domains: Languages & Systems, Frontend & Mobile
-- Link: https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/
-- Editor note: How one frozen second let a real-time oil painting hold steady in motion, built with Three.js and GLSL.
-
-## Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests
-- Source: Hostinger (Teams)
-- Time: 2026-12-02T13:33:47Z (Asia/Shanghai 2026-12-02 21:33)
-- Tags: AI Agent, Debugging, Frontend
-- Domains: Observability & Perf, AI & Machine Learning, Frontend & Mobile
-- Link: https://www.hostinger.com/blog/ai-coding-agents-parallel/
-- Editor note: It was October 23 when the machine went down. One of the agents had asked for something small. One dev dependency. One npm i. The kind of job you don't think twice about. Ha… The post Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests appeared first on Hostinger Blog .
-
-## Defense in Depth: Designing the Security Layers Behind a Withdraw Button
-- Source: SitePoint (Teams)
-- Time: 2026-12-02T12:31:33Z (Asia/Shanghai 2026-12-02 20:31)
-- Tags: Security
-- Domains: Eng & Security
-- Link: https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss
-- Editor note: null Continue reading Defense in Depth: Designing the Security Layers Behind a Withdraw Button on SitePoint .
-
-## Value classes in Kotlin 2.5.0 and beyond
-- Source: Kotlin (Teams)
-- Time: 2026-12-02T11:35:32Z (Asia/Shanghai 2026-12-02 19:35)
-- Tags: Android, Java, Compilers & Runtimes
-- Domains: Languages & Systems, Frontend & Mobile
-- Link: https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/
-- Editor note: Kotlin 2.5.0 brings a long-awaited feature: full value classes! They are available in the Alpha stage, and in this blog post we’ll explain what full value classes are, how they compare to data classes, and how they connect to Project Valhalla on the JVM. Full value classes represent the next step towards ergonomic…
-
-## Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding
-- Source: Mistral AI (Teams)
-- Time: 2026-12-02T10:46:44Z (Asia/Shanghai 2026-12-02 18:46)
-- Tags: LLM, AI Engineering, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://mistral.ai/news/keyrings-textorca-watermark/
-- Editor note: From Mistral AI. Domain: AI & Machine Learning. Tags: LLM, AI Engineering, Machine Learning.
-
-## Building a software factory on Neon
-- Source: Neon (Teams)
-- Time: 2026-12-02T09:00:00Z (Asia/Shanghai 2026-12-02 17:00)
-- Tags: AI Agent, PostgreSQL, System Design
-- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
-- Link: https://neon.com/blog/building-a-software-factory-on-neon
-- Editor note: A software factory is an agent pipeline that takes requests from Slack, GitHub issues or alerts through fixed stages (plan, build, verify, ship) and turns each one into a PR that an engineer reviews and merges...
-
-## How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
-- Source: SitePoint (Teams)
-- Time: 2026-12-02T08:20:34Z (Asia/Shanghai 2026-12-02 16:20)
-- Tags: AI Agent, Auth & Access, AI Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/?utm_source=rss
-- Editor note: null Continue reading How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector on SitePoint .
-
-## Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning
-- Source: Allen Institute for AI (Teams)
-- Time: 2026-12-02T08:00:00Z (Asia/Shanghai 2026-12-02 16:00)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://allenai.org/blog/molmoweb2
-- Editor note: MolmoWeb 2 is a family of open visual web agents trained with reinforcement learning to handle complex browsing tasks, with model weights, training data, and code for developers to build on.
-
-## Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-02T05:40:00Z (Asia/Shanghai 2026-12-02 13:40)
-- Tags: AI Engineering, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/
-- Editor note: Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless "so what?" mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the best platforms are designed…

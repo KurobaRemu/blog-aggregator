@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title>
+      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
+      <description xml:lang="en">A detailed technical walkthrough of how dbshare.town stores SQLite databases on AT Protocol PDS using scoped OAuth, Spaces, and CORS-enabled blob uploads, with useful notes on outsourcing hosting liability.</description>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Databases</category>
+      <category>Networking</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
+    </item>
     <item>
       <title>Did Google Break Their Hardware Security Keys?</title>
       <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
@@ -46,6 +61,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>Correct Software II: What Went Wrong</title>
+      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
+      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.</description>
+      <dc:creator>Marc Brooker</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Testing</category>
+      <category>Incident Review</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
     </item>
     <item>
       <title>Correct Software II: What Went Wrong</title>

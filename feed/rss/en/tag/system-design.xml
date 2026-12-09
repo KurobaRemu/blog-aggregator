@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
+      <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
+      <guid isPermaLink="true">https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:40:52 GMT</pubDate>
+      <description xml:lang="en">It explains the new million-instance workload shape created by AI agent platforms and details TiDB X&apos;s compute-storage and compute-compute separation trade-offs with concrete latency data.</description>
+      <dc:creator>PingCAP</dc:creator>
+      <category>System Design</category>
+      <category>AI Agent</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.pingcap.com/feed/">PingCAP</source>
+    </item>
+    <item>
+      <title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title>
+      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
+      <description xml:lang="en">A detailed technical walkthrough of how dbshare.town stores SQLite databases on AT Protocol PDS using scoped OAuth, Spaces, and CORS-enabled blob uploads, with useful notes on outsourcing hosting liability.</description>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Databases</category>
+      <category>Networking</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
+    </item>
+    <item>
+      <title>Building Twist, a multimodal content understanding platform</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
+      <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
+      <description xml:lang="en">An editor needs the romantic beat from a film&apos;s climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>SQL: The Supply Chain Scanner Gets a Sequel</title>
       <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
@@ -22,20 +66,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Building Twist, a multimodal content understanding platform</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">An editor needs the romantic beat from a film&apos;s climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
       <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
@@ -267,21 +297,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Building a software factory on Neon</title>
-      <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
-      <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
-      <description xml:lang="en">A software factory is an agent pipeline that takes requests from Slack, GitHub issues or alerts through fixed stages (plan, build, verify, ship) and turns each one into a PR that an engineer reviews and merges...</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>PostgreSQL</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

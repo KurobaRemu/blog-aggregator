@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Workflow/Activity boundary, explained through trial and error</title>
+      <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
+      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <description xml:lang="en">A concrete incident walkthrough that explains Temporal&apos;s deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Debugging</category>
+      <category>TypeScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>The Citizen Evaluator: the missing half of the Citizen Developer</title>
+      <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
+      <pubDate>Wed, 09 Dec 2026 05:04:01 GMT</pubDate>
+      <description xml:lang="en">It argues for a Citizen Evaluator role in agent development and details how SMEs and engineers should split evaluation and observability work, offering transferable AI engineering practice.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>Spark is now the best engine for batch and real-time processing</title>
       <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
@@ -93,6 +122,34 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>Correct Software II: What Went Wrong</title>
+      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
+      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.</description>
+      <dc:creator>Marc Brooker</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Testing</category>
+      <category>Incident Review</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
+    </item>
+    <item>
+      <title>How to evaluate agent traces</title>
+      <link>https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering guide on evaluating AI agent traces, covering generic and domain-specific failure checks plus code evaluators versus LLM judges.</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
     </item>
     <item>
       <title>Reprogramming kernels for Rubin</title>
@@ -620,49 +677,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Agents &amp; Findings: How Honeycomb Uses Goal Agents to Keep Honeycomb Healthy</title>
-      <link>https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</guid>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Honeycomb dogfoods its own Goal Agents to stay healthy as a company. This post walks through real Findings we&apos;ve surfaced.</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>AI Agent</category>
-      <category>Observability</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</title>
-      <link>https://www.hostinger.com/blog/ai-coding-agents-parallel/</link>
-      <guid isPermaLink="true">https://www.hostinger.com/blog/ai-coding-agents-parallel/</guid>
-      <pubDate>Wed, 02 Dec 2026 13:33:47 GMT</pubDate>
-      <description xml:lang="en">It was October 23 when the machine went down. One of the agents had asked for something small. One dev dependency. One npm i. The kind of job you don&apos;t think twice about. Ha… The post Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests appeared first on Hostinger Blog .</description>
-      <dc:creator>Hostinger</dc:creator>
-      <category>AI Agent</category>
-      <category>Debugging</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</title>
-      <link>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</guid>
-      <pubDate>Wed, 02 Dec 2026 05:40:00 GMT</pubDate>
-      <description xml:lang="en">Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless &quot;so what?&quot; mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the best platforms are designed…</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
   </channel>
 </rss>

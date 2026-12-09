@@ -5,9 +5,41 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么 Agent 平台需要数百万个数据库，以及 TiDB X 如何支撑它们</title>
+      <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
+      <guid isPermaLink="true">https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:40:52 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 AI Agent 平台带来的百万级数据库实例新负载形态，并给出 TiDB X 计算与存储分离、计算与计算分离的架构取舍及 P999 延迟实测数据，属于有技术深度的系统设计说明。
+原题：Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</description>
+      <dc:creator>PingCAP</dc:creator>
+      <category>系统设计</category>
+      <category>AI Agent</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.pingcap.com/feed/">PingCAP</source>
+    </item>
+    <item>
+      <title>dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</title>
+      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 dbshare.town 如何利用 AT Protocol 的 PDS、Spaces 和 CORS 机制托管 SQLite 数据库，涉及授权 scope、blob 上传和内容托管责任外包等具体工程细节，具有可迁移的设计参考价值。
+原题：dbshare.town publishes SQLite databases via AT Protocol and Bluesky</description>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>数据库</category>
+      <category>网络与协议</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
+    </item>
     <item>
       <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
       <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
@@ -625,22 +657,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.confluent.io/rss.xml">Confluent</source>
-    </item>
-    <item>
-      <title>在 Neon 上构建软件工厂</title>
-      <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
-      <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了基于 Neon 分支与 Postgres 状态构建多阶段 AI Agent 流水线的架构设计，包含编排器、分支隔离、检查点回滚、权限与成本控制等可迁移的工程取舍。
-原题：Building a software factory on Neon</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>PostgreSQL</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

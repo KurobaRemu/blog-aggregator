@@ -5,9 +5,72 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>通过试错理解 Workflow/Activity 边界</title>
+      <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
+      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <description xml:lang="zh-CN">通过真实事故复盘深入讲解 Temporal 中 Workflow/Activity 边界与确定性重放机制，包含可迁移的工程教训与修复方案。
+原题：The Workflow/Activity boundary, explained through trial and error</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>分布式系统</category>
+      <category>调试</category>
+      <category>TypeScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>为什么 Agent 平台需要数百万个数据库，以及 TiDB X 如何支撑它们</title>
+      <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
+      <guid isPermaLink="true">https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:40:52 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 AI Agent 平台带来的百万级数据库实例新负载形态，并给出 TiDB X 计算与存储分离、计算与计算分离的架构取舍及 P999 延迟实测数据，属于有技术深度的系统设计说明。
+原题：Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</description>
+      <dc:creator>PingCAP</dc:creator>
+      <category>系统设计</category>
+      <category>AI Agent</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.pingcap.com/feed/">PingCAP</source>
+    </item>
+    <item>
+      <title>dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</title>
+      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 dbshare.town 如何利用 AT Protocol 的 PDS、Spaces 和 CORS 机制托管 SQLite 数据库，涉及授权 scope、blob 上传和内容托管责任外包等具体工程细节，具有可迁移的设计参考价值。
+原题：dbshare.town publishes SQLite databases via AT Protocol and Bluesky</description>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>数据库</category>
+      <category>网络与协议</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
+    </item>
+    <item>
+      <title>构建 Twist：一个多模态内容理解平台</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
+      <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
+原题：Building Twist, a multimodal content understanding platform</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
       <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
@@ -56,21 +119,6 @@
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
-      <title>构建 Twist：一个多模态内容理解平台</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
-原题：Building Twist, a multimodal content understanding platform</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
       <title>90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer</title>
       <link>https://shopify.engineering/rust</link>
       <guid isPermaLink="true">https://shopify.engineering/rust</guid>
@@ -100,6 +148,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
+    </item>
+    <item>
+      <title>正确的软件 II：问题出在哪里</title>
+      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
+      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者复盘了经过形式化验证的分布式锁客户端为何仍出现 35 个真实缺陷，深入分析了活性、规格缺口、集成代码与 fork 安全等工程取舍，具有很强可迁移性。
+原题：Correct Software II: What Went Wrong</description>
+      <dc:creator>Marc Brooker</dc:creator>
+      <category>分布式系统</category>
+      <category>测试工程</category>
+      <category>事故复盘</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
     </item>
     <item>
       <title>正确的软件 II：问题出在哪里</title>
@@ -516,22 +580,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>在 Neon 上构建软件工厂</title>
-      <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
-      <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了基于 Neon 分支与 Postgres 状态构建多阶段 AI Agent 流水线的架构设计，包含编排器、分支隔离、检查点回滚、权限与成本控制等可迁移的工程取舍。
-原题：Building a software factory on Neon</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>PostgreSQL</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

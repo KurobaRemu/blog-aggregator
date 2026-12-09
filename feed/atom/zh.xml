@@ -4,9 +4,114 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-09T05:35:04Z</updated>
+  <updated>2026-12-09T14:19:17Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>通过试错理解 Workflow/Activity 边界</title>
+    <link href="https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error" rel="alternate" type="text/html"/>
+    <id>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</id>
+    <published>2026-12-09T14:19:17Z</published>
+    <updated>2026-12-09T14:19:17Z</updated>
+    <summary xml:lang="zh-CN">通过真实事故复盘深入讲解 Temporal 中 Workflow/Activity 边界与确定性重放机制，包含可迁移的工程教训与修复方案。
+原题：The Workflow/Activity boundary, explained through trial and error</summary>
+    <content type="text" xml:lang="zh-CN">通过真实事故复盘深入讲解 Temporal 中 Workflow/Activity 边界与确定性重放机制，包含可迁移的工程教训与修复方案。
+原题：The Workflow/Activity boundary, explained through trial and error</content>
+    <author><name>Temporal</name><uri>https://temporal.io/</uri></author>
+    <category term="分布式系统"/>
+    <category term="调试"/>
+    <category term="TypeScript"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>AI 时代的规格驱动开发：OpenSpec 实战指南</title>
+    <link href="https://realpython.com/sdd-openspec/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/sdd-openspec/</id>
+    <published>2026-12-09T14:00:00Z</published>
+    <updated>2026-12-09T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章以 OpenSpec 为例深入讲解 AI 编码代理的规格驱动开发工作流，包含取舍分析与适用边界讨论，属于可迁移的 AI 工程实践。
+原题：Spec-Driven Development With AI: A Hands-on OpenSpec Guide</summary>
+    <content type="text" xml:lang="zh-CN">文章以 OpenSpec 为例深入讲解 AI 编码代理的规格驱动开发工作流，包含取舍分析与适用边界讨论，属于可迁移的 AI 工程实践。
+原题：Spec-Driven Development With AI: A Hands-on OpenSpec Guide</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="AI工程"/>
+    <category term="AI Agent"/>
+    <category term="软件工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>为什么 Agent 平台需要数百万个数据库，以及 TiDB X 如何支撑它们</title>
+    <link href="https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/" rel="alternate" type="text/html"/>
+    <id>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</id>
+    <published>2026-12-09T09:40:52Z</published>
+    <updated>2026-12-09T09:40:52Z</updated>
+    <summary xml:lang="zh-CN">文章深入剖析了 AI Agent 平台带来的百万级数据库实例新负载形态，并给出 TiDB X 计算与存储分离、计算与计算分离的架构取舍及 P999 延迟实测数据，属于有技术深度的系统设计说明。
+原题：Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</summary>
+    <content type="text" xml:lang="zh-CN">文章深入剖析了 AI Agent 平台带来的百万级数据库实例新负载形态，并给出 TiDB X 计算与存储分离、计算与计算分离的架构取舍及 P999 延迟实测数据，属于有技术深度的系统设计说明。
+原题：Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</content>
+    <author><name>PingCAP</name><uri>https://www.pingcap.com/</uri></author>
+    <category term="系统设计"/>
+    <category term="AI Agent"/>
+    <category term="数据库"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>公民评估者：公民开发者缺失的另一半</title>
+    <link href="https://www.langchain.com/blog/citizen-evaluator-developer" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/citizen-evaluator-developer</id>
+    <published>2026-12-09T05:04:01Z</published>
+    <updated>2026-12-09T05:04:01Z</updated>
+    <summary xml:lang="zh-CN">文章提出并论证了 AI Agent 开发中“Citizen Evaluator”这一角色，深入讨论了 SME 与工程师在评估与可观测性上的分工，属于 AI 工程实践与组织协作的设计分析。
+原题：The Citizen Evaluator: the missing half of the Citizen Developer</summary>
+    <content type="text" xml:lang="zh-CN">文章提出并论证了 AI Agent 开发中“Citizen Evaluator”这一角色，深入讨论了 SME 与工程师在评估与可观测性上的分工，属于 AI 工程实践与组织协作的设计分析。
+原题：The Citizen Evaluator: the missing half of the Citizen Developer</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI工程"/>
+    <category term="AI Agent"/>
+    <category term="可观测性"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</title>
+    <link href="https://simonwillison.net/2026/Dec/9/dbshare-town/" rel="alternate" type="text/html"/>
+    <id>https://simonwillison.net/2026/Dec/9/dbshare-town/</id>
+    <published>2026-12-09T04:01:29Z</published>
+    <updated>2026-12-09T04:01:29Z</updated>
+    <summary xml:lang="zh-CN">文章深入剖析了 dbshare.town 如何利用 AT Protocol 的 PDS、Spaces 和 CORS 机制托管 SQLite 数据库，涉及授权 scope、blob 上传和内容托管责任外包等具体工程细节，具有可迁移的设计参考价值。
+原题：dbshare.town publishes SQLite databases via AT Protocol and Bluesky</summary>
+    <content type="text" xml:lang="zh-CN">文章深入剖析了 dbshare.town 如何利用 AT Protocol 的 PDS、Spaces 和 CORS 机制托管 SQLite 数据库，涉及授权 scope、blob 上传和内容托管责任外包等具体工程细节，具有可迁移的设计参考价值。
+原题：dbshare.town publishes SQLite databases via AT Protocol and Bluesky</content>
+    <author><name>Simon Willison</name><uri>https://simonwillison.net/</uri></author>
+    <category term="数据库"/>
+    <category term="网络与协议"/>
+    <category term="系统设计"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>构建 Twist：一个多模态内容理解平台</title>
+    <link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/" rel="alternate" type="text/html"/>
+    <id>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</id>
+    <published>2026-12-09T02:00:00Z</published>
+    <updated>2026-12-09T02:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
+原题：Building Twist, a multimodal content understanding platform</summary>
+    <content type="text" xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
+原题：Building Twist, a multimodal content understanding platform</content>
+    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
+    <category term="AI工程"/>
+    <category term="系统设计"/>
+    <category term="LLM"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
     <link href="https://clickhouse.com/blog/epilot-clickhouse-data-platform" rel="alternate" type="text/html"/>
@@ -227,23 +332,6 @@
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
-    <title>构建 Twist：一个多模态内容理解平台</title>
-    <link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</id>
-    <published>2026-12-08T17:00:00Z</published>
-    <updated>2026-12-08T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
-原题：Building Twist, a multimodal content understanding platform</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
-原题：Building Twist, a multimodal content understanding platform</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="系统设计"/>
-    <category term="LLM"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
     <title>构建一个能证明其补丁有效并持续学习的缺陷修复 Agent</title>
     <link href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/" rel="alternate" type="text/html"/>
     <id>https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</id>
@@ -396,6 +484,23 @@
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>基于 500+ 合并修复构建的补丁工作手册</title>
+    <link href="https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/" rel="alternate" type="text/html"/>
+    <id>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</id>
+    <published>2026-12-08T12:00:00Z</published>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary xml:lang="zh-CN">来自 Trail of Bits 的实战经验总结，基于 500+ 上游合并补丁，系统讲解用 AI Agent 做威胁建模、漏洞复现与修复验证的工程化流程，细节扎实且可迁移。
+原题：A patching playbook built from 500+ merged fixes</summary>
+    <content type="text" xml:lang="zh-CN">来自 Trail of Bits 的实战经验总结，基于 500+ 上游合并补丁，系统讲解用 AI Agent 做威胁建模、漏洞复现与修复验证的工程化流程，细节扎实且可迁移。
+原题：A patching playbook built from 500+ merged fixes</content>
+    <author><name>Trail of Bits</name><uri>https://blog.trailofbits.com/</uri></author>
+    <category term="安全"/>
+    <category term="AI Agent"/>
+    <category term="测试工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>我们的 PR 每 45 天翻一番，代码审查是如何跟上的</title>
     <link href="https://claude.dev/blog/our-prs-doubled-every-45-days/" rel="alternate" type="text/html"/>
     <id>https://claude.dev/blog/our-prs-doubled-every-45-days/</id>
@@ -510,6 +615,41 @@
     <category term="搜索与索引"/>
     <category term="LLM"/>
     <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>正确的软件 II：问题出在哪里</title>
+    <link href="http://brooker.co.za/blog/2026/12/08/incorrectness.html" rel="alternate" type="text/html"/>
+    <id>http://brooker.co.za/blog/2026/12/08/incorrectness.html</id>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">作者复盘了经过形式化验证的分布式锁客户端为何仍出现 35 个真实缺陷，深入分析了活性、规格缺口、集成代码与 fork 安全等工程取舍，具有很强可迁移性。
+原题：Correct Software II: What Went Wrong</summary>
+    <content type="text" xml:lang="zh-CN">作者复盘了经过形式化验证的分布式锁客户端为何仍出现 35 个真实缺陷，深入分析了活性、规格缺口、集成代码与 fork 安全等工程取舍，具有很强可迁移性。
+原题：Correct Software II: What Went Wrong</content>
+    <author><name>Marc Brooker</name><uri>https://brooker.co.za/blog/</uri></author>
+    <category term="分布式系统"/>
+    <category term="测试工程"/>
+    <category term="事故复盘"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>如何评估 Agent trace</title>
+    <link href="https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces" rel="alternate" type="text/html"/>
+    <id>https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</id>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章深入讲解如何基于 trace 评估 AI Agent 的失败模式，涵盖通用与领域特定检查、代码评估器与 LLM 评判的取舍，属于可迁移的 AI 工程实践。
+原题：How to evaluate agent traces</summary>
+    <content type="text" xml:lang="zh-CN">文章深入讲解如何基于 trace 评估 AI Agent 的失败模式，涵盖通用与领域特定检查、代码评估器与 LLM 评判的取舍，属于可迁移的 AI 工程实践。
+原题：How to evaluate agent traces</content>
+    <author><name>Langfuse</name><uri>https://langfuse.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI工程"/>
+    <category term="可观测性"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -1688,8 +1828,8 @@
     <title>Commitment tuning：无需标注推理过程训练推理模型</title>
     <link href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/" rel="alternate" type="text/html"/>
     <id>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</id>
-    <published>2026-12-04T16:05:12Z</published>
-    <updated>2026-12-04T16:05:12Z</updated>
+    <published>2026-12-04T16:05:00Z</published>
+    <updated>2026-12-04T16:05:00Z</updated>
     <summary xml:lang="zh-CN">Google Research 提出的统一 SFT 与 RLVR 的训练损失族，含理论推导与冷启动/噪声鲁棒性取舍分析，属 AI 工程深度内容。
 原题：Commitment tuning: Training reasoning models without annotated rationales</summary>
     <content type="text" xml:lang="zh-CN">Google Research 提出的统一 SFT 与 RLVR 的训练损失族，含理论推导与冷启动/噪声鲁棒性取舍分析，属 AI 工程深度内容。
@@ -2848,171 +2988,5 @@
     <category term="Rust"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Agents 与 Findings：Honeycomb 如何用 Goal Agents 保持自身系统健康</title>
-    <link href="https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy" rel="alternate" type="text/html"/>
-    <id>https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</id>
-    <published>2026-12-02T14:00:00Z</published>
-    <updated>2026-12-02T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">Honeycomb 工程团队详述生产环境中 AI SRE Agent 的设计与真实案例，涵盖遥测数据质量、慢速延迟趋势发现和 LLM token 缓存成本优化，具备可迁移的工程取舍细节。
-原题：Agents &amp; Findings: How Honeycomb Uses Goal Agents to Keep Honeycomb Healthy</summary>
-    <content type="text" xml:lang="zh-CN">Honeycomb 工程团队详述生产环境中 AI SRE Agent 的设计与真实案例，涵盖遥测数据质量、慢速延迟趋势发现和 LLM token 缓存成本优化，具备可迁移的工程取舍细节。
-原题：Agents &amp; Findings: How Honeycomb Uses Goal Agents to Keep Honeycomb Healthy</content>
-    <author><name>Honeycomb</name><uri>https://www.honeycomb.io/</uri></author>
-    <category term="AI Agent"/>
-    <category term="可观测性"/>
-    <category term="SRE"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>雨所见：一座定格在一秒中的城市，在浏览器中实时绘制</title>
-    <link href="https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/" rel="alternate" type="text/html"/>
-    <id>https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/</id>
-    <published>2026-12-02T13:47:58Z</published>
-    <updated>2026-12-02T13:47:58Z</updated>
-    <summary xml:lang="zh-CN">这是一个基于 Three.js、GLSL 的实时渲染案例研究，聚焦油画效果在运动中的稳定性实现，具备可迁移的 shader 工程经验。
-原题：What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser</summary>
-    <content type="text" xml:lang="zh-CN">这是一个基于 Three.js、GLSL 的实时渲染案例研究，聚焦油画效果在运动中的稳定性实现，具备可迁移的 shader 工程经验。
-原题：What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser</content>
-    <author><name>Codrops</name><uri>https://tympanus.net/codrops/</uri></author>
-    <category term="前端工程"/>
-    <category term="编译器与运行时"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>谁杀死了这台机器？一个关于 AI Agent、错误嫌疑人和 198 个 pull request 的黑色侦探故事</title>
-    <link href="https://www.hostinger.com/blog/ai-coding-agents-parallel/" rel="alternate" type="text/html"/>
-    <id>https://www.hostinger.com/blog/ai-coding-agents-parallel/</id>
-    <published>2026-12-02T13:33:47Z</published>
-    <updated>2026-12-02T13:33:47Z</updated>
-    <summary xml:lang="zh-CN">文章讲述并行 AI coding agents 在大规模组件迁移中的故障排查、隔离验证与恢复流程，包含可迁移的工程实践经验。
-原题：Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</summary>
-    <content type="text" xml:lang="zh-CN">文章讲述并行 AI coding agents 在大规模组件迁移中的故障排查、隔离验证与恢复流程，包含可迁移的工程实践经验。
-原题：Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</content>
-    <author><name>Hostinger</name><uri>https://www.hostinger.com/blog/engineering/</uri></author>
-    <category term="AI Agent"/>
-    <category term="调试"/>
-    <category term="前端工程"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>纵深防御：提现按钮背后的安全层设计</title>
-    <link href="https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss</id>
-    <published>2026-12-02T12:31:33Z</published>
-    <updated>2026-12-02T12:31:33Z</updated>
-    <summary xml:lang="zh-CN">聚焦提现按钮背后的纵深防御与多层安全设计，具备安全工程和支付场景的可迁移实践价值。
-原题：Defense in Depth: Designing the Security Layers Behind a Withdraw Button</summary>
-    <content type="text" xml:lang="zh-CN">聚焦提现按钮背后的纵深防御与多层安全设计，具备安全工程和支付场景的可迁移实践价值。
-原题：Defense in Depth: Designing the Security Layers Behind a Withdraw Button</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="安全"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Kotlin 2.5.0 及以后的值类</title>
-    <link href="https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/" rel="alternate" type="text/html"/>
-    <id>https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</id>
-    <published>2026-12-02T11:35:32Z</published>
-    <updated>2026-12-02T11:35:32Z</updated>
-    <summary xml:lang="zh-CN">文章深入说明了 Kotlin value classes 的语义约束、编译生成差异、迁移策略以及与 JVM Valhalla 的性能关系，属于有技术深度的语言与运行时设计内容。
-原题：Value classes in Kotlin 2.5.0 and beyond</summary>
-    <content type="text" xml:lang="zh-CN">文章深入说明了 Kotlin value classes 的语义约束、编译生成差异、迁移策略以及与 JVM Valhalla 的性能关系，属于有技术深度的语言与运行时设计内容。
-原题：Value classes in Kotlin 2.5.0 and beyond</content>
-    <author><name>Kotlin</name><uri>https://blog.jetbrains.com/kotlin/</uri></author>
-    <category term="Android"/>
-    <category term="Java"/>
-    <category term="编译器与运行时"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Keyrings 与 TextOrca：保多样性、无失真的水印及更强检测器，并在投机解码下服务</title>
-    <link href="https://mistral.ai/news/keyrings-textorca-watermark/" rel="alternate" type="text/html"/>
-    <id>https://mistral.ai/news/keyrings-textorca-watermark/</id>
-    <published>2026-12-02T10:46:44Z</published>
-    <updated>2026-12-02T10:46:44Z</updated>
-    <summary xml:lang="zh-CN">Mistral 官方技术博客，深入讲解无失真 LLM 水印的采样机制、检测器统计设计与投机解码下的服务效率，含取舍分析和实验对比，属 AI 工程深度内容。
-原题：Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</summary>
-    <content type="text" xml:lang="zh-CN">Mistral 官方技术博客，深入讲解无失真 LLM 水印的采样机制、检测器统计设计与投机解码下的服务效率，含取舍分析和实验对比，属 AI 工程深度内容。
-原题：Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</content>
-    <author><name>Mistral AI</name><uri>https://mistral.ai/</uri></author>
-    <category term="LLM"/>
-    <category term="AI工程"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>在 Neon 上构建软件工厂</title>
-    <link href="https://neon.com/blog/building-a-software-factory-on-neon" rel="alternate" type="text/html"/>
-    <id>https://neon.com/blog/building-a-software-factory-on-neon</id>
-    <published>2026-12-02T09:00:00Z</published>
-    <updated>2026-12-02T09:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细描述了基于 Neon 分支与 Postgres 状态构建多阶段 AI Agent 流水线的架构设计，包含编排器、分支隔离、检查点回滚、权限与成本控制等可迁移的工程取舍。
-原题：Building a software factory on Neon</summary>
-    <content type="text" xml:lang="zh-CN">文章详细描述了基于 Neon 分支与 Postgres 状态构建多阶段 AI Agent 流水线的架构设计，包含编排器、分支隔离、检查点回滚、权限与成本控制等可迁移的工程取舍。
-原题：Building a software factory on Neon</content>
-    <author><name>Neon</name><uri>https://neon.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="PostgreSQL"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>如何在 Cursor、Claude Code 和 MCP Inspector 中向远程 MCP 服务器传递 API 密钥</title>
-    <link href="https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/?utm_source=rss</id>
-    <published>2026-12-02T08:20:34Z</published>
-    <updated>2026-12-02T08:20:34Z</updated>
-    <summary xml:lang="zh-CN">文章聚焦远程 MCP 服务的 API Key 传递与多客户端配置，属于 AI 工具链中可迁移的鉴权实践经验。
-原题：How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector</summary>
-    <content type="text" xml:lang="zh-CN">文章聚焦远程 MCP 服务的 API Key 传递与多客户端配置，属于 AI 工具链中可迁移的鉴权实践经验。
-原题：How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="AI Agent"/>
-    <category term="权限与认证"/>
-    <category term="AI工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>推出 MolmoWeb 2：用强化学习推进开放视觉网页 Agent</title>
-    <link href="https://allenai.org/blog/molmoweb2" rel="alternate" type="text/html"/>
-    <id>https://allenai.org/blog/molmoweb2</id>
-    <published>2026-12-02T08:00:00Z</published>
-    <updated>2026-12-02T08:00:00Z</updated>
-    <summary xml:lang="zh-CN">Ai2 公开的视觉网页 Agent 技术报告，详述异步 RL 训练、数据构建与安全训练等工程细节，具备可迁移的实践经验。
-原题：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</summary>
-    <content type="text" xml:lang="zh-CN">Ai2 公开的视觉网页 Agent 技术报告，详述异步 RL 训练、数据构建与安全训练等工程细节，具备可迁移的实践经验。
-原题：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</content>
-    <author><name>Allen Institute for AI</name><uri>https://allenai.org/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>向价值链上游迈进：Docusign CTO 如何衡量 AI 影响并为弃用而设计</title>
-    <link href="https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/" rel="alternate" type="text/html"/>
-    <id>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</id>
-    <published>2026-12-02T05:40:00Z</published>
-    <updated>2026-12-02T05:40:00Z</updated>
-    <summary xml:lang="zh-CN">这篇访谈虽偏工程领导力，但围绕 AI 影响度量、概率模型护栏、人在回路验证和面向废弃的设计给出了可迁移的工程实践。
-原题：Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</summary>
-    <content type="text" xml:lang="zh-CN">这篇访谈虽偏工程领导力，但围绕 AI 影响度量、概率模型护栏、人在回路验证和面向废弃的设计给出了可迁移的工程实践。
-原题：Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</content>
-    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
-    <category term="AI工程"/>
-    <category term="可观测性"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

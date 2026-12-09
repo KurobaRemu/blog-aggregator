@@ -1,9 +1,57 @@
 # Engineering Blogs · Daily · 2026-12-09
 
-Generated: 2026-12-09T05:35:04Z (Asia/Shanghai 2026-12-09 13:35)
-Count: 16
-snapshot_id: 3d7a9684d490f5c9
+Generated: 2026-12-09T14:19:17Z (Asia/Shanghai 2026-12-09 22:19)
+Count: 21
+snapshot_id: 6837b95373f42c1f
 Editor notes are in English.
+
+## The Workflow/Activity boundary, explained through trial and error
+- Source: Temporal (Teams)
+- Time: 2026-12-09T14:19:17Z (Asia/Shanghai 2026-12-09 22:19)
+- Tags: Distributed Systems, Debugging, TypeScript
+- Domains: Backend & Architecture, Observability & Perf, Languages & Systems
+- Link: https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error
+- Editor note: A concrete incident walkthrough that explains Temporal's deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.
+
+## Spec-Driven Development With AI: A Hands-on OpenSpec Guide
+- Source: Real Python (Teams)
+- Time: 2026-12-09T14:00:00Z (Asia/Shanghai 2026-12-09 22:00)
+- Tags: AI Engineering, AI Agent, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://realpython.com/sdd-openspec/
+- Editor note: A detailed hands-on guide to spec-driven development with AI coding agents, covering the OpenSpec workflow and when the trade-offs actually pay off.
+
+## Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them
+- Source: PingCAP (Teams)
+- Time: 2026-12-09T09:40:52Z (Asia/Shanghai 2026-12-09 17:40)
+- Tags: System Design, AI Agent, Databases
+- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
+- Link: https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/
+- Editor note: It explains the new million-instance workload shape created by AI agent platforms and details TiDB X's compute-storage and compute-compute separation trade-offs with concrete latency data.
+
+## The Citizen Evaluator: the missing half of the Citizen Developer
+- Source: LangChain (Teams)
+- Time: 2026-12-09T05:04:01Z (Asia/Shanghai 2026-12-09 13:04)
+- Tags: AI Engineering, AI Agent, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/citizen-evaluator-developer
+- Editor note: It argues for a Citizen Evaluator role in agent development and details how SMEs and engineers should split evaluation and observability work, offering transferable AI engineering practice.
+
+## dbshare.town publishes SQLite databases via AT Protocol and Bluesky
+- Source: Simon Willison (Indie)
+- Time: 2026-12-09T04:01:29Z (Asia/Shanghai 2026-12-09 12:01)
+- Tags: Databases, Networking, System Design
+- Domains: Backend & Architecture, Data & Storage, Infra & Cloud Native
+- Link: https://simonwillison.net/2026/Dec/9/dbshare-town/
+- Editor note: A detailed technical walkthrough of how dbshare.town stores SQLite databases on AT Protocol PDS using scoped OAuth, Spaces, and CORS-enabled blob uploads, with useful notes on outsourcing hosting liability.
+
+## Building Twist, a multimodal content understanding platform
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-09T02:00:00Z (Asia/Shanghai 2026-12-09 10:00)
+- Tags: AI Engineering, System Design, LLM
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/
+- Editor note: An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…
 
 ## How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform
 - Source: ClickHouse (Teams)
@@ -19,7 +67,7 @@ Editor notes are in English.
 - Tags: AI Engineering, AI Agent, Testing
 - Domains: AI & Machine Learning, Eng & Security
 - Link: https://engineering.grab.com/part-1-grading-an-analytics-agent
-- Editor note: From Grab. Domain: AI & Machine Learning, Eng & Security. Tags: AI Engineering, AI Agent, Testing.
+- Editor note: Teams across Grab ask an artificial intelligence (AI) agent about fulfilment metrics, and its answers read confidently whether or not they are right. We measure that reliability with an exam written by the analysts who own each topic, a triage rule that routes each failure to the person who can fix it, and a human…
 
 ## Spark is now the best engine for batch and real-time processing
 - Source: Databricks Blog (Teams)
@@ -108,14 +156,6 @@ Editor notes are in English.
 - Domains: Data & Storage, AI & Machine Learning
 - Link: https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/
 - Editor note: For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…
-
-## Building Twist, a multimodal content understanding platform
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-08T17:00:00Z (Asia/Shanghai 2026-12-09 01:00)
-- Tags: AI Engineering, System Design, LLM
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/
-- Editor note: An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…
 
 ## Building a bug-fixing agent that proves its patches and gets better as it learns
 - Source: Google Cloud Blog (Teams)

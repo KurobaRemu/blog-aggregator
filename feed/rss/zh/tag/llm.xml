@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>构建 Twist：一个多模态内容理解平台</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
+      <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
+原题：Building Twist, a multimodal content understanding platform</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>全球模型，本地河流：我们与 WMO 的洪水预报试点</title>
       <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
@@ -50,21 +65,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>构建 Twist：一个多模态内容理解平台</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
-原题：Building Twist, a multimodal content understanding platform</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
       <title>在 NVIDIA Vera Rubin 与 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码 Agent</title>
@@ -335,7 +335,7 @@
       <title>Commitment tuning：无需标注推理过程训练推理模型</title>
       <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
       <guid isPermaLink="true">https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:05:12 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 16:05:00 GMT</pubDate>
       <description xml:lang="zh-CN">Google Research 提出的统一 SFT 与 RLVR 的训练损失族，含理论推导与冷启动/噪声鲁棒性取舍分析，属 AI 工程深度内容。
 原题：Commitment tuning: Training reasoning models without annotated rationales</description>
       <dc:creator>Google Research</dc:creator>
@@ -547,34 +547,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Keyrings 与 TextOrca：保多样性、无失真的水印及更强检测器，并在投机解码下服务</title>
-      <link>https://mistral.ai/news/keyrings-textorca-watermark/</link>
-      <guid isPermaLink="true">https://mistral.ai/news/keyrings-textorca-watermark/</guid>
-      <pubDate>Wed, 02 Dec 2026 10:46:44 GMT</pubDate>
-      <description xml:lang="zh-CN">Mistral 官方技术博客，深入讲解无失真 LLM 水印的采样机制、检测器统计设计与投机解码下的服务效率，含取舍分析和实验对比，属 AI 工程深度内容。
-原题：Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</description>
-      <dc:creator>Mistral AI</dc:creator>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://mistral.ai/news/rss">Mistral AI</source>
-    </item>
-    <item>
-      <title>推出 MolmoWeb 2：用强化学习推进开放视觉网页 Agent</title>
-      <link>https://allenai.org/blog/molmoweb2</link>
-      <guid isPermaLink="true">https://allenai.org/blog/molmoweb2</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Ai2 公开的视觉网页 Agent 技术报告，详述异步 RL 训练、数据构建与安全训练等工程细节，具备可迁移的实践经验。
-原题：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
     </item>
   </channel>
 </rss>

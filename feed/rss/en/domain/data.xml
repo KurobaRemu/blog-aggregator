@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
+      <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
+      <guid isPermaLink="true">https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:40:52 GMT</pubDate>
+      <description xml:lang="en">It explains the new million-instance workload shape created by AI agent platforms and details TiDB X&apos;s compute-storage and compute-compute separation trade-offs with concrete latency data.</description>
+      <dc:creator>PingCAP</dc:creator>
+      <category>System Design</category>
+      <category>AI Agent</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.pingcap.com/feed/">PingCAP</source>
+    </item>
+    <item>
+      <title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title>
+      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
+      <description xml:lang="en">A detailed technical walkthrough of how dbshare.town stores SQLite databases on AT Protocol PDS using scoped OAuth, Spaces, and CORS-enabled blob uploads, with useful notes on outsourcing hosting liability.</description>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Databases</category>
+      <category>Networking</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
+    </item>
     <item>
       <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
       <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
@@ -586,21 +616,6 @@ Original title: 从代码生成到可信交付：美团 AIDE 数据研发 Agent 
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.confluent.io/rss.xml">Confluent</source>
-    </item>
-    <item>
-      <title>Building a software factory on Neon</title>
-      <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
-      <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
-      <description xml:lang="en">A software factory is an agent pipeline that takes requests from Slack, GitHub issues or alerts through fixed stages (plan, build, verify, ship) and turns each one into a PR that an engineer reviews and merges...</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>PostgreSQL</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>
