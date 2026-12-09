@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 系统设计</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SQL：供应链扫描器迎来续集</title>
+      <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
+      <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲述了从线性流水线到湖仓一体语料库的架构重构，包含数据建模、幂等性、覆盖率矩阵等具体工程取舍，属于可迁移的架构设计经验。
+原题：SQL: The Supply Chain Scanner Gets a Sequel</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>系统设计</category>
+      <category>数据工程</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>构建 Twist：一个多模态内容理解平台</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。
+原题：Building Twist, a multimodal content understanding platform</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer</title>
+      <link>https://shopify.engineering/rust</link>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
+      <description xml:lang="zh-CN">Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。
+原题：90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>Rust</category>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>Expedia Group 如何用 Sira 构建、发布与运维 AI Agent</title>
+      <link>https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</link>
+      <guid isPermaLink="true">https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</guid>
+      <pubDate>Tue, 08 Dec 2026 12:01:04 GMT</pubDate>
+      <description xml:lang="zh-CN">Expedia 工程团队详述内部 AI Agent 平台 EGen 的分层架构、开放协议选型与可替换性设计取舍，属于有深度的 AI 工程实践。
+原题：How Expedia Group Builds, Ships and Operates AI Agents with Sira</description>
+      <dc:creator>Expedia</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
+    </item>
+    <item>
+      <title>Pinterest如何在上千个A/B实验中扩展安全指标测量</title>
+      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</link>
+      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</guid>
+      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了Pinterest如何通过共享校准和ML代理分数，在数千个A/B实验中低成本扩展内容安全指标的测量，包含采样、校准和SQL实现的工程取舍细节。
+原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</description>
+      <dc:creator>Pinterest</dc:creator>
+      <category>机器学习</category>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
+    </item>
+    <item>
+      <title>Pinterest 如何在数千个 A/B 实验中扩展安全指标测量</title>
+      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</link>
+      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</guid>
+      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 如何通过共享校准和 ML 代理模型，在数千个 A/B 实验中低成本地扩展内容安全指标的测量，包含采样、校准、分桶估计等深入工程细节，具有可迁移的实践经验。
+原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</description>
+      <dc:creator>Pinterest Engineering</dc:creator>
+      <category>机器学习</category>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
+    </item>
+    <item>
+      <title>用 .NET AI 技术栈为 Jellyfin 添加语义搜索</title>
+      <link>https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</guid>
+      <pubDate>Mon, 07 Dec 2026 18:05:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用 .NET AI 技术栈为 Jellyfin 构建语义搜索插件的架构与实现，涵盖文档抽取、分块、向量存储和模型调用等工程细节，具有可迁移的设计参考价值。
+原题：Add semantic search to Jellyfin with the .NET AI stack</description>
+      <dc:creator>.NET</dc:creator>
+      <category>AI工程</category>
+      <category>搜索与索引</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+    </item>
+    <item>
+      <title>捕捉增量：衡量广告对 Netflix 的影响</title>
+      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
+      <description xml:lang="zh-CN">Netflix 工程博客详解 ghost ads 因果测量框架在实时竞价中的实现与取舍，具备可迁移的实验设计与工程细节。
+原题：To Catch an Uplift: Measuring the Impact of Ads on Netflix</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>系统设计</category>
+      <category>数据工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Copilot Fusion：成本仅为三分之一，登顶编码智能体榜首</title>
+      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了多模型路由系统的工程设计，包括按轮次选择工作流、提示缓存成本约束、策略数据化与健康感知降级，属于有取舍分析的 AI 工程实践。
+原题：Copilot Fusion: #1 among coding agents, at one-third the cost</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>伊斯坦布尔桥模式：用 AWS Local Zones 为生成式 AI 构建 PII 防火墙</title>
+      <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了一套完整的参考架构，用 AWS Local Zone 作为 PII 防火墙，在数据驻留约束下把脱敏后的请求发往区域内的 Bedrock，包含六阶段生命周期、组件选型与成本/延迟实测，属于有深入取舍分析的设计说明。
+原题：The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>系统设计</category>
+      <category>AWS</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>API 设计笔记：避开互斥锁陷阱</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Raymond Chen 的 API 设计笔记，深入讨论了错误状态传递的设计取舍（一次性通知 vs 粘性状态），并类比 Win32 mutex 的 WAIT_ABANDONED，具有可迁移的工程经验。
+原题：API design note: Avoiding the mutex trap</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>并发编程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>LTAP 实践：Lakebase Postgres 现已支持对实时运营数据做实时分析</title>
+      <link>https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</guid>
+      <pubDate>Mon, 07 Dec 2026 14:26:29 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 LTAP 架构的设计取舍，包括基于 MVCC 的强一致读取、计算隔离和基准测试数据，属于有技术深度的架构说明。
+原题：LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>系统设计</category>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>工单系统对 agent 的惊人有效性</title>
+      <link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
+      <pubDate>Mon, 07 Dec 2026 12:25:44 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从工程角度系统分析了工单系统作为 agent 通信与状态管理机制的设计取舍，覆盖 evals/specs、长时任务状态和异步 human-in-the-loop 等实际问题，具有可迁移的架构参考价值。
+原题：The unreasonable effectiveness of ticketing systems for agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>系统设计</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>片段：12 月 5 日</title>
+      <link>https://martinfowler.com/fragments/2026-12-05.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
+      <pubDate>Sat, 05 Dec 2026 14:40:00 GMT</pubDate>
+      <description xml:lang="zh-CN">虽为碎片合集且夹杂非技术评论，但主要内容包含 LLM 辅助开发、测试护栏、系统一致性与 agentic engineering 的可迁移工程洞察。
+原题：Fragments: December 5</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>LLM</category>
+      <category>系统设计</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>面向多租户系统的公平自适应准入控制</title>
+      <link>https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</guid>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解多租户 RPC 框架中的自适应准入控制设计、公平性与过载保护，并给出生产事故数据。
+原题：Fair and adaptive admission control for multi-tenant systems</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>系统设计</category>
+      <category>Kubernetes</category>
+      <category>容量与高可用</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>重新思考面向 Agent 的流式传输</title>
+      <link>https://neon.com/blog/rethinking-streaming-for-agents</link>
+      <guid isPermaLink="true">https://neon.com/blog/rethinking-streaming-for-agents</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 agent 流式输出在连接中断、多读者和长时运行场景下的工程缺陷，并提出可寻址、可重放的 Durable Streams 协议设计，属于有技术细节的架构取舍分析。
+原题：Rethinking streaming for agents</description>
+      <dc:creator>Neon</dc:creator>
+      <category>系统设计</category>
+      <category>实时通信</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
+      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
+      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
+      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
+原题：★ I built a shared pixel canvas with Laravel Rust</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>实时通信</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://freek.dev/feed">Freek Van der Herten</source>
+    </item>
+    <item>
+      <title>在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载</title>
+      <link>https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:10:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 LPU 确定性编译调度架构及其在量子纠错解码上的延迟与精度取舍，包含与 CPU/GPU/FPGA 的量化对比，属于有工程细节的架构与性能分析。
+原题：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>在 Neon 上构建软件工厂</title>
+      <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
+      <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细描述了基于 Neon 分支与 Postgres 状态构建多阶段 AI Agent 流水线的架构设计，包含编排器、分支隔离、检查点回滚、权限与成本控制等可迁移的工程取舍。
+原题：Building a software factory on Neon</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>PostgreSQL</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+  </channel>
+</rss>

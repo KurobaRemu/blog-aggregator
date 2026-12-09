@@ -74,24 +74,122 @@
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
   Content-Type: application/rss+xml; charset=utf-8
 
-/feed/rss/*
+/feed/rss/zh.xml
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
   Content-Type: application/rss+xml; charset=utf-8
 
-/feed/atom/*
+/feed/rss/en.xml
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/atom/zh.xml
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
 
-/feed/json/*
+/feed/atom/en.xml
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
 
-/opml/*
+/feed/json/zh.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/feed/json/en.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/feed/rss/zh/domain/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/rss/zh/type/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/rss/zh/tag/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/rss/zh/primary/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/json/zh/domain/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/feed/json/zh/type/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/feed/json/zh/tag/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/feed/rss/en/domain/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/rss/en/type/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/rss/en/tag/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/rss/en/primary/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed/json/en/domain/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/feed/json/en/type/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/feed/json/en/tag/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/opml/curated-zh.opml
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
   Content-Type: application/xml; charset=utf-8
 
-/digest/*.json
+/opml/curated-en.opml
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/xml; charset=utf-8
+
+/opml/sources.opml
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/xml; charset=utf-8
+
+/opml/sources-en.opml
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/xml; charset=utf-8
+
+/digest/fresh.json
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
 
-/digest/*.md
+/digest/feeds.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/digest/sources.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/digest/taxonomy.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/digest/window/*.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/digest/window/*.md
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: text/plain; charset=utf-8
+
+/digest/domain/*.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/digest/domain/*.md
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: text/plain; charset=utf-8
+
+/digest/tag/*.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/digest/tag/*.md
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
   Content-Type: text/plain; charset=utf-8
 
@@ -103,11 +201,19 @@
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
   Content-Type: text/plain; charset=utf-8
 
+/daily/latest.en.md
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: text/plain; charset=utf-8
+
 /weekly/latest.json
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
   Content-Type: application/json; charset=utf-8
 
 /weekly/latest.md
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: text/plain; charset=utf-8
+
+/weekly/latest.en.md
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
   Content-Type: text/plain; charset=utf-8
 

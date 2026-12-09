@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · Android</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/android.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Porter 如何借助 ProfilingManager 将用户感知 ANR 降低 56%、内存占用降低 35%</title>
+      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Porter 在生产环境中使用 ProfilingManager 采集堆转储和系统 trace，并给出 ANR、OOM、内存占用等指标的量化改善，属于有深入技术细节的移动端性能优化实践。
+原题：How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>Android 17 QPR2 已在 AOSP 上线</title>
+      <link>https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">虽然以 AOSP 发布为引子，但文章详述 Android QPR2 的内存预算、进程退出诊断、ANR 元数据和运行时行为变化，对移动端工程有可迁移实践价值。
+原题：Android 17 QPR2 is live in AOSP</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>前端工程</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>Kotlin 2.5.0 及以后的值类</title>
+      <link>https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</link>
+      <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:35:32 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入说明了 Kotlin value classes 的语义约束、编译生成差异、迁移策略以及与 JVM Valhalla 的性能关系，属于有技术深度的语言与运行时设计内容。
+原题：Value classes in Kotlin 2.5.0 and beyond</description>
+      <dc:creator>Kotlin</dc:creator>
+      <category>Android</category>
+      <category>Java</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://blog.jetbrains.com/kotlin/feed/">Kotlin</source>
+    </item>
+  </channel>
+</rss>

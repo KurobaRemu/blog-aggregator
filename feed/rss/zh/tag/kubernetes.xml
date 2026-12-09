@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · Kubernetes</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/kubernetes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>面向多租户系统的公平自适应准入控制</title>
+      <link>https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</guid>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解多租户 RPC 框架中的自适应准入控制设计、公平性与过载保护，并给出生产事故数据。
+原题：Fair and adaptive admission control for multi-tenant systems</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>系统设计</category>
+      <category>Kubernetes</category>
+      <category>容量与高可用</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>GKE 客户如何用 Managed Lustre 在 AI 训练和推理中保持加速器高利用率</title>
+      <link>https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">虽是云厂商博客且带宣传语气，但文章分析了GKE上AI训练/推理的I/O瓶颈、本地NVMe与共享Lustre存储的架构取舍及checkpoint/KV cache实践，具备工程参考价值。
+原题：How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>Kubernetes</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>如何在硬件交付前验证 AI 工厂软件栈</title>
+      <link>https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</guid>
+      <pubDate>Thu, 03 Dec 2026 17:56:44 GMT</pubDate>
+      <description xml:lang="zh-CN">深入介绍用 Mokka 在无 GPU 硬件下模拟 GPU 栈并配合 DSX Air 做拓扑与故障演练的工程实践，细节充分可迁移。
+原题：How to Validate an AI Factory Software Stack Ahead of Hardware Delivery</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>Kubernetes</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+  </channel>
+</rss>

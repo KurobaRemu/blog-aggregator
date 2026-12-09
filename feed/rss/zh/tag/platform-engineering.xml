@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 平台工程</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/platform-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Raspberry Pi 5 终于可以休眠了</title>
+      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。
+原题：The Raspberry Pi 5 can FINALLY go to sleep</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Linux</category>
+      <category>性能优化</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>IBM 如何在企业规模上实现 IAM 访问密钥治理自动化</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:59:46 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 IBM 在多账号 AWS 环境下自动化 IAM 访问密钥治理的架构设计、分阶段通知与强制执行策略及异常管理，属于有深入工程细节的实践说明。
+原题：How IBM automated IAM access key governance at enterprise scale</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AWS</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>将全球 GPU 算力编织成一张网络</title>
+      <link>https://www.primeintellect.ai/blog/prime-edge</link>
+      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了跨云 GPU 集群组网的工程取舍，涵盖反向隧道、无状态对称拓扑、预热连接与流量调度等架构细节，属于可迁移的基础设施设计经验。
+原题：Wiring Global GPU Compute Into One Fabric</description>
+      <dc:creator>Prime Intellect</dc:creator>
+      <category>网络与协议</category>
+      <category>分布式系统</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+    </item>
+    <item>
+      <title>用 NixOS 与 Nix Flakes 构建身份提供者</title>
+      <link>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</link>
+      <guid isPermaLink="true">https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了用 NixOS 与 Nix Flakes 自建身份提供者的架构选型、安全取舍与可复现部署实践，具备可迁移的工程细节。
+原题：An Identity Provider with Nixos and Nix Flakes</description>
+      <dc:creator>Marco Pivetta</dc:creator>
+      <category>平台工程</category>
+      <category>安全</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://ocramius.github.io/atom.xml">Marco Pivetta</source>
+    </item>
+    <item>
+      <title>Windows 的“POSIX 风格删除”是什么意思，如何启用它？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入解释了 Windows POSIX 风格删除的 API、句柄语义、目录项移除与磁盘空间延迟回收，具有系统工程参考价值。
+原题：What does Windows “posix-style delete” mean, and how do I get it?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>平台工程</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>Vercel 对 NSA 后量子密码指南的响应</title>
+      <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 Vercel 在入站/出站 TLS、证书与 OIDC 令牌上落地后量子密码的具体工程方案与迁移取舍，具备可迁移的安全工程细节。
+原题：Vercel’s response to the NSA guidance on post-quantum cryptography</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+  </channel>
+</rss>

@@ -3,7 +3,7 @@
   <channel>
     <title>Engineering Blogs · Frontend &amp; Mobile</title>
     <link>https://blog-aggregator.pages.dev/en/</link>
-    <description>Filtered engineering blogs, keep only. Editor notes and item text are in Chinese (zh-CN). Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
     <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
     <ttl>360</ttl>
@@ -13,7 +13,7 @@
       <link>https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</guid>
       <pubDate>Tue, 08 Dec 2026 19:16:02 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 React 状态比较与 bail-out 内部机制，包含 Object.is 语义、eager 与 render-phase bail-out 的取舍分析，属于有技术深度的前端工程文章。</description>
+      <description xml:lang="en">Calling setState with the same value can still re-run your component. See how React compares state with Object.is, when it bails out, and how to avoid renders. Continue reading Why React setState with the Same Value Still Renders on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>Frontend</category>
       <category>React</category>
@@ -27,7 +27,7 @@
       <link>https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</link>
       <guid isPermaLink="true">https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 AI agent 抓取网页时的真实行为差异（不执行 JS、Markdown 转换、读取预算），并给出可迁移的检测清单与工程取舍，属于 AI 工程实践。</description>
+      <description xml:lang="en">Agent Visibility Check, a free scanner from Evil Martians, scores how well ChatGPT, Claude, and coding agents can read your page: ten checks in the priority order our own server logs gave us, and a fix prompt for every failed one. It also runs as an API and an MCP server.</description>
       <dc:creator>Evil Martians</dc:creator>
       <category>AI Engineering</category>
       <category>LLM</category>
@@ -41,7 +41,7 @@
       <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
       <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了用 Claude Code 构建语音转写 Web 应用，并详细说明了通过检测停顿、分段重处理来实现实时转写的工程技巧，具有可迁移的 AI 工程实践价值。</description>
+      <description xml:lang="en">Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…</description>
       <dc:creator>Simon Willison</dc:creator>
       <category>AI Engineering</category>
       <category>LLM</category>
@@ -55,7 +55,7 @@
       <link>https://langfuse.com/blog/2026-11-20-design-system</link>
       <guid isPermaLink="true">https://langfuse.com/blog/2026-11-20-design-system</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了面向 AI Agent 编码场景的组件 API 设计取舍，包含具体代码示例与设计原则，属于可迁移的前端工程实践经验。</description>
+      <description xml:lang="en">From Langfuse. Domain: AI &amp; Machine Learning, Frontend &amp; Mobile, Eng &amp; Security. Tags: Frontend, AI Engineering, Software Engineering.</description>
       <dc:creator>Langfuse</dc:creator>
       <category>Frontend</category>
       <category>AI Engineering</category>
@@ -69,7 +69,7 @@
       <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
       <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Porter 在生产环境中使用 ProfilingManager 采集堆转储和系统 trace，并给出 ANR、OOM、内存占用等指标的量化改善，属于有深入技术细节的移动端性能优化实践。</description>
+      <description xml:lang="en">Before ProfilingManager, identifying subtle memory leaks caused by third-party frameworks or edge-case lifecycle behaviors often required weeks of manual trial and error.</description>
       <dc:creator>Android</dc:creator>
       <category>Android</category>
       <category>Performance</category>
@@ -83,7 +83,7 @@
       <link>https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</link>
       <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以真实 A/B 测试和真实用户数据量化第三方脚本与追踪对 Web 性能的影响，并给出取舍决策与优化路径，属于可迁移的性能工程实践。</description>
+      <description xml:lang="en">Part 2 of our web performance series: a bot-detection script, our tag manager and a cookie banner, and what each one cost the people using our pages.</description>
       <dc:creator>Trivago</dc:creator>
       <category>Web Performance</category>
       <category>Performance</category>
@@ -97,7 +97,7 @@
       <link>https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss</guid>
       <pubDate>Sat, 05 Dec 2026 20:06:03 GMT</pubDate>
-      <description xml:lang="zh-CN">文章主题聚焦从 Figma 到生产的 WCAG 合规组件工程化，属于前端无障碍与设计系统实践，非营销内容。</description>
+      <description xml:lang="en">null Continue reading From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>Frontend</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
@@ -108,7 +108,7 @@
       <link>https://engineering.grab.com/art-of-sending-less</link>
       <guid isPermaLink="true">https://engineering.grab.com/art-of-sending-less</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于生产流量分析，深入说明了 API 响应归一化、客户端兼容重建与回退机制，属于有可迁移经验的移动端性能优化工程文章。</description>
+      <description xml:lang="en">Introduction We handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: how much data were we sending more than once? In some merchant-menu responses, multiple items shared the same size…</description>
       <dc:creator>Grab</dc:creator>
       <category>API Design</category>
       <category>Performance</category>
@@ -123,7 +123,7 @@
       <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
       <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
       <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于 DOM 规范解释 addEventListener 的重复监听器去重行为，并给出可迁移的注册与清理实践。</description>
+      <description xml:lang="en">Can&apos;t do it twice, but what if you want to? The post Fun fact: HTML DOM addEventListener discards duplicates appeared first on The Old New Thing .</description>
       <dc:creator>Raymond Chen</dc:creator>
       <category>Frontend</category>
       <category>JavaScript</category>
@@ -136,7 +136,7 @@
       <link>https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss</guid>
       <pubDate>Fri, 04 Dec 2026 06:15:39 GMT</pubDate>
-      <description xml:lang="zh-CN">文章聚焦 JavaScript 浏览器存储的选型与取舍，属于可迁移的前端工程实践主题。</description>
+      <description xml:lang="en">null Continue reading Choosing the Right Browser Storage for JavaScript Applications: localStorage, sessionStorage, and IndexedDB on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>JavaScript</category>
       <category>Frontend</category>
@@ -149,7 +149,7 @@
       <link>https://www.sitepoint.com/your-back-button-is-breaking-accessibility-restoring-focus-when-users-return-to-a-product-grid/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/your-back-button-is-breaking-accessibility-restoring-focus-when-users-return-to-a-product-grid/?utm_source=rss</guid>
       <pubDate>Fri, 04 Dec 2026 02:19:33 GMT</pubDate>
-      <description xml:lang="zh-CN">文章聚焦返回导航后恢复焦点的无障碍问题，属于有可迁移价值的前端工程实践。</description>
+      <description xml:lang="en">null Continue reading Your Back Button Is Breaking Accessibility: Restoring Focus When Users Return to a Product Grid on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>Frontend</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
@@ -160,7 +160,7 @@
       <link>https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</guid>
       <pubDate>Thu, 03 Dec 2026 15:31:31 GMT</pubDate>
-      <description xml:lang="zh-CN">聚焦 Web 表单条件逻辑上线前检查，属于可迁移的前端工程实践经验。</description>
+      <description xml:lang="en">null Continue reading 7 Checks Developers Should Make Before Shipping Conditional Logic in Web Forms on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>JavaScript</category>
       <category>Frontend</category>
@@ -173,7 +173,7 @@
       <link>https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</guid>
       <pubDate>Thu, 03 Dec 2026 11:13:49 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 WebGPU/TSL 下程序化纹理 shader 的构建，包含 Voronoi、hatching、grain 等可迁移实现细节。</description>
+      <description xml:lang="en">How the ink shader behind the Propagande portfolio is built in TSL on WebGPU, from drifting Voronoi shapes to hatching, grain and gradient maps.</description>
       <dc:creator>Codrops</dc:creator>
       <category>Networking</category>
       <category>Frontend</category>
@@ -186,7 +186,7 @@
       <link>https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</link>
       <guid isPermaLink="true">https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽然以 AOSP 发布为引子，但文章详述 Android QPR2 的内存预算、进程退出诊断、ANR 元数据和运行时行为变化，对移动端工程有可迁移实践价值。</description>
+      <description xml:lang="en">Transparent access to platform code empowers developers, device makers, and the broader Android community to inspect how the OS works, debug edge cases with confidence, and build innovative experiences across an open ecosystem.</description>
       <dc:creator>Android</dc:creator>
       <category>Android</category>
       <category>Frontend</category>
@@ -200,7 +200,7 @@
       <link>https://shopify.engineering/bfcm-skate-game</link>
       <guid isPermaLink="true">https://shopify.engineering/bfcm-skate-game</guid>
       <pubDate>Wed, 02 Dec 2026 16:22:01 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带活动宣传色彩，但主体提供了浏览器3D游戏在WebGPU渲染、物理、阴影、资源压缩、移动端性能和多人同步方面的深入工程细节与可迁移经验。</description>
+      <description xml:lang="en">We built a skate park around Shopify’s BFCM globe. Here’s how we squeezed a multiplayer browser game into less than 20 MB.</description>
       <dc:creator>Shopify Engineering</dc:creator>
       <category>Frontend</category>
       <category>Performance</category>
@@ -213,7 +213,7 @@
       <link>https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</link>
       <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</guid>
       <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕 Win32 对话框不保留资源 ID 的限制，给出 DialogBoxParam、SetProp 和隐藏自定义控件等具体可迁移实现技巧。</description>
+      <description xml:lang="en">Stashing information in a hidden control. The post The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs appeared first on The Old New Thing .</description>
       <dc:creator>Raymond Chen</dc:creator>
       <category>API Design</category>
       <category>Frontend</category>
@@ -226,7 +226,7 @@
       <link>https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/</guid>
       <pubDate>Wed, 02 Dec 2026 13:47:58 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一个基于 Three.js、GLSL 的实时渲染案例研究，聚焦油画效果在运动中的稳定性实现，具备可迁移的 shader 工程经验。</description>
+      <description xml:lang="en">How one frozen second let a real-time oil painting hold steady in motion, built with Three.js and GLSL.</description>
       <dc:creator>Codrops</dc:creator>
       <category>Frontend</category>
       <category>Compilers &amp; Runtimes</category>
@@ -239,7 +239,7 @@
       <link>https://www.hostinger.com/blog/ai-coding-agents-parallel/</link>
       <guid isPermaLink="true">https://www.hostinger.com/blog/ai-coding-agents-parallel/</guid>
       <pubDate>Wed, 02 Dec 2026 13:33:47 GMT</pubDate>
-      <description xml:lang="zh-CN">文章讲述并行 AI coding agents 在大规模组件迁移中的故障排查、隔离验证与恢复流程，包含可迁移的工程实践经验。</description>
+      <description xml:lang="en">It was October 23 when the machine went down. One of the agents had asked for something small. One dev dependency. One npm i. The kind of job you don&apos;t think twice about. Ha… The post Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests appeared first on Hostinger Blog .</description>
       <dc:creator>Hostinger</dc:creator>
       <category>AI Agent</category>
       <category>Debugging</category>
@@ -254,7 +254,7 @@
       <link>https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</link>
       <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</guid>
       <pubDate>Wed, 02 Dec 2026 11:35:32 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入说明了 Kotlin value classes 的语义约束、编译生成差异、迁移策略以及与 JVM Valhalla 的性能关系，属于有技术深度的语言与运行时设计内容。</description>
+      <description xml:lang="en">Kotlin 2.5.0 brings a long-awaited feature: full value classes! They are available in the Alpha stage, and in this blog post we’ll explain what full value classes are, how they compare to data classes, and how they connect to Project Valhalla on the JVM. Full value classes represent the next step towards ergonomic…</description>
       <dc:creator>Kotlin</dc:creator>
       <category>Android</category>
       <category>Java</category>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Engineering Blogs · AWS</title>
+    <link>https://blog-aggregator.pages.dev/en/</link>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/aws.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How IBM automated IAM access key governance at enterprise scale</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:59:46 GMT</pubDate>
+      <description xml:lang="en">IBM&apos;s Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AWS</category>
+      <category>Security</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 1</title>
+      <link>https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:51:17 GMT</pubDate>
+      <description xml:lang="en">Consolidating multiple SQL Server instances onto one Amazon RDS for SQL Server instance cuts licensing costs but introduces collation conflicts. Part 1 of this two-part series explains why these conflicts occur, reproduces them in a hands-on lab, and shows how to choose the right server collation before you migrate.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 2</title>
+      <link>https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:51:16 GMT</pubDate>
+      <description xml:lang="en">Collation conflicts are a common blocker when you consolidate SQL Server databases onto Amazon RDS for SQL Server. In this second post of the series, you fix those conflicts with five strategies, from quick workarounds to permanent column realignment, then measure their performance impact and verify the result.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>SQL</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>How Meltwater boosted Elasticsearch performance with AWS Graviton4</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:58:41 GMT</pubDate>
+      <description xml:lang="en">Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>Search &amp; Indexing</category>
+      <category>AWS</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</title>
+      <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
+      <description xml:lang="en">Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>System Design</category>
+      <category>AWS</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+  </channel>
+</rss>

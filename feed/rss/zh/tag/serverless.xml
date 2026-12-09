@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · Serverless</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/serverless.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 Amazon MSK 和 AWS Lambda 退役你的 Kafka 消费循环</title>
+      <link>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:43:57 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入对比了自建 Kafka 消费循环与 MSK+Lambda 托管方案的工程取舍，并揭示事件源映射的静默失败、重试语义和网络配置陷阱，具备可迁移的实践经验。
+原题：Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>事件驱动</category>
+      <category>Serverless</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+  </channel>
+</rss>

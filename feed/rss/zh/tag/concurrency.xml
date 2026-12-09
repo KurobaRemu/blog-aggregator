@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 并发编程</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/concurrency.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>API 设计笔记：避开互斥锁陷阱</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Raymond Chen 的 API 设计笔记，深入讨论了错误状态传递的设计取舍（一次性通知 vs 粘性状态），并类比 Win32 mutex 的 WAIT_ABANDONED，具有可迁移的工程经验。
+原题：API design note: Avoiding the mutex trap</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>并发编程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>用形式化方法与属性测试修复一个 Bug</title>
+      <link>https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章用 P 语言形式化建模并发 bug，并结合 Go 属性测试防止回归，属于有深入技术细节的调试与测试工程实践。
+原题：Fixing a Bug with Formal Methods and Property-Based Testing</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>调试</category>
+      <category>测试工程</category>
+      <category>并发编程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
+    </item>
+  </channel>
+</rss>

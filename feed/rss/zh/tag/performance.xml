@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 性能优化</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Spark 现已成为批处理与实时处理的最佳引擎</title>
+      <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Databricks 工程博客深入讲解 Spark 实时模式的架构改进、异步进度跟踪与基准测试对比，包含延迟优化细节和取舍分析，属于有技术深度的流处理工程文章。
+原题：Spark is now the best engine for batch and real-time processing</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>流处理</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>以 50 倍能效运行全球公里级天气模拟</title>
+      <link>https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 AI 模拟器如何通过 roofline 模型将内存受限的物理求解器转为计算密集型矩阵乘法，实现 50 倍能效提升，包含架构设计与性能取舍细节。
+原题：Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>在 NVIDIA Vera Rubin 与 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码 Agent</title>
+      <link>https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:33:42 GMT</pubDate>
+      <description xml:lang="zh-CN">NVIDIA 工程团队详述 Ergo 大模型在 Blackwell/Vera Rubin 上的推理优化细节，包括混合注意力、稀疏专家通信与投机解码，属于有深度的 AI 工程实践。
+原题：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer</title>
+      <link>https://shopify.engineering/rust</link>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
+      <description xml:lang="zh-CN">Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。
+原题：90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>Rust</category>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>为 Rubin 重新编程内核</title>
+      <link>https://modal.com/blog/reprogramming-rubin</link>
+      <guid isPermaLink="true">https://modal.com/blog/reprogramming-rubin</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入分析 Rubin GPU 内核编程的硬件特性、die locality 与 megakernel 同步机制，属于有工程细节的 AI 基础设施性能优化文章。
+原题：Reprogramming kernels for Rubin</description>
+      <dc:creator>Modal</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>Raspberry Pi 5 终于可以休眠了</title>
+      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。
+原题：The Raspberry Pi 5 can FINALLY go to sleep</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Linux</category>
+      <category>性能优化</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>利用向量优化加速湖仓中的向量搜索</title>
+      <link>https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Databricks 工程博客介绍湖仓内向量索引加速 ANN 搜索的设计与实现，包含批量向量检索的取舍分析和 SQL 示例，属于 AI 工程与数据库交叉的深入技术内容。
+原题：Accelerating Vector Search in the Lakehouse with Vector Optimization</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Amazon Aurora PostgreSQL 与 Amazon RDS for PostgreSQL 中的并行查询，第 2 部分：挑战、监控与最佳实践</title>
+      <link>https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:50 GMT</pubDate>
+      <description xml:lang="zh-CN">深入分析 Aurora/RDS PostgreSQL 并行查询在生产中的计划翻转、资源放大与监控调优取舍，具备可迁移的工程实践细节。
+原题：Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>理解 Amazon Aurora PostgreSQL 与 Amazon RDS for PostgreSQL 中的并行查询：第 1 部分</title>
+      <link>https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:33 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 PostgreSQL 并行查询的执行机制、计划节点与资源取舍，属于数据库内核与性能调优的工程内容。
+原题：Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Meltwater 如何借助 AWS Graviton4 提升 Elasticsearch 性能</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:58:41 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细描述了 Elasticsearch 集群从 Intel I3en 迁移到 Graviton4 I8ge 的架构分层、基准测试、分阶段迁移与性能对比，属于有深入技术细节的基础设施迁移实践。
+原题：How Meltwater boosted Elasticsearch performance with AWS Graviton4</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>搜索与索引</category>
+      <category>AWS</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>vLLM-Omni 中的 MixFusion：面向扩散服务混合分辨率批处理</title>
+      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 vLLM-Omni 中混合分辨率扩散请求的 chunk 批处理设计与实测取舍，属于 AI 工程性能优化实践。
+原题：MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>vLLM Sleep 现在把整块 GPU 交给训练器，仅剩 3 MiB</title>
+      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 vLLM 睡眠态 GPU 显存回收的工程细节，含逐项优化、取舍与实测数据，属可迁移的系统性能实践。
+原题：vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Porter 如何借助 ProfilingManager 将用户感知 ANR 降低 56%、内存占用降低 35%</title>
+      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Porter 在生产环境中使用 ProfilingManager 采集堆转储和系统 trace，并给出 ANR、OOM、内存占用等指标的量化改善，属于有深入技术细节的移动端性能优化实践。
+原题：How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>trivago 的 Web 性能之旅，第二部分：第三方脚本与追踪</title>
+      <link>https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以真实 A/B 测试和真实用户数据量化第三方脚本与追踪对 Web 性能的影响，并给出取舍决策与优化路径，属于可迁移的性能工程实践。
+原题：The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>Web性能</category>
+      <category>性能优化</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
+    </item>
+    <item>
+      <title>TinyGo 的冒险：//go:inline</title>
+      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
+      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
+      <description xml:lang="zh-CN">深入分析 TinyGo 中 //go:inline 编译指示与优化级别对 LLVM 内联决策的影响，属于编译器与运行时层面的技术细节文章。
+原题：Avent of TinyGo: //go:inline</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Go</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
+    <item>
+      <title>Python 计时函数：监控代码的三种方式</title>
+      <link>https://realpython.com/python-timer/</link>
+      <guid isPermaLink="true">https://realpython.com/python-timer/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">介绍用类、上下文管理器和装饰器实现代码计时，属于可迁移的 Python 性能测量实践。
+原题：Python Timer Functions: Three Ways to Monitor Your Code</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>少发送的艺术：在不破坏客户端的前提下缩减移动端 API 载荷</title>
+      <link>https://engineering.grab.com/art-of-sending-less</link>
+      <guid isPermaLink="true">https://engineering.grab.com/art-of-sending-less</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于生产流量分析，深入说明了 API 响应归一化、客户端兼容重建与回退机制，属于有可迁移经验的移动端性能优化工程文章。
+原题：The art of sending less: reducing mobile API payloads without breaking clients</description>
+      <dc:creator>Grab</dc:creator>
+      <category>API设计</category>
+      <category>性能优化</category>
+      <category>Web性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="http://engineering.grab.com/feed.xml">Grab</source>
+    </item>
+    <item>
+      <title>使用 NVIDIA Tensor Flop Utilization 大规模衡量 GPU 计算效率</title>
+      <link>https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章提出基于 GPU 遥测的 TFU 指标替代 MFU，包含大规模验证数据与工程取舍分析，属于有深度的 AI 工程实践。
+原题：Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Ash：面向边缘设备打造的领先 Physical AI 模型</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将 VLA 机器人模型压缩至边缘设备的技术方案，包含模型压缩、重训练、微调流程及多硬件平台的延迟与内存实测数据，属于有深入细节的 AI 工程实践。
+原题：Ash: a leading Physical AI model built for the edge</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>vLLM 上的 Qwen4-35B-A3B：Day-0 支持</title>
+      <link>https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">vLLM 官方博客深入讲解 Qwen4 模型在 vLLM 上的架构适配、NVFP4 稀疏注意力、主机内存 N-gram 表、MTP 投机解码与零误差 RL 等工程细节，属于有取舍分析的 AI 工程实践。
+原题：Qwen4-35B-A3B on vLLM: Day-0 Support</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>在单个内核中结合 Tile 代码与 SIMT 库调用：NVIDIA CUDA Tile 实践</title>
+      <link>https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">NVIDIA 官方技术博客，深入讲解 CUDA Tile 与 SIMT 库互操作的编译期实现机制、tilelib 选择逻辑，并给出多 GPU FFT 与表面重建的实测性能数据，属于有工程细节的 AI/GPU 工程实践。
+原题：Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>跟随 WAL：从 Postgres 到 ClickHouse、Snowflake 与 Databricks 的分析链路</title>
+      <link>https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</guid>
+      <pubDate>Thu, 03 Dec 2026 17:24:32 GMT</pubDate>
+      <description xml:lang="zh-CN">深入对比 Postgres WAL 到分析引擎的复制架构与延迟基准，含设计取舍与实测数据，属可迁移的工程实践。
+原题：Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>数据工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>使用 AlloyDB ScaNN 降低 PostgreSQL 向量索引内存占用</title>
+      <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">虽来自云厂商博客并带宣传语气，但文章深入讨论了 PostgreSQL 向量索引的内存瓶颈、PCA/SQ8 压缩机制及大规模 ANN 搜索性能取舍。
+原题：Flattening PostgreSQL vector index memory with AlloyDB ScaNN</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>搜索与索引</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>FastFrames：交互级延迟的视频生成</title>
+      <link>https://machinelearning.apple.com/research/fastframes-video-generation</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/fastframes-video-generation</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该文是 Apple 的 AI 工程论文，深入剖析视频扩散模型推理流水线的延迟瓶颈，并给出可迁移的工程优化取舍，属于有技术细节的 AI 工程实践。
+原题：FastFrames: Video Generation at Interactive Latency</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>探秘 Shopify 2026 BFCM 滑板游戏</title>
+      <link>https://shopify.engineering/bfcm-skate-game</link>
+      <guid isPermaLink="true">https://shopify.engineering/bfcm-skate-game</guid>
+      <pubDate>Wed, 02 Dec 2026 16:22:01 GMT</pubDate>
+      <description xml:lang="zh-CN">虽带活动宣传色彩，但主体提供了浏览器3D游戏在WebGPU渲染、物理、阴影、资源压缩、移动端性能和多人同步方面的深入工程细节与可迁移经验。
+原题：Shopify’s 2026 BFCM skate game</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>前端工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载</title>
+      <link>https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:10:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 LPU 确定性编译调度架构及其在量子纠错解码上的延迟与精度取舍，包含与 CPU/GPU/FPGA 的量化对比，属于有工程细节的架构与性能分析。
+原题：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+  </channel>
+</rss>

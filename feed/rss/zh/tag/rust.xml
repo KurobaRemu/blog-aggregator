@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · Rust</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/rust.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer</title>
+      <link>https://shopify.engineering/rust</link>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
+      <description xml:lang="zh-CN">Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。
+原题：90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>Rust</category>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>Rust 中的整数也可以拥有方法</title>
+      <link>https://freek.dev/3258-integers-can-have-methods-in-rust</link>
+      <guid isPermaLink="true">https://freek.dev/3258-integers-can-have-methods-in-rust</guid>
+      <pubDate>Mon, 07 Dec 2026 15:34:36 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过 Rust 中整数方法调用的具体案例，深入讲解了 trait 为内置类型实现方法、宏生成实现以及 prelude 导入机制，属于有技术细节的语言特性解析。
+原题：★ Integers can have methods in Rust</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>类型系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://freek.dev/feed">Freek Van der Herten</source>
+    </item>
+    <item>
+      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
+      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
+      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
+      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
+原题：★ I built a shared pixel canvas with Laravel Rust</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>实时通信</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://freek.dev/feed">Freek Van der Herten</source>
+    </item>
+    <item>
+      <title>2026 年，Rust 仍说服不了我</title>
+      <link>https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</link>
+      <guid isPermaLink="true">https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:07 GMT</pubDate>
+      <description xml:lang="zh-CN">文章虽有主观色彩，但围绕业务应用中的 Rust/Ruby 选型、编译时间、性能内存和 AI 编码反馈成本做了工程取舍分析。
+原题：I&apos;m not convinced by Rust in 2026</description>
+      <dc:creator>Arkency</dc:creator>
+      <category>Rust</category>
+      <category>Ruby</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.arkency.com/feed.xml">Arkency</source>
+    </item>
+    <item>
+      <title>TreeWalker：避免跨行和跨树的冗余工作</title>
+      <link>https://shopify.engineering/treewalker</link>
+      <guid isPermaLink="true">https://shopify.engineering/treewalker</guid>
+      <pubDate>Wed, 02 Dec 2026 14:22:05 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解树集成推理中复用固定特征和重复决策的 Rust 实现及加速效果，属于有细节的 AI 工程性能优化实践。
+原题：TreeWalker: Avoiding redundant work across rows and trees</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+  </channel>
+</rss>

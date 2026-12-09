@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Engineering Blogs · Security</title>
+    <link>https://blog-aggregator.pages.dev/en/</link>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Did Google Break Their Hardware Security Keys?</title>
+      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
+      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
+      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
+      <description xml:lang="en">I think Google may have changed something about their hardware security key login flow in the last week, rendering my Titan Security Key v2 unusable and locking me out of my phone. I have a Google Pixel phone. The screen started turning fuzzy green, which is apparently a common hardware fault on these models. I had it…</description>
+      <dc:creator>Kyle Kingsbury</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
+    </item>
+    <item>
+      <title>SQL: The Supply Chain Scanner Gets a Sequel</title>
+      <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
+      <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
+      <description xml:lang="en">IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>A patching playbook built from 500+ merged fixes</title>
+      <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">From Trail of Bits. Domain: Eng &amp; Security. Tags: Security, Software Engineering, Testing.</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>Security</category>
+      <category>Software Engineering</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>Third-Party Extension Repositories for DuckDB</title>
+      <link>https://duckdb.org/2026/12/08/create-extension-repository.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/08/create-extension-repository.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide. Custom extension repositories can be served from HTTPS, HTTP, S3, or local paths.</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>Databases</category>
+      <category>Security</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>Goldilocks and Solinas Primes</title>
+      <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:05:48 GMT</pubDate>
+      <description xml:lang="en">The original Goldilocks prime Mark Hamburg called the prime number p = 2448 − 2224 − 1 the Goldilocks prime for two reasons. First, the number has the form of the polynomial whose root defines the golden ratio φ² − φ − 1. Second, the elliptic curve he designed for encryption, Ed448, has a base field of order […] The…</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>Security</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right</title>
+      <link>https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:47:39 GMT</pubDate>
+      <description xml:lang="en">From Stack Overflow. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Security, Software Engineering.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>How IBM automated IAM access key governance at enterprise scale</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:59:46 GMT</pubDate>
+      <description xml:lang="en">IBM&apos;s Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AWS</category>
+      <category>Security</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>Access control with Trusted Language Extensions for PostgreSQL</title>
+      <link>https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:22:25 GMT</pubDate>
+      <description xml:lang="en">On Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL, you can&apos;t edit pg_hba.conf to decide which users connect from which networks. This post shows how to enforce the same per-user, per-network rules with the clientauth hook in Trusted Language Extensions for PostgreSQL (pg_tle), with denylist and allowlist…</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</title>
+      <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
+      <description xml:lang="en">Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>System Design</category>
+      <category>AWS</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</title>
+      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
+      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
+      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
+      <description xml:lang="en">Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through an extremely tedious reverse engineering project that would have otherwise been way too crazy to work on (even by my standards), and in the process discovered what I believe are two GPL violations. If you don’t enjoy reading…</description>
+      <dc:creator>Doug Brown</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.downtowndougbrown.com/feed/">Doug Brown</source>
+    </item>
+    <item>
+      <title>The Clock Starts Before Day Zero</title>
+      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
+      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
+      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
+      <dc:creator>Jerry Gamblin</dc:creator>
+      <category>Security</category>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
+    </item>
+    <item>
+      <title>Goldilocks and Elliptic Curve Cryptography</title>
+      <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:49:36 GMT</pubDate>
+      <description xml:lang="en">Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most elliptic curves currently used […] The…</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>An Identity Provider with Nixos and Nix Flakes</title>
+      <link>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</link>
+      <guid isPermaLink="true">https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">From Marco Pivetta. Domain: Infra &amp; Cloud Native, Eng &amp; Security. Tags: Platform Engineering, Security, Linux.</description>
+      <dc:creator>Marco Pivetta</dc:creator>
+      <category>Platform Engineering</category>
+      <category>Security</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://ocramius.github.io/atom.xml">Marco Pivetta</source>
+    </item>
+    <item>
+      <title>What do we do with keys?</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</link>
+      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</guid>
+      <pubDate>Fri, 04 Dec 2026 19:42:04 GMT</pubDate>
+      <description xml:lang="en">This week the NSA released a statement that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you want to ask questions about cryptography then you should be…</description>
+      <dc:creator>Matthew Garrett</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
+    </item>
+    <item>
+      <title>A guide to improve your brand safety</title>
+      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">As part of Google Cloud&apos;s forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of…</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Security</category>
+      <category>LLM</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Modernizing cross-border payment settlement with Google Cloud Universal Ledger</title>
+      <link>https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>The NSA&apos;s New Advisory on Encryption Algorithms</title>
+      <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
+      <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
+      <description xml:lang="en">The NSA has issued a scary-sounding warning about the need to convert to newer cryptoalgorithms: “NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).” And all of this is on top of the much-rumored result about…</description>
+      <dc:creator>Steve Bellovin</dc:creator>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.cs.columbia.edu/~smb/blog/control/blog.xml">Steve Bellovin</source>
+    </item>
+    <item>
+      <title>Where Hostinger stands on post-quantum encryption</title>
+      <link>https://www.hostinger.com/blog/post-quantum-encryption/</link>
+      <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-encryption/</guid>
+      <pubDate>Fri, 04 Dec 2026 14:41:30 GMT</pubDate>
+      <description xml:lang="en">Government security agencies and major tech companies urge everyone to prepare for post-quantum encryption as soon as possible because encrypted traffic can be captured today and … The post Where Hostinger stands on post-quantum encryption appeared first on Hostinger Blog .</description>
+      <dc:creator>Hostinger</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
+    <item>
+      <title>Post-quantum cryptography and your Supabase project: what to do, and what not to do</title>
+      <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
+      <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="en">The December 2 joint statement on cryptography does not require immediate changes to your Supabase project. What is already protected, what we are doing, and what you can do now.</description>
+      <dc:creator>Supabase</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://supabase.com/blog/rss.xml">Supabase</source>
+    </item>
+    <item>
+      <title>Moving to post-quantum cryptography: How enterprises can prepare now</title>
+      <link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
+      <pubDate>Thu, 03 Dec 2026 23:55:00 GMT</pubDate>
+      <description xml:lang="en">On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses…</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Making an AI agent cite a source for every claim</title>
+      <link>https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</guid>
+      <pubDate>Thu, 03 Dec 2026 23:07:14 GMT</pubDate>
+      <description xml:lang="en">From Stack Overflow. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Security.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>Post-quantum key exchange in Tailscale v1.106</title>
+      <link>https://tailscale.com/blog/pqc-key-exchange</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:07 GMT</pubDate>
+      <description xml:lang="en">New PQC protection against “harvest now, decrypt later” attacks</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>Networking</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>The rehabilitation of a curve</title>
+      <link>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:01:50 GMT</pubDate>
+      <description xml:lang="en">In the NSA’s recent announcement urging everyone to adopt post-quantum encryption ASAP, there’s one little line I’d like to expand on: Use Curve P-384 for all classification levels. There’s an interesting story behind this technical detail. The term P-384 means nothing to most people. Maybe the name reminds them of…</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>How to safely collect product feedback from coding agents</title>
+      <link>https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</link>
+      <guid isPermaLink="true">https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">With agents becoming the primary users, a growing share of product problems never reach the traditional feedback channels. When an agent hits a problem, it won&apos;t tell you - it will simply work around it or move on.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>Software Engineering</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>SOC 2 for Developers: How to Implement and Prove the Controls Auditors Check</title>
+      <link>https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/?utm_source=rss</guid>
+      <pubDate>Thu, 03 Dec 2026 09:03:50 GMT</pubDate>
+      <description xml:lang="en">null Continue reading SOC 2 for Developers: How to Implement and Prove the Controls Auditors Check on SitePoint .</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>Vercel’s response to the NSA guidance on post-quantum cryptography</title>
+      <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
+      <description xml:lang="en">On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already…</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+    <item>
+      <title>Interpretability team priorities update</title>
+      <link>https://transformer-circuits.pub/2026/priorities-update/index.html</link>
+      <guid isPermaLink="true">https://transformer-circuits.pub/2026/priorities-update/index.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">We describe our team&apos;s current research directions, which are now geared toward present-day safety applications. We&apos;re focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model cognition and generalization.</description>
+      <dc:creator>Transformer Circuits</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
+    </item>
+    <item>
+      <title>The post-quantum right answers for December 2026</title>
+      <link>https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</link>
+      <guid isPermaLink="true">https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
+      <description xml:lang="en">In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again. The NSA advisory has everyone talking about post-quantum cryptography again. The agencies say AI labs found weaknesses in cryptography people use today. We agree with folks like…</description>
+      <dc:creator>Latacora</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://latacora.micro.blog/feed.xml">Latacora</source>
+    </item>
+    <item>
+      <title>What to Make of the NSA Advisory</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:03:44 GMT</pubDate>
+      <description xml:lang="en">Reading between the lines of today&apos;s NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.</description>
+      <dc:creator>Filippo Valsorda</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L</title>
+      <link>https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:15 GMT</pubDate>
+      <description xml:lang="en">We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was…</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>How Confidential Agents can help you achieve continuous compliance</title>
+      <link>https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">From Google Cloud Blog. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: Security, AI Agent.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Security</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Streamhouse: Built for Real Time. Engineered for Trust</title>
+      <link>https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</link>
+      <guid isPermaLink="true">https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:49:38 GMT</pubDate>
+      <description xml:lang="en">See how Streamhouse on Confluent Cloud secures data and AI agents with least-privilege access, customer-held keys, data residency, and audit trails.</description>
+      <dc:creator>Confluent</dc:creator>
+      <category>Data Engineering</category>
+      <category>Stream Processing</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.confluent.io/rss.xml">Confluent</source>
+    </item>
+    <item>
+      <title>Defense in Depth: Designing the Security Layers Behind a Withdraw Button</title>
+      <link>https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss</guid>
+      <pubDate>Wed, 02 Dec 2026 12:31:33 GMT</pubDate>
+      <description xml:lang="en">null Continue reading Defense in Depth: Designing the Security Layers Behind a Withdraw Button on SitePoint .</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+  </channel>
+</rss>

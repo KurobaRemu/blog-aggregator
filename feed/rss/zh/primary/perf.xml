@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 可观测性与性能</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google 弄坏了自家的硬件安全密钥吗？</title>
+      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
+      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
+      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇关于硬件安全密钥登录流程故障的深入技术排查与用户体验分析，涉及 WebAuthn、FIDO、udev 权限等工程细节，具有可迁移的实践经验。
+原题：Did Google Break Their Hardware Security Keys?</description>
+      <dc:creator>Kyle Kingsbury</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
+    </item>
+    <item>
+      <title>Cogent Security 如何用 LangSmith 打造首个 AI 原生网络防御工厂</title>
+      <link>https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</guid>
+      <pubDate>Tue, 08 Dec 2026 19:32:12 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 AI 安全平台如何用 LangSmith 做 agent 可观测性与分层评估，包含 trace 规模、上下文引擎架构和 eval 循环等工程细节，属于可迁移的 AI 工程实践。
+原题：how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>以 50 倍能效运行全球公里级天气模拟</title>
+      <link>https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 AI 模拟器如何通过 roofline 模型将内存受限的物理求解器转为计算密集型矩阵乘法，实现 50 倍能效提升，包含架构设计与性能取舍细节。
+原题：Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>在 NVIDIA Vera Rubin 与 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码 Agent</title>
+      <link>https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:33:42 GMT</pubDate>
+      <description xml:lang="zh-CN">NVIDIA 工程团队详述 Ergo 大模型在 Blackwell/Vera Rubin 上的推理优化细节，包括混合注意力、稀疏专家通信与投机解码，属于有深度的 AI 工程实践。
+原题：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>为 Rubin 重新编程内核</title>
+      <link>https://modal.com/blog/reprogramming-rubin</link>
+      <guid isPermaLink="true">https://modal.com/blog/reprogramming-rubin</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入分析 Rubin GPU 内核编程的硬件特性、die locality 与 megakernel 同步机制，属于有工程细节的 AI 基础设施性能优化文章。
+原题：Reprogramming kernels for Rubin</description>
+      <dc:creator>Modal</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>为什么 git blame 不足以追踪生产环境 bug</title>
+      <link>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:39:08 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 git blame 在追踪生产 bug 时的局限，引用了实证研究和 AI Agent 方法的对比数据，属于有技术细节的调试与工程实践讨论。
+原题：Why git blame is not enough to trace a production bug</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>调试</category>
+      <category>Git</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>从领域专长到 AI Agent：Meta 如何规模化优化广告推理集群</title>
+      <link>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:00:57 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 工程博客详述 ASEA 多智能体系统在广告推理集群容量优化中的架构、领域技能编码与验证瓶颈取舍，具备可迁移的 AI 工程与 SRE 实践细节。
+原题：From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>容量与高可用</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>vLLM-Omni 中的 MixFusion：面向扩散服务混合分辨率批处理</title>
+      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 vLLM-Omni 中混合分辨率扩散请求的 chunk 批处理设计与实测取舍，属于 AI 工程性能优化实践。
+原题：MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>vLLM Sleep 现在把整块 GPU 交给训练器，仅剩 3 MiB</title>
+      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 vLLM 睡眠态 GPU 显存回收的工程细节，含逐项优化、取舍与实测数据，属可迁移的系统性能实践。
+原题：vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Porter 如何借助 ProfilingManager 将用户感知 ANR 降低 56%、内存占用降低 35%</title>
+      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Porter 在生产环境中使用 ProfilingManager 采集堆转储和系统 trace，并给出 ANR、OOM、内存占用等指标的量化改善，属于有深入技术细节的移动端性能优化实践。
+原题：How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>trivago 的 Web 性能之旅，第二部分：第三方脚本与追踪</title>
+      <link>https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以真实 A/B 测试和真实用户数据量化第三方脚本与追踪对 Web 性能的影响，并给出取舍决策与优化路径，属于可迁移的性能工程实践。
+原题：The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>Web性能</category>
+      <category>性能优化</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
+    </item>
+    <item>
+      <title>TinyGo 的冒险：//go:inline</title>
+      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
+      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
+      <description xml:lang="zh-CN">深入分析 TinyGo 中 //go:inline 编译指示与优化级别对 LLVM 内联决策的影响，属于编译器与运行时层面的技术细节文章。
+原题：Avent of TinyGo: //go:inline</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Go</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
+    <item>
+      <title>Python 计时函数：监控代码的三种方式</title>
+      <link>https://realpython.com/python-timer/</link>
+      <guid isPermaLink="true">https://realpython.com/python-timer/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">介绍用类、上下文管理器和装饰器实现代码计时，属于可迁移的 Python 性能测量实践。
+原题：Python Timer Functions: Three Ways to Monitor Your Code</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>GradScaler 内爆：被过滤掉的 NaN 梯度如何变成 NaN 权重</title>
+      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
+      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 PyTorch AMP GradScaler 在退化状态下将有限梯度变成 NaN 权重的机制，属于有调试细节和可迁移经验的 AI 工程文章。
+原题：The GradScaler implosion: how filtered-out NaN gradients became NaN weights</description>
+      <dc:creator>Giles Thomas</dc:creator>
+      <category>AI工程</category>
+      <category>调试</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
+    </item>
+    <item>
+      <title>品牌安全提升指南</title>
+      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出 LLM agent 品牌安全的多层防护、分层抽样、异常检测与监控闭环等可迁移工程实践，非单纯产品宣传。
+原题：A guide to improve your brand safety</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>安全</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>使用 NVIDIA Tensor Flop Utilization 大规模衡量 GPU 计算效率</title>
+      <link>https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章提出基于 GPU 遥测的 TFU 指标替代 MFU，包含大规模验证数据与工程取舍分析，属于有深度的 AI 工程实践。
+原题：Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Ash：面向边缘设备打造的领先 Physical AI 模型</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将 VLA 机器人模型压缩至边缘设备的技术方案，包含模型压缩、重训练、微调流程及多硬件平台的延迟与内存实测数据，属于有深入细节的 AI 工程实践。
+原题：Ash: a leading Physical AI model built for the edge</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>构建面向 SEO 数据的 MCP 服务器：通过 Claude 或其他 AI 客户端查询 Googlebot 日志</title>
+      <link>https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</guid>
+      <pubDate>Fri, 04 Dec 2026 05:21:18 GMT</pubDate>
+      <description xml:lang="zh-CN">标题显示其用 Python 构建 MCP Server 并将 Googlebot 日志查询接入 AI 客户端，属于可迁移的 AI 工程与日志查询实践。
+原题：Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>vLLM 上的 Qwen4-35B-A3B：Day-0 支持</title>
+      <link>https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">vLLM 官方博客深入讲解 Qwen4 模型在 vLLM 上的架构适配、NVFP4 稀疏注意力、主机内存 N-gram 表、MTP 投机解码与零误差 RL 等工程细节，属于有取舍分析的 AI 工程实践。
+原题：Qwen4-35B-A3B on vLLM: Day-0 Support</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>在单个内核中结合 Tile 代码与 SIMT 库调用：NVIDIA CUDA Tile 实践</title>
+      <link>https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">NVIDIA 官方技术博客，深入讲解 CUDA Tile 与 SIMT 库互操作的编译期实现机制、tilelib 选择逻辑，并给出多 GPU FFT 与表面重建的实测性能数据，属于有工程细节的 AI/GPU 工程实践。
+原题：Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>数据驱动的 AI 治理方法</title>
+      <link>https://www.databricks.com/blog/data-driven-approach-ai-governance</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/data-driven-approach-ai-governance</guid>
+      <pubDate>Thu, 03 Dec 2026 13:42:40 GMT</pubDate>
+      <description xml:lang="zh-CN">文章虽带厂商产品推广，但包含AI成本治理、统一trace、MCP故障浪费定位、agent预算控制和模型评测等可迁移工程实践。
+原题：A data-driven approach to AI governance</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category>容量与高可用</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>我们用于观测、测试和发布 Langfuse skill 的配置</title>
+      <link>https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Langfuse 团队为 AI Agent skill 构建的可观测性、测试与发布闭环，包含分布式 skill 的评估取舍和工程实践，属于有深度的 AI 工程内容。
+原题：Our setup for observing, testing, and shipping the Langfuse skill</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+    </item>
+    <item>
+      <title>FastFrames：交互级延迟的视频生成</title>
+      <link>https://machinelearning.apple.com/research/fastframes-video-generation</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/fastframes-video-generation</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该文是 Apple 的 AI 工程论文，深入剖析视频扩散模型推理流水线的延迟瓶颈，并给出可迁移的工程优化取舍，属于有技术细节的 AI 工程实践。
+原题：FastFrames: Video Generation at Interactive Latency</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Google Cloud 如何用 AI 更快诊断和修复数据中心硬件</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细描述了 HardwareDx 的图建模、GNN/LLM 日志嵌入、规则系统局限与生产 A/B 指标，属于有可迁移经验的基础设施/AI 工程实践。
+原题：How Google Cloud uses AI to diagnose and repair data center hardware faster</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>探秘 Shopify 2026 BFCM 滑板游戏</title>
+      <link>https://shopify.engineering/bfcm-skate-game</link>
+      <guid isPermaLink="true">https://shopify.engineering/bfcm-skate-game</guid>
+      <pubDate>Wed, 02 Dec 2026 16:22:01 GMT</pubDate>
+      <description xml:lang="zh-CN">虽带活动宣传色彩，但主体提供了浏览器3D游戏在WebGPU渲染、物理、阴影、资源压缩、移动端性能和多人同步方面的深入工程细节与可迁移经验。
+原题：Shopify’s 2026 BFCM skate game</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>前端工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>谁杀死了这台机器？一个关于 AI Agent、错误嫌疑人和 198 个 pull request 的黑色侦探故事</title>
+      <link>https://www.hostinger.com/blog/ai-coding-agents-parallel/</link>
+      <guid isPermaLink="true">https://www.hostinger.com/blog/ai-coding-agents-parallel/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:33:47 GMT</pubDate>
+      <description xml:lang="zh-CN">文章讲述并行 AI coding agents 在大规模组件迁移中的故障排查、隔离验证与恢复流程，包含可迁移的工程实践经验。
+原题：Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</description>
+      <dc:creator>Hostinger</dc:creator>
+      <category>AI Agent</category>
+      <category>调试</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
+    <item>
+      <title>向价值链上游迈进：Docusign CTO 如何衡量 AI 影响并为弃用而设计</title>
+      <link>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</guid>
+      <pubDate>Wed, 02 Dec 2026 05:40:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这篇访谈虽偏工程领导力，但围绕 AI 影响度量、概率模型护栏、人在回路验证和面向废弃的设计给出了可迁移的工程实践。
+原题：Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+  </channel>
+</rss>

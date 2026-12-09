@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Engineering Blogs · PostgreSQL</title>
+    <link>https://blog-aggregator.pages.dev/en/</link>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/postgresql.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Make a Location-Based Web App With Django and GeoDjango</title>
+      <link>https://realpython.com/location-based-app-with-geodjango-tutorial/</link>
+      <guid isPermaLink="true">https://realpython.com/location-based-app-with-geodjango-tutorial/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Databases</category>
+      <category>Python</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Access control with Trusted Language Extensions for PostgreSQL</title>
+      <link>https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:22:25 GMT</pubDate>
+      <description xml:lang="en">On Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL, you can&apos;t edit pg_hba.conf to decide which users connect from which networks. This post shows how to enforce the same per-user, per-network rules with the clientauth hook in Trusted Language Extensions for PostgreSQL (pg_tle), with denylist and allowlist…</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices</title>
+      <link>https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:50 GMT</pubDate>
+      <description xml:lang="en">Parallel query in Amazon Aurora and Amazon RDS for PostgreSQL is automatic, which can cause CPU saturation and unpredictable performance in production. In Part 2, we cover the challenges, when to enable or disable parallel query, how to monitor it with Amazon CloudWatch Database Insights and PostgreSQL 18 metrics, and…</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1</title>
+      <link>https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:33 GMT</pubDate>
+      <description xml:lang="en">PostgreSQL parallel query can speed up analytical workloads, but without careful monitoring it can cause unexpected resource use in production. In Part 1, we introduce how parallel query works in Amazon Aurora and Amazon RDS for PostgreSQL, walk through every major parallel operation with real execution plans, and…</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data</title>
+      <link>https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</guid>
+      <pubDate>Mon, 07 Dec 2026 14:26:29 GMT</pubDate>
+      <description xml:lang="en">Organizations want to run real-time analytics on live transactional data without sacrificing consistency...</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>System Design</category>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
+      <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over…</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Search &amp; Indexing</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Building a software factory on Neon</title>
+      <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
+      <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+      <description xml:lang="en">A software factory is an agent pipeline that takes requests from Slack, GitHub issues or alerts through fixed stages (plan, build, verify, ship) and turns each one into a PR that an engineer reviews and merges...</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+  </channel>
+</rss>

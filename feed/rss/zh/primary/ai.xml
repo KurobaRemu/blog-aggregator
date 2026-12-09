@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · AI 与机器学习</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>第一部分：像考试一样给分析型 Agent 打分</title>
+      <link>https://engineering.grab.com/part-1-grading-an-analytics-agent</link>
+      <guid isPermaLink="true">https://engineering.grab.com/part-1-grading-an-analytics-agent</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Grab 工程团队详细介绍了分析型 AI Agent 的评测体系设计，包括 golden dataset 规范、失败归因路由和人工审核防过拟合，属于有深入细节的 AI 工程实践。
+原题：Part 1: Grading an analytics agent like an exam</description>
+      <dc:creator>Grab</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://engineering.grab.com/feed.xml">Grab</source>
+    </item>
+    <item>
+      <title>全球模型，本地河流：我们与 WMO 的洪水预报试点</title>
+      <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
+      <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:34:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Google 与 WMO 合作的洪水预报试点，包含 LSTM 模型设计、跨流域泛化评估与本地观测增益的工程取舍分析，属于有深度的 AI 工程实践。
+原题：Global models, local rivers: our flood forecasting pilot with the WMO</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>构建持久化 Agent</title>
+      <link>https://www.langchain.com/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+      <pubDate>Tue, 08 Dec 2026 19:24:53 GMT</pubDate>
+      <description xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
+原题：Building Persistent Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>构建一个能证明其补丁有效并持续学习的缺陷修复 Agent</title>
+      <link>https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 BugFixAgent 的工程实现，包括双向单元测试验证、结构化知识库和仓库绑定等设计取舍，属于可迁移的 AI 工程实践经验。
+原题：Building a bug-fixing agent that proves its patches and gets better as it learns</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>我们的 PR 每 45 天翻一番，代码审查是如何跟上的</title>
+      <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Anthropic 如何用确定性审批策略、基于真实事故/回滚构建的评测集和 AI 代码审查来应对 PR 数量指数增长，包含可迁移的工程取舍与数据驱动实践。
+原题：Our PRs doubled every 45 days. Here&apos;s how code review kept up.</description>
+      <dc:creator>claude.dev Blog</dc:creator>
+      <category>CI/CD</category>
+      <category>软件工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
+    </item>
+    <item>
+      <title>解除 agent harness 的束缚</title>
+      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 agent harness 的常见反模式，并给出成本与性能的量化对比和可迁移的设计取舍，属于 AI 工程实践。
+原题：Unhobbling agent harnesses</description>
+      <dc:creator>claude.dev Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
+    </item>
+    <item>
+      <title>Agent 可见性检查：一份免费的 10 项扫描，展示 ChatGPT 和 Claude Code 如何读取你的网站</title>
+      <link>https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 AI agent 抓取网页时的真实行为差异（不执行 JS、Markdown 转换、读取预算），并给出可迁移的检测清单与工程取舍，属于 AI 工程实践。
+原题：Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
+      <title>一个通过 Cohere Transcribe 2 运行实时转写的 Web 应用</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了用 Claude Code 构建语音转写 Web 应用，并详细说明了通过检测停顿、分段重处理来实现实时转写的工程技巧，具有可迁移的 AI 工程实践价值。
+原题：A web app for running live transcription through Cohere Transcribe 2</description>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
+    </item>
+    <item>
+      <title>AI不会取代项目经理，但正在重塑工作方式</title>
+      <link>https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:57:41 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了AI Agent与LLM在技术项目管理中的工程化落地，包含数据质量、算法过度依赖等真实取舍与失败案例，具备可迁移的实践经验。
+原题：AI won&apos;t replace project managers, but it is reshaping how work gets done</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>为什么大多数桌面演练会失败，以及AI版本必须做对什么</title>
+      <link>https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:47:39 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了桌面演练失败的设计原因，并给出情境化、注入、度量三个工程方案及实践案例，涉及AI系统构建中的失败模式，属于可迁移的工程实践经验。
+原题：Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>介绍 Vernier：学习地形如何塑造高分辨率地表天气的新模型</title>
+      <link>https://allenai.org/blog/weather-downscaling</link>
+      <guid isPermaLink="true">https://allenai.org/blog/weather-downscaling</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Vernier 模型如何利用卫星嵌入和气象站观测实现 100 米级降尺度预报，包含模型设计、训练方法、物理降尺度器与评估结果，属于有深入技术细节的 AI 工程实践。
+原题：Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+    <item>
+      <title>当 Agent 写代码时，组件 API 更加重要</title>
+      <link>https://langfuse.com/blog/2026-11-20-design-system</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-11-20-design-system</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了面向 AI Agent 编码场景的组件 API 设计取舍，包含具体代码示例与设计原则，属于可迁移的前端工程实践经验。
+原题：When agents write the code, component APIs matter more</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>前端工程</category>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+    </item>
+    <item>
+      <title>将评分标准作为开放式生成的特权信息</title>
+      <link>https://machinelearning.apple.com/research/rubrics-privileged-information</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/rubrics-privileged-information</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Apple 的 LLM 训练研究论文，提出用 rubric 作为特权信息做在线自蒸馏，并给出多模型对比与量化收益，属于有细节的 AI 工程方法。
+原题：Rubrics as Privileged Information for Open-Ended Generation</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>面向所有人的 Harness 适配器，现已推出！</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了为不同 harness 训练 LoRA 适配器的工程方法，涵盖 GRPO 训练、奖励设计与任务筛选，并给出 Terminal-Bench 和 SWE-bench 的量化对比，属于可迁移的 AI 工程实践。
+原题：Harness Adapters for All, Now!</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>廉价 Altera USB Blaster 克隆后续：它们的 CPLD 位流从何而来？</title>
+      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
+      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
+      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了用 LLM 辅助逆向 CPLD 位流、还原 HDL 并发现 GPL 违规的完整工程过程，技术细节和取舍分析充分。
+原题：Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</description>
+      <dc:creator>Doug Brown</dc:creator>
+      <category>编译器与运行时</category>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.downtowndougbrown.com/feed/">Doug Brown</source>
+    </item>
+    <item>
+      <title>OpenAI 困惑度出现趋势断裂，但 ECI 与 MCI 等 agentic 能力指标未见此现象：模型利用多输出 token 的能力差异或可解释</title>
+      <link>https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">METR 的研究笔记，深入分析模型能力指标与困惑度趋势背离的原因，提出按 token 内与跨 token 能力拆分的量化模型，属于有技术细节的 AI 工程分析。
+原题：OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>CoRe：联合学习用于理解与生成的上下文表征</title>
+      <link>https://machinelearning.apple.com/research/core-contextual-representations</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/core-contextual-representations</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Apple 的机器学习研究论文，提出理解与生成共享同一连续表征的联合训练方法，并给出参数量、数据集、FID 与消融对比等具体工程细节，属于可迁移的 AI 工程实践。
+原题：CoRe: Jointly Learning Contextual Representations for Understanding and Generation</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Commitment tuning：无需标注推理过程训练推理模型</title>
+      <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
+      <guid isPermaLink="true">https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:05:12 GMT</pubDate>
+      <description xml:lang="zh-CN">Google Research 提出的统一 SFT 与 RLVR 的训练损失族，含理论推导与冷启动/噪声鲁棒性取舍分析，属 AI 工程深度内容。
+原题：Commitment tuning: Training reasoning models without annotated rationales</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>AI 的真实成本：为获得可靠结果，我们付出了多少？</title>
+      <link>https://www.hostinger.com/blog/the-true-cost-of-ai/</link>
+      <guid isPermaLink="true">https://www.hostinger.com/blog/the-true-cost-of-ai/</guid>
+      <pubDate>Fri, 04 Dec 2026 11:28:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了AI任务的真实成本、Agent失败重试、人工审查和成功率口径，属于有可迁移经验的AI工程实践内容。
+原题：The true cost of AI: How much are we paying for a reliable result?</description>
+      <dc:creator>Hostinger</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
+    <item>
+      <title>该拆分任务吗？AI 编码工具中子代理的实用指南</title>
+      <link>https://www.sitepoint.com/should-you-split-that-task-a-practical-guide-to-sub-agents-in-ai-coding-tools/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/should-you-split-that-task-a-practical-guide-to-sub-agents-in-ai-coding-tools/?utm_source=rss</guid>
+      <pubDate>Fri, 04 Dec 2026 10:36:35 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 AI 编码工具中子代理的任务拆分取舍、成本与协调问题，并给出可运行的实现者-测试-审查者循环代码，属于有工程细节的 AI 工程实践。
+原题：Should You Split That Task? A Practical Guide to Sub-Agents in AI Coding Tools</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>PROMPTS：提升 AI Prompt 质量的结构化方法</title>
+      <link>https://medium.com/helpshift-engineering/prompts-a-structured-approach-to-ai-prompt-quality-08086a1da70b?source=rss----3229f31ca4f4---4</link>
+      <guid isPermaLink="true">https://medium.com/helpshift-engineering/prompts-a-structured-approach-to-ai-prompt-quality-08086a1da70b?source=rss----3229f31ca4f4---4</guid>
+      <pubDate>Fri, 04 Dec 2026 04:50:31 GMT</pubDate>
+      <description xml:lang="zh-CN">文章提出 PROMPTS 框架，结合 QA 需求歧义讨论提示词质量，给出可迁移的 AI 提示工程实践。
+原题：PROMPTS: A Structured Approach to AI Prompt Quality</description>
+      <dc:creator>Helpshift</dc:creator>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://medium.com/feed/helpshift-engineering">Helpshift</source>
+    </item>
+    <item>
+      <title>在 vibe coding 时代，软件的意义是什么？</title>
+      <link>https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从数据库厂商视角深入讨论 vibe coding 时代软件价值，提出“软件是缓存输出”的经济学分析，属于有洞察的工程实践思考。
+原题：In the era of vibe coding, what&apos;s the point of software?</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>让 AI Agent 为每个论断引用来源</title>
+      <link>https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</guid>
+      <pubDate>Thu, 03 Dec 2026 23:07:14 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详述 AI agent 引用校验的后处理规则、QA gate、失败处理与审计设计，属于有可迁移经验的 AI 工程实践。
+原题：Making an AI agent cite a source for every claim</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>使用 Genie Code 构建端到端 ML 工作流</title>
+      <link>https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code</guid>
+      <pubDate>Thu, 03 Dec 2026 19:20:07 GMT</pubDate>
+      <description xml:lang="zh-CN">虽带产品宣传色彩，但包含贷款违约场景中的标签工程、泄漏规避、MLflow 跟踪及部署监控等可迁移 MLOps 实践。
+原题：Build end-to-end ML workflows with Genie Code</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>用 WikiBench 评估 OpenWiki</title>
+      <link>https://www.langchain.com/blog/evaluating-openwiki-with-wikibench</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/evaluating-openwiki-with-wikibench</guid>
+      <pubDate>Thu, 03 Dec 2026 16:34:26 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用于评估代码文档生成 Agent 的基准 WikiBench 的设计（环境、reader agent、自动生成问题与 LLM 评判打分），并给出不同 harness 与模型的对比实验及成本/时间分析，属于有深入技术细节的 AI 工程实践。
+原题：Evaluating OpenWiki with WikiBench</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>基于文档 Agent 生产 trace 微调开源模型</title>
+      <link>https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces</guid>
+      <pubDate>Thu, 03 Dec 2026 16:34:26 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了基于生产 trace 构建评测基准、对比 SFT/GRPO/DPO 三种微调方法的取舍与线上验证，属于有深入技术细节的 AI 工程实践。
+原题：Fine-tuning an open model on our docs agent&apos;s traces</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Molmo 3：为开源视觉语言模型引入3D理解与定位能力</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
+      <pubDate>Thu, 03 Dec 2026 15:55:32 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了开源视觉语言模型在3D理解与空间定位上的架构设计、数据构建与训练方法，属于有技术细节的AI工程内容。
+原题：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>一次尝试不够：让编程 Agent 重试会改变排行榜</title>
+      <link>https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">提出并实验了编码代理多轮重试评测方法，分析单次基准对模型排名和真实工作流评估的偏差，具有AI工程评估实践价值。
+原题：One attempt isn&apos;t enough: Letting coding agents try again changes the leaderboard</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>一条曲线的正名</title>
+      <link>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:01:50 GMT</pubDate>
+      <description xml:lang="zh-CN">文章围绕 NIST 椭圆曲线 P-384 的种子来源争议展开，结合 Snowden 事件后的后门疑虑与 Anthropic 逆向工程验证，属于有技术纵深和叙事价值的密码学工程分析。
+原题：The rehabilitation of a curve</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>将网页转换为用于 RAG 的整洁 Markdown：哪些环节会出问题以及如何修复</title>
+      <link>https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/?utm_source=rss</guid>
+      <pubDate>Thu, 03 Dec 2026 12:38:21 GMT</pubDate>
+      <description xml:lang="zh-CN">题名聚焦网页转 Markdown 用于 RAG 时的解析清洗故障与修复，属于可迁移的 AI 数据工程实践。
+原题：Turning Web Pages into Clean Markdown for RAG: What Breaks and How to Fix It</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI工程</category>
+      <category>构建与工具链</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>如何安全地从编码 agent 收集产品反馈</title>
+      <link>https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</link>
+      <guid isPermaLink="true">https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了为 coding agent 设计反馈通道的工程实践，包括入口识别、各通道实现与隐私安全取舍，具有可迁移的设计经验。
+原题：How to safely collect product feedback from coding agents</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>软件工程</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>Molmo 3：为开放视觉语言模型引入 3D 理解与定位能力</title>
+      <link>https://allenai.org/blog/molmo3</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Ai2 官方技术博客，详述 Molmo 3 的 3D 空间理解架构、指向与分割机制、两阶段训练及 11 个新数据集构建方法，具备可迁移的工程细节。
+原题：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+    <item>
+      <title>HyperTransport：T2I 生成模型的摊销式条件控制</title>
+      <link>https://machinelearning.apple.com/research/hypertransport-amortized-conditioning</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/hypertransport-amortized-conditioning</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Apple 的 NeurIPS 论文，提出用超网络摊销激活引导成本，实现 T2I 模型的连续可控调节，含最优传输损失与多模型实验对比，属有深度的 AI 工程研究。
+原题：HyperTransport: Amortized Conditioning of T2I Generative Models</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>关键点：面向免训练指代分割的信息性点选择</title>
+      <link>https://machinelearning.apple.com/research/informative-point-selection</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/informative-point-selection</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">NeurIPS 论文，提出无需训练的点提示选择方法，融合视觉线索与冻结 VLM 验证，并给出多数据集量化增益，属于有技术细节的 AI 工程研究。
+原题：Points That Matter: Informative Point Selection for Training-Free Referring Segmentation</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>统计最优且近线性时间的假设选择</title>
+      <link>https://machinelearning.apple.com/research/optimal-hypothesis-selection</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/optimal-hypothesis-selection</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Apple 研究论文，给出假设选择问题的统计最优、近线性时间学习算法，含样本复杂度与 oracle 复杂度的具体理论分析，属于有深入技术细节的机器学习工程研究。
+原题：Statistically Optimal and Near Linear Time Hypothesis Selection</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>机器学习</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Kepler 如何在 Modal 上构建模型工厂，读取企业文档中的每一个数字</title>
+      <link>https://modal.com/blog/kepler-case-study</link>
+      <guid isPermaLink="true">https://modal.com/blog/kepler-case-study</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">案例研究深入介绍了模型工厂的架构取舍，包括确定性抽取与前沿模型分工、可移植模型制品、Modal 上的分布式训练与推理流水线，具备可迁移的工程细节。
+原题：How Kepler built a model factory on Modal to read every number in a firm&apos;s documents</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>可解释性团队优先级更新</title>
+      <link>https://transformer-circuits.pub/2026/priorities-update/index.html</link>
+      <guid isPermaLink="true">https://transformer-circuits.pub/2026/priorities-update/index.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Anthropic 可解释性团队详述研究优先级调整，涉及白盒监控、激活解码、机制定位等 AI 安全工程取舍，技术细节深入。
+原题：Interpretability team priorities update</description>
+      <dc:creator>Transformer Circuits</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
+    </item>
+    <item>
+      <title>利用 AI 拓展 AEGIS-128L 的密码分析前沿</title>
+      <link>https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:15 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍用 AI 推进 AEGIS-128L 密码分析并改进安全边界与数据复杂度，属于有实质技术细节的安全工程研究。
+原题：Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>后训练 NVIDIA Nemotron 以提升科学领域准确率</title>
+      <link>https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">NVIDIA 官方技术博客，详细讲解基于实验数据构建自定义 RL 环境、用 NeMo Gym/NeMo RL 做科学领域后训练的完整工程配方，含奖励设计与蒸馏取舍，技术细节充分。
+原题：Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Confidential Agents 如何助你实现持续合规</title>
+      <link>https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">虽带有云厂商宣传语气，但主体给出了TEE、远程证明、MCP与合规桥的架构设计、信任边界和数据流，具备AI安全基础设施参考价值。
+原题：How Confidential Agents can help you achieve continuous compliance</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>安全</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>EVA-Bench 走向多语言：英语分数不会告诉你的事</title>
+      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:47 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了多语言语音 Agent 基准的构建方法、语言相关评测指标设计及六种系统的实测结果，属于有深入技术细节的 AI 工程评测实践。
+原题：EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>TreeWalker：避免跨行和跨树的冗余工作</title>
+      <link>https://shopify.engineering/treewalker</link>
+      <guid isPermaLink="true">https://shopify.engineering/treewalker</guid>
+      <pubDate>Wed, 02 Dec 2026 14:22:05 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解树集成推理中复用固定特征和重复决策的 Rust 实现及加速效果，属于有细节的 AI 工程性能优化实践。
+原题：TreeWalker: Avoiding redundant work across rows and trees</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>Keyrings 与 TextOrca：保多样性、无失真的水印及更强检测器，并在投机解码下服务</title>
+      <link>https://mistral.ai/news/keyrings-textorca-watermark/</link>
+      <guid isPermaLink="true">https://mistral.ai/news/keyrings-textorca-watermark/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:46:44 GMT</pubDate>
+      <description xml:lang="zh-CN">Mistral 官方技术博客，深入讲解无失真 LLM 水印的采样机制、检测器统计设计与投机解码下的服务效率，含取舍分析和实验对比，属 AI 工程深度内容。
+原题：Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</description>
+      <dc:creator>Mistral AI</dc:creator>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://mistral.ai/news/rss">Mistral AI</source>
+    </item>
+    <item>
+      <title>如何在 Cursor、Claude Code 和 MCP Inspector 中向远程 MCP 服务器传递 API 密钥</title>
+      <link>https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/?utm_source=rss</guid>
+      <pubDate>Wed, 02 Dec 2026 08:20:34 GMT</pubDate>
+      <description xml:lang="zh-CN">文章聚焦远程 MCP 服务的 API Key 传递与多客户端配置，属于 AI 工具链中可迁移的鉴权实践经验。
+原题：How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>推出 MolmoWeb 2：用强化学习推进开放视觉网页 Agent</title>
+      <link>https://allenai.org/blog/molmoweb2</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmoweb2</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Ai2 公开的视觉网页 Agent 技术报告，详述异步 RL 训练、数据构建与安全训练等工程细节，具备可迁移的实践经验。
+原题：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+  </channel>
+</rss>

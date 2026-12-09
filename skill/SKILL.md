@@ -25,18 +25,22 @@ curl -fsS -H 'If-None-Match: W/"snapshot"' https://blog-aggregator.pages.dev/dig
 
 ## 字段
 
-JSON 条目含 id、url、published_at、date_only、title_zh、title_en、title_original、source_id、source_name、source_type、domains、tags、reason。
+JSON 条目含 id、url、published_at、date_only、title_zh、title_en、title_original、source_id、source_name、source_type、domains、tags、reason、reason_en。
+reason 是中文编辑理由。reason_en 可能为空；历史判定没有这个字段。
 date_only 为 true 时 published_at 只有日期，没有钟点。
 
 ## 约束
 
 - 条目 id 是文章规范 URL。
-- 编辑理由是中文。英文 Markdown 只改标题和标签语言。
+- 英文 Feed 和 .en.md 使用 reason_en；没有时用英文摘录或来源元数据，不写入中文 reason。
 - 英文 48 小时摘要：https://blog-aggregator.pages.dev/digest/window/48h.en.md
-- 不要 GET /data/entries.json（约 1.90 MB / 49.9 万 token）。
+- 英文日报：https://blog-aggregator.pages.dev/daily/latest.en.md
+- 英文周报别名：https://blog-aggregator.pages.dev/weekly/latest.en.md
+- 标签：/feed/rss/{lang}/tag/{slug}.xml 、/feed/json/{lang}/tag/{slug}.json 、/digest/tag/{slug}/7d.json。先过滤再截断 200，truncated 按该标签计数。
+- 不要 GET /data/entries.json（约 1.90 MB / 50 万 token）。
 - 只关心一个领域时，读 /digest/domain/{id}/7d.json，并用 snapshots.domains.{id} 做门控。id 见 llms.txt。
 - 公司：https://blog-aggregator.pages.dev/feed/rss/zh/type/company.xml
 - 个人：https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml
 - 来源目录：https://blog-aggregator.pages.dev/digest/sources.json
 - 词表：https://blog-aggregator.pages.dev/digest/taxonomy.json
-- 历史：/archive/daily/{date}.json 与 /archive/weekly/{week}.json 。过期日期是 HTTP 404。
+- 历史：/archive/daily/{date}.json、.md、.en.md 与 /archive/weekly/{week}.json、.md、.en.md 。过期日期是 HTTP 404。

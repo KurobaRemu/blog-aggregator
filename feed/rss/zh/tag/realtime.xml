@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 实时通信</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/realtime.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
+      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
+      <pubDate>Wed, 09 Dec 2026 00:33:30 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详述了 epilot 从 Redshift 等多存储迁移到 ClickHouse 的架构取舍、实时摄取管道与多租户行级权限治理，包含具体性能与成本数据，属于有深度的数据平台工程实践。
+原题：How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据工程</category>
+      <category>数据库</category>
+      <category>实时通信</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>重新思考面向 Agent 的流式传输</title>
+      <link>https://neon.com/blog/rethinking-streaming-for-agents</link>
+      <guid isPermaLink="true">https://neon.com/blog/rethinking-streaming-for-agents</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 agent 流式输出在连接中断、多读者和长时运行场景下的工程缺陷，并提出可寻址、可重放的 Durable Streams 协议设计，属于有技术细节的架构取舍分析。
+原题：Rethinking streaming for agents</description>
+      <dc:creator>Neon</dc:creator>
+      <category>系统设计</category>
+      <category>实时通信</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
+      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
+      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
+      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
+原题：★ I built a shared pixel canvas with Laravel Rust</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>实时通信</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://freek.dev/feed">Freek Van der Herten</source>
+    </item>
+    <item>
+      <title>Redprints Advent：一款用 Rails、Herb 和 AnyCable 构建的开源倒数日历应用</title>
+      <link>https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章不只是发布开源应用，还详述 Rails 8.2、Herb/Hotwire、AnyCable 实时更新、AI 翻译与通知等实现取舍，具备可迁移工程经验。
+原题：Redprints Advent: an open source advent calendar app built with Rails, Herb, and AnyCable</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>Ruby</category>
+      <category>实时通信</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+  </channel>
+</rss>

@@ -5,26 +5,28 @@
 定时任务请先读新鲜度。全局 snapshot_id 等于 snapshots.48h，对应最近 48 小时。
 领域任务改对 snapshots.domains.<id>，不要用全局 snapshot_id 判断 7 天领域摘要。
 默认拉取最近 48 小时 Markdown（比同窗口 JSON 更省 token）。不要把 7 天流当作每天的推送。
-不要读取 /data/entries.json。那是浏览器用的全量位置数组，约 1.90 MB / 49.9 万 token / 9087 篇，日期被砍到 UTC 的日。评判积压时可能含未判定条目；订阅流始终只有 keep。
+不要读取 /data/entries.json。那是浏览器用的全量位置数组，约 1.90 MB / 50 万 token / 9087 篇，日期被砍到 UTC 的日。评判积压时可能含未判定条目；订阅流始终只有 keep。
 
 浏览器里用 fetch 带 If-None-Match 会先发 OPTIONS。Cloudflare Pages 对纯静态文件的 OPTIONS 返回 405，没有 Access-Control-Allow-Headers。浏览器端请直接 GET，或先看 fresh.json。curl 与阅读器的条件请求不受影响。
 
 ## 定时拉取
 
-- [新鲜度](https://blog-aggregator.pages.dev/digest/fresh.json): snapshot_id、snapshots.48h / daily / domains 与窗口计数，约 845 B
+- [新鲜度](https://blog-aggregator.pages.dev/digest/fresh.json): snapshot_id、snapshots.48h / daily / domains 与窗口计数，约 1.2 KB
 - [最近 48 小时 Markdown](https://blog-aggregator.pages.dev/digest/window/48h.md): 默认定时任务。63 篇，41.1 KB，约 10.8k token
-- [最近 48 小时 JSON](https://blog-aggregator.pages.dev/digest/window/48h.json): 同一窗口。55.3 KB，约 14.6k token
-- [最近 48 小时英文 Markdown](https://blog-aggregator.pages.dev/digest/window/48h.en.md): 英文标题与英文标签，编辑理由仍是中文
+- [最近 48 小时 JSON](https://blog-aggregator.pages.dev/digest/window/48h.json): 同一窗口。56.4 KB，约 14.8k token
+- [最近 48 小时英文 Markdown](https://blog-aggregator.pages.dev/digest/window/48h.en.md): 英文标题与英文编辑说明（reason_en，否则英文摘录或来源元数据）
 - [最近 24 小时](https://blog-aggregator.pages.dev/digest/window/24h.md): 同结构的更短窗口
 - [最近 7 天](https://blog-aggregator.pages.dev/digest/window/7d.md): 滚动 168 小时，不是 ISO 周
 - [今日日报](https://blog-aggregator.pages.dev/daily/latest.md): 北京时间当天；游标是 snapshots.daily，不是 snapshot_id
 - [今日日报 JSON](https://blog-aggregator.pages.dev/daily/latest.json)
+- [今日英文日报](https://blog-aggregator.pages.dev/daily/latest.en.md)
+- [最近 7 天英文周报](https://blog-aggregator.pages.dev/weekly/latest.en.md): 与 7 天窗口相同条目，不是 ISO 周
 
 ## 元数据与词表
 
 - [来源目录](https://blog-aggregator.pages.dev/digest/sources.json): 369 源，含 kind、主页、上游 RSS 与来源页
 - [标签词表](https://blog-aggregator.pages.dev/digest/taxonomy.json): 8 领域与 58 个标准标签
-- [订阅清单](https://blog-aggregator.pages.dev/digest/feeds.json): 98 条链接与归档模板
+- [订阅清单](https://blog-aggregator.pages.dev/digest/feeds.json): 506 条链接与归档模板
 - [Agent Skill](https://blog-aggregator.pages.dev/skill/SKILL.md)
 - [中文订阅页](https://blog-aggregator.pages.dev/subscribe/)
 - [英文订阅页](https://blog-aggregator.pages.dev/en/subscribe/)
@@ -33,20 +35,21 @@
 
 - [中文 RSS](https://blog-aggregator.pages.dev/feed/rss/zh.xml): 最近 7 天 keep
 - [/feed.xml](https://blog-aggregator.pages.dev/feed.xml): 与中文 RSS 相同条目，self 指向本地址
-- [英文 RSS](https://blog-aggregator.pages.dev/feed/rss/en.xml): 标题为英文，编辑理由仍是中文
+- [英文 RSS](https://blog-aggregator.pages.dev/feed/rss/en.xml): 标题和正文都是英文
 - [中文 Atom](https://blog-aggregator.pages.dev/feed/atom/zh.xml)
 - [英文 Atom](https://blog-aggregator.pages.dev/feed/atom/en.xml)
 - [中文 JSON Feed](https://blog-aggregator.pages.dev/feed/json/zh.json): JSON Feed 1.1
-- [英文 JSON Feed](https://blog-aggregator.pages.dev/feed/json/en.json): JSON Feed 1.1，条目 language 为 zh-CN
-- [中文精选 OPML](https://blog-aggregator.pages.dev/opml/curated-zh.opml)
-- [英文精选 OPML](https://blog-aggregator.pages.dev/opml/curated-en.opml)
+- [英文 JSON Feed](https://blog-aggregator.pages.dev/feed/json/en.json): JSON Feed 1.1，条目 language 为 en
+- [中文精选 OPML](https://blog-aggregator.pages.dev/opml/curated-zh.opml): 8 个互斥主领域 RSS，不要和全局流一起导入
+- [英文精选 OPML](https://blog-aggregator.pages.dev/opml/curated-en.opml): 同样 8 个主领域，英文标题与分组
 - [上游 RSS OPML](https://blog-aggregator.pages.dev/opml/sources.opml): 仅真实 RSS/Atom，不含网页或 JSON API 爬虫源
+- [英文分组上游 OPML](https://blog-aggregator.pages.dev/opml/sources-en.opml): 同一批上游源，分组名为英文
 
 ## 历史归档
 
-- 日报：`/archive/daily/{date}.json` 与 `.md`，北京时间 YYYY-MM-DD，保留 90 天
-- 周报：`/archive/weekly/{week}.json` 与 `.md`，北京时间 ISO 周 YYYY-Www，保留 26 周
-- `/weekly/latest.*` 是滚动 7 天的别名，不是最新 ISO 周
+- 日报：`/archive/daily/{date}.json`、`.md` 与 `.en.md`，北京时间 YYYY-MM-DD，保留 90 天
+- 周报：`/archive/weekly/{week}.json`、`.md` 与 `.en.md`，北京时间 ISO 周 YYYY-Www，保留 26 周
+- `/weekly/latest.md` 与 `/weekly/latest.en.md` 是滚动 7 天的别名，不是最新 ISO 周
 - 超出保留期的路径返回 HTTP 404
 
 ## 按领域
@@ -68,6 +71,15 @@
 - [公司团队](https://blog-aggregator.pages.dev/feed/rss/zh/type/company.xml): `/feed/rss/zh/type/company.xml`
 - [个人博客](https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml): `/feed/rss/zh/type/individual.xml`
 
+## 按标签
+
+58 个标准标签。先在完整 7 天窗口里按标签过滤，再各自截到 200 篇。slug 见 taxonomy.json。
+标签摘要的新鲜度看该文件自己的 snapshot_id，fresh.json 没有逐标签游标。
+
+- RSS：`/feed/rss/{lang}/tag/{slug}.xml`
+- JSON Feed：`/feed/json/{lang}/tag/{slug}.json`
+- 摘要：`/digest/tag/{slug}/7d.json`、`.md`、`.en.md`
+
 ## English
 
-369 sources, 8 domains, 58 tags. Editor notes are Chinese. Start at fresh.json: snapshot_id tracks 48h; topic jobs must check snapshots.domains.<id>. Prefer the 48h Markdown (41.1 KB, ~10.8k tokens) over JSON (55.3 KB, ~14.6k tokens). English copy: https://blog-aggregator.pages.dev/digest/window/48h.en.md. Do not fetch /data/entries.json (1.90 MB / ~499.4k tokens / 9087 posts).
+369 sources, 8 domains, 58 tags. English feeds and .en.md files use reason_en, or a short English excerpt / source metadata when reason_en is absent. They do not embed the Chinese judge reason. Start at fresh.json: snapshot_id tracks 48h; topic jobs must check snapshots.domains.<id>. Prefer the 48h Markdown (41.1 KB, ~10.8k tokens) over JSON (56.4 KB, ~14.8k tokens). English copy: https://blog-aggregator.pages.dev/digest/window/48h.en.md. English daily: https://blog-aggregator.pages.dev/daily/latest.en.md. English weekly alias: https://blog-aggregator.pages.dev/weekly/latest.en.md. English archives: /archive/daily/{date}.en.md and /archive/weekly/{week}.en.md. Do not fetch /data/entries.json (1.90 MB / ~499.6k tokens / 9087 posts).

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 调试</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google 弄坏了自家的硬件安全密钥吗？</title>
+      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
+      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
+      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇关于硬件安全密钥登录流程故障的深入技术排查与用户体验分析，涉及 WebAuthn、FIDO、udev 权限等工程细节，具有可迁移的实践经验。
+原题：Did Google Break Their Hardware Security Keys?</description>
+      <dc:creator>Kyle Kingsbury</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
+    </item>
+    <item>
+      <title>正确的软件 II：问题出在哪里</title>
+      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
+      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">AWS 工程师对形式化验证的租约客户端进行缺陷复盘，深入分析安全性、活性、fork 安全与集成代码中的 bug 来源，属于可迁移的工程实践经验。
+原题：Correct Software II: What Went Wrong</description>
+      <dc:creator>Marc Brooker</dc:creator>
+      <category>分布式系统</category>
+      <category>测试工程</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
+    </item>
+    <item>
+      <title>为什么 git blame 不足以追踪生产环境 bug</title>
+      <link>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:39:08 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 git blame 在追踪生产 bug 时的局限，引用了实证研究和 AI Agent 方法的对比数据，属于有技术细节的调试与工程实践讨论。
+原题：Why git blame is not enough to trace a production bug</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>调试</category>
+      <category>Git</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>Porter 如何借助 ProfilingManager 将用户感知 ANR 降低 56%、内存占用降低 35%</title>
+      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Porter 在生产环境中使用 ProfilingManager 采集堆转储和系统 trace，并给出 ANR、OOM、内存占用等指标的量化改善，属于有深入技术细节的移动端性能优化实践。
+原题：How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>用形式化方法与属性测试修复一个 Bug</title>
+      <link>https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章用 P 语言形式化建模并发 bug，并结合 Go 属性测试防止回归，属于有深入技术细节的调试与测试工程实践。
+原题：Fixing a Bug with Formal Methods and Property-Based Testing</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>调试</category>
+      <category>测试工程</category>
+      <category>并发编程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
+    </item>
+    <item>
+      <title>GradScaler 内爆：被过滤掉的 NaN 梯度如何变成 NaN 权重</title>
+      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
+      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 PyTorch AMP GradScaler 在退化状态下将有限梯度变成 NaN 权重的机制，属于有调试细节和可迁移经验的 AI 工程文章。
+原题：The GradScaler implosion: how filtered-out NaN gradients became NaN weights</description>
+      <dc:creator>Giles Thomas</dc:creator>
+      <category>AI工程</category>
+      <category>调试</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
+    </item>
+    <item>
+      <title>Google Cloud 如何用 AI 更快诊断和修复数据中心硬件</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细描述了 HardwareDx 的图建模、GNN/LLM 日志嵌入、规则系统局限与生产 A/B 指标，属于有可迁移经验的基础设施/AI 工程实践。
+原题：How Google Cloud uses AI to diagnose and repair data center hardware faster</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>谁杀死了这台机器？一个关于 AI Agent、错误嫌疑人和 198 个 pull request 的黑色侦探故事</title>
+      <link>https://www.hostinger.com/blog/ai-coding-agents-parallel/</link>
+      <guid isPermaLink="true">https://www.hostinger.com/blog/ai-coding-agents-parallel/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:33:47 GMT</pubDate>
+      <description xml:lang="zh-CN">文章讲述并行 AI coding agents 在大规模组件迁移中的故障排查、隔离验证与恢复流程，包含可迁移的工程实践经验。
+原题：Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</description>
+      <dc:creator>Hostinger</dc:creator>
+      <category>AI Agent</category>
+      <category>调试</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
+  </channel>
+</rss>

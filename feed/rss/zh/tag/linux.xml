@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · Linux</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/linux.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>使用 NVIDIA Health Validation 评估 AI 工厂中的 GPU 节点健康</title>
+      <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:01 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 GPU 节点健康校验工具的设计与实操，涵盖检查目录、测量契约、严重度判定与修复工作流，属于可迁移的 AI 基础设施工程实践。
+原题：Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Raspberry Pi 5 终于可以休眠了</title>
+      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。
+原题：The Raspberry Pi 5 can FINALLY go to sleep</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Linux</category>
+      <category>性能优化</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>用 NixOS 与 Nix Flakes 构建身份提供者</title>
+      <link>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</link>
+      <guid isPermaLink="true">https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了用 NixOS 与 Nix Flakes 自建身份提供者的架构选型、安全取舍与可复现部署实践，具备可迁移的工程细节。
+原题：An Identity Provider with Nixos and Nix Flakes</description>
+      <dc:creator>Marco Pivetta</dc:creator>
+      <category>平台工程</category>
+      <category>安全</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://ocramius.github.io/atom.xml">Marco Pivetta</source>
+    </item>
+    <item>
+      <title>Windows 的“POSIX 风格删除”是什么意思，如何启用它？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入解释了 Windows POSIX 风格删除的 API、句柄语义、目录项移除与磁盘空间延迟回收，具有系统工程参考价值。
+原题：What does Windows “posix-style delete” mean, and how do I get it?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>平台工程</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+  </channel>
+</rss>

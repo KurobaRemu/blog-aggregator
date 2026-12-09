@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 事故复盘</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/incident-review.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>事故报告：数据摄入服务中断</title>
+      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Honeycomb 官方 SRE 撰写的深度事故复盘，详述 Kafka 优化导致摄入服务雪崩的因果链、过载管理与响应取舍，具备可迁移的工程经验。
+原题：Incident Report: Ingestion Outage</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category>容量与高可用</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>时钟在零日之前就已启动</title>
+      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
+      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
+      <description xml:lang="zh-CN">以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。
+原题：The Clock Starts Before Day Zero</description>
+      <dc:creator>Jerry Gamblin</dc:creator>
+      <category>安全</category>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · PostgreSQL</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/postgresql.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 Django 和 GeoDjango 构建基于位置的 Web 应用</title>
+      <link>https://realpython.com/location-based-app-with-geodjango-tutorial/</link>
+      <guid isPermaLink="true">https://realpython.com/location-based-app-with-geodjango-tutorial/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Real Python 的 GeoDjango 实战教程，涵盖空间数据库、PostGIS、空间查询与数据迁移等具体工程细节，具备可迁移的实践价值。
+原题：Make a Location-Based Web App With Django and GeoDjango</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>数据库</category>
+      <category>Python</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>使用 PostgreSQL Trusted Language Extensions 实现访问控制</title>
+      <link>https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:22:25 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解如何利用 pg_tle 的 clientauth hook 在托管 PostgreSQL 上实现细粒度访问控制，包含参数配置、钩子机制与具体实现细节，属于可迁移的数据库工程实践。
+原题：Access control with Trusted Language Extensions for PostgreSQL</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Amazon Aurora PostgreSQL 与 Amazon RDS for PostgreSQL 中的并行查询，第 2 部分：挑战、监控与最佳实践</title>
+      <link>https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:50 GMT</pubDate>
+      <description xml:lang="zh-CN">深入分析 Aurora/RDS PostgreSQL 并行查询在生产中的计划翻转、资源放大与监控调优取舍，具备可迁移的工程实践细节。
+原题：Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>理解 Amazon Aurora PostgreSQL 与 Amazon RDS for PostgreSQL 中的并行查询：第 1 部分</title>
+      <link>https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:33 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 PostgreSQL 并行查询的执行机制、计划节点与资源取舍，属于数据库内核与性能调优的工程内容。
+原题：Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>LTAP 实践：Lakebase Postgres 现已支持对实时运营数据做实时分析</title>
+      <link>https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</guid>
+      <pubDate>Mon, 07 Dec 2026 14:26:29 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 LTAP 架构的设计取舍，包括基于 MVCC 的强一致读取、计算隔离和基准测试数据，属于有技术深度的架构说明。
+原题：LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>系统设计</category>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>使用 AlloyDB ScaNN 降低 PostgreSQL 向量索引内存占用</title>
+      <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">虽来自云厂商博客并带宣传语气，但文章深入讨论了 PostgreSQL 向量索引的内存瓶颈、PCA/SQ8 压缩机制及大规模 ANN 搜索性能取舍。
+原题：Flattening PostgreSQL vector index memory with AlloyDB ScaNN</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>搜索与索引</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>在 Neon 上构建软件工厂</title>
+      <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
+      <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细描述了基于 Neon 分支与 Postgres 状态构建多阶段 AI Agent 流水线的架构设计，包含编排器、分支隔离、检查点回滚、权限与成本控制等可迁移的工程取舍。
+原题：Building a software factory on Neon</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>PostgreSQL</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+  </channel>
+</rss>

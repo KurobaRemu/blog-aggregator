@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 工程效能与安全</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>基于 500+ 合并修复构建的补丁工作手册</title>
+      <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">来自 Trail of Bits 的工程实践文章，基于 500+ 合并修复总结出可迁移的漏洞修补工作流，涵盖威胁建模、复现验证与回归检查等深入细节。
+原题：A patching playbook built from 500+ merged fixes</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>安全</category>
+      <category>软件工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>Goldilocks 与椭圆曲线密码学</title>
+      <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:49:36 GMT</pubDate>
+      <description xml:lang="zh-CN">文章围绕椭圆曲线密码学中曲线选型的工程取舍展开，讨论了安全强度、性能、实现安全性与后门风险，属于有技术深度的安全分析。
+原题：Goldilocks and Elliptic Curve Cryptography</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>NSA 关于加密算法的新建议</title>
+      <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
+      <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
+      <description xml:lang="zh-CN">文章对NSA后量子密码建议、椭圆曲线/RSA取舍及威胁模型做了技术分析和工程迁移解读。
+原题：The NSA&apos;s New Advisory on Encryption Algorithms</description>
+      <dc:creator>Steve Bellovin</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.cs.columbia.edu/~smb/blog/control/blog.xml">Steve Bellovin</source>
+    </item>
+    <item>
+      <title>面向开发者的 SOC 2：如何实施并证明审计人员检查的控制措施</title>
+      <link>https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/?utm_source=rss</guid>
+      <pubDate>Thu, 03 Dec 2026 09:03:50 GMT</pubDate>
+      <description xml:lang="zh-CN">文章面向开发者讲解 SOC 2 控制的落地与审计证据实践，属于安全/合规工程的可迁移经验。
+原题：SOC 2 for Developers: How to Implement and Prove the Controls Auditors Check</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>如何看待 NSA 的安全通告</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:03:44 GMT</pubDate>
+      <description xml:lang="zh-CN">对NSA后量子密码公告做了面向密码工程实践的深入解读，包含算法风险评估、迁移优先级和具体工程建议。
+原题：What to Make of the NSA Advisory</description>
+      <dc:creator>Filippo Valsorda</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>纵深防御：提现按钮背后的安全层设计</title>
+      <link>https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss</guid>
+      <pubDate>Wed, 02 Dec 2026 12:31:33 GMT</pubDate>
+      <description xml:lang="zh-CN">聚焦提现按钮背后的纵深防御与多层安全设计，具备安全工程和支付场景的可迁移实践价值。
+原题：Defense in Depth: Designing the Security Layers Behind a Withdraw Button</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+  </channel>
+</rss>

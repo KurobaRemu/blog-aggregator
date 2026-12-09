@@ -3,7 +3,7 @@
   <channel>
     <title>Engineering Blogs · Eng &amp; Security</title>
     <link>https://blog-aggregator.pages.dev/en/</link>
-    <description>Filtered engineering blogs, keep only. Editor notes and item text are in Chinese (zh-CN). Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
     <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
     <ttl>360</ttl>
@@ -13,7 +13,7 @@
       <link>https://engineering.grab.com/part-1-grading-an-analytics-agent</link>
       <guid isPermaLink="true">https://engineering.grab.com/part-1-grading-an-analytics-agent</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Grab 工程团队详细介绍了分析型 AI Agent 的评测体系设计，包括 golden dataset 规范、失败归因路由和人工审核防过拟合，属于有深入细节的 AI 工程实践。</description>
+      <description xml:lang="en">From Grab. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, AI Agent, Testing.</description>
       <dc:creator>Grab</dc:creator>
       <category>AI Engineering</category>
       <category>AI Agent</category>
@@ -27,7 +27,7 @@
       <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
       <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
       <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇关于硬件安全密钥登录流程故障的深入技术排查与用户体验分析，涉及 WebAuthn、FIDO、udev 权限等工程细节，具有可迁移的实践经验。</description>
+      <description xml:lang="en">I think Google may have changed something about their hardware security key login flow in the last week, rendering my Titan Security Key v2 unusable and locking me out of my phone. I have a Google Pixel phone. The screen started turning fuzzy green, which is apparently a common hardware fault on these models. I had it…</description>
       <dc:creator>Kyle Kingsbury</dc:creator>
       <category>Security</category>
       <category>Auth &amp; Access</category>
@@ -41,7 +41,7 @@
       <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
       <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲述了从线性流水线到湖仓一体语料库的架构重构，包含数据建模、幂等性、覆盖率矩阵等具体工程取舍，属于可迁移的架构设计经验。</description>
+      <description xml:lang="en">IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...</description>
       <dc:creator>Databricks Blog</dc:creator>
       <category>System Design</category>
       <category>Data Engineering</category>
@@ -56,7 +56,7 @@
       <link>https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</guid>
       <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 BugFixAgent 的工程实现，包括双向单元测试验证、结构化知识库和仓库绑定等设计取舍，属于可迁移的 AI 工程实践经验。</description>
+      <description xml:lang="en">From Google Cloud Blog. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Agent, AI Engineering, Testing.</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>AI Agent</category>
       <category>AI Engineering</category>
@@ -70,7 +70,7 @@
       <link>https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
       <guid isPermaLink="true">https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
       <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">介绍 Laravel 队列任务进度追踪包的设计与用法，涵盖重试语义、事务计数和批量任务共享 run 等工程细节，具备可迁移的实践经验。</description>
+      <description xml:lang="en">Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status. The post Progress: Track Laravel Jobs and Item History appeared first on Laravel News . Join the Laravel Newsletter to get Laravel articles like this directly in your inbox.</description>
       <dc:creator>Laravel</dc:creator>
       <category>Databases</category>
       <category>Software Engineering</category>
@@ -83,7 +83,7 @@
       <link>https://realpython.com/python-import/</link>
       <guid isPermaLink="true">https://realpython.com/python-import/</guid>
       <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">系统讲解 Python import 机制、importlib 动态导入、自定义 finder/loader 与插件架构，属于有深度的语言运行时与工程实践内容。</description>
+      <description xml:lang="en">Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.</description>
       <dc:creator>Real Python</dc:creator>
       <category>Python</category>
       <category>Compilers &amp; Runtimes</category>
@@ -97,7 +97,7 @@
       <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
       <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Anthropic 如何用确定性审批策略、基于真实事故/回滚构建的评测集和 AI 代码审查来应对 PR 数量指数增长，包含可迁移的工程取舍与数据驱动实践。</description>
+      <description xml:lang="en">How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
       <dc:creator>claude.dev Blog</dc:creator>
       <category>CI/CD</category>
       <category>Software Engineering</category>
@@ -111,7 +111,7 @@
       <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</link>
       <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自 Trail of Bits 的工程实践文章，基于 500+ 合并修复总结出可迁移的漏洞修补工作流，涵盖威胁建模、复现验证与回归检查等深入细节。</description>
+      <description xml:lang="en">From Trail of Bits. Domain: Eng &amp; Security. Tags: Security, Software Engineering, Testing.</description>
       <dc:creator>Trail of Bits</dc:creator>
       <category>Security</category>
       <category>Software Engineering</category>
@@ -124,7 +124,7 @@
       <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
       <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
       <pubDate>Tue, 08 Dec 2026 08:51:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了为静态博客恢复旧 WordPress 链接的工程实践，包括 URL 映射、nginx 重定向配置和 curl 验证，属于可迁移的实践经验。</description>
+      <description xml:lang="en">In 2009, when I still had an ADSL line that came from an exchange far enough away for the choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch ST605 managed to stay connected at 704 kbit/s, which was a good result on that line (one of the other modems couldn&apos;t even detect the…</description>
       <dc:creator>Stefano Marinelli</dc:creator>
       <category>Networking</category>
       <category>Software Engineering</category>
@@ -137,7 +137,7 @@
       <link>https://duckdb.org/2026/12/08/create-extension-repository.html</link>
       <guid isPermaLink="true">https://duckdb.org/2026/12/08/create-extension-repository.html</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 DuckDB 第三方扩展仓库的签名信任模型、元数据格式与验证流程，属于有技术细节的设计说明。</description>
+      <description xml:lang="en">DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide. Custom extension repositories can be served from HTTPS, HTTP, S3, or local paths.</description>
       <dc:creator>DuckDB</dc:creator>
       <category>Databases</category>
       <category>Security</category>
@@ -151,7 +151,7 @@
       <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
       <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">AWS 工程师对形式化验证的租约客户端进行缺陷复盘，深入分析安全性、活性、fork 安全与集成代码中的 bug 来源，属于可迁移的工程实践经验。</description>
+      <description xml:lang="en">From Marc Brooker. Domain: Backend &amp; Architecture, Observability &amp; Perf, Eng &amp; Security. Tags: Distributed Systems, Testing, Debugging.</description>
       <dc:creator>Marc Brooker</dc:creator>
       <category>Distributed Systems</category>
       <category>Testing</category>
@@ -166,7 +166,7 @@
       <link>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</link>
       <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</guid>
       <pubDate>Mon, 07 Dec 2026 21:39:08 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 git blame 在追踪生产 bug 时的局限，引用了实证研究和 AI Agent 方法的对比数据，属于有技术细节的调试与工程实践讨论。</description>
+      <description xml:lang="en">From Stack Overflow. Domain: Observability &amp; Perf, Eng &amp; Security. Tags: Debugging, Git, Software Engineering.</description>
       <dc:creator>Stack Overflow</dc:creator>
       <category>Debugging</category>
       <category>Git</category>
@@ -180,7 +180,7 @@
       <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
       <pubDate>Mon, 07 Dec 2026 21:05:48 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Goldilocks 与 Solinas 素数的数学结构及其在椭圆曲线密码学中加速模运算的工程动机，属于有技术细节的密码学工程内容。</description>
+      <description xml:lang="en">The original Goldilocks prime Mark Hamburg called the prime number p = 2448 − 2224 − 1 the Goldilocks prime for two reasons. First, the number has the form of the polynomial whose root defines the golden ratio φ² − φ − 1. Second, the elliptic curve he designed for encryption, Ed448, has a base field of order […] The…</description>
       <dc:creator>John D. Cook</dc:creator>
       <category>Security</category>
       <category>Compilers &amp; Runtimes</category>
@@ -193,7 +193,7 @@
       <link>https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</link>
       <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</guid>
       <pubDate>Mon, 07 Dec 2026 17:47:39 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了桌面演练失败的设计原因，并给出情境化、注入、度量三个工程方案及实践案例，涉及AI系统构建中的失败模式，属于可迁移的工程实践经验。</description>
+      <description xml:lang="en">From Stack Overflow. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Security, Software Engineering.</description>
       <dc:creator>Stack Overflow</dc:creator>
       <category>AI Engineering</category>
       <category>Security</category>
@@ -207,7 +207,7 @@
       <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
       <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
       <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 工程博客详解 ghost ads 因果测量框架在实时竞价中的实现与取舍，具备可迁移的实验设计与工程细节。</description>
+      <description xml:lang="en">By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not…</description>
       <dc:creator>Netflix TechBlog</dc:creator>
       <category>System Design</category>
       <category>Data Engineering</category>
@@ -222,7 +222,7 @@
       <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</guid>
       <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了将无代码 BigQuery 数据 agent 纳入 Git 版本控制、用 Cloud Build 做跨环境提升的完整 CI/CD 工程方案，包含配置导出、引用重映射等可迁移细节。</description>
+      <description xml:lang="en">From Google Cloud Blog. Domain: Data &amp; Storage, AI &amp; Machine Learning, Eng &amp; Security. Tags: CI/CD, AI Agent, Data Engineering.</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>CI/CD</category>
       <category>AI Agent</category>
@@ -237,7 +237,7 @@
       <link>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</guid>
       <pubDate>Mon, 07 Dec 2026 16:59:46 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 IBM 在多账号 AWS 环境下自动化 IAM 访问密钥治理的架构设计、分阶段通知与强制执行策略及异常管理，属于有深入工程细节的实践说明。</description>
+      <description xml:lang="en">IBM&apos;s Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…</description>
       <dc:creator>AWS Architecture Blog</dc:creator>
       <category>AWS</category>
       <category>Security</category>
@@ -251,7 +251,7 @@
       <link>https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</guid>
       <pubDate>Mon, 07 Dec 2026 16:22:25 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解如何利用 pg_tle 的 clientauth hook 在托管 PostgreSQL 上实现细粒度访问控制，包含参数配置、钩子机制与具体实现细节，属于可迁移的数据库工程实践。</description>
+      <description xml:lang="en">On Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL, you can&apos;t edit pg_hba.conf to decide which users connect from which networks. This post shows how to enforce the same per-user, per-network rules with the clientauth hook in Trusted Language Extensions for PostgreSQL (pg_tle), with denylist and allowlist…</description>
       <dc:creator>AWS Database Blog</dc:creator>
       <category>PostgreSQL</category>
       <category>Databases</category>
@@ -265,7 +265,7 @@
       <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
       <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了一套完整的参考架构，用 AWS Local Zone 作为 PII 防火墙，在数据驻留约束下把脱敏后的请求发往区域内的 Bedrock，包含六阶段生命周期、组件选型与成本/延迟实测，属于有深入取舍分析的设计说明。</description>
+      <description xml:lang="en">Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.</description>
       <dc:creator>AWS Architecture Blog</dc:creator>
       <category>System Design</category>
       <category>AWS</category>
@@ -280,7 +280,7 @@
       <link>https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</link>
       <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</guid>
       <pubDate>Mon, 07 Dec 2026 01:44:42 GMT</pubDate>
-      <description xml:lang="zh-CN">资深系统工程师对 TLA+ 采用曲线、设计期验证价值与 LLM 降低形式化方法门槛的深入实践分析，具备可迁移的工程洞察。</description>
+      <description xml:lang="en">From Murat Demirbas. Domain: Backend &amp; Architecture, AI &amp; Machine Learning, Eng &amp; Security. Tags: Distributed Systems, AI Engineering, Software Engineering.</description>
       <dc:creator>Murat Demirbas</dc:creator>
       <category>Distributed Systems</category>
       <category>AI Engineering</category>
@@ -295,7 +295,7 @@
       <link>https://langfuse.com/blog/2026-11-20-design-system</link>
       <guid isPermaLink="true">https://langfuse.com/blog/2026-11-20-design-system</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了面向 AI Agent 编码场景的组件 API 设计取舍，包含具体代码示例与设计原则，属于可迁移的前端工程实践经验。</description>
+      <description xml:lang="en">From Langfuse. Domain: AI &amp; Machine Learning, Frontend &amp; Mobile, Eng &amp; Security. Tags: Frontend, AI Engineering, Software Engineering.</description>
       <dc:creator>Langfuse</dc:creator>
       <category>Frontend</category>
       <category>AI Engineering</category>
@@ -309,7 +309,7 @@
       <link>https://huggingface.co/blog/harness-adapters-for-all</link>
       <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了为不同 harness 训练 LoRA 适配器的工程方法，涵盖 GRPO 训练、奖励设计与任务筛选，并给出 Terminal-Bench 和 SWE-bench 的量化对比，属于可迁移的 AI 工程实践。</description>
+      <description xml:lang="en">From Hugging Face. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, LLM, Testing.</description>
       <dc:creator>Hugging Face</dc:creator>
       <category>AI Engineering</category>
       <category>LLM</category>
@@ -323,7 +323,7 @@
       <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
       <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
       <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 LLM 辅助逆向 CPLD 位流、还原 HDL 并发现 GPL 违规的完整工程过程，技术细节和取舍分析充分。</description>
+      <description xml:lang="en">Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through an extremely tedious reverse engineering project that would have otherwise been way too crazy to work on (even by my standards), and in the process discovered what I believe are two GPL violations. If you don’t enjoy reading…</description>
       <dc:creator>Doug Brown</dc:creator>
       <category>Compilers &amp; Runtimes</category>
       <category>AI Engineering</category>
@@ -338,7 +338,7 @@
       <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
       <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
       <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="zh-CN">以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。</description>
+      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
       <dc:creator>Jerry Gamblin</dc:creator>
       <category>Security</category>
       <category>Incident Review</category>
@@ -353,7 +353,7 @@
       <link>https://realpython.com/factory-method-python/</link>
       <guid isPermaLink="true">https://realpython.com/factory-method-python/</guid>
       <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章讲解 Python 中工厂方法模式的组件、适用场景与重构实践，属于有可迁移价值的软件设计工程内容。</description>
+      <description xml:lang="en">Use the Python factory pattern to decouple object creation from your code. Learn Factory Method&apos;s components, when to use it, and how to refactor.</description>
       <dc:creator>Real Python</dc:creator>
       <category>Software Engineering</category>
       <category>Python</category>
@@ -366,7 +366,7 @@
       <link>https://realpython.com/python-data-structures/</link>
       <guid isPermaLink="true">https://realpython.com/python-data-structures/</guid>
       <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">系统梳理 Python 标准库数据结构及适用场景，包含工程中有用的选型取舍。</description>
+      <description xml:lang="en">Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.</description>
       <dc:creator>Real Python</dc:creator>
       <category>Python</category>
       <category>Software Engineering</category>
@@ -380,7 +380,7 @@
       <link>https://realpython.com/python-scipy-fft/</link>
       <guid isPermaLink="true">https://realpython.com/python-scipy-fft/</guid>
       <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕 scipy.fft 的傅里叶变换、频谱分析和噪声过滤展开，属于有实际迁移价值的 Python 信号处理技术教程。</description>
+      <description xml:lang="en">Learn how to use Python&apos;s scipy.fft module to apply the Fourier transform, view a signal&apos;s frequency spectrum, and filter out unwanted noise.</description>
       <dc:creator>Real Python</dc:creator>
       <category>Stream Processing</category>
       <category>Software Engineering</category>
@@ -395,7 +395,7 @@
       <link>https://realpython.com/python-thinking-recursively/</link>
       <guid isPermaLink="true">https://realpython.com/python-thinking-recursively/</guid>
       <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕 Python 递归函数、递归数据结构及适用场景展开，属于有可迁移价值的技术基础与实践分析。</description>
+      <description xml:lang="en">Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits.</description>
       <dc:creator>Real Python</dc:creator>
       <category>Python</category>
       <category>Functional Programming</category>
@@ -409,7 +409,7 @@
       <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
       <pubDate>Sun, 06 Dec 2026 13:49:36 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕椭圆曲线密码学中曲线选型的工程取舍展开，讨论了安全强度、性能、实现安全性与后门风险，属于有技术深度的安全分析。</description>
+      <description xml:lang="en">Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most elliptic curves currently used […] The…</description>
       <dc:creator>John D. Cook</dc:creator>
       <category>Security</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
@@ -420,7 +420,7 @@
       <link>https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</link>
       <guid isPermaLink="true">https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章用 P 语言形式化建模并发 bug，并结合 Go 属性测试防止回归，属于有深入技术细节的调试与测试工程实践。</description>
+      <description xml:lang="en">How Teleport used formal methods and the P language to find and fix a concurrency bug, then prevented regressions with property-based testing in Go.</description>
       <dc:creator>Teleport</dc:creator>
       <category>Debugging</category>
       <category>Testing</category>
@@ -435,7 +435,7 @@
       <link>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</link>
       <guid isPermaLink="true">https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 NixOS 与 Nix Flakes 自建身份提供者的架构选型、安全取舍与可复现部署实践，具备可迁移的工程细节。</description>
+      <description xml:lang="en">From Marco Pivetta. Domain: Infra &amp; Cloud Native, Eng &amp; Security. Tags: Platform Engineering, Security, Linux.</description>
       <dc:creator>Marco Pivetta</dc:creator>
       <category>Platform Engineering</category>
       <category>Security</category>
@@ -449,7 +449,7 @@
       <link>https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</link>
       <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</guid>
       <pubDate>Fri, 04 Dec 2026 19:42:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 NSA 密码算法建议与 Chrome/Mozilla 证书信任策略变化，涉及密钥算法安全等级、证书链信任与迁移取舍，属于有技术深度的安全工程分析。</description>
+      <description xml:lang="en">This week the NSA released a statement that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you want to ask questions about cryptography then you should be…</description>
       <dc:creator>Matthew Garrett</dc:creator>
       <category>Security</category>
       <category>Auth &amp; Access</category>
@@ -463,7 +463,7 @@
       <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
       <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出 LLM agent 品牌安全的多层防护、分层抽样、异常检测与监控闭环等可迁移工程实践，非单纯产品宣传。</description>
+      <description xml:lang="en">As part of Google Cloud&apos;s forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of…</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>Security</category>
       <category>LLM</category>
@@ -478,7 +478,7 @@
       <link>https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</guid>
       <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带云厂商宣传色彩，但文章详述了跨境结算试点的覆盖式连接器架构、遗留核心系统集成、mTLS/HSM/TLS 安全边界及原子结算与对账实践。</description>
+      <description xml:lang="en">As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>Distributed Systems</category>
       <category>Security</category>
@@ -491,7 +491,7 @@
       <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
       <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
       <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章对NSA后量子密码建议、椭圆曲线/RSA取舍及威胁模型做了技术分析和工程迁移解读。</description>
+      <description xml:lang="en">The NSA has issued a scary-sounding warning about the need to convert to newer cryptoalgorithms: “NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).” And all of this is on top of the much-rumored result about…</description>
       <dc:creator>Steve Bellovin</dc:creator>
       <category>Security</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
@@ -502,7 +502,7 @@
       <link>https://www.hostinger.com/blog/post-quantum-encryption/</link>
       <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-encryption/</guid>
       <pubDate>Fri, 04 Dec 2026 14:41:30 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带厂商状态更新色彩，但包含后量子密钥交换方案、TLS/SSH 版本要求和分阶段迁移边界等工程细节。</description>
+      <description xml:lang="en">Government security agencies and major tech companies urge everyone to prepare for post-quantum encryption as soon as possible because encrypted traffic can be captured today and … The post Where Hostinger stands on post-quantum encryption appeared first on Hostinger Blog .</description>
       <dc:creator>Hostinger</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -515,7 +515,7 @@
       <link>https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
       <guid isPermaLink="true">https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
       <pubDate>Fri, 04 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章用具体代码说明了 Laravel FormRequest 加载 Eloquent 模型的新方法，并分析了重复查询、作用域限制和缓存等工程实践。</description>
+      <description xml:lang="en">Laravel form requests now have model(), modelOrFail(), and models() helpers that load Eloquent models from IDs in the input, with optional query scoping. The post Load Eloquent Models From Form Request Input in Laravel appeared first on Laravel News . Join the Laravel Newsletter to get Laravel articles like this…</description>
       <dc:creator>Laravel</dc:creator>
       <category>Software Engineering</category>
       <category>Databases</category>
@@ -530,7 +530,7 @@
       <link>https://www.sitepoint.com/should-you-split-that-task-a-practical-guide-to-sub-agents-in-ai-coding-tools/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/should-you-split-that-task-a-practical-guide-to-sub-agents-in-ai-coding-tools/?utm_source=rss</guid>
       <pubDate>Fri, 04 Dec 2026 10:36:35 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了 AI 编码工具中子代理的任务拆分取舍、成本与协调问题，并给出可运行的实现者-测试-审查者循环代码，属于有工程细节的 AI 工程实践。</description>
+      <description xml:lang="en">null Continue reading Should You Split That Task? A Practical Guide to Sub-Agents in AI Coding Tools on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>AI Agent</category>
       <category>AI Engineering</category>
@@ -544,7 +544,7 @@
       <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
       <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
       <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Supabase CISO 撰写的后量子密码迁移工程说明，包含密钥交换、签名算法、TLS 路径与迁移取舍的具体技术细节，具备可迁移实践价值。</description>
+      <description xml:lang="en">The December 2 joint statement on cryptography does not require immediate changes to your Supabase project. What is already protected, what we are doing, and what you can do now.</description>
       <dc:creator>Supabase</dc:creator>
       <category>Security</category>
       <category>Auth &amp; Access</category>
@@ -558,7 +558,7 @@
       <link>https://medium.com/helpshift-engineering/prompts-a-structured-approach-to-ai-prompt-quality-08086a1da70b?source=rss----3229f31ca4f4---4</link>
       <guid isPermaLink="true">https://medium.com/helpshift-engineering/prompts-a-structured-approach-to-ai-prompt-quality-08086a1da70b?source=rss----3229f31ca4f4---4</guid>
       <pubDate>Fri, 04 Dec 2026 04:50:31 GMT</pubDate>
-      <description xml:lang="zh-CN">文章提出 PROMPTS 框架，结合 QA 需求歧义讨论提示词质量，给出可迁移的 AI 提示工程实践。</description>
+      <description xml:lang="en">From Helpshift. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Testing, AI Agent.</description>
       <dc:creator>Helpshift</dc:creator>
       <category>AI Engineering</category>
       <category>Testing</category>
@@ -572,7 +572,7 @@
       <link>https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software</link>
       <guid isPermaLink="true">https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从数据库厂商视角深入讨论 vibe coding 时代软件价值，提出“软件是缓存输出”的经济学分析，属于有洞察的工程实践思考。</description>
+      <description xml:lang="en">Vibe coding makes software easier to build, but production experience still matters. Mike Shi explores why some software remains worth buying.</description>
       <dc:creator>ClickHouse</dc:creator>
       <category>AI Engineering</category>
       <category>Software Engineering</category>
@@ -586,7 +586,7 @@
       <link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
       <pubDate>Thu, 03 Dec 2026 23:55:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带有 Google Cloud 产品宣传色彩，但文章给出后量子密码迁移中的 CBOM、TLS 1.3 混合密钥交换、密码敏捷性和密钥轮换等可迁移安全工程实践。</description>
+      <description xml:lang="en">On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses…</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -599,7 +599,7 @@
       <link>https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</link>
       <guid isPermaLink="true">https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</guid>
       <pubDate>Thu, 03 Dec 2026 23:07:14 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详述 AI agent 引用校验的后处理规则、QA gate、失败处理与审计设计，属于有可迁移经验的 AI 工程实践。</description>
+      <description xml:lang="en">From Stack Overflow. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Security.</description>
       <dc:creator>Stack Overflow</dc:creator>
       <category>AI Engineering</category>
       <category>Security</category>
@@ -612,7 +612,7 @@
       <link>https://tailscale.com/blog/pqc-key-exchange</link>
       <guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
       <pubDate>Thu, 03 Dec 2026 18:00:07 GMT</pubDate>
-      <description xml:lang="zh-CN">Tailscale 官方工程博客详述混合后量子密钥交换协议的设计与向后兼容取舍，具备可迁移的工程细节。</description>
+      <description xml:lang="en">New PQC protection against “harvest now, decrypt later” attacks</description>
       <dc:creator>Tailscale</dc:creator>
       <category>Networking</category>
       <category>Security</category>
@@ -625,7 +625,7 @@
       <link>https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</link>
       <guid isPermaLink="true">https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</guid>
       <pubDate>Thu, 03 Dec 2026 17:56:44 GMT</pubDate>
-      <description xml:lang="zh-CN">深入介绍用 Mokka 在无 GPU 硬件下模拟 GPU 栈并配合 DSX Air 做拓扑与故障演练的工程实践，细节充分可迁移。</description>
+      <description xml:lang="en">Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...</description>
       <dc:creator>NVIDIA Developer</dc:creator>
       <category>Kubernetes</category>
       <category>AI Engineering</category>
@@ -640,7 +640,7 @@
       <link>https://www.langchain.com/blog/evaluating-openwiki-with-wikibench</link>
       <guid isPermaLink="true">https://www.langchain.com/blog/evaluating-openwiki-with-wikibench</guid>
       <pubDate>Thu, 03 Dec 2026 16:34:26 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用于评估代码文档生成 Agent 的基准 WikiBench 的设计（环境、reader agent、自动生成问题与 LLM 评判打分），并给出不同 harness 与模型的对比实验及成本/时间分析，属于有深入技术细节的 AI 工程实践。</description>
+      <description xml:lang="en">We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost.</description>
       <dc:creator>LangChain</dc:creator>
       <category>AI Agent</category>
       <category>LLM</category>
@@ -654,7 +654,7 @@
       <link>https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard</guid>
       <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">提出并实验了编码代理多轮重试评测方法，分析单次基准对模型排名和真实工作流评估的偏差，具有AI工程评估实践价值。</description>
+      <description xml:lang="en">Coding agents have become a massive productivity multiplier for software engineering. At Databricks...</description>
       <dc:creator>Databricks Blog</dc:creator>
       <category>AI Engineering</category>
       <category>AI Agent</category>
@@ -668,7 +668,7 @@
       <link>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</guid>
       <pubDate>Thu, 03 Dec 2026 13:01:50 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕 NIST 椭圆曲线 P-384 的种子来源争议展开，结合 Snowden 事件后的后门疑虑与 Anthropic 逆向工程验证，属于有技术纵深和叙事价值的密码学工程分析。</description>
+      <description xml:lang="en">In the NSA’s recent announcement urging everyone to adopt post-quantum encryption ASAP, there’s one little line I’d like to expand on: Use Curve P-384 for all classification levels. There’s an interesting story behind this technical detail. The term P-384 means nothing to most people. Maybe the name reminds them of…</description>
       <dc:creator>John D. Cook</dc:creator>
       <category>Security</category>
       <category>AI Engineering</category>
@@ -681,7 +681,7 @@
       <link>https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/?utm_source=rss</guid>
       <pubDate>Thu, 03 Dec 2026 12:38:21 GMT</pubDate>
-      <description xml:lang="zh-CN">题名聚焦网页转 Markdown 用于 RAG 时的解析清洗故障与修复，属于可迁移的 AI 数据工程实践。</description>
+      <description xml:lang="en">null Continue reading Turning Web Pages into Clean Markdown for RAG: What Breaks and How to Fix It on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>AI Engineering</category>
       <category>Build &amp; Tooling</category>
@@ -694,7 +694,7 @@
       <link>https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</link>
       <guid isPermaLink="true">https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了为 coding agent 设计反馈通道的工程实践，包括入口识别、各通道实现与隐私安全取舍，具有可迁移的设计经验。</description>
+      <description xml:lang="en">With agents becoming the primary users, a growing share of product problems never reach the traditional feedback channels. When an agent hits a problem, it won&apos;t tell you - it will simply work around it or move on.</description>
       <dc:creator>Neon</dc:creator>
       <category>AI Agent</category>
       <category>Software Engineering</category>
@@ -708,7 +708,7 @@
       <link>https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/?utm_source=rss</guid>
       <pubDate>Thu, 03 Dec 2026 09:03:50 GMT</pubDate>
-      <description xml:lang="zh-CN">文章面向开发者讲解 SOC 2 控制的落地与审计证据实践，属于安全/合规工程的可迁移经验。</description>
+      <description xml:lang="en">null Continue reading SOC 2 for Developers: How to Implement and Prove the Controls Auditors Check on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>Security</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
@@ -719,7 +719,7 @@
       <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
       <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
       <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Vercel 在入站/出站 TLS、证书与 OIDC 令牌上落地后量子密码的具体工程方案与迁移取舍，具备可迁移的安全工程细节。</description>
+      <description xml:lang="en">On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already…</description>
       <dc:creator>Vercel</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -733,7 +733,7 @@
       <link>https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</link>
       <guid isPermaLink="true">https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</guid>
       <pubDate>Thu, 03 Dec 2026 00:31:07 GMT</pubDate>
-      <description xml:lang="zh-CN">文章虽有主观色彩，但围绕业务应用中的 Rust/Ruby 选型、编译时间、性能内存和 AI 编码反馈成本做了工程取舍分析。</description>
+      <description xml:lang="en">I’m not convinced by Rust in 2026 Recently, many people have asked me what I think about Rust. Usually I form opinions easily. This time it’s harder. First, I’m not that experienced with Rust. Second, we live in weird times, and it’s really hard to predict anything. In times like these, I try to think in two modes…</description>
       <dc:creator>Arkency</dc:creator>
       <category>Rust</category>
       <category>Ruby</category>
@@ -747,7 +747,7 @@
       <link>https://transformer-circuits.pub/2026/priorities-update/index.html</link>
       <guid isPermaLink="true">https://transformer-circuits.pub/2026/priorities-update/index.html</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Anthropic 可解释性团队详述研究优先级调整，涉及白盒监控、激活解码、机制定位等 AI 安全工程取舍，技术细节深入。</description>
+      <description xml:lang="en">We describe our team&apos;s current research directions, which are now geared toward present-day safety applications. We&apos;re focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model cognition and generalization.</description>
       <dc:creator>Transformer Circuits</dc:creator>
       <category>AI Engineering</category>
       <category>LLM</category>
@@ -761,7 +761,7 @@
       <link>https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</link>
       <guid isPermaLink="true">https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</guid>
       <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自安全工程团队的实操性后量子密码迁移建议，包含 TLS 密钥交换、签名验证与升级路径的具体工程取舍。</description>
+      <description xml:lang="en">In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again. The NSA advisory has everyone talking about post-quantum cryptography again. The agencies say AI labs found weaknesses in cryptography people use today. We agree with folks like…</description>
       <dc:creator>Latacora</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -774,7 +774,7 @@
       <link>https://words.filippo.io/nsa-advisory/</link>
       <guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
       <pubDate>Wed, 02 Dec 2026 19:03:44 GMT</pubDate>
-      <description xml:lang="zh-CN">对NSA后量子密码公告做了面向密码工程实践的深入解读，包含算法风险评估、迁移优先级和具体工程建议。</description>
+      <description xml:lang="en">Reading between the lines of today&apos;s NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.</description>
       <dc:creator>Filippo Valsorda</dc:creator>
       <category>Security</category>
       <category>Auth &amp; Access</category>
@@ -786,7 +786,7 @@
       <link>https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</link>
       <guid isPermaLink="true">https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</guid>
       <pubDate>Wed, 02 Dec 2026 18:00:15 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍用 AI 推进 AEGIS-128L 密码分析并改进安全边界与数据复杂度，属于有实质技术细节的安全工程研究。</description>
+      <description xml:lang="en">We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was…</description>
       <dc:creator>Engineering at Meta</dc:creator>
       <category>Security</category>
       <category>AI Engineering</category>
@@ -799,7 +799,7 @@
       <link>https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</guid>
       <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带有云厂商宣传语气，但主体给出了TEE、远程证明、MCP与合规桥的架构设计、信任边界和数据流，具备AI安全基础设施参考价值。</description>
+      <description xml:lang="en">From Google Cloud Blog. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: Security, AI Agent.</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>Security</category>
       <category>AI Agent</category>
@@ -812,7 +812,7 @@
       <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
       <guid isPermaLink="true">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
       <pubDate>Wed, 02 Dec 2026 15:06:47 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了多语言语音 Agent 基准的构建方法、语言相关评测指标设计及六种系统的实测结果，属于有深入技术细节的 AI 工程评测实践。</description>
+      <description xml:lang="en">From Hugging Face. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, LLM, Testing.</description>
       <dc:creator>Hugging Face</dc:creator>
       <category>AI Engineering</category>
       <category>LLM</category>
@@ -826,7 +826,7 @@
       <link>https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</link>
       <guid isPermaLink="true">https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</guid>
       <pubDate>Wed, 02 Dec 2026 14:49:38 GMT</pubDate>
-      <description xml:lang="zh-CN">虽然带有厂商宣传语气，但文章具体说明了实时流数据架构中的身份权限、加密、数据驻留、审计与 AI 决策溯源设计，具备工程参考价值。</description>
+      <description xml:lang="en">See how Streamhouse on Confluent Cloud secures data and AI agents with least-privilege access, customer-held keys, data residency, and audit trails.</description>
       <dc:creator>Confluent</dc:creator>
       <category>Data Engineering</category>
       <category>Stream Processing</category>
@@ -840,7 +840,7 @@
       <link>https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/?utm_source=rss</guid>
       <pubDate>Wed, 02 Dec 2026 12:31:33 GMT</pubDate>
-      <description xml:lang="zh-CN">聚焦提现按钮背后的纵深防御与多层安全设计，具备安全工程和支付场景的可迁移实践价值。</description>
+      <description xml:lang="en">null Continue reading Defense in Depth: Designing the Security Layers Behind a Withdraw Button on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>Security</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
@@ -851,7 +851,7 @@
       <link>https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/?utm_source=rss</guid>
       <pubDate>Wed, 02 Dec 2026 08:20:34 GMT</pubDate>
-      <description xml:lang="zh-CN">文章聚焦远程 MCP 服务的 API Key 传递与多客户端配置，属于 AI 工具链中可迁移的鉴权实践经验。</description>
+      <description xml:lang="en">null Continue reading How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector on SitePoint .</description>
       <dc:creator>SitePoint</dc:creator>
       <category>AI Agent</category>
       <category>Auth &amp; Access</category>

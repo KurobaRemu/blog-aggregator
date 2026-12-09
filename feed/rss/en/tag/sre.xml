@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Engineering Blogs · SRE</title>
+    <link>https://blog-aggregator.pages.dev/en/</link>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/sre.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</title>
+      <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:01 GMT</pubDate>
+      <description xml:lang="en">Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Engineering</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters</title>
+      <link>https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</guid>
+      <pubDate>Tue, 08 Dec 2026 08:07:07 GMT</pubDate>
+      <description xml:lang="en">Hundreds of production database clusters. A handful of experts. And an endless stream of alerts, slow queries, and performance questions. Here&apos;s how we built DBAid, an AI-powered database assistant that investigates production issues, delivers evidence-backed recommendations, and helps our DBAs focus on the decisions…</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>AI Agent</category>
+      <category>SRE</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
+    <item>
+      <title>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</title>
+      <link>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:43:57 GMT</pubDate>
+      <description xml:lang="en">Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>Event-Driven</category>
+      <category>Serverless</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>Incident Report: Ingestion Outage</title>
+      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">On November 25, 2026, Honeycomb&apos;s US ingestion service experienced 42 minutes of severe degradation followed by 10 minutes of complete unavailability. This report walks through the incident timeline and the remediations Honeycomb is implementing.</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category>Capacity &amp; HA</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>The Clock Starts Before Day Zero</title>
+      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
+      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
+      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
+      <dc:creator>Jerry Gamblin</dc:creator>
+      <category>Security</category>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
+    </item>
+    <item>
+      <title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</title>
+      <link>https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:56:54 GMT</pubDate>
+      <description xml:lang="en">Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for…</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Recommendations</category>
+      <category>AI Engineering</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>Continuous reinvention: Volumes that fit</title>
+      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
+      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">In this guest post, Marc Olson reminds us that every once in a while you have to step back and look at what you&apos;ve built, not to admire it, but to look for new opportunities that you may not have realized you created.</description>
+      <dc:creator>All Things Distributed</dc:creator>
+      <category>Databases</category>
+      <category>Distributed Systems</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
+    </item>
+    <item>
+      <title>How Uber Validates Failover Resilience In Production</title>
+      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">From Uber Engineering. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native, Observability &amp; Perf. Tags: Capacity &amp; HA, SRE, Distributed Systems.</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>Capacity &amp; HA</category>
+      <category>SRE</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+    </item>
+    <item>
+      <title>Built for enterprise reliability: Inside Google&apos;s self-healing global network for the AI era</title>
+      <link>https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider&apos;s network can…</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Networking</category>
+      <category>SRE</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Agents &amp; Findings: How Honeycomb Uses Goal Agents to Keep Honeycomb Healthy</title>
+      <link>https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">Honeycomb dogfoods its own Goal Agents to stay healthy as a company. This post walks through real Findings we&apos;ve surfaced.</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>AI Agent</category>
+      <category>Observability</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+  </channel>
+</rss>

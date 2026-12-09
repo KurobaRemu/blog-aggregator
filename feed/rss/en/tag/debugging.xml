@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Engineering Blogs · Debugging</title>
+    <link>https://blog-aggregator.pages.dev/en/</link>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Did Google Break Their Hardware Security Keys?</title>
+      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
+      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
+      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
+      <description xml:lang="en">I think Google may have changed something about their hardware security key login flow in the last week, rendering my Titan Security Key v2 unusable and locking me out of my phone. I have a Google Pixel phone. The screen started turning fuzzy green, which is apparently a common hardware fault on these models. I had it…</description>
+      <dc:creator>Kyle Kingsbury</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
+    </item>
+    <item>
+      <title>Correct Software II: What Went Wrong</title>
+      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
+      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">From Marc Brooker. Domain: Backend &amp; Architecture, Observability &amp; Perf, Eng &amp; Security. Tags: Distributed Systems, Testing, Debugging.</description>
+      <dc:creator>Marc Brooker</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Testing</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
+    </item>
+    <item>
+      <title>Why git blame is not enough to trace a production bug</title>
+      <link>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:39:08 GMT</pubDate>
+      <description xml:lang="en">From Stack Overflow. Domain: Observability &amp; Perf, Eng &amp; Security. Tags: Debugging, Git, Software Engineering.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>Debugging</category>
+      <category>Git</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</title>
+      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Before ProfilingManager, identifying subtle memory leaks caused by third-party frameworks or edge-case lifecycle behaviors often required weeks of manual trial and error.</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>Performance</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>Fixing a Bug with Formal Methods and Property-Based Testing</title>
+      <link>https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">How Teleport used formal methods and the P language to find and fix a concurrency bug, then prevented regressions with property-based testing in Go.</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>Debugging</category>
+      <category>Testing</category>
+      <category>Concurrency</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
+    </item>
+    <item>
+      <title>The GradScaler implosion: how filtered-out NaN gradients became NaN weights</title>
+      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
+      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <description xml:lang="en">From Giles Thomas. Domain: Observability &amp; Perf, AI &amp; Machine Learning, Languages &amp; Systems. Tags: AI Engineering, Debugging, Python.</description>
+      <dc:creator>Giles Thomas</dc:creator>
+      <category>AI Engineering</category>
+      <category>Debugging</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
+    </item>
+    <item>
+      <title>How Google Cloud uses AI to diagnose and repair data center hardware faster</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the…</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</title>
+      <link>https://www.hostinger.com/blog/ai-coding-agents-parallel/</link>
+      <guid isPermaLink="true">https://www.hostinger.com/blog/ai-coding-agents-parallel/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:33:47 GMT</pubDate>
+      <description xml:lang="en">It was October 23 when the machine went down. One of the agents had asked for something small. One dev dependency. One npm i. The kind of job you don&apos;t think twice about. Ha… The post Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests appeared first on Hostinger Blog .</description>
+      <dc:creator>Hostinger</dc:creator>
+      <category>AI Agent</category>
+      <category>Debugging</category>
+      <category>Frontend</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
+  </channel>
+</rss>

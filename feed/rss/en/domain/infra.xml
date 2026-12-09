@@ -3,7 +3,7 @@
   <channel>
     <title>Engineering Blogs · Infra &amp; Cloud Native</title>
     <link>https://blog-aggregator.pages.dev/en/</link>
-    <description>Filtered engineering blogs, keep only. Editor notes and item text are in Chinese (zh-CN). Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
     <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
     <ttl>360</ttl>
@@ -13,7 +13,7 @@
       <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
       <guid isPermaLink="true">https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</guid>
       <pubDate>Tue, 08 Dec 2026 18:23:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 GPU 节点健康校验工具的设计与实操，涵盖检查目录、测量契约、严重度判定与修复工作流，属于可迁移的 AI 基础设施工程实践。</description>
+      <description xml:lang="en">Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...</description>
       <dc:creator>NVIDIA Developer</dc:creator>
       <category>AI Engineering</category>
       <category>SRE</category>
@@ -27,7 +27,7 @@
       <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
       <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
       <pubDate>Tue, 08 Dec 2026 08:51:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了为静态博客恢复旧 WordPress 链接的工程实践，包括 URL 映射、nginx 重定向配置和 curl 验证，属于可迁移的实践经验。</description>
+      <description xml:lang="en">In 2009, when I still had an ADSL line that came from an exchange far enough away for the choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch ST605 managed to stay connected at 704 kbit/s, which was a good result on that line (one of the other modems couldn&apos;t even detect the…</description>
       <dc:creator>Stefano Marinelli</dc:creator>
       <category>Networking</category>
       <category>Software Engineering</category>
@@ -40,7 +40,7 @@
       <link>https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</link>
       <guid isPermaLink="true">https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</guid>
       <pubDate>Tue, 08 Dec 2026 08:07:07 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Wix 如何用 AI Agent 构建数据库运维助手，包含主动巡检、告警自动诊断、工具约束与时间预算等具体工程取舍，属于可迁移的 AI 工程与 SRE 实践。</description>
+      <description xml:lang="en">Hundreds of production database clusters. A handful of experts. And an endless stream of alerts, slow queries, and performance questions. Here&apos;s how we built DBAid, an AI-powered database assistant that investigates production issues, delivers evidence-backed recommendations, and helps our DBAs focus on the decisions…</description>
       <dc:creator>Wix Engineering</dc:creator>
       <category>AI Agent</category>
       <category>SRE</category>
@@ -55,7 +55,7 @@
       <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
       <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
       <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。</description>
+      <description xml:lang="en">The Raspberry Pi 5 finally has sleep—more specifically, Suspend to RAM . It&apos;s in beta for the Pi 5, 500, 500+, and Compute Module 5—any Pi running the BCM2712. This has been possible since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023…</description>
       <dc:creator>Jeff Geerling</dc:creator>
       <category>Linux</category>
       <category>Performance</category>
@@ -69,7 +69,7 @@
       <link>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</guid>
       <pubDate>Mon, 07 Dec 2026 16:59:46 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 IBM 在多账号 AWS 环境下自动化 IAM 访问密钥治理的架构设计、分阶段通知与强制执行策略及异常管理，属于有深入工程细节的实践说明。</description>
+      <description xml:lang="en">IBM&apos;s Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…</description>
       <dc:creator>AWS Architecture Blog</dc:creator>
       <category>AWS</category>
       <category>Security</category>
@@ -83,7 +83,7 @@
       <link>https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/</guid>
       <pubDate>Mon, 07 Dec 2026 16:51:17 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 SQL Server 排序规则冲突的成因、优先级机制与典型故障点，属于有技术细节的数据库工程实践。</description>
+      <description xml:lang="en">Consolidating multiple SQL Server instances onto one Amazon RDS for SQL Server instance cuts licensing costs but introduces collation conflicts. Part 1 of this two-part series explains why these conflicts occur, reproduces them in a hands-on lab, and shows how to choose the right server collation before you migrate.</description>
       <dc:creator>AWS Database Blog</dc:creator>
       <category>Databases</category>
       <category>AWS</category>
@@ -96,7 +96,7 @@
       <link>https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/</guid>
       <pubDate>Mon, 07 Dec 2026 16:51:16 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析 SQL Server 排序规则冲突的五种解决策略，包含代码示例、性能影响与规模限制分析，属于可迁移的数据库工程实践。</description>
+      <description xml:lang="en">Collation conflicts are a common blocker when you consolidate SQL Server databases onto Amazon RDS for SQL Server. In this second post of the series, you fix those conflicts with five strategies, from quick workarounds to permanent column realignment, then measure their performance impact and verify the result.</description>
       <dc:creator>AWS Database Blog</dc:creator>
       <category>Databases</category>
       <category>SQL</category>
@@ -110,7 +110,7 @@
       <link>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</guid>
       <pubDate>Mon, 07 Dec 2026 15:58:41 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了 Elasticsearch 集群从 Intel I3en 迁移到 Graviton4 I8ge 的架构分层、基准测试、分阶段迁移与性能对比，属于有深入技术细节的基础设施迁移实践。</description>
+      <description xml:lang="en">Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.</description>
       <dc:creator>AWS Architecture Blog</dc:creator>
       <category>Search &amp; Indexing</category>
       <category>AWS</category>
@@ -125,7 +125,7 @@
       <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
       <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了一套完整的参考架构，用 AWS Local Zone 作为 PII 防火墙，在数据驻留约束下把脱敏后的请求发往区域内的 Bedrock，包含六阶段生命周期、组件选型与成本/延迟实测，属于有深入取舍分析的设计说明。</description>
+      <description xml:lang="en">Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.</description>
       <dc:creator>AWS Architecture Blog</dc:creator>
       <category>System Design</category>
       <category>AWS</category>
@@ -140,7 +140,7 @@
       <link>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</link>
       <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</guid>
       <pubDate>Mon, 07 Dec 2026 14:43:57 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入对比了自建 Kafka 消费循环与 MSK+Lambda 托管方案的工程取舍，并揭示事件源映射的静默失败、重试语义和网络配置陷阱，具备可迁移的实践经验。</description>
+      <description xml:lang="en">Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.</description>
       <dc:creator>AWS Architecture Blog</dc:creator>
       <category>Event-Driven</category>
       <category>Serverless</category>
@@ -154,7 +154,7 @@
       <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
       <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
       <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Honeycomb 官方 SRE 撰写的深度事故复盘，详述 Kafka 优化导致摄入服务雪崩的因果链、过载管理与响应取舍，具备可迁移的工程经验。</description>
+      <description xml:lang="en">On November 25, 2026, Honeycomb&apos;s US ingestion service experienced 42 minutes of severe degradation followed by 10 minutes of complete unavailability. This report walks through the incident timeline and the remediations Honeycomb is implementing.</description>
       <dc:creator>Honeycomb</dc:creator>
       <category>Incident Review</category>
       <category>SRE</category>
@@ -168,7 +168,7 @@
       <link>https://www.primeintellect.ai/blog/prime-edge</link>
       <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了跨云 GPU 集群组网的工程取舍，涵盖反向隧道、无状态对称拓扑、预热连接与流量调度等架构细节，属于可迁移的基础设施设计经验。</description>
+      <description xml:lang="en">From Prime Intellect. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native. Tags: Networking, Distributed Systems, Platform Engineering.</description>
       <dc:creator>Prime Intellect</dc:creator>
       <category>Networking</category>
       <category>Distributed Systems</category>
@@ -181,7 +181,7 @@
       <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
       <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
       <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="zh-CN">以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。</description>
+      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
       <dc:creator>Jerry Gamblin</dc:creator>
       <category>Security</category>
       <category>Incident Review</category>
@@ -196,7 +196,7 @@
       <link>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</link>
       <guid isPermaLink="true">https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 NixOS 与 Nix Flakes 自建身份提供者的架构选型、安全取舍与可复现部署实践，具备可迁移的工程细节。</description>
+      <description xml:lang="en">From Marco Pivetta. Domain: Infra &amp; Cloud Native, Eng &amp; Security. Tags: Platform Engineering, Security, Linux.</description>
       <dc:creator>Marco Pivetta</dc:creator>
       <category>Platform Engineering</category>
       <category>Security</category>
@@ -210,7 +210,7 @@
       <link>https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</guid>
       <pubDate>Fri, 04 Dec 2026 21:20:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解多租户 RPC 框架中的自适应准入控制设计、公平性与过载保护，并给出生产事故数据。</description>
+      <description xml:lang="en">IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...</description>
       <dc:creator>Databricks Blog</dc:creator>
       <category>System Design</category>
       <category>Kubernetes</category>
@@ -225,7 +225,7 @@
       <link>https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</link>
       <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</guid>
       <pubDate>Fri, 04 Dec 2026 19:42:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 NSA 密码算法建议与 Chrome/Mozilla 证书信任策略变化，涉及密钥算法安全等级、证书链信任与迁移取舍，属于有技术深度的安全工程分析。</description>
+      <description xml:lang="en">This week the NSA released a statement that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you want to ask questions about cryptography then you should be…</description>
       <dc:creator>Matthew Garrett</dc:creator>
       <category>Security</category>
       <category>Auth &amp; Access</category>
@@ -239,7 +239,7 @@
       <link>https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</link>
       <guid isPermaLink="true">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</guid>
       <pubDate>Fri, 04 Dec 2026 18:56:54 GMT</pubDate>
-      <description xml:lang="zh-CN">文章讨论生产级广告推荐中长历史上下文的检索建模与扩展实践，涉及RAG思路迁移和索引化用户历史，属于有工程价值的ML推荐系统内容。</description>
+      <description xml:lang="en">Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for…</description>
       <dc:creator>Engineering at Meta</dc:creator>
       <category>Recommendations</category>
       <category>AI Engineering</category>
@@ -253,7 +253,7 @@
       <link>https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</guid>
       <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽是云厂商博客且带宣传语气，但文章分析了GKE上AI训练/推理的I/O瓶颈、本地NVMe与共享Lustre存储的架构取舍及checkpoint/KV cache实践，具备工程参考价值。</description>
+      <description xml:lang="en">As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading datasets for…</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>AI Engineering</category>
       <category>Kubernetes</category>
@@ -268,7 +268,7 @@
       <link>https://www.hostinger.com/blog/post-quantum-encryption/</link>
       <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-encryption/</guid>
       <pubDate>Fri, 04 Dec 2026 14:41:30 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带厂商状态更新色彩，但包含后量子密钥交换方案、TLS/SSH 版本要求和分阶段迁移边界等工程细节。</description>
+      <description xml:lang="en">Government security agencies and major tech companies urge everyone to prepare for post-quantum encryption as soon as possible because encrypted traffic can be captured today and … The post Where Hostinger stands on post-quantum encryption appeared first on Hostinger Blog .</description>
       <dc:creator>Hostinger</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -281,7 +281,7 @@
       <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
       <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
       <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Supabase CISO 撰写的后量子密码迁移工程说明，包含密钥交换、签名算法、TLS 路径与迁移取舍的具体技术细节，具备可迁移实践价值。</description>
+      <description xml:lang="en">The December 2 joint statement on cryptography does not require immediate changes to your Supabase project. What is already protected, what we are doing, and what you can do now.</description>
       <dc:creator>Supabase</dc:creator>
       <category>Security</category>
       <category>Auth &amp; Access</category>
@@ -295,7 +295,7 @@
       <link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
       <pubDate>Thu, 03 Dec 2026 23:55:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带有 Google Cloud 产品宣传色彩，但文章给出后量子密码迁移中的 CBOM、TLS 1.3 混合密钥交换、密码敏捷性和密钥轮换等可迁移安全工程实践。</description>
+      <description xml:lang="en">On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses…</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -308,7 +308,7 @@
       <link>https://tailscale.com/blog/pqc-key-exchange</link>
       <guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
       <pubDate>Thu, 03 Dec 2026 18:00:07 GMT</pubDate>
-      <description xml:lang="zh-CN">Tailscale 官方工程博客详述混合后量子密钥交换协议的设计与向后兼容取舍，具备可迁移的工程细节。</description>
+      <description xml:lang="en">New PQC protection against “harvest now, decrypt later” attacks</description>
       <dc:creator>Tailscale</dc:creator>
       <category>Networking</category>
       <category>Security</category>
@@ -321,7 +321,7 @@
       <link>https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</link>
       <guid isPermaLink="true">https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</guid>
       <pubDate>Thu, 03 Dec 2026 17:56:44 GMT</pubDate>
-      <description xml:lang="zh-CN">深入介绍用 Mokka 在无 GPU 硬件下模拟 GPU 栈并配合 DSX Air 做拓扑与故障演练的工程实践，细节充分可迁移。</description>
+      <description xml:lang="en">Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...</description>
       <dc:creator>NVIDIA Developer</dc:creator>
       <category>Kubernetes</category>
       <category>AI Engineering</category>
@@ -336,7 +336,7 @@
       <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
       <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
       <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入解释了 Windows POSIX 风格删除的 API、句柄语义、目录项移除与磁盘空间延迟回收，具有系统工程参考价值。</description>
+      <description xml:lang="en">Make the name go away faster. The post What does Windows “posix-style delete” mean, and how do I get it? appeared first on The Old New Thing .</description>
       <dc:creator>Raymond Chen</dc:creator>
       <category>Platform Engineering</category>
       <category>Linux</category>
@@ -348,7 +348,7 @@
       <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
       <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
       <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲述 EBS 从卷元数据、分区修复到 Adaptive Volumes 的架构演进与可靠性取舍，属于存储与分布式系统工程文章。</description>
+      <description xml:lang="en">In this guest post, Marc Olson reminds us that every once in a while you have to step back and look at what you&apos;ve built, not to admire it, but to look for new opportunities that you may not have realized you created.</description>
       <dc:creator>All Things Distributed</dc:creator>
       <category>Databases</category>
       <category>Distributed Systems</category>
@@ -363,7 +363,7 @@
       <link>https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</guid>
       <pubDate>Thu, 03 Dec 2026 11:13:49 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 WebGPU/TSL 下程序化纹理 shader 的构建，包含 Voronoi、hatching、grain 等可迁移实现细节。</description>
+      <description xml:lang="en">How the ink shader behind the Propagande portfolio is built in TSL on WebGPU, from drifting Voronoi shapes to hatching, grain and gradient maps.</description>
       <dc:creator>Codrops</dc:creator>
       <category>Networking</category>
       <category>Frontend</category>
@@ -376,7 +376,7 @@
       <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
       <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
       <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Vercel 在入站/出站 TLS、证书与 OIDC 令牌上落地后量子密码的具体工程方案与迁移取舍，具备可迁移的安全工程细节。</description>
+      <description xml:lang="en">On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already…</description>
       <dc:creator>Vercel</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -390,7 +390,7 @@
       <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
       <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">标题聚焦生产环境故障切换韧性验证，属于可靠性与分布式系统工程实践。</description>
+      <description xml:lang="en">From Uber Engineering. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native, Observability &amp; Perf. Tags: Capacity &amp; HA, SRE, Distributed Systems.</description>
       <dc:creator>Uber Engineering</dc:creator>
       <category>Capacity &amp; HA</category>
       <category>SRE</category>
@@ -404,7 +404,7 @@
       <link>https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</link>
       <guid isPermaLink="true">https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</guid>
       <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自安全工程团队的实操性后量子密码迁移建议，包含 TLS 密钥交换、签名验证与升级路径的具体工程取舍。</description>
+      <description xml:lang="en">In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again. The NSA advisory has everyone talking about post-quantum cryptography again. The agencies say AI labs found weaknesses in cryptography people use today. We agree with folks like…</description>
       <dc:creator>Latacora</dc:creator>
       <category>Security</category>
       <category>Networking</category>
@@ -417,7 +417,7 @@
       <link>https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</guid>
       <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽有云厂商宣传语气，但实质深入讲解了全球网络自愈、平面隔离、容量规划和流量调度等基础设施可靠性设计。</description>
+      <description xml:lang="en">At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider&apos;s network can…</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>Networking</category>
       <category>SRE</category>
@@ -431,7 +431,7 @@
       <link>https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</link>
       <guid isPermaLink="true">https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</guid>
       <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Honeycomb 工程团队详述生产环境中 AI SRE Agent 的设计与真实案例，涵盖遥测数据质量、慢速延迟趋势发现和 LLM token 缓存成本优化，具备可迁移的工程取舍细节。</description>
+      <description xml:lang="en">Honeycomb dogfoods its own Goal Agents to stay healthy as a company. This post walks through real Findings we&apos;ve surfaced.</description>
       <dc:creator>Honeycomb</dc:creator>
       <category>AI Agent</category>
       <category>Observability</category>

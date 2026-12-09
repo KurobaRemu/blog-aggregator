@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>工程博客聚合 · 编程语言与底层</title>
+    <link>https://blog-aggregator.pages.dev/</link>
+    <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:04 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么 React 用相同值调用 setState 仍会重新渲染</title>
+      <link>https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</guid>
+      <pubDate>Tue, 08 Dec 2026 19:16:02 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 React 状态比较与 bail-out 内部机制，包含 Object.is 语义、eager 与 render-phase bail-out 的取舍分析，属于有技术深度的前端工程文章。
+原题：Why React setState with the Same Value Still Renders</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>前端工程</category>
+      <category>React</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>深入 Intel 8087 芯片：对数算法</title>
+      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
+      <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
+      <pubDate>Tue, 08 Dec 2026 17:33:50 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 Intel 8087 对数指令的微码实现、CORDIC 与多项式混合算法及历史渊源，属于底层硬件与算法工程细节。
+原题：Inside the Intel 8087 chip: logarithm algorithms</description>
+      <dc:creator>Ken Shirriff</dc:creator>
+      <category>编译器与运行时</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.righto.com/feeds/posts/default">Ken Shirriff</source>
+    </item>
+    <item>
+      <title>Python import：高级技巧与提示</title>
+      <link>https://realpython.com/python-import/</link>
+      <guid isPermaLink="true">https://realpython.com/python-import/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python import 机制、importlib 动态导入、自定义 finder/loader 与插件架构，属于有深度的语言运行时与工程实践内容。
+原题：Python import: Advanced Techniques and Tips</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>编译器与运行时</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Goldilocks 素数 与 Solinas 素数</title>
+      <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:05:48 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Goldilocks 与 Solinas 素数的数学结构及其在椭圆曲线密码学中加速模运算的工程动机，属于有技术细节的密码学工程内容。
+原题：Goldilocks and Solinas Primes</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>Rust 中的整数也可以拥有方法</title>
+      <link>https://freek.dev/3258-integers-can-have-methods-in-rust</link>
+      <guid isPermaLink="true">https://freek.dev/3258-integers-can-have-methods-in-rust</guid>
+      <pubDate>Mon, 07 Dec 2026 15:34:36 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过 Rust 中整数方法调用的具体案例，深入讲解了 trait 为内置类型实现方法、宏生成实现以及 prelude 导入机制，属于有技术细节的语言特性解析。
+原题：★ Integers can have methods in Rust</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>类型系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://freek.dev/feed">Freek Van der Herten</source>
+    </item>
+    <item>
+      <title>工厂方法模式及其在 Python 中的实现</title>
+      <link>https://realpython.com/factory-method-python/</link>
+      <guid isPermaLink="true">https://realpython.com/factory-method-python/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章讲解 Python 中工厂方法模式的组件、适用场景与重构实践，属于有可迁移价值的软件设计工程内容。
+原题：The Factory Method Pattern and Its Implementation in Python</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>软件工程</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>常见 Python 数据结构（指南）</title>
+      <link>https://realpython.com/python-data-structures/</link>
+      <guid isPermaLink="true">https://realpython.com/python-data-structures/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统梳理 Python 标准库数据结构及适用场景，包含工程中有用的选型取舍。
+原题：Common Python Data Structures (Guide)</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python 中的递归思维</title>
+      <link>https://realpython.com/python-thinking-recursively/</link>
+      <guid isPermaLink="true">https://realpython.com/python-thinking-recursively/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章围绕 Python 递归函数、递归数据结构及适用场景展开，属于有可迁移价值的技术基础与实践分析。
+原题：Thinking Recursively in Python</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>函数式编程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>冷知识：HTML DOM addEventListener 会丢弃重复项</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于 DOM 规范解释 addEventListener 的重复监听器去重行为，并给出可迁移的注册与清理实践。
+原题：Fun fact: HTML DOM addEventListener discards duplicates</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>前端工程</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>为 JavaScript 应用选择合适的浏览器存储：localStorage、sessionStorage 和 IndexedDB</title>
+      <link>https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss</guid>
+      <pubDate>Fri, 04 Dec 2026 06:15:39 GMT</pubDate>
+      <description xml:lang="zh-CN">文章聚焦 JavaScript 浏览器存储的选型与取舍，属于可迁移的前端工程实践主题。
+原题：Choosing the Right Browser Storage for JavaScript Applications: localStorage, sessionStorage, and IndexedDB</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>JavaScript</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>开发者在 Web 表单中上线条件逻辑前应做的 7 项检查</title>
+      <link>https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</guid>
+      <pubDate>Thu, 03 Dec 2026 15:31:31 GMT</pubDate>
+      <description xml:lang="zh-CN">聚焦 Web 表单条件逻辑上线前检查，属于可迁移的前端工程实践经验。
+原题：7 Checks Developers Should Make Before Shipping Conditional Logic in Web Forms</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>JavaScript</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>2026 年，Rust 仍说服不了我</title>
+      <link>https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</link>
+      <guid isPermaLink="true">https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:07 GMT</pubDate>
+      <description xml:lang="zh-CN">文章虽有主观色彩，但围绕业务应用中的 Rust/Ruby 选型、编译时间、性能内存和 AI 编码反馈成本做了工程取舍分析。
+原题：I&apos;m not convinced by Rust in 2026</description>
+      <dc:creator>Arkency</dc:creator>
+      <category>Rust</category>
+      <category>Ruby</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.arkency.com/feed.xml">Arkency</source>
+    </item>
+    <item>
+      <title>Android 17 QPR2 已在 AOSP 上线</title>
+      <link>https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">虽然以 AOSP 发布为引子，但文章详述 Android QPR2 的内存预算、进程退出诊断、ANR 元数据和运行时行为变化，对移动端工程有可迁移实践价值。
+原题：Android 17 QPR2 is live in AOSP</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>前端工程</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>雨所见：一座定格在一秒中的城市，在浏览器中实时绘制</title>
+      <link>https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:47:58 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一个基于 Three.js、GLSL 的实时渲染案例研究，聚焦油画效果在运动中的稳定性实现，具备可迁移的 shader 工程经验。
+原题：What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>Kotlin 2.5.0 及以后的值类</title>
+      <link>https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</link>
+      <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:35:32 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入说明了 Kotlin value classes 的语义约束、编译生成差异、迁移策略以及与 JVM Valhalla 的性能关系，属于有技术深度的语言与运行时设计内容。
+原题：Value classes in Kotlin 2.5.0 and beyond</description>
+      <dc:creator>Kotlin</dc:creator>
+      <category>Android</category>
+      <category>Java</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://blog.jetbrains.com/kotlin/feed/">Kotlin</source>
+    </item>
+  </channel>
+</rss>
