@@ -115,23 +115,40 @@ jobs:
           SITE_WEB_DIR: ${{ github.workspace }}/web
         run: |
           set -euo pipefail
+          # Astro 的进度写在同一个 stdout 里，摘要是最后一行 JSON。
           blog-aggregate build \
             --db data-branch/entries.db \
             --verdicts data-branch/verdicts.jsonl \
             --sources sources.toml \
             --out _site \
-            > "$RUNNER_TEMP/build.json"
-          cat "$RUNNER_TEMP/build.json"
-          python - "$RUNNER_TEMP/build.json" <<'PY'
+            > "$RUNNER_TEMP/build.log"
+          python - "$RUNNER_TEMP/build.log" <<'PY'
           import json
           import struct
           import sys
           from pathlib import Path
 
-          summary = json.load(open(sys.argv[1], encoding="utf-8"))
+          from blog_aggregator.catalog import load_sources
+
+          text = Path(sys.argv[1]).read_text(encoding="utf-8", errors="replace")
+          summary = None
+          for line in reversed(text.splitlines()):
+              candidate = line.strip()
+              if not (candidate.startswith("{") and candidate.endswith("}")):
+                  continue
+              try:
+                  payload = json.loads(candidate)
+              except json.JSONDecodeError:
+                  continue
+              if "sources" in payload and "out" in payload:
+                  summary = payload
+                  break
+          if summary is None:
+              raise SystemExit("构建输出里没有 JSON 摘要")
           sources = int(summary["sources"])
-          if sources != 343:
-              raise SystemExit(f"源页面数量是 {sources}，期望 343")
+          expected = len(load_sources("sources.toml"))
+          if sources != expected:
+              raise SystemExit(f"源页面数量是 {sources}，目录里有 {expected} 个源")
           required = (
               "lilian-weng",
               "chip-huyen",
@@ -142,8 +159,12 @@ jobs:
               "trail-of-bits",
               "google-project-zero",
           )
+          out = Path("_site")
+          for name in ("index.html", "_headers", "data/entries.json", "feed.xml"):
+              if not (out / name).is_file():
+                  raise SystemExit(f"站点缺少 {name}")
           for source_id in required:
-              icon = Path("_site/icons") / f"{source_id}.png"
+              icon = out / "icons" / f"{source_id}.png"
               if not icon.is_file():
                   raise SystemExit(f"缺少图标 {icon}")
               width, height = struct.unpack(">II", icon.read_bytes()[16:24])

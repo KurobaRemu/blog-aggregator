@@ -219,6 +219,9 @@ def test_judge_drain_workflow_reuses_publish_lock() -> None:
     assert "--judge-limit 500" in text
     assert "--judge-max-minutes 15" in text
     assert "blog-aggregate build" in text
+    assert "构建输出里没有 JSON 摘要" in text
+    assert "load_sources(\"sources.toml\")" in text
+    assert "sources != 343" not in text
     assert "blog-aggregate publish" not in text
     assert "blog-aggregate collect" not in text
     assert "连续两批没有新判定" in text
