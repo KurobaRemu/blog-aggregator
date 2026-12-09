@@ -31,9 +31,19 @@
 /en/sources/*
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
 
-# 文章索引
+/sources
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/en
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+/404.html
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+# 文章索引。精确路径，404 不会命中。
 /data/entries.json
   Cache-Control: public, max-age=1800, stale-while-revalidate=86400
+  Content-Type: application/json; charset=utf-8
 
 # Astro 内容哈希资源。一条 /_astro/* 覆盖全部 chunk，不写逐文件规则。
 /_astro/*
@@ -70,15 +80,16 @@
 
 /feed/atom/*
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
-  Content-Type: application/atom+xml; charset=utf-8
 
 /feed/json/*
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
-  Content-Type: application/feed+json; charset=utf-8
+
+/opml/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+  Content-Type: application/xml; charset=utf-8
 
 /digest/*.json
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
-  Content-Type: application/json; charset=utf-8
 
 /digest/*.md
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
@@ -102,7 +113,6 @@
 
 /archive/daily/*.json
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
-  Content-Type: application/json; charset=utf-8
 
 /archive/daily/*.md
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
@@ -110,7 +120,6 @@
 
 /archive/weekly/*.json
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
-  Content-Type: application/json; charset=utf-8
 
 /archive/weekly/*.md
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
