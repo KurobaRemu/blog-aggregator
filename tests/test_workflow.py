@@ -561,7 +561,7 @@ def test_publish_judges_new_entries_before_building_site(
     assert record["topics"] == ["数据库"]
     assert record["title_zh"] == "阿尔法的数据库实践"
     assert record["model"] == "deepseek-flash"
-    assert record["prompt_version"] == "v3"
+    assert record["prompt_version"] == "v4"
 
     site = clone_branch(bare, "site", tmp_path / "judged-site")
     home = (site / "index.html").read_text(encoding="utf-8")

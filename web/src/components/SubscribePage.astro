@@ -5,6 +5,7 @@ import { domainColor } from "../lib/domainStyles";
 import {
   loadI18n,
   loadSubscribe,
+  loadTaxonomy,
   t,
   tf,
   type Lang,
@@ -18,7 +19,15 @@ interface Props {
 const { lang } = Astro.props;
 const subscribe = loadSubscribe();
 const i18n = loadI18n();
+const taxonomy = loadTaxonomy();
 const domains = i18n.domains;
+const tagRows = taxonomy.groups.flatMap((group) =>
+  group.tags.map((tag) => ({
+    ...tag,
+    domainId: group.id,
+    domainLabel: lang === "en" ? group.en : group.zh,
+  })),
+);
 
 const byId: Record<string, SubscribeLink> = {};
 for (const item of subscribe.links) {
@@ -162,6 +171,7 @@ const globalRowsSpec: ReadonlyArray<{
     label: t(lang, "sub_win_24h"),
     items: [
       { id: "digest-window-24h-md", chip: "Markdown" },
+      { id: "digest-window-24h-en-md", chip: "EN MD" },
       { id: "digest-window-24h-json", chip: "JSON" },
     ],
   },
@@ -177,6 +187,7 @@ const globalRowsSpec: ReadonlyArray<{
     label: t(lang, "sub_win_7d"),
     items: [
       { id: "digest-window-7d-md", chip: "Markdown" },
+      { id: "digest-window-7d-en-md", chip: "EN MD" },
       { id: "digest-window-7d-json", chip: "JSON" },
     ],
   },
@@ -184,6 +195,7 @@ const globalRowsSpec: ReadonlyArray<{
     label: t(lang, "sub_win_daily"),
     items: [
       { id: "daily-latest-md", chip: "Markdown" },
+      { id: "daily-latest-en-md", chip: "EN MD" },
       { id: "daily-latest-json", chip: "JSON" },
     ],
   },
@@ -191,6 +203,7 @@ const globalRowsSpec: ReadonlyArray<{
     label: t(lang, "sub_win_weekly"),
     items: [
       { id: "weekly-latest-md", chip: "Markdown" },
+      { id: "weekly-latest-en-md", chip: "EN MD" },
       { id: "weekly-latest-json", chip: "JSON" },
     ],
   },
@@ -199,7 +212,9 @@ const globalRowsSpec: ReadonlyArray<{
 const metaSpecs = [
   { id: "digest-fresh", descKey: "sub_meta_fresh" },
   { id: "opml-curated-zh", descKey: "sub_opml_curated" },
+  { id: "opml-curated-en", descKey: "sub_opml_curated" },
   { id: "opml-sources", descKey: "sub_opml_sources" },
+  { id: "opml-sources-en", descKey: "sub_opml_sources_en" },
   { id: "digest-feeds", descKey: "sub_meta_feeds" },
   { id: "digest-sources", descKey: "sub_meta_sources" },
   { id: "digest-taxonomy", descKey: "sub_meta_taxonomy" },
@@ -224,6 +239,68 @@ const navHumanLabel =
   lang === "en" ? "Human RSS & Builder" : "人类 RSS / 自定义拼装";
 const navRefLabel =
   lang === "en" ? "All Endpoints & Archives" : "完整接口与归档速查";
+
+const studioStringKeys = [
+  "sub_prompt_heading",
+  "sub_prompt_sub",
+  "sub_prompt_domains_label",
+  "sub_prompt_all_domains",
+  "sub_prompt_tags_label",
+  "sub_prompt_tag_placeholder",
+  "sub_prompt_format_label",
+  "sub_prompt_fmt_md",
+  "sub_prompt_fmt_json",
+  "sub_prompt_copy",
+  "sub_prompt_textarea_aria",
+  "sub_builder_heading",
+  "sub_builder_sub",
+  "sub_builder_scope_label",
+  "sub_builder_format_label",
+  "sub_builder_lang_label",
+  "sub_builder_scope_all",
+  "sub_builder_tag_label",
+  "sub_builder_tag_placeholder",
+  "sub_builder_tag_clear",
+  "sub_builder_fmt_rss",
+  "sub_builder_fmt_atom",
+  "sub_builder_fmt_json_feed",
+  "sub_builder_fmt_digest_md",
+  "sub_builder_fmt_digest_json",
+  "sub_builder_lang_zh",
+  "sub_builder_lang_en",
+  "sub_builder_lang_note_digest",
+  "sub_builder_result_aria",
+  "type_company",
+  "type_individual",
+  "copy_btn",
+  "copy_url_btn",
+  "open_btn",
+] as const;
+const studioStrings: Record<string, string> = {};
+for (const key of studioStringKeys) {
+  studioStrings[key] = i18n.strings[lang][key] ?? "";
+}
+const studioJsKeys = [
+  "copiedBtn",
+  "copyFailed",
+  "promptSummaryAll",
+  "promptSummaryDomains",
+  "promptSummaryTags",
+  "builderHintRss",
+  "builderHintAtom",
+  "builderHintJsonFeed",
+  "builderHintDigestMd",
+  "builderHintDigestJson",
+  "builderFallbackAtom",
+  "builderFallbackTypeDigest",
+] as const;
+const studioMessages: Record<string, string> = {};
+for (const key of studioJsKeys) {
+  studioMessages[key] = i18n.js_messages[lang][key] ?? "";
+}
+const studioTags = tagRows
+  .filter((tag) => tag.slug)
+  .map((tag) => ({ slug: tag.slug as string, zh: tag.zh, en: tag.en }));
 ---
 
 <Base
@@ -512,10 +589,11 @@ const navRefLabel =
       <SubscribeStudio
         client:idle
         lang={lang}
+        origin={subscribe.origin}
         domains={domains}
-        links={subscribe.links}
-        strings={i18n.strings[lang]}
-        jsMessages={i18n.js_messages[lang]}
+        tags={studioTags}
+        strings={studioStrings}
+        jsMessages={studioMessages}
         entriesNote={entriesNote}
       />
     </section>
@@ -613,6 +691,7 @@ const navRefLabel =
                   const dTitle = lang === "en" ? domain.en : domain.zh;
                   const digestLinks = [
                     { id: `digest-domain-${domain.id}-7d-md`, chip: "MD" },
+                    { id: `digest-domain-${domain.id}-7d-en-md`, chip: "EN" },
                     { id: `digest-domain-${domain.id}-7d-json`, chip: "JSON" },
                   ];
                   const zhLinks = [
@@ -684,6 +763,99 @@ const navRefLabel =
         </div>
       </div>
 
+      <div class="space-y-3" id="tag-feeds">
+        <h3 class="text-[14.5px] font-semibold text-ink">
+          {t(lang, "sub_ref_tags")}
+        </h3>
+        <input
+          type="search"
+          data-tag-search
+          placeholder={t(lang, "sub_prompt_tag_placeholder")}
+          class="h-9 w-full rounded-md border border-line bg-surface px-3 text-[13px] text-ink"
+        />
+        <div class="overflow-x-auto rounded-xl border border-line bg-surface shadow-card">
+          <table class="sub-table w-full min-w-[760px] border-collapse text-left text-[13px]">
+            <thead>
+              <tr class="border-b border-line bg-surface-subtle text-[11px] font-semibold tracking-wide text-ink-muted uppercase">
+                <th class="px-4 py-2.5">{lang === "en" ? "Tag" : "标签"}</th>
+                <th class="px-3 py-2.5">{colDigest}</th>
+                <th class="px-3 py-2.5">{colFeedZh}</th>
+                <th class="px-3 py-2.5">{colFeedEn}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                tagRows.map((tag) => {
+                  const slug = tag.slug ?? "";
+                  if (!slug) return null;
+                  const label = lang === "en" ? tag.en : tag.zh;
+                  const groups = [
+                    [
+                      { id: `digest-tag-${slug}-7d-md`, chip: "MD" },
+                      { id: `digest-tag-${slug}-7d-en-md`, chip: "EN" },
+                      { id: `digest-tag-${slug}-7d-json`, chip: "JSON" },
+                    ],
+                    [
+                      { id: `feed-rss-zh-tag-${slug}`, chip: "RSS" },
+                      { id: `feed-json-zh-tag-${slug}`, chip: "JSON" },
+                    ],
+                    [
+                      { id: `feed-rss-en-tag-${slug}`, chip: "RSS" },
+                      { id: `feed-json-en-tag-${slug}`, chip: "JSON" },
+                    ],
+                  ];
+                  return (
+                    <tr
+                      data-tag-row
+                      data-tag-text={`${tag.zh} ${tag.en} ${slug} ${tag.domainLabel}`.toLowerCase()}
+                    >
+                      <td class="px-4 py-2.5 font-medium text-ink">
+                        {label}
+                        <code class="ml-2 rounded-xs bg-surface-subtle px-1.5 py-0.5 font-mono text-[11px] text-ink-muted">
+                          {slug}
+                        </code>
+                      </td>
+                      {groups.map((list) => (
+                        <td class="px-3 py-2.5">
+                          <div class="flex flex-wrap gap-1.5">
+                            {list.map((spec) => {
+                              const link = byId[spec.id];
+                              if (!link) return null;
+                              return (
+                                <span class="inline-flex items-center overflow-hidden rounded-md border border-line bg-surface-subtle text-[12px]">
+                                  <a
+                                    href={link.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    title={link.url}
+                                    class="px-2 py-0.5 font-medium text-ink-secondary no-underline hover:text-accent"
+                                  >
+                                    {spec.chip}
+                                  </a>
+                                  <button
+                                    type="button"
+                                    class="sub-copy-btn cursor-pointer border-l border-line px-1.5 py-0.5 text-ink-muted hover:bg-accent-soft hover:text-accent"
+                                    data-copy-url={link.url}
+                                    data-copy-label={t(lang, "copy_btn")}
+                                    data-copied-label={t(lang, "copied_btn")}
+                                  >
+                                    {t(lang, "copy_btn")}
+                                  </button>
+                                </span>
+                              );
+                            })}
+                          </div>
+                        </td>
+                      ))}
+                    </tr>
+                  );
+                })
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+
       <!-- 3.3 Archive Rules -->
       <div class="space-y-3">
         <h3 class="text-[14.5px] font-semibold text-ink">
@@ -707,6 +879,9 @@ const navRefLabel =
                 { retain: spec.retain },
               );
               const mdTpl = `${subscribe.origin}${spec.path_md}`;
+              const mdEnTpl = spec.path_md_en
+                ? `${subscribe.origin}${spec.path_md_en}`
+                : "";
               const jsonTpl = `${subscribe.origin}${spec.path_json}`;
               return (
                 <article class="rounded-xl border border-line bg-surface p-4 shadow-card">
@@ -720,7 +895,7 @@ const navRefLabel =
                     {rule}
                   </p>
                   <div class="mt-3 flex flex-col gap-2">
-                    {[mdTpl, jsonTpl].map((tpl) => (
+                    {[mdTpl, mdEnTpl, jsonTpl].filter(Boolean).map((tpl) => (
                       <div class="flex items-center gap-2">
                         <code class="flex-1 overflow-x-auto rounded-md border border-line bg-surface-subtle px-2.5 py-1.5 font-mono text-[11.5px] text-ink whitespace-nowrap">
                           {tpl}
@@ -829,5 +1004,15 @@ const navRefLabel =
         }
       });
     })();
+    var tagSearch = document.querySelector("[data-tag-search]");
+    if (tagSearch) {
+      tagSearch.addEventListener("input", function () {
+        var query = String(tagSearch.value || "").trim().toLowerCase();
+        document.querySelectorAll("[data-tag-row]").forEach(function (row) {
+          var text = row.getAttribute("data-tag-text") || "";
+          row.hidden = Boolean(query) && text.indexOf(query) === -1;
+        });
+      });
+    }
   </script>
 </Base>

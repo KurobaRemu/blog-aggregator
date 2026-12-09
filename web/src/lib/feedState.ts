@@ -10,7 +10,12 @@ export type EntriesV3Source = [
   hasIcon: 0 | 1,
 ];
 
-export type EntriesV3Tag = [canon: string, enLabel: string, count: number];
+export type EntriesV3Tag = [
+  canon: string,
+  enLabel: string,
+  count: number,
+  slug?: string,
+];
 
 export interface EntriesV3Domain {
   id: string;

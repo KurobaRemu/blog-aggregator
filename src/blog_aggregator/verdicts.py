@@ -21,6 +21,7 @@ class Verdict:
     input_source: str | None = None
     title_zh: str | None = None
     title_en: str | None = None
+    reason_en: str | None = None
 
 
 def _optional_str(value: Any) -> str | None:
@@ -67,6 +68,7 @@ def verdict_from_record(record: dict[str, Any]) -> Verdict | None:
         input_source=_optional_str(record.get("input_source")),
         title_zh=_optional_str(record.get("title_zh")),
         title_en=_optional_str(record.get("title_en")),
+        reason_en=_optional_str(record.get("reason_en")),
     )
 
 

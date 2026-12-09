@@ -9,6 +9,7 @@
 
 from __future__ import annotations
 
+import re
 from collections.abc import Iterable
 
 CANONICAL_GROUPS: tuple[tuple[str, tuple[str, ...]], ...] = (
@@ -1070,6 +1071,43 @@ def format_taxonomy_for_prompt() -> str:
     for group, tags in CANONICAL_GROUPS:
         lines.append(f"- {group}：" + "、".join(tags))
     return "\n".join(lines)
+
+
+_SLUG_OVERRIDES = {
+    "C/C++": "cpp",
+}
+_SLUG_UNSAFE = re.compile(r"[^a-z0-9]+")
+
+
+def slug_from_en_label(label: str) -> str:
+    """英文展示名 → URL slug。与订阅路径 /tag/<slug> 共用。"""
+    text = label.casefold().replace("&", " ").replace("/", " ").replace("+", " ")
+    return _SLUG_UNSAFE.sub("-", text).strip("-")
+
+
+def _build_tag_slugs() -> dict[str, str]:
+    slugs: dict[str, str] = {}
+    used: dict[str, str] = {}
+    for tag in CANONICAL_TAGS:
+        slug = _SLUG_OVERRIDES.get(tag) or slug_from_en_label(TAG_LABELS_EN[tag])
+        if not slug or slug in used:
+            raise ValueError(f"标签 slug 冲突或为空: {tag} -> {slug} ({used.get(slug)})")
+        used[slug] = tag
+        slugs[tag] = slug
+    return slugs
+
+
+TAG_SLUGS: dict[str, str] = _build_tag_slugs()
+TAG_BY_SLUG: dict[str, str] = {slug: tag for tag, slug in TAG_SLUGS.items()}
+
+
+def tag_slug(tag: str) -> str:
+    """标准标签的稳定 slug。未知写法返回空字符串。"""
+    if not isinstance(tag, str):
+        return ""
+    canonical, _via = topic_resolution(tag)
+    key = canonical or tag
+    return TAG_SLUGS.get(key, "")
 
 
 def tag_label(tag: str, lang: str = "zh") -> str:

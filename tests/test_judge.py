@@ -355,7 +355,7 @@ def test_run_judge_is_resumable_and_skips_imported_backfill(
         assert record["verdict"] == "keep"
         assert 1 <= len(record["topics"]) <= 3
         assert record["model"] == "fake-model"
-        assert record["prompt_version"] == "v3"
+        assert record["prompt_version"] == "v4"
         assert record["input_source"] == "article"
         assert record["judged_at"]
     assert all("imported.example" not in prompt for prompt in fake.calls)
@@ -1223,7 +1223,7 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
     assert page.index(drop.title) > details_at
     assert "产品发布公告" in page
     assert "fake-model" in page
-    assert "v3" in page
+    assert "v4" in page
     assert "输入 feed" in page
 
 
@@ -1370,7 +1370,8 @@ def test_prompt_locks_canonical_tags() -> None:
     from blog_aggregator.judge import PROMPT_VERSION, SYSTEM_PROMPT
     from blog_aggregator.taxonomy import CANONICAL_TAGS
 
-    assert PROMPT_VERSION == "v3"
+    assert PROMPT_VERSION == "v4"
+    assert "reason_en" in SYSTEM_PROMPT
     assert "禁止自造词" in SYSTEM_PROMPT
     assert "title_zh" in SYSTEM_PROMPT
     assert "title_en" in SYSTEM_PROMPT
@@ -1392,6 +1393,26 @@ def test_parse_keeps_optional_title_translations() -> None:
     )
     assert omitted.title_zh is None
     assert omitted.title_en is None
+
+
+def test_parse_keeps_optional_english_reason_and_drops_chinese() -> None:
+    kept = parse_judge_response(
+        '{"verdict":"keep","reason":"缓冲管理讲清楚了","reason_en":"Explains buffer management.",'
+        '"topics":["PostgreSQL"]}',
+        input_source="feed",
+    )
+    assert kept.reason_en == "Explains buffer management."
+    missing = parse_judge_response(
+        '{"verdict":"drop","reason":"发布公告","topics":["软件工程"]}',
+        input_source="article",
+    )
+    assert missing.reason_en is None
+    leaked = parse_judge_response(
+        '{"verdict":"keep","reason":"内核细节充分","reason_en":"这是中文理由",'
+        '"topics":["数据库"]}',
+        input_source="feed",
+    )
+    assert leaked.reason_en is None
 
 
 def test_existing_verdict_is_not_rejudged_when_prompt_changes(
@@ -1450,7 +1471,7 @@ def test_existing_verdict_is_not_rejudged_when_prompt_changes(
     assert result.candidates == 0
     assert result.written == 0
     assert fake.calls == []
-    assert result.prompt_version == "v3"
+    assert result.prompt_version == "v4"
     stored = load_verdicts(verdicts_path)
     assert stored["https://legacy.example/kept"].prompt_version == "v1"
     assert stored["https://legacy.example/kept"].topics == ("自定义旧标签",)

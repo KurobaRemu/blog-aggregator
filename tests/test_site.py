@@ -423,8 +423,16 @@ def test_home_timeline_order_visibility_and_static_limit(tmp_path):
     assert result.home_entries == len(expected)
     positions = [index.index(title) for title in expected]
     assert positions == sorted(positions)
-    assert 'class="date-heading num">2026-12-09</h2>' in index
+    assert 'class="date-heading num">2026-12-09</h2>' not in index
+    assert 'class="date-heading num">2026-12-07</h2>' in index
+    assert 'class="date-heading num">2026-12-06</h2>' in index
     assert 'class="date-heading num">更早</h2>' in index
+    payload = json.loads(
+        (out_dir / "data" / "entries.json").read_text(encoding="utf-8")
+    )
+    by_title = {row[0]: row for row in payload["entries"]}
+    assert by_title["Backfill Newest"][4] == "2026-12-06"
+    assert by_title["Fresh Same Date A"][4] == "2026-12-07"
     for title in ("Filtered Post", "Dropped Post"):
         assert title not in index
     for term in FORBIDDEN_READER_TERMS:
@@ -1434,13 +1442,20 @@ def test_subscribe_pages_manifest_nav_sitemap_and_headers(tmp_path):
         assert expected_url in zh_sub, link.id
         assert expected_url in en_sub, link.id
     for spec in ARCHIVE_SPECS:
-        for key in ("path_md", "path_json"):
+        for key in ("path_md", "path_md_en", "path_json"):
             expected_tpl = origin + str(spec[key])
             assert expected_tpl in zh_sub
             assert expected_tpl in en_sub
     assert manifest["origin"] == origin
     assert origin in zh_sub
     assert "https://blog-aggregator.pages.dev" not in zh_sub
+
+    # Island props stay small: tag URLs live in static HTML, not the island payload.
+    for doc in (zh_sub, en_sub):
+        matched = re.search(r'<astro-island\b[^>]*\sprops="([^"]*)"', doc)
+        assert matched is not None
+        assert "digest-tag-" not in matched.group(1)
+        assert len(matched.group(1)) < 20000
 
     # Reader hygiene on subscribe pages
     for doc in (zh_sub, en_sub):

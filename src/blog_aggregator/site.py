@@ -23,6 +23,7 @@ from blog_aggregator.i18n import (
 )
 from blog_aggregator.syndication import (
     MIME_JSON,
+    published_day,
     syndication_header_specs,
     write_syndication,
 )
@@ -31,6 +32,7 @@ from blog_aggregator.taxonomy import (
     CANONICAL_GROUPS,
     CANONICAL_TAGS,
     TAG_LABELS_EN,
+    TAG_SLUGS,
     normalize_topics,
 )
 from blog_aggregator.verdicts import Verdict, load_verdicts
@@ -745,7 +747,9 @@ def _entries_json_payload(
                 zh,
                 en,
                 safe_href(entry.url) or "",
-                entry.published_at[:10],
+                published_day(
+                    entry.published_at, entry.first_seen_at, generated_at
+                ),
                 source_idx[entry.source_id],
                 t_idxs,
                 flags,
@@ -778,7 +782,7 @@ def _entries_json_payload(
         ],
         "domains": domains,
         "tags": [
-            [tag, TAG_LABELS_EN[tag], tag_counts[tag]]
+            [tag, TAG_LABELS_EN[tag], tag_counts[tag], TAG_SLUGS[tag]]
             for tag in CANONICAL_TAGS
         ],
         "entries": records,

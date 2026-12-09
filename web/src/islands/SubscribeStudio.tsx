@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useRef, useState } from "react";
-import type { DomainInfo, Lang, SubscribeLink } from "../lib/contract";
+import type { DomainInfo, Lang } from "../lib/contract";
 import { domainColor } from "../lib/domainStyles";
 import { formatTemplate, isSafeHttpUrl } from "../lib/feedState";
 import {
@@ -8,20 +8,30 @@ import {
   copyToClipboard,
   formatSupportedForScope,
   resolveBuilder,
-  shortMime,
+  subscribePath,
   type BuilderFormat,
   type PromptFormat,
+  type TagRef,
   announcePolite,
 } from "../lib/subscribeLogic";
 
 export interface SubscribeStudioProps {
   lang: Lang;
+  origin: string;
   domains: DomainInfo[];
-  links: SubscribeLink[];
+  tags: TagRef[];
   strings: Record<string, string>;
   jsMessages: Record<string, string>;
   entriesNote?: string;
 }
+
+const MIME: Record<BuilderFormat, string> = {
+  rss: "application/rss+xml",
+  atom: "application/atom+xml",
+  json_feed: "application/feed+json",
+  digest_md: "text/plain",
+  digest_json: "application/json",
+};
 
 const FORMAT_SPECS: ReadonlyArray<{ id: BuilderFormat; key: string }> = [
   { id: "rss", key: "sub_builder_fmt_rss" },
@@ -33,26 +43,21 @@ const FORMAT_SPECS: ReadonlyArray<{ id: BuilderFormat; key: string }> = [
 
 export default function SubscribeStudio({
   lang,
+  origin,
   domains,
-  links,
+  tags,
   strings,
   jsMessages,
   entriesNote,
 }: SubscribeStudioProps) {
-  const linksById = useMemo(() => {
-    const map: Record<string, SubscribeLink> = {};
-    for (const item of links) {
-      map[item.id] = item;
-    }
-    return map;
-  }, [links]);
-
   const s = (key: string) => strings[key] ?? key;
   const jm = (key: string, vars?: Record<string, string | number>) =>
     formatTemplate(jsMessages[key] ?? "", vars);
 
   // Prompt Builder state
   const [pickedDomains, setPickedDomains] = useState<string[]>([]);
+  const [pickedTagSlugs, setPickedTagSlugs] = useState<string[]>([]);
+  const [promptTagQuery, setPromptTagQuery] = useState("");
   const [promptFmt, setPromptFmt] = useState<PromptFormat>("md");
   const [promptCopied, setPromptCopied] = useState<"idle" | "ok" | "fail">("idle");
   const promptTimer = useRef<number | null>(null);
@@ -60,6 +65,7 @@ export default function SubscribeStudio({
 
   // Custom Feed Builder state
   const [scope, setScope] = useState<string>("all");
+  const [builderTagQuery, setBuilderTagQuery] = useState("");
   const [format, setFormat] = useState<BuilderFormat>("rss");
   const [feedLang, setFeedLang] = useState<Lang>(lang);
   const [builderCopied, setBuilderCopied] = useState<"idle" | "ok" | "fail">("idle");
@@ -76,30 +82,43 @@ export default function SubscribeStudio({
         pickedDomains,
         promptFmt,
         domains,
-        linksById,
+        origin,
         entriesNote,
+        tags.filter((tag) => pickedTagSlugs.includes(tag.slug)),
       ),
-    [lang, pickedDomains, promptFmt, domains, linksById, entriesNote],
+    [lang, pickedDomains, promptFmt, domains, origin, entriesNote, tags, pickedTagSlugs],
   );
 
   const fmtLabel = promptFmt === "json" ? "JSON" : "Markdown";
   const promptSummary =
     pickedDomains.length > 0
       ? jm("promptSummaryDomains", { count: pickedDomains.length, fmt: fmtLabel })
-      : jm("promptSummaryAll", { fmt: fmtLabel });
+      : pickedTagSlugs.length > 0
+        ? jm("promptSummaryTags", { count: pickedTagSlugs.length, fmt: fmtLabel })
+        : jm("promptSummaryAll", { fmt: fmtLabel });
 
   const resolution = useMemo(
     () => resolveBuilder(scope, format, feedLang),
     [scope, format, feedLang],
   );
-  const resolvedLink = linksById[resolution.id];
-  const resolvedTitle = resolvedLink
-    ? lang === "en"
-      ? resolvedLink.label_en
-      : resolvedLink.label_zh
-    : "";
-  const resolvedMime = resolvedLink ? shortMime(resolvedLink.media_type) : "";
-  const resolvedUrl = resolvedLink?.url ?? "";
+  const resolvedPath = subscribePath(resolution.id) ?? "";
+  const resolvedUrl = resolvedPath ? `${origin.replace(/\/$/, "")}${resolvedPath}` : "";
+  const resolvedMime = MIME[resolution.eff];
+  const resolvedTitle = useMemo(() => {
+    if (scope.startsWith("tag:")) {
+      const slug = scope.slice(4);
+      const tag = tags.find((item) => item.slug === slug);
+      return tag ? (lang === "en" ? tag.en : tag.zh) : slug;
+    }
+    if (scope === "company" || scope === "individual") {
+      return s(scope === "company" ? "type_company" : "type_individual");
+    }
+    if (scope !== "all") {
+      const domain = domains.find((item) => item.id === scope);
+      if (domain) return lang === "en" ? domain.en : domain.zh;
+    }
+    return s("sub_builder_scope_all");
+  }, [scope, tags, domains, lang, strings]);
   const builderHint = jm(BUILDER_HINT_KEYS[resolution.eff] ?? "builderHintRss");
   const builderFallback = resolution.fallbackKey
     ? jm(resolution.fallbackKey)
@@ -152,21 +171,47 @@ export default function SubscribeStudio({
       [
         {
           id: `feed-rss-${lang}`,
-          short: lang === "en" ? "Global RSS 2.0" : "中文全量 RSS",
+          short: lang === "en" ? "Global RSS 2.0" : "全量 RSS",
         },
         {
           id: `feed-atom-${lang}`,
-          short: lang === "en" ? "Global Atom 1.0" : "中文全量 Atom",
+          short: lang === "en" ? "Global Atom 1.0" : "全量 Atom",
         },
         {
           id: `feed-json-${lang}`,
-          short: lang === "en" ? "JSON Feed 1.1" : "中文 JSON Feed",
+          short: lang === "en" ? "JSON Feed 1.1" : "JSON Feed",
         },
       ]
-        .map((spec) => ({ ...spec, item: linksById[spec.id] }))
-        .filter((spec) => Boolean(spec.item)),
-    [lang, linksById],
+        .map((spec) => {
+          const path = subscribePath(spec.id);
+          return path
+            ? { ...spec, url: `${origin.replace(/\/$/, "")}${path}` }
+            : null;
+        })
+        .filter((spec): spec is { id: string; short: string; url: string } =>
+          Boolean(spec),
+        ),
+    [lang, origin],
   );
+  const promptTagMatches = useMemo(() => {
+    const query = promptTagQuery.trim().toLowerCase();
+    if (!query) return [];
+    return tags
+      .filter((tag) => {
+        const label = `${tag.zh} ${tag.en} ${tag.slug}`.toLowerCase();
+        return label.includes(query) && !pickedTagSlugs.includes(tag.slug);
+      })
+      .slice(0, 8);
+  }, [promptTagQuery, tags, pickedTagSlugs]);
+  const builderTagMatches = useMemo(() => {
+    const query = builderTagQuery.trim().toLowerCase();
+    if (!query) return [];
+    return tags
+      .filter((tag) =>
+        `${tag.zh} ${tag.en} ${tag.slug}`.toLowerCase().includes(query),
+      )
+      .slice(0, 8);
+  }, [builderTagQuery, tags]);
 
   return (
     <div className="space-y-10">
@@ -231,6 +276,59 @@ export default function SubscribeStudio({
                   );
                 })}
               </div>
+            </div>
+
+            <div>
+              <span className="mb-2 block text-[12px] font-semibold text-ink-muted">
+                {s("sub_prompt_tags_label")}
+              </span>
+              {pickedTagSlugs.length > 0 && (
+                <div className="mb-2 flex flex-wrap gap-1.5">
+                  {pickedTagSlugs.map((slug) => {
+                    const tag = tags.find((item) => item.slug === slug);
+                    const label = tag ? (lang === "en" ? tag.en : tag.zh) : slug;
+                    return (
+                      <button
+                        key={slug}
+                        type="button"
+                        data-prompt-tag={slug}
+                        onClick={() =>
+                          setPickedTagSlugs((prev) => prev.filter((item) => item !== slug))
+                        }
+                        className="cursor-pointer rounded-md border border-accent/45 bg-accent-soft px-2 py-1 text-[12px] font-medium text-accent"
+                      >
+                        {label} ×
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+              <input
+                type="search"
+                value={promptTagQuery}
+                placeholder={s("sub_prompt_tag_placeholder")}
+                onChange={(event) => setPromptTagQuery(event.target.value)}
+                className="h-9 w-full rounded-md border border-line bg-surface px-3 text-[13px] text-ink"
+              />
+              {promptTagMatches.length > 0 && (
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {promptTagMatches.map((tag) => (
+                    <button
+                      key={tag.slug}
+                      type="button"
+                      onClick={() => {
+                        setPickedTagSlugs((prev) =>
+                          prev.includes(tag.slug) ? prev : [...prev, tag.slug],
+                        );
+                        setPromptTagQuery("");
+                      }}
+                      className="cursor-pointer rounded-md border border-line bg-surface px-2 py-1 text-[12px] text-ink-secondary hover:border-line-strong hover:text-ink"
+                    >
+                      {lang === "en" ? tag.en : tag.zh}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
 
             <div>
@@ -327,7 +425,7 @@ export default function SubscribeStudio({
             <span className="text-[12px] font-semibold text-ink-muted">
               {lang === "en" ? "Quick subscribe:" : "常用直连："}
             </span>
-            {quickHumanFeeds.map(({ id, short, item }) => {
+            {quickHumanFeeds.map(({ id, short, url }) => {
               const copied = quickCopiedId === id;
               return (
                 <div
@@ -335,17 +433,17 @@ export default function SubscribeStudio({
                   className="inline-flex items-center overflow-hidden rounded-md border border-line bg-surface-subtle text-[12px]"
                 >
                   <a
-                    href={item.url}
+                    href={url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    title={item.url}
+                    title={url}
                     className="px-2.5 py-1 font-medium text-ink-secondary no-underline hover:text-accent"
                   >
                     {short}
                   </a>
                   <button
                     type="button"
-                    onClick={() => handleQuickCopy(id, item.url)}
+                    onClick={() => handleQuickCopy(id, url)}
                     className={`cursor-pointer border-l border-line px-2 py-1 font-medium transition-colors ${
                       copied
                         ? "is-copied"
@@ -424,6 +522,45 @@ export default function SubscribeStudio({
                     </button>
                   );
                 })}
+              </div>
+              <div className="mt-3">
+                <span className="mb-2 block text-[12px] font-semibold text-ink-muted">
+                  {s("sub_builder_tag_label")}
+                </span>
+                {scope.startsWith("tag:") && (
+                  <button
+                    type="button"
+                    onClick={() => setScope("all")}
+                    className="mb-2 cursor-pointer rounded-md border border-accent/45 bg-accent-soft px-2 py-1 text-[12px] font-medium text-accent"
+                  >
+                    {resolvedTitle} · {s("sub_builder_tag_clear")}
+                  </button>
+                )}
+                <input
+                  type="search"
+                  value={builderTagQuery}
+                  placeholder={s("sub_builder_tag_placeholder")}
+                  onChange={(event) => setBuilderTagQuery(event.target.value)}
+                  className="h-9 w-full rounded-md border border-line bg-surface px-3 text-[13px] text-ink"
+                />
+                {builderTagMatches.length > 0 && (
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {builderTagMatches.map((tag) => (
+                      <button
+                        key={tag.slug}
+                        type="button"
+                        data-builder-scope={`tag:${tag.slug}`}
+                        onClick={() => {
+                          setScope(`tag:${tag.slug}`);
+                          setBuilderTagQuery("");
+                        }}
+                        className="cursor-pointer rounded-md border border-line bg-surface px-2 py-1 text-[12px] text-ink-secondary hover:border-line-strong hover:text-ink"
+                      >
+                        {lang === "en" ? tag.en : tag.zh}
+                      </button>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
 

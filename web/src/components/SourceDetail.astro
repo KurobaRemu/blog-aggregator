@@ -32,6 +32,12 @@ const typeKey =
     ? "type_badge_individual"
     : "type_badge_company";
 const latestVisible = source.visible.find((e) => e.published_day)?.published_day ?? "";
+const hiddenKeep = Math.max(0, source.visible_count - source.visible.length);
+const hiddenFiltered = Math.max(
+  0,
+  (source.filtered_count ?? source.filtered.length) - source.filtered.length,
+);
+const moreHref = `${links.home}?source=${encodeURIComponent(source.id)}`;
 const metaBits = [
   source.host,
   tf(lang, "source_meta_posts", { count: source.visible_count }),
@@ -191,6 +197,21 @@ const feedHref =
           </div>
         )
       }
+      {
+        hiddenKeep > 0 && (
+          <p
+            class="mt-4 text-[13px] text-ink-secondary"
+            data-visible-cap={source.visible.length}
+          >
+            {lang === "en"
+              ? `Showing the latest ${source.visible.length} of ${source.visible_count} kept posts. `
+              : `本页展示最近 ${source.visible.length} / ${source.visible_count} 篇保留文章。`}
+            <a href={moreHref} class="font-medium text-accent no-underline hover:underline">
+              {lang === "en" ? "Open the rest in the feed" : "在首页继续浏览"}
+            </a>
+          </p>
+        )
+      }
     </section>
 
     <!-- Low-contrast Native Disclosures -->
@@ -200,7 +221,9 @@ const feedHref =
           <details class="group rounded-xl border border-line bg-surface-subtle/60">
             <summary class="flex cursor-pointer list-none items-center justify-between px-4 py-3 text-[13px] font-medium text-ink-secondary select-none hover:text-ink">
               <span>
-                {tf(lang, "filtered_summary", { count: source.filtered.length })}
+                {tf(lang, "filtered_summary", {
+                  count: source.filtered_count ?? source.filtered.length,
+                })}
               </span>
               <svg
                 class="h-3.5 w-3.5 text-ink-muted transition-transform duration-150 group-open:rotate-90"
@@ -291,6 +314,15 @@ const feedHref =
                   );
                 })}
               </ol>
+              {
+                hiddenFiltered > 0 && (
+                  <p class="mt-3 text-[12.5px] text-ink-muted">
+                    {lang === "en"
+                      ? `${hiddenFiltered} older filtered posts are omitted on this page.`
+                      : `另有 ${hiddenFiltered} 篇更早的过滤记录未在本页展开。`}
+                  </p>
+                )
+              }
             </div>
           </details>
         )
