@@ -235,6 +235,11 @@ HISTORY_SPECS: tuple[HistorySpec, ...] = (
         sitemaps=("https://googleprojectzero.blogspot.com/sitemap.xml",),
         allow=r"^https://googleprojectzero\.blogspot\.com/\d{4}/\d{2}/[^/]+\.html$",
     ),
+    HistorySpec(
+        source_id="claude-dev",
+        sitemaps=("https://claude.dev/sitemap.xml",),
+        allow=r"^https://claude\.dev/blog/[^/]+/?$",
+    ),
 )
 
 

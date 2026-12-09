@@ -158,6 +158,7 @@ ADDED_SOURCE_IDS = [
     "phil-eaton",
     "trail-of-bits",
     "google-project-zero",
+    "claude-dev",
 ]
 # Medium / FeedBurner 是托管平台，多本博客共用主机，按路径区分。
 SHARED_PLATFORM_HOSTS = {"medium.com", "feeds.feedburner.com"}
@@ -226,6 +227,12 @@ def test_sources_toml_migrates_all_verified_sources():
     assert sources == SOURCES
     assert len(sources) == 335 + len(ADDED_SOURCE_IDS)
     assert [source.id for source in added] == ADDED_SOURCE_IDS
+    added_by_id = {source.id: source for source in added}
+    assert added_by_id["claude-dev"].name == "claude.dev Blog"
+    assert added_by_id["claude-dev"].url == "https://claude.dev/rss.xml"
+    assert added_by_id["claude-dev"].kind == "feed"
+    assert added_by_id["claude-dev"].source_type == "company"
+    assert added_by_id["claude-dev"].judge_backfill is True
     assert [source.id for source in verified] == EXPECTED_IDS
     assert all(source.judge_backfill for source in verified)
     assert sum(source.judge_backfill for source in sources) == (
@@ -234,7 +241,7 @@ def test_sources_toml_migrates_all_verified_sources():
         + len(HISTORY_IMPORTED_IDS)
         + len(ADDED_SOURCE_IDS)
     )
-    assert sum(source.judge_backfill for source in sources) == 104
+    assert sum(source.judge_backfill for source in sources) == 105
     assert sum(not source.judge_backfill for source in sources) == 239
     blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
     assert len(blocks) == len(sources)
@@ -342,7 +349,7 @@ def test_sources_toml_migrates_all_verified_sources():
     assert not (set(HAND_IDS) & earlier_ids)
     assert not ({source.url for source in hand} & earlier_urls)
     assert all(source.source_type in {"company", "individual"} for source in sources)
-    assert sum(1 for s in sources if s.source_type == "company") == 179
+    assert sum(1 for s in sources if s.source_type == "company") == 180
     assert sum(1 for s in sources if s.source_type == "individual") == 164
 
 

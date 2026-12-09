@@ -3450,3 +3450,17 @@ link_base = "https://projectzero.google/"
 link_date = false
 judge_backfill = true
 source_type = "company"
+
+# Anthropic 开发者博客 claude.dev。/blog/ 会 301 到站点根，
+# 官方 RSS 为 https://claude.dev/rss.xml（23 篇，条目自带 pubDate）。
+# 与 anthropic.com/engineering 不是同一站点。
+
+[[sources]]
+id = "claude-dev"
+name = "claude.dev Blog"
+kind = "feed"
+url = "https://claude.dev/rss.xml"
+link_base = "https://claude.dev/"
+link_date = false
+judge_backfill = true
+source_type = "company"
