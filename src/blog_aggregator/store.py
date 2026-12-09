@@ -205,6 +205,40 @@ class Store:
             ).fetchall()
         )
 
+    def entry_urls(self) -> list[str]:
+        return [
+            row[0]
+            for row in self.conn.execute("SELECT url FROM entries")
+        ]
+
+    def insert_historical_entry(
+        self,
+        *,
+        url: str,
+        title: str,
+        published_at: str,
+        source_id: str,
+        first_seen_at: str,
+    ) -> bool:
+        """插入一条历史回填。已有 URL 保持原样，包括 backfill 和 first_seen_at。
+
+        新行固定 backfill=1、filter_reason 为空。调用方必须传入文章页或
+        原始 feed 上的真实 published_at，这样后续 judge 能入队，又会按
+        发布时间排在新文章后面。
+        """
+        with self.conn:
+            cursor = self.conn.execute(
+                """
+                INSERT INTO entries (
+                    url, title, published_at, source_id, first_seen_at,
+                    backfill, summary, categories_json, filter_reason
+                ) VALUES (?, ?, ?, ?, ?, 1, NULL, NULL, NULL)
+                ON CONFLICT(url) DO NOTHING
+                """,
+                (url, title, published_at, source_id, first_seen_at),
+            )
+        return cursor.rowcount > 0
+
     def judge_candidates(
         self,
         sources: Sequence["Source"] | None = None,
