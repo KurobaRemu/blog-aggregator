@@ -242,7 +242,7 @@ GitHub Actions 工作流（`.github/workflows/`）：
 
 > 若在无 Actions secret 的本机运行定时判定，可参考 `deploy/com.kurobaremu.blog-aggregator.judge.plist.example` 配置 launchd；启用 GitHub Actions 判定后请停用本机任务，避免并发写入 `data` 分支。
 
-## 添加源与贡献
+## 添加博客源
 
 ### 方式一：编辑 `sources.toml`
 
@@ -264,6 +264,7 @@ source_type = "company"   # company 或 individual
 - `judge_backfill`：`true` 表示该源首次入库的存量文章也会进入 LLM 判定；`false` 表示首抓存量暂不送审，之后新增的条目正常进入判定。
 - `excluded_categories`：可选，命中指定原始分类的条目会标记 `filter_reason = "category:<分类>"` 并从阅读流与订阅流隐藏，不删除记录。
 - 无 RSS 的网页或 JSON API 源需设置 `kind = "custom"` 与 `parser = "parse_xxx"`，并在 `src/blog_aggregator/pages.py` 实现解析函数、在 `src/blog_aggregator/catalog.py` 的 `PARSER_REGISTRY` 中注册。
+- 可选为新源放置 32×32 PNG 图标至 `src/blog_aggregator/assets/icons/<id>.png`（也可使用 `scripts/fetch_favicons.py` 抓取并标准化）。
 
 ### 方式二：从 OPML 批量导入
 
@@ -276,12 +277,28 @@ blog-aggregate import-opml path/or/url/to/feeds.opml \
 
 命令会自动对 URL 标准化去重并并发探测，仅将 HTTP 200、可被 `parse_feed` 解析且至少包含 1 篇文章的源以 `kind = "feed"`、`judge_backfill = false` 追加写入 `sources.toml`。
 
-### 图标与提交前检查
+## 贡献指南
 
-- 可选为新源添加 32×32 PNG 图标至 `src/blog_aggregator/assets/icons/<id>.png`（也可使用 `scripts/fetch_favicons.py` 抓取并标准化）。
-- 提交 PR 前请确保离线测试与前端校验全部通过：
+本项目已开源，欢迎任何形式的参与。不管是新点子、功能需求，还是小改动、修错别字，都可以直接开 Issue 讨论，或者直接提 PR——拿不准怎么做也没关系，需求与方案都可以一起商量。
 
-```bash
-python3 -m pytest
-pnpm --dir web check && pnpm --dir web test && pnpm --dir web build
-```
+### 常见参与方向（不限于此）
+
+- **推荐或补充博客源**：在 `sources.toml` 新增高质量公司团队或独立工程博客，或直接在 Issue 丢个链接推荐。
+- **修复与新增解析器**：修复失效源入口，或为没有 RSS 的技术博客在 `src/blog_aggregator/pages.py` 补充自定义解析器。
+- **优化前端与订阅体验**：改进 `web/` 下的双语阅读体验、筛选交互、来源目录与订阅拼装器。
+- **改进 AI Agent 接入**：优化 `/llms.txt`、`/skill/SKILL.md`、结构化摘要格式或 Prompt 生成器，让各类 Agent 用起来更顺手。
+- **修 Bug、补测试与完善文档**：任何让项目更稳定、更易读的改进都很欢迎。
+
+### 提 PR 的基本步骤
+
+1. Fork 本仓库并基于 `main` 创建新分支：
+   ```bash
+   git checkout -b your-branch-name
+   ```
+2. 完成修改后，在本地跑一遍测试与校验：
+   ```bash
+   python3 -m pytest
+   pnpm --dir web run check && pnpm --dir web run test
+   ```
+   如果改动了前端页面、样式或构建脚本，建议再运行 `pnpm --dir web run build` 确认静态产物与相对路径校验通过。
+3. 推送分支并向 `main` 提交 PR，简单说明改动目的即可。如果改动较大或不确定做法，可以先开个 Issue 聊聊，再动手会省力很多。
