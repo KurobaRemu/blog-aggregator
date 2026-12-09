@@ -201,6 +201,33 @@ def test_publish_workflow_contract() -> None:
     assert "不让本步骤失败" in text
 
 
+def test_judge_drain_workflow_reuses_publish_lock() -> None:
+    text = (REPO_ROOT / ".github" / "workflows" / "judge-drain.yml").read_text(
+        encoding="utf-8"
+    )
+    assert "workflow_dispatch:" in text
+    assert "tags:" in text
+    assert "- 'judge-drain-*'" in text
+    assert "group: blog-aggregator-publish" in text
+    assert "cancel-in-progress: false" in text
+    assert "cancel-in-progress: true" not in text
+    assert "permissions:\n  contents: write" in text
+    assert "timeout-minutes: 180" in text
+    assert "ref: main" in text
+    assert "blog-aggregate judge" in text
+    assert "--push" in text
+    assert "--judge-limit 500" in text
+    assert "--judge-max-minutes 15" in text
+    assert "blog-aggregate build" in text
+    assert "blog-aggregate publish" not in text
+    assert "blog-aggregate collect" not in text
+    assert "连续两批没有新判定" in text
+    assert "_sync_site_branch" in text
+    publish = WORKFLOW_PATH.read_text(encoding="utf-8")
+    assert publish.count("group: blog-aggregator-publish") == 1
+    assert "schedule:" in publish
+
+
 def test_ci_workflow_is_read_only() -> None:
     text = (REPO_ROOT / ".github" / "workflows" / "ci.yml").read_text(
         encoding="utf-8"

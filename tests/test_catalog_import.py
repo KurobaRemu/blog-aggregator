@@ -140,10 +140,13 @@ EXTRA_IDS = ["tailscale", "neon"]
 HAND_IDS = [*CURATED_IDS, *BATCH2_IDS, *BATCH3_IDS, *EXTRA_IDS]
 # 历史回填把这些已导入源放进 judge 队列。它们仍留在 OPML 段。
 HISTORY_IMPORTED_IDS = [
+    "brendan-gregg",
     "canva",
+    "eli-bendersky",
     "grab",
     "instacart",
     "kyle-kingsbury",
+    "martin-fowler",
     "rocksdb",
 ]
 ADDED_SOURCE_IDS = [
@@ -231,8 +234,8 @@ def test_sources_toml_migrates_all_verified_sources():
         + len(HISTORY_IMPORTED_IDS)
         + len(ADDED_SOURCE_IDS)
     )
-    assert sum(source.judge_backfill for source in sources) == 101
-    assert sum(not source.judge_backfill for source in sources) == 242
+    assert sum(source.judge_backfill for source in sources) == 104
+    assert sum(not source.judge_backfill for source in sources) == 239
     blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
     assert len(blocks) == len(sources)
     assert all(

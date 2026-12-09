@@ -108,6 +108,7 @@ _TIME_DATETIME = re.compile(
     re.I | re.S,
 )
 _CLASS_VALUE = re.compile(r"""\bclass\s*=\s*(['"])(.*?)\1""", re.I | re.S)
+_SVG_BLOCK = re.compile(r"<svg\b[^>]*>.*?</svg>", re.I | re.S)
 _DATE_PUBLISHED_FIELD = re.compile(r'"datePublished"\s*:\s*"([^"]+)"')
 _PUBLICATION_TEXT = re.compile(
     r'"publicationDateText"\s*:\s*"([^"]+)"'
@@ -350,8 +351,11 @@ def _datey_class(attrs: str) -> bool:
 
 
 def _byline_after(html: str, start: int) -> str | None:
-    """只看开标签后面很短的一段可见文字，不扫整篇文章或评论。"""
-    window = html[start : start + 900]
+    """只看开标签后面很短的一段可见文字，不扫整篇文章或评论。
+
+    署名行里的图标 SVG 先去掉，避免日期被挡在图标后面。
+    """
+    window = _SVG_BLOCK.sub(" ", html[start : start + 6000])
     text = _TAG.sub(" ", unescape(window))
     text = re.sub(r"\s+", " ", text).strip()[:_MAX_BYLINE_CHARS]
     if not text:

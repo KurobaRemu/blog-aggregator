@@ -1,0 +1,167 @@
+# 一次性排空未评判队列，再按 publish 的站点路径重建 origin/site。
+# 不抓取新文章，也不改 publish.yml 的定时任务。
+# 与 publish 共用互斥组，避免同时推送 origin/data 或 origin/site。
+name: Judge drain
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'judge-drain-*'
+
+concurrency:
+  group: blog-aggregator-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  drain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install package
+        run: python -m pip install .
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+          cache-dependency-path: web/pnpm-lock.yaml
+
+      - name: Install web dependencies
+        run: pnpm --dir web install --frozen-lockfile
+
+      # 每批最多 500 条、15 分钟。judge --push 只提交 verdicts.jsonl。
+      # 退出码 1 表示本批有单条失败但已写入成功项，继续下一批。
+      # 退出码 2、连续两批 written=0，或超过 40 批，都中止且不发布站点。
+      - name: Drain unjudged entries
+        env:
+          JUDGE_API_KEY: ${{ secrets.JUDGE_API_KEY }}
+          JUDGE_BASE_URL: https://api.deepseek.com
+          JUDGE_MODEL: deepseek-flash
+          JUDGE_DISABLE_THINKING: "1"
+          JUDGE_MAX_TOKENS: "512"
+          JUDGE_CONCURRENCY: "8"
+        run: |
+          set -euo pipefail
+          stall=0
+          batch=0
+          max_batches=40
+          while true; do
+            batch=$((batch + 1))
+            if [ "$batch" -gt "$max_batches" ]; then
+              echo "超过 ${max_batches} 批仍未排空" >&2
+              exit 1
+            fi
+            set +e
+            blog-aggregate judge \
+              --repo . \
+              --data-dir data-branch \
+              --sources sources.toml \
+              --push \
+              --judge-limit 500 \
+              --judge-max-minutes 15 \
+              > "$RUNNER_TEMP/judge.json"
+            code=$?
+            set -e
+            echo "batch ${batch} exit ${code}"
+            cat "$RUNNER_TEMP/judge.json"
+            if [ "$code" -eq 2 ]; then
+              echo "判定服务不可用，停止排空" >&2
+              exit 1
+            fi
+            if [ "$code" -ne 0 ] && [ "$code" -ne 1 ]; then
+              echo "判定命令异常退出 ${code}" >&2
+              exit 1
+            fi
+            python -c "import json, os, pathlib; root = pathlib.Path(os.environ['RUNNER_TEMP']); payload = json.loads((root / 'judge.json').read_text(encoding='utf-8')); (root / 'judge-status').write_text(str(int(payload['written'])) + ' ' + str(int(payload['deferred'])) + '\n', encoding='utf-8')"
+            read -r written deferred < "$RUNNER_TEMP/judge-status"
+            echo "written=${written} deferred=${deferred}"
+            echo "batch ${batch}: written=${written} deferred=${deferred}" >> "$GITHUB_STEP_SUMMARY"
+            if [ "$deferred" -eq 0 ]; then
+              break
+            fi
+            if [ "$written" -eq 0 ]; then
+              stall=$((stall + 1))
+              if [ "$stall" -ge 2 ]; then
+                echo "连续两批没有新判定，停止排空" >&2
+                exit 1
+              fi
+            else
+              stall=0
+            fi
+          done
+
+      - name: Build site and push origin/site
+        env:
+          SITE_WEB_DIR: ${{ github.workspace }}/web
+        run: |
+          set -euo pipefail
+          blog-aggregate build \
+            --db data-branch/entries.db \
+            --verdicts data-branch/verdicts.jsonl \
+            --sources sources.toml \
+            --out _site \
+            > "$RUNNER_TEMP/build.json"
+          cat "$RUNNER_TEMP/build.json"
+          python - "$RUNNER_TEMP/build.json" <<'PY'
+          import json
+          import struct
+          import sys
+          from pathlib import Path
+
+          summary = json.load(open(sys.argv[1], encoding="utf-8"))
+          sources = int(summary["sources"])
+          if sources != 343:
+              raise SystemExit(f"源页面数量是 {sources}，期望 343")
+          required = (
+              "lilian-weng",
+              "chip-huyen",
+              "eugene-yan",
+              "julia-evans",
+              "marc-brooker",
+              "phil-eaton",
+              "trail-of-bits",
+              "google-project-zero",
+          )
+          for source_id in required:
+              icon = Path("_site/icons") / f"{source_id}.png"
+              if not icon.is_file():
+                  raise SystemExit(f"缺少图标 {icon}")
+              width, height = struct.unpack(">II", icon.read_bytes()[16:24])
+              if (width, height) != (32, 32):
+                  raise SystemExit(f"{source_id} 图标尺寸为 {width}x{height}")
+          print(f"site build ok sources={sources}")
+          PY
+          python - <<'PY'
+          from datetime import datetime, timezone
+
+          from blog_aggregator.publish import _prepare_site_branch, _sync_site_branch
+
+          stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          site = _prepare_site_branch(".", "site-branch", remote="origin", branch="site")
+          commit = _sync_site_branch(
+              site,
+              "_site",
+              message=f"site: {stamp} 评判补全后发布",
+          )
+          print(f"site_commit={commit}")
+          PY

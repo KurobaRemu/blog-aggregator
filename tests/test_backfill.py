@@ -195,6 +195,14 @@ break"}
     assert classify_published(extract_published_raw(stapelberg), now=NOW)[1] == (
         "2024-12-21T00:00:00Z"
     )
+    meituan = (
+        '<span class="vp-post-date"><svg viewBox="0 0 10 10">'
+        + ("<path d=\"" + ("M1 " * 400) + "\"/>")
+        + "</svg> 2017-04-21</span>"
+    )
+    assert classify_published(extract_published_raw(meituan), now=NOW)[1] == (
+        "2017-04-21T00:00:00Z"
+    )
     dropbox = '<meta name="publishDate" content="2019-10-02 06:00:58.000-0700"/>'
     assert classify_published(extract_published_raw(dropbox), now=NOW)[1] == (
         "2019-10-02T13:00:58Z"
@@ -607,6 +615,7 @@ def test_catalog_curated_manifest_and_icons():
     curated = load_curated(ROOT / "curated.toml")
     assert 40 <= len(curated) <= 80
     assert {item.source_id for item in curated} <= set(by_id)
+    assert all(by_id[item.source_id].judge_backfill for item in curated)
     curated_urls = {canonical_url(item.url) for item in curated}
     assert len(curated_urls) == len(curated)
     for url in ANTHROPIC_CLASSICS:
