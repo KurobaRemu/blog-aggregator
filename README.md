@@ -1,5 +1,7 @@
 # 工程博客聚合 (blog-aggregator)
 
+**简体中文** | [English](./README.en.md)
+
 **在线站点**：[https://blog-aggregator.pages.dev/](https://blog-aggregator.pages.dev/)（[English](https://blog-aggregator.pages.dev/en/) · [订阅与 AI 接入](https://blog-aggregator.pages.dev/subscribe/) · [llms.txt](https://blog-aggregator.pages.dev/llms.txt)）
 
 面向人类读者与 AI Agent 的高信噪比工程博客聚合站。从 369 个公司工程团队与独立工程师/研究者博客持续抓取文章，经客观 LLM 降噪与标准化标签归类后，输出双语静态阅读站、多维度 RSS/Atom/JSON Feed，以及专为 AI Agent 设计的轻量摘要与增量游标接口。
