@@ -409,7 +409,7 @@ kind = "feed"
 url = "https://www.canva.dev/blog/engineering/feed.xml"
 link_base = "https://engineering.canva.com"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -599,7 +599,7 @@ kind = "feed"
 url = "http://engineering.grab.com/feed.xml"
 link_base = "http://engineering.grab.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -709,7 +709,7 @@ kind = "feed"
 url = "https://tech.instacart.com/feed"
 link_base = "https://tech.instacart.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -1959,7 +1959,7 @@ kind = "feed"
 url = "https://aphyr.com/posts.atom"
 link_base = "https://aphyr.com/"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "individual"
 
 [[sources]]
@@ -2709,7 +2709,7 @@ kind = "feed"
 url = "http://rocksdb.org/feed.xml"
 link_base = "http://rocksdb.org/blog"
 link_date = false
-judge_backfill = false
+judge_backfill = true
 source_type = "company"
 
 [[sources]]
@@ -3365,6 +3365,88 @@ name = "Neon"
 kind = "feed"
 url = "https://neon.com/blog/rss.xml"
 link_base = "https://neon.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+# 库外顶流源。judge_backfill=true，历史文章可进入判定队列。
+
+[[sources]]
+id = "lilian-weng"
+name = "Lilian Weng"
+kind = "feed"
+url = "https://lilianweng.github.io/index.xml"
+link_base = "https://lilianweng.github.io/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "chip-huyen"
+name = "Chip Huyen"
+kind = "feed"
+url = "https://huyenchip.com/feed.xml"
+link_base = "https://huyenchip.com/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "eugene-yan"
+name = "Eugene Yan"
+kind = "feed"
+url = "https://eugeneyan.com/rss/"
+link_base = "https://eugeneyan.com/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "julia-evans"
+name = "Julia Evans"
+kind = "feed"
+url = "https://jvns.ca/atom.xml"
+link_base = "https://jvns.ca/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "marc-brooker"
+name = "Marc Brooker"
+kind = "feed"
+url = "https://brooker.co.za/blog/rss.xml"
+link_base = "https://brooker.co.za/blog/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "phil-eaton"
+name = "Phil Eaton"
+kind = "feed"
+url = "https://notes.eatonphil.com/rss.xml"
+link_base = "https://notes.eatonphil.com/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "trail-of-bits"
+name = "Trail of Bits"
+kind = "feed"
+url = "https://blog.trailofbits.com/index.xml"
+link_base = "https://blog.trailofbits.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "google-project-zero"
+name = "Google Project Zero"
+kind = "feed"
+url = "https://projectzero.google/feed.xml"
+link_base = "https://projectzero.google/"
 link_date = false
 judge_backfill = true
 source_type = "company"

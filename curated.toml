@@ -1,0 +1,241 @@
+# 精选历史文章。backfill-urls 会再抓文章页，只用页面上的发表日期。
+# 这里每一条都在收录前返回过 HTTP 200，并且能解析出真实发表日期。
+# Airbnb 与 Netflix 文章页在当前环境返回 403。
+# 阿里云内核月报文章页只有年月，没有可解析的日级日期，所以没有编进清单。
+
+[[sources]]
+source_id = "anthropic-engineering"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/building-effective-agents"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/contextual-retrieval"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/swe-bench-sonnet"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/claude-code-best-practices"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/multi-agent-research-system"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/writing-tools-for-agents"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+
+[[sources.entries]]
+url = "https://www.anthropic.com/research/code-execution-with-mcp"
+
+[[sources]]
+source_id = "openai-engineering"
+
+[[sources.entries]]
+url = "https://openai.com/index/scaling-kubernetes-to-2500-nodes"
+
+[[sources.entries]]
+url = "https://openai.com/index/scaling-kubernetes-to-7500-nodes"
+
+[[sources.entries]]
+url = "https://openai.com/index/techniques-for-training-large-neural-networks"
+
+[[sources.entries]]
+url = "https://openai.com/index/webgpt"
+
+[[sources.entries]]
+url = "https://openai.com/index/chatgpt"
+
+[[sources.entries]]
+url = "https://openai.com/index/function-calling-and-other-api-updates"
+
+[[sources.entries]]
+url = "https://openai.com/index/new-embedding-models-and-api-updates"
+
+[[sources]]
+source_id = "cloudflare"
+
+[[sources.entries]]
+url = "https://blog.cloudflare.com/http3-the-past-present-and-future"
+
+[[sources.entries]]
+url = "https://blog.cloudflare.com/unwrap-the-servfail"
+
+[[sources.entries]]
+url = "https://blog.cloudflare.com/durable-objects-easy-fast-correct-choose-three"
+
+[[sources.entries]]
+url = "https://blog.cloudflare.com/r2-open-beta"
+
+[[sources.entries]]
+url = "https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet"
+
+[[sources.entries]]
+url = "https://blog.cloudflare.com/pingora-open-source"
+
+[[sources]]
+source_id = "uber"
+
+[[sources.entries]]
+url = "https://www.uber.com/us/en/blog/schemaless-part-one-mysql-datastore"
+
+[[sources.entries]]
+url = "https://www.uber.com/us/en/blog/cherami-message-queue-system"
+
+[[sources]]
+source_id = "stripe"
+
+[[sources.entries]]
+url = "https://stripe.com/blog/online-migrations"
+
+[[sources.entries]]
+url = "https://stripe.com/blog/idempotency"
+
+[[sources.entries]]
+url = "https://stripe.com/blog/canonical-log-lines"
+
+[[sources.entries]]
+url = "https://stripe.dev/blog/payment-api-design"
+
+[[sources]]
+source_id = "slack"
+
+[[sources.entries]]
+url = "https://slack.engineering/flannel-an-application-level-edge-cache-to-make-slack-scale"
+
+[[sources.entries]]
+url = "https://slack.engineering/rebuilding-slack-on-the-desktop"
+
+[[sources.entries]]
+url = "https://slack.engineering/how-slack-built-shared-channels"
+
+[[sources.entries]]
+url = "https://slack.engineering/real-time-messaging"
+
+[[sources]]
+source_id = "discord"
+
+[[sources.entries]]
+url = "https://discord.com/blog/how-discord-stores-billions-of-messages"
+
+[[sources.entries]]
+url = "https://discord.com/blog/using-rust-to-scale-elixir-for-11-million-concurrent-users"
+
+[[sources.entries]]
+url = "https://discord.com/blog/how-discord-stores-trillions-of-messages"
+
+[[sources.entries]]
+url = "https://discord.com/blog/how-discord-indexes-trillions-of-messages"
+
+[[sources]]
+source_id = "meta"
+
+[[sources.entries]]
+url = "https://engineering.fb.com/2013/06/25/core-infra/tao-the-power-of-the-graph"
+
+[[sources]]
+source_id = "fly-io"
+
+[[sources.entries]]
+url = "https://fly.io/blog/ssh-and-user-mode-ip-wireguard"
+
+[[sources.entries]]
+url = "https://fly.io/blog/a-foolish-consistency"
+
+[[sources]]
+source_id = "tailscale"
+
+[[sources.entries]]
+url = "https://tailscale.com/blog/how-tailscale-works"
+
+[[sources.entries]]
+url = "https://tailscale.com/blog/how-nat-traversal-works"
+
+[[sources]]
+source_id = "go-blog"
+
+[[sources.entries]]
+url = "https://go.dev/blog/laws-of-reflection"
+
+[[sources.entries]]
+url = "https://go.dev/blog/slices"
+
+[[sources.entries]]
+url = "https://go.dev/blog/pipelines"
+
+[[sources.entries]]
+url = "https://go.dev/blog/context"
+
+[[sources]]
+source_id = "simon-willison"
+
+[[sources.entries]]
+url = "https://simonwillison.net/2022/Sep/12/prompt-injection"
+
+[[sources.entries]]
+url = "https://simonwillison.net/2023/Apr/14/worst-that-can-happen"
+
+[[sources.entries]]
+url = "https://simonwillison.net/2023/Aug/3/weird-world-of-llms"
+
+[[sources.entries]]
+url = "https://simonwillison.net/2023/Oct/23/embeddings"
+
+[[sources.entries]]
+url = "https://simonwillison.net/2024/Jun/17/cli-language-models"
+
+[[sources]]
+source_id = "martin-fowler"
+
+[[sources.entries]]
+url = "https://martinfowler.com/articles/microservices.html"
+
+[[sources.entries]]
+url = "https://martinfowler.com/bliki/CircuitBreaker.html"
+
+[[sources.entries]]
+url = "https://martinfowler.com/bliki/MonolithFirst.html"
+
+[[sources.entries]]
+url = "https://martinfowler.com/articles/feature-toggles.html"
+
+[[sources]]
+source_id = "brendan-gregg"
+
+[[sources.entries]]
+url = "https://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html"
+
+[[sources.entries]]
+url = "https://www.brendangregg.com/blog/2018-12-15/flamescope-origin.html"
+
+[[sources.entries]]
+url = "https://www.brendangregg.com/blog/2019-01-01/learn-ebpf-tracing.html"
+
+[[sources]]
+source_id = "eli-bendersky"
+
+[[sources.entries]]
+url = "https://eli.thegreenplace.net/2011/05/17/the-curiously-recurring-template-pattern-in-c"
+
+[[sources.entries]]
+url = "https://eli.thegreenplace.net/2012/08/02/parsing-expressions-by-precedence-climbing"
+
+[[sources.entries]]
+url = "https://eli.thegreenplace.net/2017/concurrent-servers-part-1-introduction"
+
+[[sources.entries]]
+url = "https://eli.thegreenplace.net/2018/measuring-context-switching-and-memory-overheads-for-linux-threads"
+
+[[sources]]
+source_id = "meituan"
+
+[[sources.entries]]
+url = "https://tech.meituan.com/2015/01/13/kafka-fs-design-theory.html"
+
+[[sources.entries]]
+url = "https://tech.meituan.com/2016/07/29/distributed-queue-based-programming.html"
+
+[[sources.entries]]
+url = "https://tech.meituan.com/2017/04/21/mt-leaf.html"

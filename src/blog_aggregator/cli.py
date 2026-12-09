@@ -5,6 +5,11 @@ import sys
 from pathlib import Path
 
 from blog_aggregator.aggregate import aggregate
+from blog_aggregator.backfill import (
+    BackfillError,
+    backfill_urls,
+    default_curated_path,
+)
 from blog_aggregator.catalog import (
     SOURCES,
     Source,
@@ -13,6 +18,7 @@ from blog_aggregator.catalog import (
     load_sources,
 )
 from blog_aggregator.collect import MAX_WORKERS, run_collect
+from blog_aggregator.history import backfill_history, parse_source_ids
 from blog_aggregator.judge import (
     DEFAULT_BASE_URL,
     DEFAULT_CONCURRENCY,
@@ -509,6 +515,65 @@ def main(argv: list[str] | None = None) -> int:
         help="每批送入模型的标题数；默认 16",
     )
 
+    urls_parser = subparsers.add_parser(
+        "backfill-urls",
+        help="按 curated.toml 把精选历史文章写入数据库",
+    )
+    urls_parser.add_argument(
+        "--manifest",
+        default=str(default_curated_path()),
+        help="精选清单路径；默认仓库根 curated.toml",
+    )
+    urls_parser.add_argument("--db", required=True, help="SQLite 数据库路径")
+    urls_parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="只解析并统计，不写数据库",
+    )
+    urls_parser.add_argument(
+        "--catalog",
+        help="源 TOML 路径；默认 sources.toml",
+    )
+    urls_parser.add_argument(
+        "--concurrency",
+        type=_positive_count,
+        default=6,
+        help="抓取并发；默认 6",
+    )
+
+    history_parser = subparsers.add_parser(
+        "backfill-history",
+        help="按源从 feed、sitemap 或归档页回填历史文章",
+    )
+    history_parser.add_argument("--db", required=True, help="SQLite 数据库路径")
+    history_parser.add_argument(
+        "--sources",
+        action="append",
+        default=None,
+        help="只回填这些 source id，可重复或用逗号分隔；默认全部历史源",
+    )
+    history_parser.add_argument(
+        "--since-year",
+        type=int,
+        default=2022,
+        help="只保留这个年份及之后的文章；默认 2022",
+    )
+    history_parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="只解析并统计，不写数据库",
+    )
+    history_parser.add_argument(
+        "--catalog",
+        help="源 TOML 路径；默认 sources.toml",
+    )
+    history_parser.add_argument(
+        "--concurrency",
+        type=_positive_count,
+        default=6,
+        help="抓取并发；默认 6",
+    )
+
     aggregate_parser = subparsers.add_parser(
         "aggregate", help="抓取并输出 JSON 数组（默认命令）"
     )
@@ -906,6 +971,42 @@ def main(argv: list[str] | None = None) -> int:
             print(f"翻译失败: {error}", file=sys.stderr)
         return 1 if translated.errors else 0
 
+    if args.command in {"backfill-urls", "backfill-history"}:
+        catalog_path = getattr(args, "catalog", None)
+        try:
+            sources = (
+                load_sources(catalog_path)
+                if catalog_path
+                else load_sources(default_sources_path())
+            )
+        except SourceCatalogError as exc:
+            print(f"源配置无效: {exc}", file=sys.stderr)
+            return 2
+        try:
+            if args.command == "backfill-urls":
+                stats = backfill_urls(
+                    db_path=args.db,
+                    manifest=args.manifest,
+                    sources=sources,
+                    dry_run=args.dry_run,
+                    concurrency=args.concurrency,
+                )
+            else:
+                stats = backfill_history(
+                    db_path=args.db,
+                    sources=sources,
+                    since_year=args.since_year,
+                    source_ids=parse_source_ids(args.sources),
+                    dry_run=args.dry_run,
+                    concurrency=args.concurrency,
+                )
+        except (BackfillError, ValueError, OSError) as exc:
+            print(f"历史回填失败: {exc}", file=sys.stderr)
+            return 2
+        json.dump(stats.as_dict(), sys.stdout, ensure_ascii=False)
+        sys.stdout.write("\n")
+        return 0
+
     aggregate_options: dict = {}
     if hasattr(args, "sources"):
         try:
@@ -920,3 +1021,7 @@ def main(argv: list[str] | None = None) -> int:
     else:
         entries, errors = aggregate()
     return render_result(entries, errors)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

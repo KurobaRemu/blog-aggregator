@@ -138,6 +138,24 @@ BATCH3_IDS = [
 # 国内本机 TLS 不稳定，交给美区 Actions 抓取。
 EXTRA_IDS = ["tailscale", "neon"]
 HAND_IDS = [*CURATED_IDS, *BATCH2_IDS, *BATCH3_IDS, *EXTRA_IDS]
+# 历史回填把这些已导入源放进 judge 队列。它们仍留在 OPML 段。
+HISTORY_IMPORTED_IDS = [
+    "canva",
+    "grab",
+    "instacart",
+    "kyle-kingsbury",
+    "rocksdb",
+]
+ADDED_SOURCE_IDS = [
+    "lilian-weng",
+    "chip-huyen",
+    "eugene-yan",
+    "julia-evans",
+    "marc-brooker",
+    "phil-eaton",
+    "trail-of-bits",
+    "google-project-zero",
+]
 # Medium / FeedBurner 是托管平台，多本博客共用主机，按路径区分。
 SHARED_PLATFORM_HOSTS = {"medium.com", "feeds.feedburner.com"}
 
@@ -192,24 +210,29 @@ def test_sources_toml_migrates_all_verified_sources():
     path = ROOT / "sources.toml"
     sources = load_sources(path)
     verified = sources[: len(EXPECTED_IDS)]
-    hand = sources[-len(HAND_IDS) :]
+    added = sources[-len(ADDED_SOURCE_IDS) :]
+    hand = sources[-(len(HAND_IDS) + len(ADDED_SOURCE_IDS)) : -len(ADDED_SOURCE_IDS)]
     curated = hand[: len(CURATED_IDS)]
     batch2 = hand[len(CURATED_IDS) : len(CURATED_IDS) + len(BATCH2_IDS)]
     batch3 = hand[
         len(CURATED_IDS) + len(BATCH2_IDS) : -len(EXTRA_IDS)
     ]
     extra = hand[-len(EXTRA_IDS) :]
-    imported = sources[len(EXPECTED_IDS) : -len(HAND_IDS)]
+    imported = sources[len(EXPECTED_IDS) : -(len(HAND_IDS) + len(ADDED_SOURCE_IDS))]
 
     assert sources == SOURCES
-    assert len(sources) == 335
+    assert len(sources) == 335 + len(ADDED_SOURCE_IDS)
+    assert [source.id for source in added] == ADDED_SOURCE_IDS
     assert [source.id for source in verified] == EXPECTED_IDS
     assert all(source.judge_backfill for source in verified)
     assert sum(source.judge_backfill for source in sources) == (
-        len(EXPECTED_IDS) + len(HAND_IDS)
+        len(EXPECTED_IDS)
+        + len(HAND_IDS)
+        + len(HISTORY_IMPORTED_IDS)
+        + len(ADDED_SOURCE_IDS)
     )
-    assert sum(source.judge_backfill for source in sources) == 88
-    assert sum(not source.judge_backfill for source in sources) == 247
+    assert sum(source.judge_backfill for source in sources) == 101
+    assert sum(not source.judge_backfill for source in sources) == 242
     blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
     assert len(blocks) == len(sources)
     assert all(
@@ -252,11 +275,12 @@ def test_sources_toml_migrates_all_verified_sources():
         if source.kind == "feed"
     )
     assert all(
-        source.kind == "feed"
-        and source.parser is None
-        and source.judge_backfill is False
-        for source in imported
+        source.kind == "feed" and source.parser is None for source in imported
     )
+    assert {
+        source.id for source in imported if source.judge_backfill
+    } == set(HISTORY_IMPORTED_IDS)
+    assert all(source.judge_backfill for source in added)
     assert [source.id for source in hand] == HAND_IDS
     assert [source.id for source in curated] == CURATED_IDS
     assert [source.id for source in batch2] == BATCH2_IDS
@@ -288,7 +312,7 @@ def test_sources_toml_migrates_all_verified_sources():
     assert by_hand["neon"].url == "https://neon.com/blog/rss.xml"
     assert by_hand["tailscale"].name == "Tailscale"
     assert by_hand["neon"].name == "Neon"
-    earlier = sources[: -len(HAND_IDS)]
+    earlier = sources[: -(len(HAND_IDS) + len(ADDED_SOURCE_IDS))]
     earlier_hosts = {_catalog_host(source.link_base or source.url) for source in earlier}
     new_hosts = [
         _catalog_host(source.link_base or source.url)
@@ -315,8 +339,8 @@ def test_sources_toml_migrates_all_verified_sources():
     assert not (set(HAND_IDS) & earlier_ids)
     assert not ({source.url for source in hand} & earlier_urls)
     assert all(source.source_type in {"company", "individual"} for source in sources)
-    assert sum(1 for s in sources if s.source_type == "company") == 177
-    assert sum(1 for s in sources if s.source_type == "individual") == 158
+    assert sum(1 for s in sources if s.source_type == "company") == 179
+    assert sum(1 for s in sources if s.source_type == "individual") == 164
 
 
 def test_load_sources_rejects_invalid_source_type(tmp_path):
