@@ -111,6 +111,9 @@ describe("subscribeLogic with sample manifest", () => {
     );
     expect(multiEn).toContain(byId["digest-domain-backend-7d-json"].url);
     expect(multiEn).toContain(byId["digest-domain-ai-7d-json"].url);
+    expect(multiEn).toContain("snapshots.domains.backend");
+    expect(multiEn).toContain("snapshots.domains.ai");
+    expect(multiEn).not.toContain("if snapshot_id matches your last run");
     expect(multiEn).toContain("Backend & Architecture, AI & Machine Learning");
   });
 });

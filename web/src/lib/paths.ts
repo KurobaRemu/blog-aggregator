@@ -23,20 +23,29 @@ export function relativizeHtml(html: string, depth: number): string {
   return html.replace(/(["'])\/_astro\//g, `$1${prefix}_astro/`);
 }
 
+/** 把 `sources/alpha.html` 收成 Cloudflare Pages 的无扩展名路径。目录索引用尾斜杠。 */
+export function publicHtmlPath(page: string): string {
+  const stripped = page.endsWith(".html") ? page.slice(0, -".html".length) : page;
+  if (stripped === "index") return "";
+  if (stripped.endsWith("/index")) return stripped.slice(0, -"index".length);
+  return stripped;
+}
+
 export function languageSwitch(
   lang: Lang,
   page: string,
 ): { href: string; label: string; hreflang: string } {
+  const target = publicHtmlPath(page);
   const nested = page.includes("/");
   if (lang === "zh") {
     return {
-      href: nested ? `../en/${page}` : `./en/${page}`,
+      href: nested ? `../en/${target}` : `./en/${target}`,
       label: "EN",
       hreflang: "en",
     };
   }
   return {
-    href: nested ? `../../${page}` : `../${page}`,
+    href: nested ? `../../${target}` : `../${target}`,
     label: "中文",
     hreflang: "zh-CN",
   };
@@ -86,26 +95,26 @@ export function linksFor(lang: Lang, scope: Scope, page: string): SiteLinks {
   if (scope === "root") {
     return {
       ...shared,
-      home: "./index.html",
-      sources: "./sources/index.html",
-      subscribe: "./subscribe/index.html",
-      feedQuery: "./index.html?",
+      home: "./",
+      sources: "./sources/",
+      subscribe: "./subscribe/",
+      feedQuery: "./?",
     };
   }
   if (scope === "subscribe") {
     return {
       ...shared,
-      home: "../index.html",
-      sources: "../sources/index.html",
-      subscribe: "./index.html",
-      feedQuery: "../index.html?",
+      home: "../",
+      sources: "../sources/",
+      subscribe: "./",
+      feedQuery: "../?",
     };
   }
   return {
     ...shared,
-    home: "../index.html",
-    sources: "./index.html",
-    subscribe: "../subscribe/index.html",
-    feedQuery: "../index.html?",
+    home: "../",
+    sources: "./",
+    subscribe: "../subscribe/",
+    feedQuery: "../?",
   };
 }

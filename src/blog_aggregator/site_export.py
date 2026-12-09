@@ -43,7 +43,11 @@ from blog_aggregator.site import (
     sort_home_entries,
 )
 from blog_aggregator.store import Store
-from blog_aggregator.syndication import normalize_origin, subscribe_manifest
+from blog_aggregator.syndication import (
+    normalize_origin,
+    subscribe_manifest,
+    subscription_metrics,
+)
 from blog_aggregator.taxonomy import CANONICAL_GROUPS, CANONICAL_TAGS, TAG_LABELS_EN
 from blog_aggregator.verdicts import Verdict, load_verdicts
 
@@ -323,6 +327,7 @@ def _prepare(
         "generated_iso": generated_iso,
         "updated_label": _format_updated_label(generated_iso),
         "copied_icons": copied_icons,
+        "entries": entries,
     }
 
 
@@ -450,6 +455,8 @@ def export_site(
                 "page_name": view.page_name,
                 "page_stem": _page_stem(view.page_name),
                 "host": _host_of(view.info),
+                "kind": view.info.kind,
+                "has_upstream_feed": view.info.has_upstream_feed,
                 "homepage_url": view.info.homepage_url,
                 "feed_url": view.info.feed_url,
                 "has_icon": view.info.has_icon,
@@ -492,7 +499,28 @@ def export_site(
             ],
         },
     )
-    _write_json(out / "subscribe.json", subscribe_manifest(origin))
+    entries_payload = _entries_json_payload(
+        home_entries,
+        views,
+        verdicts,
+        tag_counts,
+        prepared["generated_iso"],
+    )
+    entries_json = json.dumps(
+        entries_payload, ensure_ascii=False, separators=(",", ":")
+    )
+    manifest = subscribe_manifest(origin)
+    manifest["metrics"] = subscription_metrics(
+        prepared["entries"],
+        verdicts,
+        views,
+        prepared["generated_iso"],
+        entries_json_bytes=len(entries_json.encode("utf-8")),
+        entries_count=len(home_entries),
+        origin=origin,
+        now=moment,
+    )
+    _write_json(out / "subscribe.json", manifest)
 
     for view in views:
         _write_json(
@@ -504,6 +532,8 @@ def export_site(
                 "page_name": view.page_name,
                 "page_stem": _page_stem(view.page_name),
                 "host": _host_of(view.info),
+                "kind": view.info.kind,
+                "has_upstream_feed": view.info.has_upstream_feed,
                 "homepage_url": view.info.homepage_url,
                 "feed_url": view.info.feed_url,
                 "has_icon": view.info.has_icon,

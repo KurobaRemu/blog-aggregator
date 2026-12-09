@@ -175,9 +175,9 @@ def test_bilingual_pages_render_editorial_feed_and_preserve_query(
     assert 'data-index-url="./data/entries.json"' in zh_home
     assert 'data-index-url="../data/entries.json"' in en_home
     assert re.search(r">\s*EN\s*</a>", zh_home)
-    assert 'href="./en/index.html"' in zh_home
+    assert 'href="./en/"' in zh_home
     assert re.search(r">\s*中文\s*</a>", en_home)
-    assert 'href="../index.html"' in en_home
+    assert 'href="../"' in en_home
     assert "如何扩展 PostgreSQL" in zh_home
     assert re.search(
         r'class="feed-subtitle"[^>]*>\s*How We Scale PostgreSQL\s*</div>',
@@ -189,8 +189,8 @@ def test_bilingual_pages_render_editorial_feed_and_preserve_query(
     assert "How We Scale PostgreSQL" in en_home
     assert "Database Kernel Notes" in en_home
     assert "数据库内核随笔" not in en_home
-    assert 'href="../en/sources/alpha.html"' in zh_source
-    assert 'href="../../sources/alpha.html"' in en_source
+    assert 'href="../en/sources/alpha"' in zh_source
+    assert 'href="../../sources/alpha"' in en_source
     assert "Distributed Systems" in en_home
     assert "tag=%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F" in en_home
     assert "All posts" in en_home

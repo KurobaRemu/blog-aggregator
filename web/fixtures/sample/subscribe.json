@@ -21,6 +21,19 @@
   ],
   "links": [
     {
+      "id": "feed-xml",
+      "group": "feed",
+      "lang": "zh",
+      "domain": null,
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "RSS（/feed.xml）",
+      "label_en": "RSS (/feed.xml)",
+      "path": "/feed.xml",
+      "url": "https://blog-aggregator.pages.dev/feed.xml",
+      "media_type": "application/rss+xml; charset=utf-8"
+    },
+    {
       "id": "feed-rss-zh",
       "group": "feed",
       "lang": "zh",
@@ -645,6 +658,19 @@
       "media_type": "text/plain; charset=utf-8"
     },
     {
+      "id": "digest-window-24h-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": null,
+      "source_type": null,
+      "window": "24h",
+      "label_zh": "最近 24 小时 英文 Markdown",
+      "label_en": "Last 24 hours English Markdown",
+      "path": "/digest/window/24h.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/window/24h.en.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
       "id": "digest-window-48h-json",
       "group": "digest",
       "lang": null,
@@ -668,6 +694,19 @@
       "label_en": "Last 48 hours Markdown",
       "path": "/digest/window/48h.md",
       "url": "https://blog-aggregator.pages.dev/digest/window/48h.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "id": "digest-window-48h-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": null,
+      "source_type": null,
+      "window": "48h",
+      "label_zh": "最近 48 小时 英文 Markdown",
+      "label_en": "Last 48 hours English Markdown",
+      "path": "/digest/window/48h.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/window/48h.en.md",
       "media_type": "text/plain; charset=utf-8"
     },
     {
@@ -697,6 +736,19 @@
       "media_type": "text/plain; charset=utf-8"
     },
     {
+      "id": "digest-window-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": null,
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "最近 7 天 英文 Markdown",
+      "label_en": "Last 7 days English Markdown",
+      "path": "/digest/window/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/window/7d.en.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
       "id": "digest-domain-backend-7d-json",
       "group": "digest",
       "lang": null,
@@ -720,6 +772,19 @@
       "label_en": "Backend & Architecture · 7 day Markdown",
       "path": "/digest/domain/backend/7d.md",
       "url": "https://blog-aggregator.pages.dev/digest/domain/backend/7d.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "id": "digest-domain-backend-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "backend",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "后端与架构 · 7 天英文 Markdown",
+      "label_en": "Backend & Architecture · 7 day English Markdown",
+      "path": "/digest/domain/backend/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/backend/7d.en.md",
       "media_type": "text/plain; charset=utf-8"
     },
     {
@@ -749,6 +814,19 @@
       "media_type": "text/plain; charset=utf-8"
     },
     {
+      "id": "digest-domain-data-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "data",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "数据与存储 · 7 天英文 Markdown",
+      "label_en": "Data & Storage · 7 day English Markdown",
+      "path": "/digest/domain/data/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/data/7d.en.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
       "id": "digest-domain-infra-7d-json",
       "group": "digest",
       "lang": null,
@@ -772,6 +850,19 @@
       "label_en": "Infra & Cloud Native · 7 day Markdown",
       "path": "/digest/domain/infra/7d.md",
       "url": "https://blog-aggregator.pages.dev/digest/domain/infra/7d.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "id": "digest-domain-infra-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "infra",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "基础设施与云原生 · 7 天英文 Markdown",
+      "label_en": "Infra & Cloud Native · 7 day English Markdown",
+      "path": "/digest/domain/infra/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/infra/7d.en.md",
       "media_type": "text/plain; charset=utf-8"
     },
     {
@@ -801,6 +892,19 @@
       "media_type": "text/plain; charset=utf-8"
     },
     {
+      "id": "digest-domain-perf-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "perf",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "可观测性与性能 · 7 天英文 Markdown",
+      "label_en": "Observability & Perf · 7 day English Markdown",
+      "path": "/digest/domain/perf/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/perf/7d.en.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
       "id": "digest-domain-ai-7d-json",
       "group": "digest",
       "lang": null,
@@ -824,6 +928,19 @@
       "label_en": "AI & Machine Learning · 7 day Markdown",
       "path": "/digest/domain/ai/7d.md",
       "url": "https://blog-aggregator.pages.dev/digest/domain/ai/7d.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "id": "digest-domain-ai-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "ai",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "AI 与机器学习 · 7 天英文 Markdown",
+      "label_en": "AI & Machine Learning · 7 day English Markdown",
+      "path": "/digest/domain/ai/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/ai/7d.en.md",
       "media_type": "text/plain; charset=utf-8"
     },
     {
@@ -853,6 +970,19 @@
       "media_type": "text/plain; charset=utf-8"
     },
     {
+      "id": "digest-domain-lang-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "lang",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "编程语言与底层 · 7 天英文 Markdown",
+      "label_en": "Languages & Systems · 7 day English Markdown",
+      "path": "/digest/domain/lang/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/lang/7d.en.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
       "id": "digest-domain-frontend-7d-json",
       "group": "digest",
       "lang": null,
@@ -879,6 +1009,19 @@
       "media_type": "text/plain; charset=utf-8"
     },
     {
+      "id": "digest-domain-frontend-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "frontend",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "前端与客户端 · 7 天英文 Markdown",
+      "label_en": "Frontend & Mobile · 7 day English Markdown",
+      "path": "/digest/domain/frontend/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/frontend/7d.en.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
       "id": "digest-domain-eng-7d-json",
       "group": "digest",
       "lang": null,
@@ -902,6 +1045,19 @@
       "label_en": "Eng & Security · 7 day Markdown",
       "path": "/digest/domain/eng/7d.md",
       "url": "https://blog-aggregator.pages.dev/digest/domain/eng/7d.md",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "id": "digest-domain-eng-7d-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": "eng",
+      "source_type": null,
+      "window": "7d",
+      "label_zh": "工程效能与安全 · 7 天英文 Markdown",
+      "label_en": "Eng & Security · 7 day English Markdown",
+      "path": "/digest/domain/eng/7d.en.md",
+      "url": "https://blog-aggregator.pages.dev/digest/domain/eng/7d.en.md",
       "media_type": "text/plain; charset=utf-8"
     },
     {
@@ -981,6 +1137,19 @@
       "path": "/daily/latest.json",
       "url": "https://blog-aggregator.pages.dev/daily/latest.json",
       "media_type": "application/json; charset=utf-8"
+    },
+    {
+      "id": "daily-latest-en-md",
+      "group": "digest",
+      "lang": "en",
+      "domain": null,
+      "source_type": null,
+      "window": "daily",
+      "label_zh": "今日日报英文 Markdown",
+      "label_en": "Today English Markdown",
+      "path": "/daily/latest.en.md",
+      "url": "https://blog-aggregator.pages.dev/daily/latest.en.md",
+      "media_type": "text/plain; charset=utf-8"
     },
     {
       "id": "weekly-latest-md",
@@ -1085,6 +1254,71 @@
       "path": "/en/subscribe/",
       "url": "https://blog-aggregator.pages.dev/en/subscribe/",
       "media_type": "text/html; charset=utf-8"
+    },
+    {
+      "id": "opml-curated-zh",
+      "group": "opml",
+      "lang": "zh",
+      "domain": null,
+      "source_type": null,
+      "window": null,
+      "label_zh": "中文精选 OPML",
+      "label_en": "Chinese curated OPML",
+      "path": "/opml/curated-zh.opml",
+      "url": "https://blog-aggregator.pages.dev/opml/curated-zh.opml",
+      "media_type": "application/xml; charset=utf-8"
+    },
+    {
+      "id": "opml-curated-en",
+      "group": "opml",
+      "lang": "en",
+      "domain": null,
+      "source_type": null,
+      "window": null,
+      "label_zh": "英文精选 OPML",
+      "label_en": "English curated OPML",
+      "path": "/opml/curated-en.opml",
+      "url": "https://blog-aggregator.pages.dev/opml/curated-en.opml",
+      "media_type": "application/xml; charset=utf-8"
+    },
+    {
+      "id": "opml-sources",
+      "group": "opml",
+      "lang": null,
+      "domain": null,
+      "source_type": null,
+      "window": null,
+      "label_zh": "上游 RSS OPML",
+      "label_en": "Upstream RSS OPML",
+      "path": "/opml/sources.opml",
+      "url": "https://blog-aggregator.pages.dev/opml/sources.opml",
+      "media_type": "application/xml; charset=utf-8"
     }
-  ]
+  ],
+  "metrics": {
+    "source_count": 2,
+    "upstream_feed_count": 2,
+    "link_count": 98,
+    "domain_count": 8,
+    "tag_count": 58,
+    "entries_count": 3,
+    "entries_json_bytes": 3299,
+    "entries_json_tokens": 868,
+    "entries_size": "3.3 KB",
+    "entries_tokens_zh": "868 token",
+    "entries_tokens_en": "~868 tokens",
+    "window_48h_count": 1,
+    "window_48h_md_bytes": 423,
+    "window_48h_md_tokens": 111,
+    "window_48h_md_size": "423 B",
+    "window_48h_md_tokens_zh": "111 token",
+    "window_48h_md_tokens_en": "~111 tokens",
+    "window_48h_json_bytes": 588,
+    "window_48h_json_tokens": 155,
+    "window_48h_json_size": "588 B",
+    "window_48h_json_tokens_zh": "155 token",
+    "window_48h_json_tokens_en": "~155 tokens",
+    "fresh_json_bytes": 840,
+    "fresh_size": "840 B"
+  }
 }

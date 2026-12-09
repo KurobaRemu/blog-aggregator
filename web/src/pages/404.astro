@@ -1,0 +1,40 @@
+---
+import { loadManifest } from "../lib/contract";
+
+const origin = loadManifest().origin;
+const css = `
+      :root { color-scheme: light dark; --bg: #faf9f5; --ink: #1c1917; --muted: #57534e; --accent: #1d4ed8; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #121210; --ink: #f5f5f4; --muted: #a8a29e; --accent: #93c5fd; }
+      }
+      body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink); font: 16px/1.5 ui-sans-serif, system-ui, sans-serif; }
+      main { max-width: 36rem; margin: 0 auto; padding: 4.5rem 1.25rem; }
+      p { color: var(--muted); }
+      a { color: var(--accent); }
+      ul { padding-left: 1.1rem; }
+      li { margin: 0.35rem 0; }
+`;
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 · 工程博客聚合</title>
+    <Fragment set:html={`<style>${css}</style>`} />
+  </head>
+  <body>
+    <main>
+      <h1>404</h1>
+      <p>这个地址不存在。Page not found.</p>
+      <ul>
+        <li><a href={`${origin}/`}>中文首页</a></li>
+        <li><a href={`${origin}/en/`}>English home</a></li>
+        <li><a href={`${origin}/sources/`}>来源</a></li>
+        <li><a href={`${origin}/subscribe/`}>订阅</a></li>
+        <li><a href={`${origin}/feed/rss/zh.xml`}>RSS</a></li>
+      </ul>
+    </main>
+  </body>
+</html>

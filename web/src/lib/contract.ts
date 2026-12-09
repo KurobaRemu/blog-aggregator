@@ -86,6 +86,8 @@ export interface SourceRow {
   page_name: string;
   page_stem: string;
   host: string;
+  kind?: string;
+  has_upstream_feed?: boolean;
   homepage_url: string | null;
   feed_url: string | null;
   has_icon: boolean;
@@ -120,6 +122,8 @@ export interface SourcePage {
   page_name: string;
   page_stem: string;
   host: string;
+  kind?: string;
+  has_upstream_feed?: boolean;
   homepage_url: string | null;
   feed_url: string | null;
   has_icon: boolean;
@@ -168,11 +172,32 @@ export interface SubscribeArchiveSpec {
   label_en: string;
 }
 
+export interface SubscribeMetrics {
+  source_count: number;
+  upstream_feed_count: number;
+  link_count: number;
+  domain_count: number;
+  tag_count: number;
+  entries_count: number;
+  entries_size: string;
+  entries_tokens_zh: string;
+  entries_tokens_en: string;
+  window_48h_count: number;
+  window_48h_md_size: string;
+  window_48h_md_tokens_zh: string;
+  window_48h_md_tokens_en: string;
+  window_48h_json_size: string;
+  window_48h_json_tokens_zh: string;
+  window_48h_json_tokens_en: string;
+  fresh_size: string;
+}
+
 export interface SubscribeManifest {
   version: number;
   origin: string;
   archives: SubscribeArchiveSpec[];
   links: SubscribeLink[];
+  metrics?: SubscribeMetrics;
 }
 
 export interface I18nFile {

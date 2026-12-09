@@ -21,7 +21,11 @@ from blog_aggregator.i18n import (
     is_chinese_title,
     t,
 )
-from blog_aggregator.syndication import syndication_header_specs, write_syndication
+from blog_aggregator.syndication import (
+    MIME_JSON,
+    syndication_header_specs,
+    write_syndication,
+)
 from blog_aggregator.store import Store
 from blog_aggregator.taxonomy import (
     CANONICAL_GROUPS,
@@ -79,6 +83,8 @@ class SourceInfo:
     homepage_url: str | None
     source_type: str = "company"
     has_icon: bool = False
+    kind: str = "feed"
+    has_upstream_feed: bool = False
 
 
 @dataclass(frozen=True)
@@ -148,6 +154,10 @@ _HTML_CACHE_PATHS = (
     "/en/browse.html",
     "/sources/*",
     "/en/sources/*",
+    # 无尾斜杠会 308 到目录。单独列出，避免这条重定向不带缓存头。
+    "/sources",
+    "/en",
+    "/404.html",
 )
 
 def _feed_hrefs(lang: str, scope: str) -> tuple[str, str, str]:
@@ -171,10 +181,10 @@ def links_for(lang: str, scope: str) -> SiteLinks:
         return SiteLinks(
             index_json=f"{prefix}data/entries.json",
             icons_prefix=f"{prefix}icons/",
-            home_href="./index.html",
-            sources_href="./sources/index.html",
-            subscribe_href="./subscribe/index.html",
-            feed_query_href="./index.html?",
+            home_href="./",
+            sources_href="./sources/",
+            subscribe_href="./subscribe/",
+            feed_query_href="./?",
             feed_rss=feed_rss,
             feed_atom=feed_atom,
             feed_json=feed_json,
@@ -184,10 +194,10 @@ def links_for(lang: str, scope: str) -> SiteLinks:
         return SiteLinks(
             index_json=f"{prefix}data/entries.json",
             icons_prefix=f"{prefix}icons/",
-            home_href="../index.html",
-            sources_href="../sources/index.html",
-            subscribe_href="./index.html",
-            feed_query_href="../index.html?",
+            home_href="../",
+            sources_href="../sources/",
+            subscribe_href="./",
+            feed_query_href="../?",
             feed_rss=feed_rss,
             feed_atom=feed_atom,
             feed_json=feed_json,
@@ -195,10 +205,10 @@ def links_for(lang: str, scope: str) -> SiteLinks:
     return SiteLinks(
         index_json=f"{prefix}data/entries.json",
         icons_prefix=f"{prefix}icons/",
-        home_href="../index.html",
-        sources_href="./index.html",
-        subscribe_href="../subscribe/index.html",
-        feed_query_href="../index.html?",
+        home_href="../",
+        sources_href="./",
+        subscribe_href="../subscribe/",
+        feed_query_href="../?",
         feed_rss=feed_rss,
         feed_atom=feed_atom,
         feed_json=feed_json,
@@ -222,8 +232,8 @@ def render_headers() -> str:
 
     for path in _HTML_CACHE_PATHS:
         add(path, HTML_CACHE_CONTROL)
-    lines.append("# 文章索引")
-    add("/data/entries.json", ENTRIES_CACHE_CONTROL)
+    lines.append("# 文章索引。精确路径，404 不会命中。")
+    add("/data/entries.json", ENTRIES_CACHE_CONTROL, MIME_JSON)
     lines.append(
         "# Astro 内容哈希资源。一条 /_astro/* 覆盖全部 chunk，不写逐文件规则。"
     )
@@ -489,6 +499,53 @@ def _copy_site_icons(
             shutil.copyfile(src, dst)
     return wanted
 
+def _looks_like_api(url: str) -> bool:
+    """列表 JSON 接口不是读者能打开的主页，也不能冒充 RSS。"""
+    parsed = urlparse(url)
+    path = parsed.path.lower()
+    if "/api/" in f"/{path.strip('/')}/" or path.endswith(".json"):
+        return True
+    query = parsed.query.lower()
+    return any(
+        token in query
+        for token in ("pagenum=", "pageno=", "pagesize=", "page_size=")
+    )
+
+
+def _looks_like_xml_feed(url: str) -> bool:
+    """自定义解析器偶发指向真实 XML（例如 METR 的 feed.xml）。"""
+    if _looks_like_api(url):
+        return False
+    path = urlparse(url).path.lower().rstrip("/")
+    if not path:
+        return False
+    name = path.rsplit("/", 1)[-1]
+    if name.endswith((".xml", ".rss", ".atom")):
+        return True
+    return name in {"feed", "rss", "atom", "rdf"}
+
+
+def _public_source_endpoints(source: Source) -> tuple[str | None, str | None, bool]:
+    """返回 (feed_url, homepage_url, has_upstream_feed)。
+
+    只有 kind=feed，或 URL 本身是 RSS/Atom XML 时，才填充 feed_url。
+    网页列表可以当主页；JSON API 不当主页，也不当 Feed。
+    """
+    raw = safe_href(source.url)
+    homepage = safe_href(source.link_base)
+    upstream = source.kind == "feed" or (
+        raw is not None and _looks_like_xml_feed(raw)
+    )
+    feed = raw if upstream else None
+    if homepage is None and raw and not upstream and not _looks_like_api(raw):
+        if raw.lower().rstrip("/").endswith(".md"):
+            parent = raw.rsplit("/", 1)[0]
+            homepage = f"{parent}/" if parent else None
+        else:
+            homepage = raw
+    return feed, homepage, bool(feed)
+
+
 def _source_infos(
     entry_source_ids: set[str],
     sources: Sequence[Source] = SOURCES,
@@ -498,14 +555,17 @@ def _source_infos(
     infos: list[SourceInfo] = []
     configured_ids: set[str] = set()
     for source in sources:
+        feed_url, homepage_url, has_upstream_feed = _public_source_endpoints(source)
         infos.append(
             SourceInfo(
                 id=source.id,
                 name=source.name,
-                feed_url=safe_href(source.url),
-                homepage_url=safe_href(source.link_base),
+                feed_url=feed_url,
+                homepage_url=homepage_url,
                 source_type=source.source_type,
                 has_icon=source.id in icon_ids,
+                kind=source.kind,
+                has_upstream_feed=has_upstream_feed,
             )
         )
         configured_ids.add(source.id)
@@ -518,6 +578,8 @@ def _source_infos(
                 homepage_url=None,
                 source_type="company",
                 has_icon=source_id in icon_ids,
+                kind="unknown",
+                has_upstream_feed=False,
             )
         )
     return infos

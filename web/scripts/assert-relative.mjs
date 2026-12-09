@@ -13,6 +13,7 @@ const required = [
   "en/sources/index.html",
   "subscribe/index.html",
   "en/subscribe/index.html",
+  "404.html",
 ];
 
 function depth(rel) {

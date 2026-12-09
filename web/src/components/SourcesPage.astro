@@ -95,6 +95,13 @@ function statusLabel(status: string): string {
             active: sourcesFile.active_count,
           })
         }
+        {" · "}
+        <a
+          href={`${links.prefix}opml/sources.opml`}
+          class="font-medium text-accent no-underline hover:underline"
+        >
+          {t(lang, "sub_opml_sources")}
+        </a>
       </p>
     </header>
 
@@ -220,7 +227,7 @@ function statusLabel(status: string): string {
                       <div class="min-w-0">
                         <div class="flex flex-wrap items-center gap-1.5">
                           <a
-                            href={`./${src.page_name}`}
+                            href={`./${src.page_stem}`}
                             class="truncate text-[14.5px] font-semibold text-ink no-underline group-hover:text-accent hover:underline underline-offset-3"
                           >
                             {src.name}
@@ -364,7 +371,7 @@ function statusLabel(status: string): string {
                   >
                     <td data-label={colSource} class="px-4 py-3">
                       <a
-                        href={`./${src.page_name}`}
+                        href={`./${src.page_stem}`}
                         class="inline-flex items-center gap-2 font-medium text-ink no-underline hover:text-accent hover:underline"
                       >
                         <SourceIcon

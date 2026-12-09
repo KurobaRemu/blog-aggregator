@@ -21,7 +21,7 @@ SHARED_FILES = (
     "daily/latest.md",
     "weekly/latest.md",
 )
-SHARED_DIRS = ("feed", "digest", "daily", "weekly", "archive", "skill")
+SHARED_DIRS = ("feed", "digest", "daily", "weekly", "archive", "skill", "opml")
 REQUIRED_HTML = (
     "index.html",
     "browse.html",
@@ -31,6 +31,7 @@ REQUIRED_HTML = (
     "en/sources/index.html",
     "subscribe/index.html",
     "en/subscribe/index.html",
+    "404.html",
 )
 
 
@@ -202,8 +203,17 @@ def check_site(root: Path) -> list[str]:
                 errors.append("entries.json 不是 v3")
     feed = root / "feed.xml"
     zh_rss = root / "feed" / "rss" / "zh.xml"
-    if feed.is_file() and zh_rss.is_file() and feed.read_bytes() != zh_rss.read_bytes():
-        errors.append("feed.xml 与 feed/rss/zh.xml 不一致")
+    if feed.is_file() and zh_rss.is_file():
+        # /feed.xml 与中文 RSS 条目相同，self 指向自己。
+        aliased = feed.read_text(encoding="utf-8").replace(
+            "/feed.xml", "/feed/rss/zh.xml"
+        )
+        if aliased != zh_rss.read_text(encoding="utf-8"):
+            errors.append("feed.xml 与 feed/rss/zh.xml 不一致")
+        elif 'href="' not in feed.read_text(encoding="utf-8") or "/feed.xml" not in feed.read_text(
+            encoding="utf-8"
+        ):
+            errors.append("feed.xml 的 self 没有指向 /feed.xml")
     _check_headers(root, errors)
     _check_astro_pages(root, errors)
     return errors

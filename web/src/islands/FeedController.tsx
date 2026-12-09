@@ -145,7 +145,7 @@ export default function FeedController({
       if (src) {
         const srcId = src[0];
         const srcName = src[1];
-        const pageName = src[2];
+        const pageName = String(src[2] ?? "").replace(/\.html$/, "");
         const srcType = src[3] || "company";
         const hasIcon = Boolean(src[4]);
 
@@ -350,6 +350,26 @@ export default function FeedController({
         if (!tagRow) continue;
         const label = lang === "en" ? tagRow[1] : tagRow[0];
         addPill(label, () => toggleTag(tIdx));
+      }
+      const onlyDomain = Boolean(state.domain) && !state.type;
+      const onlyType = Boolean(state.type) && !state.domain;
+      if (
+        (onlyDomain || onlyType) &&
+        !state.q &&
+        state.tags.length === 0 &&
+        !state.source
+      ) {
+        const feedPrefix = iconsPrefix.replace(/icons\/$/, "");
+        const feedPath = onlyDomain
+          ? `feed/rss/${lang}/domain/${state.domain}.xml`
+          : `feed/rss/${lang}/type/${state.type}.xml`;
+        const sub = el(
+          "a",
+          "font-medium text-accent no-underline hover:underline",
+          lang === "en" ? "Subscribe to this filter" : "订阅此筛选",
+        );
+        sub.href = `${feedPrefix}${feedPath}`;
+        activeBar.appendChild(sub);
       }
       if (state.source && maps.sourceById[state.source]) {
         addPill(

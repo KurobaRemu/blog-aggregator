@@ -186,8 +186,8 @@ const individualCount = home.type_counts.individual ?? 0;
                       source={{
                         id: entry.source_id,
                         name: entry.source_name,
-                        href: entry.page_name
-                          ? `./sources/${entry.page_name}`
+                        href: entry.page_stem
+                          ? `./sources/${entry.page_stem}`
                           : links.home,
                         sourceType: entry.source_type,
                         hasIcon: entry.has_icon,

@@ -47,10 +47,18 @@ const freshStatusText = fresh
 const filterInFeedLabel =
   lang === "en" ? "Filter in feed" : "在首页筛选此源";
 const homepageHref = safeHttpHref(source.homepage_url);
+const feedCandidate = safeHttpHref(source.feed_url);
+const feedLooksXml =
+  feedCandidate !== null &&
+  /\/(feed|rss|atom|rdf)(\.xml|\.rss|\.atom)?$/i.test(
+    new URL(feedCandidate).pathname.replace(/\/+$/, ""),
+  );
 const feedHref =
-  safeHttpHref(source.feed_url) === homepageHref
+  source.has_upstream_feed === false
     ? null
-    : safeHttpHref(source.feed_url);
+    : source.has_upstream_feed === true || feedLooksXml
+      ? feedCandidate
+      : null;
 ---
 
 <Base
@@ -60,6 +68,17 @@ const feedHref =
   active="sources"
   title={tf(lang, "source_title", { name: source.name })}
 >
+  {
+    feedHref && (
+      <link
+        slot="head"
+        rel="alternate"
+        type="application/rss+xml"
+        title={source.name}
+        href={feedHref}
+      />
+    )
+  }
   <div class="mx-auto max-w-[760px]">
     <!-- Breadcrumb Back Link -->
     <a

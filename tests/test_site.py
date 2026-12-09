@@ -131,6 +131,8 @@ def relative_links(out_dir: Path):
             target = (html_file.parent / parts.path).resolve()
             if parts.path.endswith("/"):
                 target = target / "index.html"
+            elif target.suffix == "" and target.with_suffix(".html").is_file():
+                target = target.with_suffix(".html")
             assert target.is_file(), f"{html_file} 的链接无法解析: {href}"
 
 
@@ -317,8 +319,8 @@ def test_build_creates_editorial_pages_and_hygiene(tmp_path):
         assert f'data-tag-btn="{html.escape(tag, quote=True)}"' in index
 
     assert f"{result.home_entries:,} 篇 · {result.source_pages:,} 源" in index
-    assert 'href="./sources/netflix.html"' in index
-    assert 'href="./sources/index.html"' in index
+    assert 'href="./sources/netflix"' in index
+    assert 'href="./sources/"' in index
     for title in backfill_titles:
         assert title in index
         assert title in page
@@ -889,18 +891,18 @@ def test_cli_build_relative_links_and_browse_redirect(tmp_path):
     assert 'href="./_astro/' in index or "href='./_astro/" in index
     assert '"/_astro/' not in index
     assert 'href="../_astro/' in sources_index or "href='../_astro/" in sources_index
-    assert 'href="./sources/index.html"' in index
-    assert 'href="../index.html"' in sources_index
-    assert 'href="./netflix.html"' in sources_index
+    assert 'href="./sources/"' in index
+    assert 'href="../"' in sources_index
+    assert 'href="./netflix"' in sources_index
     assert 'href="../_astro/' in source_page or "href='../_astro/" in source_page
-    assert 'href="../index.html"' in source_page
-    assert 'href="./index.html"' in source_page
+    assert 'href="../"' in source_page
+    assert 'href="./"' in source_page
 
     # /browse.html and /en/browse.html lightweight query-preserving redirects
     for redirect_doc in (zh_browse, en_browse):
         assert "window.location.search" in redirect_doc
         assert 'window.location.replace(target)' in redirect_doc
-        assert 'href="./index.html"' in redirect_doc
+        assert 'href="./"' in redirect_doc
         assert 'http-equiv="refresh"' in redirect_doc
 
     for document in (index, sources_index, source_page):
@@ -949,6 +951,7 @@ def test_cli_build_relative_links_and_browse_redirect(tmp_path):
         "en/sources/netflix.html",
         "subscribe/index.html",
         "en/subscribe/index.html",
+        "404.html",
     }
     relative_links(out_dir)
 
@@ -1205,14 +1208,14 @@ def test_links_safe_href_page_names_and_source_sort():
     assert root.index_json == "./data/entries.json"
     assert root.icons_prefix == "./icons/"
     assert root.feed_rss == "./feed/rss/zh.xml"
-    assert root.subscribe_href == "./subscribe/index.html"
+    assert root.subscribe_href == "./subscribe/"
     english_sources = links_for("en", "sources")
     assert english_sources.index_json == "../../data/entries.json"
     assert english_sources.feed_atom == "../../feed/atom/en.xml"
-    assert english_sources.home_href == "../index.html"
+    assert english_sources.home_href == "../"
     subscribed = links_for("en", "subscribe")
-    assert subscribed.home_href == "../index.html"
-    assert subscribed.sources_href == "../sources/index.html"
+    assert subscribed.home_href == "../"
+    assert subscribed.sources_href == "../sources/"
     assert subscribed.feed_json == "../../feed/json/en.json"
 
     assert safe_href("https://example.com/a") == "https://example.com/a"
@@ -1411,16 +1414,16 @@ def test_subscribe_pages_manifest_nav_sitemap_and_headers(tmp_path):
     en_sub = en_sub_path.read_text(encoding="utf-8")
 
     # Navigation entries & bilingual switching
-    assert 'href="./subscribe/index.html"' in zh_home
+    assert 'href="./subscribe/"' in zh_home
     assert "订阅 / AI" in zh_home
-    assert 'href="./subscribe/index.html"' in en_home
+    assert 'href="./subscribe/"' in en_home
     assert "Subscribe / AI" in en_home
-    assert 'href="../en/subscribe/index.html"' in zh_sub
-    assert 'href="../../subscribe/index.html"' in en_sub
-    assert 'href="../index.html"' in zh_sub
-    assert 'href="../sources/index.html"' in zh_sub
-    assert 'href="../index.html"' in en_sub
-    assert 'href="../sources/index.html"' in en_sub
+    assert 'href="../en/subscribe/"' in zh_sub
+    assert 'href="../../subscribe/"' in en_sub
+    assert 'href="../"' in zh_sub
+    assert 'href="../sources/"' in zh_sub
+    assert 'href="../"' in en_sub
+    assert 'href="../sources/"' in en_sub
 
     # Single source of truth from syndication manifest & archive specs
     manifest = subscribe_manifest(origin)

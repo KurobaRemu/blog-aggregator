@@ -30,6 +30,7 @@ from blog_aggregator.i18n import (
 )
 from blog_aggregator.taxonomy import (
     CANONICAL_GROUPS,
+    CANONICAL_TAGS,
     TAG_LABELS_EN,
     normalize_topics,
 )
@@ -40,8 +41,13 @@ SHANGHAI = timezone(timedelta(hours=8))
 FEED_WINDOW_HOURS = 168
 FEED_CAP = 200
 FEED_MIN = 40
+FEED_TTL_MINUTES = 360
+# 时钟偏差内的未来时间保留；再晚的 published_at 钳到 first_seen 或构建时间。
+FUTURE_GRACE = timedelta(minutes=15)
 DAILY_ARCHIVE_DAYS = 90
 WEEKLY_ARCHIVE_WEEKS = 26
+# 中英混排 JSON / Markdown 的粗算：约 3.8 字节一个 token。只用于展示，不是计费。
+TOKEN_BYTES = 3.8
 
 MIME_RSS = "application/rss+xml; charset=utf-8"
 MIME_ATOM = "application/atom+xml; charset=utf-8"
@@ -104,6 +110,7 @@ class SyndicatedItem:
     tags: tuple[str, ...]
     reason: str
     source_url: str | None = None
+    source_homepage: str | None = None
 
 
 def normalize_origin(origin: str | None = None) -> str:
@@ -125,6 +132,16 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
     def add(**kwargs: object) -> None:
         links.append(SubscribeLink(**kwargs))  # type: ignore[arg-type]
 
+    add(
+        id="feed-xml",
+        group="feed",
+        path="/feed.xml",
+        media_type=MIME_RSS,
+        label_zh="RSS（/feed.xml）",
+        label_en="RSS (/feed.xml)",
+        lang="zh",
+        window="7d",
+    )
     for lang, zh_name, en_name in (
         ("zh", "中文", "Chinese"),
         ("en", "英文", "English"),
@@ -231,6 +248,16 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
             label_en=f"{en_label} Markdown",
             window=window,
         )
+        add(
+            id=f"digest-window-{window}-en-md",
+            group="digest",
+            path=f"/digest/window/{window}.en.md",
+            media_type=MIME_TEXT,
+            label_zh=f"{zh_label} 英文 Markdown",
+            label_en=f"{en_label} English Markdown",
+            lang="en",
+            window=window,
+        )
     for domain in DOMAIN_META:
         add(
             id=f"digest-domain-{domain.id}-7d-json",
@@ -249,6 +276,17 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
             media_type=MIME_TEXT,
             label_zh=f"{domain.zh} · 7 天 Markdown",
             label_en=f"{domain.en} · 7 day Markdown",
+            domain=domain.id,
+            window="7d",
+        )
+        add(
+            id=f"digest-domain-{domain.id}-7d-en-md",
+            group="digest",
+            path=f"/digest/domain/{domain.id}/7d.en.md",
+            media_type=MIME_TEXT,
+            label_zh=f"{domain.zh} · 7 天英文 Markdown",
+            label_en=f"{domain.en} · 7 day English Markdown",
+            lang="en",
             domain=domain.id,
             window="7d",
         )
@@ -301,6 +339,16 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
         media_type=MIME_JSON,
         label_zh="今日日报 JSON",
         label_en="Today JSON",
+        window="daily",
+    )
+    add(
+        id="daily-latest-en-md",
+        group="digest",
+        path="/daily/latest.en.md",
+        media_type=MIME_TEXT,
+        label_zh="今日日报英文 Markdown",
+        label_en="Today English Markdown",
+        lang="en",
         window="daily",
     )
     add(
@@ -371,6 +419,32 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
         label_en="Subscribe",
         lang="en",
     )
+    add(
+        id="opml-curated-zh",
+        group="opml",
+        path="/opml/curated-zh.opml",
+        media_type=MIME_XML,
+        label_zh="中文精选 OPML",
+        label_en="Chinese curated OPML",
+        lang="zh",
+    )
+    add(
+        id="opml-curated-en",
+        group="opml",
+        path="/opml/curated-en.opml",
+        media_type=MIME_XML,
+        label_zh="英文精选 OPML",
+        label_en="English curated OPML",
+        lang="en",
+    )
+    add(
+        id="opml-sources",
+        group="opml",
+        path="/opml/sources.opml",
+        media_type=MIME_XML,
+        label_zh="上游 RSS OPML",
+        label_en="Upstream RSS OPML",
+    )
     return tuple(links)
 
 
@@ -429,7 +503,16 @@ def subscribe_manifest(origin: str | None = None) -> dict[str, object]:
 
 
 def syndication_header_specs() -> tuple[tuple[str, str, str | None], ...]:
-    """(路径, live|archive, Content-Type 或 None)。路径互不重叠。"""
+    """(路径, live|archive, Content-Type 或 None)。路径互不重叠。
+
+    能匹配到不存在文件的通配规则不写 Content-Type。Cloudflare Pages 会把
+    `_headers` 套到 404 上；若仍标成 application/json 或 application/rss+xml，
+    根目录 404.html 的 HTML 会被错误类型缓存。真实 `.json` 由扩展名给出
+    application/json，因此可以压缩。RSS 保留 application/rss+xml（在压缩
+    白名单内，阅读器也认这个类型）。Atom 不再强制 application/atom+xml：
+    `.xml` 会落到 application/xml 或 text/xml，从而进入自动压缩。JSON Feed
+    同理使用 application/json。发现链接仍声明规范 MIME。
+    """
     return (
         ("/llms.txt", "live", MIME_TEXT),
         ("/robots.txt", "live", MIME_TEXT),
@@ -437,17 +520,18 @@ def syndication_header_specs() -> tuple[tuple[str, str, str | None], ...]:
         ("/skill/SKILL.md", "live", MIME_TEXT),
         ("/feed.xml", "live", MIME_RSS),
         ("/feed/rss/*", "live", MIME_RSS),
-        ("/feed/atom/*", "live", MIME_ATOM),
-        ("/feed/json/*", "live", MIME_JSON_FEED),
-        ("/digest/*.json", "live", MIME_JSON),
+        ("/feed/atom/*", "live", None),
+        ("/feed/json/*", "live", None),
+        ("/opml/*", "live", MIME_XML),
+        ("/digest/*.json", "live", None),
         ("/digest/*.md", "live", MIME_TEXT),
         ("/daily/latest.json", "live", MIME_JSON),
         ("/daily/latest.md", "live", MIME_TEXT),
         ("/weekly/latest.json", "live", MIME_JSON),
         ("/weekly/latest.md", "live", MIME_TEXT),
-        ("/archive/daily/*.json", "archive", MIME_JSON),
+        ("/archive/daily/*.json", "archive", None),
         ("/archive/daily/*.md", "archive", MIME_TEXT),
-        ("/archive/weekly/*.json", "archive", MIME_JSON),
+        ("/archive/weekly/*.json", "archive", None),
         ("/archive/weekly/*.md", "archive", MIME_TEXT),
         ("/subscribe", "live", None),
         ("/subscribe/*", "live", None),
@@ -461,15 +545,17 @@ def select_since(
     *,
     generated_at: datetime,
     hours: int,
-    cap: int = FEED_CAP,
+    cap: int | None = FEED_CAP,
 ) -> tuple[list[SyndicatedItem], bool]:
-    """取 published_at 落在窗口内的条目。调用方需按新到旧排好。"""
+    """取 published_at 落在窗口内的条目。调用方需按新到旧排好。cap=None 不截断。"""
     cutoff = generated_at - timedelta(hours=hours)
     chosen = [
         item
         for item in items
         if item.published_at is not None and item.published_at >= cutoff
     ]
+    if cap is None:
+        return chosen, False
     truncated = len(chosen) > cap
     return chosen[:cap], truncated
 
@@ -522,7 +608,7 @@ def write_syndication(
     out = Path(out_dir)
     base = normalize_origin(origin)
     generated = _resolve_generated_at(generated_at, now)
-    items = build_items(entries, verdicts, views)
+    items = build_items(entries, verdicts, views, generated_at=generated)
     dated = [item for item in items if item.published_at is not None]
     undated = [item for item in items if item.published_at is None]
     window_24h, truncated_24h = select_since(
@@ -532,11 +618,24 @@ def write_syndication(
         dated, generated_at=generated, hours=48
     )
     window_7d, truncated_7d = select_rolling(dated, generated_at=generated)
-    window_7d_exact, _exact_truncated = select_since(
-        dated, generated_at=generated, hours=FEED_WINDOW_HOURS, cap=FEED_CAP
+    # 领域和来源类型先在未截断的 7 天全集上过滤，再各自套 FEED_CAP。
+    window_7d_all, _ = select_since(
+        dated, generated_at=generated, hours=FEED_WINDOW_HOURS, cap=None
     )
+    domain_slices = {
+        domain.id: _cap(
+            [item for item in window_7d_all if domain.id in item.domains]
+        )
+        for domain in DOMAIN_META
+    }
+    type_slices = {
+        source_type: _cap(
+            [item for item in window_7d_all if item.source_type == source_type]
+        )
+        for source_type in SOURCE_TYPES
+    }
 
-    for relative in ("feed", "digest", "daily", "weekly", "archive", "skill"):
+    for relative in ("feed", "digest", "daily", "weekly", "archive", "skill", "opml"):
         _reset_dir(out / relative)
 
     for lang in ("zh", "en"):
@@ -554,8 +653,7 @@ def write_syndication(
             include_atom=True,
         )
         for domain in DOMAIN_META:
-            subset = [item for item in window_7d_exact if domain.id in item.domains]
-            capped, truncated = _cap(subset)
+            capped, truncated = domain_slices[domain.id]
             _write_feed_pair(
                 out,
                 base,
@@ -570,10 +668,7 @@ def write_syndication(
                 include_atom=False,
             )
         for source_type in SOURCE_TYPES:
-            subset = [
-                item for item in window_7d_exact if item.source_type == source_type
-            ]
-            capped, truncated = _cap(subset)
+            capped, truncated = type_slices[source_type]
             _write_feed_pair(
                 out,
                 base,
@@ -588,12 +683,27 @@ def write_syndication(
                 include_atom=False,
             )
 
-    _write_window(out, generated, "24h", 24, window_24h, truncated_24h)
-    _write_window(out, generated, "48h", 48, window_48h, truncated_48h)
-    _write_window(out, generated, "7d", FEED_WINDOW_HOURS, window_7d, truncated_7d)
+    _write_text(
+        out / "feed.xml",
+        _render_rss(
+            title=_feed_title("zh", None, None),
+            home=base + "/",
+            self_url=base + "/feed.xml",
+            description=_feed_description("zh", truncated_7d),
+            language="zh-CN",
+            items=window_7d,
+            lang="zh",
+            generated=generated,
+            category_scheme=base + "/domain",
+        ),
+    )
+    _write_window(out, generated, "24h", 24, window_24h, truncated_24h, english=True)
+    _write_window(out, generated, "48h", 48, window_48h, truncated_48h, english=True)
+    _write_window(
+        out, generated, "7d", FEED_WINDOW_HOURS, window_7d, truncated_7d, english=True
+    )
     for domain in DOMAIN_META:
-        subset = [item for item in window_7d_exact if domain.id in item.domains]
-        capped, truncated = _cap(subset)
+        capped, truncated = domain_slices[domain.id]
         _write_document_pair(
             out / "digest" / "domain" / domain.id / "7d.json",
             out / "digest" / "domain" / domain.id / "7d.md",
@@ -604,6 +714,7 @@ def write_syndication(
             title_zh=f"{domain.zh} · 最近 7 天",
             title_en=f"{domain.en} · last 7 days",
             extra={"domain": domain.id},
+            english=True,
         )
 
     today = generated.astimezone(SHANGHAI).date()
@@ -619,6 +730,16 @@ def write_syndication(
     )
     _write_text(out / "daily" / "latest.json", daily_json)
     _write_text(out / "daily" / "latest.md", daily_md)
+    _write_text(
+        out / "daily" / "latest.en.md",
+        _render_markdown(
+            generated,
+            items=daily_items,
+            snapshot=snapshot_id(daily_items),
+            title=f"Daily · {today.isoformat()}",
+            lang="en",
+        ),
+    )
     weekly_json, weekly_md = _render_document_pair(
         generated,
         window="7d",
@@ -672,62 +793,59 @@ def write_syndication(
         out / "digest" / "taxonomy.json",
         _dump(_taxonomy_payload(generated)),
     )
-    fresh = {
-        "version": 1,
-        "generated_at": _format_utc(generated),
-        "timezone": "Asia/Shanghai",
-        "snapshot_id": snapshot_id(window_48h),
-        "newest_published_at": window_48h[0].published_iso if window_48h else None,
-        "counts": {
-            "keep_24h": len(window_24h),
-            "keep_48h": len(window_48h),
-            "keep_7d": len(window_7d),
-        },
-        "undated_excluded": len(undated),
-        "truncated_7d": truncated_7d,
-        "next": {
-            "48h": subscribe_link("digest-window-48h-json").url(base),
-            "daily": subscribe_link("daily-latest-md").url(base),
-            "llms": subscribe_link("meta-llms").url(base),
-        },
-    }
+    fresh = _fresh_payload(
+        base,
+        generated,
+        window_24h=window_24h,
+        window_48h=window_48h,
+        window_7d=window_7d,
+        truncated_7d=truncated_7d,
+        undated_count=len(undated),
+        daily_items=daily_items,
+        domain_slices=domain_slices,
+    )
     _write_text(out / "digest" / "fresh.json", _dump(fresh))
+    _write_opml(out, base, generated, views)
     catalog = subscribe_manifest(base)
     catalog["version"] = 1
     catalog["generated_at"] = _format_utc(generated)
     _write_text(out / "digest" / "feeds.json", _dump(catalog))
-    _write_text(out / "llms.txt", render_llms(base))
+    metrics = _live_metrics(out, views)
+    _write_text(out / "llms.txt", render_llms(base, metrics))
     _write_text(out / "robots.txt", render_robots(base))
     _write_text(out / "sitemap.xml", render_sitemap(base, views, generated, out))
-    _write_text(out / "skill" / "SKILL.md", render_skill(base))
-    zh_rss = out / "feed" / "rss" / "zh.xml"
-    if zh_rss.is_file():
-        shutil.copyfile(zh_rss, out / "feed.xml")
+    _write_text(out / "skill" / "SKILL.md", render_skill(base, metrics))
 
 
 def build_items(
     entries: Sequence[object],
     verdicts: Mapping[str, Verdict],
     views: Sequence[object],
+    *,
+    generated_at: datetime | None = None,
 ) -> list[SyndicatedItem]:
     """按首页顺序返回 keep。不读取 entry.summary。"""
+    from blog_aggregator.site import safe_href
+
     by_source = {view.info.id: view for view in views}  # type: ignore[attr-defined]
-    kept = []
+    items: list[SyndicatedItem] = []
     for entry in entries:
         if getattr(entry, "filter_reason", None) is not None:
             continue
         verdict = verdicts.get(entry.url)  # type: ignore[attr-defined]
         if verdict is None or verdict.verdict != "keep":
             continue
-        kept.append(entry)
-    ordered = _sort_entries(kept)
-    items: list[SyndicatedItem] = []
-    for entry in ordered:
-        verdict = verdicts[entry.url]
+        public_url = safe_href(entry.url)
+        if not public_url:
+            continue
         view = by_source.get(entry.source_id)
         info = None if view is None else view.info
         tags = normalize_topics(verdict.topics)
-        published = parse_timestamp(entry.published_at)
+        published = _clamp_published(
+            parse_timestamp(entry.published_at),
+            generated_at,
+            parse_timestamp(entry.first_seen_at),
+        )
         shown_zh = title_display(
             entry.title, verdict.title_zh, verdict.title_en, "zh"
         )
@@ -735,15 +853,18 @@ def build_items(
             entry.title, verdict.title_zh, verdict.title_en, "en"
         )
         source_url = None
+        source_homepage = None
         source_name = entry.source_id
         source_type = "company"
         if info is not None:
             source_name = info.name or entry.source_id
             source_type = info.source_type if info.source_type in SOURCE_TYPES else "company"
-            source_url = info.homepage_url or info.feed_url
+            source_homepage = info.homepage_url
+            if getattr(info, "has_upstream_feed", False) and info.feed_url:
+                source_url = info.feed_url
         items.append(
             SyndicatedItem(
-                url=entry.url,
+                url=public_url,
                 title_original=_one_line(entry.title),
                 title_zh=_one_line(shown_zh.primary),
                 title_en=_one_line(shown_en.primary),
@@ -758,9 +879,32 @@ def build_items(
                 tags=tags,
                 reason=_one_line(verdict.reason or ""),
                 source_url=source_url,
+                source_homepage=source_homepage,
             )
         )
-    return items
+    return _sort_items(items)
+
+
+def _clamp_published(
+    published: datetime | None,
+    generated: datetime | None,
+    first_seen: datetime | None,
+) -> datetime | None:
+    """晚于构建时间（含少量时钟宽容）的时间戳钳到首次看到或构建时刻。"""
+    if published is None or generated is None:
+        return published
+    if published <= generated + FUTURE_GRACE:
+        return published
+    if first_seen is not None and first_seen < generated:
+        return first_seen
+    return generated
+
+
+def _sort_items(items: Sequence[SyndicatedItem]) -> list[SyndicatedItem]:
+    ordered = sorted(items, key=lambda item: item.url)
+    ordered.sort(key=lambda item: item.first_seen_at, reverse=True)
+    ordered.sort(key=lambda item: item.published_iso, reverse=True)
+    return ordered
 
 
 def parse_timestamp(value: str | None) -> datetime | None:
@@ -778,53 +922,104 @@ def parse_timestamp(value: str | None) -> datetime | None:
     return parsed.astimezone(timezone.utc)
 
 
-def render_llms(origin: str) -> str:
+def render_llms(origin: str, metrics: Mapping[str, object] | None = None) -> str:
     base = normalize_origin(origin)
+    stats = metrics or {}
 
     def url(link_id: str) -> str:
         return subscribe_link(link_id).url(base)
 
+    def stat(key: str, default: str = "—") -> str:
+        value = stats.get(key, default)
+        if value is None or value == "":
+            return default
+        return str(value)
+
     lines = [
         "# 工程博客聚合",
         "",
-        "> 经过筛选的工程博客。每天北京时间 10:00 与 22:00 更新。编辑理由是中文的一句话。",
+        "> 经过筛选的工程博客。"
+        f"{stat('source_count')} 个源，{stat('domain_count')} 个领域，{stat('tag_count')} 个标签。"
+        "每天北京时间 10:00 与 22:00 更新。编辑理由是中文的一句话。",
         "",
-        "定时任务请先读取新鲜度文件。snapshot_id 与上次相同就停止。",
-        "默认拉取最近 48 小时，不要把 7 天流当作每天的推送。",
-        "不要读取 /data/entries.json。那是浏览器用的全量位置数组，体积约 1.3 MB，日期被砍到 UTC 的日。",
+        "定时任务请先读新鲜度。全局 snapshot_id 等于 snapshots.48h，对应最近 48 小时。",
+        "领域任务改对 snapshots.domains.<id>，不要用全局 snapshot_id 判断 7 天领域摘要。",
+        "默认拉取最近 48 小时 Markdown（比同窗口 JSON 更省 token）。不要把 7 天流当作每天的推送。",
+        "不要读取 /data/entries.json。那是浏览器用的全量位置数组，"
+        f"约 {stat('entries_size')} / {stat('entries_tokens_zh')} / {stat('entries_count')} 篇，"
+        "日期被砍到 UTC 的日。评判积压时可能含未判定条目；订阅流始终只有 keep。",
+        "",
+        "浏览器里用 fetch 带 If-None-Match 会先发 OPTIONS。Cloudflare Pages 对纯静态文件的 OPTIONS 返回 405，没有 Access-Control-Allow-Headers。浏览器端请直接 GET，或先看 fresh.json。curl 与阅读器的条件请求不受影响。",
         "",
         "## 定时拉取",
         "",
-        f"- [新鲜度]({url('digest-fresh')}): 先看 snapshot_id",
-        f"- [最近 48 小时 JSON]({url('digest-window-48h-json')}): 默认定时任务用这个",
-        f"- [最近 48 小时 Markdown]({url('digest-window-48h-md')}): 同一窗口的纯文本",
-        f"- [今日日报]({url('daily-latest-md')}): 北京时间当天的 keep",
+        f"- [新鲜度]({url('digest-fresh')}): snapshot_id、snapshots.48h / daily / domains 与窗口计数，约 {stat('fresh_size')}",
+        f"- [最近 48 小时 Markdown]({url('digest-window-48h-md')}): 默认定时任务。{stat('window_48h_count')} 篇，{stat('window_48h_md_size')}，约 {stat('window_48h_md_tokens_zh')}",
+        f"- [最近 48 小时 JSON]({url('digest-window-48h-json')}): 同一窗口。{stat('window_48h_json_size')}，约 {stat('window_48h_json_tokens_zh')}",
+        f"- [最近 48 小时英文 Markdown]({url('digest-window-48h-en-md')}): 英文标题与英文标签，编辑理由仍是中文",
+        f"- [最近 24 小时]({url('digest-window-24h-md')}): 同结构的更短窗口",
+        f"- [最近 7 天]({url('digest-window-7d-md')}): 滚动 168 小时，不是 ISO 周",
+        f"- [今日日报]({url('daily-latest-md')}): 北京时间当天；游标是 snapshots.daily，不是 snapshot_id",
+        f"- [今日日报 JSON]({url('daily-latest-json')})",
+        "",
+        "## 元数据与词表",
+        "",
+        f"- [来源目录]({url('digest-sources')}): {stat('source_count')} 源，含 kind、主页、上游 RSS 与来源页",
+        f"- [标签词表]({url('digest-taxonomy')}): {stat('domain_count')} 领域与 {stat('tag_count')} 个标准标签",
+        f"- [订阅清单]({url('digest-feeds')}): {stat('link_count')} 条链接与归档模板",
+        f"- [Agent Skill]({url('meta-skill')})",
+        f"- [中文订阅页]({url('page-subscribe-zh')})",
+        f"- [英文订阅页]({url('page-subscribe-en')})",
         "",
         "## 订阅",
         "",
-        f"- [中文 RSS]({url('feed-rss-zh')}): 最近 7 天 keep，阅读器和 n8n / Zapier 用",
+        f"- [中文 RSS]({url('feed-rss-zh')}): 最近 7 天 keep",
+        f"- [/feed.xml]({url('feed-xml')}): 与中文 RSS 相同条目，self 指向本地址",
         f"- [英文 RSS]({url('feed-rss-en')}): 标题为英文，编辑理由仍是中文",
+        f"- [中文 Atom]({url('feed-atom-zh')})",
+        f"- [英文 Atom]({url('feed-atom-en')})",
         f"- [中文 JSON Feed]({url('feed-json-zh')}): JSON Feed 1.1",
-        f"- [英文 JSON Feed]({url('feed-json-en')}): JSON Feed 1.1",
-        f"- [目录]({url('digest-feeds')}): 全部 feed 与窗口 URL",
+        f"- [英文 JSON Feed]({url('feed-json-en')}): JSON Feed 1.1，条目 language 为 zh-CN",
+        f"- [中文精选 OPML]({url('opml-curated-zh')})",
+        f"- [英文精选 OPML]({url('opml-curated-en')})",
+        f"- [上游 RSS OPML]({url('opml-sources')}): 仅真实 RSS/Atom，不含网页或 JSON API 爬虫源",
+        "",
+        "## 历史归档",
+        "",
+        "- 日报：`/archive/daily/{date}.json` 与 `.md`，北京时间 YYYY-MM-DD，保留 90 天",
+        "- 周报：`/archive/weekly/{week}.json` 与 `.md`，北京时间 ISO 周 YYYY-Www，保留 26 周",
+        "- `/weekly/latest.*` 是滚动 7 天的别名，不是最新 ISO 周",
+        "- 超出保留期的路径返回 HTTP 404",
         "",
         "## 按领域",
         "",
-        "一篇文章可以属于多个领域。id 为 backend、data、infra、perf、ai、lang、frontend、eng。",
+        "一篇文章可以属于多个领域。下面的 id 只用于 URL。",
+        "7 天领域摘要是否更新，看 fresh.json 的 snapshots.domains.<id>。",
         "",
     ]
     for domain in DOMAIN_META:
         lines.append(
-            f"- [{domain.zh}]({url(f'digest-domain-{domain.id}-7d-json')}): "
-            f"{domain.en}，最近 7 天"
+            f"- [{domain.zh}]({url(f'digest-domain-{domain.id}-7d-json')}) "
+            f"(`{domain.id}`，{domain.en})"
+            f"；[英文 Markdown]({url(f'digest-domain-{domain.id}-7d-en-md')})"
         )
     lines.extend(
         [
             "",
             "## 按来源类型",
             "",
-            f"- [公司团队]({url('feed-rss-zh-type-company')})",
-            f"- [个人博客]({url('feed-rss-zh-type-individual')})",
+            f"- [公司团队]({url('feed-rss-zh-type-company')}): `/feed/rss/zh/type/company.xml`",
+            f"- [个人博客]({url('feed-rss-zh-type-individual')}): `/feed/rss/zh/type/individual.xml`",
+            "",
+            "## English",
+            "",
+            f"{stat('source_count')} sources, {stat('domain_count')} domains, {stat('tag_count')} tags. "
+            "Editor notes are Chinese. Start at fresh.json: snapshot_id tracks 48h; "
+            "topic jobs must check snapshots.domains.<id>. "
+            f"Prefer the 48h Markdown ({stat('window_48h_md_size')}, {stat('window_48h_md_tokens_en')}) "
+            f"over JSON ({stat('window_48h_json_size')}, {stat('window_48h_json_tokens_en')}). "
+            f"English copy: {url('digest-window-48h-en-md')}. "
+            f"Do not fetch /data/entries.json ({stat('entries_size')} / {stat('entries_tokens_en')} / {stat('entries_count')} posts).",
             "",
         ]
     )
@@ -836,11 +1031,25 @@ def render_robots(origin: str) -> str:
     return f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n"
 
 
-def render_skill(origin: str) -> str:
+def render_skill(origin: str, metrics: Mapping[str, object] | None = None) -> str:
     base = normalize_origin(origin)
+    stats = metrics or {}
+
+    def stat(key: str, default: str = "—") -> str:
+        value = stats.get(key, default)
+        if value is None or value == "":
+            return default
+        return str(value)
+
     llms = subscribe_link("meta-llms").url(base)
     fresh = subscribe_link("digest-fresh").url(base)
-    window = subscribe_link("digest-window-48h-json").url(base)
+    window_md = subscribe_link("digest-window-48h-md").url(base)
+    window_json = subscribe_link("digest-window-48h-json").url(base)
+    window_en = subscribe_link("digest-window-48h-en-md").url(base)
+    sources = subscribe_link("digest-sources").url(base)
+    taxonomy = subscribe_link("digest-taxonomy").url(base)
+    company = subscribe_link("feed-rss-zh-type-company").url(base)
+    individual = subscribe_link("feed-rss-zh-type-individual").url(base)
     return (
         "---\n"
         "name: blog-aggregator\n"
@@ -850,21 +1059,40 @@ def render_skill(origin: str) -> str:
         "# 工程博客聚合\n"
         "\n"
         f"先读 {llms} 。\n"
+        f"当前约 {stat('source_count')} 个源，48 小时 Markdown 约 {stat('window_48h_md_size')} / {stat('window_48h_md_tokens_zh')}。\n"
         "\n"
         "## 定时\n"
         "\n"
         "北京时间 10:30 与 22:30 各看一次（站点在 10:00 与 22:00 更新）。\n"
         f"1. GET {fresh}\n"
-        "2. snapshot_id 与上次相同就停止。\n"
-        f"3. 否则 GET {window} ，只讨论 id 不在已推送列表里的文章。\n"
+        "2. 全局任务比较 snapshot_id（等于 snapshots.48h）。相同就停止。\n"
+        "3. 领域任务比较 snapshots.domains.<id>。不要用全局 snapshot_id，否则会漏掉 48 小时以外新判为 keep 的文章。\n"
+        f"4. 否则优先 GET {window_md} （比 JSON 更省 token）。需要字段时再 GET {window_json} 。\n"
+        "5. 只讨论 id 不在已推送列表里的文章。\n"
+        "\n"
+        "```\n"
+        f"curl -fsS -H 'If-None-Match: W/\"snapshot\"' {fresh}\n"
+        "```\n"
+        "\n"
+        "浏览器 fetch 带 If-None-Match 会先 OPTIONS，Pages 对静态文件返回 405。浏览器里直接 GET。\n"
+        "\n"
+        "## 字段\n"
+        "\n"
+        "JSON 条目含 id、url、published_at、date_only、title_zh、title_en、title_original、source_id、source_name、source_type、domains、tags、reason。\n"
+        "date_only 为 true 时 published_at 只有日期，没有钟点。\n"
         "\n"
         "## 约束\n"
         "\n"
         "- 条目 id 是文章规范 URL。\n"
-        "- 编辑理由是中文。英文流只是标题语言不同。\n"
-        "- 不要 GET /data/entries.json。\n"
-        "- 只关心一个领域时，读 /digest/domain/{id}/7d.json。id 见 llms.txt。\n"
-        "- 公司或个人用 source_type 在领域文件里过滤，或直接订 /feed/rss/zh/type/company.xml 与 individual。\n"
+        "- 编辑理由是中文。英文 Markdown 只改标题和标签语言。\n"
+        f"- 英文 48 小时摘要：{window_en}\n"
+        f"- 不要 GET /data/entries.json（约 {stat('entries_size')} / {stat('entries_tokens_zh')}）。\n"
+        "- 只关心一个领域时，读 /digest/domain/{id}/7d.json，并用 snapshots.domains.{id} 做门控。id 见 llms.txt。\n"
+        f"- 公司：{company}\n"
+        f"- 个人：{individual}\n"
+        f"- 来源目录：{sources}\n"
+        f"- 词表：{taxonomy}\n"
+        "- 历史：/archive/daily/{date}.json 与 /archive/weekly/{week}.json 。过期日期是 HTTP 404。\n"
     )
 
 
@@ -886,9 +1114,9 @@ def render_sitemap(
         "/weekly/latest.md",
     ]
     for view in views:
-        page_name = view.page_name  # type: ignore[attr-defined]
-        paths.append(f"/sources/{page_name}")
-        paths.append(f"/en/sources/{page_name}")
+        stem = _public_page_stem(view.page_name)  # type: ignore[attr-defined]
+        paths.append(f"/sources/{stem}")
+        paths.append(f"/en/sources/{stem}")
     if (out_dir / SUBSCRIBE_PAGE_FILES["zh"]).is_file():
         paths.append("/subscribe/")
     if (out_dir / SUBSCRIBE_PAGE_FILES["en"]).is_file():
@@ -933,6 +1161,8 @@ def _write_feed_pair(
             language=language,
             items=items,
             lang=lang,
+            generated=generated,
+            category_scheme=origin + "/domain",
         ),
     )
     if include_atom and path_atom is not None:
@@ -947,8 +1177,10 @@ def _write_feed_pair(
                 items=items,
                 lang=lang,
                 updated=_format_utc(generated),
+                category_scheme=origin + "/domain",
             ),
         )
+    icon = origin + "/favicon.svg"
     payload = {
         "version": "https://jsonfeed.org/version/1.1",
         "title": title,
@@ -956,7 +1188,9 @@ def _write_feed_pair(
         "feed_url": origin + "/" + path_json,
         "description": description,
         "language": language,
-        "items": [_json_feed_item(item, lang, language) for item in items],
+        "icon": icon,
+        "favicon": icon,
+        "items": [_json_feed_item(item, lang) for item in items],
         "_blog_aggregator": {"window": "7d", "truncated": truncated},
     }
     _write_text(out / path_json, _dump(payload))
@@ -969,6 +1203,8 @@ def _write_window(
     hours: int,
     items: Sequence[SyndicatedItem],
     truncated: bool,
+    *,
+    english: bool = False,
 ) -> None:
     titles = {
         "24h": ("最近 24 小时", "Last 24 hours"),
@@ -988,6 +1224,7 @@ def _write_window(
         extra={
             "window_start": _format_utc(generated - timedelta(hours=hours)),
         },
+        english=english,
     )
 
 
@@ -1002,6 +1239,7 @@ def _write_document_pair(
     title_zh: str,
     title_en: str,
     extra: Mapping[str, object],
+    english: bool = False,
 ) -> None:
     payload_json, payload_md = _render_document_pair(
         generated,
@@ -1014,6 +1252,17 @@ def _write_document_pair(
     )
     _write_text(json_path, payload_json)
     _write_text(md_path, payload_md)
+    if english:
+        _write_text(
+            md_path.with_name(f"{md_path.stem}.en.md"),
+            _render_markdown(
+                generated,
+                items=items,
+                snapshot=snapshot_id(items),
+                title=title_en,
+                lang="en",
+            ),
+        )
 
 
 def _render_document_pair(
@@ -1037,21 +1286,15 @@ def _render_document_pair(
         "items": [_digest_item(item) for item in items],
     }
     payload.update(dict(extra))
-    lines = [
-        f"# 工程博客聚合 · {title_zh}",
-        "",
-        f"生成时间：{_format_utc(generated)}（北京时间 {_format_shanghai(generated)}）",
-        f"篇数：{len(items)}",
-        f"snapshot_id：{payload['snapshot_id']}",
-        "",
-    ]
-    if not items:
-        lines.append("这一窗口没有 keep 文章。")
-        lines.append("")
-    for item in items:
-        lines.extend(_markdown_item(item))
+    markdown = _render_markdown(
+        generated,
+        items=items,
+        snapshot=str(payload["snapshot_id"]),
+        title=title_zh,
+        lang="zh",
+    )
     _ = title_en
-    return _dump(payload), "\n".join(lines)
+    return _dump(payload), markdown
 
 
 def _digest_item(item: SyndicatedItem) -> dict[str, object]:
@@ -1073,36 +1316,111 @@ def _digest_item(item: SyndicatedItem) -> dict[str, object]:
     }
 
 
-def _markdown_item(item: SyndicatedItem) -> list[str]:
-    tags = ", ".join(item.tags) if item.tags else "未标注"
-    domains = ", ".join(item.domains) if item.domains else "未标注"
-    when = item.published_iso
-    if item.published_at is not None:
-        when = (
-            f"{item.published_iso}（北京时间 {_format_shanghai(item.published_at)}）"
+def _render_markdown(
+    generated: datetime,
+    *,
+    items: Sequence[SyndicatedItem],
+    snapshot: str,
+    title: str,
+    lang: str,
+) -> str:
+    if lang == "en":
+        lines = [
+            f"# Engineering Blogs · {title}",
+            "",
+            f"Generated: {_format_utc(generated)} (Asia/Shanghai {_format_shanghai(generated)})",
+            f"Count: {len(items)}",
+            f"snapshot_id: {snapshot}",
+            "Editor notes are in Chinese.",
+            "",
+        ]
+        empty = "No keep posts in this window."
+    else:
+        lines = [
+            f"# 工程博客聚合 · {title}",
+            "",
+            f"生成时间：{_format_utc(generated)}（北京时间 {_format_shanghai(generated)}）",
+            f"篇数：{len(items)}",
+            f"snapshot_id：{snapshot}",
+            "",
+        ]
+        empty = "这一窗口没有 keep 文章。"
+    if not items:
+        lines.extend([empty, ""])
+    for item in items:
+        lines.extend(_markdown_item(item, lang))
+    return "\n".join(lines)
+
+
+def _markdown_item(item: SyndicatedItem, lang: str = "zh") -> list[str]:
+    shown = item.title_zh if lang == "zh" else item.title_en
+    if lang == "en":
+        tags = ", ".join(_tag_label(tag) for tag in item.tags) if item.tags else "untagged"
+        domains = (
+            ", ".join(_domain_label(domain, "en") for domain in item.domains)
+            if item.domains
+            else "untagged"
         )
-    lines = [
-        f"## {item.title_zh or item.title_original}",
-        f"- 来源：{item.source_name}（{item.source_type}）",
-        f"- 时间：{when}",
-        f"- 标签：{tags}",
-        f"- 领域：{domains}",
-        f"- 链接：{item.url}",
-    ]
-    if item.title_original and item.title_original != item.title_zh:
-        lines.append(f"- 原题：{item.title_original}")
-    if item.reason:
-        lines.append(f"- 编辑理由：{item.reason}")
+        source_type = t("en", f"type_{item.source_type}")
+        when = item.published_iso or "undated"
+        if item.date_only and item.published_at is not None:
+            day = item.published_at.astimezone(SHANGHAI).date().isoformat()
+            when = f"{item.published_iso} (date only, Asia/Shanghai {day})"
+        elif item.published_at is not None:
+            when = (
+                f"{item.published_iso} (Asia/Shanghai {_format_shanghai(item.published_at)})"
+            )
+        lines = [
+            f"## {shown or item.title_original}",
+            f"- Source: {item.source_name} ({source_type})",
+            f"- Time: {when}",
+            f"- Tags: {tags}",
+            f"- Domains: {domains}",
+            f"- Link: {item.url}",
+        ]
+        if item.title_original and item.title_original != shown:
+            lines.append(f"- Original title: {item.title_original}")
+        if item.reason:
+            lines.append(f"- Editor note (zh-CN): {item.reason}")
+    else:
+        tags = ", ".join(item.tags) if item.tags else "未标注"
+        domains = (
+            ", ".join(_domain_label(domain, "zh") for domain in item.domains)
+            if item.domains
+            else "未标注"
+        )
+        source_type = t("zh", f"type_{item.source_type}")
+        when = item.published_iso or "无日期"
+        if item.date_only and item.published_at is not None:
+            day = item.published_at.astimezone(SHANGHAI).date().isoformat()
+            when = f"{item.published_iso}（仅日期，北京时间 {day}）"
+        elif item.published_at is not None:
+            when = (
+                f"{item.published_iso}（北京时间 {_format_shanghai(item.published_at)}）"
+            )
+        lines = [
+            f"## {shown or item.title_original}",
+            f"- 来源：{item.source_name}（{source_type}）",
+            f"- 时间：{when}",
+            f"- 标签：{tags}",
+            f"- 领域：{domains}",
+            f"- 链接：{item.url}",
+        ]
+        if item.title_original and item.title_original != shown:
+            lines.append(f"- 原题：{item.title_original}")
+        if item.reason:
+            lines.append(f"- 编辑理由：{item.reason}")
     lines.append("")
     return lines
 
 
-def _json_feed_item(
-    item: SyndicatedItem, lang: str, language: str
-) -> dict[str, object]:
+def _json_feed_item(item: SyndicatedItem, lang: str) -> dict[str, object]:
     title = item.title_zh if lang == "zh" else item.title_en
     tags = list(item.tags) if lang == "zh" else [_tag_label(tag) for tag in item.tags]
-    tags.extend(item.domains)
+    tags.extend(_domain_label(domain, lang) for domain in item.domains)
+    author: dict[str, str] = {"name": item.source_name}
+    if item.source_homepage:
+        author["url"] = item.source_homepage
     return {
         "id": item.url,
         "url": item.url,
@@ -1110,8 +1428,9 @@ def _json_feed_item(
         "content_text": item.reason,
         "date_published": item.published_iso,
         "tags": tags,
-        "authors": [{"name": item.source_name}],
-        "language": language,
+        "authors": [author],
+        # 正文是中文编辑理由。英文流的标题是英文，但 language 不能再标成 en。
+        "language": "zh-CN",
         "_blog_aggregator": {
             "source_id": item.source_id,
             "source_type": item.source_type,
@@ -1132,7 +1451,10 @@ def _render_rss(
     language: str,
     items: Sequence[SyndicatedItem],
     lang: str,
+    generated: datetime,
+    category_scheme: str,
 ) -> str:
+    built = format_datetime(generated, usegmt=True)
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
@@ -1142,17 +1464,20 @@ def _render_rss(
         f"    <link>{_xml(home)}</link>",
         f"    <description>{_xml(description)}</description>",
         f"    <language>{language}</language>",
+        f"    <lastBuildDate>{_xml(built)}</lastBuildDate>",
+        f"    <ttl>{FEED_TTL_MINUTES}</ttl>",
         f'    <atom:link href="{_xml(self_url)}" rel="self" type="application/rss+xml"/>',
     ]
     for item in items:
-        lines.extend(_rss_item(item, lang))
+        lines.extend(_rss_item(item, lang, category_scheme))
     lines.extend(["  </channel>", "</rss>", ""])
     return "\n".join(lines)
 
 
-def _rss_item(item: SyndicatedItem, lang: str) -> list[str]:
+def _rss_item(item: SyndicatedItem, lang: str, category_scheme: str) -> list[str]:
     title = item.title_zh if lang == "zh" else item.title_en
     tags = item.tags if lang == "zh" else tuple(_tag_label(tag) for tag in item.tags)
+    blurb = _item_blurb(item, lang)
     lines = [
         "    <item>",
         f"      <title>{_xml(title)}</title>",
@@ -1162,10 +1487,18 @@ def _rss_item(item: SyndicatedItem, lang: str) -> list[str]:
     if item.published_at is not None:
         pub = format_datetime(item.published_at, usegmt=True)
         lines.append(f"      <pubDate>{_xml(pub)}</pubDate>")
-    lines.append(f"      <description>{_xml(item.reason)}</description>")
+    if lang == "en":
+        lines.append(f'      <description xml:lang="zh-CN">{_xml(blurb)}</description>')
+    else:
+        lines.append(f"      <description>{_xml(blurb)}</description>")
     lines.append(f"      <dc:creator>{_xml(item.source_name)}</dc:creator>")
-    for tag in (*tags, *item.domains):
+    for tag in tags:
         lines.append(f"      <category>{_xml(tag)}</category>")
+    for domain_id in item.domains:
+        lines.append(
+            f'      <category domain="{_xml(category_scheme)}">'
+            f"{_xml(_domain_label(domain_id, lang))}</category>"
+        )
     if item.source_url:
         lines.append(
             f'      <source url="{_xml(item.source_url)}">{_xml(item.source_name)}</source>'
@@ -1184,13 +1517,14 @@ def _render_atom(
     items: Sequence[SyndicatedItem],
     lang: str,
     updated: str,
+    category_scheme: str,
 ) -> str:
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<feed xmlns="http://www.w3.org/2005/Atom">',
+        f'<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{_xml(language)}">',
         f"  <title>{_xml(title)}</title>",
-        f'  <link href="{_xml(home)}" rel="alternate"/>',
-        f'  <link href="{_xml(self_url)}" rel="self"/>',
+        f'  <link href="{_xml(home)}" rel="alternate" type="text/html"/>',
+        f'  <link href="{_xml(self_url)}" rel="self" type="application/atom+xml"/>',
         f"  <id>{_xml(self_url)}</id>",
         f"  <updated>{_xml(updated)}</updated>",
         f"  <subtitle>{_xml(description)}</subtitle>",
@@ -1199,22 +1533,32 @@ def _render_atom(
     for item in items:
         item_title = item.title_zh if lang == "zh" else item.title_en
         tags = item.tags if lang == "zh" else tuple(_tag_label(tag) for tag in item.tags)
+        blurb = _item_blurb(item, lang)
+        author = f"<name>{_xml(item.source_name)}</name>"
+        if item.source_homepage:
+            author += f"<uri>{_xml(item.source_homepage)}</uri>"
         lines.extend(
             [
                 "  <entry>",
                 f"    <title>{_xml(item_title)}</title>",
-                f'    <link href="{_xml(item.url)}" rel="alternate"/>',
+                f'    <link href="{_xml(item.url)}" rel="alternate" type="text/html"/>',
                 f"    <id>{_xml(item.url)}</id>",
                 f"    <published>{_xml(item.published_iso)}</published>",
                 f"    <updated>{_xml(item.published_iso)}</updated>",
-                f"    <summary>{_xml(item.reason)}</summary>",
-                f"    <author><name>{_xml(item.source_name)}</name></author>",
+                f'    <summary xml:lang="zh-CN">{_xml(blurb)}</summary>',
+                f'    <content type="text" xml:lang="zh-CN">{_xml(blurb)}</content>',
+                f"    <author>{author}</author>",
             ]
         )
-        for tag in (*tags, *item.domains):
+        for tag in tags:
             lines.append(f'    <category term="{_xml(tag)}"/>')
+        for domain_id in item.domains:
+            label = _domain_label(domain_id, lang)
+            lines.append(
+                f'    <category term="{_xml(label)}" label="{_xml(label)}" '
+                f'scheme="{_xml(category_scheme)}"/>'
+            )
         lines.append("  </entry>")
-    _ = language
     lines.extend(["</feed>", ""])
     return "\n".join(lines)
 
@@ -1225,15 +1569,18 @@ def _sources_payload(views: Sequence[object], generated: datetime) -> dict[str, 
     for view in ordered:
         info = view.info  # type: ignore[attr-defined]
         source_type = info.source_type if info.source_type in SOURCE_TYPES else "company"
+        stem = _public_page_stem(view.page_name)  # type: ignore[attr-defined]
         rows.append(
             {
                 "id": info.id,
                 "name": info.name,
+                "kind": getattr(info, "kind", "feed"),
                 "source_type": source_type,
+                "has_upstream_feed": bool(getattr(info, "has_upstream_feed", False)),
                 "homepage_url": info.homepage_url,
                 "feed_url": info.feed_url,
-                "page_zh": f"/sources/{view.page_name}",  # type: ignore[attr-defined]
-                "page_en": f"/en/sources/{view.page_name}",  # type: ignore[attr-defined]
+                "page_zh": f"/sources/{stem}",
+                "page_en": f"/en/sources/{stem}",
             }
         )
     return {
@@ -1295,7 +1642,7 @@ def _feed_description(lang: str, truncated: bool) -> str:
             text += " 本文件只保留最新 200 篇。"
         return text
     text = (
-        "Filtered engineering blogs, keep only. Editor notes are in Chinese. "
+        "Filtered engineering blogs, keep only. Editor notes and item text are in Chinese (zh-CN). "
         "Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai."
     )
     if truncated:
@@ -1338,17 +1685,351 @@ def _tag_label(tag: str) -> str:
     return TAG_LABELS_EN.get(tag, tag)
 
 
+def _domain_label(domain_id: str, lang: str) -> str:
+    for domain in DOMAIN_META:
+        if domain.id == domain_id:
+            return domain.zh if lang == "zh" else domain.en
+    return domain_id
+
+
+def _public_page_stem(page_name: str) -> str:
+    if page_name.endswith(".html"):
+        return page_name[: -len(".html")]
+    return page_name
+
+
+def _item_blurb(item: SyndicatedItem, lang: str) -> str:
+    shown = item.title_zh if lang == "zh" else item.title_en
+    parts: list[str] = []
+    if item.reason:
+        parts.append(item.reason)
+    if item.title_original and item.title_original != shown:
+        if lang == "zh":
+            parts.append(f"原题：{item.title_original}")
+        else:
+            parts.append(f"Original title: {item.title_original}")
+    return "\n".join(parts)
+
+
 def _cap(items: Sequence[SyndicatedItem]) -> tuple[list[SyndicatedItem], bool]:
     if len(items) > FEED_CAP:
         return list(items[:FEED_CAP]), True
     return list(items), False
 
 
-def _sort_entries(entries: Sequence[object]) -> list[object]:
-    ordered = sorted(entries, key=lambda entry: entry.url)  # type: ignore[attr-defined]
-    ordered.sort(key=lambda entry: entry.first_seen_at, reverse=True)  # type: ignore[attr-defined]
-    ordered.sort(key=lambda entry: entry.published_at, reverse=True)  # type: ignore[attr-defined]
-    return ordered
+def _fresh_payload(
+    origin: str,
+    generated: datetime,
+    *,
+    window_24h: Sequence[SyndicatedItem],
+    window_48h: Sequence[SyndicatedItem],
+    window_7d: Sequence[SyndicatedItem],
+    truncated_7d: bool,
+    undated_count: int,
+    daily_items: Sequence[SyndicatedItem],
+    domain_slices: Mapping[str, tuple[Sequence[SyndicatedItem], bool]],
+) -> dict[str, object]:
+    return {
+        "version": 1,
+        "generated_at": _format_utc(generated),
+        "timezone": "Asia/Shanghai",
+        "snapshot_id": snapshot_id(window_48h),
+        "snapshots": {
+            "24h": snapshot_id(window_24h),
+            "48h": snapshot_id(window_48h),
+            "7d": snapshot_id(window_7d),
+            "daily": snapshot_id(daily_items),
+            "domains": {
+                domain_id: snapshot_id(items)
+                for domain_id, (items, _truncated) in domain_slices.items()
+            },
+        },
+        "newest_published_at": window_48h[0].published_iso if window_48h else None,
+        "counts": {
+            "keep_24h": len(window_24h),
+            "keep_48h": len(window_48h),
+            "keep_7d": len(window_7d),
+        },
+        "undated_excluded": undated_count,
+        "truncated_7d": truncated_7d,
+        "next": {
+            "48h": subscribe_link("digest-window-48h-json").url(origin),
+            "48h_md": subscribe_link("digest-window-48h-md").url(origin),
+            "daily": subscribe_link("daily-latest-md").url(origin),
+            "llms": subscribe_link("meta-llms").url(origin),
+        },
+    }
+
+
+def _write_opml(
+    out: Path,
+    origin: str,
+    generated: datetime,
+    views: Sequence[object],
+) -> None:
+    for lang in ("zh", "en"):
+        title, groups = _curated_opml_groups(lang, origin)
+        _write_text(
+            out / "opml" / f"curated-{lang}.opml",
+            _render_opml(title, groups, generated),
+        )
+    company: list[tuple[str, str, str | None]] = []
+    individual: list[tuple[str, str, str | None]] = []
+    ordered = sorted(views, key=lambda view: view.info.name.casefold())  # type: ignore[attr-defined]
+    for view in ordered:
+        info = view.info  # type: ignore[attr-defined]
+        if not getattr(info, "has_upstream_feed", False) or not info.feed_url:
+            continue
+        fresh = view.freshness  # type: ignore[attr-defined]
+        if fresh is not None and fresh.status == "入口失效":
+            continue
+        row = (info.name, info.feed_url, info.homepage_url)
+        if info.source_type == "individual":
+            individual.append(row)
+        else:
+            company.append(row)
+    groups = [
+        group
+        for group in (("公司团队", company), ("个人博客", individual))
+        if group[1]
+    ]
+    _write_text(
+        out / "opml" / "sources.opml",
+        _render_opml("工程博客聚合 · 上游 RSS", groups, generated),
+    )
+
+
+def _curated_opml_groups(
+    lang: str, origin: str
+) -> tuple[str, list[tuple[str, list[tuple[str, str, str | None]]]]]:
+    home = origin + ("/" if lang == "zh" else "/en/")
+
+    def row(link_id: str) -> tuple[str, str, str | None]:
+        link = subscribe_link(link_id)
+        label = link.label_zh if lang == "zh" else link.label_en
+        return label, link.url(origin), home
+
+    global_ids = [f"feed-rss-{lang}", f"feed-atom-{lang}", f"feed-json-{lang}"]
+    if lang == "zh":
+        global_ids.insert(0, "feed-xml")
+    groups = [
+        (
+            "全局" if lang == "zh" else "All",
+            [row(link_id) for link_id in global_ids],
+        ),
+        (
+            "领域" if lang == "zh" else "Domains",
+            [row(f"feed-rss-{lang}-domain-{domain.id}") for domain in DOMAIN_META],
+        ),
+        (
+            "来源类型" if lang == "zh" else "Source type",
+            [row(f"feed-rss-{lang}-type-{source_type}") for source_type in SOURCE_TYPES],
+        ),
+    ]
+    title = "工程博客聚合 · 中文精选" if lang == "zh" else "Engineering Blogs · English picks"
+    return title, groups
+
+
+def _render_opml(
+    title: str,
+    groups: Sequence[tuple[str, Sequence[tuple[str, str, str | None]]]],
+    generated: datetime,
+) -> str:
+    created = format_datetime(generated, usegmt=True)
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<opml version="2.0">',
+        "  <head>",
+        f"    <title>{_xml(title)}</title>",
+        f"    <dateCreated>{_xml(created)}</dateCreated>",
+        "    <ownerName>工程博客聚合</ownerName>",
+        "  </head>",
+        "  <body>",
+    ]
+    for heading, rows in groups:
+        lines.append(f'    <outline text="{_xml(heading)}" title="{_xml(heading)}">')
+        for text, xml_url, html_url in rows:
+            attrs = (
+                f'type="rss" text="{_xml(text)}" title="{_xml(text)}" '
+                f'xmlUrl="{_xml(xml_url)}"'
+            )
+            if html_url:
+                attrs += f' htmlUrl="{_xml(html_url)}"'
+            lines.append(f"      <outline {attrs}/>")
+        lines.append("    </outline>")
+    lines.extend(["  </body>", "</opml>", ""])
+    return "\n".join(lines)
+
+
+def estimate_tokens(num_bytes: int) -> int:
+    if num_bytes <= 0:
+        return 0
+    return max(1, round(num_bytes / TOKEN_BYTES))
+
+
+def format_bytes(num_bytes: int) -> str:
+    if num_bytes >= 1_000_000:
+        return f"{num_bytes / 1_000_000:.2f} MB"
+    if num_bytes >= 1000:
+        return f"{num_bytes / 1000:.1f} KB"
+    return f"{num_bytes} B"
+
+
+def format_tokens_zh(tokens: int) -> str:
+    if tokens >= 100_000:
+        text = f"{tokens / 10_000:.1f}".rstrip("0").rstrip(".")
+        return f"{text} 万 token"
+    if tokens >= 1000:
+        text = f"{tokens / 1000:.1f}".rstrip("0").rstrip(".")
+        return f"{text}k token"
+    return f"{tokens} token"
+
+
+def format_tokens_en(tokens: int) -> str:
+    if tokens >= 1000:
+        text = f"{tokens / 1000:.1f}".rstrip("0").rstrip(".")
+        return f"~{text}k tokens"
+    return f"~{tokens} tokens"
+
+
+def _format_metrics(
+    *,
+    source_count: int,
+    upstream_feed_count: int,
+    entries_count: int,
+    entries_json_bytes: int,
+    window_48h_count: int,
+    window_48h_md_bytes: int,
+    window_48h_json_bytes: int,
+    fresh_json_bytes: int,
+) -> dict[str, object]:
+    entries_tokens = estimate_tokens(entries_json_bytes)
+    md_tokens = estimate_tokens(window_48h_md_bytes)
+    json_tokens = estimate_tokens(window_48h_json_bytes)
+    return {
+        "source_count": source_count,
+        "upstream_feed_count": upstream_feed_count,
+        "link_count": len(subscribe_links()),
+        "domain_count": len(DOMAIN_META),
+        "tag_count": len(CANONICAL_TAGS),
+        "entries_count": entries_count,
+        "entries_json_bytes": entries_json_bytes,
+        "entries_json_tokens": entries_tokens,
+        "entries_size": format_bytes(entries_json_bytes),
+        "entries_tokens_zh": format_tokens_zh(entries_tokens),
+        "entries_tokens_en": format_tokens_en(entries_tokens),
+        "window_48h_count": window_48h_count,
+        "window_48h_md_bytes": window_48h_md_bytes,
+        "window_48h_md_tokens": md_tokens,
+        "window_48h_md_size": format_bytes(window_48h_md_bytes),
+        "window_48h_md_tokens_zh": format_tokens_zh(md_tokens),
+        "window_48h_md_tokens_en": format_tokens_en(md_tokens),
+        "window_48h_json_bytes": window_48h_json_bytes,
+        "window_48h_json_tokens": json_tokens,
+        "window_48h_json_size": format_bytes(window_48h_json_bytes),
+        "window_48h_json_tokens_zh": format_tokens_zh(json_tokens),
+        "window_48h_json_tokens_en": format_tokens_en(json_tokens),
+        "fresh_json_bytes": fresh_json_bytes,
+        "fresh_size": format_bytes(fresh_json_bytes),
+    }
+
+
+def _live_metrics(out: Path, views: Sequence[object]) -> dict[str, object]:
+    def nbytes(relative: str) -> int:
+        path = out / relative
+        return path.stat().st_size if path.is_file() else 0
+
+    entries_path = out / "data" / "entries.json"
+    entries_count = 0
+    if entries_path.is_file():
+        payload = json.loads(entries_path.read_text(encoding="utf-8"))
+        entries_count = len(payload.get("entries", []))
+    window_path = out / "digest" / "window" / "48h.json"
+    window_count = 0
+    if window_path.is_file():
+        window_count = int(json.loads(window_path.read_text(encoding="utf-8")).get("count", 0))
+    upstream = sum(
+        1
+        for view in views
+        if getattr(view.info, "has_upstream_feed", False)  # type: ignore[attr-defined]
+    )
+    return _format_metrics(
+        source_count=len(views),
+        upstream_feed_count=upstream,
+        entries_count=entries_count,
+        entries_json_bytes=nbytes("data/entries.json"),
+        window_48h_count=window_count,
+        window_48h_md_bytes=nbytes("digest/window/48h.md"),
+        window_48h_json_bytes=nbytes("digest/window/48h.json"),
+        fresh_json_bytes=nbytes("digest/fresh.json"),
+    )
+
+
+def subscription_metrics(
+    entries: Sequence[object],
+    verdicts: Mapping[str, Verdict],
+    views: Sequence[object],
+    generated_at: str,
+    *,
+    entries_json_bytes: int,
+    entries_count: int,
+    origin: str | None = None,
+    now: datetime | None = None,
+) -> dict[str, object]:
+    """给订阅页用的构建期指标。渲染路径与 write_syndication 相同。"""
+    generated = _resolve_generated_at(generated_at, now)
+    base = normalize_origin(origin)
+    items = build_items(entries, verdicts, views, generated_at=generated)
+    dated = [item for item in items if item.published_at is not None]
+    undated = [item for item in items if item.published_at is None]
+    window_24h, _ = select_since(dated, generated_at=generated, hours=24)
+    window_48h, truncated_48h = select_since(dated, generated_at=generated, hours=48)
+    window_7d, truncated_7d = select_rolling(dated, generated_at=generated)
+    window_7d_all, _ = select_since(
+        dated, generated_at=generated, hours=FEED_WINDOW_HOURS, cap=None
+    )
+    domain_slices = {
+        domain.id: _cap([item for item in window_7d_all if domain.id in item.domains])
+        for domain in DOMAIN_META
+    }
+    today = generated.astimezone(SHANGHAI).date()
+    daily_items = _items_on_day(dated, today)
+    json_48, md_48 = _render_document_pair(
+        generated,
+        window="48h",
+        items=window_48h,
+        truncated=truncated_48h,
+        title_zh="最近 48 小时",
+        title_en="Last 48 hours",
+        extra={"window_start": _format_utc(generated - timedelta(hours=48))},
+    )
+    fresh = _fresh_payload(
+        base,
+        generated,
+        window_24h=window_24h,
+        window_48h=window_48h,
+        window_7d=window_7d,
+        truncated_7d=truncated_7d,
+        undated_count=len(undated),
+        daily_items=daily_items,
+        domain_slices=domain_slices,
+    )
+    upstream = sum(
+        1
+        for view in views
+        if getattr(view.info, "has_upstream_feed", False)  # type: ignore[attr-defined]
+    )
+    _ = truncated_7d
+    return _format_metrics(
+        source_count=len(views),
+        upstream_feed_count=upstream,
+        entries_count=entries_count,
+        entries_json_bytes=entries_json_bytes,
+        window_48h_count=len(window_48h),
+        window_48h_md_bytes=len(md_48.encode("utf-8")),
+        window_48h_json_bytes=len(json_48.encode("utf-8")),
+        fresh_json_bytes=len(_dump(fresh).encode("utf-8")),
+    )
 
 
 def _resolve_generated_at(generated_at: str, now: datetime | None) -> datetime:

@@ -249,7 +249,7 @@ def test_origin_and_manifest_contract(monkeypatch):
         normalize_origin("ftp://feed.test")
 
     links = subscribe_links()
-    assert len(links) == 82
+    assert len(links) == 98
     assert len({link.id for link in links}) == len(links)
     manifest = subscribe_manifest(ORIGIN)
     assert manifest["version"] == 1
@@ -260,7 +260,7 @@ def test_origin_and_manifest_contract(monkeypatch):
         "archive-weekly",
     }
     groups = {link.group for link in links}
-    assert groups == {"feed", "digest", "meta", "page"}
+    assert groups == {"feed", "digest", "meta", "page", "opml"}
     for domain in DOMAIN_IDS:
         assert subscribe_link(f"feed-rss-zh-domain-{domain}").path.endswith(
             f"/domain/{domain}.xml"
@@ -413,7 +413,8 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
         item.findtext("description") for item in channel.findall("item")
     ]
     assert descriptions
-    assert set(descriptions) == {REASON}
+    assert REASON in descriptions
+    assert f"{REASON}\n原题：Personal Post" in descriptions
     guids = [item.findtext("guid") for item in channel.findall("item")]
     assert all(guid and guid.startswith("https://") for guid in guids)
 
@@ -436,9 +437,10 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     assert self_atom.attrib["href"] == "https://feed.test/feed/atom/en.xml"
     atom_titles = [node.text for node in atom.findall(f"{ATOM}entry/{ATOM}title")]
     assert "Kernel Notes" in atom_titles
-    assert all(
-        node.text == REASON for node in atom.findall(f"{ATOM}entry/{ATOM}summary")
-    )
+    summaries = [node.text or "" for node in atom.findall(f"{ATOM}entry/{ATOM}summary")]
+    assert summaries
+    assert all(text.startswith(REASON) for text in summaries)
+    assert any("Original title: 内核笔记" in text for text in summaries)
 
     en_json = _load(out_dir / "feed/json/en.json")
     assert en_json["version"] == "https://jsonfeed.org/version/1.1"
@@ -530,9 +532,23 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     for domain in DOMAIN_IDS:
         assert f"/digest/domain/{domain}/7d.json" in llms
     assert "https://feed.test/feed/rss/zh/type/individual.xml" in llms
+    assert "与 individual" not in llms
+    assert "snapshots.domains" in llms
+    skill = (out_dir / "skill/SKILL.md").read_text(encoding="utf-8")
+    assert "/feed/rss/zh/type/individual.xml" in skill
+    assert "与 individual" not in skill
+    fresh = _load(out_dir / "digest/fresh.json")
+    assert fresh["snapshot_id"] == fresh["snapshots"]["48h"]
+    assert set(fresh["snapshots"]) == {"24h", "48h", "7d", "daily", "domains"}
+    assert (out_dir / "404.html").is_file()
+    assert "/_astro/" not in (out_dir / "404.html").read_text(encoding="utf-8")
+    assert (out_dir / "opml/sources.opml").is_file()
+    assert (out_dir / "digest/window/48h.en.md").is_file()
     robots = (out_dir / "robots.txt").read_text(encoding="utf-8")
     assert "Sitemap: https://feed.test/sitemap.xml" in robots
     sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
+    assert "netflix.html" not in sitemap
+    assert "https://feed.test/sources/netflix" in sitemap
     assert "https://feed.test/llms.txt" in sitemap
     assert "https://feed.test/subscribe/" in sitemap
     assert "https://feed.test/en/subscribe/" in sitemap
@@ -547,6 +563,8 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     by_id = {row["id"]: row for row in sources["sources"]}
     assert by_id["netflix"]["source_type"] == "company"
     assert by_id["indie"]["source_type"] == "individual"
+    assert by_id["netflix"]["page_zh"] == "/sources/netflix"
+    assert by_id["netflix"]["has_upstream_feed"] is True
     taxonomy = _load(out_dir / "digest/taxonomy.json")
     assert [row["id"] for row in taxonomy["domains"]] == list(DOMAIN_IDS)
     assert sum(len(row["tags"]) for row in taxonomy["domains"]) == 58
@@ -566,7 +584,7 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     headers = (out_dir / "_headers").read_text(encoding="utf-8")
     assert "access-control-allow-origin" not in headers.lower()
     blocks = _header_blocks(headers)
-    assert len(blocks) == len(syndication_header_specs()) + 13
+    assert len(blocks) == len(syndication_header_specs()) + 16
     assert len(blocks) < 100
     samples = {
         "/llms.txt": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),
@@ -577,22 +595,13 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
             HTML_CACHE_CONTROL,
             "application/rss+xml; charset=utf-8",
         ),
-        "/feed/atom/en.xml": (
-            HTML_CACHE_CONTROL,
-            "application/atom+xml; charset=utf-8",
-        ),
-        "/feed/json/zh/type/company.json": (
-            HTML_CACHE_CONTROL,
-            "application/feed+json; charset=utf-8",
-        ),
-        "/digest/fresh.json": (HTML_CACHE_CONTROL, "application/json; charset=utf-8"),
+        "/feed/atom/en.xml": (HTML_CACHE_CONTROL, None),
+        "/feed/json/zh/type/company.json": (HTML_CACHE_CONTROL, None),
+        "/digest/fresh.json": (HTML_CACHE_CONTROL, None),
         "/digest/window/48h.md": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),
         "/daily/latest.md": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),
         "/weekly/latest.json": (HTML_CACHE_CONTROL, "application/json; charset=utf-8"),
-        "/archive/daily/2026-12-08.json": (
-            ARCHIVE_CACHE_CONTROL,
-            "application/json; charset=utf-8",
-        ),
+        "/archive/daily/2026-12-08.json": (ARCHIVE_CACHE_CONTROL, None),
         "/archive/weekly/2026-W50.md": (
             ARCHIVE_CACHE_CONTROL,
             "text/plain; charset=utf-8",
@@ -601,7 +610,7 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
         "/en/subscribe": (HTML_CACHE_CONTROL, None),
         "/data/entries.json": (
             "public, max-age=1800, stale-while-revalidate=86400",
-            None,
+            "application/json; charset=utf-8",
         ),
     }
     cache_rules = [(pattern, headers["Cache-Control"]) for pattern, headers in blocks]
@@ -711,3 +720,136 @@ source_type = "company"
     )
     assert code == 2
     assert "站点地址无效" in capsys.readouterr().err
+
+
+def test_slices_future_stamps_and_real_source_urls(tmp_path):
+    from blog_aggregator.site import SourceInfo, SourceView
+    from blog_aggregator.syndication import build_items, write_syndication
+    from blog_aggregator.verdicts import Verdict
+
+    generated = datetime(2026, 12, 8, 12, tzinfo=timezone.utc)
+
+    class Row:
+        def __init__(self, title, url, published, source_id, first_seen):
+            self.title = title
+            self.url = url
+            self.published_at = published
+            self.source_id = source_id
+            self.first_seen_at = first_seen
+            self.filter_reason = None
+
+    def view(source_id, name, *, kind, url, homepage, upstream, source_type="company"):
+        return SourceView(
+            info=SourceInfo(
+                id=source_id,
+                name=name,
+                feed_url=url if upstream else None,
+                homepage_url=homepage,
+                source_type=source_type,
+                kind=kind,
+                has_upstream_feed=upstream,
+            ),
+            page_name=f"{source_id}.html",
+            entries=(),
+            visible_entries=(),
+            filtered_entries=(),
+            latest_published_at="",
+            last_ok_at=None,
+            last_error=None,
+            last_error_at=None,
+        )
+
+    rows = []
+    verdicts = {}
+    for index in range(201):
+        url = f"https://example.com/backend/{index}"
+        published = (generated - timedelta(minutes=index + 1)).strftime(
+            "%Y-%m-%dT%H:%M:%SZ"
+        )
+        rows.append(Row(f"Backend {index}", url, published, "backend-src", published))
+        verdicts[url] = Verdict(url, "keep", REASON, ("数据库",))
+    early = "https://example.com/ai/only"
+    rows.append(
+        Row("AI Only", early, _iso(24), "ai-src", _iso(24))
+    )
+    verdicts[early] = Verdict(early, "keep", REASON, ("AI工程",))
+    future = "https://example.com/backend/future"
+    rows.append(
+        Row(
+            "Future",
+            future,
+            "2026-12-20T00:00:00Z",
+            "backend-src",
+            "2026-12-08T09:00:00Z",
+        )
+    )
+    verdicts[future] = Verdict(future, "keep", REASON, ("数据库",))
+    crawler = "https://example.com/crawler/post"
+    rows.append(Row("Crawler", crawler, _iso(2), "crawler-src", _iso(2)))
+    verdicts[crawler] = Verdict(crawler, "keep", REASON, ("数据库",))
+
+    views = [
+        view(
+            "backend-src",
+            "Backend",
+            kind="feed",
+            url="https://example.com/backend/feed.xml",
+            homepage="https://example.com/backend/",
+            upstream=True,
+        ),
+        view(
+            "ai-src",
+            "AI",
+            kind="feed",
+            url="https://example.com/ai/feed.xml",
+            homepage="https://example.com/ai/",
+            upstream=True,
+        ),
+        view(
+            "crawler-src",
+            "Crawler",
+            kind="custom",
+            url=None,
+            homepage="https://example.com/crawler/",
+            upstream=False,
+        ),
+    ]
+    out = tmp_path / "site"
+    out.mkdir()
+    write_syndication(
+        out,
+        entries=rows,
+        verdicts=verdicts,
+        views=views,
+        generated_at=GENERATED,
+        origin=ORIGIN,
+    )
+    data = _load(out / "digest/domain/data/7d.json")
+    ai = _load(out / "digest/domain/ai/7d.json")
+    assert data["truncated"] is True
+    assert data["count"] == 200
+    assert ai["truncated"] is False
+    assert ai["count"] == 1
+    assert ai["items"][0]["id"] == early
+    fresh = _load(out / "digest/fresh.json")
+    assert fresh["newest_published_at"] <= GENERATED
+    future_row = next(item for item in data["items"] if item["id"] == future)
+    assert future_row["published_at"] == "2026-12-08T09:00:00Z"
+    daily = _load(out / "archive/daily/2026-12-08.json")
+    assert future in {item["id"] for item in daily["items"]}
+    rss = (out / "feed.xml").read_text(encoding="utf-8")
+    assert "<lastBuildDate>" in rss
+    assert "<ttl>360</ttl>" in rss
+    assert 'rel="self" type="application/rss+xml" href="https://feed.test/feed.xml"' in rss or (
+        'href="https://feed.test/feed.xml"' in rss and 'rel="self"' in rss
+    )
+    assert "https://example.com/backend/feed.xml" in rss
+    crawler_item = rss.split("https://example.com/crawler/post", 1)[1].split("</item>", 1)[0]
+    assert "<source" not in crawler_item
+    opml = (out / "opml/sources.opml").read_text(encoding="utf-8")
+    assert "https://example.com/backend/feed.xml" in opml
+    assert "crawler" not in opml.lower()
+    items = build_items(rows, verdicts, views, generated_at=generated)
+    crawler_built = next(item for item in items if item.url == crawler)
+    assert crawler_built.source_url is None
+    assert crawler_built.source_homepage == "https://example.com/crawler/"

@@ -25,27 +25,28 @@ describe("linksFor", () => {
     expect(linksFor("en", "sources", "sources/alpha-co.html").feedRss).toBe(
       "../../feed/rss/en.xml",
     );
-    expect(linksFor("zh", "subscribe", "subscribe/index.html").home).toBe(
-      "../index.html",
-    );
+    expect(linksFor("zh", "subscribe", "subscribe/index.html").home).toBe("../");
     expect(linksFor("en", "subscribe", "subscribe/index.html").sources).toBe(
-      "../sources/index.html",
+      "../sources/",
+    );
+    expect(linksFor("zh", "root", "index.html").sources).toBe("./sources/");
+    expect(linksFor("zh", "sources", "sources/alpha-co.html").home).toBe("../");
+    expect(linksFor("zh", "sources", "sources/alpha-co.html").subscribe).toBe(
+      "../subscribe/",
     );
   });
 
   test("preserves the query string on the language switch", () => {
-    expect(linksFor("zh", "root", "index.html").langSwitchHref).toBe(
-      "./en/index.html",
-    );
+    expect(linksFor("zh", "root", "index.html").langSwitchHref).toBe("./en/");
     expect(linksFor("en", "root", "browse.html").langSwitchHref).toBe(
-      "../browse.html",
+      "../browse",
     );
     expect(
       linksFor("zh", "sources", "sources/alpha-co.html").langSwitchHref,
-    ).toBe("../en/sources/alpha-co.html");
+    ).toBe("../en/sources/alpha-co");
     expect(
       linksFor("en", "sources", "sources/alpha-co.html").langSwitchHref,
-    ).toBe("../../sources/alpha-co.html");
+    ).toBe("../../sources/alpha-co");
     expect(linksFor("en", "root", "index.html").langSwitchLabel).toBe("中文");
     expect(linksFor("zh", "root", "index.html").langSwitchHreflang).toBe("en");
   });

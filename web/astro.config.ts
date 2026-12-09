@@ -38,7 +38,14 @@ export default defineConfig({
           for (const file of await htmlFiles(root)) {
             const rel = relative(root, file).split("\\").join("/");
             const html = await readFile(file, "utf8");
-            const next = relativizeHtml(html, depthFromHtmlPath(rel));
+            let next = relativizeHtml(html, depthFromHtmlPath(rel));
+            if (rel === "404.html") {
+              // 404 会被任意缺失路径复用。相对 /_astro/ 在深层 URL 上会指错，页面样式已内联。
+              next = next.replace(
+                /<link rel="stylesheet" href="[^"]*_astro\/[^"]*">/g,
+                "",
+              );
+            }
             if (next !== html) await writeFile(file, next);
           }
         },

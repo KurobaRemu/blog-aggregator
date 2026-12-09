@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 import type { DomainInfo, Lang, SubscribeLink } from "../lib/contract";
 import { domainColor } from "../lib/domainStyles";
 import { formatTemplate, isSafeHttpUrl } from "../lib/feedState";
@@ -20,6 +20,7 @@ export interface SubscribeStudioProps {
   links: SubscribeLink[];
   strings: Record<string, string>;
   jsMessages: Record<string, string>;
+  entriesNote?: string;
 }
 
 const FORMAT_SPECS: ReadonlyArray<{ id: BuilderFormat; key: string }> = [
@@ -36,6 +37,7 @@ export default function SubscribeStudio({
   links,
   strings,
   jsMessages,
+  entriesNote,
 }: SubscribeStudioProps) {
   const linksById = useMemo(() => {
     const map: Record<string, SubscribeLink> = {};
@@ -68,8 +70,16 @@ export default function SubscribeStudio({
   const quickTimer = useRef<number | null>(null);
 
   const promptText = useMemo(
-    () => buildDailyPrompt(lang, pickedDomains, promptFmt, domains, linksById),
-    [lang, pickedDomains, promptFmt, domains, linksById],
+    () =>
+      buildDailyPrompt(
+        lang,
+        pickedDomains,
+        promptFmt,
+        domains,
+        linksById,
+        entriesNote,
+      ),
+    [lang, pickedDomains, promptFmt, domains, linksById, entriesNote],
   );
 
   const fmtLabel = promptFmt === "json" ? "JSON" : "Markdown";
@@ -136,46 +146,6 @@ export default function SubscribeStudio({
     },
     [jsMessages],
   );
-
-  // Delegate clicks on all static Astro `[data-copy-text]` buttons inside `#subscribe-app`
-  useEffect(() => {
-    const root = document.getElementById("subscribe-app");
-    if (!root) return;
-
-    const timers = new WeakMap<HTMLElement, number>();
-
-    const onClick = (e: Event) => {
-      const target = e.target as HTMLElement | null;
-      const btn = target?.closest<HTMLElement>("[data-copy-text]");
-      if (!btn) return;
-      const text = btn.getAttribute("data-copy-text") ?? "";
-      const orig = btn.getAttribute("data-label-orig") ?? btn.textContent ?? "";
-      if (!btn.getAttribute("data-label-orig")) {
-        btn.setAttribute("data-label-orig", orig);
-      }
-
-      void copyToClipboard(text).then((ok) => {
-        const prev = timers.get(btn);
-        if (prev) window.clearTimeout(prev);
-        btn.textContent = ok ? `✓ ${jm("copiedBtn")}` : jm("copyFailed");
-        btn.classList.toggle("is-copied", ok);
-        announcePolite(ok ? jm("copiedBtn") : jm("copyFailed"));
-        const id = window.setTimeout(() => {
-          btn.textContent = orig;
-          btn.classList.remove("is-copied");
-        }, 1800);
-        timers.set(btn, id);
-      });
-    };
-
-    root.addEventListener("click", onClick);
-    return () => {
-      root.removeEventListener("click", onClick);
-      if (promptTimer.current) window.clearTimeout(promptTimer.current);
-      if (builderTimer.current) window.clearTimeout(builderTimer.current);
-      if (quickTimer.current) window.clearTimeout(quickTimer.current);
-    };
-  }, [jsMessages]);
 
   const quickHumanFeeds = useMemo(
     () =>

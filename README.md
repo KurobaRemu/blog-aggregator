@@ -4,7 +4,7 @@
 
 X Engineering 的列表和 RSS 都在验证页后面，订不到，这里不实现。腾讯、华为、快手不在范围内。
 
-源配置在仓库根目录的 `sources.toml`。最初 25 个源、2026-12 三批手工追加的 61 个源，以及 Tailscale、Neon，共 88 个源标 `judge_backfill = true`；OPML 导入的 247 个源标 `false`。抓取没有条数上限，也不按日期截断。某个源第一次入库的整批是存量：写入后按发布时间进首页。`judge_backfill = true` 的源会把这批存量送去 LLM 判定；标 `false` 的源不送。
+源配置在仓库根目录的 `sources.toml`，当前 369 个源。其中 130 个标 `judge_backfill = true`（最初 25 个、2026-12 手工追加，以及后来补进判定的源），239 个标 `false`。抓取没有条数上限，也不按日期截断。某个源第一次入库的整批是存量：写入后按发布时间进首页。`judge_backfill = true` 的源会把这批存量送去 LLM 判定；标 `false` 的源不送。13 个源没有上游 RSS/Atom（HTML 或 JSON API），来源页只给主页，不给 RSS 按钮。
 
 ## 安装
 
@@ -98,20 +98,20 @@ blog-aggregate build --db data/entries.db --out site
 
 可选 `--verdicts data/verdicts.jsonl` 合并本机 LLM 判定；文件不存在时按没有外部判定处理。JSONL 按 `url` 匹配，每行使用 `verdict` 或 `decision`（`keep` / `drop`），并支持 `reason`、`topics`、`model`、`prompt_version`、`input_source`，以及可选的 `title_zh`、`title_en`。`--sources PATH` 可切换源配置。
 
-输出是纯静态目录，可直接用于 GitHub Pages 或 Cloudflare Pages 的任意子路径，也可以用 `python -m http.server` 预览。根路径是中文站，`en/` 是完整英文站。全站采用纸墨极简排版（日间 `#FAF9F5` / 夜间 `#121210`，头部内联防闪烁主题脚本 + 手动日夜切换），共享根目录的 `style.<8位sha256>.css`、`app.<8位sha256>.js` 与 `data/entries.json`：
+输出是 Astro 静态目录，部署在 Cloudflare Pages 根路径。根路径是中文站，`en/` 是完整英文站。页面资源在 `/_astro/`（React 岛屿与 Tailwind），阅读索引是 `data/entries.json`。站内链接使用 Pages 的无 `.html` 地址（目录带尾斜杠）。`404.html` 让缺失路径返回 HTTP 404，而不是首页。
 
 - `index.html` 与 `en/index.html`：静态优先预渲染最新 60 篇可见文章（按日期分组，排除 `filter_reason IS NOT NULL` 与 LLM `drop`），桌面端为 236px  sticky 侧栏（8 大领域折叠手风琴 + 58 个标准标签）+ 740px 阅读流；移动端（`< 960px`）为双行吸顶导航、单行 8 领域快选条与底部滑出标签抽屉。滚动到底自动经 `IntersectionObserver` 每批追加 40 篇（附回退按钮与 `<noscript>` 提示），支持 `/` 聚焦搜索、`j`/`k`/`Enter`/`o` 键盘导航、`Esc` 复位，以及 `?q=&domain=&tag=&source=` URL 同步与语言切换参数保留。
 - 阅读视图严格降噪：全站读者视图只展示 58 个受控标准标签，不展示 1,449 个原始 RSS `categories`，也不暴露「存量」「未判定」「LLM drop」等内部运维词。
 - 标题展示：中文站里，英文原题用中文译题做主链接，并在下方附英文原题小字；原题本身是中文或尚无译文时只显示原题。英文站直接显示英文原题；中文原题显示 `title_en`，没有则回退原题。
 - `data/entries.json`：`version` 为 3，全站共享一份紧凑双语 JSON 索引（`/` 走 `./data/entries.json`，`/en/` 走 `../data/entries.json`），顶层包含 `version`、`generated_at`、`sources`、`domains`、`tags`、`entries`，只含 58 个标准标签与可见条目，不含原始分类。
-- `browse.html` 与 `en/browse.html`：轻量兼容跳转页，将既有 `?q=...&tag=...&source=...` 书签链接无损转发至同语言 `./index.html`。
+- `browse.html` 与 `en/browse.html`：轻量兼容跳转页，将既有 `?q=...&tag=...&source=...` 书签链接转发到同语言首页 `/` 或 `/en/`。
 - `sources/index.html` 与 `en/sources/index.html`：顶部内联搜索 + 分段切换「阅读目录」（默认，响应式来源卡片展示域名、最新日期、最新译题与 Top 3 标准标签）与「运维健康」（桌面表格 / `< 768px` 堆叠状态卡，展示四态新鲜度、近 90 天统计、最近成功与最近错误）。
 - `sources/<source_id>.html` 与 `en/sources/<source_id>.html`：简洁来源页头（主页 / RSS 链接、域名、可见篇数与最新日期）+ 细线分隔的文章列表；分类过滤与 LLM `drop` 条目以及抓取诊断信息折叠在页底低对比度 `<details>` 中。
-- `style.<hash>.css` 与 `app.<hash>.js`：纯原生 CSS + 零依赖 JS（仅用 `document.createElement` / `textContent` 安全渲染，外链二次校验 `^https?://`）。哈希取文件内容 SHA-256 的前 8 位；内容不变时文件名不变。
+- `/_astro/*`：Astro 构建出的样式与岛屿脚本。阅读流仍只用 `textContent` 写进 DOM，外链校验 `^https?://`。
 - `_headers`：Cloudflare Pages 缓存规则。HTML 为 5 分钟，`data/entries.json` 为 30 分钟，带哈希的 JS/CSS 为一年且 `immutable`，`icons/*` 为 7 天。订阅流、`llms.txt` 和 digest 与 HTML 同为 5 分钟；`/archive/` 下的日期归档为 1 小时。路径互不重叠，避免同一 URL 带上多条 `Cache-Control`。不在这里写 `Access-Control-Allow-Origin`。Publish 把构建目录原样镜像到 `site` 分支，这个文件会一起发布。
-- 订阅与 AI 摘要：只收录 keep。`/feed/rss/{zh,en}.xml`、`/feed/atom/{zh,en}.xml`、`/feed/json/{zh,en}.json` 是最近 7 天（最多 200 篇）的双语订阅流。`/llms.txt`、`/digest/fresh.json`、`/digest/window/48h.json` 给定时任务。8 个领域和 `company` / `individual` 另有 RSS 与 JSON Feed。日报归档 90 天，周报归档 26 周。绝对地址默认 `https://blog-aggregator.pages.dev`，可用 `--site-origin` 或 `SITE_ORIGIN` 覆盖。站内中英双语订阅与 AI 接入引导页位于 `/subscribe/` 与 `/en/subscribe/`（全站导航与页脚可直达，含 AI 每日推送 Prompt 生成器、按需订阅拼装器及接口归档速查），所展示 URL 统一来自 `blog_aggregator.syndication.subscribe_manifest()`。首页 `<head>` 有 `rel="alternate"`。
+- 订阅与 AI 摘要：只收录 keep。`/feed.xml` 与 `/feed/rss/zh.xml` 是中文 RSS，`/feed/rss/en.xml` 是英文标题。另有 Atom 与 JSON Feed。领域和来源类型先在完整 7 天窗口里过滤，再各自截到 200 篇。`/llms.txt`、`/skill/SKILL.md`、`/digest/fresh.json`（含 `snapshots.48h` 与 `snapshots.domains`）和 `/digest/window/48h.md` 给定时任务。`/opml/curated-zh.opml`、`/opml/curated-en.opml` 是站内精选，`/opml/sources.opml` 只含上游 RSS/Atom。源数量、`entries.json` 体积和 48 小时摘要的 token 估算在构建时写入 `llms.txt` 与订阅页。日报归档 90 天，周报归档 26 周。绝对地址默认 `https://blog-aggregator.pages.dev`，可用 `--site-origin` 或 `SITE_ORIGIN` 覆盖。订阅页在 `/subscribe/` 与 `/en/subscribe/`。页面 `<head>` 声明 RSS、Atom 和 JSON Feed。
 
-页面全部使用相对链接（中文站 `./style.<hash>.css`、`./app.<hash>.js`、`./data/entries.json`、`./sources/...`、`./en/index.html`；英文站 `../style.<hash>.css`、`../app.<hash>.js`、`../data/entries.json`、`../index.html`），不依赖站点根路径。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/` 目录，并删掉根目录里过期的 `*.js` / `*.css`。
+导航使用相对的干净地址（`./sources/`、`../subscribe/`、`./en/`）。`/_astro/` 资源按 HTML 文件深度改成相对路径。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/`。
 
 每个源显示最近一篇距今天数、近 90 天篇数和平均发文间隔，状态规则：
 
