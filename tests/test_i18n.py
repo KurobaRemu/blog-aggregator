@@ -1,5 +1,5 @@
 import json
-import subprocess
+import re
 from pathlib import Path
 
 from blog_aggregator.i18n import (
@@ -9,11 +9,9 @@ from blog_aggregator.i18n import (
     title_display,
 )
 from blog_aggregator.models import Entry
-from blog_aggregator.site import APP_JS, build_site
+from blog_aggregator.site import build_site
 from blog_aggregator.store import Store
 from blog_aggregator.taxonomy import CANONICAL_GROUPS
-
-from test_site import node_binary
 
 
 def test_ui_dictionaries_cover_the_same_keys() -> None:
@@ -176,12 +174,15 @@ def test_bilingual_pages_render_editorial_feed_and_preserve_query(
     assert 'lang="en"' in en_home
     assert 'data-index-url="./data/entries.json"' in zh_home
     assert 'data-index-url="../data/entries.json"' in en_home
-    assert ">EN</a>" in zh_home
+    assert re.search(r">\s*EN\s*</a>", zh_home)
     assert 'href="./en/index.html"' in zh_home
-    assert ">中文</a>" in en_home
+    assert re.search(r">\s*中文\s*</a>", en_home)
     assert 'href="../index.html"' in en_home
     assert "如何扩展 PostgreSQL" in zh_home
-    assert 'class="feed-subtitle">How We Scale PostgreSQL</div>' in zh_home
+    assert re.search(
+        r'class="feed-subtitle"[^>]*>\s*How We Scale PostgreSQL\s*</div>',
+        zh_home,
+    )
     assert "数据库内核随笔" in zh_home
     assert "Database Kernel Notes" not in zh_home
     assert "Unreviewed English Post" in zh_home
@@ -206,48 +207,3 @@ def test_bilingual_pages_render_editorial_feed_and_preserve_query(
     assert by_orig["How We Scale PostgreSQL"][1] == "如何扩展 PostgreSQL"
     assert by_orig["数据库内核随笔"][2] == "Database Kernel Notes"
     assert by_orig["Unreviewed English Post"][1] == ""
-
-    node = node_binary()
-    if node is None:
-        return
-    payload = json.dumps(entries_json, ensure_ascii=False)
-    probe = tmp_path / "probe.js"
-    probe.write_text(
-        'document.documentElement.lang = "zh-CN";\n'
-        'window.location.search = "?tag=Distributed%20Systems&q=Scale";\n'
-        + APP_JS.replace(
-            "    fetch(indexUrl)",
-            "    var PAYLOAD = "
-            + payload
-            + ";\n    fetch = function () {"
-            " return Promise.resolve({ok: true, json: function () {"
-            " return Promise.resolve(PAYLOAD); }}); };\n"
-            "    fetch(indexUrl)",
-        )
-        + r"""
-const assert = require("node:assert/strict");
-setTimeout(() => {
-  const titles = [...document.querySelectorAll("#feed-list .feed-title")]
-    .map((node) => node.textContent);
-  assert.deepEqual(titles, ["如何扩展 PostgreSQL"]);
-  const sub = document.querySelector("#feed-list .feed-subtitle");
-  assert.equal(sub.textContent, "How We Scale PostgreSQL");
-  assert.match(window.location.search, /tag=%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F/);
-  assert.match(window.location.search, /q=Scale/);
-  const href = document.getElementById("lang-switch").getAttribute("href");
-  assert.match(href, /^\.\/en\/index\.html\?/);
-  assert.match(href, /tag=%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F/);
-  assert.match(href, /q=Scale/);
-  console.log("I18N_FEED_OK");
-}, 0);
-""",
-        encoding="utf-8",
-    )
-    result_probe = subprocess.run(
-        [node, str(Path(__file__).parent / "dom_harness.js"), str(probe)],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    assert result_probe.returncode == 0, result_probe.stdout + result_probe.stderr
-    assert "I18N_FEED_OK" in result_probe.stdout

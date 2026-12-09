@@ -7,18 +7,6 @@ import shutil
 import subprocess
 from pathlib import Path
 
-RENDERERS = ("astro", "python")
-
-
-def resolve_renderer(renderer: str | None) -> str:
-    """显式参数优先，否则读 SITE_RENDERER，缺省 astro。"""
-    raw = renderer if renderer is not None else os.environ.get("SITE_RENDERER", "astro")
-    value = raw.strip().lower()
-    if value not in RENDERERS:
-        raise ValueError(f"SITE_RENDERER 无效: {raw}")
-    return value
-
-
 def _is_web_dir(path: Path) -> bool:
     if not (path / "package.json").is_file():
         return False

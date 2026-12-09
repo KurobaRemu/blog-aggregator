@@ -1206,7 +1206,7 @@ def test_judge_verdicts_drive_site_visibility(tmp_path: Path) -> None:
     assert make_entry(0).title in index
     assert "未判定" not in index
     assert "存量" not in index
-    assert 'class="date-group"' in index
+    assert "date-group" in index
     payload = json.loads(
         (out_dir / "data" / "entries.json").read_text(encoding="utf-8")
     )

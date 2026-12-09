@@ -1,7 +1,7 @@
 ---
 import SourceIcon from "./SourceIcon.astro";
 import { domainColor } from "../lib/domainStyles";
-import { formatShortDate, isSafeHttpUrl } from "../lib/feedState";
+import { formatShortDate, safeHttpHref } from "../lib/feedState";
 import { t, type Lang, type TitlePair } from "../lib/contract";
 
 interface Props {
@@ -39,7 +39,7 @@ const {
   shortDate = true,
 } = Astro.props;
 
-const safe = isSafeHttpUrl(url);
+const href = safeHttpHref(url);
 const dateDisplay = publishedDay
   ? shortDate
     ? formatShortDate(publishedDay)
@@ -54,10 +54,10 @@ const typeKey =
 <li class="feed-row">
   <div>
     {
-      safe ? (
+      href ? (
         <a
           class="feed-title"
-          href={url}
+          href={href}
           target="_blank"
           rel="noopener noreferrer"
         >

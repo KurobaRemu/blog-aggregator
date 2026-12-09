@@ -566,7 +566,7 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     headers = (out_dir / "_headers").read_text(encoding="utf-8")
     assert "access-control-allow-origin" not in headers.lower()
     blocks = _header_blocks(headers)
-    assert len(blocks) == len(syndication_header_specs()) + 14
+    assert len(blocks) == len(syndication_header_specs()) + 13
     assert len(blocks) < 100
     samples = {
         "/llms.txt": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),

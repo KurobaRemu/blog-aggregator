@@ -9,6 +9,7 @@ import {
   formatTemplate,
   hasActiveFilters,
   isSafeHttpUrl,
+  safeHttpHref,
   monogramInitial,
   parseFeedQuery,
   resolveSourceType,
@@ -118,12 +119,12 @@ export default function FeedController({
     const buildRow = (entry: EntriesV3Record): HTMLLIElement => {
       const li = el("li", "feed-row");
       const shown = entryDisplay(entry, lang);
-      const url = entry[3] || "";
+      const href = safeHttpHref(entry[3] || "");
 
       const titleWrap = el("div");
-      if (isSafeHttpUrl(url)) {
+      if (href) {
         const a = el("a", "feed-title", shown.primary);
-        a.href = url;
+        a.href = href;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         titleWrap.appendChild(a);

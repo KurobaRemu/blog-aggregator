@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* hidden 必须压过作者样式里的 display:flex，否则筛选会把该藏的行留在页面上。 */
+[hidden] {
+  display: none !important;
+}
+
 /* 1. 运行时语义变量：日间默认（Precision Technical Editorial） */
 :root {
   color-scheme: light;

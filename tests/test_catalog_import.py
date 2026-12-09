@@ -764,7 +764,7 @@ def test_build_site_renders_freshness_statuses(tmp_path):
         page = (out_dir / "sources" / f"{source_id}.html").read_text(
             encoding="utf-8"
         )
-        assert "<dt>活跃状态</dt>" in page
+        assert "活跃状态" in page
         assert status in page
 
 

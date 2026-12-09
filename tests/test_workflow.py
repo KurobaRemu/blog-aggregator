@@ -166,7 +166,7 @@ def test_publish_workflow_contract() -> None:
     assert "cache: pnpm" in text
     assert "cache-dependency-path: web/pnpm-lock.yaml" in text
     assert "pnpm --dir web install --frozen-lockfile" in text
-    assert "SITE_RENDERER: astro" in text
+    assert "SITE_RENDERER" not in text
     assert "SITE_WEB_DIR: ${{ github.workspace }}/web" in text
     assert "blog-aggregate publish" in text
     assert "--sources sources.toml" in text
@@ -281,26 +281,16 @@ def test_publish_creates_orphan_branches_then_pushes_increment(
         "sources/alpha.html",
         "sources/beta.html",
     }.issubset(set(first_site_files))
-    css_names = [
-        name
+    assert any(
+        name.startswith("_astro/") and name.endswith(".css")
         for name in first_site_files
-        if re.fullmatch(r"style\.[0-9a-f]{8}\.css", name)
-    ]
-    js_names = [
-        name
-        for name in first_site_files
-        if re.fullmatch(r"app\.[0-9a-f]{8}\.js", name)
-    ]
-    assert css_names == [css_names[0]]
-    assert js_names == [js_names[0]]
+    )
     assert "style.css" not in first_site_files
     assert "app.js" not in first_site_files
     published_home = (first_site / "index.html").read_text(encoding="utf-8")
-    assert f'href="./{css_names[0]}"' in published_home
-    assert f'src="./{js_names[0]}"' in published_home
+    assert 'href="./_astro/' in published_home
     published_headers = (first_site / "_headers").read_text(encoding="utf-8")
-    assert f"/{css_names[0]}\n" in published_headers
-    assert f"/{js_names[0]}\n" in published_headers
+    assert "/_astro/*\n" in published_headers
     assert ".blog-aggregator-data-worktree" not in first_site_files
     assert (
         git(["rev-list", "--count", "HEAD"], cwd=first_site).stdout.strip()
@@ -757,7 +747,6 @@ def test_publish_stops_before_site_sync_when_astro_build_fails(
             now="2026-12-07T02:00:00Z",
             max_workers=2,
             fetcher=fetcher_for({"alpha": [ALPHA_ONE], "beta": []}),
-            renderer="astro",
         )
     assert not (bare / "refs" / "heads" / "site").exists()
     assert not (repo / "_site" / "index.html").exists()

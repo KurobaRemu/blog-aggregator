@@ -67,7 +67,6 @@ jobs:
       # 只打告警，保留已写入的 verdicts.jsonl，不让本步骤失败。
       - name: Collect, judge, commit data and site branches
         env:
-          SITE_RENDERER: astro
           SITE_WEB_DIR: ${{ github.workspace }}/web
           JUDGE_API_KEY: ${{ secrets.JUDGE_API_KEY }}
           JUDGE_BASE_URL: https://api.deepseek.com

@@ -47,7 +47,7 @@ from blog_aggregator.syndication import normalize_origin, subscribe_manifest
 from blog_aggregator.taxonomy import CANONICAL_GROUPS, CANONICAL_TAGS, TAG_LABELS_EN
 from blog_aggregator.verdicts import Verdict, load_verdicts
 
-# 与 site_js.py 的 BATCH_SIZE 一致。只写进 contract，不改变运行时脚本。
+# 与首页每批追加条数一致。只写进 contract。
 FEED_BATCH_SIZE = 40
 
 CONTRACT_FILES = (

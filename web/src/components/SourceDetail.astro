@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import FeedRow from "./FeedRow.astro";
 import SourceIcon from "./SourceIcon.astro";
 import { freshnessStyle } from "../lib/domainStyles";
-import { formatUtcTimestamp, isSafeHttpUrl } from "../lib/feedState";
+import { formatUtcTimestamp, safeHttpHref } from "../lib/feedState";
 import {
   buildTagMaps,
   loadI18n,
@@ -46,6 +46,11 @@ const freshStatusText = fresh
 
 const filterInFeedLabel =
   lang === "en" ? "Filter in feed" : "在首页筛选此源";
+const homepageHref = safeHttpHref(source.homepage_url);
+const feedHref =
+  safeHttpHref(source.feed_url) === homepageHref
+    ? null
+    : safeHttpHref(source.feed_url);
 ---
 
 <Base
@@ -108,9 +113,9 @@ const filterInFeedLabel =
 
         <div class="flex shrink-0 flex-wrap items-center gap-2">
           {
-            isSafeHttpUrl(source.homepage_url) && (
+            homepageHref && (
               <a
-                href={source.homepage_url!}
+                href={homepageHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex h-8 items-center gap-1 rounded-md border border-line-strong bg-surface px-3 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:bg-surface-hover hover:text-ink"
@@ -120,10 +125,9 @@ const filterInFeedLabel =
             )
           }
           {
-            isSafeHttpUrl(source.feed_url) &&
-              source.feed_url !== source.homepage_url && (
+            feedHref && (
                 <a
-                  href={source.feed_url!}
+                  href={feedHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   class="inline-flex h-8 items-center gap-1 rounded-md border border-line-strong bg-surface px-3 text-[12.5px] font-medium text-ink-secondary no-underline transition-colors hover:bg-surface-hover hover:text-ink"
@@ -197,7 +201,7 @@ const filterInFeedLabel =
             <div class="border-t border-line px-4 py-3">
               <ol class="divide-y divide-line/80">
                 {source.filtered.map((entry) => {
-                  const safe = isSafeHttpUrl(entry.url);
+                  const href = safeHttpHref(entry.url);
                   const dropMeta: string[] = [];
                   if (entry.drop?.model) {
                     dropMeta.push(
@@ -222,9 +226,9 @@ const filterInFeedLabel =
                   return (
                     <li class="py-3 first:pt-1 last:pb-1">
                       <div class="text-[13.5px] font-medium text-ink-secondary">
-                        {safe ? (
+                        {href ? (
                           <a
-                            href={entry.url}
+                            href={href}
                             target="_blank"
                             rel="noopener noreferrer"
                             class="text-ink-secondary no-underline hover:text-accent hover:underline"

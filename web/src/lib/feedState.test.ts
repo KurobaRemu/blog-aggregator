@@ -7,6 +7,7 @@ import {
   formatUtcTimestamp,
   hasActiveFilters,
   isSafeHttpUrl,
+  safeHttpHref,
   monogramInitial,
   parseFeedQuery,
   resolveDomainId,
@@ -90,6 +91,16 @@ describe("isSafeHttpUrl", () => {
     expect(isSafeHttpUrl("/relative/path")).toBe(false);
     expect(isSafeHttpUrl("")).toBe(false);
     expect(isSafeHttpUrl(null)).toBe(false);
+  });
+
+  test("percent-encodes characters that would break an HTML attribute", () => {
+    expect(safeHttpHref('https://example.com/post?q=<script>&x="y"')).toBe(
+      "https://example.com/post?q=%3Cscript%3E&x=%22y%22",
+    );
+    expect(safeHttpHref("https://stripe.com/blog")).toBe(
+      "https://stripe.com/blog",
+    );
+    expect(safeHttpHref("javascript:alert(1)")).toBe(null);
   });
 });
 

@@ -75,6 +75,19 @@ export function isSafeHttpUrl(url: string | null | undefined): boolean {
   }
 }
 
+const HREF_ENCODE: Record<string, string> = {
+  "<": "%3C",
+  ">": "%3E",
+  '"': "%22",
+  "'": "%27",
+};
+
+/** http(s) 链接，并把会打断 HTML 属性的字符改成百分号编码。 */
+export function safeHttpHref(url: string | null | undefined): string | null {
+  if (!isSafeHttpUrl(url)) return null;
+  return url!.trim().replace(/[<>"']/g, (ch) => HREF_ENCODE[ch]);
+}
+
 export function norm(value: string | null | undefined): string {
   return String(value ?? "")
     .trim()

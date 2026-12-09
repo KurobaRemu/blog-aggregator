@@ -12,7 +12,7 @@ import pytest
 from blog_aggregator.catalog import Source
 from blog_aggregator.models import Entry
 from blog_aggregator.site import build_site
-from blog_aggregator.site_renderer import resolve_renderer, resolve_web_dir
+from blog_aggregator.site_renderer import resolve_web_dir
 from blog_aggregator.store import Store
 
 REPO = Path(__file__).resolve().parents[1]
@@ -56,12 +56,10 @@ def _seed(db_path: Path) -> None:
         )
 
 
-def test_default_renderer_is_astro(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.delenv("SITE_RENDERER", raising=False)
-    assert resolve_renderer(None) == "astro"
-    assert resolve_renderer("python") == "python"
-    with pytest.raises(ValueError, match="SITE_RENDERER"):
-        resolve_renderer("react")
+def test_build_site_has_no_python_renderer() -> None:
+    import inspect
+
+    assert "renderer" not in inspect.signature(build_site).parameters
 
 
 def test_web_dir_follows_cwd_not_install_location(
@@ -117,40 +115,24 @@ def test_failed_astro_build_writes_no_html(
             out,
             sources=(_source("alpha-co", "Alpha Co"),),
             now=NOW,
-            renderer="astro",
         )
     assert not (out / "index.html").exists()
     assert (web / ".generated" / "manifest.json").is_file()
 
 
-def test_astro_matches_python_data_plane(tmp_path: Path) -> None:
+def test_astro_build_matches_site_contract(tmp_path: Path) -> None:
     db_path = tmp_path / "entries.db"
     _seed(db_path)
     sources = (
         _source("alpha-co", "Alpha Co"),
         _source("beta-person", "Beta Person", "individual"),
     )
-    python_dir = tmp_path / "python"
-    astro_dir = tmp_path / "astro"
+    out_dir = tmp_path / "site"
     build_site(
         db_path,
-        python_dir,
+        out_dir,
         sources=sources,
         now=NOW,
-        renderer="python",
         site_origin="https://blog-aggregator.pages.dev",
     )
-    build_site(
-        db_path,
-        astro_dir,
-        sources=sources,
-        now=NOW,
-        renderer="astro",
-        site_origin="https://blog-aggregator.pages.dev",
-    )
-    errors = _compare().compare_dirs(python_dir, astro_dir)
-    assert errors == []
-    assert (astro_dir / "feed.xml").read_bytes() == (
-        astro_dir / "feed" / "rss" / "zh.xml"
-    ).read_bytes()
-    assert b'"reason"' not in (astro_dir / "data" / "entries.json").read_bytes()
+    assert _compare().check_site(out_dir) == []

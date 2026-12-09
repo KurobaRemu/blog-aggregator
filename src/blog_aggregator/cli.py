@@ -225,12 +225,6 @@ def main(argv: list[str] | None = None) -> int:
         metavar="URL",
         help="订阅流绝对地址的站点根；默认 https://blog-aggregator.pages.dev",
     )
-    build_parser.add_argument(
-        "--renderer",
-        choices=("astro", "python"),
-        default=None,
-        help="阅读页渲染器；默认 SITE_RENDERER 或 astro。python 用于回滚",
-    )
     _add_catalog_options(build_parser)
 
     export_parser = subparsers.add_parser(
@@ -335,12 +329,6 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         metavar="URL",
         help="订阅流绝对地址的站点根；默认 https://blog-aggregator.pages.dev",
-    )
-    publish_parser.add_argument(
-        "--renderer",
-        choices=("astro", "python"),
-        default=None,
-        help="阅读页渲染器；默认 SITE_RENDERER 或 astro。python 用于回滚",
     )
     _add_judge_client_options(publish_parser)
     _add_judge_budget_options(publish_parser)
@@ -595,7 +583,6 @@ def main(argv: list[str] | None = None) -> int:
                 args.db,
                 args.out,
                 site_origin=args.site_origin,
-                renderer=args.renderer,
                 **build_options,
             )
         except ValueError as exc:
@@ -674,7 +661,6 @@ def main(argv: list[str] | None = None) -> int:
                 judge_limit=args.judge_limit,
                 judge_max_minutes=args.judge_max_minutes,
                 site_origin=args.site_origin,
-                renderer=args.renderer,
             )
         except (PublishError, ValueError) as exc:
             print(
