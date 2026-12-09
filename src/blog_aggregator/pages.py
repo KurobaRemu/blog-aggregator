@@ -2,6 +2,8 @@
 
 import json
 import re
+from datetime import datetime, timezone
+from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
 
@@ -15,6 +17,7 @@ from blog_aggregator.dates import (
     unix_millis_to_iso,
     unix_seconds_to_iso,
 )
+from blog_aggregator.feed import parse_feed
 from blog_aggregator.models import Entry
 from blog_aggregator.net import fetch
 from blog_aggregator.textutil import clean_text
@@ -765,3 +768,242 @@ def collect_mimo(http: httpx.Client) -> list[Entry]:
     if not entries:
         raise RuntimeError("没有解析到条目")
     return entries
+
+
+THINKING_MACHINES_NAME = "Thinking Machines Lab"
+THINKING_MACHINES_ORIGIN = "https://thinkingmachines.ai"
+PRIME_INTELLECT_NAME = "Prime Intellect"
+PRIME_INTELLECT_ORIGIN = "https://www.primeintellect.ai"
+LANGFUSE_NAME = "Langfuse"
+LANGFUSE_ORIGIN = "https://langfuse.com"
+METR_NAME = "METR"
+
+_CLASS_ATTR = re.compile(r"""class=["']([^"']*)["']""", re.I)
+_HREF_ATTR = re.compile(r"""href=["']([^"']+)["']""", re.I)
+_TIME_DAY = re.compile(
+    r"""<time\b[^>]*datetime=["'](\d{4}-\d{2}-\d{2})""",
+    re.I,
+)
+_ENGLISH_DAY = re.compile(
+    r"\b([A-Za-z]{3,9})\s+(\d{1,2}),\s*(20\d{2})\b"
+)
+_METR_ARTICLE = re.compile(
+    r"^https://metr\.org/(?:blog|notes|evaluations)/[^/?#]+/?$"
+)
+
+
+def _calendar_day_is_future(published_at: str) -> bool:
+    """日期只取到 UTC 日。晚于今天的日期不入库。"""
+    day = published_at[:10]
+    if len(day) != 10 or day[4] != "-" or day[7] != "-":
+        return True
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return day > today
+
+
+def _attr(open_tag: str, pattern: re.Pattern[str]) -> str:
+    match = pattern.search(open_tag)
+    return unescape(match.group(1)).strip() if match else ""
+
+
+def _class_tokens(open_tag: str) -> set[str]:
+    return set(_attr(open_tag, _CLASS_ATTR).split())
+
+
+def _iter_anchors(html: str):
+    """按标签深度切出每个 `<a>` 的开标签和内部 HTML，避免正则跨过下一个链接。"""
+    for match in re.finditer(r"<a\b", html, re.I):
+        open_end = html.find(">", match.start())
+        if open_end < 0:
+            continue
+        open_tag = html[match.start() : open_end + 1]
+        if open_tag.rstrip().endswith("/>"):
+            continue
+        index = open_end + 1
+        depth = 1
+        while index < len(html):
+            nxt = html.find("<", index)
+            if nxt < 0:
+                break
+            if html.startswith(("</a", "</A"), nxt):
+                depth -= 1
+                if depth == 0:
+                    close = html.find(">", nxt)
+                    inner_end = close if close >= 0 else nxt
+                    yield open_tag, html[open_end + 1 : inner_end]
+                    break
+            elif re.match(r"<a\b", html[nxt : nxt + 4], re.I):
+                depth += 1
+            index = nxt + 1
+
+
+def _plain(fragment: str) -> str:
+    return clean_text(re.sub(r"<[^>]+>", " ", unescape(fragment)))
+
+
+def _published_from_card(inner: str) -> str:
+    stamp = _TIME_DAY.search(inner)
+    if stamp is not None:
+        try:
+            return calendar_day_to_iso(stamp.group(1))
+        except ValueError:
+            pass
+    visible = _ENGLISH_DAY.search(_plain(inner))
+    if visible is None:
+        return ""
+    try:
+        return english_date_to_iso(
+            f"{visible.group(1)} {visible.group(2)}, {visible.group(3)}"
+        )
+    except ValueError:
+        return ""
+
+
+def _absolute(origin: str, href: str) -> str:
+    raw = href.split("#", 1)[0].split("?", 1)[0].strip()
+    if raw.startswith(("http://", "https://")):
+        return raw
+    if not raw.startswith("/"):
+        return ""
+    return origin.rstrip("/") + raw
+
+
+def _append_dated(
+    entries: list[Entry],
+    seen: set[str],
+    *,
+    title: str,
+    url: str,
+    published_at: str,
+    source: str,
+) -> None:
+    if not title or not url or not published_at or url in seen:
+        return
+    if _calendar_day_is_future(published_at):
+        return
+    seen.add(url)
+    entries.append(
+        Entry(title=title, url=url, published_at=published_at, source=source)
+    )
+
+
+def _finish(entries: list[Entry]) -> list[Entry]:
+    if not entries:
+        raise RuntimeError("没有解析到条目")
+    return entries
+
+
+def parse_thinking_machines(body: bytes) -> list[Entry]:
+    """Connectionism 列表：`<time datetime>` 是发表日，不用页面上的 dateModified。"""
+    html = body.decode("utf-8", "replace")
+    entries: list[Entry] = []
+    seen: set[str] = set()
+    for open_tag, inner in _iter_anchors(html):
+        if "post-item-link" not in _class_tokens(open_tag):
+            continue
+        href = _attr(open_tag, _HREF_ATTR)
+        if not href.startswith("/blog/") or href.rstrip("/") == "/blog":
+            continue
+        title_match = re.search(
+            r"""<h2\b[^>]*class=["'][^"']*\bpost-title\b[^"']*["'][^>]*>(.*?)</h2>""",
+            inner,
+            re.S | re.I,
+        )
+        title = _plain(title_match.group(1)) if title_match else ""
+        _append_dated(
+            entries,
+            seen,
+            title=title,
+            url=_absolute(THINKING_MACHINES_ORIGIN, href),
+            published_at=_published_from_card(inner),
+            source=THINKING_MACHINES_NAME,
+        )
+    return _finish(entries)
+
+
+def parse_prime_intellect(body: bytes) -> list[Entry]:
+    """只收带 `rf-strip-date` 的文章卡。顶部公告条没有日期，跳过。"""
+    html = body.decode("utf-8", "replace")
+    entries: list[Entry] = []
+    seen: set[str] = set()
+    for open_tag, inner in _iter_anchors(html):
+        if "rf-strip-tile" not in _class_tokens(open_tag):
+            continue
+        href = _attr(open_tag, _HREF_ATTR)
+        if not href.startswith("/blog/") or href.rstrip("/") == "/blog":
+            continue
+        title_match = re.search(
+            r"""<span\b[^>]*class=["'][^"']*\brf-strip-title\b[^"']*["'][^>]*>(.*?)</span>""",
+            inner,
+            re.S | re.I,
+        )
+        title = _plain(title_match.group(1)) if title_match else ""
+        _append_dated(
+            entries,
+            seen,
+            title=title,
+            url=_absolute(PRIME_INTELLECT_ORIGIN, href),
+            published_at=_published_from_card(inner),
+            source=PRIME_INTELLECT_NAME,
+        )
+    return _finish(entries)
+
+
+def parse_langfuse(body: bytes) -> list[Entry]:
+    """列表卡上的英文日期。没有日期的横幅（Gateway、收购）不入库。"""
+    html = body.decode("utf-8", "replace")
+    entries: list[Entry] = []
+    seen: set[str] = set()
+    for open_tag, inner in _iter_anchors(html):
+        tokens = _class_tokens(open_tag)
+        if "group" not in tokens or "relative" not in tokens:
+            continue
+        href = _attr(open_tag, _HREF_ATTR)
+        path = href.split("?", 1)[0].split("#", 1)[0]
+        if not path.startswith("/blog/") or path.strip("/").count("/") != 1:
+            continue
+        title_match = re.search(
+            r"""<h3\b[^>]*>.*?<span\b[^>]*class=["'][^"']*\brelative\b[^"']*["'][^>]*>(.*?)</span>""",
+            inner,
+            re.S | re.I,
+        )
+        title = _plain(title_match.group(1)) if title_match else ""
+        if not title:
+            heading = re.search(r"<h3\b[^>]*>(.*?)</h3>", inner, re.S | re.I)
+            title = _plain(heading.group(1)) if heading else ""
+        _append_dated(
+            entries,
+            seen,
+            title=title,
+            url=_absolute(LANGFUSE_ORIGIN, path),
+            published_at=_published_from_card(inner),
+            source=LANGFUSE_NAME,
+        )
+    return _finish(entries)
+
+
+def parse_metr(body: bytes) -> list[Entry]:
+    """RSS 里混有论文 PDF、外部链接和产品页。只留 blog / notes / evaluations。"""
+    parsed = parse_feed(body, source_name=METR_NAME, link_base="https://metr.org/")
+    entries: list[Entry] = []
+    seen: set[str] = set()
+    for entry in parsed:
+        url = entry.url.split("#", 1)[0].split("?", 1)[0]
+        if not _METR_ARTICLE.match(url):
+            continue
+        if not entry.published_at or _calendar_day_is_future(entry.published_at):
+            continue
+        if url in seen:
+            continue
+        seen.add(url)
+        entries.append(
+            Entry(
+                title=entry.title,
+                url=url,
+                published_at=entry.published_at,
+                source=METR_NAME,
+                summary=entry.summary,
+                categories=entry.categories,
+            )
+        )
+    return _finish(entries)

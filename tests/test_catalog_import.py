@@ -159,6 +159,31 @@ ADDED_SOURCE_IDS = [
     "trail-of-bits",
     "google-project-zero",
     "claude-dev",
+    "modal",
+    "vllm",
+    "thinking-machines",
+    "prime-intellect",
+    "transformer-circuits",
+    "apple-ml",
+    "allen-ai",
+    "metr",
+    "duckdb",
+    "turso",
+    "temporal",
+    "astral",
+    "oxide",
+    "hamel-husain",
+    "murat-demirbas",
+    "qwen",
+    "google-research",
+    "mistral",
+    "sebastian-raschka",
+    "geoffrey-huntley",
+    "turbopuffer",
+    "pingcap",
+    "cilium",
+    "honeycomb",
+    "langfuse",
 ]
 # Medium / FeedBurner 是托管平台，多本博客共用主机，按路径区分。
 SHARED_PLATFORM_HOSTS = {"medium.com", "feeds.feedburner.com"}
@@ -233,6 +258,16 @@ def test_sources_toml_migrates_all_verified_sources():
     assert added_by_id["claude-dev"].kind == "feed"
     assert added_by_id["claude-dev"].source_type == "company"
     assert added_by_id["claude-dev"].judge_backfill is True
+    assert added_by_id["modal"].url == "https://modal.com/blog/atom.xml"
+    assert added_by_id["modal"].kind == "feed"
+    assert added_by_id["thinking-machines"].parser == "parse_thinking_machines"
+    assert added_by_id["prime-intellect"].parser == "parse_prime_intellect"
+    assert added_by_id["langfuse"].parser == "parse_langfuse"
+    assert added_by_id["metr"].parser == "parse_metr"
+    assert added_by_id["hamel-husain"].source_type == "individual"
+    assert added_by_id["murat-demirbas"].source_type == "individual"
+    assert added_by_id["sebastian-raschka"].source_type == "individual"
+    assert added_by_id["geoffrey-huntley"].source_type == "individual"
     assert [source.id for source in verified] == EXPECTED_IDS
     assert all(source.judge_backfill for source in verified)
     assert sum(source.judge_backfill for source in sources) == (
@@ -241,7 +276,7 @@ def test_sources_toml_migrates_all_verified_sources():
         + len(HISTORY_IMPORTED_IDS)
         + len(ADDED_SOURCE_IDS)
     )
-    assert sum(source.judge_backfill for source in sources) == 105
+    assert sum(source.judge_backfill for source in sources) == 130
     assert sum(not source.judge_backfill for source in sources) == 239
     blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
     assert len(blocks) == len(sources)
@@ -349,8 +384,8 @@ def test_sources_toml_migrates_all_verified_sources():
     assert not (set(HAND_IDS) & earlier_ids)
     assert not ({source.url for source in hand} & earlier_urls)
     assert all(source.source_type in {"company", "individual"} for source in sources)
-    assert sum(1 for s in sources if s.source_type == "company") == 180
-    assert sum(1 for s in sources if s.source_type == "individual") == 164
+    assert sum(1 for s in sources if s.source_type == "company") == 201
+    assert sum(1 for s in sources if s.source_type == "individual") == 168
 
 
 def test_load_sources_rejects_invalid_source_type(tmp_path):

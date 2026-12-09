@@ -17,9 +17,13 @@ from blog_aggregator.pages import (
     parse_baidu,
     parse_cursor,
     parse_jdcloud,
+    parse_langfuse,
     parse_linkedin,
+    parse_metr,
     parse_mimo_js,
     parse_oceanbase,
+    parse_prime_intellect,
+    parse_thinking_machines,
     parse_uber,
     parse_volcengine,
 )
@@ -68,6 +72,10 @@ PARSER_REGISTRY: dict[str, Callable[[bytes], list[Entry]]] = {
     "parse_jdcloud": parse_jdcloud,
     "parse_baidu": parse_baidu,
     "parse_mimo_js": parse_mimo_js,
+    "parse_thinking_machines": parse_thinking_machines,
+    "parse_prime_intellect": parse_prime_intellect,
+    "parse_langfuse": parse_langfuse,
+    "parse_metr": parse_metr,
 }
 
 _KIND_PARSERS: dict[str, Callable[[bytes], list[Entry]]] = {

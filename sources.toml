@@ -3464,3 +3464,261 @@ link_base = "https://claude.dev/"
 link_date = false
 judge_backfill = true
 source_type = "company"
+
+# 2025–2026 高信号源。Atom 只有 <updated> 的源（Modal、Transformer Circuits、Oxide）
+# 由 collect 的 published_parsed / updated_parsed 取条目时间，不用频道日期或 sitemap lastmod。
+# 无 RSS 的三个源走 HTML 列表卡上的 datetime / 英文日期。METR 的 feed 会滤掉 PDF 和站外链接。
+
+[[sources]]
+id = "modal"
+name = "Modal"
+kind = "feed"
+url = "https://modal.com/blog/atom.xml"
+link_base = "https://modal.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "vllm"
+name = "vLLM"
+kind = "feed"
+url = "https://vllm.ai/blog/rss.xml"
+link_base = "https://vllm.ai/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "thinking-machines"
+name = "Thinking Machines Lab"
+kind = "custom"
+url = "https://thinkingmachines.ai/blog/"
+link_base = "https://thinkingmachines.ai/"
+link_date = false
+parser = "parse_thinking_machines"
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "prime-intellect"
+name = "Prime Intellect"
+kind = "custom"
+url = "https://www.primeintellect.ai/blog"
+link_base = "https://www.primeintellect.ai/"
+link_date = false
+parser = "parse_prime_intellect"
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "transformer-circuits"
+name = "Transformer Circuits"
+kind = "feed"
+url = "https://transformer-circuits.pub/feed.xml"
+link_base = "https://transformer-circuits.pub/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "apple-ml"
+name = "Apple Machine Learning Research"
+kind = "feed"
+url = "https://machinelearning.apple.com/rss.xml"
+link_base = "https://machinelearning.apple.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "allen-ai"
+name = "Allen Institute for AI"
+kind = "feed"
+url = "https://allenai.org/rss.xml"
+link_base = "https://allenai.org/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "metr"
+name = "METR"
+kind = "custom"
+url = "https://metr.org/feed.xml"
+link_base = "https://metr.org/"
+link_date = false
+parser = "parse_metr"
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "duckdb"
+name = "DuckDB"
+kind = "feed"
+url = "https://duckdb.org/feed.xml"
+link_base = "https://duckdb.org/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "turso"
+name = "Turso"
+kind = "feed"
+url = "https://turso.tech/blog/feed.xml"
+link_base = "https://turso.tech/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "temporal"
+name = "Temporal"
+kind = "feed"
+url = "https://temporal.io/blog/feed.xml"
+link_base = "https://temporal.io/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "astral"
+name = "Astral"
+kind = "feed"
+url = "https://astral.sh/blog/rss.xml"
+link_base = "https://astral.sh/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "oxide"
+name = "Oxide"
+kind = "feed"
+url = "https://oxide.computer/blog/feed"
+link_base = "https://oxide.computer/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "hamel-husain"
+name = "Hamel Husain"
+kind = "feed"
+url = "https://hamel.dev/index.xml"
+link_base = "https://hamel.dev/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "murat-demirbas"
+name = "Murat Demirbas"
+kind = "feed"
+url = "https://muratbuffalo.blogspot.com/feeds/posts/default"
+link_base = "https://muratbuffalo.blogspot.com/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "qwen"
+name = "Qwen"
+kind = "feed"
+url = "https://qwen.ai/research/rss"
+link_base = "https://qwen.ai/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "google-research"
+name = "Google Research"
+kind = "feed"
+url = "https://research.google/blog/rss/"
+link_base = "https://research.google/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "mistral"
+name = "Mistral AI"
+kind = "feed"
+url = "https://mistral.ai/news/rss"
+link_base = "https://mistral.ai/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "sebastian-raschka"
+name = "Sebastian Raschka"
+kind = "feed"
+url = "https://magazine.sebastianraschka.com/feed"
+link_base = "https://magazine.sebastianraschka.com/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "geoffrey-huntley"
+name = "Geoffrey Huntley"
+kind = "feed"
+url = "https://ghuntley.com/rss/"
+link_base = "https://ghuntley.com/"
+link_date = false
+judge_backfill = true
+source_type = "individual"
+
+[[sources]]
+id = "turbopuffer"
+name = "turbopuffer"
+kind = "feed"
+url = "https://turbopuffer.com/blog/rss.xml"
+link_base = "https://turbopuffer.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "pingcap"
+name = "PingCAP"
+kind = "feed"
+url = "https://www.pingcap.com/feed/"
+link_base = "https://www.pingcap.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "cilium"
+name = "Cilium"
+kind = "feed"
+url = "https://cilium.io/blog/rss.xml"
+link_base = "https://cilium.io/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "honeycomb"
+name = "Honeycomb"
+kind = "feed"
+url = "https://www.honeycomb.io/rss/blog.xml"
+link_base = "https://www.honeycomb.io/"
+link_date = false
+judge_backfill = true
+source_type = "company"
+
+[[sources]]
+id = "langfuse"
+name = "Langfuse"
+kind = "custom"
+url = "https://langfuse.com/blog"
+link_base = "https://langfuse.com/"
+link_date = false
+parser = "parse_langfuse"
+judge_backfill = true
+source_type = "company"
