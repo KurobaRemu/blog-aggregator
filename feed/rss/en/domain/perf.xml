@@ -93,6 +93,20 @@
       <source url="https://shopify.engineering/">Shopify Engineering</source>
     </item>
     <item>
+      <title>Reprogramming kernels for Rubin</title>
+      <link>https://modal.com/blog/reprogramming-rubin</link>
+      <guid isPermaLink="true">https://modal.com/blog/reprogramming-rubin</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>深入分析 Rubin GPU 内核编程的硬件特性、die locality 与 megakernel 同步机制，属于有工程细节的 AI 基础设施性能优化文章。</description>
+      <dc:creator>Modal</dc:creator>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://modal.com/">Modal</source>
+    </item>
+    <item>
       <title>Correct Software II: What Went Wrong</title>
       <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
       <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
@@ -206,6 +220,48 @@
       <category>infra</category>
       <category>perf</category>
       <source url="https://aws.amazon.com/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>Incident Report: Ingestion Outage</title>
+      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Honeycomb 官方 SRE 撰写的深度事故复盘，详述 Kafka 优化导致摄入服务雪崩的因果链、过载管理与响应取舍，具备可迁移的工程经验。</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category>Capacity &amp; HA</category>
+      <category>infra</category>
+      <category>perf</category>
+      <source url="https://www.honeycomb.io/">Honeycomb</source>
+    </item>
+    <item>
+      <title>MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving</title>
+      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>深入讲解 vLLM-Omni 中混合分辨率扩散请求的 chunk 批处理设计与实测取舍，属于 AI 工程性能优化实践。</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>LLM</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://vllm.ai/">vLLM</source>
+    </item>
+    <item>
+      <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
+      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>深入剖析 vLLM 睡眠态 GPU 显存回收的工程细节，含逐项优化、取舍与实测数据，属可迁移的系统性能实践。</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>Performance</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://vllm.ai/">vLLM</source>
     </item>
     <item>
       <title>How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</title>
@@ -410,6 +466,20 @@
       <source url="https://sitepoint.com">SitePoint</source>
     </item>
     <item>
+      <title>Qwen4-35B-A3B on vLLM: Day-0 Support</title>
+      <link>https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>vLLM 官方博客深入讲解 Qwen4 模型在 vLLM 上的架构适配、NVFP4 稀疏注意力、主机内存 N-gram 表、MTP 投机解码与零误差 RL 等工程细节，属于有取舍分析的 AI 工程实践。</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://vllm.ai/">vLLM</source>
+    </item>
+    <item>
       <title>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</title>
       <link>https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
       <guid isPermaLink="true">https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</guid>
@@ -467,6 +537,34 @@
       <source url="https://www.databricks.com/">Databricks Blog</source>
     </item>
     <item>
+      <title>Our setup for observing, testing, and shipping the Langfuse skill</title>
+      <link>https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章详细介绍了 Langfuse 团队为 AI Agent skill 构建的可观测性、测试与发布闭环，包含分布式 skill 的评估取舍和工程实践，属于有深度的 AI 工程内容。</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Observability</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://langfuse.com/">Langfuse</source>
+    </item>
+    <item>
+      <title>FastFrames: Video Generation at Interactive Latency</title>
+      <link>https://machinelearning.apple.com/research/fastframes-video-generation</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/fastframes-video-generation</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>该文是 Apple 的 AI 工程论文，深入剖析视频扩散模型推理流水线的延迟瓶颈，并给出可迁移的工程优化取舍，属于有技术细节的 AI 工程实践。</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>LLM</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://machinelearning.apple.com/">Apple Machine Learning Research</source>
+    </item>
+    <item>
       <title>How Uber Validates Failover Resilience In Production</title>
       <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
       <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
@@ -522,6 +620,21 @@
       <category>perf</category>
       <category>ai</category>
       <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Agents &amp; Findings: How Honeycomb Uses Goal Agents to Keep Honeycomb Healthy</title>
+      <link>https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Honeycomb 工程团队详述生产环境中 AI SRE Agent 的设计与真实案例，涵盖遥测数据质量、慢速延迟趋势发现和 LLM token 缓存成本优化，具备可迁移的工程取舍细节。</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>AI Agent</category>
+      <category>Observability</category>
+      <category>SRE</category>
+      <category>infra</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://www.honeycomb.io/">Honeycomb</source>
     </item>
     <item>
       <title>Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests</title>

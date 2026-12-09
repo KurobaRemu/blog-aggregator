@@ -1,8 +1,8 @@
 # 工程博客聚合 · 日报 · 2026-12-09
 
-生成时间：2026-12-09T00:33:30Z（北京时间 2026-12-09 08:33）
-篇数：14
-snapshot_id：b8c83285c30c7a4c
+生成时间：2026-12-09T05:35:04Z（北京时间 2026-12-09 13:35）
+篇数：15
+snapshot_id：2a34bb16b597de73
 
 ## 第一部分：像考试一样给分析型 Agent 打分
 - 来源：Grab（company）
@@ -21,6 +21,15 @@ snapshot_id：b8c83285c30c7a4c
 - 链接：https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing
 - 原题：Spark is now the best engine for batch and real-time processing
 - 编辑理由：Databricks 工程博客深入讲解 Spark 实时模式的架构改进、异步进度跟踪与基准测试对比，包含延迟优化细节和取舍分析，属于有技术深度的流处理工程文章。
+
+## 全球模型，本地河流：我们与 WMO 的洪水预报试点
+- 来源：Google Research（company）
+- 时间：2026-12-08T22:34:04Z（北京时间 2026-12-09 06:34）
+- 标签：AI工程, 机器学习, LLM
+- 领域：ai
+- 链接：https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/
+- 原题：Global models, local rivers: our flood forecasting pilot with the WMO
+- 编辑理由：文章详细介绍了 Google 与 WMO 合作的洪水预报试点，包含 LSTM 模型设计、跨流域泛化评估与本地观测增益的工程取舍分析，属于有深度的 AI 工程实践。
 
 ## Google 弄坏了自家的硬件安全密钥吗？
 - 来源：Kyle Kingsbury（individual）

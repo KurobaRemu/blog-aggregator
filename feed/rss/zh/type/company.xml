@@ -50,6 +50,19 @@
       <source url="https://www.databricks.com/">Databricks Blog</source>
     </item>
     <item>
+      <title>全球模型，本地河流：我们与 WMO 的洪水预报试点</title>
+      <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
+      <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:34:04 GMT</pubDate>
+      <description>文章详细介绍了 Google 与 WMO 合作的洪水预报试点，包含 LSTM 模型设计、跨流域泛化评估与本地观测增益的工程取舍分析，属于有深度的 AI 工程实践。</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://research.google/">Google Research</source>
+    </item>
+    <item>
       <title>SQL：供应链扫描器迎来续集</title>
       <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
@@ -287,6 +300,33 @@
       <source url="https://medium.com/expedia-group-tech">Expedia</source>
     </item>
     <item>
+      <title>我们的 PR 每 45 天翻一番，代码审查是如何跟上的</title>
+      <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>文章深入介绍了 Anthropic 如何用确定性审批策略、基于真实事故/回滚构建的评测集和 AI 代码审查来应对 PR 数量指数增长，包含可迁移的工程取舍与数据驱动实践。</description>
+      <dc:creator>claude.dev Blog</dc:creator>
+      <category>CI/CD</category>
+      <category>软件工程</category>
+      <category>AI工程</category>
+      <category>ai</category>
+      <category>eng</category>
+      <source url="https://claude.dev/">claude.dev Blog</source>
+    </item>
+    <item>
+      <title>解除 agent harness 的束缚</title>
+      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>文章深入分析了 agent harness 的常见反模式，并给出成本与性能的量化对比和可迁移的设计取舍，属于 AI 工程实践。</description>
+      <dc:creator>claude.dev Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://claude.dev/">claude.dev Blog</source>
+    </item>
+    <item>
       <title>基于 500+ 合并修复构建的补丁工作手册</title>
       <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</link>
       <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</guid>
@@ -327,6 +367,48 @@
       <category>infra</category>
       <category>ai</category>
       <source url="https://www.wix.engineering/">Wix Engineering</source>
+    </item>
+    <item>
+      <title>SPECTER3：面向科学搜索与专利检索的嵌入模型</title>
+      <link>https://allenai.org/blog/specter3</link>
+      <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Ai2 官方技术博客，详细说明了科学文献与专利检索嵌入模型的架构演进、训练目标、数据来源与模型选型取舍，属于有深入细节的 AI 工程文章。</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>搜索与索引</category>
+      <category>LLM</category>
+      <category>data</category>
+      <category>ai</category>
+      <source url="https://allenai.org/">Allen Institute for AI</source>
+    </item>
+    <item>
+      <title>DuckDB 的第三方扩展仓库</title>
+      <link>https://duckdb.org/2026/12/08/create-extension-repository.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/08/create-extension-repository.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章深入讲解了 DuckDB 第三方扩展仓库的签名信任模型、元数据格式与验证流程，属于有技术细节的设计说明。</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>数据库</category>
+      <category>安全</category>
+      <category>软件工程</category>
+      <category>data</category>
+      <category>eng</category>
+      <source url="https://duckdb.org/">DuckDB</source>
+    </item>
+    <item>
+      <title>为 Rubin 重新编程内核</title>
+      <link>https://modal.com/blog/reprogramming-rubin</link>
+      <guid isPermaLink="true">https://modal.com/blog/reprogramming-rubin</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>深入分析 Rubin GPU 内核编程的硬件特性、die locality 与 megakernel 同步机制，属于有工程细节的 AI 基础设施性能优化文章。</description>
+      <dc:creator>Modal</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://modal.com/">Modal</source>
     </item>
     <item>
       <title>Agent 可见性检查：一份免费的 10 项扫描，展示 ChatGPT 和 Claude Code 如何读取你的网站</title>
@@ -643,6 +725,20 @@
       <source url="https://www.databricks.com/">Databricks Blog</source>
     </item>
     <item>
+      <title>事故报告：数据摄入服务中断</title>
+      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Honeycomb 官方 SRE 撰写的深度事故复盘，详述 Kafka 优化导致摄入服务雪崩的因果链、过载管理与响应取舍，具备可迁移的工程经验。</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category>容量与高可用</category>
+      <category>infra</category>
+      <category>perf</category>
+      <source url="https://www.honeycomb.io/">Honeycomb</source>
+    </item>
+    <item>
       <title>工单系统对 agent 的惊人有效性</title>
       <link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
       <guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
@@ -655,6 +751,104 @@
       <category>backend</category>
       <category>ai</category>
       <source url="https://www.langchain.com/">LangChain</source>
+    </item>
+    <item>
+      <title>介绍 Vernier：学习地形如何塑造高分辨率地表天气的新模型</title>
+      <link>https://allenai.org/blog/weather-downscaling</link>
+      <guid isPermaLink="true">https://allenai.org/blog/weather-downscaling</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+      <description>文章详细介绍了 Vernier 模型如何利用卫星嵌入和气象站观测实现 100 米级降尺度预报，包含模型设计、训练方法、物理降尺度器与评估结果，属于有深入技术细节的 AI 工程实践。</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://allenai.org/">Allen Institute for AI</source>
+    </item>
+    <item>
+      <title>当 Agent 写代码时，组件 API 更加重要</title>
+      <link>https://langfuse.com/blog/2026-11-20-design-system</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-11-20-design-system</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章深入讨论了面向 AI Agent 编码场景的组件 API 设计取舍，包含具体代码示例与设计原则，属于可迁移的前端工程实践经验。</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>前端工程</category>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category>ai</category>
+      <category>frontend</category>
+      <category>eng</category>
+      <source url="https://langfuse.com/">Langfuse</source>
+    </item>
+    <item>
+      <title>将评分标准作为开放式生成的特权信息</title>
+      <link>https://machinelearning.apple.com/research/rubrics-privileged-information</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/rubrics-privileged-information</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Apple 的 LLM 训练研究论文，提出用 rubric 作为特权信息做在线自蒸馏，并给出多模型对比与量化收益，属于有细节的 AI 工程方法。</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>ai</category>
+      <source url="https://machinelearning.apple.com/">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>我们在 Turso 上运行 Cognee agent memory 的经验</title>
+      <link>https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso</link>
+      <guid isPermaLink="true">https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章深入记录了将四类存储迁移到 Turso 引擎的适配细节、WAL/MVCC 写入行为与引擎限制，属于有取舍分析和可迁移经验的工程实践。</description>
+      <dc:creator>Turso</dc:creator>
+      <category>数据库</category>
+      <category>AI Agent</category>
+      <category>Python</category>
+      <category>data</category>
+      <category>ai</category>
+      <category>lang</category>
+      <source url="https://turso.tech/">Turso</source>
+    </item>
+    <item>
+      <title>vLLM-Omni 中的 MixFusion：面向扩散服务混合分辨率批处理</title>
+      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>深入讲解 vLLM-Omni 中混合分辨率扩散请求的 chunk 批处理设计与实测取舍，属于 AI 工程性能优化实践。</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://vllm.ai/">vLLM</source>
+    </item>
+    <item>
+      <title>vLLM Sleep 现在把整块 GPU 交给训练器，仅剩 3 MiB</title>
+      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>深入剖析 vLLM 睡眠态 GPU 显存回收的工程细节，含逐项优化、取舍与实测数据，属可迁移的系统性能实践。</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://vllm.ai/">vLLM</source>
+    </item>
+    <item>
+      <title>将全球 GPU 算力编织成一张网络</title>
+      <link>https://www.primeintellect.ai/blog/prime-edge</link>
+      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章深入剖析了跨云 GPU 集群组网的工程取舍，涵盖反向隧道、无状态对称拓扑、预热连接与流量调度等架构细节，属于可迁移的基础设施设计经验。</description>
+      <dc:creator>Prime Intellect</dc:creator>
+      <category>网络与协议</category>
+      <category>分布式系统</category>
+      <category>平台工程</category>
+      <category>backend</category>
+      <category>infra</category>
+      <source url="https://www.primeintellect.ai/">Prime Intellect</source>
     </item>
     <item>
       <title>面向所有人的 Harness 适配器，现已推出！</title>
@@ -822,6 +1016,32 @@
       <source url="https://sitepoint.com">SitePoint</source>
     </item>
     <item>
+      <title>OpenAI 困惑度出现趋势断裂，但 ECI 与 MCI 等 agentic 能力指标未见此现象：模型利用多输出 token 的能力差异或可解释</title>
+      <link>https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+      <description>METR 的研究笔记，深入分析模型能力指标与困惑度趋势背离的原因，提出按 token 内与跨 token 能力拆分的量化模型，属于有技术细节的 AI 工程分析。</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category>ai</category>
+      <source url="https://metr.org/">METR</source>
+    </item>
+    <item>
+      <title>CoRe：联合学习用于理解与生成的上下文表征</title>
+      <link>https://machinelearning.apple.com/research/core-contextual-representations</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/core-contextual-representations</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Apple 的机器学习研究论文，提出理解与生成共享同一连续表征的联合训练方法，并给出参数量、数据集、FID 与消融对比等具体工程细节，属于可迁移的 AI 工程实践。</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://machinelearning.apple.com/">Apple Machine Learning Research</source>
+    </item>
+    <item>
       <title>少发送的艺术：在不破坏客户端的前提下缩减移动端 API 载荷</title>
       <link>https://engineering.grab.com/art-of-sending-less</link>
       <guid isPermaLink="true">https://engineering.grab.com/art-of-sending-less</guid>
@@ -918,6 +1138,19 @@
       <category>backend</category>
       <category>eng</category>
       <source url="https://cloud.google.com/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Commitment tuning：无需标注推理过程训练推理模型</title>
+      <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
+      <guid isPermaLink="true">https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:05:12 GMT</pubDate>
+      <description>Google Research 提出的统一 SFT 与 RLVR 的训练损失族，含理论推导与冷启动/噪声鲁棒性取舍分析，属 AI 工程深度内容。</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category>ai</category>
+      <source url="https://research.google/">Google Research</source>
     </item>
     <item>
       <title>使用 NVIDIA Tensor Flop Utilization 大规模衡量 GPU 计算效率</title>
@@ -1109,6 +1342,20 @@
       <category>data</category>
       <category>ai</category>
       <source url="https://sitepoint.com">SitePoint</source>
+    </item>
+    <item>
+      <title>vLLM 上的 Qwen4-35B-A3B：Day-0 支持</title>
+      <link>https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>vLLM 官方博客深入讲解 Qwen4 模型在 vLLM 上的架构适配、NVFP4 稀疏注意力、主机内存 N-gram 表、MTP 投机解码与零误差 RL 等工程细节，属于有取舍分析的 AI 工程实践。</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://vllm.ai/">vLLM</source>
     </item>
     <item>
       <title>在 vibe coding 时代，软件的意义是什么？</title>
@@ -1405,6 +1652,19 @@
       <source url="https://sitepoint.com">SitePoint</source>
     </item>
     <item>
+      <title>Molmo 3：为开放视觉语言模型引入 3D 理解与定位能力</title>
+      <link>https://allenai.org/blog/molmo3</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Ai2 官方技术博客，详述 Molmo 3 的 3D 空间理解架构、指向与分割机制、两阶段训练及 11 个新数据集构建方法，具备可迁移的工程细节。</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://allenai.org/">Allen Institute for AI</source>
+    </item>
+    <item>
       <title>Vercel 对 NSA 后量子密码指南的响应</title>
       <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
       <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
@@ -1431,6 +1691,98 @@
       <category>lang</category>
       <category>eng</category>
       <source url="http://blog.arkency.com/">Arkency</source>
+    </item>
+    <item>
+      <title>我们用于观测、测试和发布 Langfuse skill 的配置</title>
+      <link>https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章详细介绍了 Langfuse 团队为 AI Agent skill 构建的可观测性、测试与发布闭环，包含分布式 skill 的评估取舍和工程实践，属于有深度的 AI 工程内容。</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://langfuse.com/">Langfuse</source>
+    </item>
+    <item>
+      <title>FastFrames：交互级延迟的视频生成</title>
+      <link>https://machinelearning.apple.com/research/fastframes-video-generation</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/fastframes-video-generation</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>该文是 Apple 的 AI 工程论文，深入剖析视频扩散模型推理流水线的延迟瓶颈，并给出可迁移的工程优化取舍，属于有技术细节的 AI 工程实践。</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://machinelearning.apple.com/">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>HyperTransport：T2I 生成模型的摊销式条件控制</title>
+      <link>https://machinelearning.apple.com/research/hypertransport-amortized-conditioning</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/hypertransport-amortized-conditioning</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Apple 的 NeurIPS 论文，提出用超网络摊销激活引导成本，实现 T2I 模型的连续可控调节，含最优传输损失与多模型实验对比，属有深度的 AI 工程研究。</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://machinelearning.apple.com/">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>关键点：面向免训练指代分割的信息性点选择</title>
+      <link>https://machinelearning.apple.com/research/informative-point-selection</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/informative-point-selection</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NeurIPS 论文，提出无需训练的点提示选择方法，融合视觉线索与冻结 VLM 验证，并给出多数据集量化增益，属于有技术细节的 AI 工程研究。</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>ai</category>
+      <source url="https://machinelearning.apple.com/">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>统计最优且近线性时间的假设选择</title>
+      <link>https://machinelearning.apple.com/research/optimal-hypothesis-selection</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/optimal-hypothesis-selection</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Apple 研究论文，给出假设选择问题的统计最优、近线性时间学习算法，含样本复杂度与 oracle 复杂度的具体理论分析，属于有深入技术细节的机器学习工程研究。</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>机器学习</category>
+      <category>AI工程</category>
+      <category>ai</category>
+      <source url="https://machinelearning.apple.com/">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Kepler 如何在 Modal 上构建模型工厂，读取企业文档中的每一个数字</title>
+      <link>https://modal.com/blog/kepler-case-study</link>
+      <guid isPermaLink="true">https://modal.com/blog/kepler-case-study</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>案例研究深入介绍了模型工厂的架构取舍，包括确定性抽取与前沿模型分工、可移植模型制品、Modal 上的分布式训练与推理流水线，具备可迁移的工程细节。</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category>ai</category>
+      <source url="https://modal.com/">Modal</source>
+    </item>
+    <item>
+      <title>可解释性团队优先级更新</title>
+      <link>https://transformer-circuits.pub/2026/priorities-update/index.html</link>
+      <guid isPermaLink="true">https://transformer-circuits.pub/2026/priorities-update/index.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic 可解释性团队详述研究优先级调整，涉及白盒监控、激活解码、机制定位等 AI 安全工程取舍，技术细节深入。</description>
+      <dc:creator>Transformer Circuits</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category>ai</category>
+      <category>eng</category>
+      <source url="https://transformer-circuits.pub/">Transformer Circuits</source>
     </item>
     <item>
       <title>Android 17 QPR2 已在 AOSP 上线</title>
@@ -1639,6 +1991,21 @@
       <source url="https://shopify.engineering/">Shopify Engineering</source>
     </item>
     <item>
+      <title>Agents 与 Findings：Honeycomb 如何用 Goal Agents 保持自身系统健康</title>
+      <link>https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/agents-findings-goal-agents-keep-honeycomb-healthy</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Honeycomb 工程团队详述生产环境中 AI SRE Agent 的设计与真实案例，涵盖遥测数据质量、慢速延迟趋势发现和 LLM token 缓存成本优化，具备可迁移的工程取舍细节。</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category>SRE</category>
+      <category>infra</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://www.honeycomb.io/">Honeycomb</source>
+    </item>
+    <item>
       <title>雨所见：一座定格在一秒中的城市，在浏览器中实时绘制</title>
       <link>https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/</guid>
@@ -1692,6 +2059,19 @@
       <source url="https://blog.jetbrains.com/kotlin/">Kotlin</source>
     </item>
     <item>
+      <title>Keyrings 与 TextOrca：保多样性、无失真的水印及更强检测器，并在投机解码下服务</title>
+      <link>https://mistral.ai/news/keyrings-textorca-watermark/</link>
+      <guid isPermaLink="true">https://mistral.ai/news/keyrings-textorca-watermark/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:46:44 GMT</pubDate>
+      <description>Mistral 官方技术博客，深入讲解无失真 LLM 水印的采样机制、检测器统计设计与投机解码下的服务效率，含取舍分析和实验对比，属 AI 工程深度内容。</description>
+      <dc:creator>Mistral AI</dc:creator>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>ai</category>
+      <source url="https://mistral.ai/">Mistral AI</source>
+    </item>
+    <item>
       <title>在 Neon 上构建软件工厂</title>
       <link>https://neon.com/blog/building-a-software-factory-on-neon</link>
       <guid isPermaLink="true">https://neon.com/blog/building-a-software-factory-on-neon</guid>
@@ -1721,6 +2101,19 @@
       <source url="https://sitepoint.com">SitePoint</source>
     </item>
     <item>
+      <title>推出 MolmoWeb 2：用强化学习推进开放视觉网页 Agent</title>
+      <link>https://allenai.org/blog/molmoweb2</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmoweb2</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Ai2 公开的视觉网页 Agent 技术报告，详述异步 RL 训练、数据构建与安全训练等工程细节，具备可迁移的实践经验。</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://allenai.org/">Allen Institute for AI</source>
+    </item>
+    <item>
       <title>向价值链上游迈进：Docusign CTO 如何衡量 AI 影响并为弃用而设计</title>
       <link>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</link>
       <guid isPermaLink="true">https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</guid>
@@ -1732,20 +2125,6 @@
       <category>perf</category>
       <category>ai</category>
       <source url="https://stackoverflow.blog/engineering/">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Genentech 如何借助 AI Agent 与 ClickHouse Cloud 上的基因组数据扩展癌症靶点评估</title>
-      <link>https://clickhouse.com/blog/genentech-ai-agents-clickhouse</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/genentech-ai-agents-clickhouse</guid>
-      <pubDate>Wed, 02 Dec 2026 04:45:00 GMT</pubDate>
-      <description>文章深入介绍了 Genentech 基于 ClickHouse 和 MCP 构建 AI Agent 查询基因组数据的工程架构与性能取舍，属于有技术细节的 AI 工程实践。</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>AI Agent</category>
-      <category>数据库</category>
-      <category>AI工程</category>
-      <category>data</category>
-      <category>ai</category>
-      <source url="https://clickhouse.com/">ClickHouse</source>
     </item>
   </channel>
 </rss>
