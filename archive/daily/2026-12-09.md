@@ -1,8 +1,17 @@
 # 工程博客聚合 · 日报 · 2026-12-09
 
 生成时间：2026-12-09T00:33:30Z（北京时间 2026-12-09 08:33）
-篇数：12
-snapshot_id：f35b14b8f16e78bc
+篇数：14
+snapshot_id：b8c83285c30c7a4c
+
+## 第一部分：像考试一样给分析型 Agent 打分
+- 来源：Grab（company）
+- 时间：2026-12-09T00:00:00Z（北京时间 2026-12-09 08:00）
+- 标签：AI工程, AI Agent, 测试工程
+- 领域：ai, eng
+- 链接：https://engineering.grab.com/part-1-grading-an-analytics-agent
+- 原题：Part 1: Grading an analytics agent like an exam
+- 编辑理由：Grab 工程团队详细介绍了分析型 AI Agent 的评测体系设计，包括 golden dataset 规范、失败归因路由和人工审核防过拟合，属于有深入细节的 AI 工程实践。
 
 ## Spark 现已成为批处理与实时处理的最佳引擎
 - 来源：Databricks Blog（company）
@@ -39,6 +48,15 @@ snapshot_id：f35b14b8f16e78bc
 - 链接：https://huggingface.co/blog/allenai/specter3
 - 原题：SPECTER3: Embeddings for scientific search and patent retrieval
 - 编辑理由：介绍科学检索与专利检索嵌入模型家族的设计、训练方法与工程取舍，含长上下文、任务指令、压缩感知目标等技术细节。
+
+## Cogent Security 如何用 LangSmith 打造首个 AI 原生网络防御工厂
+- 来源：LangChain（company）
+- 时间：2026-12-08T19:32:12Z（北京时间 2026-12-09 03:32）
+- 标签：AI工程, AI Agent, 可观测性
+- 领域：perf, ai
+- 链接：https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith
+- 原题：how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith
+- 编辑理由：文章深入介绍了 AI 安全平台如何用 LangSmith 做 agent 可观测性与分层评估，包含 trace 规模、上下文引擎架构和 eval 循环等工程细节，属于可迁移的 AI 工程实践。
 
 ## 构建持久化 Agent
 - 来源：LangChain（company）
