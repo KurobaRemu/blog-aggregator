@@ -109,7 +109,7 @@ blog-aggregate build --db data/entries.db --out site
 - `sources/<source_id>.html` 与 `en/sources/<source_id>.html`：简洁来源页头（主页 / RSS 链接、域名、可见篇数与最新日期）+ 细线分隔的文章列表；分类过滤与 LLM `drop` 条目以及抓取诊断信息折叠在页底低对比度 `<details>` 中。
 - `/_astro/*`：Astro 构建出的样式与岛屿脚本。阅读流仍只用 `textContent` 写进 DOM，外链校验 `^https?://`。
 - `_headers`：Cloudflare Pages 缓存规则。HTML 为 5 分钟，`data/entries.json` 为 30 分钟，带哈希的 JS/CSS 为一年且 `immutable`，`icons/*` 为 7 天。订阅流、`llms.txt` 和 digest 与 HTML 同为 5 分钟；`/archive/` 下的日期归档为 1 小时。路径互不重叠，避免同一 URL 带上多条 `Cache-Control`。不在这里写 `Access-Control-Allow-Origin`。Publish 把构建目录原样镜像到 `site` 分支，这个文件会一起发布。
-- 订阅与 AI 摘要：只收录 keep。`/feed.xml` 与 `/feed/rss/zh.xml` 是中文 RSS，`/feed/rss/en.xml` 是英文标题。另有 Atom 与 JSON Feed。领域和来源类型先在完整 7 天窗口里过滤，再各自截到 200 篇。`/llms.txt`、`/skill/SKILL.md`、`/digest/fresh.json`（含 `snapshots.48h` 与 `snapshots.domains`）和 `/digest/window/48h.md` 给定时任务。`/opml/curated-zh.opml`、`/opml/curated-en.opml` 是站内精选，`/opml/sources.opml` 只含上游 RSS/Atom。源数量、`entries.json` 体积和 48 小时摘要的 token 估算在构建时写入 `llms.txt` 与订阅页。日报归档 90 天，周报归档 26 周。绝对地址默认 `https://blog-aggregator.pages.dev`，可用 `--site-origin` 或 `SITE_ORIGIN` 覆盖。订阅页在 `/subscribe/` 与 `/en/subscribe/`。页面 `<head>` 声明 RSS、Atom 和 JSON Feed。
+- 订阅与 AI 摘要：只收录 keep。`/feed.xml` 与 `/feed/rss/zh.xml` 是中文 RSS，`/feed/rss/en.xml` 是英文标题与英文说明。另有 Atom 与 JSON Feed。领域、来源类型和 58 个标准标签先在完整 7 天窗口里过滤，再各自截到 200 篇。`/llms.txt`、`/skill/SKILL.md`、`/digest/fresh.json`（含 `snapshots.48h` 与 `snapshots.domains`）和 `/digest/window/48h.md` 给定时任务；英文对应 `48h.en.md`、`/daily/latest.en.md`、`/weekly/latest.en.md`。`/opml/curated-zh.opml` 与 `/opml/curated-en.opml` 只含 8 个互斥主领域 RSS，每篇文章只出现一次。`/opml/sources.opml` 与 `/opml/sources-en.opml` 只含上游 RSS/Atom。源数量、`entries.json` 体积和 48 小时摘要的 token 估算在构建时写入 `llms.txt` 与订阅页。日报归档 90 天，周报归档 26 周，中英文 Markdown 都有。绝对地址默认 `https://blog-aggregator.pages.dev`，可用 `--site-origin` 或 `SITE_ORIGIN` 覆盖。订阅页在 `/subscribe/` 与 `/en/subscribe/`。页面 `<head>` 声明 RSS、Atom 和 JSON Feed。
 
 导航使用相对的干净地址（`./sources/`、`../subscribe/`、`./en/`）。`/_astro/` 资源按 HTML 文件深度改成相对路径。构建时会清除输出目录和 `en/` 下残留的 `tags/` 与 `categories/`。
 
@@ -128,7 +128,7 @@ LLM 判定队列通过 `Store.judge_candidates(sources)` 排除分类过滤、�
 
 `deepseek-flash` 默认会思考。Publish 使用的配置会带上 `thinking: {"type": "disabled"}`，让 512 个生成 token 留给判定 JSON。本机 magpie 不传这个字段。
 
-每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。提示词版本是 `v3`：`topics` 必须从 `taxonomy.py` 的 58 个标准标签里原样选择，别名会归一，全不在词表内则整条重试。非中文原题同时给 `title_zh`，中文原题给 `title_en`；译文为空或非法时丢掉译文，保留判定。续判按 `url`，不因提示词版本变化重判已有记录。
+每条先抓原文正文；抓取、HTTP 或解码失败时退回标题、摘要和分类，并在结果中记 `input_source=feed`。正文最多送入 6000 字符。提示词版本是 `v4`：`topics` 必须从 `taxonomy.py` 的 58 个标准标签里原样选择，别名会归一，全不在词表内则整条重试。非中文原题同时给 `title_zh`，中文原题给 `title_en`；可选 `reason_en` 是一句英文编辑说明。译文或英文说明为空、过长或语言不对时丢掉该字段，保留判定。判定写在 `verdicts.jsonl`，不进 SQLite。续判按 `url`，不因提示词版本变化重判已有记录。英文 Feed 和 `.en.md` 优先用 `reason_en`；历史记录没有该字段时，使用清洗后的非中文原文摘录，否则用来源、领域和标签组成英文说明，不把中文 `reason` 写入英文正文。
 
 本地文件模式：
 
@@ -154,7 +154,7 @@ blog-aggregate judge \
 可用参数还有 `--model`、`--base-url`、`--api-key`、`--max-tokens`、`--disable-thinking`、`--concurrency`、`--judge-limit`、`--judge-max-minutes`、`--remote`、`--branch`。`judge` 与 `publish --judge` 都不传这两个上限时一次判完当前队列。传入后按发布时间从新到旧取前 N 条，或在时间预算到达后停止派发；在途请求会跑完，成功结果照常写入。每条成功结果立即追加并 flush 到 JSONL：
 
 ```json
-{"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","topics":["数据库","PostgreSQL"],"title_zh":"可选的中文译题","model":"workbuddy/hy4flash","prompt_version":"v3","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
+{"url":"https://example.com/post","verdict":"keep","reason":"一句中文理由","reason_en":"optional English note","topics":["数据库","PostgreSQL"],"title_zh":"可选的中文译题","model":"workbuddy/hy4flash","prompt_version":"v4","input_source":"article","judged_at":"2026-12-06T00:00:00Z"}
 ```
 
 JSONL 按 `url` 增量续跑：已写入的条目不会再判；单条调用或 JSON 解析失败只计入错误、不写行，下次重试。HTTP 429 会按 `Retry-After` 退避，没有这个头时按指数退避，单次等待不超过 30 秒；重试仍失败则跳过该条。401 或 402 立即中止整批。连接失败、5xx，或连续 3 次不可用时，单独的 `judge` 命令以退出码 2 结束，不提交、不推送。`publish` 里的判定不会因此失败，见下面的定时发布。`drop` 的条目保留在库中，只在站点中折叠展示。

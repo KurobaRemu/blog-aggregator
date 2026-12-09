@@ -371,6 +371,32 @@ export default function FeedController({
         sub.href = `${feedPrefix}${feedPath}`;
         activeBar.appendChild(sub);
       }
+      if (
+        state.tags.length === 1 &&
+        !state.domain &&
+        !state.type &&
+        !state.q &&
+        !state.source
+      ) {
+        const slug = payload.tags[state.tags[0]]?.[3];
+        if (slug) {
+          const feedPrefix = iconsPrefix.replace(/icons\/$/, "");
+          const wrap = el("span", "inline-flex items-center gap-3");
+          for (const [path, label] of [
+            [`feed/rss/${lang}/tag/${slug}.xml`, "RSS"],
+            [`feed/json/${lang}/tag/${slug}.json`, "JSON"],
+          ] as const) {
+            const sub = el(
+              "a",
+              "font-medium text-accent no-underline hover:underline",
+              lang === "en" ? `Subscribe ${label}` : `订阅 ${label}`,
+            );
+            sub.href = `${feedPrefix}${path}`;
+            wrap.appendChild(sub);
+          }
+          activeBar.appendChild(wrap);
+        }
+      }
       if (state.source && maps.sourceById[state.source]) {
         addPill(
           tr("filterSource", { name: maps.sourceById[state.source][1] }),

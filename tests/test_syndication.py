@@ -1,6 +1,7 @@
 """订阅流、AI 摘要、归档与 _headers。"""
 
 import json
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -29,6 +30,7 @@ from blog_aggregator.syndication import (
     normalize_origin,
     render_sitemap,
     select_rolling,
+    published_day,
     snapshot_id,
     subscribe_link,
     subscribe_links,
@@ -249,7 +251,11 @@ def test_origin_and_manifest_contract(monkeypatch):
         normalize_origin("ftp://feed.test")
 
     links = subscribe_links()
-    assert len(links) == 98
+    # 98 是标签流之前的清单。每个标准标签增加双语 RSS/JSON（4）和三种 7 天摘要（3），
+    # 另外补英文周报与英文分组上游 OPML。
+    from blog_aggregator.taxonomy import CANONICAL_TAGS
+
+    assert len(links) == 98 + len(CANONICAL_TAGS) * 7 + 2
     assert len({link.id for link in links}) == len(links)
     manifest = subscribe_manifest(ORIGIN)
     assert manifest["version"] == 1
@@ -385,9 +391,22 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     )
 
     needle = SENTINEL.encode()
+    reason = REASON.encode()
     for path in out_dir.rglob("*"):
-        if path.is_file():
-            assert needle not in path.read_bytes(), path
+        if not path.is_file():
+            continue
+        rel = path.relative_to(out_dir).as_posix()
+        data = path.read_bytes()
+        english_body = (
+            path.name.endswith(".en.md")
+            or rel.startswith("feed/rss/en")
+            or rel.startswith("feed/atom/en")
+            or rel.startswith("feed/json/en")
+        )
+        if english_body:
+            assert reason not in data, path
+            continue
+        assert needle not in data, path
 
     zh_rss = ET.fromstring((out_dir / "feed/rss/zh.xml").read_text(encoding="utf-8"))
     channel = zh_rss.find("channel")
@@ -429,6 +448,12 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     assert en_channel is not None
     assert en_channel.findtext("title") == "Engineering Blogs"
     assert en_channel.findtext("link") == "https://feed.test/en/"
+    en_descriptions = [
+        item.findtext("description") or "" for item in en_channel.findall("item")
+    ]
+    assert en_descriptions
+    assert all(REASON not in text for text in en_descriptions)
+    assert any(text.startswith(SENTINEL) for text in en_descriptions)
 
     atom = ET.fromstring((out_dir / "feed/atom/en.xml").read_text(encoding="utf-8"))
     assert atom.findtext(f"{ATOM}updated") == GENERATED
@@ -439,7 +464,8 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     assert "Kernel Notes" in atom_titles
     summaries = [node.text or "" for node in atom.findall(f"{ATOM}entry/{ATOM}summary")]
     assert summaries
-    assert all(text.startswith(REASON) for text in summaries)
+    assert all(text.startswith(SENTINEL) for text in summaries)
+    assert all(REASON not in text for text in summaries)
     assert any("Original title: 内核笔记" in text for text in summaries)
 
     en_json = _load(out_dir / "feed/json/en.json")
@@ -447,7 +473,8 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     assert en_json["feed_url"] == "https://feed.test/feed/json/en.json"
     assert en_json["home_page_url"] == "https://feed.test/en/"
     kernel = next(item for item in en_json["items"] if item["title"] == "Kernel Notes")
-    assert kernel["content_text"] == REASON
+    assert kernel["content_text"] == SENTINEL
+    assert kernel["language"] == "en"
     assert "summary" not in kernel
     assert kernel["url"] == "https://example.com/kernel"
     assert kernel["_blog_aggregator"]["date_only"] is False
@@ -520,7 +547,9 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
     weekly_files = list((out_dir / "archive/weekly").glob("*.json"))
     assert len(daily_files) == DAILY_ARCHIVE_DAYS == 90
     assert len(weekly_files) == WEEKLY_ARCHIVE_WEEKS == 26
-    assert len(list((out_dir / "archive/daily").glob("*.md"))) == 90
+    daily_md = list((out_dir / "archive/daily").glob("*.md"))
+    assert len([path for path in daily_md if not path.name.endswith(".en.md")]) == 90
+    assert len([path for path in daily_md if path.name.endswith(".en.md")]) == 90
     november = _load(out_dir / "archive/daily/2026-11-01.json")
     assert november["items"][0]["title_original"] == "November Keep"
     assert not (out_dir / "archive/daily/2026-09-01.json").exists()
@@ -600,6 +629,8 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
         "/digest/fresh.json": (HTML_CACHE_CONTROL, None),
         "/digest/window/48h.md": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),
         "/daily/latest.md": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),
+        "/daily/latest.en.md": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),
+        "/weekly/latest.en.md": (HTML_CACHE_CONTROL, "text/plain; charset=utf-8"),
         "/weekly/latest.json": (HTML_CACHE_CONTROL, "application/json; charset=utf-8"),
         "/archive/daily/2026-12-08.json": (ARCHIVE_CACHE_CONTROL, None),
         "/archive/weekly/2026-W50.md": (
@@ -625,6 +656,18 @@ def test_keep_only_windows_slices_and_archives(tmp_path):
             continue
         url = "/" + path.relative_to(out_dir).as_posix()
         assert len(_matching_headers(cache_rules, url)) <= 1, url
+    for missing in (
+        "/feed/rss/nonexistent.xml",
+        "/opml/nonexistent.opml",
+        "/digest/nonexistent.md",
+    ):
+        assert _matching_headers(cache_rules, missing) == []
+    tag_pattern, tag_headers = _matched_block(
+        blocks, "/feed/rss/zh/tag/postgresql.xml"
+    )
+    assert tag_pattern == "/feed/rss/zh/tag/*"
+    assert tag_headers["Content-Type"].startswith("application/rss+xml")
+    assert len(_matching_headers(cache_rules, "/feed/rss/zh/tag/postgresql.xml")) == 1
 
 
 def test_feed_cap_and_pad_are_visible_on_disk(tmp_path):
@@ -849,6 +892,17 @@ def test_slices_future_stamps_and_real_source_urls(tmp_path):
     opml = (out / "opml/sources.opml").read_text(encoding="utf-8")
     assert "https://example.com/backend/feed.xml" in opml
     assert "crawler" not in opml.lower()
+    curated_zh = (out / "opml/curated-zh.opml").read_text(encoding="utf-8")
+    curated_en = (out / "opml/curated-en.opml").read_text(encoding="utf-8")
+    zh_urls = re.findall(r'xmlUrl="([^"]+)"', curated_zh)
+    en_urls = re.findall(r'xmlUrl="([^"]+)"', curated_en)
+    assert zh_urls and len(zh_urls) == len(set(zh_urls))
+    assert len(en_urls) == len(set(en_urls)) == len(zh_urls)
+    assert all("/primary/" in url for url in zh_urls + en_urls)
+    assert not re.search(r"[\u4e00-\u9fff]", curated_en)
+    assert published_day(
+        "2026-12-20T00:00:00Z", "2026-12-08T09:00:00Z", GENERATED
+    ) == "2026-12-08"
     items = build_items(rows, verdicts, views, generated_at=generated)
     crawler_built = next(item for item in items if item.url == crawler)
     assert crawler_built.source_url is None

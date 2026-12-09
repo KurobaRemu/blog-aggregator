@@ -45,9 +45,9 @@ describe("subscribeLogic with sample manifest", () => {
       fallbackKey: "",
     });
     expect(resolveBuilder("all", "digest_md", "en")).toEqual({
-      id: "digest-window-48h-md",
+      id: "digest-window-48h-en-md",
       eff: "digest_md",
-      usesLang: false,
+      usesLang: true,
       fallbackKey: "",
     });
 
@@ -73,7 +73,13 @@ describe("subscribeLogic with sample manifest", () => {
     expect(resolveBuilder("ai", "digest_md", "zh")).toEqual({
       id: "digest-domain-ai-7d-md",
       eff: "digest_md",
-      usesLang: false,
+      usesLang: true,
+      fallbackKey: "",
+    });
+    expect(resolveBuilder("tag:postgresql", "digest_md", "en")).toEqual({
+      id: "digest-tag-postgresql-7d-en-md",
+      eff: "digest_md",
+      usesLang: true,
       fallbackKey: "",
     });
     const atomDomain = resolveBuilder("ai", "atom", "en");
@@ -96,24 +102,35 @@ describe("subscribeLogic with sample manifest", () => {
       byId[item.id] = item;
     }
 
-    const allZh = buildDailyPrompt("zh", [], "md", i18n.domains, byId);
-    expect(allZh).toContain(byId["meta-llms"].url);
-    expect(allZh).toContain(byId["digest-fresh"].url);
-    expect(allZh).toContain(byId["digest-window-48h-md"].url);
+    const origin = manifest.origin;
+    const allZh = buildDailyPrompt("zh", [], "md", i18n.domains, origin);
+    expect(allZh).toContain(`${origin}/llms.txt`);
+    expect(allZh).toContain(`${origin}/digest/fresh.json`);
+    expect(allZh).toContain(`${origin}/digest/window/48h.md`);
     expect(allZh).toContain("/data/entries.json");
+
+    const allEn = buildDailyPrompt("en", [], "md", i18n.domains, origin);
+    expect(allEn).toContain(`${origin}/digest/window/48h.en.md`);
+    expect(allEn).not.toContain(`${origin}/digest/window/48h.md`);
 
     const multiEn = buildDailyPrompt(
       "en",
       ["ai", "backend"],
       "json",
       i18n.domains,
-      byId,
+      origin,
     );
-    expect(multiEn).toContain(byId["digest-domain-backend-7d-json"].url);
-    expect(multiEn).toContain(byId["digest-domain-ai-7d-json"].url);
+    expect(multiEn).toContain(`${origin}/digest/domain/backend/7d.json`);
+    expect(multiEn).toContain(`${origin}/digest/domain/ai/7d.json`);
     expect(multiEn).toContain("snapshots.domains.backend");
     expect(multiEn).toContain("snapshots.domains.ai");
     expect(multiEn).not.toContain("if snapshot_id matches your last run");
     expect(multiEn).toContain("Backend & Architecture, AI & Machine Learning");
+
+    const tagged = buildDailyPrompt("en", [], "md", i18n.domains, origin, undefined, [
+      { slug: "postgresql", zh: "PostgreSQL", en: "PostgreSQL" },
+    ]);
+    expect(tagged).toContain(`${origin}/digest/tag/postgresql/7d.en.md`);
+    expect(tagged).not.toContain("editor notes are in Chinese");
   });
 });

@@ -1,6 +1,8 @@
 """订阅流、AI 摘要和归档。
 
-只收录判定为 keep、且没有 filter_reason 的文章。不读取源站 summary。
+只收录判定为 keep、且没有 filter_reason 的文章。
+中文流不读取源站 summary。英文流在没有 reason_en 时，才使用清洗后的
+非中文原文摘录，否则改用英文来源元数据，绝不把中文 judge_reason 当英文正文。
 订阅页要展示的 URL 以 subscribe_links() / subscribe_manifest() 为准。
 
 页面文件留给下一步：中文 `subscribe/index.html`（`/subscribe/`），
@@ -32,8 +34,10 @@ from blog_aggregator.taxonomy import (
     CANONICAL_GROUPS,
     CANONICAL_TAGS,
     TAG_LABELS_EN,
+    TAG_SLUGS,
     normalize_topics,
 )
+from blog_aggregator.textutil import han_ratio, plain_text
 from blog_aggregator.verdicts import Verdict
 
 DEFAULT_SITE_ORIGIN = "https://blog-aggregator.pages.dev"
@@ -88,6 +92,7 @@ class SubscribeLink:
     domain: str | None = None
     source_type: str | None = None
     window: str | None = None
+    tag: str | None = None
 
     def url(self, origin: str | None = None) -> str:
         return normalize_origin(origin) + self.path
@@ -111,6 +116,8 @@ class SyndicatedItem:
     reason: str
     source_url: str | None = None
     source_homepage: str | None = None
+    reason_en: str = ""
+    summary_en: str = ""
 
 
 def normalize_origin(origin: str | None = None) -> str:
@@ -224,6 +231,66 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
                 source_type=source_type,
                 window="7d",
             )
+        for tag in CANONICAL_TAGS:
+            slug = TAG_SLUGS[tag]
+            label_en = TAG_LABELS_EN[tag]
+            add(
+                id=f"feed-rss-{lang}-tag-{slug}",
+                group="feed",
+                path=f"/feed/rss/{lang}/tag/{slug}.xml",
+                media_type=MIME_RSS,
+                label_zh=f"{zh_name} RSS · {tag}",
+                label_en=f"{en_name} RSS · {label_en}",
+                lang=lang,
+                tag=slug,
+                window="7d",
+            )
+            add(
+                id=f"feed-json-{lang}-tag-{slug}",
+                group="feed",
+                path=f"/feed/json/{lang}/tag/{slug}.json",
+                media_type=MIME_JSON_FEED,
+                label_zh=f"{zh_name} JSON Feed · {tag}",
+                label_en=f"{en_name} JSON Feed · {label_en}",
+                lang=lang,
+                tag=slug,
+                window="7d",
+            )
+
+    for tag in CANONICAL_TAGS:
+        slug = TAG_SLUGS[tag]
+        label_en = TAG_LABELS_EN[tag]
+        add(
+            id=f"digest-tag-{slug}-7d-json",
+            group="digest",
+            path=f"/digest/tag/{slug}/7d.json",
+            media_type=MIME_JSON,
+            label_zh=f"{tag} · 7 天 JSON",
+            label_en=f"{label_en} · 7 day JSON",
+            tag=slug,
+            window="7d",
+        )
+        add(
+            id=f"digest-tag-{slug}-7d-md",
+            group="digest",
+            path=f"/digest/tag/{slug}/7d.md",
+            media_type=MIME_TEXT,
+            label_zh=f"{tag} · 7 天 Markdown",
+            label_en=f"{label_en} · 7 day Markdown",
+            tag=slug,
+            window="7d",
+        )
+        add(
+            id=f"digest-tag-{slug}-7d-en-md",
+            group="digest",
+            path=f"/digest/tag/{slug}/7d.en.md",
+            media_type=MIME_TEXT,
+            label_zh=f"{tag} · 7 天英文 Markdown",
+            label_en=f"{label_en} · 7 day English Markdown",
+            lang="en",
+            tag=slug,
+            window="7d",
+        )
 
     for window, zh_label, en_label in (
         ("24h", "最近 24 小时", "Last 24 hours"),
@@ -370,6 +437,16 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
         window="7d",
     )
     add(
+        id="weekly-latest-en-md",
+        group="digest",
+        path="/weekly/latest.en.md",
+        media_type=MIME_TEXT,
+        label_zh="最近 7 天英文周报",
+        label_en="7 day English digest",
+        lang="en",
+        window="7d",
+    )
+    add(
         id="meta-llms",
         group="meta",
         path="/llms.txt",
@@ -444,6 +521,16 @@ def subscribe_links() -> tuple[SubscribeLink, ...]:
         media_type=MIME_XML,
         label_zh="上游 RSS OPML",
         label_en="Upstream RSS OPML",
+        lang="zh",
+    )
+    add(
+        id="opml-sources-en",
+        group="opml",
+        path="/opml/sources-en.opml",
+        media_type=MIME_XML,
+        label_zh="英文分组上游 RSS OPML",
+        label_en="Upstream RSS OPML (English groups)",
+        lang="en",
     )
     return tuple(links)
 
@@ -461,6 +548,7 @@ ARCHIVE_SPECS: tuple[dict[str, object], ...] = (
         "id": "archive-daily",
         "path_json": "/archive/daily/{date}.json",
         "path_md": "/archive/daily/{date}.md",
+        "path_md_en": "/archive/daily/{date}.en.md",
         "retain": DAILY_ARCHIVE_DAYS,
         "label_zh": "日报归档",
         "label_en": "Daily archive",
@@ -469,6 +557,7 @@ ARCHIVE_SPECS: tuple[dict[str, object], ...] = (
         "id": "archive-weekly",
         "path_json": "/archive/weekly/{week}.json",
         "path_md": "/archive/weekly/{week}.md",
+        "path_md_en": "/archive/weekly/{week}.en.md",
         "retain": WEEKLY_ARCHIVE_WEEKS,
         "label_zh": "周报归档",
         "label_en": "Weekly archive",
@@ -490,6 +579,7 @@ def subscribe_manifest(origin: str | None = None) -> dict[str, object]:
                 "lang": link.lang,
                 "domain": link.domain,
                 "source_type": link.source_type,
+                "tag": link.tag,
                 "window": link.window,
                 "label_zh": link.label_zh,
                 "label_en": link.label_en,
@@ -505,39 +595,72 @@ def subscribe_manifest(origin: str | None = None) -> dict[str, object]:
 def syndication_header_specs() -> tuple[tuple[str, str, str | None], ...]:
     """(路径, live|archive, Content-Type 或 None)。路径互不重叠。
 
-    能匹配到不存在文件的通配规则不写 Content-Type。Cloudflare Pages 会把
-    `_headers` 套到 404 上；若仍标成 application/json 或 application/rss+xml，
-    根目录 404.html 的 HTML 会被错误类型缓存。真实 `.json` 由扩展名给出
-    application/json，因此可以压缩。RSS 保留 application/rss+xml（在压缩
-    白名单内，阅读器也认这个类型）。Atom 不再强制 application/atom+xml：
-    `.xml` 会落到 application/xml 或 text/xml，从而进入自动压缩。JSON Feed
-    同理使用 application/json。发现链接仍声明规范 MIME。
+    Cloudflare Pages 会把 `_headers` 套到 404 上。因此：
+
+    - 不再使用 `/feed/rss/*`、`/opml/*`、`/digest/*.md` 这种能盖住目录根上
+      不存在文件的通配。`/feed/rss/nonexistent.xml`、`/opml/nonexistent.opml`、
+      `/digest/nonexistent.md` 不会再被标成 RSS / XML / text/plain。
+    - 真实 RSS 仍写 `application/rss+xml`（压缩白名单，阅读器也认）。
+    - `.md`（含 `.en.md`）仍写 `text/plain`，避免被当成不压缩的 markdown。
+    - `.json` 不写 Content-Type，交给扩展名的 `application/json` 以便压缩。
+    - Atom 不强制 `application/atom+xml`，`.xml` 落到可压缩的 `application/xml`。
+      发现链接仍声明规范 MIME。
+
+    静态通配仍有边界：`/feed/rss/zh/tag/nonexistent.xml` 这种「落在真实前缀下
+    的不存在文件名」会继承该前缀的 Content-Type。Pages 不能按文件是否存在
+    分流，精确列出每个标签文件又会超过 100 条规则上限。
     """
-    return (
+    specs: list[tuple[str, str, str | None]] = [
         ("/llms.txt", "live", MIME_TEXT),
         ("/robots.txt", "live", MIME_TEXT),
         ("/sitemap.xml", "live", MIME_XML),
         ("/skill/SKILL.md", "live", MIME_TEXT),
         ("/feed.xml", "live", MIME_RSS),
-        ("/feed/rss/*", "live", MIME_RSS),
-        ("/feed/atom/*", "live", None),
-        ("/feed/json/*", "live", None),
-        ("/opml/*", "live", MIME_XML),
-        ("/digest/*.json", "live", None),
-        ("/digest/*.md", "live", MIME_TEXT),
-        ("/daily/latest.json", "live", MIME_JSON),
-        ("/daily/latest.md", "live", MIME_TEXT),
-        ("/weekly/latest.json", "live", MIME_JSON),
-        ("/weekly/latest.md", "live", MIME_TEXT),
-        ("/archive/daily/*.json", "archive", None),
-        ("/archive/daily/*.md", "archive", MIME_TEXT),
-        ("/archive/weekly/*.json", "archive", None),
-        ("/archive/weekly/*.md", "archive", MIME_TEXT),
-        ("/subscribe", "live", None),
-        ("/subscribe/*", "live", None),
-        ("/en/subscribe", "live", None),
-        ("/en/subscribe/*", "live", None),
+        ("/feed/rss/zh.xml", "live", MIME_RSS),
+        ("/feed/rss/en.xml", "live", MIME_RSS),
+        ("/feed/atom/zh.xml", "live", None),
+        ("/feed/atom/en.xml", "live", None),
+        ("/feed/json/zh.json", "live", None),
+        ("/feed/json/en.json", "live", None),
+    ]
+    for lang in ("zh", "en"):
+        for kind in ("domain", "type", "tag", "primary"):
+            specs.append((f"/feed/rss/{lang}/{kind}/*", "live", MIME_RSS))
+        for kind in ("domain", "type", "tag"):
+            specs.append((f"/feed/json/{lang}/{kind}/*", "live", None))
+    specs.extend(
+        (
+            ("/opml/curated-zh.opml", "live", MIME_XML),
+            ("/opml/curated-en.opml", "live", MIME_XML),
+            ("/opml/sources.opml", "live", MIME_XML),
+            ("/opml/sources-en.opml", "live", MIME_XML),
+            ("/digest/fresh.json", "live", None),
+            ("/digest/feeds.json", "live", None),
+            ("/digest/sources.json", "live", None),
+            ("/digest/taxonomy.json", "live", None),
+            ("/digest/window/*.json", "live", None),
+            ("/digest/window/*.md", "live", MIME_TEXT),
+            ("/digest/domain/*.json", "live", None),
+            ("/digest/domain/*.md", "live", MIME_TEXT),
+            ("/digest/tag/*.json", "live", None),
+            ("/digest/tag/*.md", "live", MIME_TEXT),
+            ("/daily/latest.json", "live", MIME_JSON),
+            ("/daily/latest.md", "live", MIME_TEXT),
+            ("/daily/latest.en.md", "live", MIME_TEXT),
+            ("/weekly/latest.json", "live", MIME_JSON),
+            ("/weekly/latest.md", "live", MIME_TEXT),
+            ("/weekly/latest.en.md", "live", MIME_TEXT),
+            ("/archive/daily/*.json", "archive", None),
+            ("/archive/daily/*.md", "archive", MIME_TEXT),
+            ("/archive/weekly/*.json", "archive", None),
+            ("/archive/weekly/*.md", "archive", MIME_TEXT),
+            ("/subscribe", "live", None),
+            ("/subscribe/*", "live", None),
+            ("/en/subscribe", "live", None),
+            ("/en/subscribe/*", "live", None),
+        )
     )
+    return tuple(specs)
 
 
 def select_since(
@@ -588,7 +711,8 @@ def select_rolling(
 
 def snapshot_id(items: Sequence[SyndicatedItem]) -> str:
     lines = sorted(
-        f"{item.url}\t{item.reason}\t{item.published_iso}" for item in items
+        f"{item.url}\t{item.reason}\t{item.reason_en}\t{item.published_iso}"
+        for item in items
     )
     digest = hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()
     return digest[:16]
@@ -633,6 +757,20 @@ def write_syndication(
             [item for item in window_7d_all if item.source_type == source_type]
         )
         for source_type in SOURCE_TYPES
+    }
+    tag_slices = {
+        tag: _cap([item for item in window_7d_all if tag in item.tags])
+        for tag in CANONICAL_TAGS
+    }
+    primary_slices = {
+        domain.id: _cap(
+            [
+                item
+                for item in window_7d_all
+                if _primary_domain(item) == domain.id
+            ]
+        )
+        for domain in DOMAIN_META
     }
 
     for relative in ("feed", "digest", "daily", "weekly", "archive", "skill", "opml"):
@@ -682,6 +820,39 @@ def write_syndication(
                 title=_feed_title(lang, None, source_type),
                 include_atom=False,
             )
+        for tag in CANONICAL_TAGS:
+            slug = TAG_SLUGS[tag]
+            capped, truncated = tag_slices[tag]
+            _write_feed_pair(
+                out,
+                base,
+                generated=generated,
+                lang=lang,
+                items=capped,
+                truncated=truncated,
+                path_rss=f"feed/rss/{lang}/tag/{slug}.xml",
+                path_atom=None,
+                path_json=f"feed/json/{lang}/tag/{slug}.json",
+                title=_feed_title_tag(lang, tag),
+                include_atom=False,
+                extra={"tag": slug},
+            )
+        for domain in DOMAIN_META:
+            capped, truncated = primary_slices[domain.id]
+            _write_text(
+                out / "feed" / "rss" / lang / "primary" / f"{domain.id}.xml",
+                _render_rss(
+                    title=_feed_title(lang, domain, None),
+                    home=base + ("/" if lang == "zh" else "/en/"),
+                    self_url=base + f"/feed/rss/{lang}/primary/{domain.id}.xml",
+                    description=_feed_description(lang, truncated),
+                    language="zh-CN" if lang == "zh" else "en",
+                    items=capped,
+                    lang=lang,
+                    generated=generated,
+                    category_scheme=base + "/domain",
+                ),
+            )
 
     _write_text(
         out / "feed.xml",
@@ -714,6 +885,21 @@ def write_syndication(
             title_zh=f"{domain.zh} · 最近 7 天",
             title_en=f"{domain.en} · last 7 days",
             extra={"domain": domain.id},
+            english=True,
+        )
+    for tag in CANONICAL_TAGS:
+        slug = TAG_SLUGS[tag]
+        capped, truncated = tag_slices[tag]
+        _write_document_pair(
+            out / "digest" / "tag" / slug / "7d.json",
+            out / "digest" / "tag" / slug / "7d.md",
+            generated,
+            window=f"7d:tag:{slug}",
+            items=capped,
+            truncated=truncated,
+            title_zh=f"{tag} · 最近 7 天",
+            title_en=f"{TAG_LABELS_EN[tag]} · last 7 days",
+            extra={"tag": slug, "tag_zh": tag, "tag_en": TAG_LABELS_EN[tag]},
             english=True,
         )
 
@@ -751,6 +937,16 @@ def write_syndication(
     )
     _write_text(out / "weekly" / "latest.json", weekly_json)
     _write_text(out / "weekly" / "latest.md", weekly_md)
+    _write_text(
+        out / "weekly" / "latest.en.md",
+        _render_markdown(
+            generated,
+            items=window_7d,
+            snapshot=snapshot_id(window_7d),
+            title="Last 7 days",
+            lang="en",
+        ),
+    )
 
     for offset in range(DAILY_ARCHIVE_DAYS):
         day = today - timedelta(days=offset)
@@ -766,6 +962,16 @@ def write_syndication(
         stamp = day.isoformat()
         _write_text(out / "archive" / "daily" / f"{stamp}.json", payload_json)
         _write_text(out / "archive" / "daily" / f"{stamp}.md", payload_md)
+        _write_text(
+            out / "archive" / "daily" / f"{stamp}.en.md",
+            _render_markdown(
+                generated,
+                items=_items_on_day(dated, day),
+                snapshot=snapshot_id(_items_on_day(dated, day)),
+                title=f"Daily · {stamp}",
+                lang="en",
+            ),
+        )
 
     monday = today - timedelta(days=today.weekday())
     for index in range(WEEKLY_ARCHIVE_WEEKS):
@@ -784,6 +990,16 @@ def write_syndication(
         )
         _write_text(out / "archive" / "weekly" / f"{label}.json", payload_json)
         _write_text(out / "archive" / "weekly" / f"{label}.md", payload_md)
+        _write_text(
+            out / "archive" / "weekly" / f"{label}.en.md",
+            _render_markdown(
+                generated,
+                items=week_items,
+                snapshot=snapshot_id(week_items),
+                title=f"Week · {label}",
+                lang="en",
+            ),
+        )
 
     _write_text(
         out / "digest" / "sources.json",
@@ -824,7 +1040,7 @@ def build_items(
     *,
     generated_at: datetime | None = None,
 ) -> list[SyndicatedItem]:
-    """按首页顺序返回 keep。不读取 entry.summary。"""
+    """按首页顺序返回 keep。中文正文只用 reason；英文摘录另存 summary_en。"""
     from blog_aggregator.site import safe_href
 
     by_source = {view.info.id: view for view in views}  # type: ignore[attr-defined]
@@ -880,6 +1096,8 @@ def build_items(
                 reason=_one_line(verdict.reason or ""),
                 source_url=source_url,
                 source_homepage=source_homepage,
+                reason_en=_usable_reason_en(getattr(verdict, "reason_en", None)),
+                summary_en=_english_excerpt(getattr(entry, "summary", None)),
             )
         )
     return _sort_items(items)
@@ -956,11 +1174,13 @@ def render_llms(origin: str, metrics: Mapping[str, object] | None = None) -> str
         f"- [新鲜度]({url('digest-fresh')}): snapshot_id、snapshots.48h / daily / domains 与窗口计数，约 {stat('fresh_size')}",
         f"- [最近 48 小时 Markdown]({url('digest-window-48h-md')}): 默认定时任务。{stat('window_48h_count')} 篇，{stat('window_48h_md_size')}，约 {stat('window_48h_md_tokens_zh')}",
         f"- [最近 48 小时 JSON]({url('digest-window-48h-json')}): 同一窗口。{stat('window_48h_json_size')}，约 {stat('window_48h_json_tokens_zh')}",
-        f"- [最近 48 小时英文 Markdown]({url('digest-window-48h-en-md')}): 英文标题与英文标签，编辑理由仍是中文",
+        f"- [最近 48 小时英文 Markdown]({url('digest-window-48h-en-md')}): 英文标题与英文编辑说明（reason_en，否则英文摘录或来源元数据）",
         f"- [最近 24 小时]({url('digest-window-24h-md')}): 同结构的更短窗口",
         f"- [最近 7 天]({url('digest-window-7d-md')}): 滚动 168 小时，不是 ISO 周",
         f"- [今日日报]({url('daily-latest-md')}): 北京时间当天；游标是 snapshots.daily，不是 snapshot_id",
         f"- [今日日报 JSON]({url('daily-latest-json')})",
+        f"- [今日英文日报]({url('daily-latest-en-md')})",
+        f"- [最近 7 天英文周报]({url('weekly-latest-en-md')}): 与 7 天窗口相同条目，不是 ISO 周",
         "",
         "## 元数据与词表",
         "",
@@ -975,20 +1195,21 @@ def render_llms(origin: str, metrics: Mapping[str, object] | None = None) -> str
         "",
         f"- [中文 RSS]({url('feed-rss-zh')}): 最近 7 天 keep",
         f"- [/feed.xml]({url('feed-xml')}): 与中文 RSS 相同条目，self 指向本地址",
-        f"- [英文 RSS]({url('feed-rss-en')}): 标题为英文，编辑理由仍是中文",
+        f"- [英文 RSS]({url('feed-rss-en')}): 标题和正文都是英文",
         f"- [中文 Atom]({url('feed-atom-zh')})",
         f"- [英文 Atom]({url('feed-atom-en')})",
         f"- [中文 JSON Feed]({url('feed-json-zh')}): JSON Feed 1.1",
-        f"- [英文 JSON Feed]({url('feed-json-en')}): JSON Feed 1.1，条目 language 为 zh-CN",
-        f"- [中文精选 OPML]({url('opml-curated-zh')})",
-        f"- [英文精选 OPML]({url('opml-curated-en')})",
+        f"- [英文 JSON Feed]({url('feed-json-en')}): JSON Feed 1.1，条目 language 为 en",
+        f"- [中文精选 OPML]({url('opml-curated-zh')}): 8 个互斥主领域 RSS，不要和全局流一起导入",
+        f"- [英文精选 OPML]({url('opml-curated-en')}): 同样 8 个主领域，英文标题与分组",
         f"- [上游 RSS OPML]({url('opml-sources')}): 仅真实 RSS/Atom，不含网页或 JSON API 爬虫源",
+        f"- [英文分组上游 OPML]({url('opml-sources-en')}): 同一批上游源，分组名为英文",
         "",
         "## 历史归档",
         "",
-        "- 日报：`/archive/daily/{date}.json` 与 `.md`，北京时间 YYYY-MM-DD，保留 90 天",
-        "- 周报：`/archive/weekly/{week}.json` 与 `.md`，北京时间 ISO 周 YYYY-Www，保留 26 周",
-        "- `/weekly/latest.*` 是滚动 7 天的别名，不是最新 ISO 周",
+        "- 日报：`/archive/daily/{date}.json`、`.md` 与 `.en.md`，北京时间 YYYY-MM-DD，保留 90 天",
+        "- 周报：`/archive/weekly/{week}.json`、`.md` 与 `.en.md`，北京时间 ISO 周 YYYY-Www，保留 26 周",
+        "- `/weekly/latest.md` 与 `/weekly/latest.en.md` 是滚动 7 天的别名，不是最新 ISO 周",
         "- 超出保留期的路径返回 HTTP 404",
         "",
         "## 按领域",
@@ -1011,14 +1232,27 @@ def render_llms(origin: str, metrics: Mapping[str, object] | None = None) -> str
             f"- [公司团队]({url('feed-rss-zh-type-company')}): `/feed/rss/zh/type/company.xml`",
             f"- [个人博客]({url('feed-rss-zh-type-individual')}): `/feed/rss/zh/type/individual.xml`",
             "",
+            "## 按标签",
+            "",
+            "58 个标准标签。先在完整 7 天窗口里按标签过滤，再各自截到 200 篇。slug 见 taxonomy.json。",
+            "标签摘要的新鲜度看该文件自己的 snapshot_id，fresh.json 没有逐标签游标。",
+            "",
+            "- RSS：`/feed/rss/{lang}/tag/{slug}.xml`",
+            "- JSON Feed：`/feed/json/{lang}/tag/{slug}.json`",
+            "- 摘要：`/digest/tag/{slug}/7d.json`、`.md`、`.en.md`",
+            "",
             "## English",
             "",
             f"{stat('source_count')} sources, {stat('domain_count')} domains, {stat('tag_count')} tags. "
-            "Editor notes are Chinese. Start at fresh.json: snapshot_id tracks 48h; "
+            "English feeds and .en.md files use reason_en, or a short English excerpt / source metadata when reason_en is absent. "
+            "They do not embed the Chinese judge reason. "
+            "Start at fresh.json: snapshot_id tracks 48h; "
             "topic jobs must check snapshots.domains.<id>. "
             f"Prefer the 48h Markdown ({stat('window_48h_md_size')}, {stat('window_48h_md_tokens_en')}) "
             f"over JSON ({stat('window_48h_json_size')}, {stat('window_48h_json_tokens_en')}). "
             f"English copy: {url('digest-window-48h-en-md')}. "
+            f"English daily: {url('daily-latest-en-md')}. English weekly alias: {url('weekly-latest-en-md')}. "
+            "English archives: /archive/daily/{date}.en.md and /archive/weekly/{week}.en.md. "
             f"Do not fetch /data/entries.json ({stat('entries_size')} / {stat('entries_tokens_en')} / {stat('entries_count')} posts).",
             "",
         ]
@@ -1078,21 +1312,25 @@ def render_skill(origin: str, metrics: Mapping[str, object] | None = None) -> st
         "\n"
         "## 字段\n"
         "\n"
-        "JSON 条目含 id、url、published_at、date_only、title_zh、title_en、title_original、source_id、source_name、source_type、domains、tags、reason。\n"
+        "JSON 条目含 id、url、published_at、date_only、title_zh、title_en、title_original、source_id、source_name、source_type、domains、tags、reason、reason_en。\n"
+        "reason 是中文编辑理由。reason_en 可能为空；历史判定没有这个字段。\n"
         "date_only 为 true 时 published_at 只有日期，没有钟点。\n"
         "\n"
         "## 约束\n"
         "\n"
         "- 条目 id 是文章规范 URL。\n"
-        "- 编辑理由是中文。英文 Markdown 只改标题和标签语言。\n"
+        "- 英文 Feed 和 .en.md 使用 reason_en；没有时用英文摘录或来源元数据，不写入中文 reason。\n"
         f"- 英文 48 小时摘要：{window_en}\n"
+        f"- 英文日报：{subscribe_link('daily-latest-en-md').url(base)}\n"
+        f"- 英文周报别名：{subscribe_link('weekly-latest-en-md').url(base)}\n"
+        "- 标签：/feed/rss/{lang}/tag/{slug}.xml 、/feed/json/{lang}/tag/{slug}.json 、/digest/tag/{slug}/7d.json。先过滤再截断 200，truncated 按该标签计数。\n"
         f"- 不要 GET /data/entries.json（约 {stat('entries_size')} / {stat('entries_tokens_zh')}）。\n"
         "- 只关心一个领域时，读 /digest/domain/{id}/7d.json，并用 snapshots.domains.{id} 做门控。id 见 llms.txt。\n"
         f"- 公司：{company}\n"
         f"- 个人：{individual}\n"
         f"- 来源目录：{sources}\n"
         f"- 词表：{taxonomy}\n"
-        "- 历史：/archive/daily/{date}.json 与 /archive/weekly/{week}.json 。过期日期是 HTTP 404。\n"
+        "- 历史：/archive/daily/{date}.json、.md、.en.md 与 /archive/weekly/{week}.json、.md、.en.md 。过期日期是 HTTP 404。\n"
     )
 
 
@@ -1146,6 +1384,7 @@ def _write_feed_pair(
     path_json: str,
     title: str,
     include_atom: bool,
+    extra: Mapping[str, object] | None = None,
 ) -> None:
     home = origin + ("/" if lang == "zh" else "/en/")
     language = "zh-CN" if lang == "zh" else "en"
@@ -1191,7 +1430,11 @@ def _write_feed_pair(
         "icon": icon,
         "favicon": icon,
         "items": [_json_feed_item(item, lang) for item in items],
-        "_blog_aggregator": {"window": "7d", "truncated": truncated},
+        "_blog_aggregator": {
+            "window": "7d",
+            "truncated": truncated,
+            **dict(extra or {}),
+        },
     }
     _write_text(out / path_json, _dump(payload))
 
@@ -1313,6 +1556,7 @@ def _digest_item(item: SyndicatedItem) -> dict[str, object]:
         "domains": list(item.domains),
         "tags": list(item.tags),
         "reason": item.reason,
+        "reason_en": item.reason_en or None,
     }
 
 
@@ -1331,7 +1575,7 @@ def _render_markdown(
             f"Generated: {_format_utc(generated)} (Asia/Shanghai {_format_shanghai(generated)})",
             f"Count: {len(items)}",
             f"snapshot_id: {snapshot}",
-            "Editor notes are in Chinese.",
+            "Editor notes are in English.",
             "",
         ]
         empty = "No keep posts in this window."
@@ -1380,8 +1624,7 @@ def _markdown_item(item: SyndicatedItem, lang: str = "zh") -> list[str]:
         ]
         if item.title_original and item.title_original != shown:
             lines.append(f"- Original title: {item.title_original}")
-        if item.reason:
-            lines.append(f"- Editor note (zh-CN): {item.reason}")
+        lines.append(f"- Editor note: {_english_note(item)}")
     else:
         tags = ", ".join(item.tags) if item.tags else "未标注"
         domains = (
@@ -1425,12 +1668,11 @@ def _json_feed_item(item: SyndicatedItem, lang: str) -> dict[str, object]:
         "id": item.url,
         "url": item.url,
         "title": title,
-        "content_text": item.reason,
+        "content_text": item.reason if lang == "zh" else _english_note(item),
         "date_published": item.published_iso,
         "tags": tags,
         "authors": [author],
-        # 正文是中文编辑理由。英文流的标题是英文，但 language 不能再标成 en。
-        "language": "zh-CN",
+        "language": "zh-CN" if lang == "zh" else "en",
         "_blog_aggregator": {
             "source_id": item.source_id,
             "source_type": item.source_type,
@@ -1487,10 +1729,10 @@ def _rss_item(item: SyndicatedItem, lang: str, category_scheme: str) -> list[str
     if item.published_at is not None:
         pub = format_datetime(item.published_at, usegmt=True)
         lines.append(f"      <pubDate>{_xml(pub)}</pubDate>")
-    if lang == "en":
-        lines.append(f'      <description xml:lang="zh-CN">{_xml(blurb)}</description>')
-    else:
-        lines.append(f"      <description>{_xml(blurb)}</description>")
+    item_lang = "zh-CN" if lang == "zh" else "en"
+    lines.append(
+        f'      <description xml:lang="{item_lang}">{_xml(blurb)}</description>'
+    )
     lines.append(f"      <dc:creator>{_xml(item.source_name)}</dc:creator>")
     for tag in tags:
         lines.append(f"      <category>{_xml(tag)}</category>")
@@ -1534,6 +1776,7 @@ def _render_atom(
         item_title = item.title_zh if lang == "zh" else item.title_en
         tags = item.tags if lang == "zh" else tuple(_tag_label(tag) for tag in item.tags)
         blurb = _item_blurb(item, lang)
+        item_lang = "zh-CN" if lang == "zh" else "en"
         author = f"<name>{_xml(item.source_name)}</name>"
         if item.source_homepage:
             author += f"<uri>{_xml(item.source_homepage)}</uri>"
@@ -1545,8 +1788,8 @@ def _render_atom(
                 f"    <id>{_xml(item.url)}</id>",
                 f"    <published>{_xml(item.published_iso)}</published>",
                 f"    <updated>{_xml(item.published_iso)}</updated>",
-                f'    <summary xml:lang="zh-CN">{_xml(blurb)}</summary>',
-                f'    <content type="text" xml:lang="zh-CN">{_xml(blurb)}</content>',
+                f'    <summary xml:lang="{item_lang}">{_xml(blurb)}</summary>',
+                f'    <content type="text" xml:lang="{item_lang}">{_xml(blurb)}</content>',
                 f"    <author>{author}</author>",
             ]
         )
@@ -1600,7 +1843,8 @@ def _taxonomy_payload(generated: datetime) -> dict[str, object]:
                 "zh": domain.zh,
                 "en": domain.en,
                 "tags": [
-                    {"zh": tag, "en": TAG_LABELS_EN[tag]} for tag in tags
+                    {"zh": tag, "en": TAG_LABELS_EN[tag], "slug": TAG_SLUGS[tag]}
+                    for tag in tags
                 ],
             }
         )
@@ -1618,6 +1862,11 @@ def _taxonomy_payload(generated: datetime) -> dict[str, object]:
             for source_type in SOURCE_TYPES
         ],
     }
+
+
+def _feed_title_tag(lang: str, tag: str) -> str:
+    label = tag if lang == "zh" else TAG_LABELS_EN.get(tag, tag)
+    return f"{t(lang, 'site_title')} · {label}"
 
 
 def _feed_title(
@@ -1642,7 +1891,8 @@ def _feed_description(lang: str, truncated: bool) -> str:
             text += " 本文件只保留最新 200 篇。"
         return text
     text = (
-        "Filtered engineering blogs, keep only. Editor notes and item text are in Chinese (zh-CN). "
+        "Filtered engineering blogs, keep only. Item text is English: "
+        "reason_en when present, otherwise a short English excerpt or source metadata. "
         "Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai."
     )
     if truncated:
@@ -1701,7 +1951,9 @@ def _public_page_stem(page_name: str) -> str:
 def _item_blurb(item: SyndicatedItem, lang: str) -> str:
     shown = item.title_zh if lang == "zh" else item.title_en
     parts: list[str] = []
-    if item.reason:
+    if lang == "en":
+        parts.append(_english_note(item))
+    elif item.reason:
         parts.append(item.reason)
     if item.title_original and item.title_original != shown:
         if lang == "zh":
@@ -1709,6 +1961,64 @@ def _item_blurb(item: SyndicatedItem, lang: str) -> str:
         else:
             parts.append(f"Original title: {item.title_original}")
     return "\n".join(parts)
+
+
+def _usable_reason_en(value: str | None) -> str:
+    text = _one_line(value or "")
+    if not text or han_ratio(text) >= 0.2:
+        return ""
+    return text
+
+
+def _english_excerpt(summary: str | None) -> str:
+    """清洗后的非中文原文摘录。中文摘要、过短文本和残留标签都不采用。"""
+    text = plain_text(summary)
+    if len(text) < 24 or han_ratio(text) >= 0.15 or "<" in text or ">" in text:
+        return ""
+    limit = 320
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    space = cut.rfind(" ")
+    if space >= int(limit * 0.6):
+        cut = cut[:space]
+    return cut.rstrip(".,;: ") + "…"
+
+
+def _english_note(item: SyndicatedItem) -> str:
+    if item.reason_en:
+        return item.reason_en
+    if item.summary_en:
+        return item.summary_en
+    domains = (
+        ", ".join(_domain_label(domain, "en") for domain in item.domains)
+        or "General"
+    )
+    tags = (
+        ", ".join(_tag_label(tag) for tag in item.tags) if item.tags else "untagged"
+    )
+    return f"From {item.source_name}. Domain: {domains}. Tags: {tags}."
+
+
+def _primary_domain(item: SyndicatedItem) -> str | None:
+    """词表顺序最靠前的领域。精选 OPML 用它保证每篇文章只出现一次。"""
+    return item.domains[0] if item.domains else None
+
+
+def published_day(
+    published_at: str | None,
+    first_seen_at: str | None,
+    generated_at: str | None,
+) -> str:
+    """与订阅流相同的未来时间钳制，再取 UTC 日期。"""
+    clamped = _clamp_published(
+        parse_timestamp(published_at),
+        parse_timestamp(generated_at),
+        parse_timestamp(first_seen_at),
+    )
+    if clamped is None:
+        return (published_at or "")[:10]
+    return _format_utc(clamped)[:10]
 
 
 def _cap(items: Sequence[SyndicatedItem]) -> tuple[list[SyndicatedItem], bool]:
@@ -1755,10 +2065,43 @@ def _fresh_payload(
         "next": {
             "48h": subscribe_link("digest-window-48h-json").url(origin),
             "48h_md": subscribe_link("digest-window-48h-md").url(origin),
+            "48h_en": subscribe_link("digest-window-48h-en-md").url(origin),
             "daily": subscribe_link("daily-latest-md").url(origin),
+            "daily_en": subscribe_link("daily-latest-en-md").url(origin),
+            "weekly": subscribe_link("weekly-latest-md").url(origin),
+            "weekly_en": subscribe_link("weekly-latest-en-md").url(origin),
             "llms": subscribe_link("meta-llms").url(origin),
         },
+        "archives": {
+            "daily_md_en": "/archive/daily/{date}.en.md",
+            "weekly_md_en": "/archive/weekly/{week}.en.md",
+        },
     }
+
+
+def _upstream_rows(
+    views: Sequence[object],
+) -> tuple[list[tuple[str, str, str | None]], list[tuple[str, str, str | None]]]:
+    company: list[tuple[str, str, str | None]] = []
+    individual: list[tuple[str, str, str | None]] = []
+    seen: set[str] = set()
+    ordered = sorted(views, key=lambda view: view.info.name.casefold())  # type: ignore[attr-defined]
+    for view in ordered:
+        info = view.info  # type: ignore[attr-defined]
+        if not getattr(info, "has_upstream_feed", False) or not info.feed_url:
+            continue
+        fresh = view.freshness  # type: ignore[attr-defined]
+        if fresh is not None and fresh.status == "入口失效":
+            continue
+        if info.feed_url in seen:
+            continue
+        seen.add(info.feed_url)
+        row = (info.name, info.feed_url, info.homepage_url)
+        if info.source_type == "individual":
+            individual.append(row)
+        else:
+            company.append(row)
+    return company, individual
 
 
 def _write_opml(
@@ -1768,72 +2111,85 @@ def _write_opml(
     views: Sequence[object],
 ) -> None:
     for lang in ("zh", "en"):
-        title, groups = _curated_opml_groups(lang, origin)
+        title, groups, notes, owner = _curated_opml_groups(lang, origin)
         _write_text(
             out / "opml" / f"curated-{lang}.opml",
-            _render_opml(title, groups, generated),
+            _render_opml(title, groups, generated, owner_name=owner, notes=notes),
         )
-    company: list[tuple[str, str, str | None]] = []
-    individual: list[tuple[str, str, str | None]] = []
-    ordered = sorted(views, key=lambda view: view.info.name.casefold())  # type: ignore[attr-defined]
-    for view in ordered:
-        info = view.info  # type: ignore[attr-defined]
-        if not getattr(info, "has_upstream_feed", False) or not info.feed_url:
-            continue
-        fresh = view.freshness  # type: ignore[attr-defined]
-        if fresh is not None and fresh.status == "入口失效":
-            continue
-        row = (info.name, info.feed_url, info.homepage_url)
-        if info.source_type == "individual":
-            individual.append(row)
-        else:
-            company.append(row)
-    groups = [
+    company, individual = _upstream_rows(views)
+    zh_groups = [
         group
         for group in (("公司团队", company), ("个人博客", individual))
         if group[1]
     ]
+    en_groups = [
+        group
+        for group in (("Company teams", company), ("Personal blogs", individual))
+        if group[1]
+    ]
     _write_text(
         out / "opml" / "sources.opml",
-        _render_opml("工程博客聚合 · 上游 RSS", groups, generated),
+        _render_opml(
+            "工程博客聚合 · 上游 RSS",
+            zh_groups,
+            generated,
+            owner_name="工程博客聚合",
+        ),
+    )
+    _write_text(
+        out / "opml" / "sources-en.opml",
+        _render_opml(
+            "Engineering Blogs · Upstream RSS",
+            en_groups,
+            generated,
+            owner_name="Engineering Blogs",
+        ),
     )
 
 
 def _curated_opml_groups(
     lang: str, origin: str
-) -> tuple[str, list[tuple[str, list[tuple[str, str, str | None]]]]]:
+) -> tuple[
+    str,
+    list[tuple[str, list[tuple[str, str, str | None]]]],
+    tuple[str, ...],
+    str,
+]:
+    """精选包只含 8 个互斥主领域 RSS，不混入全局流、领域过滤流或来源类型流。"""
     home = origin + ("/" if lang == "zh" else "/en/")
-
-    def row(link_id: str) -> tuple[str, str, str | None]:
-        link = subscribe_link(link_id)
-        label = link.label_zh if lang == "zh" else link.label_en
-        return label, link.url(origin), home
-
-    global_ids = [f"feed-rss-{lang}", f"feed-atom-{lang}", f"feed-json-{lang}"]
+    rows = []
+    for domain in DOMAIN_META:
+        label = domain.zh if lang == "zh" else domain.en
+        url = origin + f"/feed/rss/{lang}/primary/{domain.id}.xml"
+        rows.append((label, url, home))
     if lang == "zh":
-        global_ids.insert(0, "feed-xml")
-    groups = [
+        return (
+            "工程博客聚合 · 主领域精选",
+            [("主领域", rows)],
+            (
+                "每篇文章只归入一个主领域（词表顺序最靠前的领域）。"
+                "不要把这份 OPML 和全局流、领域过滤流或来源类型流一起导入。",
+            ),
+            "工程博客聚合",
+        )
+    return (
+        "Engineering Blogs · Primary domains",
+        [("Primary domains", rows)],
         (
-            "全局" if lang == "zh" else "All",
-            [row(link_id) for link_id in global_ids],
+            "Each post appears in exactly one primary domain, the earliest domain in the taxonomy. "
+            "Do not import this file together with the global, domain-filter, or source-type feeds.",
         ),
-        (
-            "领域" if lang == "zh" else "Domains",
-            [row(f"feed-rss-{lang}-domain-{domain.id}") for domain in DOMAIN_META],
-        ),
-        (
-            "来源类型" if lang == "zh" else "Source type",
-            [row(f"feed-rss-{lang}-type-{source_type}") for source_type in SOURCE_TYPES],
-        ),
-    ]
-    title = "工程博客聚合 · 中文精选" if lang == "zh" else "Engineering Blogs · English picks"
-    return title, groups
+        "Engineering Blogs",
+    )
 
 
 def _render_opml(
     title: str,
     groups: Sequence[tuple[str, Sequence[tuple[str, str, str | None]]]],
     generated: datetime,
+    *,
+    owner_name: str,
+    notes: Sequence[str] = (),
 ) -> str:
     created = format_datetime(generated, usegmt=True)
     lines = [
@@ -1842,10 +2198,12 @@ def _render_opml(
         "  <head>",
         f"    <title>{_xml(title)}</title>",
         f"    <dateCreated>{_xml(created)}</dateCreated>",
-        "    <ownerName>工程博客聚合</ownerName>",
+        f"    <ownerName>{_xml(owner_name)}</ownerName>",
         "  </head>",
         "  <body>",
     ]
+    for note in notes:
+        lines.append(f'    <outline text="{_xml(note)}" title="{_xml(note)}"/>')
     for heading, rows in groups:
         lines.append(f'    <outline text="{_xml(heading)}" title="{_xml(heading)}">')
         for text, xml_url, html_url in rows:

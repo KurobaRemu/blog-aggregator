@@ -19,6 +19,7 @@ export interface DomainInfo {
 export interface TaxonomyTag {
   zh: string;
   en: string;
+  slug?: string;
   count: number;
 }
 
@@ -129,6 +130,9 @@ export interface SourcePage {
   has_icon: boolean;
   visible_count: number;
   total_count: number;
+  visible_shown?: number;
+  filtered_count?: number;
+  filtered_shown?: number;
   freshness: Freshness | null;
   last_ok_at: string | null;
   last_error: string | null;
@@ -155,6 +159,7 @@ export interface SubscribeLink {
   lang: string | null;
   domain: string | null;
   source_type: string | null;
+  tag?: string | null;
   window: string | null;
   label_zh: string;
   label_en: string;
@@ -167,6 +172,7 @@ export interface SubscribeArchiveSpec {
   id: string;
   path_json: string;
   path_md: string;
+  path_md_en?: string;
   retain: number;
   label_zh: string;
   label_en: string;

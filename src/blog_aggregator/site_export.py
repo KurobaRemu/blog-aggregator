@@ -45,14 +45,23 @@ from blog_aggregator.site import (
 from blog_aggregator.store import Store
 from blog_aggregator.syndication import (
     normalize_origin,
+    published_day,
     subscribe_manifest,
     subscription_metrics,
 )
-from blog_aggregator.taxonomy import CANONICAL_GROUPS, CANONICAL_TAGS, TAG_LABELS_EN
+from blog_aggregator.taxonomy import (
+    CANONICAL_GROUPS,
+    CANONICAL_TAGS,
+    TAG_LABELS_EN,
+    TAG_SLUGS,
+)
 from blog_aggregator.verdicts import Verdict, load_verdicts
 
 # 与首页每批追加条数一致。只写进 contract。
 FEED_BATCH_SIZE = 40
+# 来源页静态 HTML 只渲染最近一批，其余收录文章仍在首页按来源筛选。
+SOURCE_PAGE_VISIBLE_CAP = 80
+SOURCE_PAGE_FILTERED_CAP = 40
 
 CONTRACT_FILES = (
     "manifest.json",
@@ -131,16 +140,21 @@ def _public_url(url: str) -> str:
     return safe_href(url) or ""
 
 
+def _public_day(entry: EntryRecord, generated_at: str) -> str:
+    return published_day(entry.published_at, entry.first_seen_at, generated_at)
+
+
 def _visible_entry(
     entry: EntryRecord,
     verdicts: dict[str, Verdict],
     view: SourceView | None,
+    generated_at: str,
 ) -> dict[str, object]:
     verdict = verdicts.get(entry.url)
     info = None if view is None else view.info
     return {
         "url": _public_url(entry.url),
-        "published_day": entry.published_at[:10],
+        "published_day": _public_day(entry, generated_at),
         "source_id": entry.source_id,
         "source_name": entry.source_id if info is None else info.name,
         "page_name": "" if view is None else view.page_name,
@@ -154,12 +168,12 @@ def _visible_entry(
 
 
 def _source_entry(
-    entry: EntryRecord, verdicts: dict[str, Verdict]
+    entry: EntryRecord, verdicts: dict[str, Verdict], generated_at: str
 ) -> dict[str, object]:
     verdict = verdicts.get(entry.url)
     return {
         "url": _public_url(entry.url),
-        "published_day": entry.published_at[:10],
+        "published_day": _public_day(entry, generated_at),
         "tags": _tags(entry, verdicts),
         "reason": _recommend_reason(verdict),
         "title": _titles(entry, verdict),
@@ -167,7 +181,7 @@ def _source_entry(
 
 
 def _filtered_entry(
-    entry: EntryRecord, verdicts: dict[str, Verdict]
+    entry: EntryRecord, verdicts: dict[str, Verdict], generated_at: str
 ) -> dict[str, object]:
     verdict = verdicts.get(entry.url)
     drop = None
@@ -178,7 +192,7 @@ def _filtered_entry(
             "prompt_version": verdict.prompt_version,
             "input_source": verdict.input_source,
         }
-    payload = _source_entry(entry, verdicts)
+    payload = _source_entry(entry, verdicts, generated_at)
     payload["filter_reason"] = entry.filter_reason
     payload["drop"] = drop
     return payload
@@ -419,6 +433,7 @@ def export_site(
                         {
                             "zh": tag,
                             "en": TAG_LABELS_EN[tag],
+                            "slug": TAG_SLUGS[tag],
                             "count": tag_counts[tag],
                         }
                         for tag in group_tags
@@ -446,7 +461,7 @@ def export_site(
         )
         latest_day = ""
         if latest is not None and latest.published_at:
-            latest_day = latest.published_at[:10]
+            latest_day = _public_day(latest, prepared["generated_iso"])
         source_rows.append(
             {
                 "id": view.info.id,
@@ -494,7 +509,12 @@ def export_site(
                 item.id: domain_counts[item.id] for item in DOMAIN_META
             },
             "entries": [
-                _visible_entry(entry, verdicts, views_by_id.get(entry.source_id))
+                _visible_entry(
+                    entry,
+                    verdicts,
+                    views_by_id.get(entry.source_id),
+                    prepared["generated_iso"],
+                )
                 for entry in home_entries[:INITIAL_FEED_LIMIT]
             ],
         },
@@ -539,15 +559,24 @@ def export_site(
                 "has_icon": view.info.has_icon,
                 "visible_count": len(view.visible_entries),
                 "total_count": len(view.entries),
+                "visible_shown": min(
+                    len(view.visible_entries), SOURCE_PAGE_VISIBLE_CAP
+                ),
+                "filtered_count": len(view.filtered_entries),
+                "filtered_shown": min(
+                    len(view.filtered_entries), SOURCE_PAGE_FILTERED_CAP
+                ),
                 "freshness": _freshness_payload(view),
                 "last_ok_at": view.last_ok_at,
                 "last_error": view.last_error,
                 "last_error_at": view.last_error_at,
                 "visible": [
-                    _source_entry(entry, verdicts) for entry in view.visible_entries
+                    _source_entry(entry, verdicts, prepared["generated_iso"])
+                    for entry in view.visible_entries[:SOURCE_PAGE_VISIBLE_CAP]
                 ],
                 "filtered": [
-                    _filtered_entry(entry, verdicts) for entry in view.filtered_entries
+                    _filtered_entry(entry, verdicts, prepared["generated_iso"])
+                    for entry in view.filtered_entries[:SOURCE_PAGE_FILTERED_CAP]
                 ],
             },
         )
