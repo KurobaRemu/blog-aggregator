@@ -7,6 +7,88 @@
     <language>zh-CN</language>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>为什么 React 用相同值调用 setState 仍会重新渲染</title>
+      <link>https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</guid>
+      <pubDate>Tue, 08 Dec 2026 19:16:02 GMT</pubDate>
+      <description>深入剖析 React 状态比较与 bail-out 内部机制，包含 Object.is 语义、eager 与 render-phase bail-out 的取舍分析，属于有技术深度的前端工程文章。</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>前端工程</category>
+      <category>React</category>
+      <category>JavaScript</category>
+      <category>lang</category>
+      <category>frontend</category>
+      <source url="https://sitepoint.com">SitePoint</source>
+    </item>
+    <item>
+      <title>深入 Intel 8087 芯片：对数算法</title>
+      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
+      <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
+      <pubDate>Tue, 08 Dec 2026 17:33:50 GMT</pubDate>
+      <description>深入剖析 Intel 8087 对数指令的微码实现、CORDIC 与多项式混合算法及历史渊源，属于底层硬件与算法工程细节。</description>
+      <dc:creator>Ken Shirriff</dc:creator>
+      <category>编译器与运行时</category>
+      <category>C/C++</category>
+      <category>lang</category>
+      <source url="https://www.righto.com/">Ken Shirriff</source>
+    </item>
+    <item>
+      <title>用 Django 和 GeoDjango 构建基于位置的 Web 应用</title>
+      <link>https://realpython.com/location-based-app-with-geodjango-tutorial/</link>
+      <guid isPermaLink="true">https://realpython.com/location-based-app-with-geodjango-tutorial/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Real Python 的 GeoDjango 实战教程，涵盖空间数据库、PostGIS、空间查询与数据迁移等具体工程细节，具备可迁移的实践价值。</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>数据库</category>
+      <category>Python</category>
+      <category>PostgreSQL</category>
+      <category>data</category>
+      <category>lang</category>
+      <source url="https://realpython.com/blog/">Real Python</source>
+    </item>
+    <item>
+      <title>pandas 中的 SettingWithCopyWarning：视图与副本</title>
+      <link>https://realpython.com/pandas-settingwithcopywarning/</link>
+      <guid isPermaLink="true">https://realpython.com/pandas-settingwithcopywarning/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description>深入讲解 pandas 视图与副本机制、链式赋值陷阱及 Copy-on-Write 语义变化，属于有技术深度的库内部机制与最佳实践分析。</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>数据工程</category>
+      <category>data</category>
+      <category>lang</category>
+      <source url="https://realpython.com/blog/">Real Python</source>
+    </item>
+    <item>
+      <title>Python import：高级技巧与提示</title>
+      <link>https://realpython.com/python-import/</link>
+      <guid isPermaLink="true">https://realpython.com/python-import/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description>系统讲解 Python import 机制、importlib 动态导入、自定义 finder/loader 与插件架构，属于有深度的语言运行时与工程实践内容。</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>编译器与运行时</category>
+      <category>软件工程</category>
+      <category>lang</category>
+      <category>eng</category>
+      <source url="https://realpython.com/blog/">Real Python</source>
+    </item>
+    <item>
+      <title>90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer</title>
+      <link>https://shopify.engineering/rust</link>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
+      <description>Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>Rust</category>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category>backend</category>
+      <category>perf</category>
+      <category>lang</category>
+      <source url="https://shopify.engineering/">Shopify Engineering</source>
+    </item>
+    <item>
       <title>Goldilocks 素数 与 Solinas 素数</title>
       <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
@@ -322,93 +404,6 @@
       <category>lang</category>
       <category>frontend</category>
       <source url="https://blog.jetbrains.com/kotlin/">Kotlin</source>
-    </item>
-    <item>
-      <title>Vulkan：高性能 Android 游戏的关键标准</title>
-      <link>https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文章讨论 Vulkan 在 Android 游戏性能优化中的工程取舍，包含驱动开销、同步与内存控制、着色器预热、管线状态缓存和兼容回退等可迁移实践。</description>
-      <dc:creator>Android</dc:creator>
-      <category>C/C++</category>
-      <category>Android</category>
-      <category>性能优化</category>
-      <category>perf</category>
-      <category>lang</category>
-      <category>frontend</category>
-      <source url="https://android-developers.blogspot.com/">Android</source>
-    </item>
-    <item>
-      <title>当 N+1 修复方案成为新的问题</title>
-      <link>https://feed.thoughtbot.com/link/24077/17547101/when-the-n-1-fix-becomes-the-problem</link>
-      <guid isPermaLink="true">https://feed.thoughtbot.com/link/24077/17547101/when-the-n-1-fix-becomes-the-problem</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>这是一篇围绕 Rails ActionText N+1 与预加载取舍的性能调试文章，具备可迁移的工程经验。</description>
-      <dc:creator>Thoughtbot</dc:creator>
-      <category>Ruby</category>
-      <category>性能优化</category>
-      <category>perf</category>
-      <category>lang</category>
-      <source url="https://robots.thoughtbot.com/">Thoughtbot</source>
-    </item>
-    <item>
-      <title>如果 AI 能写 Rust，为什么还需要 Laravel Rust？</title>
-      <link>https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/</link>
-      <guid isPermaLink="true">https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文章围绕 AI 生成代码时代仍需约定式 Web 框架展开分析，并讨论了 Laravel Rust 的设计取舍与基础组件标准化价值。</description>
-      <dc:creator>Amit Merchant</dc:creator>
-      <category>Rust</category>
-      <category>软件工程</category>
-      <category>AI工程</category>
-      <category>ai</category>
-      <category>lang</category>
-      <category>eng</category>
-      <source url="https://www.amitmerchant.com/">Amit Merchant</source>
-    </item>
-    <item>
-      <title>使用 Microsoft Agent Framework 和 Foundry 构建 .NET 决策 Agent</title>
-      <link>https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 GMT</pubDate>
-      <description>文章详细讲解 .NET 决策代理的接口契约、结构化结果、错误处理与 Foundry 托管方式，具备可迁移的 AI 工程实践价值。</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI工程</category>
-      <category>编译器与运行时</category>
-      <category>AI Agent</category>
-      <category>ai</category>
-      <category>lang</category>
-      <source url="https://blogs.msdn.microsoft.com/dotnet/">.NET</source>
-    </item>
-    <item>
-      <title>如何用 Python、FastAPI 和企业级 API 构建 AI Agent</title>
-      <link>https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/?utm_source=rss</guid>
-      <pubDate>Tue, 01 Dec 2026 16:09:33 GMT</pubDate>
-      <description>文章主题是用 Python 和 FastAPI 构建 AI Agent 并集成企业 API，属于有工程实践价值的 AI 应用开发教程。</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>Python</category>
-      <category>API设计</category>
-      <category>backend</category>
-      <category>ai</category>
-      <category>lang</category>
-      <source url="https://sitepoint.com">SitePoint</source>
-    </item>
-    <item>
-      <title>使用 HTML5 音频和视频事件构建 JavaScript 媒体分析仪表盘</title>
-      <link>https://www.sitepoint.com/building-a-javascript-media-analytics-dashboard-with-html5-audio-and-video-events/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/building-a-javascript-media-analytics-dashboard-with-html5-audio-and-video-events/?utm_source=rss</guid>
-      <pubDate>Tue, 01 Dec 2026 13:03:48 GMT</pubDate>
-      <description>文章围绕 HTML5 音视频事件与 JavaScript 分析仪表盘实现，属于可迁移的前端工程实践。</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>JavaScript</category>
-      <category>前端工程</category>
-      <category>数据工程</category>
-      <category>data</category>
-      <category>lang</category>
-      <category>frontend</category>
-      <source url="https://sitepoint.com">SitePoint</source>
     </item>
   </channel>
 </rss>

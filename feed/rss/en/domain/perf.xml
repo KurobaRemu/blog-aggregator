@@ -7,6 +7,78 @@
     <language>en</language>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Spark is now the best engine for batch and real-time processing</title>
+      <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Databricks 工程博客深入讲解 Spark 实时模式的架构改进、异步进度跟踪与基准测试对比，包含延迟优化细节和取舍分析，属于有技术深度的流处理工程文章。</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Stream Processing</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category>backend</category>
+      <category>data</category>
+      <category>perf</category>
+      <source url="https://www.databricks.com/">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Did Google Break Their Hardware Security Keys?</title>
+      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
+      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
+      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
+      <description>这是一篇关于硬件安全密钥登录流程故障的深入技术排查与用户体验分析，涉及 WebAuthn、FIDO、udev 权限等工程细节，具有可迁移的实践经验。</description>
+      <dc:creator>Kyle Kingsbury</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Debugging</category>
+      <category>perf</category>
+      <category>eng</category>
+      <source url="https://aphyr.com/">Kyle Kingsbury</source>
+    </item>
+    <item>
+      <title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
+      <link>https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>文章深入分析了 AI 模拟器如何通过 roofline 模型将内存受限的物理求解器转为计算密集型矩阵乘法，实现 50 倍能效提升，包含架构设计与性能取舍细节。</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Machine Learning</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</title>
+      <link>https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:33:42 GMT</pubDate>
+      <description>NVIDIA 工程团队详述 Ergo 大模型在 Blackwell/Vera Rubin 上的推理优化细节，包括混合注意力、稀疏专家通信与投机解码，属于有深度的 AI 工程实践。</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+      <link>https://shopify.engineering/rust</link>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
+      <description>Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>Rust</category>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category>backend</category>
+      <category>perf</category>
+      <category>lang</category>
+      <source url="https://shopify.engineering/">Shopify Engineering</source>
+    </item>
+    <item>
       <title>Why git blame is not enough to trace a production bug</title>
       <link>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</link>
       <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</guid>
@@ -449,77 +521,6 @@
       <category>perf</category>
       <category>ai</category>
       <source url="https://stackoverflow.blog/engineering/">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Vulkan: The Essential Standard for High-Performance Android Gaming</title>
-      <link>https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文章讨论 Vulkan 在 Android 游戏性能优化中的工程取舍，包含驱动开销、同步与内存控制、着色器预热、管线状态缓存和兼容回退等可迁移实践。</description>
-      <dc:creator>Android</dc:creator>
-      <category>C/C++</category>
-      <category>Android</category>
-      <category>Performance</category>
-      <category>perf</category>
-      <category>lang</category>
-      <category>frontend</category>
-      <source url="https://android-developers.blogspot.com/">Android</source>
-    </item>
-    <item>
-      <title>7 signs your team is losing control of your AI-built app</title>
-      <link>https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文章给出 AI 生成应用在真实流量、调试循环、权限安全等方面的具体症状与修复实践，属于有深度的工程经验。</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Debugging</category>
-      <category>perf</category>
-      <category>ai</category>
-      <source url="https://evilmartians.com/chronicles/">Evil Martians</source>
-    </item>
-    <item>
-      <title>When the N+1 fix becomes the problem</title>
-      <link>https://feed.thoughtbot.com/link/24077/17547101/when-the-n-1-fix-becomes-the-problem</link>
-      <guid isPermaLink="true">https://feed.thoughtbot.com/link/24077/17547101/when-the-n-1-fix-becomes-the-problem</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>这是一篇围绕 Rails ActionText N+1 与预加载取舍的性能调试文章，具备可迁移的工程经验。</description>
-      <dc:creator>Thoughtbot</dc:creator>
-      <category>Ruby</category>
-      <category>Performance</category>
-      <category>perf</category>
-      <category>lang</category>
-      <source url="https://robots.thoughtbot.com/">Thoughtbot</source>
-    </item>
-    <item>
-      <title>NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks</title>
-      <link>https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <description>文章深入介绍了 AI-RAN 感知平台的四种接入点、GPU 加速信号处理与 NeuralMTI 算法的量化性能提升，属于有技术细节的 AI 工程与网络系统设计说明。</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>Networking</category>
-      <category>Performance</category>
-      <category>infra</category>
-      <category>perf</category>
-      <category>ai</category>
-      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Building SignalRoot AI: What 200 Incident Tests Taught Me About Trusting AI in Cloud Operations</title>
-      <link>https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/?utm_source=rss</guid>
-      <pubDate>Tue, 01 Dec 2026 16:33:33 GMT</pubDate>
-      <description>标题显示其基于 200 次事故测试总结 AI 在云运维中的可信度与实践经验，属于 AI/DevOps 工程复盘。</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>SRE</category>
-      <category>Platform Engineering</category>
-      <category>Incident Review</category>
-      <category>infra</category>
-      <category>perf</category>
-      <source url="https://sitepoint.com">SitePoint</source>
     </item>
   </channel>
 </rss>

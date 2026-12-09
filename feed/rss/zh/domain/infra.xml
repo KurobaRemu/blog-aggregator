@@ -7,6 +7,20 @@
     <language>zh-CN</language>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>使用 NVIDIA Health Validation 评估 AI 工厂中的 GPU 节点健康</title>
+      <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:01 GMT</pubDate>
+      <description>文章深入介绍了 GPU 节点健康校验工具的设计与实操，涵盖检查目录、测量契约、严重度判定与修复工作流，属于可迁移的 AI 基础设施工程实践。</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category>infra</category>
+      <category>ai</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
+    </item>
+    <item>
       <title>我们留下的链接</title>
       <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
       <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
@@ -383,91 +397,6 @@
       <category>infra</category>
       <category>ai</category>
       <source url="https://cloud.google.com/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>共享资源池，个体限额：Pinterest 如何为 AI 工具设定预算</title>
-      <link>https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Tue, 01 Dec 2026 20:31:01 GMT</pubDate>
-      <description>文章详细复盘 AI 工具预算系统从请求配额到共享池与个人护栏的演进，包含成本计量、配额治理和激励取舍等可迁移工程经验。</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>平台工程</category>
-      <category>infra</category>
-      <category>ai</category>
-      <source url="https://medium.com/">Pinterest Engineering</source>
-    </item>
-    <item>
-      <title>共享池与独立限额：Pinterest 如何为 AI 工具分配预算</title>
-      <link>https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Tue, 01 Dec 2026 20:31:01 GMT</pubDate>
-      <description>文章详述 Pinterest AI 工具预算系统从请求配额到共享池与个人护栏的演进，包含成本计量、限额设计和滚动窗口等工程取舍，具备可迁移的平台工程实践经验。</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>AI工程</category>
-      <category>平台工程</category>
-      <category>infra</category>
-      <category>ai</category>
-      <source url="https://medium.com/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>NVIDIA Aerial Sense：在蜂窝网络中实现高保真感知</title>
-      <link>https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <description>文章深入介绍了 AI-RAN 感知平台的四种接入点、GPU 加速信号处理与 NeuralMTI 算法的量化性能提升，属于有技术细节的 AI 工程与网络系统设计说明。</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>网络与协议</category>
-      <category>性能优化</category>
-      <category>infra</category>
-      <category>perf</category>
-      <category>ai</category>
-      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>用 NVIDIA 参考架构扩展 Agentic 工作负载的数据处理</title>
-      <link>https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <description>文章深入分析了 agentic 数据处理中存储带宽瓶颈与网络架构取舍，给出参考架构设计细节，属于有工程价值的架构说明。</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>系统设计</category>
-      <category>AI工程</category>
-      <category>网络与协议</category>
-      <category>backend</category>
-      <category>infra</category>
-      <category>ai</category>
-      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>构建 SignalRoot AI：200 次故障测试让我学会在云运维中信任 AI</title>
-      <link>https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/?utm_source=rss</guid>
-      <pubDate>Tue, 01 Dec 2026 16:33:33 GMT</pubDate>
-      <description>标题显示其基于 200 次事故测试总结 AI 在云运维中的可信度与实践经验，属于 AI/DevOps 工程复盘。</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>SRE</category>
-      <category>平台工程</category>
-      <category>事故复盘</category>
-      <category>infra</category>
-      <category>perf</category>
-      <source url="https://sitepoint.com">SitePoint</source>
-    </item>
-    <item>
-      <title>为什么 Windows Explorer 会显示与 Roblox 的软件冲突提示？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
-      <description>文章解释了 Windows 通知来源归因、Explorer 注入与反作弊误报机制，并给出了正确的通知设计实践。</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>平台工程</category>
-      <category>安全</category>
-      <category>系统设计</category>
-      <category>backend</category>
-      <category>infra</category>
-      <category>eng</category>
-      <source url="https://blogs.msdn.microsoft.com/oldnewthing/">Raymond Chen</source>
     </item>
   </channel>
 </rss>

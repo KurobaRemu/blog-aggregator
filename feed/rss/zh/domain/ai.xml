@@ -7,6 +7,145 @@
     <language>zh-CN</language>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/ai.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>SPECTER3：面向科学搜索与专利检索的嵌入模型</title>
+      <link>https://huggingface.co/blog/allenai/specter3</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
+      <pubDate>Tue, 08 Dec 2026 20:06:21 GMT</pubDate>
+      <description>介绍科学检索与专利检索嵌入模型家族的设计、训练方法与工程取舍，含长上下文、任务指令、压缩感知目标等技术细节。</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>搜索与索引</category>
+      <category>LLM</category>
+      <category>data</category>
+      <category>ai</category>
+      <source url="https://huggingface.co/">Hugging Face</source>
+    </item>
+    <item>
+      <title>构建持久化 Agent</title>
+      <link>https://www.langchain.com/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+      <pubDate>Tue, 08 Dec 2026 19:24:53 GMT</pubDate>
+      <description>LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>ai</category>
+      <source url="https://www.langchain.com/">LangChain</source>
+    </item>
+    <item>
+      <title>使用 NVIDIA Health Validation 评估 AI 工厂中的 GPU 节点健康</title>
+      <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:01 GMT</pubDate>
+      <description>文章深入介绍了 GPU 节点健康校验工具的设计与实操，涵盖检查目录、测量契约、严重度判定与修复工作流，属于可迁移的 AI 基础设施工程实践。</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category>infra</category>
+      <category>ai</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Airwallex 如何借助 Zipline 与 Bigtable 交付实时 AI</title>
+      <link>https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>文章深入介绍了 Airwallex 基于 Chronon/Zipline 与 Bigtable 构建实时 AI 特征服务的架构设计，涵盖预聚合分片、批流分离、延迟与成本取舍等可迁移的工程细节。</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>数据库</category>
+      <category>AI工程</category>
+      <category>流处理</category>
+      <category>data</category>
+      <category>ai</category>
+      <source url="https://cloud.google.com/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>构建 Twist：一个多模态内容理解平台</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>LLM</category>
+      <category>backend</category>
+      <category>ai</category>
+      <source url="https://cloud.google.com/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>构建一个能证明其补丁有效并持续学习的缺陷修复 Agent</title>
+      <link>https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>文章深入介绍了 BugFixAgent 的工程实现，包括双向单元测试验证、结构化知识库和仓库绑定等设计取舍，属于可迁移的 AI 工程实践经验。</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category>ai</category>
+      <category>eng</category>
+      <source url="https://cloud.google.com/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>以 50 倍能效运行全球公里级天气模拟</title>
+      <link>https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>文章深入分析了 AI 模拟器如何通过 roofline 模型将内存受限的物理求解器转为计算密集型矩阵乘法，实现 50 倍能效提升，包含架构设计与性能取舍细节。</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>机器学习</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>在 NVIDIA Vera Rubin 与 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码 Agent</title>
+      <link>https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:33:42 GMT</pubDate>
+      <description>NVIDIA 工程团队详述 Ergo 大模型在 Blackwell/Vera Rubin 上的推理优化细节，包括混合注意力、稀疏专家通信与投机解码，属于有深度的 AI 工程实践。</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category>perf</category>
+      <category>ai</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Expedia Group 如何用 Sira 构建、发布与运维 AI Agent</title>
+      <link>https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</link>
+      <guid isPermaLink="true">https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</guid>
+      <pubDate>Tue, 08 Dec 2026 12:01:04 GMT</pubDate>
+      <description>Expedia 工程团队详述内部 AI Agent 平台 EGen 的分层架构、开放协议选型与可替换性设计取舍，属于有深度的 AI 工程实践。</description>
+      <dc:creator>Expedia</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>backend</category>
+      <category>ai</category>
+      <source url="https://medium.com/expedia-group-tech">Expedia</source>
+    </item>
+    <item>
+      <title>我们让一个软件工厂做了一个月的数据库存储开发</title>
+      <link>https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</link>
+      <guid isPermaLink="true">https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Neon 工程团队详述用编码智能体集群开发数据库存储层的实践，包含 token 成本拆解、架构设计与瓶颈分析，属于可迁移的 AI 工程经验。</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>数据库</category>
+      <category>data</category>
+      <category>ai</category>
+      <source url="https://neon.com/">Neon</source>
+    </item>
+    <item>
       <title>小型 DBA 团队如何将专业能力扩展到数百个生产数据库集群</title>
       <link>https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</link>
       <guid isPermaLink="true">https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</guid>
@@ -20,6 +159,20 @@
       <category>infra</category>
       <category>ai</category>
       <source url="https://www.wix.engineering/">Wix Engineering</source>
+    </item>
+    <item>
+      <title>Agent 可见性检查：一份免费的 10 项扫描，展示 ChatGPT 和 Claude Code 如何读取你的网站</title>
+      <link>https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章深入分析了 AI agent 抓取网页时的真实行为差异（不执行 JS、Markdown 转换、读取预算），并给出可迁移的检测清单与工程取舍，属于 AI 工程实践。</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>前端工程</category>
+      <category>ai</category>
+      <category>frontend</category>
+      <source url="https://evilmartians.com/chronicles/">Evil Martians</source>
     </item>
     <item>
       <title>一个通过 Cohere Transcribe 2 运行实时转写的 Web 应用</title>
@@ -832,172 +985,6 @@
       <category>data</category>
       <category>ai</category>
       <source url="https://clickhouse.com/">ClickHouse</source>
-    </item>
-    <item>
-      <title>你的团队正失去对 AI 构建应用掌控的 7 个迹象</title>
-      <link>https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文章给出 AI 生成应用在真实流量、调试循环、权限安全等方面的具体症状与修复实践，属于有深度的工程经验。</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>调试</category>
-      <category>perf</category>
-      <category>ai</category>
-      <source url="https://evilmartians.com/chronicles/">Evil Martians</source>
-    </item>
-    <item>
-      <title>如果 AI 能写 Rust，为什么还需要 Laravel Rust？</title>
-      <link>https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/</link>
-      <guid isPermaLink="true">https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文章围绕 AI 生成代码时代仍需约定式 Web 框架展开分析，并讨论了 Laravel Rust 的设计取舍与基础组件标准化价值。</description>
-      <dc:creator>Amit Merchant</dc:creator>
-      <category>Rust</category>
-      <category>软件工程</category>
-      <category>AI工程</category>
-      <category>ai</category>
-      <category>lang</category>
-      <category>eng</category>
-      <source url="https://www.amitmerchant.com/">Amit Merchant</source>
-    </item>
-    <item>
-      <title>共享资源池，个体限额：Pinterest 如何为 AI 工具设定预算</title>
-      <link>https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Tue, 01 Dec 2026 20:31:01 GMT</pubDate>
-      <description>文章详细复盘 AI 工具预算系统从请求配额到共享池与个人护栏的演进，包含成本计量、配额治理和激励取舍等可迁移工程经验。</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>平台工程</category>
-      <category>infra</category>
-      <category>ai</category>
-      <source url="https://medium.com/">Pinterest Engineering</source>
-    </item>
-    <item>
-      <title>共享池与独立限额：Pinterest 如何为 AI 工具分配预算</title>
-      <link>https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Tue, 01 Dec 2026 20:31:01 GMT</pubDate>
-      <description>文章详述 Pinterest AI 工具预算系统从请求配额到共享池与个人护栏的演进，包含成本计量、限额设计和滚动窗口等工程取舍，具备可迁移的平台工程实践经验。</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>AI工程</category>
-      <category>平台工程</category>
-      <category>infra</category>
-      <category>ai</category>
-      <source url="https://medium.com/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>NVIDIA Aerial Sense：在蜂窝网络中实现高保真感知</title>
-      <link>https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <description>文章深入介绍了 AI-RAN 感知平台的四种接入点、GPU 加速信号处理与 NeuralMTI 算法的量化性能提升，属于有技术细节的 AI 工程与网络系统设计说明。</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>网络与协议</category>
-      <category>性能优化</category>
-      <category>infra</category>
-      <category>perf</category>
-      <category>ai</category>
-      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>用 NVIDIA 参考架构扩展 Agentic 工作负载的数据处理</title>
-      <link>https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <description>文章深入分析了 agentic 数据处理中存储带宽瓶颈与网络架构取舍，给出参考架构设计细节，属于有工程价值的架构说明。</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>系统设计</category>
-      <category>AI工程</category>
-      <category>网络与协议</category>
-      <category>backend</category>
-      <category>infra</category>
-      <category>ai</category>
-      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>在商店前端和 Checkout 中上线 WebMCP 工具</title>
-      <link>https://shopify.engineering/webmcp</link>
-      <guid isPermaLink="true">https://shopify.engineering/webmcp</guid>
-      <pubDate>Tue, 01 Dec 2026 18:39:38 GMT</pubDate>
-      <description>文章深入分享了 Shopify 大规模部署 WebMCP 的架构取舍、状态同步、监控与性能成本经验，属于有可迁移价值的 AI 工程实践。</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>AI Agent</category>
-      <category>分布式系统</category>
-      <category>backend</category>
-      <category>ai</category>
-      <source url="https://shopify.engineering/">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>使用 Microsoft Agent Framework 和 Foundry 构建 .NET 决策 Agent</title>
-      <link>https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 GMT</pubDate>
-      <description>文章详细讲解 .NET 决策代理的接口契约、结构化结果、错误处理与 Foundry 托管方式，具备可迁移的 AI 工程实践价值。</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI工程</category>
-      <category>编译器与运行时</category>
-      <category>AI Agent</category>
-      <category>ai</category>
-      <category>lang</category>
-      <source url="https://blogs.msdn.microsoft.com/dotnet/">.NET</source>
-    </item>
-    <item>
-      <title>CellGemma：预测细胞响应以加速癌症研究</title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:01:46 GMT</pubDate>
-      <description>DeepMind 官方博客介绍细胞响应预测基础模型的架构设计、训练数据与实验验证，属于有技术细节的 AI 工程文章。</description>
-      <dc:creator>Google DeepMind</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category>ai</category>
-      <source url="https://deepmind.google/">Google DeepMind</source>
-    </item>
-    <item>
-      <title>使用 BigQuery document AI 处理 PDF，实现可扩展的搜索与分析</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
-      <description>虽出自云厂商，但文章深入分析了PDF/RAG管线的布局解析、分块、向量检索、成本延迟与结构化数据Join等工程取舍。</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>数据工程</category>
-      <category>data</category>
-      <category>ai</category>
-      <source url="https://cloud.google.com/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>如何用 Python、FastAPI 和企业级 API 构建 AI Agent</title>
-      <link>https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/?utm_source=rss</guid>
-      <pubDate>Tue, 01 Dec 2026 16:09:33 GMT</pubDate>
-      <description>文章主题是用 Python 和 FastAPI 构建 AI Agent 并集成企业 API，属于有工程实践价值的 AI 应用开发教程。</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>Python</category>
-      <category>API设计</category>
-      <category>backend</category>
-      <category>ai</category>
-      <category>lang</category>
-      <source url="https://sitepoint.com">SitePoint</source>
-    </item>
-    <item>
-      <title>通过配置进行 Harness 工程：VAKRA 给 CUGA 的启示</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
-      <pubDate>Tue, 01 Dec 2026 15:50:26 GMT</pubDate>
-      <description>文章深入分析了 AI Agent harness 的工程取舍，包括工具选择、多步执行模式和最终答案管线，并给出可复用的配置设计与量化收益，属于有技术细节的 AI 工程实践。</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>ai</category>
-      <source url="https://huggingface.co/">Hugging Face</source>
     </item>
   </channel>
 </rss>

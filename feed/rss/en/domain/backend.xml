@@ -7,6 +7,93 @@
     <language>en</language>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/backend.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
+      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文章详述了 epilot 从 Redshift 等多存储迁移到 ClickHouse 的架构取舍、实时摄取管道与多租户行级权限治理，包含具体性能与成本数据，属于有深度的数据平台工程实践。</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Realtime</category>
+      <category>backend</category>
+      <category>data</category>
+      <source url="https://clickhouse.com/">ClickHouse</source>
+    </item>
+    <item>
+      <title>Spark is now the best engine for batch and real-time processing</title>
+      <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Databricks 工程博客深入讲解 Spark 实时模式的架构改进、异步进度跟踪与基准测试对比，包含延迟优化细节和取舍分析，属于有技术深度的流处理工程文章。</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Stream Processing</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category>backend</category>
+      <category>data</category>
+      <category>perf</category>
+      <source url="https://www.databricks.com/">Databricks Blog</source>
+    </item>
+    <item>
+      <title>SQL: The Supply Chain Scanner Gets a Sequel</title>
+      <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
+      <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
+      <description>文章深入讲述了从线性流水线到湖仓一体语料库的架构重构，包含数据建模、幂等性、覆盖率矩阵等具体工程取舍，属于可迁移的架构设计经验。</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category>Security</category>
+      <category>backend</category>
+      <category>data</category>
+      <category>eng</category>
+      <source url="https://www.databricks.com/">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Building Twist, a multimodal content understanding platform</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>文章深入介绍了多模态视频理解平台的架构设计、VLM 单次推理与结构化内容模型的工程取舍，具备可迁移的系统设计经验。</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>LLM</category>
+      <category>backend</category>
+      <category>ai</category>
+      <source url="https://cloud.google.com/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+      <link>https://shopify.engineering/rust</link>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
+      <description>Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。</description>
+      <dc:creator>Shopify Engineering</dc:creator>
+      <category>Rust</category>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category>backend</category>
+      <category>perf</category>
+      <category>lang</category>
+      <source url="https://shopify.engineering/">Shopify Engineering</source>
+    </item>
+    <item>
+      <title>How Expedia Group Builds, Ships and Operates AI Agents with Sira</title>
+      <link>https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</link>
+      <guid isPermaLink="true">https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</guid>
+      <pubDate>Tue, 08 Dec 2026 12:01:04 GMT</pubDate>
+      <description>Expedia 工程团队详述内部 AI Agent 平台 EGen 的分层架构、开放协议选型与可替换性设计取舍，属于有深度的 AI 工程实践。</description>
+      <dc:creator>Expedia</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>backend</category>
+      <category>ai</category>
+      <source url="https://medium.com/expedia-group-tech">Expedia</source>
+    </item>
+    <item>
       <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
       <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</link>
       <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</guid>
@@ -238,6 +325,21 @@
       <source url="https://cloud.google.com/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>Load Eloquent Models From Form Request Input in Laravel</title>
+      <link>https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Fri, 04 Dec 2026 14:00:00 GMT</pubDate>
+      <description>文章用具体代码说明了 Laravel FormRequest 加载 Eloquent 模型的新方法，并分析了重复查询、作用域限制和缓存等工程实践。</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Software Engineering</category>
+      <category>Databases</category>
+      <category>API Design</category>
+      <category>backend</category>
+      <category>data</category>
+      <category>eng</category>
+      <source url="https://laravel-news.com/blog/">Laravel</source>
+    </item>
+    <item>
       <title>Rethinking streaming for agents</title>
       <link>https://neon.com/blog/rethinking-streaming-for-agents</link>
       <guid isPermaLink="true">https://neon.com/blog/rethinking-streaming-for-agents</guid>
@@ -352,64 +454,6 @@
       <category>data</category>
       <category>ai</category>
       <source url="https://neon.com/">Neon</source>
-    </item>
-    <item>
-      <title>Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture</title>
-      <link>https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <description>文章深入分析了 agentic 数据处理中存储带宽瓶颈与网络架构取舍，给出参考架构设计细节，属于有工程价值的架构说明。</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>System Design</category>
-      <category>AI Engineering</category>
-      <category>Networking</category>
-      <category>backend</category>
-      <category>infra</category>
-      <category>ai</category>
-      <source url="https://developer.nvidia.com/blog/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Shipping WebMCP tools in storefronts and Checkout</title>
-      <link>https://shopify.engineering/webmcp</link>
-      <guid isPermaLink="true">https://shopify.engineering/webmcp</guid>
-      <pubDate>Tue, 01 Dec 2026 18:39:38 GMT</pubDate>
-      <description>文章深入分享了 Shopify 大规模部署 WebMCP 的架构取舍、状态同步、监控与性能成本经验，属于有可迁移价值的 AI 工程实践。</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>AI Agent</category>
-      <category>Distributed Systems</category>
-      <category>backend</category>
-      <category>ai</category>
-      <source url="https://shopify.engineering/">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>How to Build AI Agents With Python, FastAPI, and Enterprise APIs</title>
-      <link>https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/?utm_source=rss</guid>
-      <pubDate>Tue, 01 Dec 2026 16:09:33 GMT</pubDate>
-      <description>文章主题是用 Python 和 FastAPI 构建 AI Agent 并集成企业 API，属于有工程实践价值的 AI 应用开发教程。</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>Python</category>
-      <category>API Design</category>
-      <category>backend</category>
-      <category>ai</category>
-      <category>lang</category>
-      <source url="https://sitepoint.com">SitePoint</source>
-    </item>
-    <item>
-      <title>Why is Windows Explorer displaying a message about a software conflict with Roblox?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
-      <description>文章解释了 Windows 通知来源归因、Explorer 注入与反作弊误报机制，并给出了正确的通知设计实践。</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>Platform Engineering</category>
-      <category>Security</category>
-      <category>System Design</category>
-      <category>backend</category>
-      <category>infra</category>
-      <category>eng</category>
-      <source url="https://blogs.msdn.microsoft.com/oldnewthing/">Raymond Chen</source>
     </item>
   </channel>
 </rss>
