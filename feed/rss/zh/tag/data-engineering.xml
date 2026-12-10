@@ -5,22 +5,67 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
-      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
-      <pubDate>Wed, 09 Dec 2026 00:33:30 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详述了 epilot 从 Redshift 等多存储迁移到 ClickHouse 的架构取舍、实时摄取管道与多租户行级权限治理，包含具体性能与成本数据，属于有深度的数据平台工程实践。
-原题：How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</description>
+      <title>行与列，同一个湖：在 Lakebase Postgres 与 Lakehouse 之间做选择</title>
+      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
+      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 LTAP 架构如何通过解耦计算与存储、将事务数据直接转码写入 Parquet 列式布局，从而消除 CDC 管道与数据副本，属于有取舍分析的设计说明。
+原题：Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据库</category>
+      <category>系统设计</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>使用 Cloud Dataflow 在 Delta Lake 与无边界 Lakehouse 之间同步数据</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了基于 Dataflow 的 Delta Lake 到 Iceberg Lakehouse 的批量迁移与 CDC 增量同步方案，涵盖连接器架构、变更数据捕获、主键与提交版本排序、模式演进处理等工程细节，具有可迁移的实践价值。
+原题：Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>数据工程</category>
+      <category>流处理</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>用 OKF 概念与 Apache Ossie 模型构建准确可信的 AI Agent</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了用 OKF 概念与 Apache Ossie 语义模型约束 AI Agent 计算业务指标的设计方案，包含版本哈希校验、受控查询维度等具体工程取舍，具有可迁移的实践价值。
+原题：Accurate, trustworthy agents via OKF concepts and Apache Ossie models</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Tractian 如何在 ClickHouse Cloud 上处理 1.05 万亿条传感器读数及其全部分析</title>
+      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
+      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Tractian 如何用 ClickHouse 存储万亿级传感器读数，并深入分析了从 ScyllaDB 迁移到 ClickHouse 的查询性能取舍与降采样设计，属于有技术深度的数据工程实践。
+原题：How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</description>
       <dc:creator>ClickHouse</dc:creator>
       <category>数据工程</category>
       <category>数据库</category>
-      <category>实时通信</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category>性能优化</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
@@ -52,6 +97,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
+      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详述了 epilot 从 Redshift 等多存储迁移到 ClickHouse 的架构取舍、实时摄取管道与多租户行级权限治理，包含具体性能与成本数据，属于有深度的数据平台工程实践。
+原题：How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据工程</category>
+      <category>数据库</category>
+      <category>实时通信</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
       <title>Pinterest如何在上千个A/B实验中扩展安全指标测量</title>
@@ -214,34 +274,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-      <link>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</link>
-      <guid isPermaLink="true">https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">系统阐述了数据研发 Agent 的架构取舍、人机协同约束、知识语义层治理与评测体系，属于有生产落地细节的 AI 工程实践。</description>
-      <dc:creator>美团技术团队</dc:creator>
-      <category>AI Agent</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>Streamhouse：为实时而建，为可信而打造</title>
-      <link>https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</link>
-      <guid isPermaLink="true">https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</guid>
-      <pubDate>Wed, 02 Dec 2026 14:49:38 GMT</pubDate>
-      <description xml:lang="zh-CN">虽然带有厂商宣传语气，但文章具体说明了实时流数据架构中的身份权限、加密、数据驻留、审计与 AI 决策溯源设计，具备工程参考价值。
-原题：Streamhouse: Built for Real Time. Engineered for Trust</description>
-      <dc:creator>Confluent</dc:creator>
-      <category>数据工程</category>
-      <category>流处理</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.confluent.io/rss.xml">Confluent</source>
     </item>
   </channel>
 </rss>

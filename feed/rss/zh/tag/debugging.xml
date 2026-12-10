@@ -5,14 +5,45 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>误以为超时的进程已经终止，问题何在</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Node.js 子进程超时语义的常见误解，区分了信号发送、进程退出与流关闭，并讨论了孤儿进程与优雅终止等可迁移的工程实践。
+原题：The Problem With Assuming a Timed-Out Process Is Dead</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>并发编程</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>利用运行时诊断更快解决 NCCL 通信问题</title>
+      <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:51 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 NCCL 2.32 运行时诊断机制的设计与两类诊断的取舍，并给出真实排障案例，属于可迁移的分布式训练基础设施调试经验。
+原题：Solve NCCL Communication Issues Faster with Runtime Diagnostics</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>可观测性</category>
+      <category>调试</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>通过试错理解 Workflow/Activity 边界</title>
       <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
       <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="zh-CN">通过真实事故复盘深入讲解 Temporal 中 Workflow/Activity 边界与确定性重放机制，包含可迁移的工程教训与修复方案。
 原题：The Workflow/Activity boundary, explained through trial and error</description>
       <dc:creator>Temporal</dc:creator>
@@ -116,21 +147,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
-    </item>
-    <item>
-      <title>Google Cloud 如何用 AI 更快诊断和修复数据中心硬件</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了 HardwareDx 的图建模、GNN/LLM 日志嵌入、规则系统局限与生产 A/B 指标，属于有可迁移经验的基础设施/AI 工程实践。
-原题：How Google Cloud uses AI to diagnose and repair data center hardware faster</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

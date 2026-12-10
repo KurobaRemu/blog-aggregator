@@ -5,21 +5,63 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
-      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
-      <pubDate>Wed, 09 Dec 2026 00:33:30 GMT</pubDate>
-      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
+      <title>Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</title>
+      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
+      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
+      <description xml:lang="en">It explains the LTAP architecture that decouples compute from storage and transcodes transactional writes directly into columnar Parquet, eliminating CDC pipelines and duplicate copies, with a clear OLTP-versus-OLAP trade-off analysis.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a concrete Dataflow-based architecture for bulk migration and continuous CDC synchronization from Delta Lake to Iceberg, covering connectors, change ordering, and schema evolution handling.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Data Engineering</category>
+      <category>Stream Processing</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a concrete design for constraining AI agents to approved semantic-model metrics and dimensions, with version pinning and guardrails that generalize to other agent-on-data systems.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</title>
+      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
+      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering case study of migrating trillion-scale sensor data from ScyllaDB to ClickHouse, covering query performance trade-offs and in-database reduction design.</description>
       <dc:creator>ClickHouse</dc:creator>
       <category>Data Engineering</category>
       <category>Databases</category>
-      <category>Realtime</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category>Performance</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
@@ -49,6 +91,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
+      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Realtime</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
       <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
@@ -200,34 +256,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>From Code Generation to Trusted Delivery: Meituan&apos;s AIDE Data R&amp;D Agent in Practice</title>
-      <link>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</link>
-      <guid isPermaLink="true">https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From 美团技术团队. Domain: Data &amp; Storage, AI &amp; Machine Learning. Tags: AI Agent, Data Engineering.
-Original title: 从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</description>
-      <dc:creator>美团技术团队</dc:creator>
-      <category>AI Agent</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>Streamhouse: Built for Real Time. Engineered for Trust</title>
-      <link>https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</link>
-      <guid isPermaLink="true">https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</guid>
-      <pubDate>Wed, 02 Dec 2026 14:49:38 GMT</pubDate>
-      <description xml:lang="en">See how Streamhouse on Confluent Cloud secures data and AI agents with least-privilege access, customer-held keys, data residency, and audit trails.</description>
-      <dc:creator>Confluent</dc:creator>
-      <category>Data Engineering</category>
-      <category>Stream Processing</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.confluent.io/rss.xml">Confluent</source>
     </item>
   </channel>
 </rss>

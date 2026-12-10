@@ -6,7 +6,7 @@ description: 读取工程博客聚合的 keep 摘要、RSS 与领域切片。定
 # 工程博客聚合
 
 先读 https://blog-aggregator.pages.dev/llms.txt 。
-当前约 369 个源，48 小时 Markdown 约 44.3 KB / 11.6k token。
+当前约 369 个源，48 小时 Markdown 约 37.7 KB / 9.9k token。
 
 ## 定时
 
@@ -37,7 +37,7 @@ date_only 为 true 时 published_at 只有日期，没有钟点。
 - 英文日报：https://blog-aggregator.pages.dev/daily/latest.en.md
 - 英文周报别名：https://blog-aggregator.pages.dev/weekly/latest.en.md
 - 标签：/feed/rss/{lang}/tag/{slug}.xml 、/feed/json/{lang}/tag/{slug}.json 、/digest/tag/{slug}/7d.json。先过滤再截断 200，truncated 按该标签计数。
-- 不要 GET /data/entries.json（约 1.99 MB / 52.3 万 token）。
+- 不要 GET /data/entries.json（约 1.99 MB / 52.4 万 token）。
 - 只关心一个领域时，读 /digest/domain/{id}/7d.json，并用 snapshots.domains.{id} 做门控。id 见 llms.txt。
 - 公司：https://blog-aggregator.pages.dev/feed/rss/zh/type/company.xml
 - 个人：https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml

@@ -5,9 +5,52 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <description xml:lang="en">It details the technical and legal conflict over court-ordered country-specific DNS blocking, offering transferable lessons on DNS architecture, privacy, and Internet infrastructure governance.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Networking</category>
+      <category>Security</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Blue Collar Security in the Quantum Age</title>
+      <link>https://fly.io/blog/post-quantum-blue-collar-security/</link>
+      <guid isPermaLink="true">https://fly.io/blog/post-quantum-blue-collar-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of rolling out post-quantum hybrid key exchange at the edge and between proxies, covering threat modeling, Go/Rust implementation trade-offs, performance costs, and real-world vulnerability lessons.</description>
+      <dc:creator>Fly.io</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
+    </item>
+    <item>
+      <title>How vLLM and NVIDIA NIM Accelerate Open Model Inference</title>
+      <link>https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It details practical inference-serving engineering across vLLM and NVIDIA NIM, including hardware-specific tuning, Blackwell kernel work, disaggregated serving, and Kubernetes orchestration.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</title>
       <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
@@ -201,72 +244,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>What does Windows “posix-style delete” mean, and how do I get it?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">Make the name go away faster. The post What does Windows “posix-style delete” mean, and how do I get it? appeared first on The Old New Thing .</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>Platform Engineering</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>Building a Procedural &amp; Organic Texture Shader with Three.js and TSL</title>
-      <link>https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</guid>
-      <pubDate>Thu, 03 Dec 2026 11:13:49 GMT</pubDate>
-      <description xml:lang="en">How the ink shader behind the Propagande portfolio is built in TSL on WebGPU, from drifting Voronoi shapes to hatching, grain and gradient maps.</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>Networking</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Vercel’s response to the NSA guidance on post-quantum cryptography</title>
-      <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
-      <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
-      <description xml:lang="en">On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already…</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>The post-quantum right answers for December 2026</title>
-      <link>https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</link>
-      <guid isPermaLink="true">https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</guid>
-      <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="en">In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again. The NSA advisory has everyone talking about post-quantum cryptography again. The agencies say AI labs found weaknesses in cryptography people use today. We agree with folks like…</description>
-      <dc:creator>Latacora</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://latacora.micro.blog/feed.xml">Latacora</source>
-    </item>
-    <item>
-      <title>Built for enterprise reliability: Inside Google&apos;s self-healing global network for the AI era</title>
-      <link>https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider&apos;s network can…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Networking</category>
-      <category>SRE</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

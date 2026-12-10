@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/capacity-ha.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么 Postgres 同步复制不必付出三倍成本</title>
+      <link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
+      <pubDate>Wed, 09 Dec 2026 17:32:58 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了用轻量 WalListener 替代第二个 standby 的同步复制架构取舍，涉及 WAL 持久化、跨 AZ 高可用与 NVMe 延迟等工程细节，具有可迁移的设计参考价值。
+原题：Why Postgres synchronous replication doesn&apos;t have to cost 3x</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>容量与高可用</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>从领域专长到 AI Agent：Meta 如何规模化优化广告推理集群</title>
       <link>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</link>
@@ -53,36 +68,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>数据驱动的 AI 治理方法</title>
-      <link>https://www.databricks.com/blog/data-driven-approach-ai-governance</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/data-driven-approach-ai-governance</guid>
-      <pubDate>Thu, 03 Dec 2026 13:42:40 GMT</pubDate>
-      <description xml:lang="zh-CN">文章虽带厂商产品推广，但包含AI成本治理、统一trace、MCP故障浪费定位、agent预算控制和模型评测等可迁移工程实践。
-原题：A data-driven approach to AI governance</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Uber 如何在生产环境验证故障转移韧性</title>
-      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">标题聚焦生产环境故障切换韧性验证，属于可靠性与分布式系统工程实践。
-原题：How Uber Validates Failover Resilience In Production</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>容量与高可用</category>
-      <category>SRE</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
     </item>
   </channel>
 </rss>

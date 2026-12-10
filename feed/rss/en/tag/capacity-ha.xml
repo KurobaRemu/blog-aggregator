@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/capacity-ha.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Postgres synchronous replication doesn&apos;t have to cost 3x</title>
+      <link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
+      <pubDate>Wed, 09 Dec 2026 17:32:58 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture trade-off analysis of replacing a second Postgres standby with a lightweight WAL persistence component, covering durability, cross-AZ HA, and NVMe latency considerations.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Capacity &amp; HA</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</title>
       <link>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</link>
@@ -50,34 +64,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>A data-driven approach to AI governance</title>
-      <link>https://www.databricks.com/blog/data-driven-approach-ai-governance</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/data-driven-approach-ai-governance</guid>
-      <pubDate>Thu, 03 Dec 2026 13:42:40 GMT</pubDate>
-      <description xml:lang="en">AI is now a resource every company has to manage, much like compute or energy. The...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category>Capacity &amp; HA</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>How Uber Validates Failover Resilience In Production</title>
-      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Uber Engineering. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native, Observability &amp; Perf. Tags: Capacity &amp; HA, SRE, Distributed Systems.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Capacity &amp; HA</category>
-      <category>SRE</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
     </item>
   </channel>
 </rss>

@@ -5,23 +5,164 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>The Workflow/Activity boundary, explained through trial and error</title>
-      <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
-      <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
-      <description xml:lang="en">A concrete incident walkthrough that explains Temporal&apos;s deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.</description>
-      <dc:creator>Temporal</dc:creator>
+      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
+      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture account of backing each Git repository with a Durable Object and embedded SQLite, covering isolation, concurrency, auth, and latency trade-offs at tens of millions of repos.</description>
+      <dc:creator>Cloudflare</dc:creator>
       <category>Distributed Systems</category>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
+      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It details an inline policy-enforcement architecture in the cloud API request path, with concrete implementation mechanics and design trade-offs that generalize beyond the product.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Security</category>
+      <category>AWS</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Unpatched critical vulnerabilities in orjson</title>
+      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed security disclosure of unpatched orjson deserialization and code-execution vulnerabilities, with reproducible JWT forgery and cache-poisoning examples plus migration guidance.</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>Security</category>
+      <category>Python</category>
+      <category>Caching</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>Messaging in Microservices: A Beginner’s Guide to Apache Kafka</title>
+      <link>https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</link>
+      <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:25:05 GMT</pubDate>
+      <description xml:lang="en">A hands-on walkthrough of migrating a Kotlin/Spring Boot service from synchronous REST to Kafka event-driven messaging, covering typed events, coroutine-based publish confirmation, retries, dead-letter topics, and partition-level concurrency.</description>
+      <dc:creator>Kotlin</dc:creator>
+      <category>Event-Driven</category>
+      <category>Microservices</category>
+      <category>Concurrency</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <source url="https://blog.jetbrains.com/kotlin/feed/">Kotlin</source>
+    </item>
+    <item>
+      <title>The Problem With Assuming a Timed-Out Process Is Dead</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It clarifies a subtle but widely misunderstood aspect of Node.js subprocess timeouts, distinguishing signal delivery from actual process exit and covering orphaned processes and graceful termination.</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>Concurrency</category>
       <category>Debugging</category>
-      <category>TypeScript</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>Running real-time analytics directly on Postgres storage</title>
+      <link>https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</guid>
+      <pubDate>Wed, 09 Dec 2026 23:17:23 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture deep dive into running real-time analytics directly on Postgres storage, covering storage tiering, LSN versioning, and the tradeoffs against CDC pipelines.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</title>
+      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
+      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
+      <description xml:lang="en">It explains the LTAP architecture that decouples compute from storage and transcodes transactional writes directly into columnar Parquet, eliminating CDC pipelines and duplicate copies, with a clear OLTP-versus-OLAP trade-off analysis.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Solve NCCL Communication Issues Faster with Runtime Diagnostics</title>
+      <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:51 GMT</pubDate>
+      <description xml:lang="en">It details the design trade-offs of NCCL 2.32 runtime diagnostics and walks through concrete debugging cases, offering transferable lessons for diagnosing multi-GPU communication failures.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>Observability</category>
+      <category>Debugging</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
+      <description xml:lang="en">It details an event-driven agent architecture with a separate runtime layer for triggers, scheduling, and channel delivery, offering transferable design trade-offs for building proactive agents.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Agent</category>
+      <category>Event-Driven</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a concrete design for constraining AI agents to approved semantic-model metrics and dimensions, with version pinning and guardrails that generalize to other agent-on-data systems.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Use PyQt&apos;s QThread to Prevent Freezing GUIs</title>
+      <link>https://realpython.com/python-pyqt-qthread/</link>
+      <guid isPermaLink="true">https://realpython.com/python-pyqt-qthread/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed PyQt threading tutorial covering QThread, thread pools, thread-safe signals and slots, and mutexes with practical, transferable concurrency guidance.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Concurrency</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
     <item>
       <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
@@ -68,18 +209,34 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
-      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
-      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
-      <pubDate>Wed, 09 Dec 2026 00:33:30 GMT</pubDate>
-      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Data Engineering</category>
-      <category>Databases</category>
-      <category>Realtime</category>
+      <title>3 things to protect when agents are writing disposable code</title>
+      <link>https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering essay on designing for replaceability when coding agents generate disposable code, with concrete trade-offs around interfaces, state, and reversibility.</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category>System Design</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
+      <title>The Workflow/Activity boundary, explained through trial and error</title>
+      <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A concrete incident walkthrough that explains Temporal&apos;s deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Debugging</category>
+      <category>TypeScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
     <item>
       <title>Spark is now the best engine for batch and real-time processing</title>
@@ -112,7 +269,7 @@
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
-      <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+      <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
       <link>https://shopify.engineering/rust</link>
       <guid isPermaLink="true">https://shopify.engineering/rust</guid>
       <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
@@ -139,6 +296,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
+    </item>
+    <item>
+      <title>What Postgres 19 is built for, and where a database per agent fits</title>
+      <link>https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</link>
+      <guid isPermaLink="true">https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It contrasts Postgres 19&apos;s shared-server optimizations with Turso&apos;s file-per-database model, offering a substantive engineering trade-off analysis for multi-tenant and per-agent database architectures.</description>
+      <dc:creator>Turso</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://turso.tech/blog/feed.xml">Turso</source>
     </item>
     <item>
       <title>Correct Software II: What Went Wrong</title>
@@ -169,6 +340,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
+    </item>
+    <item>
+      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
+      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Realtime</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
       <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
@@ -471,78 +656,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>Continuous reinvention: Volumes that fit</title>
-      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
-      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">In this guest post, Marc Olson reminds us that every once in a while you have to step back and look at what you&apos;ve built, not to admire it, but to look for new opportunities that you may not have realized you created.</description>
-      <dc:creator>All Things Distributed</dc:creator>
-      <category>Databases</category>
-      <category>Distributed Systems</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
-    </item>
-    <item>
-      <title>Redprints Advent: an open source advent calendar app built with Rails, Herb, and AnyCable</title>
-      <link>https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Introducing Redprints Advent, the second project in the Martian Redprints series! It&apos;s an open source team advent calendar app on Ruby on Rails 8.2, Herb, and AnyCable, with guardrails for AI coding agents.</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>Ruby</category>
-      <category>Realtime</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>How Uber Validates Failover Resilience In Production</title>
-      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Uber Engineering. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native, Observability &amp; Perf. Tags: Capacity &amp; HA, SRE, Distributed Systems.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Capacity &amp; HA</category>
-      <category>SRE</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-    </item>
-    <item>
-      <title>Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</title>
-      <link>https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:10:00 GMT</pubDate>
-      <description xml:lang="en">Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>System Design</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">Stashing information in a hidden control. The post The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs appeared first on The Old New Thing .</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API Design</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

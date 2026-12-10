@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/concurrency.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>微服务中的消息传递：Apache Kafka 入门指南</title>
+      <link>https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</link>
+      <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:25:05 GMT</pubDate>
+      <description xml:lang="zh-CN">以 Kotlin/Spring Boot 示例逐步演示从同步 REST 迁移到 Kafka 事件驱动，涵盖类型化事件、协程确认、重试、死信主题与分区并发等工程细节。
+原题：Messaging in Microservices: A Beginner’s Guide to Apache Kafka</description>
+      <dc:creator>Kotlin</dc:creator>
+      <category>事件驱动</category>
+      <category>微服务</category>
+      <category>并发编程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <source url="https://blog.jetbrains.com/kotlin/feed/">Kotlin</source>
+    </item>
+    <item>
+      <title>误以为超时的进程已经终止，问题何在</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Node.js 子进程超时语义的常见误解，区分了信号发送、进程退出与流关闭，并讨论了孤儿进程与优雅终止等可迁移的工程实践。
+原题：The Problem With Assuming a Timed-Out Process Is Dead</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>并发编程</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>用 PyQt 的 QThread 避免 GUI 卡死</title>
+      <link>https://realpython.com/python-pyqt-qthread/</link>
+      <guid isPermaLink="true">https://realpython.com/python-pyqt-qthread/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 PyQt 中 QThread、线程池、信号槽与互斥锁的工程实践，包含可迁移的并发编程细节。
+原题：Use PyQt&apos;s QThread to Prevent Freezing GUIs</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>并发编程</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>API 设计笔记：避开互斥锁陷阱</title>
       <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>

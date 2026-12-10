@@ -5,9 +5,106 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Decision models in ADK</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the design trade-offs, code patterns, and benchmarks behind ADK&apos;s classifier API for making fast, low-cost agent decisions without full LLM calls.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
+      <link>https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</link>
+      <guid isPermaLink="true">https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of using ontology modeling to ground an LLM agent in business data, with ablation results and a layered evaluation framework that generalize beyond search operations.</description>
+      <dc:creator>美团技术团队</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
+    </item>
+    <item>
+      <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
+      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
+      <description xml:lang="en">Cloudflare details the engineering trade-offs behind turning a prompt-based security audit into a code-driven harness with per-unit reviewers, cross-unit passes, and evidence verification, offering transferable lessons in AI engineering and application security.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</title>
+      <link>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</link>
+      <guid isPermaLink="true">https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="en">Dropbox engineers detail the architecture of their internal AI agent platform Nova, covering isolated monorepo environments, deterministic-vs-model task division, PR-based review, and tying token spend to measurable engineering outcomes.</description>
+      <dc:creator>Dropbox Tech</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://dropbox.tech/feed">Dropbox Tech</source>
+    </item>
+    <item>
+      <title>Speck: We moved the agent, not the work</title>
+      <link>https://slack.engineering/speck-we-moved-the-agent-not-the-work/</link>
+      <guid isPermaLink="true">https://slack.engineering/speck-we-moved-the-agent-not-the-work/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:24:35 GMT</pubDate>
+      <description xml:lang="en">Slack engineers give a detailed account of iterating an internal coding agent through three architectures, including the limits of the sidecar pattern and the trade-offs behind building a custom harness.</description>
+      <dc:creator>Engineering at Slack</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://slack.engineering/feed/">Engineering at Slack</source>
+    </item>
+    <item>
+      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
+      <description xml:lang="en">It details an event-driven agent architecture with a separate runtime layer for triggers, scheduling, and channel delivery, offering transferable design trade-offs for building proactive agents.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Agent</category>
+      <category>Event-Driven</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a concrete design for constraining AI agents to approved semantic-model metrics and dimensions, with version pinning and guardrails that generalize to other agent-on-data systems.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>Spec-Driven Development With AI: A Hands-on OpenSpec Guide</title>
       <link>https://realpython.com/sdd-openspec/</link>
@@ -21,6 +118,33 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>The Citizen Evaluator: the missing half of the Citizen Developer</title>
+      <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:07 GMT</pubDate>
+      <description xml:lang="en">It argues for a Citizen Evaluator role in agent development and details how SMEs and engineers should split evaluation and observability work, offering transferable AI engineering practice.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Building Persistent Agents</title>
+      <link>https://www.langchain.com/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:07 GMT</pubDate>
+      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
@@ -38,18 +162,44 @@
       <source url="https://www.pingcap.com/feed/">PingCAP</source>
     </item>
     <item>
-      <title>The Citizen Evaluator: the missing half of the Citizen Developer</title>
-      <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
-      <pubDate>Wed, 09 Dec 2026 05:04:01 GMT</pubDate>
-      <description xml:lang="en">It argues for a Citizen Evaluator role in agent development and details how SMEs and engineers should split evaluation and observability work, offering transferable AI engineering practice.</description>
-      <dc:creator>LangChain</dc:creator>
+      <title>The State of Production AI in 2026</title>
+      <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
+      <guid isPermaLink="true">https://vercel.com/blog/the-state-of-production-ai-in-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate>
+      <description xml:lang="en">A data-driven analysis of production AI adoption, open-weight versus closed-model economics, and inference hosting patterns with concrete engineering implications.</description>
+      <dc:creator>Vercel</dc:creator>
       <category>AI Engineering</category>
+      <category>LLM</category>
       <category>AI Agent</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+    <item>
+      <title>Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval</title>
+      <link>https://huggingface.co/blog/recall-eval</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/recall-eval</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a benchmark dataset and scoring methodology for coding-agent memory retrieval, with concrete design details on question construction, leakage avoidance, baselines, and metrics.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>AI Agents Need Persistent Awareness, Not Just External Memory</title>
+      <link>https://machinelearning.apple.com/research/persistent-awareness-external-memory</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/persistent-awareness-external-memory</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A position paper from Apple researchers that analyzes the trade-offs in long-horizon agent memory architectures and proposes persistent-awareness mechanisms, offering transferable design insight for AI engineering.</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>Part 1: Grading an analytics agent like an exam</title>
@@ -76,19 +226,6 @@
       <category>AI Agent</category>
       <category>Observability</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Building Persistent Agents</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-      <pubDate>Tue, 08 Dec 2026 19:24:53 GMT</pubDate>
-      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
@@ -370,74 +507,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>One attempt isn&apos;t enough: Letting coding agents try again changes the leaderboard</title>
-      <link>https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Coding agents have become a massive productivity multiplier for software engineering. At Databricks...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>How to safely collect product feedback from coding agents</title>
-      <link>https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</link>
-      <guid isPermaLink="true">https://neon.com/blog/how-to-safely-collect-product-feedback-from-coding-agents</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">With agents becoming the primary users, a growing share of product problems never reach the traditional feedback channels. When an agent hits a problem, it won&apos;t tell you - it will simply work around it or move on.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>Software Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>Our setup for observing, testing, and shipping the Langfuse skill</title>
-      <link>https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</link>
-      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Langfuse. Domain: Observability &amp; Perf, AI &amp; Machine Learning. Tags: AI Engineering, AI Agent, Observability.</description>
-      <dc:creator>Langfuse</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-    </item>
-    <item>
-      <title>From Code Generation to Trusted Delivery: Meituan&apos;s AIDE Data R&amp;D Agent in Practice</title>
-      <link>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</link>
-      <guid isPermaLink="true">https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From 美团技术团队. Domain: Data &amp; Storage, AI &amp; Machine Learning. Tags: AI Agent, Data Engineering.
-Original title: 从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</description>
-      <dc:creator>美团技术团队</dc:creator>
-      <category>AI Agent</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>How Confidential Agents can help you achieve continuous compliance</title>
-      <link>https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">From Google Cloud Blog. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: Security, AI Agent.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

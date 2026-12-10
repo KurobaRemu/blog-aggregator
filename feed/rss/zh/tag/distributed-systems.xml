@@ -5,14 +5,44 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>三个月扩展到 4000 万个 Git 仓库的经验总结</title>
+      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <description xml:lang="zh-CN">Cloudflare 工程团队详述用 Durable Objects 为每个仓库提供隔离计算与 SQLite 存储来支撑千万级 Git 仓库的架构取舍，包含并发、隔离、鉴权与性能细节，可迁移性强。
+原题：What we learned from scaling Git to 40 million repos in 3 months</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>分布式系统</category>
+      <category>数据库</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>利用运行时诊断更快解决 NCCL 通信问题</title>
+      <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:51 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 NCCL 2.32 运行时诊断机制的设计与两类诊断的取舍，并给出真实排障案例，属于可迁移的分布式训练基础设施调试经验。
+原题：Solve NCCL Communication Issues Faster with Runtime Diagnostics</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>可观测性</category>
+      <category>调试</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>通过试错理解 Workflow/Activity 边界</title>
       <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
       <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="zh-CN">通过真实事故复盘深入讲解 Temporal 中 Workflow/Activity 边界与确定性重放机制，包含可迁移的工程教训与修复方案。
 原题：The Workflow/Activity boundary, explained through trial and error</description>
       <dc:creator>Temporal</dc:creator>
@@ -131,37 +161,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>持续重塑：恰到好处的规模</title>
-      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
-      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲述 EBS 从卷元数据、分区修复到 Adaptive Volumes 的架构演进与可靠性取舍，属于存储与分布式系统工程文章。
-原题：Continuous reinvention: Volumes that fit</description>
-      <dc:creator>All Things Distributed</dc:creator>
-      <category>数据库</category>
-      <category>分布式系统</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
-    </item>
-    <item>
-      <title>Uber 如何在生产环境验证故障转移韧性</title>
-      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">标题聚焦生产环境故障切换韧性验证，属于可靠性与分布式系统工程实践。
-原题：How Uber Validates Failover Resilience In Production</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>容量与高可用</category>
-      <category>SRE</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
     </item>
   </channel>
 </rss>

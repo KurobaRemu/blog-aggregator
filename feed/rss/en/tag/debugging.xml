@@ -5,14 +5,43 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Problem With Assuming a Timed-Out Process Is Dead</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It clarifies a subtle but widely misunderstood aspect of Node.js subprocess timeouts, distinguishing signal delivery from actual process exit and covering orphaned processes and graceful termination.</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>Concurrency</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>Solve NCCL Communication Issues Faster with Runtime Diagnostics</title>
+      <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:51 GMT</pubDate>
+      <description xml:lang="en">It details the design trade-offs of NCCL 2.32 runtime diagnostics and walks through concrete debugging cases, offering transferable lessons for diagnosing multi-GPU communication failures.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>Observability</category>
+      <category>Debugging</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>The Workflow/Activity boundary, explained through trial and error</title>
       <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
       <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="en">A concrete incident walkthrough that explains Temporal&apos;s deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.</description>
       <dc:creator>Temporal</dc:creator>
       <category>Distributed Systems</category>
@@ -109,20 +138,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
-    </item>
-    <item>
-      <title>How Google Cloud uses AI to diagnose and repair data center hardware faster</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

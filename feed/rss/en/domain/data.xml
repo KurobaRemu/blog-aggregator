@@ -5,9 +5,122 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
+      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture account of backing each Git repository with a Durable Object and embedded SQLite, covering isolation, concurrency, auth, and latency trade-offs at tens of millions of repos.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>GitHub availability report: November 2026</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+      <description xml:lang="en">A detailed GitHub availability report covering a multi-region database migration and a rate-limit/retry amplification incident, with concrete root causes and remediation lessons for distributed systems and SRE teams.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>Running real-time analytics directly on Postgres storage</title>
+      <link>https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</guid>
+      <pubDate>Wed, 09 Dec 2026 23:17:23 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture deep dive into running real-time analytics directly on Postgres storage, covering storage tiering, LSN versioning, and the tradeoffs against CDC pipelines.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</title>
+      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
+      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
+      <description xml:lang="en">It explains the LTAP architecture that decouples compute from storage and transcodes transactional writes directly into columnar Parquet, eliminating CDC pipelines and duplicate copies, with a clear OLTP-versus-OLAP trade-off analysis.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Why Postgres synchronous replication doesn&apos;t have to cost 3x</title>
+      <link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
+      <pubDate>Wed, 09 Dec 2026 17:32:58 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture trade-off analysis of replacing a second Postgres standby with a lightweight WAL persistence component, covering durability, cross-AZ HA, and NVMe latency considerations.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Capacity &amp; HA</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a concrete Dataflow-based architecture for bulk migration and continuous CDC synchronization from Delta Lake to Iceberg, covering connectors, change ordering, and schema evolution handling.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Data Engineering</category>
+      <category>Stream Processing</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a concrete design for constraining AI agents to approved semantic-model metrics and dimensions, with version pinning and guardrails that generalize to other agent-on-data systems.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</title>
+      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
+      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering case study of migrating trillion-scale sensor data from ScyllaDB to ClickHouse, covering query performance trade-offs and in-database reduction design.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
       <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
@@ -39,18 +152,32 @@
       <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
     </item>
     <item>
-      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
-      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
-      <pubDate>Wed, 09 Dec 2026 00:33:30 GMT</pubDate>
-      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Data Engineering</category>
+      <title>Building Dynamic Analytical Queries in Java with jOOQ and DuckDB</title>
+      <link>https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Written by jOOQ&apos;s creator, it explains the architecture and type-safety trade-offs of building dynamic analytical queries in Java with jOOQ and DuckDB, with concrete code and design rationale.</description>
+      <dc:creator>DuckDB</dc:creator>
       <category>Databases</category>
-      <category>Realtime</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category>Java</category>
+      <category>SQL</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>What&apos;s the rush? Postgres 19.0 at PlanetScale</title>
+      <link>https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A data-backed analysis of Postgres .0 release risk, using git history to quantify post-release fix rates and offering concrete upgrade preparation guidance.</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>Spark is now the best engine for batch and real-time processing</title>
@@ -194,6 +321,20 @@
       <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
     </item>
     <item>
+      <title>What Postgres 19 is built for, and where a database per agent fits</title>
+      <link>https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</link>
+      <guid isPermaLink="true">https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It contrasts Postgres 19&apos;s shared-server optimizations with Turso&apos;s file-per-database model, offering a substantive engineering trade-off analysis for multi-tenant and per-agent database architectures.</description>
+      <dc:creator>Turso</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://turso.tech/blog/feed.xml">Turso</source>
+    </item>
+    <item>
       <title>Third-Party Extension Repositories for DuckDB</title>
       <link>https://duckdb.org/2026/12/08/create-extension-repository.html</link>
       <guid isPermaLink="true">https://duckdb.org/2026/12/08/create-extension-repository.html</guid>
@@ -206,6 +347,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
+      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Realtime</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
       <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
@@ -573,49 +728,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Continuous reinvention: Volumes that fit</title>
-      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
-      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">In this guest post, Marc Olson reminds us that every once in a while you have to step back and look at what you&apos;ve built, not to admire it, but to look for new opportunities that you may not have realized you created.</description>
-      <dc:creator>All Things Distributed</dc:creator>
-      <category>Databases</category>
-      <category>Distributed Systems</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
-    </item>
-    <item>
-      <title>From Code Generation to Trusted Delivery: Meituan&apos;s AIDE Data R&amp;D Agent in Practice</title>
-      <link>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</link>
-      <guid isPermaLink="true">https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From 美团技术团队. Domain: Data &amp; Storage, AI &amp; Machine Learning. Tags: AI Agent, Data Engineering.
-Original title: 从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</description>
-      <dc:creator>美团技术团队</dc:creator>
-      <category>AI Agent</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>Streamhouse: Built for Real Time. Engineered for Trust</title>
-      <link>https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</link>
-      <guid isPermaLink="true">https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/</guid>
-      <pubDate>Wed, 02 Dec 2026 14:49:38 GMT</pubDate>
-      <description xml:lang="en">See how Streamhouse on Confluent Cloud secures data and AI agents with least-privilege access, customer-held keys, data residency, and audit trails.</description>
-      <dc:creator>Confluent</dc:creator>
-      <category>Data Engineering</category>
-      <category>Stream Processing</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.confluent.io/rss.xml">Confluent</source>
     </item>
   </channel>
 </rss>

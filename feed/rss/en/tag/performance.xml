@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Blue Collar Security in the Quantum Age</title>
+      <link>https://fly.io/blog/post-quantum-blue-collar-security/</link>
+      <guid isPermaLink="true">https://fly.io/blog/post-quantum-blue-collar-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of rolling out post-quantum hybrid key exchange at the edge and between proxies, covering threat modeling, Go/Rust implementation trade-offs, performance costs, and real-world vulnerability lessons.</description>
+      <dc:creator>Fly.io</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
+    </item>
+    <item>
+      <title>How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</title>
+      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
+      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering case study of migrating trillion-scale sensor data from ScyllaDB to ClickHouse, covering query performance trade-offs and in-database reduction design.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>Spark is now the best engine for batch and real-time processing</title>
       <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
@@ -52,7 +81,7 @@
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
     <item>
-      <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+      <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
       <link>https://shopify.engineering/rust</link>
       <guid isPermaLink="true">https://shopify.engineering/rust</guid>
       <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
@@ -334,48 +363,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>FastFrames: Video Generation at Interactive Latency</title>
-      <link>https://machinelearning.apple.com/research/fastframes-video-generation</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/fastframes-video-generation</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video…</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Shopify’s 2026 BFCM skate game</title>
-      <link>https://shopify.engineering/bfcm-skate-game</link>
-      <guid isPermaLink="true">https://shopify.engineering/bfcm-skate-game</guid>
-      <pubDate>Wed, 02 Dec 2026 16:22:01 GMT</pubDate>
-      <description xml:lang="en">We built a skate park around Shopify’s BFCM globe. Here’s how we squeezed a multiplayer browser game into less than 20 MB.</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>Frontend</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</title>
-      <link>https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:10:00 GMT</pubDate>
-      <description xml:lang="en">Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>System Design</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

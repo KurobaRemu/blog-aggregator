@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>形式化方法表演</title>
+      <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
+      <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/formal-methods-theater/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:37:33 GMT</pubDate>
+      <description xml:lang="zh-CN">作者以资深形式化方法实践者视角，系统剖析“形式化方法表演”的典型反模式，涉及工具选型、规格可读性、环境假设与验证边界，属于可迁移的工程实践经验。
+原题：Formal Methods Theater</description>
+      <dc:creator>Hillel Wayne</dc:creator>
+      <category>软件工程</category>
+      <category>测试工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
+    </item>
+    <item>
+      <title>误以为超时的进程已经终止，问题何在</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Node.js 子进程超时语义的常见误解，区分了信号发送、进程退出与流关闭，并讨论了孤儿进程与优雅终止等可迁移的工程实践。
+原题：The Problem With Assuming a Timed-Out Process Is Dead</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>并发编程</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
     <item>
       <title>dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</title>
       <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
@@ -345,76 +376,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>Windows 的“POSIX 风格删除”是什么意思，如何启用它？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入解释了 Windows POSIX 风格删除的 API、句柄语义、目录项移除与磁盘空间延迟回收，具有系统工程参考价值。
-原题：What does Windows “posix-style delete” mean, and how do I get it?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>平台工程</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>持续重塑：恰到好处的规模</title>
-      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
-      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲述 EBS 从卷元数据、分区修复到 Adaptive Volumes 的架构演进与可靠性取舍，属于存储与分布式系统工程文章。
-原题：Continuous reinvention: Volumes that fit</description>
-      <dc:creator>All Things Distributed</dc:creator>
-      <category>数据库</category>
-      <category>分布式系统</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
-    </item>
-    <item>
-      <title>一条曲线的正名</title>
-      <link>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</guid>
-      <pubDate>Thu, 03 Dec 2026 13:01:50 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕 NIST 椭圆曲线 P-384 的种子来源争议展开，结合 Snowden 事件后的后门疑虑与 Anthropic 逆向工程验证，属于有技术纵深和叙事价值的密码学工程分析。
-原题：The rehabilitation of a curve</description>
-      <dc:creator>John D. Cook</dc:creator>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>如何看待 NSA 的安全通告</title>
-      <link>https://words.filippo.io/nsa-advisory/</link>
-      <guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
-      <pubDate>Wed, 02 Dec 2026 19:03:44 GMT</pubDate>
-      <description xml:lang="zh-CN">对NSA后量子密码公告做了面向密码工程实践的深入解读，包含算法风险评估、迁移优先级和具体工程建议。
-原题：What to Make of the NSA Advisory</description>
-      <dc:creator>Filippo Valsorda</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
-    </item>
-    <item>
-      <title>对话管理器不记得资源 ID，但这并不妨碍你留下自己的面包屑线索</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕 Win32 对话框不保留资源 ID 的限制，给出 DialogBoxParam、SetProp 和隐藏自定义控件等具体可迁移实现技巧。
-原题：The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API设计</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

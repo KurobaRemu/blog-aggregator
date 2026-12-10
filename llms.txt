@@ -5,15 +5,15 @@
 定时任务请先读新鲜度。全局 snapshot_id 等于 snapshots.48h，对应最近 48 小时。
 领域任务改对 snapshots.domains.<id>，不要用全局 snapshot_id 判断 7 天领域摘要。
 默认拉取最近 48 小时 Markdown（比同窗口 JSON 更省 token）。不要把 7 天流当作每天的推送。
-不要读取 /data/entries.json。那是浏览器用的全量位置数组，约 1.99 MB / 52.3 万 token / 9607 篇，日期被砍到 UTC 的日。评判积压时可能含未判定条目；订阅流始终只有 keep。
+不要读取 /data/entries.json。那是浏览器用的全量位置数组，约 1.99 MB / 52.4 万 token / 9562 篇，日期被砍到 UTC 的日。评判积压时可能含未判定条目；订阅流始终只有 keep。
 
 浏览器里用 fetch 带 If-None-Match 会先发 OPTIONS。Cloudflare Pages 对纯静态文件的 OPTIONS 返回 405，没有 Access-Control-Allow-Headers。浏览器端请直接 GET，或先看 fresh.json。curl 与阅读器的条件请求不受影响。
 
 ## 定时拉取
 
 - [新鲜度](https://blog-aggregator.pages.dev/digest/fresh.json): snapshot_id、snapshots.48h / daily / domains 与窗口计数，约 1.2 KB
-- [最近 48 小时 Markdown](https://blog-aggregator.pages.dev/digest/window/48h.md): 默认定时任务。68 篇，44.3 KB，约 11.6k token
-- [最近 48 小时 JSON](https://blog-aggregator.pages.dev/digest/window/48h.json): 同一窗口。61.9 KB，约 16.3k token
+- [最近 48 小时 Markdown](https://blog-aggregator.pages.dev/digest/window/48h.md): 默认定时任务。59 篇，37.7 KB，约 9.9k token
+- [最近 48 小时 JSON](https://blog-aggregator.pages.dev/digest/window/48h.json): 同一窗口。59.7 KB，约 15.7k token
 - [最近 48 小时英文 Markdown](https://blog-aggregator.pages.dev/digest/window/48h.en.md): 英文标题与英文编辑说明（reason_en，否则英文摘录或来源元数据）
 - [最近 24 小时](https://blog-aggregator.pages.dev/digest/window/24h.md): 同结构的更短窗口
 - [最近 7 天](https://blog-aggregator.pages.dev/digest/window/7d.md): 滚动 168 小时，不是 ISO 周
@@ -82,4 +82,4 @@
 
 ## English
 
-369 sources, 8 domains, 58 tags. English feeds and .en.md files use reason_en, or a short English excerpt / source metadata when reason_en is absent. They do not embed the Chinese judge reason. Start at fresh.json: snapshot_id tracks 48h; topic jobs must check snapshots.domains.<id>. Prefer the 48h Markdown (44.3 KB, ~11.6k tokens) over JSON (61.9 KB, ~16.3k tokens). English copy: https://blog-aggregator.pages.dev/digest/window/48h.en.md. English daily: https://blog-aggregator.pages.dev/daily/latest.en.md. English weekly alias: https://blog-aggregator.pages.dev/weekly/latest.en.md. English archives: /archive/daily/{date}.en.md and /archive/weekly/{week}.en.md. Do not fetch /data/entries.json (1.99 MB / ~522.5k tokens / 9607 posts).
+369 sources, 8 domains, 58 tags. English feeds and .en.md files use reason_en, or a short English excerpt / source metadata when reason_en is absent. They do not embed the Chinese judge reason. Start at fresh.json: snapshot_id tracks 48h; topic jobs must check snapshots.domains.<id>. Prefer the 48h Markdown (37.7 KB, ~9.9k tokens) over JSON (59.7 KB, ~15.7k tokens). English copy: https://blog-aggregator.pages.dev/digest/window/48h.en.md. English daily: https://blog-aggregator.pages.dev/daily/latest.en.md. English weekly alias: https://blog-aggregator.pages.dev/weekly/latest.en.md. English archives: /archive/daily/{date}.en.md and /archive/weekly/{week}.en.md. Do not fetch /data/entries.json (1.99 MB / ~523.7k tokens / 9562 posts).

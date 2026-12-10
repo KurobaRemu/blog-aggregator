@@ -5,14 +5,42 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
+      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture account of backing each Git repository with a Durable Object and embedded SQLite, covering isolation, concurrency, auth, and latency trade-offs at tens of millions of repos.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Solve NCCL Communication Issues Faster with Runtime Diagnostics</title>
+      <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:51 GMT</pubDate>
+      <description xml:lang="en">It details the design trade-offs of NCCL 2.32 runtime diagnostics and walks through concrete debugging cases, offering transferable lessons for diagnosing multi-GPU communication failures.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>Observability</category>
+      <category>Debugging</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>The Workflow/Activity boundary, explained through trial and error</title>
       <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
       <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="en">A concrete incident walkthrough that explains Temporal&apos;s deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.</description>
       <dc:creator>Temporal</dc:creator>
       <category>Distributed Systems</category>
@@ -123,35 +151,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Continuous reinvention: Volumes that fit</title>
-      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
-      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">In this guest post, Marc Olson reminds us that every once in a while you have to step back and look at what you&apos;ve built, not to admire it, but to look for new opportunities that you may not have realized you created.</description>
-      <dc:creator>All Things Distributed</dc:creator>
-      <category>Databases</category>
-      <category>Distributed Systems</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
-    </item>
-    <item>
-      <title>How Uber Validates Failover Resilience In Production</title>
-      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Uber Engineering. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native, Observability &amp; Perf. Tags: Capacity &amp; HA, SRE, Distributed Systems.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Capacity &amp; HA</category>
-      <category>SRE</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
     </item>
   </channel>
 </rss>

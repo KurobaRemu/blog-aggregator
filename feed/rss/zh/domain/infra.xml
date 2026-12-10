@@ -5,9 +5,72 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>推出 Cloud Workload Security：在云变更前进行策略检查</title>
+      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了将策略检查嵌入云 API 请求路径的工程架构，包含具体实现机制、跨工具统一策略和运行时防护的取舍分析，具有可迁移的设计参考价值。
+原题：Introducing Cloud Workload Security: A policy check before cloud changes</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>AWS</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Cloudflare 被迫从比利时撤出 1.1.1.1</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详述法院强制 DNS 解析器按国别屏蔽网站的技术与法律冲突，涉及 DNS 架构、隐私与互联网基础设施治理，具有可迁移的工程与政策分析价值。
+原题：Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>GitHub 可用性报告：2026 年 11 月</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+      <description xml:lang="zh-CN">GitHub 官方可用性报告，详述数据库跨区域迁移、限流与重试放大导致的事故根因及改进措施，具备可迁移的分布式系统与 SRE 经验。
+原题：GitHub availability report: November 2026</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>量子时代的蓝领安全</title>
+      <link>https://fly.io/blog/post-quantum-blue-collar-security/</link>
+      <guid isPermaLink="true">https://fly.io/blog/post-quantum-blue-collar-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了 Fly.io 在边缘 TLS 和跨区域代理中启用后量子混合密钥交换的工程实践，涵盖威胁模型、Go/Rust 实现取舍、性能开销与真实漏洞教训，具备可迁移的工程细节。
+原题：Blue Collar Security in the Quantum Age</description>
+      <dc:creator>Fly.io</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
+    </item>
     <item>
       <title>dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</title>
       <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
@@ -23,6 +86,36 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
+    </item>
+    <item>
+      <title>急什么？PlanetScale 上的 Postgres 19.0</title>
+      <link>https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于 Postgres git 历史数据分析了 .0 版本发布后修复速率的规律，并给出升级风险与准备建议，属于有数据支撑的数据库工程实践分析。
+原题：What&apos;s the rush? Postgres 19.0 at PlanetScale</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
+    </item>
+    <item>
+      <title>vLLM 与 NVIDIA NIM 如何加速开放模型推理</title>
+      <link>https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 vLLM 与 NVIDIA NIM 在开放模型推理服务上的工程实践，涵盖按模型和硬件调优的配置、Blackwell 内核适配、分离式部署与 Kubernetes 编排，具有可迁移的推理工程细节。
+原题：How vLLM and NVIDIA NIM Accelerate Open Model Inference</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>使用 NVIDIA Health Validation 评估 AI 工厂中的 GPU 节点健康</title>
@@ -369,108 +462,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Windows 的“POSIX 风格删除”是什么意思，如何启用它？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入解释了 Windows POSIX 风格删除的 API、句柄语义、目录项移除与磁盘空间延迟回收，具有系统工程参考价值。
-原题：What does Windows “posix-style delete” mean, and how do I get it?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>平台工程</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>持续重塑：恰到好处的规模</title>
-      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
-      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲述 EBS 从卷元数据、分区修复到 Adaptive Volumes 的架构演进与可靠性取舍，属于存储与分布式系统工程文章。
-原题：Continuous reinvention: Volumes that fit</description>
-      <dc:creator>All Things Distributed</dc:creator>
-      <category>数据库</category>
-      <category>分布式系统</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
-    </item>
-    <item>
-      <title>使用 Three.js 和 TSL 构建程序化有机纹理着色器</title>
-      <link>https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</guid>
-      <pubDate>Thu, 03 Dec 2026 11:13:49 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 WebGPU/TSL 下程序化纹理 shader 的构建，包含 Voronoi、hatching、grain 等可迁移实现细节。
-原题：Building a Procedural &amp; Organic Texture Shader with Three.js and TSL</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>网络与协议</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Vercel 对 NSA 后量子密码指南的响应</title>
-      <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
-      <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Vercel 在入站/出站 TLS、证书与 OIDC 令牌上落地后量子密码的具体工程方案与迁移取舍，具备可迁移的安全工程细节。
-原题：Vercel’s response to the NSA guidance on post-quantum cryptography</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>Uber 如何在生产环境验证故障转移韧性</title>
-      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">标题聚焦生产环境故障切换韧性验证，属于可靠性与分布式系统工程实践。
-原题：How Uber Validates Failover Resilience In Production</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>容量与高可用</category>
-      <category>SRE</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-    </item>
-    <item>
-      <title>2026 年 12 月的后量子密码正确答案</title>
-      <link>https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</link>
-      <guid isPermaLink="true">https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</guid>
-      <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自安全工程团队的实操性后量子密码迁移建议，包含 TLS 密钥交换、签名验证与升级路径的具体工程取舍。
-原题：The post-quantum right answers for December 2026</description>
-      <dc:creator>Latacora</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://latacora.micro.blog/feed.xml">Latacora</source>
-    </item>
-    <item>
-      <title>为企业级可靠性而生：深入解析 Google 面向 AI 时代的自愈全球网络</title>
-      <link>https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽有云厂商宣传语气，但实质深入讲解了全球网络自愈、平面隔离、容量规划和流量调度等基础设施可靠性设计。
-原题：Built for enterprise reliability: Inside Google&apos;s self-healing global network for the AI era</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>网络与协议</category>
-      <category>SRE</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

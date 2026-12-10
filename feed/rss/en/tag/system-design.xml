@@ -5,9 +5,95 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
+      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture account of backing each Git repository with a Durable Object and embedded SQLite, covering isolation, concurrency, auth, and latency trade-offs at tens of millions of repos.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
+      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It details an inline policy-enforcement architecture in the cloud API request path, with concrete implementation mechanics and design trade-offs that generalize beyond the product.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Security</category>
+      <category>AWS</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Running real-time analytics directly on Postgres storage</title>
+      <link>https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</guid>
+      <pubDate>Wed, 09 Dec 2026 23:17:23 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture deep dive into running real-time analytics directly on Postgres storage, covering storage tiering, LSN versioning, and the tradeoffs against CDC pipelines.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</title>
+      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
+      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
+      <description xml:lang="en">It explains the LTAP architecture that decouples compute from storage and transcodes transactional writes directly into columnar Parquet, eliminating CDC pipelines and duplicate copies, with a clear OLTP-versus-OLAP trade-off analysis.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
+      <description xml:lang="en">It details an event-driven agent architecture with a separate runtime layer for triggers, scheduling, and channel delivery, offering transferable design trade-offs for building proactive agents.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Agent</category>
+      <category>Event-Driven</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a concrete design for constraining AI agents to approved semantic-model metrics and dimensions, with version pinning and guardrails that generalize to other agent-on-data systems.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
       <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
@@ -53,6 +139,21 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>3 things to protect when agents are writing disposable code</title>
+      <link>https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering essay on designing for replaceability when coding agents generate disposable code, with concrete trade-offs around interfaces, state, and reversibility.</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
       <title>SQL: The Supply Chain Scanner Gets a Sequel</title>
       <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
@@ -68,7 +169,7 @@
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
-      <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+      <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
       <link>https://shopify.engineering/rust</link>
       <guid isPermaLink="true">https://shopify.engineering/rust</guid>
       <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
@@ -95,6 +196,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
+    </item>
+    <item>
+      <title>What Postgres 19 is built for, and where a database per agent fits</title>
+      <link>https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</link>
+      <guid isPermaLink="true">https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It contrasts Postgres 19&apos;s shared-server optimizations with Turso&apos;s file-per-database model, offering a substantive engineering trade-off analysis for multi-tenant and per-agent database architectures.</description>
+      <dc:creator>Turso</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://turso.tech/blog/feed.xml">Turso</source>
     </item>
     <item>
       <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
@@ -282,21 +397,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</title>
-      <link>https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:10:00 GMT</pubDate>
-      <description xml:lang="en">Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>System Design</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

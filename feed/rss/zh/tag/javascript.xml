@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/javascript.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>误以为超时的进程已经终止，问题何在</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Node.js 子进程超时语义的常见误解，区分了信号发送、进程退出与流关闭，并讨论了孤儿进程与优雅终止等可迁移的工程实践。
+原题：The Problem With Assuming a Timed-Out Process Is Dead</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>并发编程</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>醒时之站，梦中之境：Daiki Fujita 2026 作品集</title>
+      <link>https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:20:01 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了用 Three.js/WebGL 在浏览器中程序化生成冰晶几何体、实时折射页面内容以及编排破碎与坠落动画的工程实现，属于有技术细节的前端图形实践。
+原题：Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
     <item>
       <title>为什么 React 用相同值调用 setState 仍会重新渲染</title>
       <link>https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</link>
@@ -44,20 +74,6 @@
       <pubDate>Fri, 04 Dec 2026 06:15:39 GMT</pubDate>
       <description xml:lang="zh-CN">文章聚焦 JavaScript 浏览器存储的选型与取舍，属于可迁移的前端工程实践主题。
 原题：Choosing the Right Browser Storage for JavaScript Applications: localStorage, sessionStorage, and IndexedDB</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>JavaScript</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>开发者在 Web 表单中上线条件逻辑前应做的 7 项检查</title>
-      <link>https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 15:31:31 GMT</pubDate>
-      <description xml:lang="zh-CN">聚焦 Web 表单条件逻辑上线前检查，属于可迁移的前端工程实践经验。
-原题：7 Checks Developers Should Make Before Shipping Conditional Logic in Web Forms</description>
       <dc:creator>SitePoint</dc:creator>
       <category>JavaScript</category>
       <category>前端工程</category>

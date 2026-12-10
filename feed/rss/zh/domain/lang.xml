@@ -5,14 +5,104 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>orjson 中未修复的严重漏洞</title>
+      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Trail of Bits 与 OpenAI 披露 orjson 未修复的严重反序列化与代码执行漏洞，包含可复现的 JWT 伪造与缓存投毒示例及迁移建议，属于高价值安全工程分析。
+原题：Unpatched critical vulnerabilities in orjson</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>安全</category>
+      <category>Python</category>
+      <category>缓存</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>误以为超时的进程已经终止，问题何在</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Node.js 子进程超时语义的常见误解，区分了信号发送、进程退出与流关闭，并讨论了孤儿进程与优雅终止等可迁移的工程实践。
+原题：The Problem With Assuming a Timed-Out Process Is Dead</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>并发编程</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>醒时之站，梦中之境：Daiki Fujita 2026 作品集</title>
+      <link>https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:20:01 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了用 Three.js/WebGL 在浏览器中程序化生成冰晶几何体、实时折射页面内容以及编排破碎与坠落动画的工程实现，属于有技术细节的前端图形实践。
+原题：Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>用 PyQt 的 QThread 避免 GUI 卡死</title>
+      <link>https://realpython.com/python-pyqt-qthread/</link>
+      <guid isPermaLink="true">https://realpython.com/python-pyqt-qthread/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 PyQt 中 QThread、线程池、信号槽与互斥锁的工程实践，包含可迁移的并发编程细节。
+原题：Use PyQt&apos;s QThread to Prevent Freezing GUIs</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>并发编程</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>为简洁而重构 Python 应用</title>
+      <link>https://realpython.com/python-refactoring/</link>
+      <guid isPermaLink="true">https://realpython.com/python-refactoring/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python 重构的复杂度度量、工具链与常见反模式，含可迁移的工程实践细节。
+原题：Refactoring Python Applications for Simplicity</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>软件工程</category>
+      <category>Python</category>
+      <category>构建与工具链</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>用 jOOQ 与 DuckDB 在 Java 中构建动态分析查询</title>
+      <link>https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章由 jOOQ 作者撰写，深入讲解了在 Java 中用 jOOQ 与 DuckDB 构建动态分析查询的架构与类型安全取舍，包含代码示例和设计动机，属于可迁移的工程实践。
+原题：Building Dynamic Analytical Queries in Java with jOOQ and DuckDB</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>数据库</category>
+      <category>Java</category>
+      <category>SQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
     <item>
       <title>通过试错理解 Workflow/Activity 边界</title>
       <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
       <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="zh-CN">通过真实事故复盘深入讲解 Temporal 中 Workflow/Activity 边界与确定性重放机制，包含可迁移的工程教训与修复方案。
 原题：The Workflow/Activity boundary, explained through trial and error</description>
       <dc:creator>Temporal</dc:creator>
@@ -102,7 +192,7 @@
       <guid isPermaLink="true">https://shopify.engineering/rust</guid>
       <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
       <description xml:lang="zh-CN">Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。
-原题：90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</description>
+原题：Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</description>
       <dc:creator>Shopify Engineering</dc:creator>
       <category>Rust</category>
       <category>系统设计</category>
@@ -364,80 +454,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>开发者在 Web 表单中上线条件逻辑前应做的 7 项检查</title>
-      <link>https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 15:31:31 GMT</pubDate>
-      <description xml:lang="zh-CN">聚焦 Web 表单条件逻辑上线前检查，属于可迁移的前端工程实践经验。
-原题：7 Checks Developers Should Make Before Shipping Conditional Logic in Web Forms</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>JavaScript</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>2026 年，Rust 仍说服不了我</title>
-      <link>https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</link>
-      <guid isPermaLink="true">https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:31:07 GMT</pubDate>
-      <description xml:lang="zh-CN">文章虽有主观色彩，但围绕业务应用中的 Rust/Ruby 选型、编译时间、性能内存和 AI 编码反馈成本做了工程取舍分析。
-原题：I&apos;m not convinced by Rust in 2026</description>
-      <dc:creator>Arkency</dc:creator>
-      <category>Rust</category>
-      <category>Ruby</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.arkency.com/feed.xml">Arkency</source>
-    </item>
-    <item>
-      <title>Android 17 QPR2 已在 AOSP 上线</title>
-      <link>https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽然以 AOSP 发布为引子，但文章详述 Android QPR2 的内存预算、进程退出诊断、ANR 元数据和运行时行为变化，对移动端工程有可迁移实践价值。
-原题：Android 17 QPR2 is live in AOSP</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>前端工程</category>
-      <category>编译器与运行时</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>Redprints Advent：一款用 Rails、Herb 和 AnyCable 构建的开源倒数日历应用</title>
-      <link>https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章不只是发布开源应用，还详述 Rails 8.2、Herb/Hotwire、AnyCable 实时更新、AI 翻译与通知等实现取舍，具备可迁移工程经验。
-原题：Redprints Advent: an open source advent calendar app built with Rails, Herb, and AnyCable</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>Ruby</category>
-      <category>实时通信</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>TreeWalker：避免跨行和跨树的冗余工作</title>
-      <link>https://shopify.engineering/treewalker</link>
-      <guid isPermaLink="true">https://shopify.engineering/treewalker</guid>
-      <pubDate>Wed, 02 Dec 2026 14:22:05 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解树集成推理中复用固定特征和重复决策的 Rust 实现及加速效果，属于有细节的 AI 工程性能优化实践。
-原题：TreeWalker: Avoiding redundant work across rows and trees</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
     </item>
   </channel>
 </rss>

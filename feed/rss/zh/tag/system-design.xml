@@ -5,9 +5,101 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>三个月扩展到 4000 万个 Git 仓库的经验总结</title>
+      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <description xml:lang="zh-CN">Cloudflare 工程团队详述用 Durable Objects 为每个仓库提供隔离计算与 SQLite 存储来支撑千万级 Git 仓库的架构取舍，包含并发、隔离、鉴权与性能细节，可迁移性强。
+原题：What we learned from scaling Git to 40 million repos in 3 months</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>分布式系统</category>
+      <category>数据库</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>推出 Cloud Workload Security：在云变更前进行策略检查</title>
+      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了将策略检查嵌入云 API 请求路径的工程架构，包含具体实现机制、跨工具统一策略和运行时防护的取舍分析，具有可迁移的设计参考价值。
+原题：Introducing Cloud Workload Security: A policy check before cloud changes</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>AWS</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>直接在 Postgres 存储上运行实时分析</title>
+      <link>https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</guid>
+      <pubDate>Wed, 09 Dec 2026 23:17:23 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析了在 Postgres 存储层直接运行实时分析的 LTAP 架构，包含存储分层、LSN 版本化与 CDC 取舍分析，工程细节扎实。
+原题：Running real-time analytics directly on Postgres storage</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>行与列，同一个湖：在 Lakebase Postgres 与 Lakehouse 之间做选择</title>
+      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
+      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 LTAP 架构如何通过解耦计算与存储、将事务数据直接转码写入 Parquet 列式布局，从而消除 CDC 管道与数据副本，属于有取舍分析的设计说明。
+原题：Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据库</category>
+      <category>系统设计</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>会自己醒来的 Agent：CUGA 如何监听、行动并回报</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 CUGA 事件驱动与多渠道分发的 agent 架构，包含运行时层与 agentic 层的职责划分、触发机制与延迟取舍，具备可迁移的工程细节。
+原题：Agents That Wake Up: How CUGA Listens, Acts and Reports Back</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Agent</category>
+      <category>事件驱动</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>用 OKF 概念与 Apache Ossie 模型构建准确可信的 AI Agent</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了用 OKF 概念与 Apache Ossie 语义模型约束 AI Agent 计算业务指标的设计方案，包含版本哈希校验、受控查询维度等具体工程取舍，具有可迁移的实践价值。
+原题：Accurate, trustworthy agents via OKF concepts and Apache Ossie models</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>为什么 Agent 平台需要数百万个数据库，以及 TiDB X 如何支撑它们</title>
       <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
@@ -56,6 +148,22 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>当 Agent 编写一次性代码时，需要保护的 3 件事</title>
+      <link>https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从真实咨询案例出发，深入讨论了 AI Agent 生成代码场景下如何通过控制接口、状态与可逆性来保留可替换性，属于有取舍分析的工程实践。
+原题：3 things to protect when agents are writing disposable code</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
       <title>SQL：供应链扫描器迎来续集</title>
       <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
@@ -77,7 +185,7 @@
       <guid isPermaLink="true">https://shopify.engineering/rust</guid>
       <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
       <description xml:lang="zh-CN">Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。
-原题：90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</description>
+原题：Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</description>
       <dc:creator>Shopify Engineering</dc:creator>
       <category>Rust</category>
       <category>系统设计</category>
@@ -101,6 +209,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
+    </item>
+    <item>
+      <title>Postgres 19 为何而建，以及每 agent 一库的适用场景</title>
+      <link>https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</link>
+      <guid isPermaLink="true">https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章对比了 Postgres 19 面向共享大库的优化与 Turso 面向每 agent 一库的文件式架构，包含多租户隔离、生命周期与成本取舍的深入工程分析。
+原题：What Postgres 19 is built for, and where a database per agent fits</description>
+      <dc:creator>Turso</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://turso.tech/blog/feed.xml">Turso</source>
     </item>
     <item>
       <title>Pinterest如何在上千个A/B实验中扩展安全指标测量</title>
@@ -301,22 +424,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载</title>
-      <link>https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:10:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 LPU 确定性编译调度架构及其在量子纠错解码上的延迟与精度取舍，包含与 CPU/GPU/FPGA 的量化对比，属于有工程细节的架构与性能分析。
-原题：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>系统设计</category>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

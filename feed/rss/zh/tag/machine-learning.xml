@@ -5,9 +5,92 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 Google Cloud TPU 训练下一代 Olmo</title>
+      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+      <pubDate>Thu, 10 Dec 2026 15:05:52 GMT</pubDate>
+      <description xml:lang="zh-CN">Ai2 与 Google Cloud 联合披露了在 TPU 上预训练 MoE 模型 Olmo 的工程细节，涵盖架构协同设计、训练栈优化、路由策略调整与 MFU 提升，属于有深入取舍分析的 AI 工程实践。
+原题：Training the next Olmo with Google Cloud TPUs</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>AlphaFold Kinome：绘制细胞内部信号接线图</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 GMT</pubDate>
+      <description xml:lang="zh-CN">DeepMind 详细介绍了 AlphaFold Kinome 如何基于 AlphaFold 3 在三维空间中建模激酶与全长底物及辅因子的相互作用，并给出置信度分层与弃权机制，属于有深入技术细节的 AI 工程模型设计说明。
+原题：AlphaFold Kinome: Mapping the internal wiring of the cell</description>
+      <dc:creator>Google DeepMind</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>用 Google Cloud TPU 训练下一代 Olmo</title>
+      <link>https://allenai.org/blog/google-cloud-neurips</link>
+      <guid isPermaLink="true">https://allenai.org/blog/google-cloud-neurips</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Ai2 详细披露了在 3072 块 TPU v4 上预训练 72.6B MoE 模型的工程细节，包括跨框架训练一致性验证、MFU 优化、混合注意力与专家路由设计，属于有深入取舍分析的 AI 工程实践。
+原题：Training the next Olmo with Google Cloud TPUs</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+    <item>
+      <title>MiniCPM-OCR 发布解析器与可校验自身结果的模型</title>
+      <link>https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss</guid>
+      <pubDate>Thu, 10 Dec 2026 07:33:20 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 MiniCPM-OCR 的解析模型与验证模型设计，讨论了 OCR 流水线中“输出流畅但错误”的信任问题，并给出多基准对比与工程取舍，具有可迁移的实践经验。
+原题：MiniCPM-OCR Ships a Parser and a Model That Checks Its Work</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>数据依赖事件概率估计的统一框架</title>
+      <link>https://machinelearning.apple.com/research/unified-framework-probability-estimation</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/unified-framework-probability-estimation</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Apple 研究论文，针对数据依赖事件的概率估计提出统一框架，包含 Good-Turing 估计、自适应缺失质量估计及基于 VC 维和互信息的误差界，属于有理论深度的机器学习工程研究。
+原题：A Unified Framework for Probability Estimation of Data-Dependent Events</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>机器学习</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>在 Lenovo ThinkStation PGX（NVIDIA GB10）上用小型语言模型 24 小时能构建什么</title>
+      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细描述了在单台 GB10 工作站上训练、量化、并发服务多个小模型并搭建持续学习闭环的架构与实测数据，属于有取舍分析和可迁移经验的 AI 工程实践。
+原题：What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>全球模型，本地河流：我们与 WMO 的洪水预报试点</title>
       <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
@@ -180,117 +263,6 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Molmo 3：为开源视觉语言模型引入3D理解与定位能力</title>
-      <link>https://huggingface.co/blog/allenai/molmo3</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
-      <pubDate>Thu, 03 Dec 2026 15:55:32 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了开源视觉语言模型在3D理解与空间定位上的架构设计、数据构建与训练方法，属于有技术细节的AI工程内容。
-原题：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Molmo 3：为开放视觉语言模型引入 3D 理解与定位能力</title>
-      <link>https://allenai.org/blog/molmo3</link>
-      <guid isPermaLink="true">https://allenai.org/blog/molmo3</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Ai2 官方技术博客，详述 Molmo 3 的 3D 空间理解架构、指向与分割机制、两阶段训练及 11 个新数据集构建方法，具备可迁移的工程细节。
-原题：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>HyperTransport：T2I 生成模型的摊销式条件控制</title>
-      <link>https://machinelearning.apple.com/research/hypertransport-amortized-conditioning</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/hypertransport-amortized-conditioning</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Apple 的 NeurIPS 论文，提出用超网络摊销激活引导成本，实现 T2I 模型的连续可控调节，含最优传输损失与多模型实验对比，属有深度的 AI 工程研究。
-原题：HyperTransport: Amortized Conditioning of T2I Generative Models</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>关键点：面向免训练指代分割的信息性点选择</title>
-      <link>https://machinelearning.apple.com/research/informative-point-selection</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/informative-point-selection</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">NeurIPS 论文，提出无需训练的点提示选择方法，融合视觉线索与冻结 VLM 验证，并给出多数据集量化增益，属于有技术细节的 AI 工程研究。
-原题：Points That Matter: Informative Point Selection for Training-Free Referring Segmentation</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>统计最优且近线性时间的假设选择</title>
-      <link>https://machinelearning.apple.com/research/optimal-hypothesis-selection</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/optimal-hypothesis-selection</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Apple 研究论文，给出假设选择问题的统计最优、近线性时间学习算法，含样本复杂度与 oracle 复杂度的具体理论分析，属于有深入技术细节的机器学习工程研究。
-原题：Statistically Optimal and Near Linear Time Hypothesis Selection</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>机器学习</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Kepler 如何在 Modal 上构建模型工厂，读取企业文档中的每一个数字</title>
-      <link>https://modal.com/blog/kepler-case-study</link>
-      <guid isPermaLink="true">https://modal.com/blog/kepler-case-study</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">案例研究深入介绍了模型工厂的架构取舍，包括确定性抽取与前沿模型分工、可移植模型制品、Modal 上的分布式训练与推理流水线，具备可迁移的工程细节。
-原题：How Kepler built a model factory on Modal to read every number in a firm&apos;s documents</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>后训练 NVIDIA Nemotron 以提升科学领域准确率</title>
-      <link>https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">NVIDIA 官方技术博客，详细讲解基于实验数据构建自定义 RL 环境、用 NeMo Gym/NeMo RL 做科学领域后训练的完整工程配方，含奖励设计与蒸馏取舍，技术细节充分。
-原题：Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Google Cloud 如何用 AI 更快诊断和修复数据中心硬件</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了 HardwareDx 的图建模、GNN/LLM 日志嵌入、规则系统局限与生产 A/B 指标，属于有可迁移经验的基础设施/AI 工程实践。
-原题：How Google Cloud uses AI to diagnose and repair data center hardware faster</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

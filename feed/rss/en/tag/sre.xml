@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/sre.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub availability report: November 2026</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+      <description xml:lang="en">A detailed GitHub availability report covering a multi-region database migration and a rate-limit/retry amplification incident, with concrete root causes and remediation lessons for distributed systems and SRE teams.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>What&apos;s the rush? Postgres 19.0 at PlanetScale</title>
+      <link>https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A data-backed analysis of Postgres .0 release risk, using git history to quantify post-release fix rates and offering concrete upgrade preparation guidance.</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
+    </item>
     <item>
       <title>Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</title>
       <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
@@ -93,49 +122,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>Continuous reinvention: Volumes that fit</title>
-      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</link>
-      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&amp;utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">In this guest post, Marc Olson reminds us that every once in a while you have to step back and look at what you&apos;ve built, not to admire it, but to look for new opportunities that you may not have realized you created.</description>
-      <dc:creator>All Things Distributed</dc:creator>
-      <category>Databases</category>
-      <category>Distributed Systems</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://www.allthingsdistributed.com/atom.xml">All Things Distributed</source>
-    </item>
-    <item>
-      <title>How Uber Validates Failover Resilience In Production</title>
-      <link>https://www.uber.com/us/en/blog/validating-production-failovers/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/validating-production-failovers/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Uber Engineering. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native, Observability &amp; Perf. Tags: Capacity &amp; HA, SRE, Distributed Systems.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Capacity &amp; HA</category>
-      <category>SRE</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-    </item>
-    <item>
-      <title>Built for enterprise reliability: Inside Google&apos;s self-healing global network for the AI era</title>
-      <link>https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider&apos;s network can…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Networking</category>
-      <category>SRE</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

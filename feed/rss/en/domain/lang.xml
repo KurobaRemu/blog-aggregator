@@ -5,14 +5,98 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Unpatched critical vulnerabilities in orjson</title>
+      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed security disclosure of unpatched orjson deserialization and code-execution vulnerabilities, with reproducible JWT forgery and cache-poisoning examples plus migration guidance.</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>Security</category>
+      <category>Python</category>
+      <category>Caching</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>The Problem With Assuming a Timed-Out Process Is Dead</title>
+      <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
+      <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It clarifies a subtle but widely misunderstood aspect of Node.js subprocess timeouts, distinguishing signal delivery from actual process exit and covering orphaned processes and graceful termination.</description>
+      <dc:creator>Amit Merchant</dc:creator>
+      <category>JavaScript</category>
+      <category>Concurrency</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026</title>
+      <link>https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:20:01 GMT</pubDate>
+      <description xml:lang="en">A detailed front-end graphics case study on procedurally generating ice geometry in the browser, refracting the live page, and choreographing shatter and fall animations with Three.js and WebGL.</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>Frontend</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>Use PyQt&apos;s QThread to Prevent Freezing GUIs</title>
+      <link>https://realpython.com/python-pyqt-qthread/</link>
+      <guid isPermaLink="true">https://realpython.com/python-pyqt-qthread/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed PyQt threading tutorial covering QThread, thread pools, thread-safe signals and slots, and mutexes with practical, transferable concurrency guidance.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Concurrency</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Refactoring Python Applications for Simplicity</title>
+      <link>https://realpython.com/python-refactoring/</link>
+      <guid isPermaLink="true">https://realpython.com/python-refactoring/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical, in-depth guide to measuring and reducing Python code complexity with concrete refactoring patterns and tooling.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Software Engineering</category>
+      <category>Python</category>
+      <category>Build &amp; Tooling</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Building Dynamic Analytical Queries in Java with jOOQ and DuckDB</title>
+      <link>https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Written by jOOQ&apos;s creator, it explains the architecture and type-safety trade-offs of building dynamic analytical queries in Java with jOOQ and DuckDB, with concrete code and design rationale.</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>Databases</category>
+      <category>Java</category>
+      <category>SQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
     <item>
       <title>The Workflow/Activity boundary, explained through trial and error</title>
       <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
       <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 14:19:17 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="en">A concrete incident walkthrough that explains Temporal&apos;s deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.</description>
       <dc:creator>Temporal</dc:creator>
       <category>Distributed Systems</category>
@@ -91,7 +175,7 @@
       <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
     <item>
-      <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+      <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
       <link>https://shopify.engineering/rust</link>
       <guid isPermaLink="true">https://shopify.engineering/rust</guid>
       <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
@@ -340,75 +424,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>7 Checks Developers Should Make Before Shipping Conditional Logic in Web Forms</title>
-      <link>https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 15:31:31 GMT</pubDate>
-      <description xml:lang="en">null Continue reading 7 Checks Developers Should Make Before Shipping Conditional Logic in Web Forms on SitePoint .</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>JavaScript</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>I&apos;m not convinced by Rust in 2026</title>
-      <link>https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</link>
-      <guid isPermaLink="true">https://blog.arkency.com/im-not-convinced-by-rust-in-2026/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:31:07 GMT</pubDate>
-      <description xml:lang="en">I’m not convinced by Rust in 2026 Recently, many people have asked me what I think about Rust. Usually I form opinions easily. This time it’s harder. First, I’m not that experienced with Rust. Second, we live in weird times, and it’s really hard to predict anything. In times like these, I try to think in two modes…</description>
-      <dc:creator>Arkency</dc:creator>
-      <category>Rust</category>
-      <category>Ruby</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.arkency.com/feed.xml">Arkency</source>
-    </item>
-    <item>
-      <title>Android 17 QPR2 is live in AOSP</title>
-      <link>https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Transparent access to platform code empowers developers, device makers, and the broader Android community to inspect how the OS works, debug edge cases with confidence, and build innovative experiences across an open ecosystem.</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>Frontend</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>Redprints Advent: an open source advent calendar app built with Rails, Herb, and AnyCable</title>
-      <link>https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Introducing Redprints Advent, the second project in the Martian Redprints series! It&apos;s an open source team advent calendar app on Ruby on Rails 8.2, Herb, and AnyCable, with guardrails for AI coding agents.</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>Ruby</category>
-      <category>Realtime</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>TreeWalker: Avoiding redundant work across rows and trees</title>
-      <link>https://shopify.engineering/treewalker</link>
-      <guid isPermaLink="true">https://shopify.engineering/treewalker</guid>
-      <pubDate>Wed, 02 Dec 2026 14:22:05 GMT</pubDate>
-      <description xml:lang="en">Our open-source Rust inference engine scored Shopify&apos;s delivery model nearly 4x faster than our current evaluator.</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>AI Engineering</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
     </item>
   </channel>
 </rss>
