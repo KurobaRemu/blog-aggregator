@@ -5,9 +5,86 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/networking.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>截止日期之前：Cloudflare 如何升级你域名的密码学</title>
+      <link>https://blog.cloudflare.com/pq-your-domain/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Cloudflare 在 TLS 双连接上推进后量子加密与证书迁移的工程方案、时间线与兼容性取舍，属于有实质技术细节的安全基础设施设计说明。
+原题：Ahead of the deadline: How Cloudflare is upgrading your domain&apos;s cryptography</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Dragon Labs CR-8 八通道 SDR 非常适合射频实验</title>
+      <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者基于实测详细介绍了多通道相干 SDR 的硬件设计、相位校准与测向实验，包含可迁移的 RF 工程实践经验。
+原题：Dragon Labs CR-8 8-channel SDR is great for RF experiments</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>网络与协议</category>
+      <category>调试</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>在混合架构中使用自管理 Active Directory 为 Amazon RDS for SQL Server 配置 MSDTC</title>
+      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在混合架构下为 RDS for SQL Server 配置 MSDTC 的认证模型、网络流量与事务提升验证，包含 Kerberos 双向认证和架构取舍，属于有工程细节的设计说明。
+原题：Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>数据库</category>
+      <category>网络与协议</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Oblivious HTTP (OHTTP)：Meta 如何提升隐私保护标准</title>
+      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 工程博客详解 OHTTP 在 WhatsApp/Messenger 的落地实现，涵盖 HPKE 加密、第三方中继路由、Chunked OHTTP 流式响应及面向数十亿用户的可扩展性与不可定向性设计取舍，具备可迁移的工程细节。
+原题：Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>Postgres 的抗量子 TLS：应采取的措施及 Neon 的安全实践</title>
+      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Postgres 与 Neon 在抗量子 TLS 上的具体配置、客户端兼容性与证书取舍，属于可迁移的安全工程实践。
+原题：Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
     <item>
       <title>Cloudflare 被迫从比利时撤出 1.1.1.1</title>
       <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
@@ -22,6 +99,34 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>地点降临节：AT&amp;T Searchlight 微波站</title>
+      <link>https://computer.rip/2026-12-10-advent-10.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-10-advent-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入记录了 AT&amp;T 微波中继站的历史、天线配置与网络路由，属于有技术细节的基础设施考察。
+原题：advent of places - AT&amp;T; searchlight</description>
+      <dc:creator>J. B. Crawford</dc:creator>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://computer.rip/rss.xml">J. B. Crawford</source>
+    </item>
+    <item>
+      <title>弃用 P-256，转向后量子 TLS</title>
+      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了从 P-256 迁移到后量子 TLS 的工程决策、客户端兼容性差异与分阶段迁移策略，属于有深度的安全与协议实践。
+原题：Retiring P-256 and moving to post-quantum TLS</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>量子时代的蓝领安全</title>
@@ -97,63 +202,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>Hostinger 对后量子加密的立场</title>
-      <link>https://www.hostinger.com/blog/post-quantum-encryption/</link>
-      <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-encryption/</guid>
-      <pubDate>Fri, 04 Dec 2026 14:41:30 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带厂商状态更新色彩，但包含后量子密钥交换方案、TLS/SSH 版本要求和分阶段迁移边界等工程细节。
-原题：Where Hostinger stands on post-quantum encryption</description>
-      <dc:creator>Hostinger</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>后量子密码学与你的 Supabase 项目：该做什么，不该做什么</title>
-      <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
-      <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
-      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Supabase CISO 撰写的后量子密码迁移工程说明，包含密钥交换、签名算法、TLS 路径与迁移取舍的具体技术细节，具备可迁移实践价值。
-原题：Post-quantum cryptography and your Supabase project: what to do, and what not to do</description>
-      <dc:creator>Supabase</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://supabase.com/blog/rss.xml">Supabase</source>
-    </item>
-    <item>
-      <title>迁移到后量子密码学：企业现在如何准备</title>
-      <link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
-      <pubDate>Thu, 03 Dec 2026 23:55:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带有 Google Cloud 产品宣传色彩，但文章给出后量子密码迁移中的 CBOM、TLS 1.3 混合密钥交换、密码敏捷性和密钥轮换等可迁移安全工程实践。
-原题：Moving to post-quantum cryptography: How enterprises can prepare now</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Tailscale v1.106 中的后量子密钥交换</title>
-      <link>https://tailscale.com/blog/pqc-key-exchange</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:07 GMT</pubDate>
-      <description xml:lang="zh-CN">Tailscale 官方工程博客详述混合后量子密钥交换协议的设计与向后兼容取舍，具备可迁移的工程细节。
-原题：Post-quantum key exchange in Tailscale v1.106</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
     </item>
   </channel>
 </rss>

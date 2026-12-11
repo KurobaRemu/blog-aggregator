@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/rust.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">Cloudflare open-sources its Rust inference engine with concrete details on MoE/MLA model support, GPU kernel tuning, and prefill/decode disaggregation trade-offs.</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Rust</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>Formally verifying authorization decisions with Verus</title>
+      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
+      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of formally verifying AWS&apos;s production IAM authorization engine with Verus, covering specification design, a Rust rewrite that tripled performance, and zero discrepancies across trillions of production requests.</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>Security</category>
+      <category>Rust</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
     <item>
       <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
       <link>https://shopify.engineering/rust</link>
@@ -32,20 +61,6 @@
       <dc:creator>Freek Van der Herten</dc:creator>
       <category>Rust</category>
       <category>Type Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>★ I built a shared pixel canvas with Laravel Rust</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="en">From Freek Van der Herten. Domain: Backend &amp; Architecture, Languages &amp; Systems. Tags: Rust, Realtime, System Design.</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>Realtime</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>

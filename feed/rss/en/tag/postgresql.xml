@@ -5,9 +5,51 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/postgresql.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</title>
+      <link>https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 20:29:06 GMT</pubDate>
+      <description xml:lang="en">It details a concrete Postgres observability architecture with design tradeoffs around a Rust collector, Parquet archives, DuckDB querying, and continuous session-history sampling.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Observability</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification</title>
+      <link>https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:23:09 GMT</pubDate>
+      <description xml:lang="en">A detailed migration deep dive that weighs data-model tradeoffs, makes implicit hierarchy constraints explicit, and verifies semantic parity when moving from SQL Server hierarchyid to Aurora PostgreSQL.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</title>
+      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of post-quantum TLS hardening for Postgres and Neon, covering server settings, client compatibility, and certificate trade-offs.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Security</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
     <item>
       <title>Running real-time analytics directly on Postgres storage</title>
       <link>https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</link>
@@ -133,20 +175,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
-      <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Search &amp; Indexing</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

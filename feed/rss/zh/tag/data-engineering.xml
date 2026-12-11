@@ -5,9 +5,69 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PB 级流式复制：从 Amazon S3 到 Hugging Face Buckets</title>
+      <link>https://huggingface.co/blog/hf-s3ream</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 PB 级 S3 到 Hugging Face Bucket 的分布式流式复制工具，涵盖并行任务切分、基于 Xet 的分块去重、成本与时间规划、校验机制及与 mount/rclone 方案的取舍，具备可迁移的工程细节。
+原题：Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>分布式系统</category>
+      <category>数据工程</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>用 SNOMED CT 等行业本体增强 Genie Agent</title>
+      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过对照实验量化了将 SNOMED CT 本体集成到 Genie Agent 后队列准确率从 63% 提升到 86%，并深入讨论了本体层级、概念扩展与可审计性等工程细节，属于可迁移的 AI 工程实践。
+原题：Power Genie Agents with SNOMED CT and other industry ontologies</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Nemotron 模型背后的开放数据</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 Nemotron 模型开放训练数据的构建方式，包括预训练与后训练数据、合成数据生成流程及质量校验，属于有工程细节的 AI 数据工程实践。
+原题：The Open Data Behind Nemotron Models</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>将 SQL Server hierarchyid 迁移到 Aurora PostgreSQL：带完整性校验的迁移指南</title>
+      <link>https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:23:09 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 SQL Server hierarchyid 迁移到 Aurora PostgreSQL 的数据模型取舍，涵盖约束设计、递归 CTE 重写与完整性校验，属于有实质工程细节的迁移实践。
+原题：Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>行与列，同一个湖：在 Lakebase Postgres 与 Lakehouse 之间做选择</title>
       <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
@@ -202,78 +262,6 @@
       <category>数据工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>商品选项标准化：让 AI 清晰理解商品选择</title>
-      <link>https://shopify.engineering/option-standardization</link>
-      <guid isPermaLink="true">https://shopify.engineering/option-standardization</guid>
-      <pubDate>Fri, 04 Dec 2026 13:51:58 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了大规模商品选项标准化系统的LLM与embeddings工程设计及语义合并取舍，属于可迁移的AI工程实践。
-原题：Product option standardization: Making product choices clear to AI</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>如何在 AI 提取的 Web 数据进入数据库前进行验证</title>
-      <link>https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/?utm_source=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 01:19:45 GMT</pubDate>
-      <description xml:lang="zh-CN">标题指向 AI 抽取网页数据在入库前的验证，属于数据质量与数据库工程实践。
-原题：How to Validate AI Extracted Web Data Before It Reaches Your Database</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI工程</category>
-      <category>数据工程</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>选择合适的工具：广告技术数据协作从业者指南</title>
-      <link>https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration</guid>
-      <pubDate>Thu, 03 Dec 2026 23:47:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕广告技术数据协作的信任边界与共享机制选择，给出了具备可迁移性的架构取舍分析。
-原题：Reaching for the right tool: A practitioner&apos;s guide to ad-tech data collaboration</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>超越语义模型：面向 AI Agent 的可组合指标</title>
-      <link>https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents</guid>
-      <pubDate>Thu, 03 Dec 2026 21:17:56 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带有产品发布色彩，但深入解释了 SQL 指标视图在查询时组合、join 重复聚合防护和 AI agent 语义层设计，属于数据库/AI 工程内容。
-原题：Beyond the semantic model: composable metrics for AI agents</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据工程</category>
-      <category>SQL</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>跟随 WAL：从 Postgres 到 ClickHouse、Snowflake 与 Databricks 的分析链路</title>
-      <link>https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</guid>
-      <pubDate>Thu, 03 Dec 2026 17:24:32 GMT</pubDate>
-      <description xml:lang="zh-CN">深入对比 Postgres WAL 到分析引擎的复制架构与延迟基准，含设计取舍与实测数据，属可迁移的工程实践。
-原题：Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据库</category>
-      <category>数据工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

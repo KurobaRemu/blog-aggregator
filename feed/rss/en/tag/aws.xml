@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/aws.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
+      <link>https://huggingface.co/blog/hf-s3ream</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a distributed, chunk-deduplicating streaming copy system for petabyte-scale S3 migrations, including job partitioning, cost planning, verification, and trade-offs against mount and rclone approaches.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Data Engineering</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</title>
+      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
+      <description xml:lang="en">A detailed design walkthrough of configuring MSDTC for RDS for SQL Server across hybrid AD architectures, covering Kerberos mutual authentication, network requirements, and transaction promotion trade-offs.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>Networking</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
       <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>

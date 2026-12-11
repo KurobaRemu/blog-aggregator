@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
+      <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on engineering write-up of a coherent 8-channel SDR covering hardware design, phase calibration, and real-world direction-finding experiments.</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Networking</category>
+      <category>Debugging</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>Formal Methods Theater</title>
       <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
@@ -23,6 +37,17 @@
       <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
     </item>
     <item>
+      <title>advent of places - AT&amp;T; searchlight</title>
+      <link>https://computer.rip/2026-12-10-advent-10.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-10-advent-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed field study of an AT&amp;T microwave relay station, covering its route history, antenna configuration, and network role.</description>
+      <dc:creator>J. B. Crawford</dc:creator>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://computer.rip/rss.xml">J. B. Crawford</source>
+    </item>
+    <item>
       <title>The Problem With Assuming a Timed-Out Process Is Dead</title>
       <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
       <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
@@ -36,6 +61,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>Why was the undefined opcode fault defined as a fault rather than a trap?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A concise deep dive into x86 variable-length instruction encoding that explains why the undefined opcode exception is architecturally defined as a fault rather than a trap.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title>
@@ -313,44 +351,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
-    </item>
-    <item>
-      <title>The NSA&apos;s New Advisory on Encryption Algorithms</title>
-      <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
-      <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
-      <description xml:lang="en">The NSA has issued a scary-sounding warning about the need to convert to newer cryptoalgorithms: “NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).” And all of this is on top of the much-rumored result about…</description>
-      <dc:creator>Steve Bellovin</dc:creator>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.cs.columbia.edu/~smb/blog/control/blog.xml">Steve Bellovin</source>
-    </item>
-    <item>
-      <title>Fun fact: HTML DOM addEventListener discards duplicates</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
-      <description xml:lang="en">Can&apos;t do it twice, but what if you want to? The post Fun fact: HTML DOM addEventListener discards duplicates appeared first on The Old New Thing .</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>Frontend</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>★ I built a shared pixel canvas with Laravel Rust</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="en">From Freek Van der Herten. Domain: Backend &amp; Architecture, Languages &amp; Systems. Tags: Rust, Realtime, System Design.</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>Realtime</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

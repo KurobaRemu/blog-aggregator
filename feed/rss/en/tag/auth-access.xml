@@ -5,9 +5,51 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/auth-access.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitLab AI Context: Keep Issue Text from Steering Agents</title>
+      <link>https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:37 GMT</pubDate>
+      <description xml:lang="en">It examines a concrete GitLab change to argue that page content must never expand an agent&apos;s authority, with practical guidance on least-privilege credentials, tool policy, and boundary testing.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>clickhousectl 1.0: rethinking how agents get cloud access</title>
+      <link>https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</guid>
+      <pubDate>Fri, 11 Dec 2026 13:30:27 GMT</pubDate>
+      <description xml:lang="en">A detailed design write-up on permission negotiation for AI agents, covering least-privilege scoping, short-lived credentials, and human-in-the-loop approval with concrete implementation details.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AI Agent</category>
+      <category>Auth &amp; Access</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Formally verifying authorization decisions with Verus</title>
+      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
+      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of formally verifying AWS&apos;s production IAM authorization engine with Verus, covering specification design, a Rust rewrite that tripled performance, and zero discrepancies across trillions of production requests.</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>Security</category>
+      <category>Rust</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
     <item>
       <title>Did Google Break Their Hardware Security Keys?</title>
       <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
@@ -35,20 +77,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>Post-quantum cryptography and your Supabase project: what to do, and what not to do</title>
-      <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
-      <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
-      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="en">The December 2 joint statement on cryptography does not require immediate changes to your Supabase project. What is already protected, what we are doing, and what you can do now.</description>
-      <dc:creator>Supabase</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://supabase.com/blog/rss.xml">Supabase</source>
     </item>
   </channel>
 </rss>

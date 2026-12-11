@@ -5,9 +5,69 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/databases.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>安全智能：Thales 如何用 BigQuery Graph 和 Gemini 构建攻击故事</title>
+      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Thales 如何用 BigQuery Graph 将安全遥测建模为属性图，并结合 GQL 多跳遍历与图算法把孤立告警串联成攻击故事，包含架构取舍与具体查询设计，属于可迁移的工程实践。
+原题：Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>数据库</category>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>在 ClickHouse Managed Postgres 上用 PostgresAI 提前发现 Postgres 悬崖</title>
+      <link>https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 20:29:06 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 PostgresAI 监控架构的设计取舍，包括 Rust 采集器、Parquet 存储、DuckDB 查询和 ASH 采样，属于有深度的数据库可观测性工程实践。
+原题：Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>可观测性</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>在混合架构中使用自管理 Active Directory 为 Amazon RDS for SQL Server 配置 MSDTC</title>
+      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在混合架构下为 RDS for SQL Server 配置 MSDTC 的认证模型、网络流量与事务提升验证，包含 Kerberos 双向认证和架构取舍，属于有工程细节的设计说明。
+原题：Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>数据库</category>
+      <category>网络与协议</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>将 SQL Server hierarchyid 迁移到 Aurora PostgreSQL：带完整性校验的迁移指南</title>
+      <link>https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:23:09 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 SQL Server hierarchyid 迁移到 Aurora PostgreSQL 的数据模型取舍，涵盖约束设计、递归 CTE 重写与完整性校验，属于有实质工程细节的迁移实践。
+原题：Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>三个月扩展到 4000 万个 Git 仓库的经验总结</title>
       <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
@@ -38,6 +98,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>弃用 P-256，转向后量子 TLS</title>
+      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了从 P-256 迁移到后量子 TLS 的工程决策、客户端兼容性差异与分阶段迁移策略，属于有深度的安全与协议实践。
+原题：Retiring P-256 and moving to post-quantum TLS</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>直接在 Postgres 存储上运行实时分析</title>
@@ -415,67 +491,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://turso.tech/blog/feed.xml">Turso</source>
-    </item>
-    <item>
-      <title>在 Laravel 中从表单请求输入加载 Eloquent 模型</title>
-      <link>https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章用具体代码说明了 Laravel FormRequest 加载 Eloquent 模型的新方法，并分析了重复查询、作用域限制和缓存等工程实践。
-原题：Load Eloquent Models From Form Request Input in Laravel</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>软件工程</category>
-      <category>数据库</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>如何在 AI 提取的 Web 数据进入数据库前进行验证</title>
-      <link>https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/?utm_source=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 01:19:45 GMT</pubDate>
-      <description xml:lang="zh-CN">标题指向 AI 抽取网页数据在入库前的验证，属于数据质量与数据库工程实践。
-原题：How to Validate AI Extracted Web Data Before It Reaches Your Database</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI工程</category>
-      <category>数据工程</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Petra Security 如何在 ClickHouse Cloud 上构建实时 M365 威胁检测</title>
-      <link>https://clickhouse.com/blog/petra-security-real-time-threat-detection-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/petra-security-real-time-threat-detection-clickhouse-cloud</guid>
-      <pubDate>Thu, 03 Dec 2026 21:10:30 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Petra Security 在 ClickHouse Cloud 上构建实时威胁检测系统的架构取舍，涵盖异步插入、物化视图预计算信号、多租户碎片化写入等工程细节，具有可迁移的实践经验。
-原题：How Petra Security built real-time M365 threat detection on ClickHouse Cloud</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据库</category>
-      <category>流处理</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>跟随 WAL：从 Postgres 到 ClickHouse、Snowflake 与 Databricks 的分析链路</title>
-      <link>https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</guid>
-      <pubDate>Thu, 03 Dec 2026 17:24:32 GMT</pubDate>
-      <description xml:lang="zh-CN">深入对比 Postgres WAL 到分析引擎的复制架构与延迟基准，含设计取舍与实测数据，属可迁移的工程实践。
-原题：Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据库</category>
-      <category>数据工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

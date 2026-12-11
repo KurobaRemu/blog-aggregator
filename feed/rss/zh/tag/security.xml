@@ -5,9 +5,174 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>安全智能：Thales 如何用 BigQuery Graph 和 Gemini 构建攻击故事</title>
+      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Thales 如何用 BigQuery Graph 将安全遥测建模为属性图，并结合 GQL 多跳遍历与图算法把孤立告警串联成攻击故事，包含架构取舍与具体查询设计，属于可迁移的工程实践。
+原题：Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>数据库</category>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>来自 O&apos;Reilly 的观察：接口正在到来</title>
+      <link>https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:26:38 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 MCP、A2A 等 AI Agent 接口标准化对工程团队集成方式、复用与安全边界的影响，属于有取舍分析的 AI 工程实践。
+原题：Dispatches from O&apos;Reilly: The interfaces are arriving</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>截止日期之前：Cloudflare 如何升级你域名的密码学</title>
+      <link>https://blog.cloudflare.com/pq-your-domain/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Cloudflare 在 TLS 双连接上推进后量子加密与证书迁移的工程方案、时间线与兼容性取舍，属于有实质技术细节的安全基础设施设计说明。
+原题：Ahead of the deadline: How Cloudflare is upgrading your domain&apos;s cryptography</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>GitLab AI 上下文：防止 issue 文本操纵 Agent</title>
+      <link>https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从 GitLab issue 页面注入 AI 上下文这一具体变更出发，深入讨论了 AI Agent 的提示注入边界、最小权限与工具策略设计，并给出可复用的测试方法，属于有工程取舍的 AI 安全实践。
+原题：GitLab AI Context: Keep Issue Text from Steering Agents</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>避免 Next.js Service Worker 缓存认证重定向</title>
+      <link>https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Next.js Service Worker 缓存认证重定向导致会话串页的问题，给出了缓存分层、静态资源白名单和旧缓存清理的具体工程方案，具有可迁移的实践经验。
+原题：Keep Next.js Service Workers from Caching Auth Redirects</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>前端工程</category>
+      <category>缓存</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>clickhousectl 1.0：重新思考 Agent 如何获取云访问权限</title>
+      <link>https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</guid>
+      <pubDate>Fri, 11 Dec 2026 13:30:27 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了为 AI Agent 设计权限协商机制的设计取舍与实现细节，涉及最小权限、短时凭证和人在回路，具有可迁移的工程实践价值。
+原题：clickhousectl 1.0: rethinking how agents get cloud access</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>别再盯着你的 AI Agent，也别直接放飞：构建 Claude Code 式自动模式</title>
+      <link>https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了为 AI Agent 构建三层命令安全防护（规则、分类器、LLM）的工程设计与取舍，包含具体阈值、性能数据和失败案例分析，具有可迁移的实践经验。
+原题：Stop Babysitting Your AI Agent Without Going YOLO</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>椭圆曲线密码学</title>
+      <link>https://planetscale.com/blog/elliptic-curve-cryptography</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/elliptic-curve-cryptography</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从对称加密、XOR 到椭圆曲线密码学，系统讲解密码学原理与工程取舍，属于有深度的技术科普。
+原题：Elliptic curve cryptography</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
+    </item>
+    <item>
+      <title>2026 年 5 月 GitHub 安全事件更新</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
+      <description xml:lang="zh-CN">GitHub 官方对供应链攻击事件的完整复盘，涵盖攻击链、检测时间线、凭据轮换与影响范围，具备可迁移的事故响应经验。
+原题：Update on the May 2026 GitHub security incident</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>事故复盘</category>
+      <category>安全</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>用 Verus 形式化验证授权决策</title>
+      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
+      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 AWS 用 Verus 对生产环境 IAM 授权引擎做形式化验证的工程实践，包含规格设计、Rust 重写带来的性能收益以及万亿级请求零差异的验证结果，属于可迁移的工程经验。
+原题：Formally verifying authorization decisions with Verus</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>安全</category>
+      <category>Rust</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>Oblivious HTTP (OHTTP)：Meta 如何提升隐私保护标准</title>
+      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 工程博客详解 OHTTP 在 WhatsApp/Messenger 的落地实现，涵盖 HPKE 加密、第三方中继路由、Chunked OHTTP 流式响应及面向数十亿用户的可扩展性与不可定向性设计取舍，具备可迁移的工程细节。
+原题：Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>推出 Cloud Workload Security：在云变更前进行策略检查</title>
       <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
@@ -23,6 +188,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Postgres 的抗量子 TLS：应采取的措施及 Neon 的安全实践</title>
+      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Postgres 与 Neon 在抗量子 TLS 上的具体配置、客户端兼容性与证书取舍，属于可迁移的安全工程实践。
+原题：Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
     <item>
       <title>orjson 中未修复的严重漏洞</title>
@@ -41,6 +222,22 @@
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
     </item>
     <item>
+      <title>从边缘设备到无文件 Windows 驻留：PLUME CASTLE 部署 FLASHHILL Bootkit 与 COLDSTART 纯内存框架</title>
+      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Google 威胁情报团队对 PLUME CASTLE 攻击行动的深度技术分析，涵盖 NetScaler 固件级 bootkit、无文件 Windows 驻留、零日漏洞利用链与完整恶意软件家族逆向细节，具备高价值的攻防工程参考意义。
+原题：From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>安全</category>
+      <category>调试</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
       <title>Cloudflare 被迫从比利时撤出 1.1.1.1</title>
       <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
       <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
@@ -54,6 +251,38 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>测试无处不在的二进制格式，第 1 部分：zlib(s)</title>
+      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Project Zero 深入介绍用 LLM 智能体构建二进制格式合成器与中间语言模糊测试工具，并以 zlib 为例分析解压内部实现与未初始化内存泄露漏洞，工程细节与可迁移方法都很扎实。
+原题：Testing ubiquitous binary formats, Part 1: zlib(s)</description>
+      <dc:creator>Google Project Zero</dc:creator>
+      <category>安全</category>
+      <category>调试</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
+    </item>
+    <item>
+      <title>弃用 P-256，转向后量子 TLS</title>
+      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了从 P-256 迁移到后量子 TLS 的工程决策、客户端兼容性差异与分阶段迁移策略，属于有深度的安全与协议实践。
+原题：Retiring P-256 and moving to post-quantum TLS</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>量子时代的蓝领安全</title>
@@ -309,119 +538,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>品牌安全提升指南</title>
-      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出 LLM agent 品牌安全的多层防护、分层抽样、异常检测与监控闭环等可迁移工程实践，非单纯产品宣传。
-原题：A guide to improve your brand safety</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>LLM</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>借助 Google Cloud Universal Ledger 实现跨境支付结算现代化</title>
-      <link>https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带云厂商宣传色彩，但文章详述了跨境结算试点的覆盖式连接器架构、遗留核心系统集成、mTLS/HSM/TLS 安全边界及原子结算与对账实践。
-原题：Modernizing cross-border payment settlement with Google Cloud Universal Ledger</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>NSA 关于加密算法的新建议</title>
-      <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
-      <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章对NSA后量子密码建议、椭圆曲线/RSA取舍及威胁模型做了技术分析和工程迁移解读。
-原题：The NSA&apos;s New Advisory on Encryption Algorithms</description>
-      <dc:creator>Steve Bellovin</dc:creator>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.cs.columbia.edu/~smb/blog/control/blog.xml">Steve Bellovin</source>
-    </item>
-    <item>
-      <title>Hostinger 对后量子加密的立场</title>
-      <link>https://www.hostinger.com/blog/post-quantum-encryption/</link>
-      <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-encryption/</guid>
-      <pubDate>Fri, 04 Dec 2026 14:41:30 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带厂商状态更新色彩，但包含后量子密钥交换方案、TLS/SSH 版本要求和分阶段迁移边界等工程细节。
-原题：Where Hostinger stands on post-quantum encryption</description>
-      <dc:creator>Hostinger</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>后量子密码学与你的 Supabase 项目：该做什么，不该做什么</title>
-      <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
-      <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
-      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Supabase CISO 撰写的后量子密码迁移工程说明，包含密钥交换、签名算法、TLS 路径与迁移取舍的具体技术细节，具备可迁移实践价值。
-原题：Post-quantum cryptography and your Supabase project: what to do, and what not to do</description>
-      <dc:creator>Supabase</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://supabase.com/blog/rss.xml">Supabase</source>
-    </item>
-    <item>
-      <title>迁移到后量子密码学：企业现在如何准备</title>
-      <link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
-      <pubDate>Thu, 03 Dec 2026 23:55:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带有 Google Cloud 产品宣传色彩，但文章给出后量子密码迁移中的 CBOM、TLS 1.3 混合密钥交换、密码敏捷性和密钥轮换等可迁移安全工程实践。
-原题：Moving to post-quantum cryptography: How enterprises can prepare now</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>让 AI Agent 为每个论断引用来源</title>
-      <link>https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</guid>
-      <pubDate>Thu, 03 Dec 2026 23:07:14 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详述 AI agent 引用校验的后处理规则、QA gate、失败处理与审计设计，属于有可迁移经验的 AI 工程实践。
-原题：Making an AI agent cite a source for every claim</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI工程</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Tailscale v1.106 中的后量子密钥交换</title>
-      <link>https://tailscale.com/blog/pqc-key-exchange</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:07 GMT</pubDate>
-      <description xml:lang="zh-CN">Tailscale 官方工程博客详述混合后量子密钥交换协议的设计与向后兼容取舍，具备可迁移的工程细节。
-原题：Post-quantum key exchange in Tailscale v1.106</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
     </item>
   </channel>
 </rss>

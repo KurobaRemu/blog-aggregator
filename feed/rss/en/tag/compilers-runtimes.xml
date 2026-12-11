@@ -5,9 +5,61 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/compilers-runtimes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Material Lighting Nodes: Taking Control of Light in EEVEE</title>
+      <link>https://code.blender.org/2026/12/material-lighting-nodes-eevee/</link>
+      <guid isPermaLink="true">https://code.blender.org/2026/12/material-lighting-nodes-eevee/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:24:41 GMT</pubDate>
+      <description xml:lang="en">A Blender developer deep dive into how EEVEE&apos;s material lighting nodes compile per-light evaluation zones and restore artistic control for NPR shading.</description>
+      <dc:creator>Blender</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>Your Guide to the CPython Source Code</title>
+      <link>https://realpython.com/cpython-source-code-guide/</link>
+      <guid isPermaLink="true">https://realpython.com/cpython-source-code-guide/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed walkthrough of the CPython source code covering compilation, the evaluation loop, memory management, and object internals, offering transferable insight into interpreter engineering.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>PyPy: Faster Python With Minimal Effort</title>
+      <link>https://realpython.com/pypy-faster-python/</link>
+      <guid isPermaLink="true">https://realpython.com/pypy-faster-python/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed technical walkthrough of PyPy&apos;s JIT and garbage collection, with honest trade-off analysis of its limitations around C extensions and short-lived programs.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Why was the undefined opcode fault defined as a fault rather than a trap?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A concise deep dive into x86 variable-length instruction encoding that explains why the undefined opcode exception is architecturally defined as a fault rather than a trap.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
     <item>
       <title>Inside the Intel 8087 chip: logarithm algorithms</title>
       <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
@@ -89,21 +141,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</title>
-      <link>https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="en">NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

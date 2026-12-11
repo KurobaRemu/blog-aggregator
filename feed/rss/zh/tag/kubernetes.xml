@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/kubernetes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>如何为你的 AI Agent 选择合适的架构</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 AI Agent 在 Kubernetes 上的三种部署拓扑及其安全与性能取舍，属于有工程细节的架构设计说明。
+原题：How to choose the right architecture for your AI agents</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Kubernetes</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>vLLM 与 NVIDIA NIM 如何加速开放模型推理</title>
       <link>https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference</link>
@@ -38,38 +54,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>GKE 客户如何用 Managed Lustre 在 AI 训练和推理中保持加速器高利用率</title>
-      <link>https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽是云厂商博客且带宣传语气，但文章分析了GKE上AI训练/推理的I/O瓶颈、本地NVMe与共享Lustre存储的架构取舍及checkpoint/KV cache实践，具备工程参考价值。
-原题：How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>Kubernetes</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>如何在硬件交付前验证 AI 工厂软件栈</title>
-      <link>https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</guid>
-      <pubDate>Thu, 03 Dec 2026 17:56:44 GMT</pubDate>
-      <description xml:lang="zh-CN">深入介绍用 Mokka 在无 GPU 硬件下模拟 GPU 栈并配合 DSX Air 做拓扑与故障演练的工程实践，细节充分可迁移。
-原题：How to Validate an AI Factory Software Stack Ahead of Hardware Delivery</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>Kubernetes</category>
-      <category>AI工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

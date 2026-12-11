@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/rust.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>开源 Infire：用 Rust 构建推理引擎的经验教训</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Cloudflare 公开其 Rust 推理引擎，详述 MoE/MLA 模型支持、GPU kernel 调优与 PD 分离架构的性能取舍，工程细节扎实。
+原题：Open-sourcing Infire: Lessons from building an inference engine in Rust</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>用 Verus 形式化验证授权决策</title>
+      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
+      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 AWS 用 Verus 对生产环境 IAM 授权引擎做形式化验证的工程实践，包含规格设计、Rust 重写带来的性能收益以及万亿级请求零差异的验证结果，属于可迁移的工程经验。
+原题：Formally verifying authorization decisions with Verus</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>安全</category>
+      <category>Rust</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
     <item>
       <title>90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer</title>
       <link>https://shopify.engineering/rust</link>
@@ -34,21 +65,6 @@
       <dc:creator>Freek Van der Herten</dc:creator>
       <category>Rust</category>
       <category>类型系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
-原题：★ I built a shared pixel canvas with Laravel Rust</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>实时通信</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>

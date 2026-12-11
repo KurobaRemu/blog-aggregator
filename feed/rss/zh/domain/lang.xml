@@ -5,9 +5,128 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用依赖图梳理大型 TypeScript 代码库</title>
+      <link>https://www.sitepoint.com/map-dependencies-call-paths-typescript-codebase/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/map-dependencies-call-paths-typescript-codebase/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:41 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了用 dependency-cruiser 和 TypeScript 工具分析大型代码库依赖图的具体方法，包含循环依赖、barrel 文件、构建与运行时差异等可迁移的工程实践。
+原题：Map a Large TypeScript Codebase with a Dependency Graph</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>TypeScript</category>
+      <category>构建与工具链</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>开源 Infire：用 Rust 构建推理引擎的经验教训</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Cloudflare 公开其 Rust 推理引擎，详述 MoE/MLA 模型支持、GPU kernel 调优与 PD 分离架构的性能取舍，工程细节扎实。
+原题：Open-sourcing Infire: Lessons from building an inference engine in Rust</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>材质光照节点：在 EEVEE 中掌控光照</title>
+      <link>https://code.blender.org/2026/12/material-lighting-nodes-eevee/</link>
+      <guid isPermaLink="true">https://code.blender.org/2026/12/material-lighting-nodes-eevee/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:24:41 GMT</pubDate>
+      <description xml:lang="zh-CN">Blender 官方开发者博客深入讲解 EEVEE 材质光照节点的编译器实现（光照迭代区）与 NPR 着色设计取舍，属于渲染引擎架构与图形工程细节。
+原题：Material Lighting Nodes: Taking Control of Light in EEVEE</description>
+      <dc:creator>Blender</dc:creator>
+      <category>编译器与运行时</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>Next.js 16.5：远程缓存下 updateTag 与 revalidateTag 的取舍</title>
+      <link>https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 02:01:50 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入对比了 Next.js 16.5 中 updateTag 与 revalidateTag 在远程缓存失效语义上的差异，并给出多实例部署下的验证方法与取舍建议，属于有工程细节的缓存设计说明。
+原题：Next.js 16.5: updateTag vs revalidateTag for Remote Caches</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>缓存</category>
+      <category>前端工程</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>用 Verus 形式化验证授权决策</title>
+      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
+      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 AWS 用 Verus 对生产环境 IAM 授权引擎做形式化验证的工程实践，包含规格设计、Rust 重写带来的性能收益以及万亿级请求零差异的验证结果，属于可迁移的工程经验。
+原题：Formally verifying authorization decisions with Verus</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>安全</category>
+      <category>Rust</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>使用 MockOptix 更快开发 NVIDIA OptiX 应用</title>
+      <link>https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用 Google Mock 拦截 OptiX API 调用做单元测试的工程方法，涵盖特征测试、TDD 与错误注入，属于可迁移的测试工程实践。
+原题：Develop NVIDIA OptiX Applications Faster with MockOptix</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>测试工程</category>
+      <category>C/C++</category>
+      <category>构建与工具链</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>CPython 源码指南</title>
+      <link>https://realpython.com/cpython-source-code-guide/</link>
+      <guid isPermaLink="true">https://realpython.com/cpython-source-code-guide/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 CPython 源码结构、编译流程、内存管理与对象模型，属于编译器与运行时层面的高质量工程长文。
+原题：Your Guide to the CPython Source Code</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>PyPy：以最小代价让 Python 更快</title>
+      <link>https://realpython.com/pypy-faster-python/</link>
+      <guid isPermaLink="true">https://realpython.com/pypy-faster-python/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解 PyPy 的 JIT 编译、垃圾回收机制及其在 C 扩展和长运行程序上的取舍限制，属于有技术深度的运行时性能分析。
+原题：PyPy: Faster Python With Minimal Effort</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>编译器与运行时</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>orjson 中未修复的严重漏洞</title>
       <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
@@ -53,6 +172,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>为什么未定义操作码异常被定义为 fault 而不是 trap？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从 x86 变长指令编码的角度，深入解释了未定义操作码异常为何被定义为 fault 而非 trap，属于有技术深度的底层架构设计分析。
+原题：Why was the undefined opcode fault defined as a fault rather than a trap?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>编译器与运行时</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>用 PyQt 的 QThread 避免 GUI 卡死</title>
@@ -395,65 +528,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
-    </item>
-    <item>
-      <title>冷知识：HTML DOM addEventListener 会丢弃重复项</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于 DOM 规范解释 addEventListener 的重复监听器去重行为，并给出可迁移的注册与清理实践。
-原题：Fun fact: HTML DOM addEventListener discards duplicates</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>前端工程</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
-原题：★ I built a shared pixel canvas with Laravel Rust</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>实时通信</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>为 JavaScript 应用选择合适的浏览器存储：localStorage、sessionStorage 和 IndexedDB</title>
-      <link>https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 06:15:39 GMT</pubDate>
-      <description xml:lang="zh-CN">文章聚焦 JavaScript 浏览器存储的选型与取舍，属于可迁移的前端工程实践主题。
-原题：Choosing the Right Browser Storage for JavaScript Applications: localStorage, sessionStorage, and IndexedDB</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>JavaScript</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>在单个内核中结合 Tile 代码与 SIMT 库调用：NVIDIA CUDA Tile 实践</title>
-      <link>https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">NVIDIA 官方技术博客，深入讲解 CUDA Tile 与 SIMT 库互操作的编译期实现机制、tilelib 选择逻辑，并给出多 GPU FFT 与表面重建的实测性能数据，属于有工程细节的 AI/GPU 工程实践。
-原题：Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>编译器与运行时</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

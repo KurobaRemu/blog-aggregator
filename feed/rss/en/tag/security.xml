@@ -5,9 +5,163 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
+      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details how Thales models security telemetry as a property graph in BigQuery, using GQL multi-hop traversal and graph algorithms to correlate isolated alerts into attack stories, with concrete design trade-offs worth reusing.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Databases</category>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Dispatches from O&apos;Reilly: The interfaces are arriving</title>
+      <link>https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:26:38 GMT</pubDate>
+      <description xml:lang="en">A substantive analysis of how standardizing agent interfaces like MCP and A2A reshapes integration reuse and security boundaries for engineering teams.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>Ahead of the deadline: How Cloudflare is upgrading your domain&apos;s cryptography</title>
+      <link>https://blog.cloudflare.com/pq-your-domain/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
+      <description xml:lang="en">It gives a detailed engineering account of migrating TLS encryption and certificates to post-quantum cryptography across Cloudflare&apos;s two-leg proxy architecture, including timelines, compatibility trade-offs, and concrete operator guidance.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>GitLab AI Context: Keep Issue Text from Steering Agents</title>
+      <link>https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:37 GMT</pubDate>
+      <description xml:lang="en">It examines a concrete GitLab change to argue that page content must never expand an agent&apos;s authority, with practical guidance on least-privilege credentials, tool policy, and boundary testing.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>Keep Next.js Service Workers from Caching Auth Redirects</title>
+      <link>https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:33 GMT</pubDate>
+      <description xml:lang="en">It explains a subtle service worker caching pitfall that leaks authenticated redirects and offers a concrete allow-list and cache-retirement strategy with test guidance.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Frontend</category>
+      <category>Caching</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>clickhousectl 1.0: rethinking how agents get cloud access</title>
+      <link>https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</guid>
+      <pubDate>Fri, 11 Dec 2026 13:30:27 GMT</pubDate>
+      <description xml:lang="en">A detailed design write-up on permission negotiation for AI agents, covering least-privilege scoping, short-lived credentials, and human-in-the-loop approval with concrete implementation details.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AI Agent</category>
+      <category>Auth &amp; Access</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Stop Babysitting Your AI Agent Without Going YOLO</title>
+      <link>https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering design of a three-stage command guard for AI agents, with concrete thresholds, latency numbers, and failure-mode analysis that transfers to other agent systems.</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>Elliptic curve cryptography</title>
+      <link>https://planetscale.com/blog/elliptic-curve-cryptography</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/elliptic-curve-cryptography</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed, well-structured walkthrough of cryptography fundamentals leading into elliptic curve cryptography, with clear explanations of design tradeoffs.</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
+    </item>
+    <item>
+      <title>Update on the May 2026 GitHub security incident</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
+      <description xml:lang="en">A detailed first-party incident retrospective covering the supply-chain attack chain, detection timeline, credential rotation, and blast-radius analysis, with lessons transferable to other engineering teams.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>Incident Review</category>
+      <category>Security</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>Formally verifying authorization decisions with Verus</title>
+      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
+      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of formally verifying AWS&apos;s production IAM authorization engine with Verus, covering specification design, a Rust rewrite that tripled performance, and zero discrepancies across trillions of production requests.</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>Security</category>
+      <category>Rust</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</title>
+      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of Meta&apos;s OHTTP deployment, covering HPKE encryption, third-party relay routing, chunked streaming, and scalability and non-targetability trade-offs at billions-of-users scale.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Networking</category>
+      <category>Security</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
       <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
@@ -22,6 +176,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</title>
+      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of post-quantum TLS hardening for Postgres and Neon, covering server settings, client compatibility, and certificate trade-offs.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Security</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
     <item>
       <title>Unpatched critical vulnerabilities in orjson</title>
@@ -39,6 +208,21 @@
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
     </item>
     <item>
+      <title>From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
+      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed threat-intelligence deep dive into a sophisticated espionage campaign, covering firmware-level bootkits, fileless Windows persistence, zero-day exploitation chains, and reverse-engineered malware families with actionable hunting guidance.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Security</category>
+      <category>Debugging</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
       <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
       <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
       <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
@@ -51,6 +235,36 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Testing ubiquitous binary formats, Part 1: zlib(s)</title>
+      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building LLM-agent-driven synthesizers and IL-based fuzzers for binary formats, with a deep dive into zlib inflate internals and a newly found uninitialized-memory disclosure.</description>
+      <dc:creator>Google Project Zero</dc:creator>
+      <category>Security</category>
+      <category>Debugging</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
+    </item>
+    <item>
+      <title>Retiring P-256 and moving to post-quantum TLS</title>
+      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of retiring P-256 and adopting post-quantum TLS, covering client compatibility trade-offs and a phased migration plan.</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>Blue Collar Security in the Quantum Age</title>
@@ -289,111 +503,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>A guide to improve your brand safety</title>
-      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">As part of Google Cloud&apos;s forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>LLM</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Modernizing cross-border payment settlement with Google Cloud Universal Ledger</title>
-      <link>https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>The NSA&apos;s New Advisory on Encryption Algorithms</title>
-      <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
-      <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
-      <description xml:lang="en">The NSA has issued a scary-sounding warning about the need to convert to newer cryptoalgorithms: “NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).” And all of this is on top of the much-rumored result about…</description>
-      <dc:creator>Steve Bellovin</dc:creator>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.cs.columbia.edu/~smb/blog/control/blog.xml">Steve Bellovin</source>
-    </item>
-    <item>
-      <title>Where Hostinger stands on post-quantum encryption</title>
-      <link>https://www.hostinger.com/blog/post-quantum-encryption/</link>
-      <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-encryption/</guid>
-      <pubDate>Fri, 04 Dec 2026 14:41:30 GMT</pubDate>
-      <description xml:lang="en">Government security agencies and major tech companies urge everyone to prepare for post-quantum encryption as soon as possible because encrypted traffic can be captured today and … The post Where Hostinger stands on post-quantum encryption appeared first on Hostinger Blog .</description>
-      <dc:creator>Hostinger</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>Post-quantum cryptography and your Supabase project: what to do, and what not to do</title>
-      <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
-      <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
-      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="en">The December 2 joint statement on cryptography does not require immediate changes to your Supabase project. What is already protected, what we are doing, and what you can do now.</description>
-      <dc:creator>Supabase</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://supabase.com/blog/rss.xml">Supabase</source>
-    </item>
-    <item>
-      <title>Moving to post-quantum cryptography: How enterprises can prepare now</title>
-      <link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
-      <pubDate>Thu, 03 Dec 2026 23:55:00 GMT</pubDate>
-      <description xml:lang="en">On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Making an AI agent cite a source for every claim</title>
-      <link>https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</guid>
-      <pubDate>Thu, 03 Dec 2026 23:07:14 GMT</pubDate>
-      <description xml:lang="en">From Stack Overflow. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Security.</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Post-quantum key exchange in Tailscale v1.106</title>
-      <link>https://tailscale.com/blog/pqc-key-exchange</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:07 GMT</pubDate>
-      <description xml:lang="en">New PQC protection against “harvest now, decrypt later” attacks</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
     </item>
   </channel>
 </rss>

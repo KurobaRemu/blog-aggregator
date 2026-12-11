@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/observability.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</title>
+      <link>https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 20:29:06 GMT</pubDate>
+      <description xml:lang="en">It details a concrete Postgres observability architecture with design tradeoffs around a Rust collector, Parquet archives, DuckDB querying, and continuous session-history sampling.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Observability</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>Solve NCCL Communication Issues Faster with Runtime Diagnostics</title>
       <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
@@ -76,49 +90,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>A guide to improve your brand safety</title>
-      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">As part of Google Cloud&apos;s forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>LLM</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</title>
-      <link>https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client</title>
-      <link>https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 05:21:18 GMT</pubDate>
-      <description xml:lang="en">null Continue reading Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client on SitePoint .</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
   </channel>

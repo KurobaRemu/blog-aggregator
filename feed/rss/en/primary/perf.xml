@@ -5,9 +5,123 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Easing power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
+      <description xml:lang="en">DeepMind details physics-constrained graph neural network models for power grid congestion control, with concrete benchmarks against traditional optimizers and candid deployment caveats.</description>
+      <dc:creator>Google DeepMind</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">Cloudflare open-sources its Rust inference engine with concrete details on MoE/MLA model support, GPU kernel tuning, and prefill/decode disaggregation trade-offs.</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Rust</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>Update on the May 2026 GitHub security incident</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
+      <description xml:lang="en">A detailed first-party incident retrospective covering the supply-chain attack chain, detection timeline, credential rotation, and blast-radius analysis, with lessons transferable to other engineering teams.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>Incident Review</category>
+      <category>Security</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>PyPy: Faster Python With Minimal Effort</title>
+      <link>https://realpython.com/pypy-faster-python/</link>
+      <guid isPermaLink="true">https://realpython.com/pypy-faster-python/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed technical walkthrough of PyPy&apos;s JIT and garbage collection, with honest trade-off analysis of its limitations around C extensions and short-lived programs.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Testing ubiquitous binary formats, Part 1: zlib(s)</title>
+      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building LLM-agent-driven synthesizers and IL-based fuzzers for binary formats, with a deep dive into zlib inflate internals and a newly found uninitialized-memory disclosure.</description>
+      <dc:creator>Google Project Zero</dc:creator>
+      <category>Security</category>
+      <category>Debugging</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
+    </item>
+    <item>
+      <title>Accelerating Color’s beta development with open models</title>
+      <link>https://huggingface.co/blog/color-speech</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/color-speech</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a real-time speech pipeline with open models, including quantified endpointing trade-offs, latency and CPU savings, and the decision to drop a forked inference engine.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300</title>
+      <link>https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep dive into parallelism layouts, KV cache pooling, and kernel optimizations for serving a large MoE model, with concrete trade-off analysis transferable to other inference stacks.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass</title>
+      <link>https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering write-up on implementing single-forward self-speculative diffusion decoding in vLLM, covering attention-mask design, kernels, and measured throughput trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>The Citizen Evaluator: the missing half of the Citizen Developer</title>
       <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
@@ -230,92 +344,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
-    </item>
-    <item>
-      <title>A guide to improve your brand safety</title>
-      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">As part of Google Cloud&apos;s forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>LLM</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</title>
-      <link>https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Ash: a leading Physical AI model built for the edge</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
-      <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
-      <description xml:lang="en">From Hugging Face. Domain: Observability &amp; Perf, AI &amp; Machine Learning. Tags: AI Engineering, Machine Learning, Performance.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client</title>
-      <link>https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 05:21:18 GMT</pubDate>
-      <description xml:lang="en">null Continue reading Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client on SitePoint .</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3B on vLLM: Day-0 Support</title>
-      <link>https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embeddings in host memory and MTP, at 514 tokens/s for a single request on one B300.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</title>
-      <link>https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="en">NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

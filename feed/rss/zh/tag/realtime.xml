@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/realtime.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用这套参考架构基于 Gemini 构建生产级语音与视频 Agent</title>
+      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了实时多模态语音/视频 Agent 的解耦参考架构，涵盖媒体网关、会话编排、异步遥测及打断协议等具体工程取舍，具备可迁移的设计细节。
+原题：Build production-grade voice and video agents with Gemini with this reference architecture</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>系统设计</category>
+      <category>实时通信</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
       <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
@@ -22,36 +37,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>重新思考面向 Agent 的流式传输</title>
-      <link>https://neon.com/blog/rethinking-streaming-for-agents</link>
-      <guid isPermaLink="true">https://neon.com/blog/rethinking-streaming-for-agents</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 agent 流式输出在连接中断、多读者和长时运行场景下的工程缺陷，并提出可寻址、可重放的 Durable Streams 协议设计，属于有技术细节的架构取舍分析。
-原题：Rethinking streaming for agents</description>
-      <dc:creator>Neon</dc:creator>
-      <category>系统设计</category>
-      <category>实时通信</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
-原题：★ I built a shared pixel canvas with Laravel Rust</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>实时通信</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

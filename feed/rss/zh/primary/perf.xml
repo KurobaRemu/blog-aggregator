@@ -5,9 +5,131 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>缓解电网拥塞：CANOS-PST 与 CANOS-Switch</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
+      <description xml:lang="zh-CN">DeepMind 详细介绍了用图神经网络加可微潮流求解器优化电网拥塞控制的方法，包含模型设计、基准对比和工程落地考量，属于有技术深度的 AI 工程文章。
+原题：Easing power grid congestion</description>
+      <dc:creator>Google DeepMind</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>开源 Infire：用 Rust 构建推理引擎的经验教训</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Cloudflare 公开其 Rust 推理引擎，详述 MoE/MLA 模型支持、GPU kernel 调优与 PD 分离架构的性能取舍，工程细节扎实。
+原题：Open-sourcing Infire: Lessons from building an inference engine in Rust</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>2026 年 5 月 GitHub 安全事件更新</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
+      <description xml:lang="zh-CN">GitHub 官方对供应链攻击事件的完整复盘，涵盖攻击链、检测时间线、凭据轮换与影响范围，具备可迁移的事故响应经验。
+原题：Update on the May 2026 GitHub security incident</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>事故复盘</category>
+      <category>安全</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>PyPy：以最小代价让 Python 更快</title>
+      <link>https://realpython.com/pypy-faster-python/</link>
+      <guid isPermaLink="true">https://realpython.com/pypy-faster-python/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解 PyPy 的 JIT 编译、垃圾回收机制及其在 C 扩展和长运行程序上的取舍限制，属于有技术深度的运行时性能分析。
+原题：PyPy: Faster Python With Minimal Effort</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>编译器与运行时</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>测试无处不在的二进制格式，第 1 部分：zlib(s)</title>
+      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Project Zero 深入介绍用 LLM 智能体构建二进制格式合成器与中间语言模糊测试工具，并以 zlib 为例分析解压内部实现与未初始化内存泄露漏洞，工程细节与可迁移方法都很扎实。
+原题：Testing ubiquitous binary formats, Part 1: zlib(s)</description>
+      <dc:creator>Google Project Zero</dc:creator>
+      <category>安全</category>
+      <category>调试</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
+    </item>
+    <item>
+      <title>用开放模型加速 Color 的 beta 开发</title>
+      <link>https://huggingface.co/blog/color-speech</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/color-speech</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了基于开源语音模型构建实时语音管线的工程实践，包含端点检测模型替换的量化对比、延迟与 CPU 开销优化，以及推理引擎去 fork 化的取舍分析，属于有深度的 AI 工程实践。
+原题：Accelerating Color’s beta development with open models</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro：吞吐量最高达 GB300 的 8 倍</title>
+      <link>https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">vLLM 团队详细拆解了在 NVIDIA Vera Rubin 上服务 Kimi K3.1 Pro 的并行策略、KV 缓存与内核优化，包含大量可迁移的推理系统工程取舍细节。
+原题：Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>ZAYA1.5-8B-Diffusion 在 vLLM 上：一次前向完成草稿与验证</title>
+      <link>https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 vLLM 中单次前向自推测扩散解码的注意力掩码设计、内核实现与吞吐收益，属于有取舍分析的 AI 工程细节。
+原题：ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>公民评估者：公民开发者缺失的另一半</title>
       <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
@@ -246,98 +368,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
-    </item>
-    <item>
-      <title>品牌安全提升指南</title>
-      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出 LLM agent 品牌安全的多层防护、分层抽样、异常检测与监控闭环等可迁移工程实践，非单纯产品宣传。
-原题：A guide to improve your brand safety</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>LLM</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>使用 NVIDIA Tensor Flop Utilization 大规模衡量 GPU 计算效率</title>
-      <link>https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章提出基于 GPU 遥测的 TFU 指标替代 MFU，包含大规模验证数据与工程取舍分析，属于有深度的 AI 工程实践。
-原题：Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Ash：面向边缘设备打造的领先 Physical AI 模型</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
-      <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了将 VLA 机器人模型压缩至边缘设备的技术方案，包含模型压缩、重训练、微调流程及多硬件平台的延迟与内存实测数据，属于有深入细节的 AI 工程实践。
-原题：Ash: a leading Physical AI model built for the edge</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>构建面向 SEO 数据的 MCP 服务器：通过 Claude 或其他 AI 客户端查询 Googlebot 日志</title>
-      <link>https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 05:21:18 GMT</pubDate>
-      <description xml:lang="zh-CN">标题显示其用 Python 构建 MCP Server 并将 Googlebot 日志查询接入 AI 客户端，属于可迁移的 AI 工程与日志查询实践。
-原题：Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>vLLM 上的 Qwen4-35B-A3B：Day-0 支持</title>
-      <link>https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">vLLM 官方博客深入讲解 Qwen4 模型在 vLLM 上的架构适配、NVFP4 稀疏注意力、主机内存 N-gram 表、MTP 投机解码与零误差 RL 等工程细节，属于有取舍分析的 AI 工程实践。
-原题：Qwen4-35B-A3B on vLLM: Day-0 Support</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>在单个内核中结合 Tile 代码与 SIMT 库调用：NVIDIA CUDA Tile 实践</title>
-      <link>https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">NVIDIA 官方技术博客，深入讲解 CUDA Tile 与 SIMT 库互操作的编译期实现机制、tilelib 选择逻辑，并给出多 GPU FFT 与表面重建的实测性能数据，属于有工程细节的 AI/GPU 工程实践。
-原题：Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>编译器与运行时</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

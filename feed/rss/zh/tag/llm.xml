@@ -5,9 +5,68 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>别再盯着你的 AI Agent，也别直接放飞：构建 Claude Code 式自动模式</title>
+      <link>https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了为 AI Agent 构建三层命令安全防护（规则、分类器、LLM）的工程设计与取舍，包含具体阈值、性能数据和失败案例分析，具有可迁移的实践经验。
+原题：Stop Babysitting Your AI Agent Without Going YOLO</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>群体、单体、留言板与 Artifactory：让群体对话何时才有帮助？</title>
+      <link>https://huggingface.co/blog/training-swarms-part-2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入探讨多智能体通信在同等 token 预算下的收益与代价，包含评测阶梯、基线设计和实验分析，属于可迁移的 AI 工程实践。
+原题：Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>用 SNOMED CT 等行业本体增强 Genie Agent</title>
+      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过对照实验量化了将 SNOMED CT 本体集成到 Genie Agent 后队列准确率从 63% 提升到 86%，并深入讨论了本体层级、概念扩展与可审计性等工程细节，属于可迁移的 AI 工程实践。
+原题：Power Genie Agents with SNOMED CT and other industry ontologies</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Nemotron 模型背后的开放数据</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 Nemotron 模型开放训练数据的构建方式，包括预训练与后训练数据、合成数据生成流程及质量校验，属于有工程细节的 AI 数据工程实践。
+原题：The Open Data Behind Nemotron Models</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>用 Google Cloud TPU 训练下一代 Olmo</title>
       <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
@@ -77,6 +136,80 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>用开放模型加速 Color 的 beta 开发</title>
+      <link>https://huggingface.co/blog/color-speech</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/color-speech</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了基于开源语音模型构建实时语音管线的工程实践，包含端点检测模型替换的量化对比、延迟与 CPU 开销优化，以及推理引擎去 fork 化的取舍分析，属于有深度的 AI 工程实践。
+原题：Accelerating Color’s beta development with open models</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>ASTRA-bench：评估结合个人用户上下文的工具调用 Agent 推理与行动规划</title>
+      <link>https://machinelearning.apple.com/research/astra-bench</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/astra-bench</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Apple 发布的工具调用 Agent 基准论文，构建了带个人上下文与交互式工具箱的评测环境，并给出模型在高复杂度下性能退化与参数生成瓶颈的实证分析，属于可迁移的 AI 工程评测工作。
+原题：ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Knack：面向固定选项与排序任务的高样本效率在职学习</title>
+      <link>https://machinelearning.apple.com/research/knack-sample-efficient-learning</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/knack-sample-efficient-learning</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Apple 研究论文，提出小模型在线学习与重排序方法，包含架构设计、异步教师蒸馏和 19 项基准的量化对比，工程细节充分。
+原题：Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category>推荐系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro：吞吐量最高达 GB300 的 8 倍</title>
+      <link>https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">vLLM 团队详细拆解了在 NVIDIA Vera Rubin 上服务 Kimi K3.1 Pro 的并行策略、KV 缓存与内核优化，包含大量可迁移的推理系统工程取舍细节。
+原题：Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>ZAYA1.5-8B-Diffusion 在 vLLM 上：一次前向完成草稿与验证</title>
+      <link>https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 vLLM 中单次前向自推测扩散解码的注意力掩码设计、内核实现与吞吐收益，属于有取舍分析的 AI 工程细节。
+原题：ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>面向欧盟 AI Office 有害操纵评估的开放标准化报告</title>
@@ -484,124 +617,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>品牌安全提升指南</title>
-      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出 LLM agent 品牌安全的多层防护、分层抽样、异常检测与监控闭环等可迁移工程实践，非单纯产品宣传。
-原题：A guide to improve your brand safety</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>LLM</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Commitment tuning：无需标注推理过程训练推理模型</title>
-      <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
-      <guid isPermaLink="true">https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:05:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Google Research 提出的统一 SFT 与 RLVR 的训练损失族，含理论推导与冷启动/噪声鲁棒性取舍分析，属 AI 工程深度内容。
-原题：Commitment tuning: Training reasoning models without annotated rationales</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>商品选项标准化：让 AI 清晰理解商品选择</title>
-      <link>https://shopify.engineering/option-standardization</link>
-      <guid isPermaLink="true">https://shopify.engineering/option-standardization</guid>
-      <pubDate>Fri, 04 Dec 2026 13:51:58 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了大规模商品选项标准化系统的LLM与embeddings工程设计及语义合并取舍，属于可迁移的AI工程实践。
-原题：Product option standardization: Making product choices clear to AI</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>AI 的真实成本：为获得可靠结果，我们付出了多少？</title>
-      <link>https://www.hostinger.com/blog/the-true-cost-of-ai/</link>
-      <guid isPermaLink="true">https://www.hostinger.com/blog/the-true-cost-of-ai/</guid>
-      <pubDate>Fri, 04 Dec 2026 11:28:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了AI任务的真实成本、Agent失败重试、人工审查和成功率口径，属于有可迁移经验的AI工程实践内容。
-原题：The true cost of AI: How much are we paying for a reliable result?</description>
-      <dc:creator>Hostinger</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>vLLM 上的 Qwen4-35B-A3B：Day-0 支持</title>
-      <link>https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">vLLM 官方博客深入讲解 Qwen4 模型在 vLLM 上的架构适配、NVFP4 稀疏注意力、主机内存 N-gram 表、MTP 投机解码与零误差 RL 等工程细节，属于有取舍分析的 AI 工程实践。
-原题：Qwen4-35B-A3B on vLLM: Day-0 Support</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>在 vibe coding 时代，软件的意义是什么？</title>
-      <link>https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从数据库厂商视角深入讨论 vibe coding 时代软件价值，提出“软件是缓存输出”的经济学分析，属于有洞察的工程实践思考。
-原题：In the era of vibe coding, what&apos;s the point of software?</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>用 WikiBench 评估 OpenWiki</title>
-      <link>https://www.langchain.com/blog/evaluating-openwiki-with-wikibench</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/evaluating-openwiki-with-wikibench</guid>
-      <pubDate>Thu, 03 Dec 2026 16:34:26 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用于评估代码文档生成 Agent 的基准 WikiBench 的设计（环境、reader agent、自动生成问题与 LLM 评判打分），并给出不同 harness 与模型的对比实验及成本/时间分析，属于有深入技术细节的 AI 工程实践。
-原题：Evaluating OpenWiki with WikiBench</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>基于文档 Agent 生产 trace 微调开源模型</title>
-      <link>https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces</guid>
-      <pubDate>Thu, 03 Dec 2026 16:34:26 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了基于生产 trace 构建评测基准、对比 SFT/GRPO/DPO 三种微调方法的取舍与线上验证，属于有深入技术细节的 AI 工程实践。
-原题：Fine-tuning an open model on our docs agent&apos;s traces</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

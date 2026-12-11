@@ -5,9 +5,54 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/auth-access.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitLab AI 上下文：防止 issue 文本操纵 Agent</title>
+      <link>https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从 GitLab issue 页面注入 AI 上下文这一具体变更出发，深入讨论了 AI Agent 的提示注入边界、最小权限与工具策略设计，并给出可复用的测试方法，属于有工程取舍的 AI 安全实践。
+原题：GitLab AI Context: Keep Issue Text from Steering Agents</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>clickhousectl 1.0：重新思考 Agent 如何获取云访问权限</title>
+      <link>https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</guid>
+      <pubDate>Fri, 11 Dec 2026 13:30:27 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了为 AI Agent 设计权限协商机制的设计取舍与实现细节，涉及最小权限、短时凭证和人在回路，具有可迁移的工程实践价值。
+原题：clickhousectl 1.0: rethinking how agents get cloud access</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>用 Verus 形式化验证授权决策</title>
+      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
+      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 AWS 用 Verus 对生产环境 IAM 授权引擎做形式化验证的工程实践，包含规格设计、Rust 重写带来的性能收益以及万亿级请求零差异的验证结果，属于可迁移的工程经验。
+原题：Formally verifying authorization decisions with Verus</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>安全</category>
+      <category>Rust</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
     <item>
       <title>Google 弄坏了自家的硬件安全密钥吗？</title>
       <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
@@ -37,21 +82,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>后量子密码学与你的 Supabase 项目：该做什么，不该做什么</title>
-      <link>https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</link>
-      <guid isPermaLink="true">https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project</guid>
-      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Supabase CISO 撰写的后量子密码迁移工程说明，包含密钥交换、签名算法、TLS 路径与迁移取舍的具体技术细节，具备可迁移实践价值。
-原题：Post-quantum cryptography and your Supabase project: what to do, and what not to do</description>
-      <dc:creator>Supabase</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://supabase.com/blog/rss.xml">Supabase</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,80 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
+      <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Fri, 11 Dec 2026 17:01:03 GMT</pubDate>
+      <description xml:lang="en">A detailed Netflix engineering account of moving model inference out of the JVM into a unified Triton-based serving path, with concrete architectural trade-offs and scaling lessons.</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Build production-grade voice and video agents with Gemini with this reference architecture</title>
+      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a decoupled reference architecture for real-time multimodal voice and video agents, with concrete engineering trade-offs around media transport, session orchestration, barge-in handling, and async telemetry.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>System Design</category>
+      <category>Realtime</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Material Lighting Nodes: Taking Control of Light in EEVEE</title>
+      <link>https://code.blender.org/2026/12/material-lighting-nodes-eevee/</link>
+      <guid isPermaLink="true">https://code.blender.org/2026/12/material-lighting-nodes-eevee/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:24:41 GMT</pubDate>
+      <description xml:lang="en">A Blender developer deep dive into how EEVEE&apos;s material lighting nodes compile per-light evaluation zones and restore artistic control for NPR shading.</description>
+      <dc:creator>Blender</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</title>
+      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of Meta&apos;s OHTTP deployment, covering HPKE encryption, third-party relay routing, chunked streaming, and scalability and non-targetability trade-offs at billions-of-users scale.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Networking</category>
+      <category>Security</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>How to choose the right architecture for your AI agents</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture piece comparing three agent execution topologies on Kubernetes, with concrete trade-offs around credential isolation, sandboxing, and compute lifecycle.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Kubernetes</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>What we learned from scaling Git to 40 million repos in 3 months</title>
       <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
@@ -93,6 +164,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Why was the undefined opcode fault defined as a fault rather than a trap?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A concise deep dive into x86 variable-length instruction encoding that explains why the undefined opcode exception is architecturally defined as a fault rather than a trap.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
@@ -369,34 +453,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Rethinking streaming for agents</title>
-      <link>https://neon.com/blog/rethinking-streaming-for-agents</link>
-      <guid isPermaLink="true">https://neon.com/blog/rethinking-streaming-for-agents</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">When an agent works on a task for five minutes, it streams its progress back to the browser the whole time: tokens, tool calls, intermediate results. What happens if, three minutes in, you refresh the page?</description>
-      <dc:creator>Neon</dc:creator>
-      <category>System Design</category>
-      <category>Realtime</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>★ I built a shared pixel canvas with Laravel Rust</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="en">From Freek Van der Herten. Domain: Backend &amp; Architecture, Languages &amp; Systems. Tags: Rust, Realtime, System Design.</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>Realtime</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

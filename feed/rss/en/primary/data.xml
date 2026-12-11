@@ -5,9 +5,108 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
+      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details how Thales models security telemetry as a property graph in BigQuery, using GQL multi-hop traversal and graph algorithms to correlate isolated alerts into attack stories, with concrete design trade-offs worth reusing.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Databases</category>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Power Genie Agents with SNOMED CT and other industry ontologies</title>
+      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+      <description xml:lang="en">It quantifies how integrating SNOMED CT ontologies into Genie Agents raises cohort accuracy from 63% to 86%, with concrete engineering detail on concept hierarchies, term expansion, and auditability.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</title>
+      <link>https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 20:29:06 GMT</pubDate>
+      <description xml:lang="en">It details a concrete Postgres observability architecture with design tradeoffs around a Rust collector, Parquet archives, DuckDB querying, and continuous session-history sampling.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Observability</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>The Open Data Behind Nemotron Models</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
+      <description xml:lang="en">It details how NVIDIA builds and releases Nemotron&apos;s pretraining and post-training datasets, including synthetic data generation and verification pipelines, offering transferable AI data engineering practice.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</title>
+      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
+      <description xml:lang="en">A detailed design walkthrough of configuring MSDTC for RDS for SQL Server across hybrid AD architectures, covering Kerberos mutual authentication, network requirements, and transaction promotion trade-offs.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>Networking</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification</title>
+      <link>https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:23:09 GMT</pubDate>
+      <description xml:lang="en">A detailed migration deep dive that weighs data-model tradeoffs, makes implicit hierarchy constraints explicit, and verifies semantic parity when moving from SQL Server hierarchyid to Aurora PostgreSQL.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</title>
+      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of post-quantum TLS hardening for Postgres and Neon, covering server settings, client compatibility, and certificate trade-offs.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Security</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
     <item>
       <title>GitHub availability report: November 2026</title>
       <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
@@ -22,6 +121,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>Retiring P-256 and moving to post-quantum TLS</title>
+      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of retiring P-256 and adopting post-quantum TLS, covering client compatibility trade-offs and a phased migration plan.</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>Why Postgres synchronous replication doesn&apos;t have to cost 3x</title>
@@ -399,101 +513,6 @@
       <category>Data Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Product option standardization: Making product choices clear to AI</title>
-      <link>https://shopify.engineering/option-standardization</link>
-      <guid isPermaLink="true">https://shopify.engineering/option-standardization</guid>
-      <pubDate>Fri, 04 Dec 2026 13:51:58 GMT</pubDate>
-      <description xml:lang="en">“Color,” “Colour,” or “Style”: How Shopify uses LLMs to reconcile product options and recover missing choices for AI shopping.</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>How to Validate AI Extracted Web Data Before It Reaches Your Database</title>
-      <link>https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/?utm_source=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 01:19:45 GMT</pubDate>
-      <description xml:lang="en">null Continue reading How to Validate AI Extracted Web Data Before It Reaches Your Database on SitePoint .</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Engineering</category>
-      <category>Data Engineering</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Reaching for the right tool: A practitioner&apos;s guide to ad-tech data collaboration</title>
-      <link>https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration</guid>
-      <pubDate>Thu, 03 Dec 2026 23:47:00 GMT</pubDate>
-      <description xml:lang="en">Every data collaboration conversation gets to clean rooms sooner or later, in executive...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Beyond the semantic model: composable metrics for AI agents</title>
-      <link>https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents</guid>
-      <pubDate>Thu, 03 Dec 2026 21:17:56 GMT</pubDate>
-      <description xml:lang="en">Traditional semantic models bring together the tables, relationships, and metrics...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category>SQL</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>How Petra Security built real-time M365 threat detection on ClickHouse Cloud</title>
-      <link>https://clickhouse.com/blog/petra-security-real-time-threat-detection-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/petra-security-real-time-threat-detection-clickhouse-cloud</guid>
-      <pubDate>Thu, 03 Dec 2026 21:10:30 GMT</pubDate>
-      <description xml:lang="en">Petra Security uses ClickHouse Cloud to detect Microsoft 365 account compromises in seconds, protecting millions of identities across tens of thousands of businesses.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>Stream Processing</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks</title>
-      <link>https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics</guid>
-      <pubDate>Thu, 03 Dec 2026 17:24:32 GMT</pubDate>
-      <description xml:lang="en">Follow a Postgres commit into ClickHouse, Snowflake, and Databricks to see how each platform makes fresh transactional data available for analytics.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>Data Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
-      <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Search &amp; Indexing</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

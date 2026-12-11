@@ -5,9 +5,133 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Netflix 模型服务中的推理：从经典机器学习到 LLM</title>
+      <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Fri, 11 Dec 2026 17:01:03 GMT</pubDate>
+      <description xml:lang="zh-CN">Netflix 工程博客详述模型推理从进程内 JVM 执行演进到基于 Triton 与 Open Inference Protocol 的统一推理服务，包含架构取舍与规模化经验，具备可迁移的工程价值。
+原题：Inference in Netflix’s Model Serving: From Classical ML to LLMs</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>用这套参考架构基于 Gemini 构建生产级语音与视频 Agent</title>
+      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了实时多模态语音/视频 Agent 的解耦参考架构，涵盖媒体网关、会话编排、异步遥测及打断协议等具体工程取舍，具备可迁移的设计细节。
+原题：Build production-grade voice and video agents with Gemini with this reference architecture</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>系统设计</category>
+      <category>实时通信</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>避免 Next.js Service Worker 缓存认证重定向</title>
+      <link>https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 15:45:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Next.js Service Worker 缓存认证重定向导致会话串页的问题，给出了缓存分层、静态资源白名单和旧缓存清理的具体工程方案，具有可迁移的实践经验。
+原题：Keep Next.js Service Workers from Caching Auth Redirects</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>前端工程</category>
+      <category>缓存</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>材质光照节点：在 EEVEE 中掌控光照</title>
+      <link>https://code.blender.org/2026/12/material-lighting-nodes-eevee/</link>
+      <guid isPermaLink="true">https://code.blender.org/2026/12/material-lighting-nodes-eevee/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:24:41 GMT</pubDate>
+      <description xml:lang="zh-CN">Blender 官方开发者博客深入讲解 EEVEE 材质光照节点的编译器实现（光照迭代区）与 NPR 着色设计取舍，属于渲染引擎架构与图形工程细节。
+原题：Material Lighting Nodes: Taking Control of Light in EEVEE</description>
+      <dc:creator>Blender</dc:creator>
+      <category>编译器与运行时</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>Next.js 16.5：远程缓存下 updateTag 与 revalidateTag 的取舍</title>
+      <link>https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 02:01:50 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入对比了 Next.js 16.5 中 updateTag 与 revalidateTag 在远程缓存失效语义上的差异，并给出多实例部署下的验证方法与取舍建议，属于有工程细节的缓存设计说明。
+原题：Next.js 16.5: updateTag vs revalidateTag for Remote Caches</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>缓存</category>
+      <category>前端工程</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>PB 级流式复制：从 Amazon S3 到 Hugging Face Buckets</title>
+      <link>https://huggingface.co/blog/hf-s3ream</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 PB 级 S3 到 Hugging Face Bucket 的分布式流式复制工具，涵盖并行任务切分、基于 Xet 的分块去重、成本与时间规划、校验机制及与 mount/rclone 方案的取舍，具备可迁移的工程细节。
+原题：Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>分布式系统</category>
+      <category>数据工程</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Oblivious HTTP (OHTTP)：Meta 如何提升隐私保护标准</title>
+      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 工程博客详解 OHTTP 在 WhatsApp/Messenger 的落地实现，涵盖 HPKE 加密、第三方中继路由、Chunked OHTTP 流式响应及面向数十亿用户的可扩展性与不可定向性设计取舍，具备可迁移的工程细节。
+原题：Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>如何为你的 AI Agent 选择合适的架构</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 AI Agent 在 Kubernetes 上的三种部署拓扑及其安全与性能取舍，属于有工程细节的架构设计说明。
+原题：How to choose the right architecture for your AI agents</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Kubernetes</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>三个月扩展到 4000 万个 Git 仓库的经验总结</title>
       <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
@@ -160,6 +284,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>为什么未定义操作码异常被定义为 fault 而不是 trap？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从 x86 变长指令编码的角度，深入解释了未定义操作码异常为何被定义为 fault 而非 trap，属于有技术深度的底层架构设计分析。
+原题：Why was the undefined opcode fault defined as a fault rather than a trap?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>编译器与运行时</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>用 PyQt 的 QThread 避免 GUI 卡死</title>
@@ -625,82 +763,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>GKE 客户如何用 Managed Lustre 在 AI 训练和推理中保持加速器高利用率</title>
-      <link>https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽是云厂商博客且带宣传语气，但文章分析了GKE上AI训练/推理的I/O瓶颈、本地NVMe与共享Lustre存储的架构取舍及checkpoint/KV cache实践，具备工程参考价值。
-原题：How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>Kubernetes</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>借助 Google Cloud Universal Ledger 实现跨境支付结算现代化</title>
-      <link>https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽带云厂商宣传色彩，但文章详述了跨境结算试点的覆盖式连接器架构、遗留核心系统集成、mTLS/HSM/TLS 安全边界及原子结算与对账实践。
-原题：Modernizing cross-border payment settlement with Google Cloud Universal Ledger</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>在 Laravel 中从表单请求输入加载 Eloquent 模型</title>
-      <link>https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章用具体代码说明了 Laravel FormRequest 加载 Eloquent 模型的新方法，并分析了重复查询、作用域限制和缓存等工程实践。
-原题：Load Eloquent Models From Form Request Input in Laravel</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>软件工程</category>
-      <category>数据库</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>重新思考面向 Agent 的流式传输</title>
-      <link>https://neon.com/blog/rethinking-streaming-for-agents</link>
-      <guid isPermaLink="true">https://neon.com/blog/rethinking-streaming-for-agents</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 agent 流式输出在连接中断、多读者和长时运行场景下的工程缺陷，并提出可寻址、可重放的 Durable Streams 协议设计，属于有技术细节的架构取舍分析。
-原题：Rethinking streaming for agents</description>
-      <dc:creator>Neon</dc:creator>
-      <category>系统设计</category>
-      <category>实时通信</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
-原题：★ I built a shared pixel canvas with Laravel Rust</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>实时通信</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dragon Labs CR-8 八通道 SDR 非常适合射频实验</title>
+      <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者基于实测详细介绍了多通道相干 SDR 的硬件设计、相位校准与测向实验，包含可迁移的 RF 工程实践经验。
+原题：Dragon Labs CR-8 8-channel SDR is great for RF experiments</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>网络与协议</category>
+      <category>调试</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>形式化方法表演</title>
       <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
@@ -24,6 +39,18 @@
       <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
     </item>
     <item>
+      <title>地点降临节：AT&amp;T Searchlight 微波站</title>
+      <link>https://computer.rip/2026-12-10-advent-10.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-10-advent-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入记录了 AT&amp;T 微波中继站的历史、天线配置与网络路由，属于有技术细节的基础设施考察。
+原题：advent of places - AT&amp;T; searchlight</description>
+      <dc:creator>J. B. Crawford</dc:creator>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://computer.rip/rss.xml">J. B. Crawford</source>
+    </item>
+    <item>
       <title>误以为超时的进程已经终止，问题何在</title>
       <link>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</link>
       <guid isPermaLink="true">https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</guid>
@@ -38,6 +65,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>为什么未定义操作码异常被定义为 fault 而不是 trap？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从 x86 变长指令编码的角度，深入解释了未定义操作码异常为何被定义为 fault 而非 trap，属于有技术深度的底层架构设计分析。
+原题：Why was the undefined opcode fault defined as a fault rather than a trap?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>编译器与运行时</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</title>
@@ -335,47 +376,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
-    </item>
-    <item>
-      <title>NSA 关于加密算法的新建议</title>
-      <link>https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</link>
-      <guid isPermaLink="true">https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:51:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章对NSA后量子密码建议、椭圆曲线/RSA取舍及威胁模型做了技术分析和工程迁移解读。
-原题：The NSA&apos;s New Advisory on Encryption Algorithms</description>
-      <dc:creator>Steve Bellovin</dc:creator>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.cs.columbia.edu/~smb/blog/control/blog.xml">Steve Bellovin</source>
-    </item>
-    <item>
-      <title>冷知识：HTML DOM addEventListener 会丢弃重复项</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于 DOM 规范解释 addEventListener 的重复监听器去重行为，并给出可迁移的注册与清理实践。
-原题：Fun fact: HTML DOM addEventListener discards duplicates</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>前端工程</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>★ 我用 Laravel 和 Rust 构建了共享像素画布</title>
-      <link>https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章主体详细讨论了内存画布、WebSocket 广播、批处理、快照恢复与多实例限制等实现取舍，属于有可迁移经验的技术工程文章。
-原题：★ I built a shared pixel canvas with Laravel Rust</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>实时通信</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>
