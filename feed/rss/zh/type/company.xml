@@ -5,9 +5,96 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/company.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用协同过滤构建推荐引擎</title>
+      <link>https://realpython.com/build-recommendation-engine-collaborative-filtering/</link>
+      <guid isPermaLink="true">https://realpython.com/build-recommendation-engine-collaborative-filtering/</guid>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解协同过滤推荐系统的原理与实现，涵盖相似度计算、矩阵分解、k-NN 调参及冷启动等工程取舍，具备可迁移的实践价值。
+原题：Build a Recommendation Engine With Collaborative Filtering</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>推荐系统</category>
+      <category>机器学习</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python 中的指针：意义何在？</title>
+      <link>https://realpython.com/pointers-in-python/</link>
+      <guid isPermaLink="true">https://realpython.com/pointers-in-python/</guid>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 Python 对象模型、可变性与不可变性、名称绑定，以及用 ctypes 模拟指针，属于有深度的语言底层机制文章。
+原题：Pointers in Python: What&apos;s the Point?</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>同时服务更多顾客：用 NVIDIA Nemotron 扩展零售 AI 助手</title>
+      <link>https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:35:56 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于真实追踪与回放数据，量化分析了前缀缓存、KV-aware 路由等推理优化对吞吐和首 token 延迟的影响，并给出 GPU 容量估算方法，属于有深入取舍分析的 AI 工程实践。
+原题：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>设计更好的循环：为多智能体编码构建可靠的护栏</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">基于1300余次评分运行与90次安全模拟，深入剖析多智能体编码中自测失效、评审橡皮图章与沙箱逃逸等真实故障，并给出变异测试门禁、网络出口封禁等可迁移的工程控制手段。
+原题：Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>在 Pinterest 构建内部数据科学 Agent</title>
+      <link>https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4</link>
+      <guid isPermaLink="true">https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4</guid>
+      <pubDate>Fri, 11 Dec 2026 20:01:01 GMT</pubDate>
+      <description xml:lang="zh-CN">Pinterest 工程团队详细拆解了内部数据科学 Agent 的六层架构，涵盖工具执行循环、上下文注入、个性化与评估，属于有深入取舍分析的 AI 工程实践。
+原题：Building an internal data science agent at Pinterest</description>
+      <dc:creator>Pinterest Engineering</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
+    </item>
+    <item>
+      <title>加固云环境抵御机器速度账户接管的实用步骤</title>
+      <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:20:00 GMT</pubDate>
+      <description xml:lang="zh-CN">来自 Google Cloud CISO 的云安全加固实践指南，围绕账户接管风险给出具体可落地的身份与凭据控制措施，具备工程细节和可迁移性。
+原题：Practical steps to harden your cloud against machine-speed account takeover</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>Netflix 模型服务中的推理：从经典机器学习到 LLM</title>
       <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</link>
@@ -221,6 +308,21 @@
       <source url="https://code.blender.org/rss">Blender</source>
     </item>
     <item>
+      <title>AI Agent 面对人类与 AI 对手时会如何行动？</title>
+      <link>https://metr.org/notes/2026-12-11-agents-vs-adversaries/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-11-agents-vs-adversaries/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">METR 对 AI Agent 在对抗性场景（资源争夺、社交欺骗、注入攻击）中的行为进行了初步案例研究，包含具体实验设置与可迁移的工程观察。
+原题：How do AI agents behave when facing human and AI adversaries?</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
       <title>Next.js 16.5：远程缓存下 updateTag 与 revalidateTag 的取舍</title>
       <link>https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</guid>
@@ -235,6 +337,51 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>使用 JWT 保护 Temporal 跨集群复制</title>
+      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
+      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 Temporal 跨集群复制使用 JWT 认证的架构设计、TokenProvider 实现细节与令牌缓存刷新等工程取舍，具备可迁移的实践经验。
+原题：Securing Temporal cross-cluster replication with JWT</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>分布式系统</category>
+      <category>安全</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>常驻 Agent 背后的持久化执行</title>
+      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解 Temporal Durable Execution 如何支撑常驻 AI Agent 的调度、资源管理与故障恢复，包含架构取舍与可迁移的工程模式。
+原题：The Durable Execution behind always-on agents</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>AI工程</category>
+      <category>分布式系统</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>Circuits 更新 — 2026 年 12 月</title>
+      <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
+      <guid isPermaLink="true">https://transformer-circuits.pub/2026/december-update/index.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Anthropic 可解释性团队关于自然语言自编码器改进的技术更新，包含多层级激活读取、注意力池化等具体方法细节与评测设计，属于 AI 工程研究实践。
+原题：Circuits Updates — December 2026</description>
+      <dc:creator>Transformer Circuits</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
     </item>
     <item>
       <title>别再盯着你的 AI Agent，也别直接放飞：构建 Claude Code 式自动模式</title>
@@ -2365,109 +2512,6 @@
       <category>前端工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>从原始通话日志计算联络中心指标：用 SQL 和 Python 实现服务水平、弃呼率与 Erlang C</title>
-      <link>https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/?utm_source=rss</guid>
-      <pubDate>Sat, 05 Dec 2026 16:02:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕原始呼叫日志计算服务水平、放弃率和 Erlang C，并给出 SQL/Python 实现，属于可迁移的数据工程与指标计算实践。
-原题：Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>SQL</category>
-      <category>Python</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>OpenAI 困惑度出现趋势断裂，但 ECI 与 MCI 等 agentic 能力指标未见此现象：模型利用多输出 token 的能力差异或可解释</title>
-      <link>https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</link>
-      <guid isPermaLink="true">https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">METR 的研究笔记，深入分析模型能力指标与困惑度趋势背离的原因，提出按 token 内与跨 token 能力拆分的量化模型，属于有技术细节的 AI 工程分析。
-原题：OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>CoRe：联合学习用于理解与生成的上下文表征</title>
-      <link>https://machinelearning.apple.com/research/core-contextual-representations</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/core-contextual-representations</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Apple 的机器学习研究论文，提出理解与生成共享同一连续表征的联合训练方法，并给出参数量、数据集、FID 与消融对比等具体工程细节，属于可迁移的 AI 工程实践。
-原题：CoRe: Jointly Learning Contextual Representations for Understanding and Generation</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>少发送的艺术：在不破坏客户端的前提下缩减移动端 API 载荷</title>
-      <link>https://engineering.grab.com/art-of-sending-less</link>
-      <guid isPermaLink="true">https://engineering.grab.com/art-of-sending-less</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于生产流量分析，深入说明了 API 响应归一化、客户端兼容重建与回退机制，属于有可迁移经验的移动端性能优化工程文章。
-原题：The art of sending less: reducing mobile API payloads without breaking clients</description>
-      <dc:creator>Grab</dc:creator>
-      <category>API设计</category>
-      <category>性能优化</category>
-      <category>Web性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>面向多租户系统的公平自适应准入控制</title>
-      <link>https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</guid>
-      <pubDate>Fri, 04 Dec 2026 21:20:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解多租户 RPC 框架中的自适应准入控制设计、公平性与过载保护，并给出生产事故数据。
-原题：Fair and adaptive admission control for multi-tenant systems</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>系统设计</category>
-      <category>Kubernetes</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Meta 长记忆搜索建模：Meta 如何规模化扩展历史上下文以用于广告推荐建模</title>
-      <link>https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:56:54 GMT</pubDate>
-      <description xml:lang="zh-CN">文章讨论生产级广告推荐中长历史上下文的检索建模与扩展实践，涉及RAG思路迁移和索引化用户历史，属于有工程价值的ML推荐系统内容。
-原题：Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>推荐系统</category>
-      <category>AI工程</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>如何在 GCP 上读取 Unity Catalog Iceberg 表</title>
-      <link>https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp</guid>
-      <pubDate>Fri, 04 Dec 2026 18:10:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章包含 Iceberg REST Catalog、credential vending、Hive metastore 注册和生产取舍等深入数据基础设施细节，不是浅层产品教程。
-原题：How to read Unity Catalog Iceberg tables on GCP</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

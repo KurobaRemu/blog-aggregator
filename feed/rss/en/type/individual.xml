@@ -5,9 +5,21 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How US and Chinese LLMs Build on Each Other</title>
+      <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</guid>
+      <pubDate>Sat, 12 Dec 2026 12:21:28 GMT</pubDate>
+      <description xml:lang="en">A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.</description>
+      <dc:creator>Sebastian Raschka</dc:creator>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://magazine.sebastianraschka.com/feed">Sebastian Raschka</source>
+    </item>
     <item>
       <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
       <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
@@ -23,6 +35,20 @@
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
     <item>
+      <title>Looking at IR is good, actually</title>
+      <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
+      <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A deep dive into Ruby bytecode and JIT behavior that explains surprising benchmark results for == versus equal?, offering transferable lessons in runtime and performance engineering.</description>
+      <dc:creator>Max Bernstein</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Performance</category>
+      <category>Ruby</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://bernsteinbear.com/feed.xml">Max Bernstein</source>
+    </item>
+    <item>
       <title>Formal Methods Theater</title>
       <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
       <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/formal-methods-theater/</guid>
@@ -35,6 +61,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
+    </item>
+    <item>
+      <title>What happens when you set a local value on a XAML property that has a binding?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A precise breakdown of how local values interact with classic and compiled XAML bindings, with a clear table of ClearValue semantics worth remembering.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>Frontend</category>
+      <category>Type Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>advent of places - AT&amp;T; searchlight</title>
@@ -308,49 +347,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://ocramius.github.io/atom.xml">Marco Pivetta</source>
-    </item>
-    <item>
-      <title>Fragments: December 5</title>
-      <link>https://martinfowler.com/fragments/2026-12-05.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
-      <pubDate>Sat, 05 Dec 2026 14:40:00 GMT</pubDate>
-      <description xml:lang="en">I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from…</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>LLM</category>
-      <category>System Design</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
-    </item>
-    <item>
-      <title>What do we do with keys?</title>
-      <link>https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</link>
-      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</guid>
-      <pubDate>Fri, 04 Dec 2026 19:42:04 GMT</pubDate>
-      <description xml:lang="en">This week the NSA released a statement that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you want to ask questions about cryptography then you should be…</description>
-      <dc:creator>Matthew Garrett</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>The GradScaler implosion: how filtered-out NaN gradients became NaN weights</title>
-      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
-      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="en">From Giles Thomas. Domain: Observability &amp; Perf, AI &amp; Machine Learning, Languages &amp; Systems. Tags: AI Engineering, Debugging, Python.</description>
-      <dc:creator>Giles Thomas</dc:creator>
-      <category>AI Engineering</category>
-      <category>Debugging</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
     </item>
   </channel>
 </rss>

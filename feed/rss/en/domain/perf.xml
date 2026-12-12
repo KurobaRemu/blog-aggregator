@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
+      <link>https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:35:56 GMT</pubDate>
+      <description xml:lang="en">It quantifies how prefix caching and KV-aware routing affect TTFT and throughput using traced, replayed workloads, and turns the measurements into a practical GPU capacity model for serving LLM agents.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
       <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
@@ -50,6 +64,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>Looking at IR is good, actually</title>
+      <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
+      <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A deep dive into Ruby bytecode and JIT behavior that explains surprising benchmark results for == versus equal?, offering transferable lessons in runtime and performance engineering.</description>
+      <dc:creator>Max Bernstein</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Performance</category>
+      <category>Ruby</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://bernsteinbear.com/feed.xml">Max Bernstein</source>
     </item>
     <item>
       <title>Update on the May 2026 GitHub security incident</title>
@@ -650,66 +678,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python</title>
-      <link>https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/?utm_source=rss</guid>
-      <pubDate>Sat, 05 Dec 2026 16:02:01 GMT</pubDate>
-      <description xml:lang="en">null Continue reading Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python on SitePoint .</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>SQL</category>
-      <category>Python</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>The art of sending less: reducing mobile API payloads without breaking clients</title>
-      <link>https://engineering.grab.com/art-of-sending-less</link>
-      <guid isPermaLink="true">https://engineering.grab.com/art-of-sending-less</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Introduction We handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: how much data were we sending more than once? In some merchant-menu responses, multiple items shared the same size…</description>
-      <dc:creator>Grab</dc:creator>
-      <category>API Design</category>
-      <category>Performance</category>
-      <category>Web Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>Fair and adaptive admission control for multi-tenant systems</title>
-      <link>https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</guid>
-      <pubDate>Fri, 04 Dec 2026 21:20:00 GMT</pubDate>
-      <description xml:lang="en">IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>System Design</category>
-      <category>Kubernetes</category>
-      <category>Capacity &amp; HA</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>The GradScaler implosion: how filtered-out NaN gradients became NaN weights</title>
-      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
-      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="en">From Giles Thomas. Domain: Observability &amp; Perf, AI &amp; Machine Learning, Languages &amp; Systems. Tags: AI Engineering, Debugging, Python.</description>
-      <dc:creator>Giles Thomas</dc:creator>
-      <category>AI Engineering</category>
-      <category>Debugging</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
     </item>
   </channel>
 </rss>

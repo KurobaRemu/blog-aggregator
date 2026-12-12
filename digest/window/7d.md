@@ -1,8 +1,71 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-11T17:42:15Z（北京时间 2026-12-12 01:42）
-篇数：190
-snapshot_id：1afdbdcc52d55c7a
+生成时间：2026-12-12T16:33:48Z（北京时间 2026-12-13 00:33）
+篇数：193
+snapshot_id：6354fae76115287a
+
+## 用协同过滤构建推荐引擎
+- 来源：Real Python（公司团队）
+- 时间：2026-12-12T14:00:00Z（北京时间 2026-12-12 22:00）
+- 标签：推荐系统, 机器学习, Python
+- 领域：AI 与机器学习, 编程语言与底层
+- 链接：https://realpython.com/build-recommendation-engine-collaborative-filtering/
+- 原题：Build a Recommendation Engine With Collaborative Filtering
+- 编辑理由：系统讲解协同过滤推荐系统的原理与实现，涵盖相似度计算、矩阵分解、k-NN 调参及冷启动等工程取舍，具备可迁移的实践价值。
+
+## Python 中的指针：意义何在？
+- 来源：Real Python（公司团队）
+- 时间：2026-12-12T14:00:00Z（北京时间 2026-12-12 22:00）
+- 标签：Python, C/C++
+- 领域：编程语言与底层
+- 链接：https://realpython.com/pointers-in-python/
+- 原题：Pointers in Python: What's the Point?
+- 编辑理由：深入讲解 Python 对象模型、可变性与不可变性、名称绑定，以及用 ctypes 模拟指针，属于有深度的语言底层机制文章。
+
+## 中美 LLM 如何相互借鉴
+- 来源：Sebastian Raschka（个人博客）
+- 时间：2026-12-12T12:21:28Z（北京时间 2026-12-12 20:21）
+- 标签：LLM, AI工程
+- 领域：AI 与机器学习
+- 链接：https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
+- 原题：How US and Chinese LLMs Build on Each Other
+- 编辑理由：系统梳理中美实验室在现代 LLM 架构组件上的相互借鉴与传播路径，属于有技术深度的 AI 工程分析。
+
+## 同时服务更多顾客：用 NVIDIA Nemotron 扩展零售 AI 助手
+- 来源：NVIDIA Developer（公司团队）
+- 时间：2026-12-11T22:35:56Z（北京时间 2026-12-12 06:35）
+- 标签：AI工程, LLM, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
+- 原题：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
+- 编辑理由：文章基于真实追踪与回放数据，量化分析了前缀缓存、KV-aware 路由等推理优化对吞吐和首 token 延迟的影响，并给出 GPU 容量估算方法，属于有深入取舍分析的 AI 工程实践。
+
+## 设计更好的循环：为多智能体编码构建可靠的护栏
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-11T21:00:00Z（北京时间 2026-12-12 05:00）
+- 标签：AI Agent, AI工程, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/
+- 原题：Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding
+- 编辑理由：基于1300余次评分运行与90次安全模拟，深入剖析多智能体编码中自测失效、评审橡皮图章与沙箱逃逸等真实故障，并给出变异测试门禁、网络出口封禁等可迁移的工程控制手段。
+
+## 在 Pinterest 构建内部数据科学 Agent
+- 来源：Pinterest Engineering（公司团队）
+- 时间：2026-12-11T20:01:01Z（北京时间 2026-12-12 04:01）
+- 标签：AI Agent, AI工程, LLM
+- 领域：AI 与机器学习
+- 链接：https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4
+- 原题：Building an internal data science agent at Pinterest
+- 编辑理由：Pinterest 工程团队详细拆解了内部数据科学 Agent 的六层架构，涵盖工具执行循环、上下文注入、个性化与评估，属于有深入取舍分析的 AI 工程实践。
+
+## 加固云环境抵御机器速度账户接管的实用步骤
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-11T18:20:00Z（北京时间 2026-12-12 02:20）
+- 标签：安全, 权限与认证, AWS
+- 领域：基础设施与云原生, 工程效能与安全
+- 链接：https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/
+- 原题：Practical steps to harden your cloud against machine-speed account takeover
+- 编辑理由：来自 Google Cloud CISO 的云安全加固实践指南，围绕账户接管风险给出具体可落地的身份与凭据控制措施，具备工程细节和可迁移性。
 
 ## Netflix 模型服务中的推理：从经典机器学习到 LLM
 - 来源：Netflix TechBlog（公司团队）
@@ -139,6 +202,15 @@ snapshot_id：1afdbdcc52d55c7a
 - 原题：Material Lighting Nodes: Taking Control of Light in EEVEE
 - 编辑理由：Blender 官方开发者博客深入讲解 EEVEE 材质光照节点的编译器实现（光照迭代区）与 NPR 着色设计取舍，属于渲染引擎架构与图形工程细节。
 
+## AI Agent 面对人类与 AI 对手时会如何行动？
+- 来源：METR（公司团队）
+- 时间：2026-12-11T08:00:00Z（北京时间 2026-12-11 16:00）
+- 标签：AI Agent, 安全, LLM
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://metr.org/notes/2026-12-11-agents-vs-adversaries/
+- 原题：How do AI agents behave when facing human and AI adversaries?
+- 编辑理由：METR 对 AI Agent 在对抗性场景（资源争夺、社交欺骗、注入攻击）中的行为进行了初步案例研究，包含具体实验设置与可迁移的工程观察。
+
 ## Next.js 16.5：远程缓存下 updateTag 与 revalidateTag 的取舍
 - 来源：SitePoint（公司团队）
 - 时间：2026-12-11T02:01:50Z（北京时间 2026-12-11 10:01）
@@ -147,6 +219,42 @@ snapshot_id：1afdbdcc52d55c7a
 - 链接：https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss
 - 原题：Next.js 16.5: updateTag vs revalidateTag for Remote Caches
 - 编辑理由：文章深入对比了 Next.js 16.5 中 updateTag 与 revalidateTag 在远程缓存失效语义上的差异，并给出多实例部署下的验证方法与取舍建议，属于有工程细节的缓存设计说明。
+
+## 看 IR 其实很有用
+- 来源：Max Bernstein（个人博客）
+- 时间：2026-12-11T00:00:00Z（仅日期，北京时间 2026-12-11）
+- 标签：编译器与运行时, 性能优化, Ruby
+- 领域：可观测性与性能, 编程语言与底层
+- 链接：https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss
+- 原题：Looking at IR is good, actually
+- 编辑理由：通过基准测试和字节码分析深入解释 Ruby 解释器与 JIT 中 == 和 equal? 的性能差异，属于可迁移的运行时与性能工程实践。
+
+## 使用 JWT 保护 Temporal 跨集群复制
+- 来源：Temporal（公司团队）
+- 时间：2026-12-11T00:00:00Z（仅日期，北京时间 2026-12-11）
+- 标签：分布式系统, 安全, Go
+- 领域：后端与架构, 编程语言与底层, 工程效能与安全
+- 链接：https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt
+- 原题：Securing Temporal cross-cluster replication with JWT
+- 编辑理由：文章深入讲解了 Temporal 跨集群复制使用 JWT 认证的架构设计、TokenProvider 实现细节与令牌缓存刷新等工程取舍，具备可迁移的实践经验。
+
+## 常驻 Agent 背后的持久化执行
+- 来源：Temporal（公司团队）
+- 时间：2026-12-11T00:00:00Z（仅日期，北京时间 2026-12-11）
+- 标签：AI工程, 分布式系统, 系统设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://temporal.io/blog/the-durable-execution-behind-always-on-agents
+- 原题：The Durable Execution behind always-on agents
+- 编辑理由：文章深入讲解 Temporal Durable Execution 如何支撑常驻 AI Agent 的调度、资源管理与故障恢复，包含架构取舍与可迁移的工程模式。
+
+## Circuits 更新 — 2026 年 12 月
+- 来源：Transformer Circuits（公司团队）
+- 时间：2026-12-11T00:00:00Z（仅日期，北京时间 2026-12-11）
+- 标签：AI工程, 机器学习, LLM
+- 领域：AI 与机器学习
+- 链接：https://transformer-circuits.pub/2026/december-update/index.html
+- 原题：Circuits Updates — December 2026
+- 编辑理由：Anthropic 可解释性团队关于自然语言自编码器改进的技术更新，包含多层级激活读取、注意力池化等具体方法细节与评测设计，属于 AI 工程研究实践。
 
 ## 别再盯着你的 AI Agent，也别直接放飞：构建 Claude Code 式自动模式
 - 来源：Auth0（公司团队）
@@ -309,6 +417,15 @@ snapshot_id：1afdbdcc52d55c7a
 - 链接：https://huggingface.co/blog/allenai/google-cloud-neurips
 - 原题：Training the next Olmo with Google Cloud TPUs
 - 编辑理由：Ai2 与 Google Cloud 联合披露了在 TPU 上预训练 MoE 模型 Olmo 的工程细节，涵盖架构协同设计、训练栈优化、路由策略调整与 MFU 提升，属于有深入取舍分析的 AI 工程实践。
+
+## 当你在带绑定的 XAML 属性上设置本地值时会发生什么？
+- 来源：Raymond Chen（个人博客）
+- 时间：2026-12-10T15:00:00Z（北京时间 2026-12-10 23:00）
+- 标签：前端工程, 类型系统
+- 领域：编程语言与底层, 前端与客户端
+- 链接：https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/
+- 原题：What happens when you set a local value on a XAML property that has a binding?
+- 编辑理由：深入剖析 XAML 绑定与本地值交互的六种情形，并给出可操作的 ClearValue 语义差异，属于框架运行时的细节设计说明。
 
 ## 三个月扩展到 4000 万个 Git 仓库的经验总结
 - 来源：Cloudflare（公司团队）
@@ -1622,93 +1739,3 @@ snapshot_id：1afdbdcc52d55c7a
 - 链接：https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss
 - 原题：From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale
 - 编辑理由：文章主题聚焦从 Figma 到生产的 WCAG 合规组件工程化，属于前端无障碍与设计系统实践，非营销内容。
-
-## 从原始通话日志计算联络中心指标：用 SQL 和 Python 实现服务水平、弃呼率与 Erlang C
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-05T16:02:01Z（北京时间 2026-12-06 00:02）
-- 标签：SQL, Python, 可观测性
-- 领域：数据与存储, 可观测性与性能, 编程语言与底层
-- 链接：https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/?utm_source=rss
-- 原题：Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python
-- 编辑理由：文章围绕原始呼叫日志计算服务水平、放弃率和 Erlang C，并给出 SQL/Python 实现，属于可迁移的数据工程与指标计算实践。
-
-## 片段：12 月 5 日
-- 来源：Martin Fowler（个人博客）
-- 时间：2026-12-05T14:40:00Z（北京时间 2026-12-05 22:40）
-- 标签：LLM, 系统设计, AI Agent
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://martinfowler.com/fragments/2026-12-05.html
-- 原题：Fragments: December 5
-- 编辑理由：虽为碎片合集且夹杂非技术评论，但主要内容包含 LLM 辅助开发、测试护栏、系统一致性与 agentic engineering 的可迁移工程洞察。
-
-## OpenAI 困惑度出现趋势断裂，但 ECI 与 MCI 等 agentic 能力指标未见此现象：模型利用多输出 token 的能力差异或可解释
-- 来源：METR（公司团队）
-- 时间：2026-12-05T08:00:00Z（北京时间 2026-12-05 16:00）
-- 标签：AI工程, LLM, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/
-- 原题：OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.
-- 编辑理由：METR 的研究笔记，深入分析模型能力指标与困惑度趋势背离的原因，提出按 token 内与跨 token 能力拆分的量化模型，属于有技术细节的 AI 工程分析。
-
-## CoRe：联合学习用于理解与生成的上下文表征
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-05T00:00:00Z（仅日期，北京时间 2026-12-05）
-- 标签：AI工程, 机器学习, LLM
-- 领域：AI 与机器学习
-- 链接：https://machinelearning.apple.com/research/core-contextual-representations
-- 原题：CoRe: Jointly Learning Contextual Representations for Understanding and Generation
-- 编辑理由：Apple 的机器学习研究论文，提出理解与生成共享同一连续表征的联合训练方法，并给出参数量、数据集、FID 与消融对比等具体工程细节，属于可迁移的 AI 工程实践。
-
-## 少发送的艺术：在不破坏客户端的前提下缩减移动端 API 载荷
-- 来源：Grab（公司团队）
-- 时间：2026-12-05T00:00:00Z（仅日期，北京时间 2026-12-05）
-- 标签：API设计, 性能优化, Web性能
-- 领域：后端与架构, 可观测性与性能, 前端与客户端
-- 链接：https://engineering.grab.com/art-of-sending-less
-- 原题：The art of sending less: reducing mobile API payloads without breaking clients
-- 编辑理由：文章基于生产流量分析，深入说明了 API 响应归一化、客户端兼容重建与回退机制，属于有可迁移经验的移动端性能优化工程文章。
-
-## 面向多租户系统的公平自适应准入控制
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-04T21:20:00Z（北京时间 2026-12-05 05:20）
-- 标签：系统设计, Kubernetes, 容量与高可用
-- 领域：后端与架构, 基础设施与云原生, 可观测性与性能
-- 链接：https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems
-- 原题：Fair and adaptive admission control for multi-tenant systems
-- 编辑理由：文章深入讲解多租户 RPC 框架中的自适应准入控制设计、公平性与过载保护，并给出生产事故数据。
-
-## 我们该如何处理密钥？
-- 来源：Matthew Garrett（个人博客）
-- 时间：2026-12-04T19:42:04Z（北京时间 2026-12-05 03:42）
-- 标签：安全, 权限与认证, 网络与协议
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/
-- 原题：What do we do with keys?
-- 编辑理由：文章深入分析了 NSA 密码算法建议与 Chrome/Mozilla 证书信任策略变化，涉及密钥算法安全等级、证书链信任与迁移取舍，属于有技术深度的安全工程分析。
-
-## Meta 长记忆搜索建模：Meta 如何规模化扩展历史上下文以用于广告推荐建模
-- 来源：Engineering at Meta（公司团队）
-- 时间：2026-12-04T18:56:54Z（北京时间 2026-12-05 02:56）
-- 标签：推荐系统, AI工程, SRE
-- 领域：基础设施与云原生, AI 与机器学习
-- 链接：https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
-- 原题：Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
-- 编辑理由：文章讨论生产级广告推荐中长历史上下文的检索建模与扩展实践，涉及RAG思路迁移和索引化用户历史，属于有工程价值的ML推荐系统内容。
-
-## 如何在 GCP 上读取 Unity Catalog Iceberg 表
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-04T18:10:00Z（北京时间 2026-12-05 02:10）
-- 标签：数据工程
-- 领域：数据与存储
-- 链接：https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp
-- 原题：How to read Unity Catalog Iceberg tables on GCP
-- 编辑理由：文章包含 Iceberg REST Catalog、credential vending、Hive metastore 注册和生产取舍等深入数据基础设施细节，不是浅层产品教程。
-
-## GradScaler 内爆：被过滤掉的 NaN 梯度如何变成 NaN 权重
-- 来源：Giles Thomas（个人博客）
-- 时间：2026-12-04T18:00:00Z（北京时间 2026-12-05 02:00）
-- 标签：AI工程, 调试, Python
-- 领域：可观测性与性能, AI 与机器学习, 编程语言与底层
-- 链接：https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans
-- 原题：The GradScaler implosion: how filtered-out NaN gradients became NaN weights
-- 编辑理由：深入剖析 PyTorch AMP GradScaler 在退化状态下将有限梯度变成 NaN 权重的机制，属于有调试细节和可迁移经验的 AI 工程文章。

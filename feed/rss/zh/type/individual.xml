@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>中美 LLM 如何相互借鉴</title>
+      <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</guid>
+      <pubDate>Sat, 12 Dec 2026 12:21:28 GMT</pubDate>
+      <description xml:lang="zh-CN">系统梳理中美实验室在现代 LLM 架构组件上的相互借鉴与传播路径，属于有技术深度的 AI 工程分析。
+原题：How US and Chinese LLMs Build on Each Other</description>
+      <dc:creator>Sebastian Raschka</dc:creator>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://magazine.sebastianraschka.com/feed">Sebastian Raschka</source>
+    </item>
     <item>
       <title>Dragon Labs CR-8 八通道 SDR 非常适合射频实验</title>
       <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
@@ -24,6 +37,21 @@
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
     <item>
+      <title>看 IR 其实很有用</title>
+      <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
+      <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">通过基准测试和字节码分析深入解释 Ruby 解释器与 JIT 中 == 和 equal? 的性能差异，属于可迁移的运行时与性能工程实践。
+原题：Looking at IR is good, actually</description>
+      <dc:creator>Max Bernstein</dc:creator>
+      <category>编译器与运行时</category>
+      <category>性能优化</category>
+      <category>Ruby</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://bernsteinbear.com/feed.xml">Max Bernstein</source>
+    </item>
+    <item>
       <title>形式化方法表演</title>
       <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
       <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/formal-methods-theater/</guid>
@@ -37,6 +65,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
+    </item>
+    <item>
+      <title>当你在带绑定的 XAML 属性上设置本地值时会发生什么？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 XAML 绑定与本地值交互的六种情形，并给出可操作的 ClearValue 语义差异，属于框架运行时的细节设计说明。
+原题：What happens when you set a local value on a XAML property that has a binding?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>前端工程</category>
+      <category>类型系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>地点降临节：AT&amp;T Searchlight 微波站</title>
@@ -330,52 +372,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://ocramius.github.io/atom.xml">Marco Pivetta</source>
-    </item>
-    <item>
-      <title>片段：12 月 5 日</title>
-      <link>https://martinfowler.com/fragments/2026-12-05.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
-      <pubDate>Sat, 05 Dec 2026 14:40:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽为碎片合集且夹杂非技术评论，但主要内容包含 LLM 辅助开发、测试护栏、系统一致性与 agentic engineering 的可迁移工程洞察。
-原题：Fragments: December 5</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>LLM</category>
-      <category>系统设计</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
-    </item>
-    <item>
-      <title>我们该如何处理密钥？</title>
-      <link>https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</link>
-      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</guid>
-      <pubDate>Fri, 04 Dec 2026 19:42:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 NSA 密码算法建议与 Chrome/Mozilla 证书信任策略变化，涉及密钥算法安全等级、证书链信任与迁移取舍，属于有技术深度的安全工程分析。
-原题：What do we do with keys?</description>
-      <dc:creator>Matthew Garrett</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>GradScaler 内爆：被过滤掉的 NaN 梯度如何变成 NaN 权重</title>
-      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
-      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 PyTorch AMP GradScaler 在退化状态下将有限梯度变成 NaN 权重的机制，属于有调试细节和可迁移经验的 AI 工程文章。
-原题：The GradScaler implosion: how filtered-out NaN gradients became NaN weights</description>
-      <dc:creator>Giles Thomas</dc:creator>
-      <category>AI工程</category>
-      <category>调试</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://www.gilesthomas.com/feed/rss.xml">Giles Thomas</source>
     </item>
   </channel>
 </rss>

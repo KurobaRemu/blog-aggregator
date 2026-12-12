@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用协同过滤构建推荐引擎</title>
+      <link>https://realpython.com/build-recommendation-engine-collaborative-filtering/</link>
+      <guid isPermaLink="true">https://realpython.com/build-recommendation-engine-collaborative-filtering/</guid>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解协同过滤推荐系统的原理与实现，涵盖相似度计算、矩阵分解、k-NN 调参及冷启动等工程取舍，具备可迁移的实践价值。
+原题：Build a Recommendation Engine With Collaborative Filtering</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>推荐系统</category>
+      <category>机器学习</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>十年：从一篇里程碑论文到一百万次 AI 眼底筛查</title>
       <link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
@@ -37,6 +52,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>Circuits 更新 — 2026 年 12 月</title>
+      <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
+      <guid isPermaLink="true">https://transformer-circuits.pub/2026/december-update/index.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Anthropic 可解释性团队关于自然语言自编码器改进的技术更新，包含多层级激活读取、注意力池化等具体方法细节与评测设计，属于 AI 工程研究实践。
+原题：Circuits Updates — December 2026</description>
+      <dc:creator>Transformer Circuits</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
     </item>
     <item>
       <title>用 Google Cloud TPU 训练下一代 Olmo</title>
@@ -221,34 +250,6 @@
       <category>LLM</category>
       <category>AI工程</category>
       <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>OpenAI 困惑度出现趋势断裂，但 ECI 与 MCI 等 agentic 能力指标未见此现象：模型利用多输出 token 的能力差异或可解释</title>
-      <link>https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</link>
-      <guid isPermaLink="true">https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">METR 的研究笔记，深入分析模型能力指标与困惑度趋势背离的原因，提出按 token 内与跨 token 能力拆分的量化模型，属于有技术细节的 AI 工程分析。
-原题：OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>CoRe：联合学习用于理解与生成的上下文表征</title>
-      <link>https://machinelearning.apple.com/research/core-contextual-representations</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/core-contextual-representations</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Apple 的机器学习研究论文，提出理解与生成共享同一连续表征的联合训练方法，并给出参数量、数据集、FID 与消融对比等具体工程细节，属于可迁移的 AI 工程实践。
-原题：CoRe: Jointly Learning Contextual Representations for Understanding and Generation</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>

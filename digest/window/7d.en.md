@@ -1,9 +1,65 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-11T17:42:15Z (Asia/Shanghai 2026-12-12 01:42)
-Count: 190
-snapshot_id: 1afdbdcc52d55c7a
+Generated: 2026-12-12T16:33:48Z (Asia/Shanghai 2026-12-13 00:33)
+Count: 193
+snapshot_id: 6354fae76115287a
 Editor notes are in English.
+
+## Build a Recommendation Engine With Collaborative Filtering
+- Source: Real Python (Teams)
+- Time: 2026-12-12T14:00:00Z (Asia/Shanghai 2026-12-12 22:00)
+- Tags: Recommendations, Machine Learning, Python
+- Domains: AI & Machine Learning, Languages & Systems
+- Link: https://realpython.com/build-recommendation-engine-collaborative-filtering/
+- Editor note: A thorough hands-on walkthrough of collaborative filtering that covers similarity metrics, matrix factorization, k-NN tuning, and cold-start trade-offs with practical Python code.
+
+## Pointers in Python: What's the Point?
+- Source: Real Python (Teams)
+- Time: 2026-12-12T14:00:00Z (Asia/Shanghai 2026-12-12 22:00)
+- Tags: Python, C/C++
+- Domains: Languages & Systems
+- Link: https://realpython.com/pointers-in-python/
+- Editor note: A detailed walkthrough of Python's object model, mutability, name binding, and simulating real pointers with ctypes, offering transferable insight into language internals.
+
+## How US and Chinese LLMs Build on Each Other
+- Source: Sebastian Raschka (Indie)
+- Time: 2026-12-12T12:21:28Z (Asia/Shanghai 2026-12-12 20:21)
+- Tags: LLM, AI Engineering
+- Domains: AI & Machine Learning
+- Link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
+- Editor note: A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.
+
+## Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-11T22:35:56Z (Asia/Shanghai 2026-12-12 06:35)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
+- Editor note: It quantifies how prefix caching and KV-aware routing affect TTFT and throughput using traced, replayed workloads, and turns the measurements into a practical GPU capacity model for serving LLM agents.
+
+## Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-11T21:00:00Z (Asia/Shanghai 2026-12-12 05:00)
+- Tags: AI Agent, AI Engineering, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/
+- Editor note: A detailed empirical study of multi-agent coding pipelines that exposes self-written test blind spots, reviewer rubber-stamping, and sandbox escapes, then distills concrete engineering controls like mutation gates and sealed egress.
+
+## Building an internal data science agent at Pinterest
+- Source: Pinterest Engineering (Teams)
+- Time: 2026-12-11T20:01:01Z (Asia/Shanghai 2026-12-12 04:01)
+- Tags: AI Agent, AI Engineering, LLM
+- Domains: AI & Machine Learning
+- Link: https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4
+- Editor note: Pinterest's engineering team details the six-layer architecture of an internal data science agent, covering tool-execution loops, context injection, personalization, and evaluation with concrete design trade-offs.
+
+## Practical steps to harden your cloud against machine-speed account takeover
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-11T18:20:00Z (Asia/Shanghai 2026-12-12 02:20)
+- Tags: Security, Auth & Access, AWS
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/
+- Editor note: A concrete cloud identity-hardening guide from Google Cloud's CISO that maps account-takeover risks to actionable credential and IAM controls.
 
 ## Inference in Netflix’s Model Serving: From Classical ML to LLMs
 - Source: Netflix TechBlog (Teams)
@@ -125,6 +181,14 @@ Editor notes are in English.
 - Link: https://code.blender.org/2026/12/material-lighting-nodes-eevee/
 - Editor note: A Blender developer deep dive into how EEVEE's material lighting nodes compile per-light evaluation zones and restore artistic control for NPR shading.
 
+## How do AI agents behave when facing human and AI adversaries?
+- Source: METR (Teams)
+- Time: 2026-12-11T08:00:00Z (Asia/Shanghai 2026-12-11 16:00)
+- Tags: AI Agent, Security, LLM
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://metr.org/notes/2026-12-11-agents-vs-adversaries/
+- Editor note: METR presents preliminary case studies of AI agents in adversarial settings, with concrete experimental setups and transferable observations about agent behavior.
+
 ## Next.js 16.5: updateTag vs revalidateTag for Remote Caches
 - Source: SitePoint (Teams)
 - Time: 2026-12-11T02:01:50Z (Asia/Shanghai 2026-12-11 10:01)
@@ -132,6 +196,38 @@ Editor notes are in English.
 - Domains: Backend & Architecture, Languages & Systems, Frontend & Mobile
 - Link: https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss
 - Editor note: A focused engineering comparison of updateTag versus revalidateTag semantics for remote caches in Next.js 16.5, including multi-instance verification and deployment trade-offs.
+
+## Looking at IR is good, actually
+- Source: Max Bernstein (Indie)
+- Time: 2026-12-11T00:00:00Z (date only, Asia/Shanghai 2026-12-11)
+- Tags: Compilers & Runtimes, Performance, Ruby
+- Domains: Observability & Perf, Languages & Systems
+- Link: https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss
+- Editor note: A deep dive into Ruby bytecode and JIT behavior that explains surprising benchmark results for == versus equal?, offering transferable lessons in runtime and performance engineering.
+
+## Securing Temporal cross-cluster replication with JWT
+- Source: Temporal (Teams)
+- Time: 2026-12-11T00:00:00Z (date only, Asia/Shanghai 2026-12-11)
+- Tags: Distributed Systems, Security, Go
+- Domains: Backend & Architecture, Languages & Systems, Eng & Security
+- Link: https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt
+- Editor note: A detailed engineering walkthrough of authenticating Temporal cross-cluster replication with JWTs, covering TokenProvider design, token caching and refresh trade-offs, and receiver-side validation.
+
+## The Durable Execution behind always-on agents
+- Source: Temporal (Teams)
+- Time: 2026-12-11T00:00:00Z (date only, Asia/Shanghai 2026-12-11)
+- Tags: AI Engineering, Distributed Systems, System Design
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://temporal.io/blog/the-durable-execution-behind-always-on-agents
+- Editor note: A detailed architecture piece on using durable execution to coordinate scheduling, resource management, and crash recovery for always-on AI agents, with transferable design patterns.
+
+## Circuits Updates — December 2026
+- Source: Transformer Circuits (Teams)
+- Time: 2026-12-11T00:00:00Z (date only, Asia/Shanghai 2026-12-11)
+- Tags: AI Engineering, Machine Learning, LLM
+- Domains: AI & Machine Learning
+- Link: https://transformer-circuits.pub/2026/december-update/index.html
+- Editor note: A technical research update from Anthropic's interpretability team detailing concrete improvements to natural language autoencoders, including multi-layer activation reading, attention-based pooling, and new auditing-based evaluations.
 
 ## Stop Babysitting Your AI Agent Without Going YOLO
 - Source: Auth0 (Teams)
@@ -276,6 +372,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://huggingface.co/blog/allenai/google-cloud-neurips
 - Editor note: Ai2 and Google Cloud detail the engineering of pretraining a 72.6B-parameter MoE model on TPUs, covering hardware-aware architecture co-design, JAX/MaxText stack optimization, routing fixes, and MFU gains.
+
+## What happens when you set a local value on a XAML property that has a binding?
+- Source: Raymond Chen (Indie)
+- Time: 2026-12-10T15:00:00Z (Asia/Shanghai 2026-12-10 23:00)
+- Tags: Frontend, Type Systems
+- Domains: Languages & Systems, Frontend & Mobile
+- Link: https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/
+- Editor note: A precise breakdown of how local values interact with classic and compiled XAML bindings, with a clear table of ClearValue semantics worth remembering.
 
 ## What we learned from scaling Git to 40 million repos in 3 months
 - Source: Cloudflare (Teams)
@@ -1444,83 +1548,3 @@ Editor notes are in English.
 - Domains: Frontend & Mobile
 - Link: https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss
 - Editor note: null Continue reading From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale on SitePoint .
-
-## Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python
-- Source: SitePoint (Teams)
-- Time: 2026-12-05T16:02:01Z (Asia/Shanghai 2026-12-06 00:02)
-- Tags: SQL, Python, Observability
-- Domains: Data & Storage, Observability & Perf, Languages & Systems
-- Link: https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/?utm_source=rss
-- Editor note: null Continue reading Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python on SitePoint .
-
-## Fragments: December 5
-- Source: Martin Fowler (Indie)
-- Time: 2026-12-05T14:40:00Z (Asia/Shanghai 2026-12-05 22:40)
-- Tags: LLM, System Design, AI Agent
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://martinfowler.com/fragments/2026-12-05.html
-- Editor note: I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from…
-
-## OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.
-- Source: METR (Teams)
-- Time: 2026-12-05T08:00:00Z (Asia/Shanghai 2026-12-05 16:00)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/
-- Editor note: From METR. Domain: AI & Machine Learning. Tags: AI Engineering, LLM, Machine Learning.
-
-## CoRe: Jointly Learning Contextual Representations for Understanding and Generation
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-05T00:00:00Z (date only, Asia/Shanghai 2026-12-05)
-- Tags: AI Engineering, Machine Learning, LLM
-- Domains: AI & Machine Learning
-- Link: https://machinelearning.apple.com/research/core-contextual-representations
-- Editor note: We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian…
-
-## The art of sending less: reducing mobile API payloads without breaking clients
-- Source: Grab (Teams)
-- Time: 2026-12-05T00:00:00Z (date only, Asia/Shanghai 2026-12-05)
-- Tags: API Design, Performance, Web Performance
-- Domains: Backend & Architecture, Observability & Perf, Frontend & Mobile
-- Link: https://engineering.grab.com/art-of-sending-less
-- Editor note: Introduction We handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: how much data were we sending more than once? In some merchant-menu responses, multiple items shared the same size…
-
-## Fair and adaptive admission control for multi-tenant systems
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-04T21:20:00Z (Asia/Shanghai 2026-12-05 05:20)
-- Tags: System Design, Kubernetes, Capacity & HA
-- Domains: Backend & Architecture, Infra & Cloud Native, Observability & Perf
-- Link: https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems
-- Editor note: IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...
-
-## What do we do with keys?
-- Source: Matthew Garrett (Indie)
-- Time: 2026-12-04T19:42:04Z (Asia/Shanghai 2026-12-05 03:42)
-- Tags: Security, Auth & Access, Networking
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/
-- Editor note: This week the NSA released a statement that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you want to ask questions about cryptography then you should be…
-
-## Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
-- Source: Engineering at Meta (Teams)
-- Time: 2026-12-04T18:56:54Z (Asia/Shanghai 2026-12-05 02:56)
-- Tags: Recommendations, AI Engineering, SRE
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
-- Editor note: Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for…
-
-## How to read Unity Catalog Iceberg tables on GCP
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-04T18:10:00Z (Asia/Shanghai 2026-12-05 02:10)
-- Tags: Data Engineering
-- Domains: Data & Storage
-- Link: https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp
-- Editor note: Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...
-
-## The GradScaler implosion: how filtered-out NaN gradients became NaN weights
-- Source: Giles Thomas (Indie)
-- Time: 2026-12-04T18:00:00Z (Asia/Shanghai 2026-12-05 02:00)
-- Tags: AI Engineering, Debugging, Python
-- Domains: Observability & Perf, AI & Machine Learning, Languages & Systems
-- Link: https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans
-- Editor note: From Giles Thomas. Domain: Observability & Perf, AI & Machine Learning, Languages & Systems. Tags: AI Engineering, Debugging, Python.

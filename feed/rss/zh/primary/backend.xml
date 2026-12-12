@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -83,6 +83,37 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>使用 JWT 保护 Temporal 跨集群复制</title>
+      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
+      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 Temporal 跨集群复制使用 JWT 认证的架构设计、TokenProvider 实现细节与令牌缓存刷新等工程取舍，具备可迁移的实践经验。
+原题：Securing Temporal cross-cluster replication with JWT</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>分布式系统</category>
+      <category>安全</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>常驻 Agent 背后的持久化执行</title>
+      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解 Temporal Durable Execution 如何支撑常驻 AI Agent 的调度、资源管理与故障恢复，包含架构取舍与可迁移的工程模式。
+原题：The Durable Execution behind always-on agents</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>AI工程</category>
+      <category>分布式系统</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
     <item>
       <title>PB 级流式复制：从 Amazon S3 到 Hugging Face Buckets</title>
@@ -716,53 +747,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>片段：12 月 5 日</title>
-      <link>https://martinfowler.com/fragments/2026-12-05.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
-      <pubDate>Sat, 05 Dec 2026 14:40:00 GMT</pubDate>
-      <description xml:lang="zh-CN">虽为碎片合集且夹杂非技术评论，但主要内容包含 LLM 辅助开发、测试护栏、系统一致性与 agentic engineering 的可迁移工程洞察。
-原题：Fragments: December 5</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>LLM</category>
-      <category>系统设计</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
-    </item>
-    <item>
-      <title>少发送的艺术：在不破坏客户端的前提下缩减移动端 API 载荷</title>
-      <link>https://engineering.grab.com/art-of-sending-less</link>
-      <guid isPermaLink="true">https://engineering.grab.com/art-of-sending-less</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于生产流量分析，深入说明了 API 响应归一化、客户端兼容重建与回退机制，属于有可迁移经验的移动端性能优化工程文章。
-原题：The art of sending less: reducing mobile API payloads without breaking clients</description>
-      <dc:creator>Grab</dc:creator>
-      <category>API设计</category>
-      <category>性能优化</category>
-      <category>Web性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>面向多租户系统的公平自适应准入控制</title>
-      <link>https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</guid>
-      <pubDate>Fri, 04 Dec 2026 21:20:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解多租户 RPC 框架中的自适应准入控制设计、公平性与过载保护，并给出生产事故数据。
-原题：Fair and adaptive admission control for multi-tenant systems</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>系统设计</category>
-      <category>Kubernetes</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

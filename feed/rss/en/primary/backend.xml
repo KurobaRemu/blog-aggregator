@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -78,6 +78,35 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>Securing Temporal cross-cluster replication with JWT</title>
+      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
+      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of authenticating Temporal cross-cluster replication with JWTs, covering TokenProvider design, token caching and refresh trade-offs, and receiver-side validation.</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Security</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>The Durable Execution behind always-on agents</title>
+      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture piece on using durable execution to coordinate scheduling, resource management, and crash recovery for always-on AI agents, with transferable design patterns.</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>AI Engineering</category>
+      <category>Distributed Systems</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
     <item>
       <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
@@ -670,50 +699,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>Fragments: December 5</title>
-      <link>https://martinfowler.com/fragments/2026-12-05.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
-      <pubDate>Sat, 05 Dec 2026 14:40:00 GMT</pubDate>
-      <description xml:lang="en">I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from…</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>LLM</category>
-      <category>System Design</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
-    </item>
-    <item>
-      <title>The art of sending less: reducing mobile API payloads without breaking clients</title>
-      <link>https://engineering.grab.com/art-of-sending-less</link>
-      <guid isPermaLink="true">https://engineering.grab.com/art-of-sending-less</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Introduction We handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: how much data were we sending more than once? In some merchant-menu responses, multiple items shared the same size…</description>
-      <dc:creator>Grab</dc:creator>
-      <category>API Design</category>
-      <category>Performance</category>
-      <category>Web Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>Fair and adaptive admission control for multi-tenant systems</title>
-      <link>https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems</guid>
-      <pubDate>Fri, 04 Dec 2026 21:20:00 GMT</pubDate>
-      <description xml:lang="en">IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>System Design</category>
-      <category>Kubernetes</category>
-      <category>Capacity &amp; HA</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

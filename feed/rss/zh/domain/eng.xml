@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>设计更好的循环：为多智能体编码构建可靠的护栏</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">基于1300余次评分运行与90次安全模拟，深入剖析多智能体编码中自测失效、评审橡皮图章与沙箱逃逸等真实故障，并给出变异测试门禁、网络出口封禁等可迁移的工程控制手段。
+原题：Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>加固云环境抵御机器速度账户接管的实用步骤</title>
+      <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:20:00 GMT</pubDate>
+      <description xml:lang="zh-CN">来自 Google Cloud CISO 的云安全加固实践指南，围绕账户接管风险给出具体可落地的身份与凭据控制措施，具备工程细节和可迁移性。
+原题：Practical steps to harden your cloud against machine-speed account takeover</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>十年：从一篇里程碑论文到一百万次 AI 眼底筛查</title>
       <link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
@@ -144,6 +174,37 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>AI Agent 面对人类与 AI 对手时会如何行动？</title>
+      <link>https://metr.org/notes/2026-12-11-agents-vs-adversaries/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-11-agents-vs-adversaries/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">METR 对 AI Agent 在对抗性场景（资源争夺、社交欺骗、注入攻击）中的行为进行了初步案例研究，包含具体实验设置与可迁移的工程观察。
+原题：How do AI agents behave when facing human and AI adversaries?</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>使用 JWT 保护 Temporal 跨集群复制</title>
+      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
+      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 Temporal 跨集群复制使用 JWT 认证的架构设计、TokenProvider 实现细节与令牌缓存刷新等工程取舍，具备可迁移的实践经验。
+原题：Securing Temporal cross-cluster replication with JWT</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>分布式系统</category>
+      <category>安全</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
     <item>
       <title>别再盯着你的 AI Agent，也别直接放飞：构建 Claude Code 式自动模式</title>
@@ -1036,21 +1097,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://ocramius.github.io/atom.xml">Marco Pivetta</source>
-    </item>
-    <item>
-      <title>我们该如何处理密钥？</title>
-      <link>https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</link>
-      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/</guid>
-      <pubDate>Fri, 04 Dec 2026 19:42:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 NSA 密码算法建议与 Chrome/Mozilla 证书信任策略变化，涉及密钥算法安全等级、证书链信任与迁移取舍，属于有技术深度的安全工程分析。
-原题：What do we do with keys?</description>
-      <dc:creator>Matthew Garrett</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
     </item>
   </channel>
 </rss>
