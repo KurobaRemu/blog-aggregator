@@ -4,9 +4,54 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-12T16:33:48Z</updated>
+  <updated>2026-12-13T15:36:05Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects</title>
+    <link href="https://realpython.com/fast-flexible-pandas/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/fast-flexible-pandas/</id>
+    <published>2026-12-13T14:00:00Z</published>
+    <updated>2026-12-13T14:00:00Z</updated>
+    <summary xml:lang="en">A hands-on benchmark comparing pandas idioms for row-wise versus vectorized processing, with clear explanations of why each approach performs differently.</summary>
+    <content type="text" xml:lang="en">A hands-on benchmark comparing pandas idioms for row-wise versus vectorized processing, with clear explanations of why each approach performs differently.</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Performance"/>
+    <category term="Python"/>
+    <category term="Data Engineering"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Formal Methods in Practice: Catching a Concurrency Bug with P</title>
+    <link href="https://goteleport.com/blog/verifying-program-correctness/" rel="alternate" type="text/html"/>
+    <id>https://goteleport.com/blog/verifying-program-correctness/</id>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of modeling Teleport&apos;s event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of modeling Teleport&apos;s event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.</content>
+    <author><name>Teleport</name><uri>https://goteleport.com/blog/</uri></author>
+    <category term="Concurrency"/>
+    <category term="Debugging"/>
+    <category term="Distributed Systems"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
+    <link href="https://www.langchain.com/blog/second-frontier-of-intelligence" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/second-frontier-of-intelligence</id>
+    <published>2026-12-12T18:37:13Z</published>
+    <updated>2026-12-12T18:37:13Z</updated>
+    <summary xml:lang="en">A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Build a Recommendation Engine With Collaborative Filtering</title>
     <link href="https://realpython.com/build-recommendation-engine-collaborative-filtering/" rel="alternate" type="text/html"/>
@@ -46,6 +91,22 @@
     <author><name>Sebastian Raschka</name><uri>https://magazine.sebastianraschka.com/</uri></author>
     <category term="LLM"/>
     <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Debugging Routers</title>
+    <link href="https://lucumr.pocoo.org/2026/12/12/debugging-routers/" rel="alternate" type="text/html"/>
+    <id>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</id>
+    <published>2026-12-12T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary xml:lang="en">A hands-on debugging account of using an AI agent to troubleshoot a home router and IPv6 setup, with transferable details like USB tethering network priority and hidden form fields causing 500 errors.</summary>
+    <content type="text" xml:lang="en">A hands-on debugging account of using an AI agent to troubleshoot a home router and IPv6 setup, with transferable details like USB tethering network priority and hidden form fields causing 500 errors.</content>
+    <author><name>Armin Ronacher</name><uri>https://lucumr.pocoo.org/</uri></author>
+    <category term="Debugging"/>
+    <category term="Networking"/>
+    <category term="AI Agent"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -2738,148 +2799,5 @@
     <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>The Factory Method Pattern and Its Implementation in Python</title>
-    <link href="https://realpython.com/factory-method-python/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/factory-method-python/</id>
-    <published>2026-12-06T14:00:00Z</published>
-    <updated>2026-12-06T14:00:00Z</updated>
-    <summary xml:lang="en">Use the Python factory pattern to decouple object creation from your code. Learn Factory Method&apos;s components, when to use it, and how to refactor.</summary>
-    <content type="text" xml:lang="en">Use the Python factory pattern to decouple object creation from your code. Learn Factory Method&apos;s components, when to use it, and how to refactor.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Software Engineering"/>
-    <category term="Python"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Pythonic Data Cleaning With pandas and NumPy</title>
-    <link href="https://realpython.com/python-data-cleaning-numpy-pandas/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-data-cleaning-numpy-pandas/</id>
-    <published>2026-12-06T14:00:00Z</published>
-    <updated>2026-12-06T14:00:00Z</updated>
-    <summary xml:lang="en">Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy.</summary>
-    <content type="text" xml:lang="en">Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Data Engineering"/>
-    <category term="Python"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Common Python Data Structures (Guide)</title>
-    <link href="https://realpython.com/python-data-structures/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-data-structures/</id>
-    <published>2026-12-06T14:00:00Z</published>
-    <updated>2026-12-06T14:00:00Z</updated>
-    <summary xml:lang="en">Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.</summary>
-    <content type="text" xml:lang="en">Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="Software Engineering"/>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Fourier Transforms With scipy.fft: Python Signal Processing</title>
-    <link href="https://realpython.com/python-scipy-fft/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-scipy-fft/</id>
-    <published>2026-12-06T14:00:00Z</published>
-    <updated>2026-12-06T14:00:00Z</updated>
-    <summary xml:lang="en">Learn how to use Python&apos;s scipy.fft module to apply the Fourier transform, view a signal&apos;s frequency spectrum, and filter out unwanted noise.</summary>
-    <content type="text" xml:lang="en">Learn how to use Python&apos;s scipy.fft module to apply the Fourier transform, view a signal&apos;s frequency spectrum, and filter out unwanted noise.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Stream Processing"/>
-    <category term="Software Engineering"/>
-    <category term="Python"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Thinking Recursively in Python</title>
-    <link href="https://realpython.com/python-thinking-recursively/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-thinking-recursively/</id>
-    <published>2026-12-06T14:00:00Z</published>
-    <updated>2026-12-06T14:00:00Z</updated>
-    <summary xml:lang="en">Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits.</summary>
-    <content type="text" xml:lang="en">Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="Functional Programming"/>
-    <category term="Software Engineering"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python Timer Functions: Three Ways to Monitor Your Code</title>
-    <link href="https://realpython.com/python-timer/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-timer/</id>
-    <published>2026-12-06T14:00:00Z</published>
-    <updated>2026-12-06T14:00:00Z</updated>
-    <summary xml:lang="en">Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.</summary>
-    <content type="text" xml:lang="en">Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Goldilocks and Elliptic Curve Cryptography</title>
-    <link href="https://www.johndcook.com/blog/2026/12/06/ed448/" rel="alternate" type="text/html"/>
-    <id>https://www.johndcook.com/blog/2026/12/06/ed448/</id>
-    <published>2026-12-06T13:49:36Z</published>
-    <updated>2026-12-06T13:49:36Z</updated>
-    <summary xml:lang="en">Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most elliptic curves currently used […] The…</summary>
-    <content type="text" xml:lang="en">Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most elliptic curves currently used […] The…</content>
-    <author><name>John D. Cook</name><uri>https://www.johndcook.com/blog/</uri></author>
-    <category term="Security"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Fixing a Bug with Formal Methods and Property-Based Testing</title>
-    <link href="https://goteleport.com/blog/formal-methods-property-based-testing-p-language/" rel="alternate" type="text/html"/>
-    <id>https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</id>
-    <published>2026-12-06T00:00:00Z</published>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary xml:lang="en">How Teleport used formal methods and the P language to find and fix a concurrency bug, then prevented regressions with property-based testing in Go.</summary>
-    <content type="text" xml:lang="en">How Teleport used formal methods and the P language to find and fix a concurrency bug, then prevented regressions with property-based testing in Go.</content>
-    <author><name>Teleport</name><uri>https://goteleport.com/blog/</uri></author>
-    <category term="Debugging"/>
-    <category term="Testing"/>
-    <category term="Concurrency"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>An Identity Provider with Nixos and Nix Flakes</title>
-    <link href="https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/" rel="alternate" type="text/html"/>
-    <id>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</id>
-    <published>2026-12-06T00:00:00Z</published>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary xml:lang="en">From Marco Pivetta. Domain: Infra &amp; Cloud Native, Eng &amp; Security. Tags: Platform Engineering, Security, Linux.</summary>
-    <content type="text" xml:lang="en">From Marco Pivetta. Domain: Infra &amp; Cloud Native, Eng &amp; Security. Tags: Platform Engineering, Security, Linux.</content>
-    <author><name>Marco Pivetta</name><uri>http://ocramius.github.io/</uri></author>
-    <category term="Platform Engineering"/>
-    <category term="Security"/>
-    <category term="Linux"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale</title>
-    <link href="https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss</id>
-    <published>2026-12-05T20:06:03Z</published>
-    <updated>2026-12-05T20:06:03Z</updated>
-    <summary xml:lang="en">null Continue reading From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale on SitePoint .</summary>
-    <content type="text" xml:lang="en">null Continue reading From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale on SitePoint .</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="Frontend"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

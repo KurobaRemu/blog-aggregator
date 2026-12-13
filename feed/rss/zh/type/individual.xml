@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -20,6 +20,22 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://magazine.sebastianraschka.com/feed">Sebastian Raschka</source>
+    </item>
+    <item>
+      <title>调试路由器</title>
+      <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/12/debugging-routers/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者用 AI Agent 排查家用路由器与 IPv6 配置的真实调试记录，包含 USB 网络优先级、隐藏表单字段导致 500 等可迁移的排障细节。
+原题：Debugging Routers</description>
+      <dc:creator>Armin Ronacher</dc:creator>
+      <category>调试</category>
+      <category>网络与协议</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
     </item>
     <item>
       <title>Dragon Labs CR-8 八通道 SDR 非常适合射频实验</title>
@@ -345,33 +361,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
-    </item>
-    <item>
-      <title>Goldilocks 与椭圆曲线密码学</title>
-      <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
-      <pubDate>Sun, 06 Dec 2026 13:49:36 GMT</pubDate>
-      <description xml:lang="zh-CN">文章围绕椭圆曲线密码学中曲线选型的工程取舍展开，讨论了安全强度、性能、实现安全性与后门风险，属于有技术深度的安全分析。
-原题：Goldilocks and Elliptic Curve Cryptography</description>
-      <dc:creator>John D. Cook</dc:creator>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>用 NixOS 与 Nix Flakes 构建身份提供者</title>
-      <link>https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</link>
-      <guid isPermaLink="true">https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 NixOS 与 Nix Flakes 自建身份提供者的架构选型、安全取舍与可复现部署实践，具备可迁移的工程细节。
-原题：An Identity Provider with Nixos and Nix Flakes</description>
-      <dc:creator>Marco Pivetta</dc:creator>
-      <category>平台工程</category>
-      <category>安全</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://ocramius.github.io/atom.xml">Marco Pivetta</source>
     </item>
   </channel>
 </rss>

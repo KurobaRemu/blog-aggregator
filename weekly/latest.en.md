@@ -1,9 +1,33 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-12T16:33:48Z (Asia/Shanghai 2026-12-13 00:33)
-Count: 193
-snapshot_id: 6354fae76115287a
+Generated: 2026-12-13T15:36:05Z (Asia/Shanghai 2026-12-13 23:36)
+Count: 187
+snapshot_id: 198d4e9ebcde2d67
 Editor notes are in English.
+
+## Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects
+- Source: Real Python (Teams)
+- Time: 2026-12-13T14:00:00Z (Asia/Shanghai 2026-12-13 22:00)
+- Tags: Performance, Python, Data Engineering
+- Domains: Data & Storage, Observability & Perf, Languages & Systems
+- Link: https://realpython.com/fast-flexible-pandas/
+- Editor note: A hands-on benchmark comparing pandas idioms for row-wise versus vectorized processing, with clear explanations of why each approach performs differently.
+
+## Formal Methods in Practice: Catching a Concurrency Bug with P
+- Source: Teleport (Teams)
+- Time: 2026-12-13T00:00:00Z (date only, Asia/Shanghai 2026-12-13)
+- Tags: Concurrency, Debugging, Distributed Systems
+- Domains: Backend & Architecture, Observability & Perf
+- Link: https://goteleport.com/blog/verifying-program-correctness/
+- Editor note: A detailed engineering account of modeling Teleport's event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.
+
+## What It Actually Takes to Build on the Second Frontier of Intelligence
+- Source: LangChain (Teams)
+- Time: 2026-12-12T18:37:13Z (Asia/Shanghai 2026-12-13 02:37)
+- Tags: AI Agent, LLM, AI Engineering
+- Domains: AI & Machine Learning
+- Link: https://www.langchain.com/blog/second-frontier-of-intelligence
+- Editor note: A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.
 
 ## Build a Recommendation Engine With Collaborative Filtering
 - Source: Real Python (Teams)
@@ -28,6 +52,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
 - Editor note: A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.
+
+## Debugging Routers
+- Source: Armin Ronacher (Indie)
+- Time: 2026-12-12T00:00:00Z (date only, Asia/Shanghai 2026-12-12)
+- Tags: Debugging, Networking, AI Agent
+- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
+- Link: https://lucumr.pocoo.org/2026/12/12/debugging-routers/
+- Editor note: A hands-on debugging account of using an AI agent to troubleshoot a home router and IPv6 setup, with transferable details like USB tethering network priority and hidden form fields causing 500 errors.
 
 ## Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
 - Source: NVIDIA Developer (Teams)
@@ -1468,83 +1500,3 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
 - Link: https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/
 - Editor note: PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more
-
-## The Factory Method Pattern and Its Implementation in Python
-- Source: Real Python (Teams)
-- Time: 2026-12-06T14:00:00Z (Asia/Shanghai 2026-12-06 22:00)
-- Tags: Software Engineering, Python
-- Domains: Languages & Systems, Eng & Security
-- Link: https://realpython.com/factory-method-python/
-- Editor note: Use the Python factory pattern to decouple object creation from your code. Learn Factory Method's components, when to use it, and how to refactor.
-
-## Pythonic Data Cleaning With pandas and NumPy
-- Source: Real Python (Teams)
-- Time: 2026-12-06T14:00:00Z (Asia/Shanghai 2026-12-06 22:00)
-- Tags: Data Engineering, Python
-- Domains: Data & Storage, Languages & Systems
-- Link: https://realpython.com/python-data-cleaning-numpy-pandas/
-- Editor note: Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy.
-
-## Common Python Data Structures (Guide)
-- Source: Real Python (Teams)
-- Time: 2026-12-06T14:00:00Z (Asia/Shanghai 2026-12-06 22:00)
-- Tags: Python, Software Engineering, Compilers & Runtimes
-- Domains: Languages & Systems, Eng & Security
-- Link: https://realpython.com/python-data-structures/
-- Editor note: Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.
-
-## Fourier Transforms With scipy.fft: Python Signal Processing
-- Source: Real Python (Teams)
-- Time: 2026-12-06T14:00:00Z (Asia/Shanghai 2026-12-06 22:00)
-- Tags: Stream Processing, Software Engineering, Python
-- Domains: Data & Storage, Languages & Systems, Eng & Security
-- Link: https://realpython.com/python-scipy-fft/
-- Editor note: Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise.
-
-## Thinking Recursively in Python
-- Source: Real Python (Teams)
-- Time: 2026-12-06T14:00:00Z (Asia/Shanghai 2026-12-06 22:00)
-- Tags: Python, Functional Programming, Software Engineering
-- Domains: Languages & Systems, Eng & Security
-- Link: https://realpython.com/python-thinking-recursively/
-- Editor note: Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits.
-
-## Python Timer Functions: Three Ways to Monitor Your Code
-- Source: Real Python (Teams)
-- Time: 2026-12-06T14:00:00Z (Asia/Shanghai 2026-12-06 22:00)
-- Tags: Python, Performance
-- Domains: Observability & Perf, Languages & Systems
-- Link: https://realpython.com/python-timer/
-- Editor note: Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.
-
-## Goldilocks and Elliptic Curve Cryptography
-- Source: John D. Cook (Indie)
-- Time: 2026-12-06T13:49:36Z (Asia/Shanghai 2026-12-06 21:49)
-- Tags: Security
-- Domains: Eng & Security
-- Link: https://www.johndcook.com/blog/2026/12/06/ed448/
-- Editor note: Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most elliptic curves currently used […] The…
-
-## Fixing a Bug with Formal Methods and Property-Based Testing
-- Source: Teleport (Teams)
-- Time: 2026-12-06T00:00:00Z (date only, Asia/Shanghai 2026-12-06)
-- Tags: Debugging, Testing, Concurrency
-- Domains: Backend & Architecture, Observability & Perf, Eng & Security
-- Link: https://goteleport.com/blog/formal-methods-property-based-testing-p-language/
-- Editor note: How Teleport used formal methods and the P language to find and fix a concurrency bug, then prevented regressions with property-based testing in Go.
-
-## An Identity Provider with Nixos and Nix Flakes
-- Source: Marco Pivetta (Indie)
-- Time: 2026-12-06T00:00:00Z (date only, Asia/Shanghai 2026-12-06)
-- Tags: Platform Engineering, Security, Linux
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/
-- Editor note: From Marco Pivetta. Domain: Infra & Cloud Native, Eng & Security. Tags: Platform Engineering, Security, Linux.
-
-## From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale
-- Source: SitePoint (Teams)
-- Time: 2026-12-05T20:06:03Z (Asia/Shanghai 2026-12-06 04:06)
-- Tags: Frontend
-- Domains: Frontend & Mobile
-- Link: https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss
-- Editor note: null Continue reading From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale on SitePoint .

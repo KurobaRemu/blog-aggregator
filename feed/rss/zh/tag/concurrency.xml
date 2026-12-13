@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:33:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/concurrency.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>形式化方法的实践：用 P 语言捕获并发缺陷</title>
+      <link>https://goteleport.com/blog/verifying-program-correctness/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/verifying-program-correctness/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章用 P 语言对 Teleport 事件处理器建模，复现并定位了一个并发许可泄漏缺陷，包含完整的安全性与活性属性定义和模型检查过程，属于可迁移的形式化方法与并发调试实践。
+原题：Formal Methods in Practice: Catching a Concurrency Bug with P</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>并发编程</category>
+      <category>调试</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
+    </item>
     <item>
       <title>微服务中的消息传递：Apache Kafka 入门指南</title>
       <link>https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</link>
@@ -65,22 +80,6 @@
       <category>系统设计</category>
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>用形式化方法与属性测试修复一个 Bug</title>
-      <link>https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/formal-methods-property-based-testing-p-language/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章用 P 语言形式化建模并发 bug，并结合 Go 属性测试防止回归，属于有深入技术细节的调试与测试工程实践。
-原题：Fixing a Bug with Formal Methods and Property-Based Testing</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>调试</category>
-      <category>测试工程</category>
-      <category>并发编程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,35 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-12T16:33:48Z（北京时间 2026-12-13 00:33）
-篇数：193
-snapshot_id：6354fae76115287a
+生成时间：2026-12-13T15:36:05Z（北京时间 2026-12-13 23:36）
+篇数：187
+snapshot_id：198d4e9ebcde2d67
+
+## 快速、灵活、简单、直观：如何加速你的 pandas 项目
+- 来源：Real Python（公司团队）
+- 时间：2026-12-13T14:00:00Z（北京时间 2026-12-13 22:00）
+- 标签：性能优化, Python, 数据工程
+- 领域：数据与存储, 可观测性与性能, 编程语言与底层
+- 链接：https://realpython.com/fast-flexible-pandas/
+- 原题：Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects
+- 编辑理由：文章通过同一数据集实测对比 pandas 多种写法（向量化、itertuples、apply、isin、NumPy、HDFStore）的性能差异，并解释底层 C/NumPy 原理，属于可迁移的性能优化实践。
+
+## 形式化方法的实践：用 P 语言捕获并发缺陷
+- 来源：Teleport（公司团队）
+- 时间：2026-12-13T00:00:00Z（仅日期，北京时间 2026-12-13）
+- 标签：并发编程, 调试, 分布式系统
+- 领域：后端与架构, 可观测性与性能
+- 链接：https://goteleport.com/blog/verifying-program-correctness/
+- 原题：Formal Methods in Practice: Catching a Concurrency Bug with P
+- 编辑理由：文章用 P 语言对 Teleport 事件处理器建模，复现并定位了一个并发许可泄漏缺陷，包含完整的安全性与活性属性定义和模型检查过程，属于可迁移的形式化方法与并发调试实践。
+
+## 构建第二智能前沿究竟需要什么
+- 来源：LangChain（公司团队）
+- 时间：2026-12-12T18:37:13Z（北京时间 2026-12-13 02:37）
+- 标签：AI Agent, LLM, AI工程
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/second-frontier-of-intelligence
+- 原题：What It Actually Takes to Build on the Second Frontier of Intelligence
+- 编辑理由：LangChain 团队以内部通用 Agent Robin 为例，详细说明了如何基于生产 trace 构建在线评估、按任务难度做模型路由，并将单线程平均成本降低 42% 的工程实践。
 
 ## 用协同过滤构建推荐引擎
 - 来源：Real Python（公司团队）
@@ -30,6 +57,15 @@ snapshot_id：6354fae76115287a
 - 链接：https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
 - 原题：How US and Chinese LLMs Build on Each Other
 - 编辑理由：系统梳理中美实验室在现代 LLM 架构组件上的相互借鉴与传播路径，属于有技术深度的 AI 工程分析。
+
+## 调试路由器
+- 来源：Armin Ronacher（个人博客）
+- 时间：2026-12-12T00:00:00Z（仅日期，北京时间 2026-12-12）
+- 标签：调试, 网络与协议, AI Agent
+- 领域：基础设施与云原生, 可观测性与性能, AI 与机器学习
+- 链接：https://lucumr.pocoo.org/2026/12/12/debugging-routers/
+- 原题：Debugging Routers
+- 编辑理由：作者用 AI Agent 排查家用路由器与 IPv6 配置的真实调试记录，包含 USB 网络优先级、隐藏表单字段导致 500 等可迁移的排障细节。
 
 ## 同时服务更多顾客：用 NVIDIA Nemotron 扩展零售 AI 助手
 - 来源：NVIDIA Developer（公司团队）
@@ -1649,93 +1685,3 @@ snapshot_id：6354fae76115287a
 - 链接：https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/
 - 原题：The Clock Starts Before Day Zero
 - 编辑理由：以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。
-
-## 工厂方法模式及其在 Python 中的实现
-- 来源：Real Python（公司团队）
-- 时间：2026-12-06T14:00:00Z（北京时间 2026-12-06 22:00）
-- 标签：软件工程, Python
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/factory-method-python/
-- 原题：The Factory Method Pattern and Its Implementation in Python
-- 编辑理由：文章讲解 Python 中工厂方法模式的组件、适用场景与重构实践，属于有可迁移价值的软件设计工程内容。
-
-## 使用 pandas 和 NumPy 进行 Python 风格的数据清洗
-- 来源：Real Python（公司团队）
-- 时间：2026-12-06T14:00:00Z（北京时间 2026-12-06 22:00）
-- 标签：数据工程, Python
-- 领域：数据与存储, 编程语言与底层
-- 链接：https://realpython.com/python-data-cleaning-numpy-pandas/
-- 原题：Pythonic Data Cleaning With pandas and NumPy
-- 编辑理由：介绍用 pandas 和 NumPy 处理缺失值、整理列和重塑数据集，属于可迁移的数据处理实践。
-
-## 常见 Python 数据结构（指南）
-- 来源：Real Python（公司团队）
-- 时间：2026-12-06T14:00:00Z（北京时间 2026-12-06 22:00）
-- 标签：Python, 软件工程, 编译器与运行时
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-data-structures/
-- 原题：Common Python Data Structures (Guide)
-- 编辑理由：系统梳理 Python 标准库数据结构及适用场景，包含工程中有用的选型取舍。
-
-## 使用 scipy.fft 进行傅里叶变换：Python 信号处理
-- 来源：Real Python（公司团队）
-- 时间：2026-12-06T14:00:00Z（北京时间 2026-12-06 22:00）
-- 标签：流处理, 软件工程, Python
-- 领域：数据与存储, 编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-scipy-fft/
-- 原题：Fourier Transforms With scipy.fft: Python Signal Processing
-- 编辑理由：文章围绕 scipy.fft 的傅里叶变换、频谱分析和噪声过滤展开，属于有实际迁移价值的 Python 信号处理技术教程。
-
-## Python 中的递归思维
-- 来源：Real Python（公司团队）
-- 时间：2026-12-06T14:00:00Z（北京时间 2026-12-06 22:00）
-- 标签：Python, 函数式编程, 软件工程
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-thinking-recursively/
-- 原题：Thinking Recursively in Python
-- 编辑理由：文章围绕 Python 递归函数、递归数据结构及适用场景展开，属于有可迁移价值的技术基础与实践分析。
-
-## Python 计时函数：监控代码的三种方式
-- 来源：Real Python（公司团队）
-- 时间：2026-12-06T14:00:00Z（北京时间 2026-12-06 22:00）
-- 标签：Python, 性能优化
-- 领域：可观测性与性能, 编程语言与底层
-- 链接：https://realpython.com/python-timer/
-- 原题：Python Timer Functions: Three Ways to Monitor Your Code
-- 编辑理由：介绍用类、上下文管理器和装饰器实现代码计时，属于可迁移的 Python 性能测量实践。
-
-## Goldilocks 与椭圆曲线密码学
-- 来源：John D. Cook（个人博客）
-- 时间：2026-12-06T13:49:36Z（北京时间 2026-12-06 21:49）
-- 标签：安全
-- 领域：工程效能与安全
-- 链接：https://www.johndcook.com/blog/2026/12/06/ed448/
-- 原题：Goldilocks and Elliptic Curve Cryptography
-- 编辑理由：文章围绕椭圆曲线密码学中曲线选型的工程取舍展开，讨论了安全强度、性能、实现安全性与后门风险，属于有技术深度的安全分析。
-
-## 用形式化方法与属性测试修复一个 Bug
-- 来源：Teleport（公司团队）
-- 时间：2026-12-06T00:00:00Z（仅日期，北京时间 2026-12-06）
-- 标签：调试, 测试工程, 并发编程
-- 领域：后端与架构, 可观测性与性能, 工程效能与安全
-- 链接：https://goteleport.com/blog/formal-methods-property-based-testing-p-language/
-- 原题：Fixing a Bug with Formal Methods and Property-Based Testing
-- 编辑理由：文章用 P 语言形式化建模并发 bug，并结合 Go 属性测试防止回归，属于有深入技术细节的调试与测试工程实践。
-
-## 用 NixOS 与 Nix Flakes 构建身份提供者
-- 来源：Marco Pivetta（个人博客）
-- 时间：2026-12-06T00:00:00Z（仅日期，北京时间 2026-12-06）
-- 标签：平台工程, 安全, Linux
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/
-- 原题：An Identity Provider with Nixos and Nix Flakes
-- 编辑理由：文章详细记录了用 NixOS 与 Nix Flakes 自建身份提供者的架构选型、安全取舍与可复现部署实践，具备可迁移的工程细节。
-
-## 从 Figma 到生产环境：大规模构建符合 WCAG 的设计系统组件
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-05T20:06:03Z（北京时间 2026-12-06 04:06）
-- 标签：前端工程
-- 领域：前端与客户端
-- 链接：https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss
-- 原题：From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale
-- 编辑理由：文章主题聚焦从 Figma 到生产的 WCAG 合规组件工程化，属于前端无障碍与设计系统实践，非营销内容。
