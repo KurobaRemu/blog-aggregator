@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/platform-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>可编程流保护现已正式可用</title>
+      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在边缘网络运行客户自定义 eBPF 程序进行 UDP DDoS 防护的架构、静态验证器与运行时隔离设计，属于有技术细节的工程实践。
+原题：Programmable Flow Protection is now generally available</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>截止日期之前：Cloudflare 如何升级你域名的密码学</title>
       <link>https://blog.cloudflare.com/pq-your-domain/</link>
@@ -81,20 +96,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>将全球 GPU 算力编织成一张网络</title>
-      <link>https://www.primeintellect.ai/blog/prime-edge</link>
-      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了跨云 GPU 集群组网的工程取舍，涵盖反向隧道、无状态对称拓扑、预热连接与流量调度等架构细节，属于可迁移的基础设施设计经验。
-原题：Wiring Global GPU Compute Into One Fabric</description>
-      <dc:creator>Prime Intellect</dc:creator>
-      <category>网络与协议</category>
-      <category>分布式系统</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
     </item>
   </channel>
 </rss>

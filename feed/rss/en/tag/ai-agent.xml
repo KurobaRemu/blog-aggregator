@@ -5,9 +5,68 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why “fast wrong answers” break autonomous AI — and the right approach to fix it</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="en">It examines why stale cached data breaks multi-step autonomous agents and lays out concrete architectural trade-offs for balancing sub-second latency with provable data freshness, grounded in a real Formula E deployment.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Databases</category>
+      <category>Caching</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Build a software factory for your growth experiments</title>
+      <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
+      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a multi-agent orchestration architecture with sandboxed execution, gated YAML workflows, and Postgres-backed state, plus concrete statistical rules for funnel anomaly detection, making it a transferable AI engineering practice.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>The SD card that was empty... except it wasn&apos;t</title>
+      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
+      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
+      <description xml:lang="en">A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.</description>
+      <dc:creator>Luciano Mammino</dc:creator>
+      <category>Debugging</category>
+      <category>Linux</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
+    </item>
+    <item>
+      <title>How to Turn Agents into UI Experts with Chromatic</title>
+      <link>https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:31:46 GMT</pubDate>
+      <description xml:lang="en">A concrete walkthrough of giving coding agents a self-verifying UI loop with Storybook and the Chromatic MCP, covering visual, accessibility, and interaction checks across themes, viewports, and states.</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category>Frontend</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
     <item>
       <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
       <link>https://www.langchain.com/blog/second-frontier-of-intelligence</link>
@@ -49,6 +108,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Building an internal data science agent at Pinterest</title>
+      <link>https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2</link>
+      <guid isPermaLink="true">https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2</guid>
+      <pubDate>Fri, 11 Dec 2026 20:01:01 GMT</pubDate>
+      <description xml:lang="en">Pinterest details the six-layer architecture of its internal data science agent, covering tool execution loops, organizational context injection, personalization, and evaluation with concrete guardrails and design trade-offs.</description>
+      <dc:creator>Pinterest</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
     </item>
     <item>
       <title>Building an internal data science agent at Pinterest</title>
@@ -618,35 +691,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>The unreasonable effectiveness of ticketing systems for agents</title>
-      <link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
-      <pubDate>Mon, 07 Dec 2026 12:25:44 GMT</pubDate>
-      <description xml:lang="en">Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>System Design</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>What we learned running Cognee&apos;s agent memory on Turso</title>
-      <link>https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso</link>
-      <guid isPermaLink="true">https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">All four of Cognee&apos;s stores now run on Turso Database, the open-source Rust rewrite of SQLite, with one database file per dataset. Here&apos;s how it works, and the engine limits we found and retested on 0.8 and 0.9.</description>
-      <dc:creator>Turso</dc:creator>
-      <category>Databases</category>
-      <category>AI Agent</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://turso.tech/blog/feed.xml">Turso</source>
     </item>
   </channel>
 </rss>

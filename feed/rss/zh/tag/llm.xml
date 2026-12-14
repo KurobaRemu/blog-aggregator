@@ -5,9 +5,54 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 Jev 做决策：用 Fake 和真实样例测试 AI 规则</title>
+      <link>https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章具体讲解了如何用 fake 模型测试 AI 规则，并结合真实样例做人工标注对比，涉及测试设计、超时与请求校验等可迁移的工程实践。
+原题：Decide with Jev: Test AI Rules with Fakes and Real Examples</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>测试工程</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>用 LangChain 构建 LLM RAG 聊天机器人</title>
+      <link>https://realpython.com/build-llm-rag-chatbot-with-langchain/</link>
+      <guid isPermaLink="true">https://realpython.com/build-llm-rag-chatbot-with-langchain/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇完整的工程教程，涵盖 LangChain RAG 智能体的架构设计、Neo4j 图数据库建模、结构化与非结构化数据检索、自定义工具调用以及 FastAPI/Streamlit 服务化部署，具备可迁移的实践细节。
+原题：Build an LLM RAG Chatbot With LangChain</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>在 Atlas 950 SuperPoD 上使用 vLLM Ascend 部署 DeepSeek-V4.1-Flash</title>
+      <link>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了在 64 卡 Atlas 950 SuperPoD 上部署 DeepSeek-V4.1-Flash 的实测数据，并深入分析了宽专家并行、MoE 通信与注意力元数据优化、CPU 线程绑核等工程取舍，具备可迁移的性能调优细节。
+原题：Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>构建第二智能前沿究竟需要什么</title>
       <link>https://www.langchain.com/blog/second-frontier-of-intelligence</link>
@@ -34,6 +79,21 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://magazine.sebastianraschka.com/feed">Sebastian Raschka</source>
+    </item>
+    <item>
+      <title>NeurIPS 2026 主题演讲：评测——冰山之下与待探索的地平线</title>
+      <link>https://eugeneyan.com/speaking/neurips-2026</link>
+      <guid isPermaLink="true">https://eugeneyan.com/speaking/neurips-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇关于 LLM 评测体系的深度工程演讲整理，系统讨论了评测的构念效度、评分器误判、LLM judge 漂移与可靠性等具体问题，并给出可操作的排查建议，具有可迁移的实践经验。
+原题：NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</description>
+      <dc:creator>Eugene Yan</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://eugeneyan.com/rss/">Eugene Yan</source>
     </item>
     <item>
       <title>同时服务更多顾客：用 NVIDIA Nemotron 扩展零售 AI 助手</title>
@@ -556,109 +616,6 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Copilot Fusion：成本仅为三分之一，登顶编码智能体榜首</title>
-      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了多模型路由系统的工程设计，包括按轮次选择工作流、提示缓存成本约束、策略数据化与健康感知降级，属于有取舍分析的 AI 工程实践。
-原题：Copilot Fusion: #1 among coding agents, at one-third the cost</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>工单系统对 agent 的惊人有效性</title>
-      <link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
-      <pubDate>Mon, 07 Dec 2026 12:25:44 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从工程角度系统分析了工单系统作为 agent 通信与状态管理机制的设计取舍，覆盖 evals/specs、长时任务状态和异步 human-in-the-loop 等实际问题，具有可迁移的架构参考价值。
-原题：The unreasonable effectiveness of ticketing systems for agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>系统设计</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>介绍 Vernier：学习地形如何塑造高分辨率地表天气的新模型</title>
-      <link>https://allenai.org/blog/weather-downscaling</link>
-      <guid isPermaLink="true">https://allenai.org/blog/weather-downscaling</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Vernier 模型如何利用卫星嵌入和气象站观测实现 100 米级降尺度预报，包含模型设计、训练方法、物理降尺度器与评估结果，属于有深入技术细节的 AI 工程实践。
-原题：Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>将评分标准作为开放式生成的特权信息</title>
-      <link>https://machinelearning.apple.com/research/rubrics-privileged-information</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/rubrics-privileged-information</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Apple 的 LLM 训练研究论文，提出用 rubric 作为特权信息做在线自蒸馏，并给出多模型对比与量化收益，属于有细节的 AI 工程方法。
-原题：Rubrics as Privileged Information for Open-Ended Generation</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>vLLM-Omni 中的 MixFusion：面向扩散服务混合分辨率批处理</title>
-      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 vLLM-Omni 中混合分辨率扩散请求的 chunk 批处理设计与实测取舍，属于 AI 工程性能优化实践。
-原题：MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>vLLM Sleep 现在把整块 GPU 交给训练器，仅剩 3 MiB</title>
-      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 vLLM 睡眠态 GPU 显存回收的工程细节，含逐项优化、取舍与实测数据，属可迁移的系统性能实践。
-原题：vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>性能优化</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>面向所有人的 Harness 适配器，现已推出！</title>
-      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了为不同 harness 训练 LoRA 适配器的工程方法，涵盖 GRPO 训练、奖励设计与任务筛选，并给出 Terminal-Bench 和 SWE-bench 的量化对比，属于可迁移的 AI 工程实践。
-原题：Harness Adapters for All, Now!</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</title>
+      <link>https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed, data-backed account of trivago&apos;s multi-year web performance work, covering the Fresnel-to-CSS-container-query migration and server-rendering SEO pages with real-user Core Web Vitals results.</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>Web Performance</category>
+      <category>Frontend</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
+    </item>
+    <item>
+      <title>Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</title>
+      <link>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed performance study of serving DeepSeek-V4.1-Flash with vLLM Ascend on a 64-NPU SuperPoD, covering wide expert parallelism scaling, MoE and attention metadata optimizations, and CPU thread pinning with concrete measurements.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
       <link>https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</link>
@@ -274,76 +302,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving</title>
-      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">MixFusion separates reusable mixed-resolution batching machinery from model adaptation in vLLM-Omni. We explain the shared abstractions and evaluate the current Qwen-Image integration.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
-      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built with NVIDIA and Alibaba Cloud.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</title>
-      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Before ProfilingManager, identifying subtle memory leaks caused by third-party frameworks or edge-case lifecycle behaviors often required weeks of manual trial and error.</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>Performance</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</title>
-      <link>https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</link>
-      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Part 2 of our web performance series: a bot-detection script, our tag manager and a cookie banner, and what each one cost the people using our pages.</description>
-      <dc:creator>Trivago</dc:creator>
-      <category>Web Performance</category>
-      <category>Performance</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
-    </item>
-    <item>
-      <title>Avent of TinyGo: //go:inline</title>
-      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
-      <description xml:lang="en">From Dave Cheney. Domain: Observability &amp; Perf, Languages &amp; Systems. Tags: Compilers &amp; Runtimes, Go, Performance.</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Go</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
     </item>
   </channel>
 </rss>

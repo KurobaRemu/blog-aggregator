@@ -5,9 +5,86 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>那张空白的 SD 卡……其实并不空</title>
+      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
+      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了从 macOS 无法识别的 SD 卡中恢复录音的过程，深入讲解 FAT32 文件系统、磁盘镜像与底层排查方法，具有可迁移的调试价值。
+原题：The SD card that was empty... except it wasn&apos;t</description>
+      <dc:creator>Luciano Mammino</dc:creator>
+      <category>调试</category>
+      <category>Linux</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
+    </item>
+    <item>
+      <title>rm -rf 职业生涯</title>
+      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
+      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
+原题：rm -rf employment</description>
+      <dc:creator>The Daily WTF</dc:creator>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
+    </item>
+    <item>
+      <title>trivago 的 Web 性能之旅，第三部分：在正确的地方渲染</title>
+      <link>https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了 trivago 三年 Web 性能优化实践，包含 Fresnel 移除、CSS 容器查询迁移、SEO 页面服务端渲染等具体取舍与真实用户指标数据，具备可迁移的工程经验。
+原题：The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>Web性能</category>
+      <category>前端工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
+    </item>
+    <item>
+      <title>在 Atlas 950 SuperPoD 上使用 vLLM Ascend 部署 DeepSeek-V4.1-Flash</title>
+      <link>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了在 64 卡 Atlas 950 SuperPoD 上部署 DeepSeek-V4.1-Flash 的实测数据，并深入分析了宽专家并行、MoE 通信与注意力元数据优化、CPU 线程绑核等工程取舍，具备可迁移的性能调优细节。
+原题：Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>用流式处理和有界内存扩展 API 安全检测结果</title>
+      <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
+      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 API 安全检测流水线如何通过流式处理和有界内存设计，将峰值内存从近 1 GB 降至约 150 MB，并讨论了 gRPC 响应上限、组织活跃度检查等架构取舍，具有可迁移的工程经验。
+原题：Scaling API security findings with streaming and bounded memory</description>
+      <dc:creator>Datadog Engineering</dc:creator>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
+    </item>
     <item>
       <title>快速、灵活、简单、直观：如何加速你的 pandas 项目</title>
       <link>https://realpython.com/fast-flexible-pandas/</link>
@@ -23,6 +100,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>通用可观测性 UI 的时代要结束了吗？</title>
+      <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</guid>
+      <pubDate>Sun, 13 Dec 2026 00:15:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了可观测性产品中通用仪表盘与定制化界面的取舍，涉及调查工作流、可检查性和可复用性等工程实践问题，具有可迁移的设计思考。
+原题：Is it over for generic observability UIs?</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>可观测性</category>
+      <category>系统设计</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
       <title>形式化方法的实践：用 P 语言捕获并发缺陷</title>
@@ -590,158 +683,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>Amazon Aurora PostgreSQL 与 Amazon RDS for PostgreSQL 中的并行查询，第 2 部分：挑战、监控与最佳实践</title>
-      <link>https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:15:50 GMT</pubDate>
-      <description xml:lang="zh-CN">深入分析 Aurora/RDS PostgreSQL 并行查询在生产中的计划翻转、资源放大与监控调优取舍，具备可迁移的工程实践细节。
-原题：Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>PostgreSQL</category>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>理解 Amazon Aurora PostgreSQL 与 Amazon RDS for PostgreSQL 中的并行查询：第 1 部分</title>
-      <link>https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:15:33 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 PostgreSQL 并行查询的执行机制、计划节点与资源取舍，属于数据库内核与性能调优的工程内容。
-原题：Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>PostgreSQL</category>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Meltwater 如何借助 AWS Graviton4 提升 Elasticsearch 性能</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:58:41 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了 Elasticsearch 集群从 Intel I3en 迁移到 Graviton4 I8ge 的架构分层、基准测试、分阶段迁移与性能对比，属于有深入技术细节的基础设施迁移实践。
-原题：How Meltwater boosted Elasticsearch performance with AWS Graviton4</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>搜索与索引</category>
-      <category>AWS</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>事故报告：数据摄入服务中断</title>
-      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Honeycomb 官方 SRE 撰写的深度事故复盘，详述 Kafka 优化导致摄入服务雪崩的因果链、过载管理与响应取舍，具备可迁移的工程经验。
-原题：Incident Report: Ingestion Outage</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>vLLM-Omni 中的 MixFusion：面向扩散服务混合分辨率批处理</title>
-      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 vLLM-Omni 中混合分辨率扩散请求的 chunk 批处理设计与实测取舍，属于 AI 工程性能优化实践。
-原题：MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>vLLM Sleep 现在把整块 GPU 交给训练器，仅剩 3 MiB</title>
-      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 vLLM 睡眠态 GPU 显存回收的工程细节，含逐项优化、取舍与实测数据，属可迁移的系统性能实践。
-原题：vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>性能优化</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Porter 如何借助 ProfilingManager 将用户感知 ANR 降低 56%、内存占用降低 35%</title>
-      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Porter 在生产环境中使用 ProfilingManager 采集堆转储和系统 trace，并给出 ANR、OOM、内存占用等指标的量化改善，属于有深入技术细节的移动端性能优化实践。
-原题：How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>性能优化</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>trivago 的 Web 性能之旅，第二部分：第三方脚本与追踪</title>
-      <link>https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</link>
-      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以真实 A/B 测试和真实用户数据量化第三方脚本与追踪对 Web 性能的影响，并给出取舍决策与优化路径，属于可迁移的性能工程实践。
-原题：The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</description>
-      <dc:creator>Trivago</dc:creator>
-      <category>Web性能</category>
-      <category>性能优化</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
-    </item>
-    <item>
-      <title>TinyGo 的冒险：//go:inline</title>
-      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
-      <description xml:lang="zh-CN">深入分析 TinyGo 中 //go:inline 编译指示与优化级别对 LLVM 内联决策的影响，属于编译器与运行时层面的技术细节文章。
-原题：Avent of TinyGo: //go:inline</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>编译器与运行时</category>
-      <category>Go</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
-    </item>
-    <item>
-      <title>时钟在零日之前就已启动</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="zh-CN">以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。
-原题：The Clock Starts Before Day Zero</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>安全</category>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

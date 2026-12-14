@@ -5,9 +5,96 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Build a GitHub Release Watchlist with Laravel Rust</title>
+      <link>https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on walkthrough of building a GitHub release watchlist in Laravel&apos;s Rust framework, with concrete detail on Option/Result error handling, async HTTP calls, Serde decoding, and how the Rust idioms differ from PHP.</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Rust</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>Why “fast wrong answers” break autonomous AI — and the right approach to fix it</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="en">It examines why stale cached data breaks multi-step autonomous agents and lays out concrete architectural trade-offs for balancing sub-second latency with provable data freshness, grounded in a real Formula E deployment.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Databases</category>
+      <category>Caching</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Build a software factory for your growth experiments</title>
+      <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
+      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a multi-agent orchestration architecture with sandboxed execution, gated YAML workflows, and Postgres-backed state, plus concrete statistical rules for funnel anomaly detection, making it a transferable AI engineering practice.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>automatically verifying software via loops of agony</title>
+      <link>https://ghuntley.com/agony/</link>
+      <guid isPermaLink="true">https://ghuntley.com/agony/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:35:37 GMT</pubDate>
+      <description xml:lang="en">A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.</description>
+      <dc:creator>Geoffrey Huntley</dc:creator>
+      <category>Testing</category>
+      <category>AI Engineering</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
+    </item>
+    <item>
+      <title>Scaling API security findings with streaming and bounded memory</title>
+      <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
+      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.</description>
+      <dc:creator>Datadog Engineering</dc:creator>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
+    </item>
+    <item>
+      <title>Is it over for generic observability UIs?</title>
+      <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</guid>
+      <pubDate>Sun, 13 Dec 2026 00:15:00 GMT</pubDate>
+      <description xml:lang="en">A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Observability</category>
+      <category>System Design</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>Formal Methods in Practice: Catching a Concurrency Bug with P</title>
       <link>https://goteleport.com/blog/verifying-program-correctness/</link>
@@ -586,118 +673,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
-      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
-      <description xml:lang="en">Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here&apos;s how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</title>
-      <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
-      <description xml:lang="en">Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>System Design</category>
-      <category>AWS</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>API design note: Avoiding the mutex trap</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">Avoid giving important information to someone who can&apos;t do anything about it. The post API design note: Avoiding the mutex trap appeared first on The Old New Thing .</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API Design</category>
-      <category>Concurrency</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</title>
-      <link>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:43:57 GMT</pubDate>
-      <description xml:lang="en">Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>Event-Driven</category>
-      <category>Serverless</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data</title>
-      <link>https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data</guid>
-      <pubDate>Mon, 07 Dec 2026 14:26:29 GMT</pubDate>
-      <description xml:lang="en">Organizations want to run real-time analytics on live transactional data without sacrificing consistency...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>System Design</category>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>The unreasonable effectiveness of ticketing systems for agents</title>
-      <link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
-      <pubDate>Mon, 07 Dec 2026 12:25:44 GMT</pubDate>
-      <description xml:lang="en">Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>System Design</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>TLA+&apos;s sudden rise to stardom</title>
-      <link>https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</link>
-      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:44:42 GMT</pubDate>
-      <description xml:lang="en">From Murat Demirbas. Domain: Backend &amp; Architecture, AI &amp; Machine Learning, Eng &amp; Security. Tags: Distributed Systems, AI Engineering, Software Engineering.</description>
-      <dc:creator>Murat Demirbas</dc:creator>
-      <category>Distributed Systems</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
-    </item>
-    <item>
-      <title>Wiring Global GPU Compute Into One Fabric</title>
-      <link>https://www.primeintellect.ai/blog/prime-edge</link>
-      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Prime Intellect. Domain: Backend &amp; Architecture, Infra &amp; Cloud Native. Tags: Networking, Distributed Systems, Platform Engineering.</description>
-      <dc:creator>Prime Intellect</dc:creator>
-      <category>Networking</category>
-      <category>Distributed Systems</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
     </item>
   </channel>
 </rss>

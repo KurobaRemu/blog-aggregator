@@ -5,9 +5,99 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>那张空白的 SD 卡……其实并不空</title>
+      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
+      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了从 macOS 无法识别的 SD 卡中恢复录音的过程，深入讲解 FAT32 文件系统、磁盘镜像与底层排查方法，具有可迁移的调试价值。
+原题：The SD card that was empty... except it wasn&apos;t</description>
+      <dc:creator>Luciano Mammino</dc:creator>
+      <category>调试</category>
+      <category>Linux</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
+    </item>
+    <item>
+      <title>我早就有了 OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
+原题：I Already Had OpenSSH</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>TinyGo 的冒险：编译器，编译你自己</title>
+      <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
+      <pubDate>Mon, 14 Dec 2026 05:25:30 GMT</pubDate>
+      <description xml:lang="zh-CN">文章记录了 TinyGo 编译器实现自举（self-hosting）的工程实践，涉及 cgo 问题修复与三阶段构建验证，属于有技术深度的编译器工程内容。
+原题：Avent of TinyGo: compiler, build thyself</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
+    <item>
+      <title>通过痛苦循环自动验证软件</title>
+      <link>https://ghuntley.com/agony/</link>
+      <guid isPermaLink="true">https://ghuntley.com/agony/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:35:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了用属性测试与确定性模拟测试自动验证 AI 生成软件的方法，并分析了形式化验证与测试的取舍，具有可迁移的工程实践价值。
+原题：automatically verifying software via loops of agony</description>
+      <dc:creator>Geoffrey Huntley</dc:creator>
+      <category>测试工程</category>
+      <category>AI工程</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
+    </item>
+    <item>
+      <title>刻意吹毛求疵</title>
+      <link>https://joshtronic.com/2026/12/13/pedantic-on-purpose/</link>
+      <guid isPermaLink="true">https://joshtronic.com/2026/12/13/pedantic-on-purpose/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者把代码评审中的琐碎意见系统化为 Biome 规则与静态检查，用于约束 LLM 生成代码，属于可迁移的工程实践。
+原题：Pedantic on Purpose</description>
+      <dc:creator>Josh Sherman</dc:creator>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category>构建与工具链</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://joshtronic.com/feed/">Josh Sherman</source>
+    </item>
+    <item>
+      <title>一门无人使用的语言</title>
+      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 AI Agent 驱动下的编程语言设计与编译器重写趋势，涉及类型系统、编译性能、测试套件作为 oracle 等具体工程取舍，具有可迁移的实践洞察。
+原题：A Language For Nobody</description>
+      <dc:creator>Armin Ronacher</dc:creator>
+      <category>AI工程</category>
+      <category>编译器与运行时</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
+    </item>
     <item>
       <title>中美 LLM 如何相互借鉴</title>
       <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
@@ -20,6 +110,21 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://magazine.sebastianraschka.com/feed">Sebastian Raschka</source>
+    </item>
+    <item>
+      <title>NeurIPS 2026 主题演讲：评测——冰山之下与待探索的地平线</title>
+      <link>https://eugeneyan.com/speaking/neurips-2026</link>
+      <guid isPermaLink="true">https://eugeneyan.com/speaking/neurips-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇关于 LLM 评测体系的深度工程演讲整理，系统讨论了评测的构念效度、评分器误判、LLM judge 漂移与可靠性等具体问题，并给出可操作的排查建议，具有可迁移的实践经验。
+原题：NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</description>
+      <dc:creator>Eugene Yan</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://eugeneyan.com/rss/">Eugene Yan</source>
     </item>
     <item>
       <title>调试路由器</title>
@@ -271,96 +376,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>Rust 中的整数也可以拥有方法</title>
-      <link>https://freek.dev/3258-integers-can-have-methods-in-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3258-integers-can-have-methods-in-rust</guid>
-      <pubDate>Mon, 07 Dec 2026 15:34:36 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过 Rust 中整数方法调用的具体案例，深入讲解了 trait 为内置类型实现方法、宏生成实现以及 prelude 导入机制，属于有技术细节的语言特性解析。
-原题：★ Integers can have methods in Rust</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>类型系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>API 设计笔记：避开互斥锁陷阱</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Raymond Chen 的 API 设计笔记，深入讨论了错误状态传递的设计取舍（一次性通知 vs 粘性状态），并类比 Win32 mutex 的 WAIT_ABANDONED，具有可迁移的工程经验。
-原题：API design note: Avoiding the mutex trap</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API设计</category>
-      <category>并发编程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>TLA+ 的突然走红</title>
-      <link>https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</link>
-      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:44:42 GMT</pubDate>
-      <description xml:lang="zh-CN">资深系统工程师对 TLA+ 采用曲线、设计期验证价值与 LLM 降低形式化方法门槛的深入实践分析，具备可迁移的工程洞察。
-原题：TLA+&apos;s sudden rise to stardom</description>
-      <dc:creator>Murat Demirbas</dc:creator>
-      <category>分布式系统</category>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
-    </item>
-    <item>
-      <title>廉价 Altera USB Blaster 克隆后续：它们的 CPLD 位流从何而来？</title>
-      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
-      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
-      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 LLM 辅助逆向 CPLD 位流、还原 HDL 并发现 GPL 违规的完整工程过程，技术细节和取舍分析充分。
-原题：Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</description>
-      <dc:creator>Doug Brown</dc:creator>
-      <category>编译器与运行时</category>
-      <category>AI工程</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.downtowndougbrown.com/feed/">Doug Brown</source>
-    </item>
-    <item>
-      <title>TinyGo 的冒险：//go:inline</title>
-      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
-      <description xml:lang="zh-CN">深入分析 TinyGo 中 //go:inline 编译指示与优化级别对 LLVM 内联决策的影响，属于编译器与运行时层面的技术细节文章。
-原题：Avent of TinyGo: //go:inline</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>编译器与运行时</category>
-      <category>Go</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
-    </item>
-    <item>
-      <title>时钟在零日之前就已启动</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="zh-CN">以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。
-原题：The Clock Starts Before Day Zero</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>安全</category>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

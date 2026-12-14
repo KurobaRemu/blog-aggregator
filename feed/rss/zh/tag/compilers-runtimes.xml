@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/compilers-runtimes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TinyGo 的冒险：编译器，编译你自己</title>
+      <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
+      <pubDate>Mon, 14 Dec 2026 05:25:30 GMT</pubDate>
+      <description xml:lang="zh-CN">文章记录了 TinyGo 编译器实现自举（self-hosting）的工程实践，涉及 cgo 问题修复与三阶段构建验证，属于有技术深度的编译器工程内容。
+原题：Avent of TinyGo: compiler, build thyself</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
+    <item>
+      <title>一门无人使用的语言</title>
+      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 AI Agent 驱动下的编程语言设计与编译器重写趋势，涉及类型系统、编译性能、测试套件作为 oracle 等具体工程取舍，具有可迁移的实践洞察。
+原题：A Language For Nobody</description>
+      <dc:creator>Armin Ronacher</dc:creator>
+      <category>AI工程</category>
+      <category>编译器与运行时</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
+    </item>
     <item>
       <title>材质光照节点：在 EEVEE 中掌控光照</title>
       <link>https://code.blender.org/2026/12/material-lighting-nodes-eevee/</link>
@@ -120,37 +148,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>廉价 Altera USB Blaster 克隆后续：它们的 CPLD 位流从何而来？</title>
-      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
-      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
-      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 LLM 辅助逆向 CPLD 位流、还原 HDL 并发现 GPL 违规的完整工程过程，技术细节和取舍分析充分。
-原题：Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</description>
-      <dc:creator>Doug Brown</dc:creator>
-      <category>编译器与运行时</category>
-      <category>AI工程</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.downtowndougbrown.com/feed/">Doug Brown</source>
-    </item>
-    <item>
-      <title>TinyGo 的冒险：//go:inline</title>
-      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
-      <description xml:lang="zh-CN">深入分析 TinyGo 中 //go:inline 编译指示与优化级别对 LLVM 内联决策的影响，属于编译器与运行时层面的技术细节文章。
-原题：Avent of TinyGo: //go:inline</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>编译器与运行时</category>
-      <category>Go</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
     </item>
   </channel>
 </rss>

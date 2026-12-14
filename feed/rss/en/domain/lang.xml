@@ -5,9 +5,34 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Build a GitHub Release Watchlist with Laravel Rust</title>
+      <link>https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on walkthrough of building a GitHub release watchlist in Laravel&apos;s Rust framework, with concrete detail on Option/Result error handling, async HTTP calls, Serde decoding, and how the Rust idioms differ from PHP.</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Rust</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>Avent of TinyGo: compiler, build thyself</title>
+      <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
+      <pubDate>Mon, 14 Dec 2026 05:25:30 GMT</pubDate>
+      <description xml:lang="en">A concrete account of making the TinyGo compiler self-host, covering the cgo fixes and three-stage bootstrap verification that made it work.</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
     <item>
       <title>Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects</title>
       <link>https://realpython.com/fast-flexible-pandas/</link>
@@ -22,6 +47,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>A Language For Nobody</title>
+      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.</description>
+      <dc:creator>Armin Ronacher</dc:creator>
+      <category>AI Engineering</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
     </item>
     <item>
       <title>Build a Recommendation Engine With Collaborative Filtering</title>
@@ -408,62 +447,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>★ Integers can have methods in Rust</title>
-      <link>https://freek.dev/3258-integers-can-have-methods-in-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3258-integers-can-have-methods-in-rust</guid>
-      <pubDate>Mon, 07 Dec 2026 15:34:36 GMT</pubDate>
-      <description xml:lang="en">From Freek Van der Herten. Domain: Languages &amp; Systems. Tags: Rust, Type Systems.</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>Type Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>What we learned running Cognee&apos;s agent memory on Turso</title>
-      <link>https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso</link>
-      <guid isPermaLink="true">https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">All four of Cognee&apos;s stores now run on Turso Database, the open-source Rust rewrite of SQLite, with one database file per dataset. Here&apos;s how it works, and the engine limits we found and retested on 0.8 and 0.9.</description>
-      <dc:creator>Turso</dc:creator>
-      <category>Databases</category>
-      <category>AI Agent</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://turso.tech/blog/feed.xml">Turso</source>
-    </item>
-    <item>
-      <title>Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</title>
-      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
-      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
-      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
-      <description xml:lang="en">Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through an extremely tedious reverse engineering project that would have otherwise been way too crazy to work on (even by my standards), and in the process discovered what I believe are two GPL violations. If you don’t enjoy reading…</description>
-      <dc:creator>Doug Brown</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.downtowndougbrown.com/feed/">Doug Brown</source>
-    </item>
-    <item>
-      <title>Avent of TinyGo: //go:inline</title>
-      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
-      <description xml:lang="en">From Dave Cheney. Domain: Observability &amp; Perf, Languages &amp; Systems. Tags: Compilers &amp; Runtimes, Go, Performance.</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Go</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
     </item>
   </channel>
 </rss>

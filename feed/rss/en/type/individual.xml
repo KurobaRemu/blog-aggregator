@@ -5,9 +5,93 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The SD card that was empty... except it wasn&apos;t</title>
+      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
+      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
+      <description xml:lang="en">A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.</description>
+      <dc:creator>Luciano Mammino</dc:creator>
+      <category>Debugging</category>
+      <category>Linux</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
+    </item>
+    <item>
+      <title>I Already Had OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>Avent of TinyGo: compiler, build thyself</title>
+      <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
+      <pubDate>Mon, 14 Dec 2026 05:25:30 GMT</pubDate>
+      <description xml:lang="en">A concrete account of making the TinyGo compiler self-host, covering the cgo fixes and three-stage bootstrap verification that made it work.</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
+    <item>
+      <title>automatically verifying software via loops of agony</title>
+      <link>https://ghuntley.com/agony/</link>
+      <guid isPermaLink="true">https://ghuntley.com/agony/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:35:37 GMT</pubDate>
+      <description xml:lang="en">A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.</description>
+      <dc:creator>Geoffrey Huntley</dc:creator>
+      <category>Testing</category>
+      <category>AI Engineering</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
+    </item>
+    <item>
+      <title>Pedantic on Purpose</title>
+      <link>https://joshtronic.com/2026/12/13/pedantic-on-purpose/</link>
+      <guid isPermaLink="true">https://joshtronic.com/2026/12/13/pedantic-on-purpose/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical account of encoding code-review nits into deterministic linter and static-analysis checks to keep LLM-generated code consistent without burning tokens.</description>
+      <dc:creator>Josh Sherman</dc:creator>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category>Build &amp; Tooling</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://joshtronic.com/feed/">Josh Sherman</source>
+    </item>
+    <item>
+      <title>A Language For Nobody</title>
+      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.</description>
+      <dc:creator>Armin Ronacher</dc:creator>
+      <category>AI Engineering</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
+    </item>
     <item>
       <title>How US and Chinese LLMs Build on Each Other</title>
       <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
@@ -19,6 +103,20 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://magazine.sebastianraschka.com/feed">Sebastian Raschka</source>
+    </item>
+    <item>
+      <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</title>
+      <link>https://eugeneyan.com/speaking/neurips-2026</link>
+      <guid isPermaLink="true">https://eugeneyan.com/speaking/neurips-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering talk on LLM evaluation that dissects grader false positives and negatives, judge drift, and reliability, with concrete practices for auditing evals.</description>
+      <dc:creator>Eugene Yan</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://eugeneyan.com/rss/">Eugene Yan</source>
     </item>
     <item>
       <title>Debugging Routers</title>
@@ -253,90 +351,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>★ Integers can have methods in Rust</title>
-      <link>https://freek.dev/3258-integers-can-have-methods-in-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3258-integers-can-have-methods-in-rust</guid>
-      <pubDate>Mon, 07 Dec 2026 15:34:36 GMT</pubDate>
-      <description xml:lang="en">From Freek Van der Herten. Domain: Languages &amp; Systems. Tags: Rust, Type Systems.</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>Type Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>API design note: Avoiding the mutex trap</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">Avoid giving important information to someone who can&apos;t do anything about it. The post API design note: Avoiding the mutex trap appeared first on The Old New Thing .</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API Design</category>
-      <category>Concurrency</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>TLA+&apos;s sudden rise to stardom</title>
-      <link>https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</link>
-      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:44:42 GMT</pubDate>
-      <description xml:lang="en">From Murat Demirbas. Domain: Backend &amp; Architecture, AI &amp; Machine Learning, Eng &amp; Security. Tags: Distributed Systems, AI Engineering, Software Engineering.</description>
-      <dc:creator>Murat Demirbas</dc:creator>
-      <category>Distributed Systems</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
-    </item>
-    <item>
-      <title>Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</title>
-      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
-      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
-      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
-      <description xml:lang="en">Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through an extremely tedious reverse engineering project that would have otherwise been way too crazy to work on (even by my standards), and in the process discovered what I believe are two GPL violations. If you don’t enjoy reading…</description>
-      <dc:creator>Doug Brown</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.downtowndougbrown.com/feed/">Doug Brown</source>
-    </item>
-    <item>
-      <title>Avent of TinyGo: //go:inline</title>
-      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
-      <description xml:lang="en">From Dave Cheney. Domain: Observability &amp; Perf, Languages &amp; Systems. Tags: Compilers &amp; Runtimes, Go, Performance.</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Go</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
-    </item>
-    <item>
-      <title>The Clock Starts Before Day Zero</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>Security</category>
-      <category>Incident Review</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

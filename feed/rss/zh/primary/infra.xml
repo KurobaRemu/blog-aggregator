@@ -5,9 +5,85 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>以我的身份登录的 AI</title>
+      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过实际搭建 tsnet 探针验证 AI Agent 接入 tailnet 时的身份与权限暴露问题，并给出基于标签和策略的隔离方案，属于有细节、可迁移的安全工程实践。
+原题：The AI that logged in as me</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>可编程流保护现已正式可用</title>
+      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在边缘网络运行客户自定义 eBPF 程序进行 UDP DDoS 防护的架构、静态验证器与运行时隔离设计，属于有技术细节的工程实践。
+原题：Programmable Flow Protection is now generally available</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>那张空白的 SD 卡……其实并不空</title>
+      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
+      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了从 macOS 无法识别的 SD 卡中恢复录音的过程，深入讲解 FAT32 文件系统、磁盘镜像与底层排查方法，具有可迁移的调试价值。
+原题：The SD card that was empty... except it wasn&apos;t</description>
+      <dc:creator>Luciano Mammino</dc:creator>
+      <category>调试</category>
+      <category>Linux</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
+    </item>
+    <item>
+      <title>我早就有了 OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
+原题：I Already Had OpenSSH</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>rm -rf 职业生涯</title>
+      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
+      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
+原题：rm -rf employment</description>
+      <dc:creator>The Daily WTF</dc:creator>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
+    </item>
     <item>
       <title>调试路由器</title>
       <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
@@ -215,37 +291,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>事故报告：数据摄入服务中断</title>
-      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Honeycomb 官方 SRE 撰写的深度事故复盘，详述 Kafka 优化导致摄入服务雪崩的因果链、过载管理与响应取舍，具备可迁移的工程经验。
-原题：Incident Report: Ingestion Outage</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>时钟在零日之前就已启动</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="zh-CN">以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。
-原题：The Clock Starts Before Day Zero</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>安全</category>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

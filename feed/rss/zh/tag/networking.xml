@@ -5,9 +5,54 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/networking.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>以我的身份登录的 AI</title>
+      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过实际搭建 tsnet 探针验证 AI Agent 接入 tailnet 时的身份与权限暴露问题，并给出基于标签和策略的隔离方案，属于有细节、可迁移的安全工程实践。
+原题：The AI that logged in as me</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>可编程流保护现已正式可用</title>
+      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在边缘网络运行客户自定义 eBPF 程序进行 UDP DDoS 防护的架构、静态验证器与运行时隔离设计，属于有技术细节的工程实践。
+原题：Programmable Flow Protection is now generally available</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>我早就有了 OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
+原题：I Already Had OpenSSH</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
     <item>
       <title>调试路由器</title>
       <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
@@ -189,20 +234,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
-    </item>
-    <item>
-      <title>将全球 GPU 算力编织成一张网络</title>
-      <link>https://www.primeintellect.ai/blog/prime-edge</link>
-      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了跨云 GPU 集群组网的工程取舍，涵盖反向隧道、无状态对称拓扑、预热连接与流量调度等架构细节，属于可迁移的基础设施设计经验。
-原题：Wiring Global GPU Compute Into One Fabric</description>
-      <dc:creator>Prime Intellect</dc:creator>
-      <category>网络与协议</category>
-      <category>分布式系统</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
     </item>
   </channel>
 </rss>

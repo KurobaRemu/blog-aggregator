@@ -5,9 +5,81 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The SD card that was empty... except it wasn&apos;t</title>
+      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
+      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
+      <description xml:lang="en">A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.</description>
+      <dc:creator>Luciano Mammino</dc:creator>
+      <category>Debugging</category>
+      <category>Linux</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
+    </item>
+    <item>
+      <title>rm -rf employment</title>
+      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
+      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
+      <description xml:lang="en">A candid incident postmortem covering an accidental rm -rf of a codebase, botched backup restoration, and the permission and process failures behind it.</description>
+      <dc:creator>The Daily WTF</dc:creator>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
+    </item>
+    <item>
+      <title>The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</title>
+      <link>https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed, data-backed account of trivago&apos;s multi-year web performance work, covering the Fresnel-to-CSS-container-query migration and server-rendering SEO pages with real-user Core Web Vitals results.</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>Web Performance</category>
+      <category>Frontend</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
+    </item>
+    <item>
+      <title>Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</title>
+      <link>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed performance study of serving DeepSeek-V4.1-Flash with vLLM Ascend on a 64-NPU SuperPoD, covering wide expert parallelism scaling, MoE and attention metadata optimizations, and CPU thread pinning with concrete measurements.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Scaling API security findings with streaming and bounded memory</title>
+      <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
+      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.</description>
+      <dc:creator>Datadog Engineering</dc:creator>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
+    </item>
     <item>
       <title>Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects</title>
       <link>https://realpython.com/fast-flexible-pandas/</link>
@@ -22,6 +94,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Is it over for generic observability UIs?</title>
+      <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</guid>
+      <pubDate>Sun, 13 Dec 2026 00:15:00 GMT</pubDate>
+      <description xml:lang="en">A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Observability</category>
+      <category>System Design</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
       <title>Formal Methods in Practice: Catching a Concurrency Bug with P</title>
@@ -552,148 +639,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices</title>
-      <link>https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:15:50 GMT</pubDate>
-      <description xml:lang="en">Parallel query in Amazon Aurora and Amazon RDS for PostgreSQL is automatic, which can cause CPU saturation and unpredictable performance in production. In Part 2, we cover the challenges, when to enable or disable parallel query, how to monitor it with Amazon CloudWatch Database Insights and PostgreSQL 18 metrics, and…</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1</title>
-      <link>https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:15:33 GMT</pubDate>
-      <description xml:lang="en">PostgreSQL parallel query can speed up analytical workloads, but without careful monitoring it can cause unexpected resource use in production. In Part 1, we introduce how parallel query works in Amazon Aurora and Amazon RDS for PostgreSQL, walk through every major parallel operation with real execution plans, and…</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>How Meltwater boosted Elasticsearch performance with AWS Graviton4</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:58:41 GMT</pubDate>
-      <description xml:lang="en">Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>Search &amp; Indexing</category>
-      <category>AWS</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>Incident Report: Ingestion Outage</title>
-      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">On November 25, 2026, Honeycomb&apos;s US ingestion service experienced 42 minutes of severe degradation followed by 10 minutes of complete unavailability. This report walks through the incident timeline and the remediations Honeycomb is implementing.</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>Incident Review</category>
-      <category>SRE</category>
-      <category>Capacity &amp; HA</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving</title>
-      <link>https://vllm.ai/blog/2026-12-07-mixfusion</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-mixfusion</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">MixFusion separates reusable mixed-resolution batching machinery from model adaptation in vLLM-Omni. We explain the shared abstractions and evaluate the current Qwen-Image integration.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
-      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built with NVIDIA and Alibaba Cloud.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager</title>
-      <link>https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Before ProfilingManager, identifying subtle memory leaks caused by third-party frameworks or edge-case lifecycle behaviors often required weeks of manual trial and error.</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>Performance</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</title>
-      <link>https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</link>
-      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Part 2 of our web performance series: a bot-detection script, our tag manager and a cookie banner, and what each one cost the people using our pages.</description>
-      <dc:creator>Trivago</dc:creator>
-      <category>Web Performance</category>
-      <category>Performance</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
-    </item>
-    <item>
-      <title>Avent of TinyGo: //go:inline</title>
-      <link>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline</guid>
-      <pubDate>Sun, 06 Dec 2026 22:35:40 GMT</pubDate>
-      <description xml:lang="en">From Dave Cheney. Domain: Observability &amp; Perf, Languages &amp; Systems. Tags: Compilers &amp; Runtimes, Go, Performance.</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Go</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
-    </item>
-    <item>
-      <title>The Clock Starts Before Day Zero</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>Security</category>
-      <category>Incident Review</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

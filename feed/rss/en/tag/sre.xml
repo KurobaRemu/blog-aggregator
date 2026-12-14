@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/sre.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>rm -rf employment</title>
+      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
+      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
+      <description xml:lang="en">A candid incident postmortem covering an accidental rm -rf of a codebase, botched backup restoration, and the permission and process failures behind it.</description>
+      <dc:creator>The Daily WTF</dc:creator>
+      <category>Incident Review</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
+    </item>
     <item>
       <title>GitHub availability report: November 2026</title>
       <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
@@ -65,49 +79,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
-    </item>
-    <item>
-      <title>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</title>
-      <link>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:43:57 GMT</pubDate>
-      <description xml:lang="en">Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>Event-Driven</category>
-      <category>Serverless</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>Incident Report: Ingestion Outage</title>
-      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">On November 25, 2026, Honeycomb&apos;s US ingestion service experienced 42 minutes of severe degradation followed by 10 minutes of complete unavailability. This report walks through the incident timeline and the remediations Honeycomb is implementing.</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>Incident Review</category>
-      <category>SRE</category>
-      <category>Capacity &amp; HA</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>The Clock Starts Before Day Zero</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>Security</category>
-      <category>Incident Review</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

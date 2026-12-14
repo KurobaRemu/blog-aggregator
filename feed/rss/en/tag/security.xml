@@ -5,9 +5,80 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The hunt for Black October: Q&amp;A on security vulnerabilities with Elyse Gunn of Nasuni</title>
+      <link>https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:04:08 GMT</pubDate>
+      <description xml:lang="en">A substantive security interview on AI-accelerated vulnerability discovery, compressed patch windows, and OSS dependency risk, with transferable operational lessons.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>The AI that logged in as me</title>
+      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on security analysis showing how AI agents inherit a user&apos;s Tailscale identity by default, with a concrete probe setup and policy-based isolation approach.</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>Programmable Flow Protection is now generally available</title>
+      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It details the architecture, static verification, and runtime isolation behind running customer-written eBPF programs on edge infrastructure for UDP DDoS mitigation.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Networking</category>
+      <category>Security</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>I Already Had OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>Scaling API security findings with streaming and bounded memory</title>
+      <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
+      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.</description>
+      <dc:creator>Datadog Engineering</dc:creator>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
+    </item>
     <item>
       <title>Practical steps to harden your cloud against machine-speed account takeover</title>
       <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
@@ -448,65 +519,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>Access control with Trusted Language Extensions for PostgreSQL</title>
-      <link>https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:22:25 GMT</pubDate>
-      <description xml:lang="en">On Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL, you can&apos;t edit pg_hba.conf to decide which users connect from which networks. This post shows how to enforce the same per-user, per-network rules with the clientauth hook in Trusted Language Extensions for PostgreSQL (pg_tle), with denylist and allowlist…</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Databases</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</title>
-      <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
-      <description xml:lang="en">Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>System Design</category>
-      <category>AWS</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</title>
-      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
-      <guid isPermaLink="true">https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
-      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
-      <description xml:lang="en">Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through an extremely tedious reverse engineering project that would have otherwise been way too crazy to work on (even by my standards), and in the process discovered what I believe are two GPL violations. If you don’t enjoy reading…</description>
-      <dc:creator>Doug Brown</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.downtowndougbrown.com/feed/">Doug Brown</source>
-    </item>
-    <item>
-      <title>The Clock Starts Before Day Zero</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="en">PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>Security</category>
-      <category>Incident Review</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

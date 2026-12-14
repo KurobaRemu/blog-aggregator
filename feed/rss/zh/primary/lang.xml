@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TinyGo 的冒险：编译器，编译你自己</title>
+      <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
+      <pubDate>Mon, 14 Dec 2026 05:25:30 GMT</pubDate>
+      <description xml:lang="zh-CN">文章记录了 TinyGo 编译器实现自举（self-hosting）的工程实践，涉及 cgo 问题修复与三阶段构建验证，属于有技术深度的编译器工程内容。
+原题：Avent of TinyGo: compiler, build thyself</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Go</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
     <item>
       <title>Python 中的指针：意义何在？</title>
       <link>https://realpython.com/pointers-in-python/</link>
@@ -178,19 +191,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>Rust 中的整数也可以拥有方法</title>
-      <link>https://freek.dev/3258-integers-can-have-methods-in-rust</link>
-      <guid isPermaLink="true">https://freek.dev/3258-integers-can-have-methods-in-rust</guid>
-      <pubDate>Mon, 07 Dec 2026 15:34:36 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过 Rust 中整数方法调用的具体案例，深入讲解了 trait 为内置类型实现方法、宏生成实现以及 prelude 导入机制，属于有技术细节的语言特性解析。
-原题：★ Integers can have methods in Rust</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>类型系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

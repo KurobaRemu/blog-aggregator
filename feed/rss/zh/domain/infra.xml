@@ -5,9 +5,85 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>以我的身份登录的 AI</title>
+      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过实际搭建 tsnet 探针验证 AI Agent 接入 tailnet 时的身份与权限暴露问题，并给出基于标签和策略的隔离方案，属于有细节、可迁移的安全工程实践。
+原题：The AI that logged in as me</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>可编程流保护现已正式可用</title>
+      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在边缘网络运行客户自定义 eBPF 程序进行 UDP DDoS 防护的架构、静态验证器与运行时隔离设计，属于有技术细节的工程实践。
+原题：Programmable Flow Protection is now generally available</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>那张空白的 SD 卡……其实并不空</title>
+      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
+      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了从 macOS 无法识别的 SD 卡中恢复录音的过程，深入讲解 FAT32 文件系统、磁盘镜像与底层排查方法，具有可迁移的调试价值。
+原题：The SD card that was empty... except it wasn&apos;t</description>
+      <dc:creator>Luciano Mammino</dc:creator>
+      <category>调试</category>
+      <category>Linux</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
+    </item>
+    <item>
+      <title>我早就有了 OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
+原题：I Already Had OpenSSH</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>rm -rf 职业生涯</title>
+      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
+      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
+原题：rm -rf employment</description>
+      <dc:creator>The Daily WTF</dc:creator>
+      <category>事故复盘</category>
+      <category>SRE</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
+    </item>
     <item>
       <title>调试路由器</title>
       <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
@@ -389,127 +465,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>解决排序规则冲突：在 Amazon RDS 上整合 SQL Server，第 1 部分</title>
-      <link>https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:51:17 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 SQL Server 排序规则冲突的成因、优先级机制与典型故障点，属于有技术细节的数据库工程实践。
-原题：Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 1</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>数据库</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>解决排序规则冲突：在 Amazon RDS 上整合 SQL Server，第 2 部分</title>
-      <link>https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:51:16 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析 SQL Server 排序规则冲突的五种解决策略，包含代码示例、性能影响与规模限制分析，属于可迁移的数据库工程实践。
-原题：Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 2</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>数据库</category>
-      <category>SQL</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Meltwater 如何借助 AWS Graviton4 提升 Elasticsearch 性能</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:58:41 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了 Elasticsearch 集群从 Intel I3en 迁移到 Graviton4 I8ge 的架构分层、基准测试、分阶段迁移与性能对比，属于有深入技术细节的基础设施迁移实践。
-原题：How Meltwater boosted Elasticsearch performance with AWS Graviton4</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>搜索与索引</category>
-      <category>AWS</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>伊斯坦布尔桥模式：用 AWS Local Zones 为生成式 AI 构建 PII 防火墙</title>
-      <link>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:55:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了一套完整的参考架构，用 AWS Local Zone 作为 PII 防火墙，在数据驻留约束下把脱敏后的请求发往区域内的 Bedrock，包含六阶段生命周期、组件选型与成本/延迟实测，属于有深入取舍分析的设计说明。
-原题：The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>系统设计</category>
-      <category>AWS</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>用 Amazon MSK 和 AWS Lambda 退役你的 Kafka 消费循环</title>
-      <link>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:43:57 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入对比了自建 Kafka 消费循环与 MSK+Lambda 托管方案的工程取舍，并揭示事件源映射的静默失败、重试语义和网络配置陷阱，具备可迁移的实践经验。
-原题：Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>事件驱动</category>
-      <category>Serverless</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>事故报告：数据摄入服务中断</title>
-      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/incident-report-ingestion-outage</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Honeycomb 官方 SRE 撰写的深度事故复盘，详述 Kafka 优化导致摄入服务雪崩的因果链、过载管理与响应取舍，具备可迁移的工程经验。
-原题：Incident Report: Ingestion Outage</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>将全球 GPU 算力编织成一张网络</title>
-      <link>https://www.primeintellect.ai/blog/prime-edge</link>
-      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了跨云 GPU 集群组网的工程取舍，涵盖反向隧道、无状态对称拓扑、预热连接与流量调度等架构细节，属于可迁移的基础设施设计经验。
-原题：Wiring Global GPU Compute Into One Fabric</description>
-      <dc:creator>Prime Intellect</dc:creator>
-      <category>网络与协议</category>
-      <category>分布式系统</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-    </item>
-    <item>
-      <title>时钟在零日之前就已启动</title>
-      <link>https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</link>
-      <guid isPermaLink="true">https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:54 GMT</pubDate>
-      <description xml:lang="zh-CN">以真实漏洞披露时间线为例，深入分析补丁SLA计时起点与暴露窗口错配的工程实践问题，含取舍分析与可迁移经验。
-原题：The Clock Starts Before Day Zero</description>
-      <dc:creator>Jerry Gamblin</dc:creator>
-      <category>安全</category>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
     </item>
   </channel>
 </rss>

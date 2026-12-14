@@ -1,9 +1,153 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-13T15:36:05Z (Asia/Shanghai 2026-12-13 23:36)
-Count: 187
-snapshot_id: 198d4e9ebcde2d67
+Generated: 2026-12-14T16:55:11Z (Asia/Shanghai 2026-12-15 00:55)
+Count: 182
+snapshot_id: 1a841687ed7dbe40
 Editor notes are in English.
+
+## The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni
+- Source: Stack Overflow (Teams)
+- Time: 2026-12-14T16:04:08Z (Asia/Shanghai 2026-12-15 00:04)
+- Tags: Security, AI Engineering, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/
+- Editor note: A substantive security interview on AI-accelerated vulnerability discovery, compressed patch windows, and OSS dependency risk, with transferable operational lessons.
+
+## The AI that logged in as me
+- Source: Tailscale (Teams)
+- Time: 2026-12-14T15:00:00Z (Asia/Shanghai 2026-12-14 23:00)
+- Tags: Security, Auth & Access, Networking
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy
+- Editor note: A hands-on security analysis showing how AI agents inherit a user's Tailscale identity by default, with a concrete probe setup and policy-based isolation approach.
+
+## Programmable Flow Protection is now generally available
+- Source: Cloudflare (Teams)
+- Time: 2026-12-14T14:00:00Z (Asia/Shanghai 2026-12-14 22:00)
+- Tags: Networking, Security, Platform Engineering
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://blog.cloudflare.com/programmable-flow-protection-ga/
+- Editor note: It details the architecture, static verification, and runtime isolation behind running customer-written eBPF programs on edge infrastructure for UDP DDoS mitigation.
+
+## Decide with Jev: Test AI Rules with Fakes and Real Examples
+- Source: Laravel (Teams)
+- Time: 2026-12-14T14:00:00Z (Asia/Shanghai 2026-12-14 22:00)
+- Tags: Testing, AI Engineering, LLM
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- Editor note: It explains a practical two-part approach to testing AI rules with faked model responses and human-labeled real examples, including request validation, timeouts, and handling ambiguous review cases.
+
+## Build a GitHub Release Watchlist with Laravel Rust
+- Source: Laravel (Teams)
+- Time: 2026-12-14T14:00:00Z (Asia/Shanghai 2026-12-14 22:00)
+- Tags: Rust, API Design
+- Domains: Backend & Architecture, Languages & Systems
+- Link: https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- Editor note: A hands-on walkthrough of building a GitHub release watchlist in Laravel's Rust framework, with concrete detail on Option/Result error handling, async HTTP calls, Serde decoding, and how the Rust idioms differ from PHP.
+
+## Build an LLM RAG Chatbot With LangChain
+- Source: Real Python (Teams)
+- Time: 2026-12-14T14:00:00Z (Asia/Shanghai 2026-12-14 22:00)
+- Tags: AI Engineering, LLM, Databases
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://realpython.com/build-llm-rag-chatbot-with-langchain/
+- Editor note: A hands-on engineering tutorial that walks through designing a LangChain RAG agent over Neo4j, combining graph queries, vector retrieval, and custom tools, then serving it with FastAPI and Streamlit.
+
+## Why “fast wrong answers” break autonomous AI — and the right approach to fix it
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-14T13:00:00Z (Asia/Shanghai 2026-12-14 21:00)
+- Tags: AI Agent, Databases, Caching
+- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
+- Link: https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/
+- Editor note: It examines why stale cached data breaks multi-step autonomous agents and lays out concrete architectural trade-offs for balancing sub-second latency with provable data freshness, grounded in a real Formula E deployment.
+
+## Build a software factory for your growth experiments
+- Source: Neon (Teams)
+- Time: 2026-12-14T12:00:00Z (Asia/Shanghai 2026-12-14 20:00)
+- Tags: AI Agent, AI Engineering, System Design
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://neon.com/blog/build-a-software-factory-for-your-growth-experiments
+- Editor note: It details a multi-agent orchestration architecture with sandboxed execution, gated YAML workflows, and Postgres-backed state, plus concrete statistical rules for funnel anomaly detection, making it a transferable AI engineering practice.
+
+## The SD card that was empty... except it wasn't
+- Source: Luciano Mammino (Indie)
+- Time: 2026-12-14T11:44:04Z (Asia/Shanghai 2026-12-14 19:44)
+- Tags: Debugging, Linux, AI Agent
+- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
+- Link: https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/
+- Editor note: A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.
+
+## How to Turn Agents into UI Experts with Chromatic
+- Source: Codrops (Teams)
+- Time: 2026-12-14T08:31:46Z (Asia/Shanghai 2026-12-14 16:31)
+- Tags: AI Agent, Testing, Frontend
+- Domains: AI & Machine Learning, Frontend & Mobile, Eng & Security
+- Link: https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/
+- Editor note: A concrete walkthrough of giving coding agents a self-verifying UI loop with Storybook and the Chromatic MCP, covering visual, accessibility, and interaction checks across themes, viewports, and states.
+
+## I Already Had OpenSSH
+- Source: Stefano Marinelli (Indie)
+- Time: 2026-12-14T08:30:00Z (Asia/Shanghai 2026-12-14 16:30)
+- Tags: Security, Networking, Linux
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/
+- Editor note: A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.
+
+## rm -rf employment
+- Source: The Daily WTF (Teams)
+- Time: 2026-12-14T06:30:00Z (Asia/Shanghai 2026-12-14 14:30)
+- Tags: Incident Review, SRE, Linux
+- Domains: Infra & Cloud Native, Observability & Perf
+- Link: https://thedailywtf.com/articles/rm-rf-employment
+- Editor note: A candid incident postmortem covering an accidental rm -rf of a codebase, botched backup restoration, and the permission and process failures behind it.
+
+## Avent of TinyGo: compiler, build thyself
+- Source: Dave Cheney (Indie)
+- Time: 2026-12-14T05:25:30Z (Asia/Shanghai 2026-12-14 13:25)
+- Tags: Compilers & Runtimes, Go
+- Domains: Languages & Systems
+- Link: https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting
+- Editor note: A concrete account of making the TinyGo compiler self-host, covering the cgo fixes and three-stage bootstrap verification that made it work.
+
+## automatically verifying software via loops of agony
+- Source: Geoffrey Huntley (Indie)
+- Time: 2026-12-14T00:35:37Z (Asia/Shanghai 2026-12-14 08:35)
+- Tags: Testing, AI Engineering, Distributed Systems
+- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
+- Link: https://ghuntley.com/agony/
+- Editor note: A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.
+
+## Are AI agents changing the economics of software abstraction?
+- Source: Thoughtbot (Teams)
+- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
+- Tags: Software Engineering, AI Engineering, Frontend
+- Domains: AI & Machine Learning, Frontend & Mobile, Eng & Security
+- Link: https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction
+- Editor note: A substantive analysis of how AI coding agents shift the trade-off between abstraction-driven developer productivity and runtime cost, grounded in Shopify's React Native move and Airbnb's experience.
+
+## The Web Performance Journey at trivago, Part 3: Rendering in the Right Place
+- Source: Trivago (Teams)
+- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
+- Tags: Web Performance, Frontend, Performance
+- Domains: Observability & Perf, Frontend & Mobile
+- Link: https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/
+- Editor note: A detailed, data-backed account of trivago's multi-year web performance work, covering the Fresnel-to-CSS-container-query migration and server-rendering SEO pages with real-user Core Web Vitals results.
+
+## Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend
+- Source: vLLM (Teams)
+- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
+- Tags: Performance, AI Engineering, LLM
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash
+- Editor note: A detailed performance study of serving DeepSeek-V4.1-Flash with vLLM Ascend on a 64-NPU SuperPoD, covering wide expert parallelism scaling, MoE and attention metadata optimizations, and CPU thread pinning with concrete measurements.
+
+## Scaling API security findings with streaming and bounded memory
+- Source: Datadog Engineering (Teams)
+- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
+- Tags: System Design, Performance, Security
+- Domains: Backend & Architecture, Observability & Perf, Eng & Security
+- Link: https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/
+- Editor note: A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.
 
 ## Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects
 - Source: Real Python (Teams)
@@ -12,6 +156,30 @@ Editor notes are in English.
 - Domains: Data & Storage, Observability & Perf, Languages & Systems
 - Link: https://realpython.com/fast-flexible-pandas/
 - Editor note: A hands-on benchmark comparing pandas idioms for row-wise versus vectorized processing, with clear explanations of why each approach performs differently.
+
+## Is it over for generic observability UIs?
+- Source: ClickHouse (Teams)
+- Time: 2026-12-13T00:15:00Z (Asia/Shanghai 2026-12-13 08:15)
+- Tags: Observability, System Design, AI Engineering
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://clickhouse.com/blog/is-it-over-for-generic-observability-uis
+- Editor note: A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.
+
+## Pedantic on Purpose
+- Source: Josh Sherman (Indie)
+- Time: 2026-12-13T00:00:00Z (date only, Asia/Shanghai 2026-12-13)
+- Tags: AI Engineering, Software Engineering, Build & Tooling
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://joshtronic.com/2026/12/13/pedantic-on-purpose/
+- Editor note: A practical account of encoding code-review nits into deterministic linter and static-analysis checks to keep LLM-generated code consistent without burning tokens.
+
+## A Language For Nobody
+- Source: Armin Ronacher (Indie)
+- Time: 2026-12-13T00:00:00Z (date only, Asia/Shanghai 2026-12-13)
+- Tags: AI Engineering, Compilers & Runtimes, Rust
+- Domains: AI & Machine Learning, Languages & Systems
+- Link: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
+- Editor note: A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.
 
 ## Formal Methods in Practice: Catching a Concurrency Bug with P
 - Source: Teleport (Teams)
@@ -53,6 +221,14 @@ Editor notes are in English.
 - Link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
 - Editor note: A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.
 
+## NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore
+- Source: Eugene Yan (Indie)
+- Time: 2026-12-12T00:00:00Z (date only, Asia/Shanghai 2026-12-12)
+- Tags: AI Engineering, LLM, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://eugeneyan.com/speaking/neurips-2026
+- Editor note: A detailed engineering talk on LLM evaluation that dissects grader false positives and negatives, judge drift, and reliability, with concrete practices for auditing evals.
+
 ## Debugging Routers
 - Source: Armin Ronacher (Indie)
 - Time: 2026-12-12T00:00:00Z (date only, Asia/Shanghai 2026-12-12)
@@ -76,6 +252,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning, Eng & Security
 - Link: https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/
 - Editor note: A detailed empirical study of multi-agent coding pipelines that exposes self-written test blind spots, reviewer rubber-stamping, and sandbox escapes, then distills concrete engineering controls like mutation gates and sealed egress.
+
+## Building an internal data science agent at Pinterest
+- Source: Pinterest (Teams)
+- Time: 2026-12-11T20:01:01Z (Asia/Shanghai 2026-12-12 04:01)
+- Tags: AI Agent, AI Engineering, Data Engineering
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2
+- Editor note: Pinterest details the six-layer architecture of its internal data science agent, covering tool execution loops, organizational context injection, personalization, and evaluation with concrete guardrails and design trade-offs.
 
 ## Building an internal data science agent at Pinterest
 - Source: Pinterest Engineering (Teams)
@@ -1276,227 +1460,3 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, Eng & Security
 - Link: https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/
 - Editor note: IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…
-
-## Copilot Fusion: #1 among coding agents, at one-third the cost
-- Source: GitHub Blog (Teams)
-- Time: 2026-12-07T16:54:29Z (Asia/Shanghai 2026-12-08 00:54)
-- Tags: AI Engineering, LLM, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
-- Editor note: Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .
-
-## Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 1
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-07T16:51:17Z (Asia/Shanghai 2026-12-08 00:51)
-- Tags: Databases, AWS
-- Domains: Data & Storage, Infra & Cloud Native
-- Link: https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/
-- Editor note: Consolidating multiple SQL Server instances onto one Amazon RDS for SQL Server instance cuts licensing costs but introduces collation conflicts. Part 1 of this two-part series explains why these conflicts occur, reproduces them in a hands-on lab, and shows how to choose the right server collation before you migrate.
-
-## Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 2
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-07T16:51:16Z (Asia/Shanghai 2026-12-08 00:51)
-- Tags: Databases, SQL, AWS
-- Domains: Data & Storage, Infra & Cloud Native
-- Link: https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/
-- Editor note: Collation conflicts are a common blocker when you consolidate SQL Server databases onto Amazon RDS for SQL Server. In this second post of the series, you fix those conflicts with five strategies, from quick workarounds to permanent column realignment, then measure their performance impact and verify the result.
-
-## Access control with Trusted Language Extensions for PostgreSQL
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-07T16:22:25Z (Asia/Shanghai 2026-12-08 00:22)
-- Tags: PostgreSQL, Databases, Security
-- Domains: Data & Storage, Eng & Security
-- Link: https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/
-- Editor note: On Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL, you can't edit pg_hba.conf to decide which users connect from which networks. This post shows how to enforce the same per-user, per-network rules with the clientauth hook in Trusted Language Extensions for PostgreSQL (pg_tle), with denylist and allowlist…
-
-## Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-07T16:15:50Z (Asia/Shanghai 2026-12-08 00:15)
-- Tags: PostgreSQL, Databases, Performance
-- Domains: Data & Storage, Observability & Perf
-- Link: https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/
-- Editor note: Parallel query in Amazon Aurora and Amazon RDS for PostgreSQL is automatic, which can cause CPU saturation and unpredictable performance in production. In Part 2, we cover the challenges, when to enable or disable parallel query, how to monitor it with Amazon CloudWatch Database Insights and PostgreSQL 18 metrics, and…
-
-## Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-07T16:15:33Z (Asia/Shanghai 2026-12-08 00:15)
-- Tags: PostgreSQL, Databases, Performance
-- Domains: Data & Storage, Observability & Perf
-- Link: https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/
-- Editor note: PostgreSQL parallel query can speed up analytical workloads, but without careful monitoring it can cause unexpected resource use in production. In Part 1, we introduce how parallel query works in Amazon Aurora and Amazon RDS for PostgreSQL, walk through every major parallel operation with real execution plans, and…
-
-## How Meltwater boosted Elasticsearch performance with AWS Graviton4
-- Source: AWS Architecture Blog (Teams)
-- Time: 2026-12-07T15:58:41Z (Asia/Shanghai 2026-12-07 23:58)
-- Tags: Search & Indexing, AWS, Performance
-- Domains: Data & Storage, Infra & Cloud Native, Observability & Perf
-- Link: https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/
-- Editor note: Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.
-
-## The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI
-- Source: AWS Architecture Blog (Teams)
-- Time: 2026-12-07T15:55:42Z (Asia/Shanghai 2026-12-07 23:55)
-- Tags: System Design, AWS, Security
-- Domains: Backend & Architecture, Infra & Cloud Native, Eng & Security
-- Link: https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/
-- Editor note: Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.
-
-## ★ Integers can have methods in Rust
-- Source: Freek Van der Herten (Indie)
-- Time: 2026-12-07T15:34:36Z (Asia/Shanghai 2026-12-07 23:34)
-- Tags: Rust, Type Systems
-- Domains: Languages & Systems
-- Link: https://freek.dev/3258-integers-can-have-methods-in-rust
-- Editor note: From Freek Van der Herten. Domain: Languages & Systems. Tags: Rust, Type Systems.
-
-## API design note: Avoiding the mutex trap
-- Source: Raymond Chen (Indie)
-- Time: 2026-12-07T15:00:00Z (Asia/Shanghai 2026-12-07 23:00)
-- Tags: API Design, Concurrency, System Design
-- Domains: Backend & Architecture
-- Link: https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/
-- Editor note: Avoid giving important information to someone who can't do anything about it. The post API design note: Avoiding the mutex trap appeared first on The Old New Thing .
-
-## Retire your Kafka consumer loop with Amazon MSK and AWS Lambda
-- Source: AWS Architecture Blog (Teams)
-- Time: 2026-12-07T14:43:57Z (Asia/Shanghai 2026-12-07 22:43)
-- Tags: Event-Driven, Serverless, SRE
-- Domains: Backend & Architecture, Infra & Cloud Native
-- Link: https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/
-- Editor note: Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.
-
-## LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-07T14:26:29Z (Asia/Shanghai 2026-12-07 22:26)
-- Tags: System Design, Databases, PostgreSQL
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data
-- Editor note: Organizations want to run real-time analytics on live transactional data without sacrificing consistency...
-
-## Incident Report: Ingestion Outage
-- Source: Honeycomb (Teams)
-- Time: 2026-12-07T14:00:00Z (Asia/Shanghai 2026-12-07 22:00)
-- Tags: Incident Review, SRE, Capacity & HA
-- Domains: Infra & Cloud Native, Observability & Perf
-- Link: https://www.honeycomb.io/blog/incident-report-ingestion-outage
-- Editor note: On November 25, 2026, Honeycomb's US ingestion service experienced 42 minutes of severe degradation followed by 10 minutes of complete unavailability. This report walks through the incident timeline and the remediations Honeycomb is implementing.
-
-## The unreasonable effectiveness of ticketing systems for agents
-- Source: LangChain (Teams)
-- Time: 2026-12-07T12:25:44Z (Asia/Shanghai 2026-12-07 20:25)
-- Tags: AI Agent, System Design, LLM
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents
-- Editor note: Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.
-
-## Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions
-- Source: Allen Institute for AI (Teams)
-- Time: 2026-12-07T08:00:00Z (Asia/Shanghai 2026-12-07 16:00)
-- Tags: AI Engineering, Machine Learning, LLM
-- Domains: AI & Machine Learning
-- Link: https://allenai.org/blog/weather-downscaling
-- Editor note: Vernier increases the resolution of NOAA’s operational forecasts 30-fold, using OlmoEarth embeddings and terrain, trained only on weather stations.
-
-## TLA+'s sudden rise to stardom
-- Source: Murat Demirbas (Indie)
-- Time: 2026-12-07T01:44:42Z (Asia/Shanghai 2026-12-07 09:44)
-- Tags: Distributed Systems, AI Engineering, Software Engineering
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html
-- Editor note: From Murat Demirbas. Domain: Backend & Architecture, AI & Machine Learning, Eng & Security. Tags: Distributed Systems, AI Engineering, Software Engineering.
-
-## When agents write the code, component APIs matter more
-- Source: Langfuse (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: Frontend, AI Engineering, Software Engineering
-- Domains: AI & Machine Learning, Frontend & Mobile, Eng & Security
-- Link: https://langfuse.com/blog/2026-11-20-design-system
-- Editor note: From Langfuse. Domain: AI & Machine Learning, Frontend & Mobile, Eng & Security. Tags: Frontend, AI Engineering, Software Engineering.
-
-## Rubrics as Privileged Information for Open-Ended Generation
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: LLM, AI Engineering, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://machinelearning.apple.com/research/rubrics-privileged-information
-- Editor note: On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended…
-
-## What we learned running Cognee's agent memory on Turso
-- Source: Turso (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: Databases, AI Agent, Python
-- Domains: Data & Storage, AI & Machine Learning, Languages & Systems
-- Link: https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso
-- Editor note: All four of Cognee's stores now run on Turso Database, the open-source Rust rewrite of SQLite, with one database file per dataset. Here's how it works, and the engine limits we found and retested on 0.8 and 0.9.
-
-## MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving
-- Source: vLLM (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: AI Engineering, Performance, LLM
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-07-mixfusion
-- Editor note: MixFusion separates reusable mixed-resolution batching machinery from model adaptation in vLLM-Omni. We explain the shared abstractions and evaluate the current Qwen-Image integration.
-
-## vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB
-- Source: vLLM (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: Performance, LLM, AI Engineering
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-07-sleep-whole-gpu
-- Editor note: A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built with NVIDIA and Alibaba Cloud.
-
-## Wiring Global GPU Compute Into One Fabric
-- Source: Prime Intellect (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: Networking, Distributed Systems, Platform Engineering
-- Domains: Backend & Architecture, Infra & Cloud Native
-- Link: https://www.primeintellect.ai/blog/prime-edge
-- Editor note: From Prime Intellect. Domain: Backend & Architecture, Infra & Cloud Native. Tags: Networking, Distributed Systems, Platform Engineering.
-
-## Harness Adapters for All, Now!
-- Source: Hugging Face (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: AI Engineering, LLM, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://huggingface.co/blog/harness-adapters-for-all
-- Editor note: From Hugging Face. Domain: AI & Machine Learning, Eng & Security. Tags: AI Engineering, LLM, Testing.
-
-## How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager
-- Source: Android (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: Android, Performance, Debugging
-- Domains: Observability & Perf, Frontend & Mobile
-- Link: https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager
-- Editor note: Before ProfilingManager, identifying subtle memory leaks caused by third-party frameworks or edge-case lifecycle behaviors often required weeks of manual trial and error.
-
-## The Web Performance Journey at trivago, Part 2: Third Parties and Tracking
-- Source: Trivago (Teams)
-- Time: 2026-12-07T00:00:00Z (date only, Asia/Shanghai 2026-12-07)
-- Tags: Web Performance, Performance, Frontend
-- Domains: Observability & Perf, Frontend & Mobile
-- Link: https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/
-- Editor note: Part 2 of our web performance series: a bot-detection script, our tag manager and a cookie banner, and what each one cost the people using our pages.
-
-## Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?
-- Source: Doug Brown (Indie)
-- Time: 2026-12-06T23:35:11Z (Asia/Shanghai 2026-12-07 07:35)
-- Tags: Compilers & Runtimes, AI Engineering, Security
-- Domains: AI & Machine Learning, Languages & Systems, Eng & Security
-- Link: https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/
-- Editor note: Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through an extremely tedious reverse engineering project that would have otherwise been way too crazy to work on (even by my standards), and in the process discovered what I believe are two GPL violations. If you don’t enjoy reading…
-
-## Avent of TinyGo: //go:inline
-- Source: Dave Cheney (Indie)
-- Time: 2026-12-06T22:35:40Z (Asia/Shanghai 2026-12-07 06:35)
-- Tags: Compilers & Runtimes, Go, Performance
-- Domains: Observability & Perf, Languages & Systems
-- Link: https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline
-- Editor note: From Dave Cheney. Domain: Observability & Perf, Languages & Systems. Tags: Compilers & Runtimes, Go, Performance.
-
-## The Clock Starts Before Day Zero
-- Source: Jerry Gamblin (Indie)
-- Time: 2026-12-06T20:02:54Z (Asia/Shanghai 2026-12-07 04:02)
-- Tags: Security, Incident Review, SRE
-- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
-- Link: https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/
-- Editor note: PHP2Shell was probed in a honeypot four days before its patch shipped, about one KEV addition in five lands on or before the day its CVE goes public, and Project Zero’s 90 days is scheduled to be 30 by 2028: your patch SLA is counting from the wrong day. On 2 December in Dundee I ... Read more
