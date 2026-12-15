@@ -5,9 +5,49 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/networking.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Self-service AWS PrivateLink for ClickHouse Managed Postgres</title>
+      <link>https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</guid>
+      <pubDate>Tue, 15 Dec 2026 12:46:21 GMT</pubDate>
+      <description xml:lang="en">It explains the architecture and design trade-offs behind self-service AWS PrivateLink for managed Postgres, including per-AZ NLBs, failover-aware endpoint services, and explicit connection approval.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AWS</category>
+      <category>Networking</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Future-Proof Your Apps Now for Post-Quantum Identity with OIDC</title>
+      <link>https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</link>
+      <guid isPermaLink="true">https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It gives a substantive engineering analysis of post-quantum identity, comparing SAML and OIDC on key rotation and migration trade-offs with actionable guidance.</description>
+      <dc:creator>Okta</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://developer.okta.com/feed.xml">Okta</source>
+    </item>
+    <item>
+      <title>GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets</title>
+      <link>https://cloud.google.com/blog/products/networking/gke-granular-nat/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/gke-granular-nat/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the design and resource model behind namespace-level egress IP isolation in GKE, built on Cloud NAT source-based rules, with concrete deployment patterns and trade-offs.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Kubernetes</category>
+      <category>Networking</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>The AI that logged in as me</title>
       <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
@@ -49,6 +89,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>Post-Quantum Cryptography on Apple Platforms</title>
+      <link>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</link>
+      <guid isPermaLink="true">https://nshipster.com/post-quantum-cryptography-on-apple-platforms</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed, hands-on look at how Apple&apos;s networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.</description>
+      <dc:creator>NSHipster</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>iOS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="http://nshipster.com/feed.xml">NSHipster</source>
     </item>
     <item>
       <title>Debugging Routers</title>
@@ -206,19 +261,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
-    </item>
-    <item>
-      <title>The Links We Leave Behind</title>
-      <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:51:00 GMT</pubDate>
-      <description xml:lang="en">In 2009, when I still had an ADSL line that came from an exchange far enough away for the choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch ST605 managed to stay connected at 704 kbit/s, which was a good result on that line (one of the other modems couldn&apos;t even detect the…</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>Networking</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
   </channel>
 </rss>

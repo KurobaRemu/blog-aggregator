@@ -5,9 +5,75 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
+      <description xml:lang="en">It details a multimodal architecture that couples a tabular foundation model encoder with an LLM, covering projector design, LoRA training, synthetic alignment data, and context-window compression trade-offs.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+      <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of running a 1.51B-parameter robot policy on an 8 GB Jetson, covering MuJoCo digital-twin simulation, scripted-expert data generation, photorealistic re-rendering, and latency and memory benchmarks.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+      <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
+      <description xml:lang="en">A detailed technical account of RAD-TFM, covering systematic weakness discovery, adaptive synthetic data generation, and domain adaptation for tabular foundation models.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>Machine Learning</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+      <link>https://huggingface.co/blog/phonon-small</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of shrinking text-to-speech models to microcontroller scale, covering codec compression, blind-listening evaluation, and on-device inference performance.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Personalizing Seller Forum discussions for over a million sellers across five stores</title>
+      <link>https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores</guid>
+      <pubDate>Mon, 14 Dec 2026 21:03:38 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of a large-scale forum personalization pipeline, covering XGBoost ranking, cost-aware LLM content selection, cold-start handling, and A/B test results.</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>Recommendations</category>
+      <category>Machine Learning</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
     <item>
       <title>Build a Recommendation Engine With Collaborative Filtering</title>
       <link>https://realpython.com/build-recommendation-engine-collaborative-filtering/</link>
@@ -165,50 +231,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
-      <link>https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">From Pinterest. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>Machine Learning</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">From Pinterest Engineering. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>Machine Learning</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
     </item>
   </channel>
 </rss>

@@ -5,54 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/search-indexing.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>SPECTER3：面向科学搜索与专利检索的嵌入模型</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 GMT</pubDate>
-      <description xml:lang="zh-CN">介绍科学检索与专利检索嵌入模型家族的设计、训练方法与工程取舍，含长上下文、任务指令、压缩感知目标等技术细节。
-原题：SPECTER3: Embeddings for scientific search and patent retrieval</description>
-      <dc:creator>Hugging Face</dc:creator>
+      <title>EOS 如何为现场服务构建 AI Agent</title>
+      <link>https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 EOS 如何构建面向现场服务的 AI Agent，涵盖多源数据治理、混合检索与重排序、零件号校验及引用溯源等工程细节，并给出可迁移的实践经验。
+原题：How EOS built an AI agent for field service</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
       <category>AI工程</category>
       <category>搜索与索引</category>
-      <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
-      <title>SPECTER3：面向科学搜索与专利检索的嵌入模型</title>
-      <link>https://allenai.org/blog/specter3</link>
-      <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Ai2 官方技术博客，详细说明了科学文献与专利检索嵌入模型的架构演进、训练目标、数据来源与模型选型取舍，属于有深入细节的 AI 工程文章。
-原题：SPECTER3: Embeddings for scientific search and patent retrieval</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI工程</category>
+      <title>动态分配向量检索计算资源，将磁盘 I/O 降低 4 倍</title>
+      <link>https://turbopuffer.com/blog/dynamic-vector-rescoring</link>
+      <guid isPermaLink="true">https://turbopuffer.com/blog/dynamic-vector-rescoring</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了向量检索中量化、重打分与缓存层级之间的工程取舍，并给出动态分配计算以降低磁盘 I/O 的设计思路，具有可迁移的系统优化价值。
+原题：Dynamically allocating vector search compute for 4× lower disk I/O</description>
+      <dc:creator>turbopuffer</dc:creator>
+      <category>性能优化</category>
       <category>搜索与索引</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>用 .NET AI 技术栈为 Jellyfin 添加语义搜索</title>
-      <link>https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用 .NET AI 技术栈为 Jellyfin 构建语义搜索插件的架构与实现，涵盖文档抽取、分块、向量存储和模型调用等工程细节，具有可迁移的设计参考价值。
-原题：Add semantic search to Jellyfin with the .NET AI stack</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI工程</category>
-      <category>搜索与索引</category>
-      <category>系统设计</category>
+      <category>缓存</category>
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://turbopuffer.com/blog/rss.xml">turbopuffer</source>
     </item>
   </channel>
 </rss>

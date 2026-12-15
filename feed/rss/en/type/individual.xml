@@ -5,9 +5,64 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fragments: December 15</title>
+      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
+      <description xml:lang="en">A substantive set of practitioner notes on agentic engineering, covering data provenance, data contracts, integration design, and build-versus-buy trade-offs in enterprise systems.</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>Verifying municipal laws with Lean</title>
+      <link>https://carlosbecker.com/posts/lean-brlaw/</link>
+      <guid isPermaLink="true">https://carlosbecker.com/posts/lean-brlaw/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of formalizing and verifying municipal statutes in Lean 4, covering the trust boundary between untrusted Python/OCR extraction and kernel-checked proofs, multi-city adapters, and concrete defect findings.</description>
+      <dc:creator>Carlos Becker</dc:creator>
+      <category>Type Systems</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://carlosbecker.com/index.xml">Carlos Becker</source>
+    </item>
+    <item>
+      <title>LLMs set alert thresholds</title>
+      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on study of how LLMs reason about alert thresholds, exposing heavy-tail statistics, small-sample uncertainty, and recurring reasoning failure modes relevant to both SRE and AI engineering.</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>SRE</category>
+      <category>LLM</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
+    <item>
+      <title>The Oldest Digital Signature</title>
+      <link>https://upcoder.com/23/the-oldest-digital-signature</link>
+      <guid isPermaLink="true">https://upcoder.com/23/the-oldest-digital-signature</guid>
+      <pubDate>Mon, 14 Dec 2026 12:22:31 GMT</pubDate>
+      <description xml:lang="en">A detailed technical walkthrough of Lamport hash-based one-time signatures, with working Python code, size comparisons against Ed25519, and a quantitative analysis of how key reuse erodes security.</description>
+      <dc:creator>Thomas Young</dc:creator>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="http://upcoder.com/feed">Thomas Young</source>
+    </item>
     <item>
       <title>The SD card that was empty... except it wasn&apos;t</title>
       <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
@@ -38,6 +93,17 @@
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
     <item>
+      <title>Comparing timezone-aware and naive datetimes in Python</title>
+      <link>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</link>
+      <guid isPermaLink="true">https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="en">A focused technical explanation of Python&apos;s datetime comparison semantics between naive and timezone-aware values, including DST fold handling.</description>
+      <dc:creator>Lerner Consulting Blog</dc:creator>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
+    </item>
+    <item>
       <title>Avent of TinyGo: compiler, build thyself</title>
       <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
       <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
@@ -63,6 +129,17 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
+    </item>
+    <item>
+      <title>Python datetime fold: Resolving ambiguous times at DST fall back</title>
+      <link>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</link>
+      <guid isPermaLink="true">https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="en">A focused, practical explanation of how Python&apos;s datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.</description>
+      <dc:creator>Lerner Consulting Blog</dc:creator>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
     </item>
     <item>
       <title>Pedantic on Purpose</title>
@@ -255,102 +332,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
-    </item>
-    <item>
-      <title>Inside the Intel 8087 chip: logarithm algorithms</title>
-      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
-      <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
-      <pubDate>Tue, 08 Dec 2026 17:33:50 GMT</pubDate>
-      <description xml:lang="en">From Ken Shirriff. Domain: Languages &amp; Systems. Tags: Compilers &amp; Runtimes, C/C++.</description>
-      <dc:creator>Ken Shirriff</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://www.righto.com/feeds/posts/default">Ken Shirriff</source>
-    </item>
-    <item>
-      <title>The Links We Leave Behind</title>
-      <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:51:00 GMT</pubDate>
-      <description xml:lang="en">In 2009, when I still had an ADSL line that came from an exchange far enough away for the choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch ST605 managed to stay connected at 704 kbit/s, which was a good result on that line (one of the other modems couldn&apos;t even detect the…</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>Networking</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
-    </item>
-    <item>
-      <title>Correct Software II: What Went Wrong</title>
-      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Testing</category>
-      <category>Incident Review</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>Correct Software II: What Went Wrong</title>
-      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Marc Brooker. Domain: Backend &amp; Architecture, Observability &amp; Perf, Eng &amp; Security. Tags: Distributed Systems, Testing, Debugging.</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Testing</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>A web app for running live transcription through Cohere Transcribe 2</title>
-      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
-      <description xml:lang="en">Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…</description>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
-    </item>
-    <item>
-      <title>Goldilocks and Solinas Primes</title>
-      <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:05:48 GMT</pubDate>
-      <description xml:lang="en">The original Goldilocks prime Mark Hamburg called the prime number p = 2448 − 2224 − 1 the Goldilocks prime for two reasons. First, the number has the form of the polynomial whose root defines the golden ratio φ² − φ − 1. Second, the elliptic curve he designed for encryption, Ed448, has a base field of order […] The…</description>
-      <dc:creator>John D. Cook</dc:creator>
-      <category>Security</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>The Raspberry Pi 5 can FINALLY go to sleep</title>
-      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
-      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
-      <description xml:lang="en">The Raspberry Pi 5 finally has sleep—more specifically, Suspend to RAM . It&apos;s in beta for the Pi 5, 500, 500+, and Compute Module 5—any Pi running the BCM2712. This has been possible since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023…</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>Linux</category>
-      <category>Performance</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
   </channel>
 </rss>

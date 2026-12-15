@@ -5,9 +5,97 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>控制 Laravel PHP 队列任务异常的上报方式</title>
+      <link>https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Tue, 15 Dec 2026 13:45:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 Laravel 队列任务异常上报机制，包括回调执行时机、重试与失败判定、无限重试任务的陷阱及测试清理，具有可迁移的工程实践价值。
+原题：Control How Laravel PHP Reports Queue Job Exceptions</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>修复 AI 审查者发现的问题前该问的四个问题，以及说“不”的人性</title>
+      <link>https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以真实 PR 数据与案例，深入讨论 AI 代码审查发现的可达性判断、修复取舍与测试固化问题，属于可迁移的工程实践经验。
+原题：4 questions to ask before fixing an AI reviewer&apos;s findings, and the humanness of saying &quot;no&quot;</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
+      <title>数据库镜像：Stripe 如何用生产流量测试数据库变更</title>
+      <link>https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</link>
+      <guid isPermaLink="true">https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Stripe 如何用生产流量镜像测试数据库变更，涵盖快照恢复、oplog 追赶、链式文件复制等工程细节，具有可迁移的实践经验。
+原题：Database Mirroring: How Stripe tests database changes with production traffic</description>
+      <dc:creator>Stripe</dc:creator>
+      <category>数据库</category>
+      <category>测试工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stripe.dev/blog/feed">Stripe</source>
+    </item>
+    <item>
+      <title>Agent 评估就绪清单</title>
+      <link>https://www.langchain.com/blog/agent-evaluation-readiness-checklist</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agent-evaluation-readiness-checklist</guid>
+      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
+      <description xml:lang="zh-CN">LangChain 工程博客关于 AI Agent 评估体系建设的实操清单，涵盖错误分析、评估分层与能力/回归评估分离等可迁移工程实践。
+原题：Agent Evaluation Readiness Checklist</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>我们如何为 Deep Agents 构建评测</title>
+      <link>https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</guid>
+      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Deep Agents 的评测体系设计，涵盖数据来源、指标定义、分类运行与失败模式分析，属于可迁移的 AI 工程实践经验。
+原题：How we build evals for Deep Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>我们如何将 LangSmith Chat 重构为持久化 Agent</title>
+      <link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>
+      <pubDate>Mon, 14 Dec 2026 18:19:22 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将聊天机器人重构为持久化 Agent 的工程实践，涵盖评测体系、沙箱隔离、MCP 工具按需加载等可迁移的设计取舍。
+原题：How we rebuilt LangSmith Chat into a persistent agent</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>用 Jev 做决策：用 Fake 和真实样例测试 AI 规则</title>
       <link>https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
@@ -204,82 +292,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>构建一个能证明其补丁有效并持续学习的缺陷修复 Agent</title>
-      <link>https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 BugFixAgent 的工程实现，包括双向单元测试验证、结构化知识库和仓库绑定等设计取舍，属于可迁移的 AI 工程实践经验。
-原题：Building a bug-fixing agent that proves its patches and gets better as it learns</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>基于 500+ 合并修复构建的补丁工作手册</title>
-      <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自 Trail of Bits 的实战经验总结，基于 500+ 上游合并补丁，系统讲解用 AI Agent 做威胁建模、漏洞复现与修复验证的工程化流程，细节扎实且可迁移。
-原题：A patching playbook built from 500+ merged fixes</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>安全</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>基于 500+ 合并修复构建的补丁工作手册</title>
-      <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自 Trail of Bits 的工程实践文章，基于 500+ 合并修复总结出可迁移的漏洞修补工作流，涵盖威胁建模、复现验证与回归检查等深入细节。
-原题：A patching playbook built from 500+ merged fixes</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>安全</category>
-      <category>软件工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>正确的软件 II：问题出在哪里</title>
-      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者复盘了经过形式化验证的分布式锁客户端为何仍出现 35 个真实缺陷，深入分析了活性、规格缺口、集成代码与 fork 安全等工程取舍，具有很强可迁移性。
-原题：Correct Software II: What Went Wrong</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>分布式系统</category>
-      <category>测试工程</category>
-      <category>事故复盘</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>正确的软件 II：问题出在哪里</title>
-      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">AWS 工程师对形式化验证的租约客户端进行缺陷复盘，深入分析安全性、活性、fork 安全与集成代码中的 bug 来源，属于可迁移的工程实践经验。
-原题：Correct Software II: What Went Wrong</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>分布式系统</category>
-      <category>测试工程</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
     </item>
   </channel>
 </rss>

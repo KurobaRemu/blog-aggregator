@@ -5,9 +5,86 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>深入解析 Kafka ClickPipes 的 exactly-once 摄取</title>
+      <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</guid>
+      <pubDate>Tue, 15 Dec 2026 20:16:52 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 Kafka 到 ClickHouse 的 exactly-once 摄取机制，涵盖幂等生产者、offset 追踪与去重策略等分布式系统取舍，具备可迁移的工程细节。
+原题：A deep-dive into exactly-once ingestion in Kafka ClickPipes</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>分布式系统</category>
+      <category>数据工程</category>
+      <category>流处理</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>ClickHouse Cloud 的水平自动扩缩容：以更少的步骤跟随需求</title>
+      <link>https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</guid>
+      <pubDate>Tue, 15 Dec 2026 18:59:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 ClickHouse Cloud 水平自动扩缩容的设计取舍、扩缩容时延对比、基于多信号与双窗口的副本数决策算法，以及连接复用导致新副本空闲的工程问题，具备可迁移的实践经验。
+原题：Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>容量与高可用</category>
+      <category>分布式系统</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>用 Lean 4 证明 AWS Aurora 数据分发协议的健壮性</title>
+      <link>https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</guid>
+      <pubDate>Mon, 14 Dec 2026 18:11:39 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用 Lean 4 对 AWS Aurora 分布式存储协议 Grover 进行形式化验证的工程实践，涵盖冗余修复协议、LLM 辅助生成规格与证明的迭代流程，具有可迁移的技术细节。
+原题：Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>分布式系统</category>
+      <category>数据库</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>深入 Dataflow Streaming 内部：重构 shuffle 投递与状态提交</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Dataflow 流式 shuffle 的两项核心重构：用长连接双向流替代逐 bundle RPC，以及用子分片状态提交隔离慢 key，包含问题背景、设计取舍与生产影响，属于可迁移的分布式系统工程实践。
+原题：Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>分布式系统</category>
+      <category>流处理</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>从批处理到流处理：在 Meta 规模下复用迁移方法论</title>
+      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 工程团队详细复盘了将广告排序实时流处理管道的状态从远程 ZippyDB 迁移到本地 RocksDB 的工程方法，包含影子/反向影子/清理三阶段生命周期、流式场景下数据一致性校验与预热等取舍细节，具备可迁移的实践经验。
+原题：From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>流处理</category>
+      <category>数据工程</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>通过痛苦循环自动验证软件</title>
       <link>https://ghuntley.com/agony/</link>
@@ -38,6 +115,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
+    </item>
+    <item>
+      <title>Cov-EPLB：vLLM 中面向 MoE 服务的协方差感知专家负载均衡</title>
+      <link>https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 MoE 专家并行中二阶负载波动的成因，并给出无需额外副本的协方差感知负载均衡方案及实测数据，属于有取舍分析和可迁移经验的工程文章。
+原题：Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>Netflix 模型服务中的推理：从经典机器学习到 LLM</title>
@@ -162,38 +255,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>正确的软件 II：问题出在哪里</title>
-      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者复盘了经过形式化验证的分布式锁客户端为何仍出现 35 个真实缺陷，深入分析了活性、规格缺口、集成代码与 fork 安全等工程取舍，具有很强可迁移性。
-原题：Correct Software II: What Went Wrong</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>分布式系统</category>
-      <category>测试工程</category>
-      <category>事故复盘</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>正确的软件 II：问题出在哪里</title>
-      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">AWS 工程师对形式化验证的租约客户端进行缺陷复盘，深入分析安全性、活性、fork 安全与集成代码中的 bug 来源，属于可迁移的工程实践经验。
-原题：Correct Software II: What Went Wrong</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>分布式系统</category>
-      <category>测试工程</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
     </item>
   </channel>
 </rss>

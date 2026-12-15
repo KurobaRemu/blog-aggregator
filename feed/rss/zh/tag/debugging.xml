@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>自演化 Agent 能从 Langfuse trace 中学到什么？</title>
+      <link>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了一个自演化 AI Agent 通过 Langfuse trace 定位浏览器 Agent 坐标错误、迭代修改指令与求解器并在多布局上验证的完整调试过程，具有可迁移的工程实践价值。
+原题：What can a self-evolving agent learn from Langfuse traces?</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI Agent</category>
+      <category>调试</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+    </item>
+    <item>
+      <title>当 Trace 把锅甩给 All-Reduce：在 vLLM 中用物理上界校验 Profiler</title>
+      <link>https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过 roofline 分析与控制实验，纠正了 profiler 将 all-reduce 误判为瓶颈的结论，定位到 HIP graph 捕获不完整与 CPU 争用导致的 host 侧停顿，并给出可迁移的性能诊断方法。
+原题：When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>那张空白的 SD 卡……其实并不空</title>
       <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
@@ -163,37 +192,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
-    </item>
-    <item>
-      <title>正确的软件 II：问题出在哪里</title>
-      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">AWS 工程师对形式化验证的租约客户端进行缺陷复盘，深入分析安全性、活性、fork 安全与集成代码中的 bug 来源，属于可迁移的工程实践经验。
-原题：Correct Software II: What Went Wrong</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>分布式系统</category>
-      <category>测试工程</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>为什么 git blame 不足以追踪生产环境 bug</title>
-      <link>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:39:08 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 git blame 在追踪生产 bug 时的局限，引用了实证研究和 AI Agent 方法的对比数据，属于有技术细节的调试与工程实践讨论。
-原题：Why git blame is not enough to trace a production bug</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>调试</category>
-      <category>Git</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
   </channel>
 </rss>

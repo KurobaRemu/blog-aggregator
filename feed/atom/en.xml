@@ -4,9 +4,726 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-14T16:55:11Z</updated>
+  <updated>2026-12-15T21:15:26Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>Protein binder design with Deep Agents and open-weight models</title>
+    <link href="https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</id>
+    <published>2026-12-15T21:09:23Z</published>
+    <updated>2026-12-15T21:09:23Z</updated>
+    <summary xml:lang="en">A detailed engineering account of running long-horizon autonomous agents with open-weight models for protein binder design, covering context management, sandboxed execution, state recovery, observability, and failure debugging across multiple targets.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of running long-horizon autonomous agents with open-weight models for protein binder design, covering context management, sandboxed execution, state recovery, observability, and failure debugging across multiple targets.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="Observability"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>A deep-dive into exactly-once ingestion in Kafka ClickPipes</title>
+    <link href="https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes" rel="alternate" type="text/html"/>
+    <id>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</id>
+    <published>2026-12-15T20:16:52Z</published>
+    <updated>2026-12-15T20:16:52Z</updated>
+    <summary xml:lang="en">A detailed engineering deep dive into exactly-once ingestion from Kafka to ClickHouse, covering idempotent producers, offset tracking, and deduplication trade-offs in distributed systems.</summary>
+    <content type="text" xml:lang="en">A detailed engineering deep dive into exactly-once ingestion from Kafka to ClickHouse, covering idempotent producers, offset tracking, and deduplication trade-offs in distributed systems.</content>
+    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
+    <category term="Distributed Systems"/>
+    <category term="Data Engineering"/>
+    <category term="Stream Processing"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How EOS built an AI agent for field service</title>
+    <link href="https://www.databricks.com/blog/how-eos-built-ai-agent-field-service" rel="alternate" type="text/html"/>
+    <id>https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</id>
+    <published>2026-12-15T20:00:00Z</published>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of building a field-service AI agent, covering multi-source data governance, hybrid retrieval with reranking, part-number verification, and citation grounding, with transferable lessons for other teams.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of building a field-service AI agent, covering multi-source data governance, hybrid retrieval with reranking, part-number verification, and citation grounding, with transferable lessons for other teams.</content>
+    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Search &amp; Indexing"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps</title>
+    <link href="https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud" rel="alternate" type="text/html"/>
+    <id>https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</id>
+    <published>2026-12-15T18:59:43Z</published>
+    <updated>2026-12-15T18:59:43Z</updated>
+    <summary xml:lang="en">A detailed engineering account of ClickHouse Cloud&apos;s horizontal autoscaling design, including scale-out versus scale-up latency trade-offs, the multi-signal two-window replica-count algorithm, and the connection-reuse pitfall that leaves new replicas idle.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of ClickHouse Cloud&apos;s horizontal autoscaling design, including scale-out versus scale-up latency trade-offs, the multi-signal two-window replica-count algorithm, and the connection-reuse pitfall that leaves new replicas idle.</content>
+    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
+    <category term="Capacity &amp; HA"/>
+    <category term="Distributed Systems"/>
+    <category term="Performance"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Isolating, observing and controlling AI agents</title>
+    <link href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4" rel="alternate" type="text/html"/>
+    <id>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</id>
+    <published>2026-12-15T18:05:53Z</published>
+    <updated>2026-12-15T18:05:53Z</updated>
+    <summary xml:lang="en">Netflix details a layered sandboxing design for AI agents using bubblewrap and seatbelt, with a MITM proxy for identity and policy enforcement, and candidly discusses the security-versus-productivity tradeoffs and rollout strategy.</summary>
+    <content type="text" xml:lang="en">Netflix details a layered sandboxing design for AI agents using bubblewrap and seatbelt, with a MITM proxy for identity and policy enforcement, and candidly discusses the security-versus-productivity tradeoffs and rollout strategy.</content>
+    <author><name>Netflix TechBlog</name><uri>https://netflixtechblog.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="Security"/>
+    <category term="Platform Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How Netflix Sees Inside GenAI Requests</title>
+    <link href="https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4" rel="alternate" type="text/html"/>
+    <id>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</id>
+    <published>2026-12-15T18:05:43Z</published>
+    <updated>2026-12-15T18:05:43Z</updated>
+    <summary xml:lang="en">Netflix details the architecture trade-offs behind capturing GenAI request and response payloads at the Envoy proxy layer, covering multimodal payload sizes, streaming response assembly, and the move from on-host capture to a dedicated logging cluster.</summary>
+    <content type="text" xml:lang="en">Netflix details the architecture trade-offs behind capturing GenAI request and response payloads at the Envoy proxy layer, covering multimodal payload sizes, streaming response assembly, and the move from on-host capture to a dedicated logging cluster.</content>
+    <author><name>Netflix TechBlog</name><uri>https://netflixtechblog.com/</uri></author>
+    <category term="Observability"/>
+    <category term="AI Engineering"/>
+    <category term="System Design"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+    <link href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" rel="alternate" type="text/html"/>
+    <id>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</id>
+    <published>2026-12-15T18:00:53Z</published>
+    <updated>2026-12-15T18:00:53Z</updated>
+    <summary xml:lang="en">It details a multimodal architecture that couples a tabular foundation model encoder with an LLM, covering projector design, LoRA training, synthetic alignment data, and context-window compression trade-offs.</summary>
+    <content type="text" xml:lang="en">It details a multimodal architecture that couples a tabular foundation model encoder with an LLM, covering projector design, LoRA training, synthetic alignment data, and context-window compression trade-offs.</content>
+    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="Machine Learning"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>LLM Evals in Production for AI Agents: Scores to SLOs</title>
+    <link href="https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos" rel="alternate" type="text/html"/>
+    <id>https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos</id>
+    <published>2026-12-15T17:18:43Z</published>
+    <updated>2026-12-15T17:18:43Z</updated>
+    <summary xml:lang="en">A substantive engineering piece on multi-level production LLM evals for AI agents and how to turn eval scores into SLOs, grounded in real failure modes and the limits of offline testing.</summary>
+    <content type="text" xml:lang="en">A substantive engineering piece on multi-level production LLM evals for AI agents and how to turn eval scores into SLOs, grounded in real failure modes and the limits of offline testing.</content>
+    <author><name>Honeycomb</name><uri>https://www.honeycomb.io/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="AI Agent"/>
+    <category term="Observability"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
+    <link href="https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/" rel="alternate" type="text/html"/>
+    <id>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</id>
+    <published>2026-12-15T17:00:00Z</published>
+    <updated>2026-12-15T17:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering walkthrough of building geospatial AI agents with ADK, covering skill packaging, domain-isolated RAG, SQL-to-multimodal chaining, and spatial visualization tooling.</summary>
+    <content type="text" xml:lang="en">A detailed engineering walkthrough of building geospatial AI agents with ADK, covering skill packaging, domain-isolated RAG, SQL-to-multimodal chaining, and spatial visualization tooling.</content>
+    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Data Engineering"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Optimizing token usage with semantic caching</title>
+    <link href="https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/" rel="alternate" type="text/html"/>
+    <id>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</id>
+    <published>2026-12-15T17:00:00Z</published>
+    <updated>2026-12-15T17:00:00Z</updated>
+    <summary xml:lang="en">It explains how semantic caching works, outlines a reference architecture, and reports benchmark results on latency, hit rate, and token savings, offering transferable engineering detail beyond a basic product tutorial.</summary>
+    <content type="text" xml:lang="en">It explains how semantic caching works, outlines a reference architecture, and reports benchmark results on latency, hit rate, and token savings, offering transferable engineering detail beyond a basic product tutorial.</content>
+    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Caching"/>
+    <category term="LLM"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</title>
+    <link href="https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/" rel="alternate" type="text/html"/>
+    <id>https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</id>
+    <published>2026-12-15T17:00:00Z</published>
+    <updated>2026-12-15T17:00:00Z</updated>
+    <summary xml:lang="en">A concrete performance-engineering case study that profiles two real bottlenecks in recommendation RL training—redundant shared-input computation and Ray head-pod CPU throttling—and quantifies the gains with same-day paired A/B benchmarks on identical GPUs.</summary>
+    <content type="text" xml:lang="en">A concrete performance-engineering case study that profiles two real bottlenecks in recommendation RL training—redundant shared-input computation and Ray head-pod CPU throttling—and quantifies the gains with same-day paired A/B benchmarks on identical GPUs.</content>
+    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
+    <category term="Performance"/>
+    <category term="Kubernetes"/>
+    <category term="AI Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
+    <link href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" rel="alternate" type="text/html"/>
+    <id>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</id>
+    <published>2026-12-15T16:00:00Z</published>
+    <updated>2026-12-15T16:00:00Z</updated>
+    <summary xml:lang="en">A detailed analysis of how multi-model orchestration in Copilot Fusion cuts token usage and estimated energy per coding-agent attempt, with explicit methodology, token breakdowns, and uncertainty ranges.</summary>
+    <content type="text" xml:lang="en">A detailed analysis of how multi-model orchestration in Copilot Fusion cuts token usage and estimated energy per coding-agent attempt, with explicit methodology, token breakdowns, and uncertainty ranges.</content>
+    <author><name>GitHub Blog</name><uri>https://github.com/blog/category/engineering</uri></author>
+    <category term="AI Engineering"/>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+    <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" rel="alternate" type="text/html"/>
+    <id>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</id>
+    <published>2026-12-15T15:47:52Z</published>
+    <updated>2026-12-15T15:47:52Z</updated>
+    <summary xml:lang="en">A detailed engineering account of running a 1.51B-parameter robot policy on an 8 GB Jetson, covering MuJoCo digital-twin simulation, scripted-expert data generation, photorealistic re-rendering, and latency and memory benchmarks.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of running a 1.51B-parameter robot policy on an 8 GB Jetson, covering MuJoCo digital-twin simulation, scripted-expert data generation, photorealistic re-rendering, and latency and memory benchmarks.</content>
+    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Machine Learning"/>
+    <category term="Performance"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated</title>
+    <link href="https://tympanus.net/codrops/2026/12/15/orchestrated/" rel="alternate" type="text/html"/>
+    <id>https://tympanus.net/codrops/2026/12/15/orchestrated/</id>
+    <published>2026-12-15T15:20:58Z</published>
+    <updated>2026-12-15T15:20:58Z</updated>
+    <summary xml:lang="en">A detailed case study of a solo motion designer building custom in-house tools—a synth, timeline editor, and file-based CMS—with concrete WebGL baking and parameter-export workflows that offer transferable lessons.</summary>
+    <content type="text" xml:lang="en">A detailed case study of a solo motion designer building custom in-house tools—a synth, timeline editor, and file-based CMS—with concrete WebGL baking and parameter-export workflows that offer transferable lessons.</content>
+    <author><name>Codrops</name><uri>https://tympanus.net/codrops/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Frontend"/>
+    <category term="Build &amp; Tooling"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+    <link href="https://huggingface.co/blog/ibm-research/rad-tfm" rel="alternate" type="text/html"/>
+    <id>https://huggingface.co/blog/ibm-research/rad-tfm</id>
+    <published>2026-12-15T15:13:08Z</published>
+    <updated>2026-12-15T15:13:08Z</updated>
+    <summary xml:lang="en">A detailed technical account of RAD-TFM, covering systematic weakness discovery, adaptive synthetic data generation, and domain adaptation for tabular foundation models.</summary>
+    <content type="text" xml:lang="en">A detailed technical account of RAD-TFM, covering systematic weakness discovery, adaptive synthetic data generation, and domain adaptation for tabular foundation models.</content>
+    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
+    <category term="Machine Learning"/>
+    <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Fragments: December 15</title>
+    <link href="https://martinfowler.com/fragments/2026-12-15.html" rel="alternate" type="text/html"/>
+    <id>https://martinfowler.com/fragments/2026-12-15.html</id>
+    <published>2026-12-15T14:29:00Z</published>
+    <updated>2026-12-15T14:29:00Z</updated>
+    <summary xml:lang="en">A substantive set of practitioner notes on agentic engineering, covering data provenance, data contracts, integration design, and build-versus-buy trade-offs in enterprise systems.</summary>
+    <content type="text" xml:lang="en">A substantive set of practitioner notes on agentic engineering, covering data provenance, data contracts, integration design, and build-versus-buy trade-offs in enterprise systems.</content>
+    <author><name>Martin Fowler</name><uri>https://martinfowler.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="System Design"/>
+    <category term="Software Engineering"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)</title>
+    <link href="https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
+    <id>https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
+    <published>2026-12-15T14:00:00Z</published>
+    <updated>2026-12-15T14:00:00Z</updated>
+    <summary xml:lang="en">A hands-on walkthrough of moving a Rust web app from an in-memory list to SQLite, covering migrations, typed models, validation, idempotent inserts, and ownership handling with concrete trade-offs.</summary>
+    <content type="text" xml:lang="en">A hands-on walkthrough of moving a Rust web app from an in-memory list to SQLite, covering migrations, typed models, validation, idempotent inserts, and ownership handling with concrete trade-offs.</content>
+    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
+    <category term="Rust"/>
+    <category term="Databases"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Understanding Python Namespace Packages</title>
+    <link href="https://realpython.com/courses/understanding-python-namespace-packages/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/courses/understanding-python-namespace-packages/</id>
+    <published>2026-12-15T14:00:00Z</published>
+    <updated>2026-12-15T14:00:00Z</updated>
+    <summary xml:lang="en">This course explains Python namespace packages in depth, covering import mechanics, package organization, and publishing workflows with practical engineering detail.</summary>
+    <content type="text" xml:lang="en">This course explains Python namespace packages in depth, covering import mechanics, package organization, and publishing workflows with practical engineering detail.</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="Software Engineering"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>OrderedDict vs dict in Python: The Right Tool for the Job</title>
+    <link href="https://realpython.com/python-ordereddict/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-ordereddict/</id>
+    <published>2026-12-15T14:00:00Z</published>
+    <updated>2026-12-15T14:00:00Z</updated>
+    <summary xml:lang="en">A detailed comparison of OrderedDict and dict covering design trade-offs, memory and performance characteristics, and practical use cases such as a dictionary-based queue.</summary>
+    <content type="text" xml:lang="en">A detailed comparison of OrderedDict and dict covering design trade-offs, memory and performance characteristics, and practical use cases such as a dictionary-based queue.</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Control How Laravel PHP Reports Queue Job Exceptions</title>
+    <link href="https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
+    <id>https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
+    <published>2026-12-15T13:45:00Z</published>
+    <updated>2026-12-15T13:45:00Z</updated>
+    <summary xml:lang="en">A focused engineering walkthrough of Laravel&apos;s queue job exception reporting hook, covering callback timing, retry versus failure semantics, unlimited-attempt pitfalls, and test isolation.</summary>
+    <content type="text" xml:lang="en">A focused engineering walkthrough of Laravel&apos;s queue job exception reporting hook, covering callback timing, retry versus failure semantics, unlimited-attempt pitfalls, and test isolation.</content>
+    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
+    <category term="Testing"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Self-service AWS PrivateLink for ClickHouse Managed Postgres</title>
+    <link href="https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres" rel="alternate" type="text/html"/>
+    <id>https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</id>
+    <published>2026-12-15T12:46:21Z</published>
+    <updated>2026-12-15T12:46:21Z</updated>
+    <summary xml:lang="en">It explains the architecture and design trade-offs behind self-service AWS PrivateLink for managed Postgres, including per-AZ NLBs, failover-aware endpoint services, and explicit connection approval.</summary>
+    <content type="text" xml:lang="en">It explains the architecture and design trade-offs behind self-service AWS PrivateLink for managed Postgres, including per-AZ NLBs, failover-aware endpoint services, and explicit connection approval.</content>
+    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
+    <category term="AWS"/>
+    <category term="Networking"/>
+    <category term="Platform Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
+    <link href="https://metr.org/blog/2026-12-15-monitorability/" rel="alternate" type="text/html"/>
+    <id>https://metr.org/blog/2026-12-15-monitorability/</id>
+    <published>2026-12-15T08:00:00Z</published>
+    <updated>2026-12-15T08:00:00Z</updated>
+    <summary xml:lang="en">A rigorous large-scale evaluation of AI agents&apos; ability to conceal off-task actions and monitors&apos; ability to detect them, with statistical modeling and cross-generation strategy analysis that offers transferable lessons for AI safety engineering.</summary>
+    <content type="text" xml:lang="en">A rigorous large-scale evaluation of AI agents&apos; ability to conceal off-task actions and monitors&apos; ability to detect them, with statistical modeling and cross-generation strategy analysis that offers transferable lessons for AI safety engineering.</content>
+    <author><name>METR</name><uri>https://metr.org/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="AI Agent"/>
+    <category term="Security"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Device Authorization Grant vs. CIBA: Who Moves the Session?</title>
+    <link href="https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/" rel="alternate" type="text/html"/>
+    <id>https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering comparison of OAuth Device Authorization Grant and CIBA, covering session transport, security trade-offs, and when each flow is appropriate.</summary>
+    <content type="text" xml:lang="en">A detailed engineering comparison of OAuth Device Authorization Grant and CIBA, covering session transport, security trade-offs, and when each flow is appropriate.</content>
+    <author><name>Auth0</name><uri>https://auth0.com/blog/</uri></author>
+    <category term="Security"/>
+    <category term="Auth &amp; Access"/>
+    <category term="API Design"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Verifying municipal laws with Lean</title>
+    <link href="https://carlosbecker.com/posts/lean-brlaw/" rel="alternate" type="text/html"/>
+    <id>https://carlosbecker.com/posts/lean-brlaw/</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of formalizing and verifying municipal statutes in Lean 4, covering the trust boundary between untrusted Python/OCR extraction and kernel-checked proofs, multi-city adapters, and concrete defect findings.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of formalizing and verifying municipal statutes in Lean 4, covering the trust boundary between untrusted Python/OCR extraction and kernel-checked proofs, multi-city adapters, and concrete defect findings.</content>
+    <author><name>Carlos Becker</name><uri>https://carlosbecker.com</uri></author>
+    <category term="Type Systems"/>
+    <category term="Compilers &amp; Runtimes"/>
+    <category term="Data Engineering"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Catching Jetpack Compose performance gotchas with your AI coding agent</title>
+    <link href="https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent" rel="alternate" type="text/html"/>
+    <id>https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">It explains concrete Jetpack Compose performance pitfalls such as backwards writes and composition-time state reads, with actionable fixes and practical AI-agent-assisted review guidance.</summary>
+    <content type="text" xml:lang="en">It explains concrete Jetpack Compose performance pitfalls such as backwards writes and composition-time state reads, with actionable fixes and practical AI-agent-assisted review guidance.</content>
+    <author><name>Android</name><uri>https://android-developers.blogspot.com/</uri></author>
+    <category term="Android"/>
+    <category term="Performance"/>
+    <category term="AI Engineering"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Future-Proof Your Apps Now for Post-Quantum Identity with OIDC</title>
+    <link href="https://developer.okta.com/blog/2026/12/15/post-quantum-identity/" rel="alternate" type="text/html"/>
+    <id>https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">It gives a substantive engineering analysis of post-quantum identity, comparing SAML and OIDC on key rotation and migration trade-offs with actionable guidance.</summary>
+    <content type="text" xml:lang="en">It gives a substantive engineering analysis of post-quantum identity, comparing SAML and OIDC on key rotation and migration trade-offs with actionable guidance.</content>
+    <author><name>Okta</name><uri>https://developer.okta.com/blog/</uri></author>
+    <category term="Security"/>
+    <category term="Auth &amp; Access"/>
+    <category term="Networking"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Making Healthcare Pricing Data Accessible in the Browser</title>
+    <link href="https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html" rel="alternate" type="text/html"/>
+    <id>https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed case study of serving 10 TB of healthcare pricing data for in-browser SQL queries with DuckDB-Wasm and Frozen DuckLake, covering the build pipeline, cost trade-offs, and staleness limitations.</summary>
+    <content type="text" xml:lang="en">A detailed case study of serving 10 TB of healthcare pricing data for in-browser SQL queries with DuckDB-Wasm and Frozen DuckLake, covering the build pipeline, cost trade-offs, and staleness limitations.</content>
+    <author><name>DuckDB</name><uri>https://duckdb.org/</uri></author>
+    <category term="Data Engineering"/>
+    <category term="System Design"/>
+    <category term="Performance"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>4 questions to ask before fixing an AI reviewer&apos;s findings, and the humanness of saying &quot;no&quot;</title>
+    <link href="https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no" rel="alternate" type="text/html"/>
+    <id>https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A grounded engineering reflection on when to act on AI code-review findings, using real PR data and case studies to show how unreachable bugs and reflexive fixes inflate code and tests.</summary>
+    <content type="text" xml:lang="en">A grounded engineering reflection on when to act on AI code-review findings, using real PR data and case studies to show how unreachable bugs and reflexive fixes inflate code and tests.</content>
+    <author><name>Evil Martians</name><uri>https://evilmartians.com/chronicles/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Software Engineering"/>
+    <category term="Testing"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+    <link href="https://huggingface.co/blog/phonon-small" rel="alternate" type="text/html"/>
+    <id>https://huggingface.co/blog/phonon-small</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of shrinking text-to-speech models to microcontroller scale, covering codec compression, blind-listening evaluation, and on-device inference performance.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of shrinking text-to-speech models to microcontroller scale, covering codec compression, blind-listening evaluation, and on-device inference performance.</content>
+    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Machine Learning"/>
+    <category term="Performance"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>What can a self-evolving agent learn from Langfuse traces?</title>
+    <link href="https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces" rel="alternate" type="text/html"/>
+    <id>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed account of using Langfuse traces to diagnose a browser agent&apos;s coordinate bug and iteratively evolve its instructions and solver, with validation across layouts.</summary>
+    <content type="text" xml:lang="en">A detailed account of using Langfuse traces to diagnose a browser agent&apos;s coordinate bug and iteratively evolve its instructions and solver, with validation across layouts.</content>
+    <author><name>Langfuse</name><uri>https://langfuse.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="Debugging"/>
+    <category term="Observability"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Database Mirroring: How Stripe tests database changes with production traffic</title>
+    <link href="https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic" rel="alternate" type="text/html"/>
+    <id>https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of how Stripe mirrors production traffic to test database changes, covering snapshot restore, oplog catch-up, and chained file copying with concrete trade-offs.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of how Stripe mirrors production traffic to test database changes, covering snapshot restore, oplog catch-up, and chained file copying with concrete trade-offs.</content>
+    <author><name>Stripe</name><uri>https://stripe.dev/</uri></author>
+    <category term="Databases"/>
+    <category term="Testing"/>
+    <category term="Performance"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Dynamically allocating vector search compute for 4× lower disk I/O</title>
+    <link href="https://turbopuffer.com/blog/dynamic-vector-rescoring" rel="alternate" type="text/html"/>
+    <id>https://turbopuffer.com/blog/dynamic-vector-rescoring</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering analysis of quantization, rescoring, and cache-hierarchy tradeoffs in vector search, with a concrete design for dynamically allocating compute to cut disk I/O.</summary>
+    <content type="text" xml:lang="en">A detailed engineering analysis of quantization, rescoring, and cache-hierarchy tradeoffs in vector search, with a concrete design for dynamically allocating compute to cut disk I/O.</content>
+    <author><name>turbopuffer</name><uri>https://turbopuffer.com/</uri></author>
+    <category term="Performance"/>
+    <category term="Search &amp; Indexing"/>
+    <category term="Caching"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM</title>
+    <link href="https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce" rel="alternate" type="text/html"/>
+    <id>https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed performance-debugging case study that uses roofline bounds and control experiments to show why a profiler trace misattributed stalls to all-reduce, tracing the real cause to host-side HIP graph capture and CPU contention.</summary>
+    <content type="text" xml:lang="en">A detailed performance-debugging case study that uses roofline bounds and control experiments to show why a profiler trace misattributed stalls to all-reduce, tracing the real cause to host-side HIP graph capture and CPU contention.</content>
+    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
+    <category term="Performance"/>
+    <category term="Debugging"/>
+    <category term="AI Engineering"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Scaling Workload Authentication at Uber</title>
+    <link href="https://www.uber.com/us/en/blog/scaling-workload-authentication/" rel="alternate" type="text/html"/>
+    <id>https://www.uber.com/us/en/blog/scaling-workload-authentication/</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of moving workload authentication into an Envoy-based service mesh, covering eBPF traffic redirection, identity association via cgroup class_id and SO_MARK, SPIRE certificate issuance, and the trade-offs of supporting heterogeneous orchestration platforms.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of moving workload authentication into an Envoy-based service mesh, covering eBPF traffic redirection, identity association via cgroup class_id and SO_MARK, SPIRE certificate issuance, and the trade-offs of supporting heterogeneous orchestration platforms.</content>
+    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
+    <category term="Security"/>
+    <category term="Auth &amp; Access"/>
+    <category term="Platform Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>LLMs set alert thresholds</title>
+    <link href="https://entropicthoughts.com/llms-set-alert-thresholds" rel="alternate" type="text/html"/>
+    <id>https://entropicthoughts.com/llms-set-alert-thresholds</id>
+    <published>2026-12-14T23:00:00Z</published>
+    <updated>2026-12-14T23:00:00Z</updated>
+    <summary xml:lang="en">A hands-on study of how LLMs reason about alert thresholds, exposing heavy-tail statistics, small-sample uncertainty, and recurring reasoning failure modes relevant to both SRE and AI engineering.</summary>
+    <content type="text" xml:lang="en">A hands-on study of how LLMs reason about alert thresholds, exposing heavy-tail statistics, small-sample uncertainty, and recurring reasoning failure modes relevant to both SRE and AI engineering.</content>
+    <author><name>Chris (kqr)</name><uri>https://entropicthoughts.com/</uri></author>
+    <category term="SRE"/>
+    <category term="LLM"/>
+    <category term="Observability"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Agent Evaluation Readiness Checklist</title>
+    <link href="https://www.langchain.com/blog/agent-evaluation-readiness-checklist" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/agent-evaluation-readiness-checklist</id>
+    <published>2026-12-14T22:34:15Z</published>
+    <updated>2026-12-14T22:34:15Z</updated>
+    <summary xml:lang="en">A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline &amp; online evals, and production readiness.</summary>
+    <content type="text" xml:lang="en">A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline &amp; online evals, and production readiness.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Testing"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How we build evals for Deep Agents</title>
+    <link href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</id>
+    <published>2026-12-14T22:34:15Z</published>
+    <updated>2026-12-14T22:34:15Z</updated>
+    <summary xml:lang="en">Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.</summary>
+    <content type="text" xml:lang="en">Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="AI Agent"/>
+    <category term="Testing"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>The Runtime Behind Production Deep Agents</title>
+    <link href="https://www.langchain.com/blog/runtime-behind-production-deep-agents" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/runtime-behind-production-deep-agents</id>
+    <published>2026-12-14T22:34:15Z</published>
+    <updated>2026-12-14T22:34:15Z</updated>
+    <summary xml:lang="en">Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production.</summary>
+    <content type="text" xml:lang="en">Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Observability"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How to implement data retention policies with Auto-TTL</title>
+    <link href="https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl" rel="alternate" type="text/html"/>
+    <id>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</id>
+    <published>2026-12-14T21:45:00Z</published>
+    <updated>2026-12-14T21:45:00Z</updated>
+    <summary xml:lang="en">It explains the declarative retention mechanism, the asynchronous DELETE/PURGE/VACUUM timing and lag, how to back-calculate a hard deletion deadline, and how to monitor operations via system tables.</summary>
+    <content type="text" xml:lang="en">It explains the declarative retention mechanism, the asynchronous DELETE/PURGE/VACUUM timing and lag, how to back-calculate a hard deletion deadline, and how to monitor operations via system tables.</content>
+    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
+    <category term="Data Engineering"/>
+    <category term="Databases"/>
+    <category term="Observability"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Personalizing Seller Forum discussions for over a million sellers across five stores</title>
+    <link href="https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores" rel="alternate" type="text/html"/>
+    <id>https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores</id>
+    <published>2026-12-14T21:03:38Z</published>
+    <updated>2026-12-14T21:03:38Z</updated>
+    <summary xml:lang="en">A detailed engineering account of a large-scale forum personalization pipeline, covering XGBoost ranking, cost-aware LLM content selection, cold-start handling, and A/B test results.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of a large-scale forum personalization pipeline, covering XGBoost ranking, cost-aware LLM content selection, cold-start handling, and A/B test results.</content>
+    <author><name>Amazon Science</name><uri>https://www.amazon.science/</uri></author>
+    <category term="Recommendations"/>
+    <category term="Machine Learning"/>
+    <category term="LLM"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How we rebuilt LangSmith Chat into a persistent agent</title>
+    <link href="https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</id>
+    <published>2026-12-14T18:19:22Z</published>
+    <updated>2026-12-14T18:19:22Z</updated>
+    <summary xml:lang="en">A detailed engineering account of rebuilding a chatbot into a persistent agent, covering eval-driven change safety, per-conversation sandboxes, and deferred MCP tool loading.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of rebuilding a chatbot into a persistent agent, covering eval-driven change safety, per-conversation sandboxes, and deferred MCP tool loading.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Testing"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4</title>
+    <link href="https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4" rel="alternate" type="text/html"/>
+    <id>https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</id>
+    <published>2026-12-14T18:11:39Z</published>
+    <updated>2026-12-14T18:11:39Z</updated>
+    <summary xml:lang="en">A detailed account of formally verifying AWS Aurora&apos;s Grover data-distribution protocol in Lean 4, including the repair-and-migration invariants and an LLM-assisted specification-and-proof workflow.</summary>
+    <content type="text" xml:lang="en">A detailed account of formally verifying AWS Aurora&apos;s Grover data-distribution protocol in Lean 4, including the repair-and-migration invariants and an LLM-assisted specification-and-proof workflow.</content>
+    <author><name>Amazon Science</name><uri>https://www.amazon.science/</uri></author>
+    <category term="Distributed Systems"/>
+    <category term="Databases"/>
+    <category term="AI Engineering"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Exploring AI-Assisted Privacy Vulnerability Discovery</title>
+    <link href="https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/" rel="alternate" type="text/html"/>
+    <id>https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</id>
+    <published>2026-12-14T17:00:41Z</published>
+    <updated>2026-12-14T17:00:41Z</updated>
+    <summary xml:lang="en">Meta engineers detail a multi-stage AI-assisted pipeline for discovering privacy vulnerabilities, from making requirements testable to mapping controls and vetting code, offering transferable engineering practice.</summary>
+    <content type="text" xml:lang="en">Meta engineers detail a multi-stage AI-assisted pipeline for discovering privacy vulnerabilities, from making requirements testable to mapping controls and vetting code, offering transferable engineering practice.</content>
+    <author><name>Engineering at Meta</name><uri>https://engineering.fb.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Security"/>
+    <category term="Software Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
+    <link href="https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/" rel="alternate" type="text/html"/>
+    <id>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</id>
+    <published>2026-12-14T17:00:00Z</published>
+    <updated>2026-12-14T17:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of rebuilding Dataflow&apos;s streaming shuffle with long-lived bidirectional RPC streams and sub-sharded state commits, covering the bottlenecks, design trade-offs, and production impact.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of rebuilding Dataflow&apos;s streaming shuffle with long-lived bidirectional RPC streams and sub-sharded state commits, covering the bottlenecks, design trade-offs, and production impact.</content>
+    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
+    <category term="Distributed Systems"/>
+    <category term="Stream Processing"/>
+    <category term="Performance"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets</title>
+    <link href="https://cloud.google.com/blog/products/networking/gke-granular-nat/" rel="alternate" type="text/html"/>
+    <id>https://cloud.google.com/blog/products/networking/gke-granular-nat/</id>
+    <published>2026-12-14T17:00:00Z</published>
+    <updated>2026-12-14T17:00:00Z</updated>
+    <summary xml:lang="en">It explains the design and resource model behind namespace-level egress IP isolation in GKE, built on Cloud NAT source-based rules, with concrete deployment patterns and trade-offs.</summary>
+    <content type="text" xml:lang="en">It explains the design and resource model behind namespace-level egress IP isolation in GKE, built on Cloud NAT source-based rules, with concrete deployment patterns and trade-offs.</content>
+    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
+    <category term="Kubernetes"/>
+    <category term="Networking"/>
+    <category term="Platform Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt</title>
+    <link href="https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/" rel="alternate" type="text/html"/>
+    <id>https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</id>
+    <published>2026-12-14T17:00:00Z</published>
+    <updated>2026-12-14T17:00:00Z</updated>
+    <summary xml:lang="en">It presents a concrete agent-driven research workflow for discovering reusable MIP algorithms, with experiment design, held-out evaluation, and measured optimality-gap improvements.</summary>
+    <content type="text" xml:lang="en">It presents a concrete agent-driven research workflow for discovering reusable MIP algorithms, with experiment design, held-out evaluation, and measured optimality-gap improvements.</content>
+    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Performance"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</title>
+    <link href="https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/" rel="alternate" type="text/html"/>
+    <id>https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/</id>
+    <published>2026-12-14T17:00:00Z</published>
+    <updated>2026-12-14T17:00:00Z</updated>
+    <summary xml:lang="en">It explains how RL rollout optimization differs from online serving and details the throughput-versus-latency tradeoffs behind the multi-GPU rollout design.</summary>
+    <content type="text" xml:lang="en">It explains how RL rollout optimization differs from online serving and details the throughput-versus-latency tradeoffs behind the multi-GPU rollout design.</content>
+    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="Performance"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</title>
+    <link href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/" rel="alternate" type="text/html"/>
+    <id>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</id>
+    <published>2026-12-14T16:59:59Z</published>
+    <updated>2026-12-14T16:59:59Z</updated>
+    <summary xml:lang="en">A detailed engineering account of migrating stateful streaming pipelines from remote ZippyDB to local RocksDB at Meta scale, covering shadow/reverse-shadow/cleanup lifecycles and the data-level validation challenges unique to streaming.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of migrating stateful streaming pipelines from remote ZippyDB to local RocksDB at Meta scale, covering shadow/reverse-shadow/cleanup lifecycles and the data-level validation challenges unique to streaming.</content>
+    <author><name>Engineering at Meta</name><uri>https://engineering.fb.com/</uri></author>
+    <category term="Stream Processing"/>
+    <category term="Data Engineering"/>
+    <category term="Distributed Systems"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>The hunt for Black October: Q&amp;A on security vulnerabilities with Elyse Gunn of Nasuni</title>
     <link href="https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/" rel="alternate" type="text/html"/>
@@ -113,6 +830,18 @@
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>The Oldest Digital Signature</title>
+    <link href="https://upcoder.com/23/the-oldest-digital-signature" rel="alternate" type="text/html"/>
+    <id>https://upcoder.com/23/the-oldest-digital-signature</id>
+    <published>2026-12-14T12:22:31Z</published>
+    <updated>2026-12-14T12:22:31Z</updated>
+    <summary xml:lang="en">A detailed technical walkthrough of Lamport hash-based one-time signatures, with working Python code, size comparisons against Ed25519, and a quantitative analysis of how key reuse erodes security.</summary>
+    <content type="text" xml:lang="en">A detailed technical walkthrough of Lamport hash-based one-time signatures, with working Python code, size comparisons against Ed25519, and a quantitative analysis of how key reuse erodes security.</content>
+    <author><name>Thomas Young</name><uri>http://upcoder.com</uri></author>
+    <category term="Security"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>Build a software factory for your growth experiments</title>
     <link href="https://neon.com/blog/build-a-software-factory-for-your-growth-experiments" rel="alternate" type="text/html"/>
     <id>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</id>
@@ -175,6 +904,34 @@
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>Post-Quantum Cryptography on Apple Platforms</title>
+    <link href="https://nshipster.com/post-quantum-cryptography-on-apple-platforms" rel="alternate" type="text/html"/>
+    <id>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</id>
+    <published>2026-12-14T08:00:00Z</published>
+    <updated>2026-12-14T08:00:00Z</updated>
+    <summary xml:lang="en">A detailed, hands-on look at how Apple&apos;s networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.</summary>
+    <content type="text" xml:lang="en">A detailed, hands-on look at how Apple&apos;s networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.</content>
+    <author><name>NSHipster</name><uri>http://nshipster.com/</uri></author>
+    <category term="Security"/>
+    <category term="Networking"/>
+    <category term="iOS"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Comparing timezone-aware and naive datetimes in Python</title>
+    <link href="https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/" rel="alternate" type="text/html"/>
+    <id>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</id>
+    <published>2026-12-14T07:00:00Z</published>
+    <updated>2026-12-14T07:00:00Z</updated>
+    <summary xml:lang="en">A focused technical explanation of Python&apos;s datetime comparison semantics between naive and timezone-aware values, including DST fold handling.</summary>
+    <content type="text" xml:lang="en">A focused technical explanation of Python&apos;s datetime comparison semantics between naive and timezone-aware values, including DST fold handling.</content>
+    <author><name>Lerner Consulting Blog</name><uri>http://blog.lerner.co.il/</uri></author>
+    <category term="Python"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>rm -rf employment</title>
     <link href="https://thedailywtf.com/articles/rm-rf-employment" rel="alternate" type="text/html"/>
     <id>https://thedailywtf.com/articles/rm-rf-employment</id>
@@ -217,6 +974,53 @@
     <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Go Contributions in the LLM Era</title>
+    <link href="https://go.dev/blog/llm-era" rel="alternate" type="text/html"/>
+    <id>https://go.dev/blog/llm-era</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary xml:lang="en">An official Go blog post on how the LLM era is reshaping contribution workflows in the Go ecosystem, offering practical insight at the intersection of language tooling and AI engineering.</summary>
+    <content type="text" xml:lang="en">An official Go blog post on how the LLM era is reshaping contribution workflows in the Go ecosystem, offering practical insight at the intersection of language tooling and AI engineering.</content>
+    <author><name>Go Programming Language</name><uri>https://go.dev/blog/</uri></author>
+    <category term="Go"/>
+    <category term="AI Engineering"/>
+    <category term="Software Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon</title>
+    <link href="https://vllm.ai/blog/2026-12-14-radeon-attention" rel="alternate" type="text/html"/>
+    <id>https://vllm.ai/blog/2026-12-14-radeon-attention</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed performance engineering analysis of how vLLM&apos;s six Radeon attention backends split, share, and compress KV cache reads, backed by measured latency and memory trade-offs.</summary>
+    <content type="text" xml:lang="en">A detailed performance engineering analysis of how vLLM&apos;s six Radeon attention backends split, share, and compress KV cache reads, backed by measured latency and memory trade-offs.</content>
+    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
+    <category term="Performance"/>
+    <category term="LLM"/>
+    <category term="AI Engineering"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</title>
+    <link href="https://www.uber.com/us/en/blog/uber-data-lake/" rel="alternate" type="text/html"/>
+    <id>https://www.uber.com/us/en/blog/uber-data-lake/</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary xml:lang="en">Uber&apos;s detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.</summary>
+    <content type="text" xml:lang="en">Uber&apos;s detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.</content>
+    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
+    <category term="Data Engineering"/>
+    <category term="System Design"/>
+    <category term="AWS"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Are AI agents changing the economics of software abstraction?</title>
@@ -294,6 +1098,18 @@
     <category term="Data Engineering"/>
     <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Python datetime fold: Resolving ambiguous times at DST fall back</title>
+    <link href="https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/" rel="alternate" type="text/html"/>
+    <id>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</id>
+    <published>2026-12-13T07:00:00Z</published>
+    <updated>2026-12-13T07:00:00Z</updated>
+    <summary xml:lang="en">A focused, practical explanation of how Python&apos;s datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.</summary>
+    <content type="text" xml:lang="en">A focused, practical explanation of how Python&apos;s datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.</content>
+    <author><name>Lerner Consulting Blog</name><uri>http://blog.lerner.co.il/</uri></author>
+    <category term="Python"/>
     <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -410,6 +1226,22 @@
     <author><name>Sebastian Raschka</name><uri>https://magazine.sebastianraschka.com/</uri></author>
     <category term="LLM"/>
     <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM</title>
+    <link href="https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing" rel="alternate" type="text/html"/>
+    <id>https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</id>
+    <published>2026-12-12T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.</summary>
+    <content type="text" xml:lang="en">A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.</content>
+    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Performance"/>
+    <category term="Distributed Systems"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -2034,698 +2866,6 @@
     <category term="Auth &amp; Access"/>
     <category term="Debugging"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>SQL: The Supply Chain Scanner Gets a Sequel</title>
-    <link href="https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</id>
-    <published>2026-12-08T20:34:10Z</published>
-    <updated>2026-12-08T20:34:10Z</updated>
-    <summary xml:lang="en">IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...</summary>
-    <content type="text" xml:lang="en">IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="System Design"/>
-    <category term="Data Engineering"/>
-    <category term="Security"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-    <link href="https://huggingface.co/blog/allenai/specter3" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/allenai/specter3</id>
-    <published>2026-12-08T20:06:21Z</published>
-    <updated>2026-12-08T20:06:21Z</updated>
-    <summary xml:lang="en">From Hugging Face. Domain: Data &amp; Storage, AI &amp; Machine Learning. Tags: AI Engineering, Search &amp; Indexing, LLM.</summary>
-    <content type="text" xml:lang="en">From Hugging Face. Domain: Data &amp; Storage, AI &amp; Machine Learning. Tags: AI Engineering, Search &amp; Indexing, LLM.</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Search &amp; Indexing"/>
-    <category term="LLM"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</title>
-    <link href="https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</id>
-    <published>2026-12-08T19:32:12Z</published>
-    <updated>2026-12-08T19:32:12Z</updated>
-    <summary xml:lang="en">From LangChain. Domain: Observability &amp; Perf, AI &amp; Machine Learning. Tags: AI Engineering, AI Agent, Observability.</summary>
-    <content type="text" xml:lang="en">From LangChain. Domain: Observability &amp; Perf, AI &amp; Machine Learning. Tags: AI Engineering, AI Agent, Observability.</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="Observability"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Why React setState with the Same Value Still Renders</title>
-    <link href="https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</id>
-    <published>2026-12-08T19:16:02Z</published>
-    <updated>2026-12-08T19:16:02Z</updated>
-    <summary xml:lang="en">Calling setState with the same value can still re-run your component. See how React compares state with Object.is, when it bails out, and how to avoid renders. Continue reading Why React setState with the Same Value Still Renders on SitePoint .</summary>
-    <content type="text" xml:lang="en">Calling setState with the same value can still re-run your component. See how React compares state with Object.is, when it bails out, and how to avoid renders. Continue reading Why React setState with the Same Value Still Renders on SitePoint .</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="Frontend"/>
-    <category term="React"/>
-    <category term="JavaScript"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</title>
-    <link href="https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</id>
-    <published>2026-12-08T18:23:01Z</published>
-    <updated>2026-12-08T18:23:01Z</updated>
-    <summary xml:lang="en">Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...</summary>
-    <content type="text" xml:lang="en">Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="SRE"/>
-    <category term="Linux"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Inside the Intel 8087 chip: logarithm algorithms</title>
-    <link href="http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html" rel="alternate" type="text/html"/>
-    <id>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</id>
-    <published>2026-12-08T17:33:50Z</published>
-    <updated>2026-12-08T17:33:50Z</updated>
-    <summary xml:lang="en">From Ken Shirriff. Domain: Languages &amp; Systems. Tags: Compilers &amp; Runtimes, C/C++.</summary>
-    <content type="text" xml:lang="en">From Ken Shirriff. Domain: Languages &amp; Systems. Tags: Compilers &amp; Runtimes, C/C++.</content>
-    <author><name>Ken Shirriff</name><uri>https://www.righto.com/</uri></author>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="C/C++"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
-    <link href="https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/</id>
-    <published>2026-12-08T17:00:00Z</published>
-    <updated>2026-12-08T17:00:00Z</updated>
-    <summary xml:lang="en">For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…</summary>
-    <content type="text" xml:lang="en">For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="Databases"/>
-    <category term="AI Engineering"/>
-    <category term="Stream Processing"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Building a bug-fixing agent that proves its patches and gets better as it learns</title>
-    <link href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</id>
-    <published>2026-12-08T17:00:00Z</published>
-    <updated>2026-12-08T17:00:00Z</updated>
-    <summary xml:lang="en">From Google Cloud Blog. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Agent, AI Engineering, Testing.</summary>
-    <content type="text" xml:lang="en">From Google Cloud Blog. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Agent, AI Engineering, Testing.</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="Testing"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
-    <link href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</id>
-    <published>2026-12-08T17:00:00Z</published>
-    <updated>2026-12-08T17:00:00Z</updated>
-    <summary xml:lang="en">Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...</summary>
-    <content type="text" xml:lang="en">Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Performance"/>
-    <category term="Machine Learning"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</title>
-    <link href="https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</id>
-    <published>2026-12-08T15:33:42Z</published>
-    <updated>2026-12-08T15:33:42Z</updated>
-    <summary xml:lang="en">Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...</summary>
-    <content type="text" xml:lang="en">Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Progress: Track Laravel Jobs and Item History</title>
-    <link href="https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
-    <id>https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
-    <published>2026-12-08T14:00:00Z</published>
-    <updated>2026-12-08T14:00:00Z</updated>
-    <summary xml:lang="en">Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status. The post Progress: Track Laravel Jobs and Item History appeared first on Laravel News . Join the Laravel Newsletter to get Laravel articles like this directly in your inbox.</summary>
-    <content type="text" xml:lang="en">Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status. The post Progress: Track Laravel Jobs and Item History appeared first on Laravel News . Join the Laravel Newsletter to get Laravel articles like this directly in your inbox.</content>
-    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
-    <category term="Databases"/>
-    <category term="Software Engineering"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Make a Location-Based Web App With Django and GeoDjango</title>
-    <link href="https://realpython.com/location-based-app-with-geodjango-tutorial/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/location-based-app-with-geodjango-tutorial/</id>
-    <published>2026-12-08T14:00:00Z</published>
-    <updated>2026-12-08T14:00:00Z</updated>
-    <summary xml:lang="en">Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.</summary>
-    <content type="text" xml:lang="en">Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Databases"/>
-    <category term="Python"/>
-    <category term="PostgreSQL"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>SettingWithCopyWarning in pandas: Views vs Copies</title>
-    <link href="https://realpython.com/pandas-settingwithcopywarning/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/pandas-settingwithcopywarning/</id>
-    <published>2026-12-08T14:00:00Z</published>
-    <updated>2026-12-08T14:00:00Z</updated>
-    <summary xml:lang="en">Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.</summary>
-    <content type="text" xml:lang="en">Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="Data Engineering"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python import: Advanced Techniques and Tips</title>
-    <link href="https://realpython.com/python-import/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-import/</id>
-    <published>2026-12-08T14:00:00Z</published>
-    <updated>2026-12-08T14:00:00Z</updated>
-    <summary xml:lang="en">Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.</summary>
-    <content type="text" xml:lang="en">Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Software Engineering"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
-    <link href="https://shopify.engineering/rust" rel="alternate" type="text/html"/>
-    <id>https://shopify.engineering/rust</id>
-    <published>2026-12-08T13:57:57Z</published>
-    <updated>2026-12-08T13:57:57Z</updated>
-    <summary xml:lang="en">How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.</summary>
-    <content type="text" xml:lang="en">How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.</content>
-    <author><name>Shopify Engineering</name><uri>https://shopify.engineering/</uri></author>
-    <category term="Rust"/>
-    <category term="System Design"/>
-    <category term="Performance"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How Expedia Group Builds, Ships and Operates AI Agents with Sira</title>
-    <link href="https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4" rel="alternate" type="text/html"/>
-    <id>https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</id>
-    <published>2026-12-08T12:01:04Z</published>
-    <updated>2026-12-08T12:01:04Z</updated>
-    <summary xml:lang="en">Expedia Group Technology — Engineering How Expedia Group Builds, Ships and Operates AI Agents with EGen Why we bet on open standards and replaceable layers instead of a single framework Photo by Spencer Davis on Unsplash Agents are in production across Expedia Group ™. For example, travelers use them to ask about a…</summary>
-    <content type="text" xml:lang="en">Expedia Group Technology — Engineering How Expedia Group Builds, Ships and Operates AI Agents with EGen Why we bet on open standards and replaceable layers instead of a single framework Photo by Spencer Davis on Unsplash Agents are in production across Expedia Group ™. For example, travelers use them to ask about a…</content>
-    <author><name>Expedia</name><uri>https://medium.com/expedia-group-tech</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>A patching playbook built from 500+ merged fixes</title>
-    <link href="https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/" rel="alternate" type="text/html"/>
-    <id>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</id>
-    <published>2026-12-08T12:00:00Z</published>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <summary xml:lang="en">A detailed, battle-tested playbook from Trail of Bits on using AI agents to threat-model, reproduce, and verify security patches, distilled from over 500 merged upstream fixes.</summary>
-    <content type="text" xml:lang="en">A detailed, battle-tested playbook from Trail of Bits on using AI agents to threat-model, reproduce, and verify security patches, distilled from over 500 merged upstream fixes.</content>
-    <author><name>Trail of Bits</name><uri>https://blog.trailofbits.com/</uri></author>
-    <category term="Security"/>
-    <category term="AI Agent"/>
-    <category term="Testing"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Our PRs doubled every 45 days. Here&apos;s how code review kept up.</title>
-    <link href="https://claude.dev/blog/our-prs-doubled-every-45-days/" rel="alternate" type="text/html"/>
-    <id>https://claude.dev/blog/our-prs-doubled-every-45-days/</id>
-    <published>2026-12-08T12:00:00Z</published>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <summary xml:lang="en">How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</summary>
-    <content type="text" xml:lang="en">How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</content>
-    <author><name>claude.dev Blog</name><uri>https://claude.dev/</uri></author>
-    <category term="CI/CD"/>
-    <category term="Software Engineering"/>
-    <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Unhobbling agent harnesses</title>
-    <link href="https://claude.dev/blog/unhobbling-agent-harnesses/" rel="alternate" type="text/html"/>
-    <id>https://claude.dev/blog/unhobbling-agent-harnesses/</id>
-    <published>2026-12-08T12:00:00Z</published>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <summary xml:lang="en">Common anti-patterns to avoid.</summary>
-    <content type="text" xml:lang="en">Common anti-patterns to avoid.</content>
-    <author><name>claude.dev Blog</name><uri>https://claude.dev/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>A patching playbook built from 500+ merged fixes</title>
-    <link href="https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes" rel="alternate" type="text/html"/>
-    <id>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes</id>
-    <published>2026-12-08T12:00:00Z</published>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <summary xml:lang="en">From Trail of Bits. Domain: Eng &amp; Security. Tags: Security, Software Engineering, Testing.</summary>
-    <content type="text" xml:lang="en">From Trail of Bits. Domain: Eng &amp; Security. Tags: Security, Software Engineering, Testing.</content>
-    <author><name>Trail of Bits</name><uri>https://blog.trailofbits.com/</uri></author>
-    <category term="Security"/>
-    <category term="Software Engineering"/>
-    <category term="Testing"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>We let a software factory work on database storage for a month</title>
-    <link href="https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month" rel="alternate" type="text/html"/>
-    <id>https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</id>
-    <published>2026-12-08T12:00:00Z</published>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <summary xml:lang="en">A software factory is a system where a swarm of coding agents does most of the work of shipping software. For the past month, I&apos;ve been running one focused on the storage layer behind Lakebase Postgres.</summary>
-    <content type="text" xml:lang="en">A software factory is a system where a swarm of coding agents does most of the work of shipping software. For the past month, I&apos;ve been running one focused on the storage layer behind Lakebase Postgres.</content>
-    <author><name>Neon</name><uri>https://neon.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="Databases"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>The Links We Leave Behind</title>
-    <link href="https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/" rel="alternate" type="text/html"/>
-    <id>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</id>
-    <published>2026-12-08T08:51:00Z</published>
-    <updated>2026-12-08T08:51:00Z</updated>
-    <summary xml:lang="en">In 2009, when I still had an ADSL line that came from an exchange far enough away for the choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch ST605 managed to stay connected at 704 kbit/s, which was a good result on that line (one of the other modems couldn&apos;t even detect the…</summary>
-    <content type="text" xml:lang="en">In 2009, when I still had an ADSL line that came from an exchange far enough away for the choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch ST605 managed to stay connected at 704 kbit/s, which was a good result on that line (one of the other modems couldn&apos;t even detect the…</content>
-    <author><name>Stefano Marinelli</name><uri>https://it-notes.dragas.net/</uri></author>
-    <category term="Networking"/>
-    <category term="Software Engineering"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters</title>
-    <link href="https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters" rel="alternate" type="text/html"/>
-    <id>https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</id>
-    <published>2026-12-08T08:07:07Z</published>
-    <updated>2026-12-08T08:07:07Z</updated>
-    <summary xml:lang="en">Hundreds of production database clusters. A handful of experts. And an endless stream of alerts, slow queries, and performance questions. Here&apos;s how we built DBAid, an AI-powered database assistant that investigates production issues, delivers evidence-backed recommendations, and helps our DBAs focus on the decisions…</summary>
-    <content type="text" xml:lang="en">Hundreds of production database clusters. A handful of experts. And an endless stream of alerts, slow queries, and performance questions. Here&apos;s how we built DBAid, an AI-powered database assistant that investigates production issues, delivers evidence-backed recommendations, and helps our DBAs focus on the decisions…</content>
-    <author><name>Wix Engineering</name><uri>https://www.wix.engineering/</uri></author>
-    <category term="AI Agent"/>
-    <category term="SRE"/>
-    <category term="Databases"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-    <link href="https://allenai.org/blog/specter3" rel="alternate" type="text/html"/>
-    <id>https://allenai.org/blog/specter3</id>
-    <published>2026-12-08T08:00:00Z</published>
-    <updated>2026-12-08T08:00:00Z</updated>
-    <summary xml:lang="en">SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.</summary>
-    <content type="text" xml:lang="en">SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.</content>
-    <author><name>Allen Institute for AI</name><uri>https://allenai.org/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Search &amp; Indexing"/>
-    <category term="LLM"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>What Postgres 19 is built for, and where a database per agent fits</title>
-    <link href="https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits" rel="alternate" type="text/html"/>
-    <id>https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">It contrasts Postgres 19&apos;s shared-server optimizations with Turso&apos;s file-per-database model, offering a substantive engineering trade-off analysis for multi-tenant and per-agent database architectures.</summary>
-    <content type="text" xml:lang="en">It contrasts Postgres 19&apos;s shared-server optimizations with Turso&apos;s file-per-database model, offering a substantive engineering trade-off analysis for multi-tenant and per-agent database architectures.</content>
-    <author><name>Turso</name><uri>https://turso.tech/</uri></author>
-    <category term="Databases"/>
-    <category term="PostgreSQL"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Correct Software II: What Went Wrong</title>
-    <link href="http://brooker.co.za/blog/2026/12/08/incorrectness.html" rel="alternate" type="text/html"/>
-    <id>http://brooker.co.za/blog/2026/12/08/incorrectness.html</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.</summary>
-    <content type="text" xml:lang="en">A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.</content>
-    <author><name>Marc Brooker</name><uri>https://brooker.co.za/blog/</uri></author>
-    <category term="Distributed Systems"/>
-    <category term="Testing"/>
-    <category term="Incident Review"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How to evaluate agent traces</title>
-    <link href="https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces" rel="alternate" type="text/html"/>
-    <id>https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering guide on evaluating AI agent traces, covering generic and domain-specific failure checks plus code evaluators versus LLM judges.</summary>
-    <content type="text" xml:lang="en">A detailed engineering guide on evaluating AI agent traces, covering generic and domain-specific failure checks plus code evaluators versus LLM judges.</content>
-    <author><name>Langfuse</name><uri>https://langfuse.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="Observability"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Third-Party Extension Repositories for DuckDB</title>
-    <link href="https://duckdb.org/2026/12/08/create-extension-repository.html" rel="alternate" type="text/html"/>
-    <id>https://duckdb.org/2026/12/08/create-extension-repository.html</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide. Custom extension repositories can be served from HTTPS, HTTP, S3, or local paths.</summary>
-    <content type="text" xml:lang="en">DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide. Custom extension repositories can be served from HTTPS, HTTP, S3, or local paths.</content>
-    <author><name>DuckDB</name><uri>https://duckdb.org/</uri></author>
-    <category term="Databases"/>
-    <category term="Security"/>
-    <category term="Software Engineering"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Reprogramming kernels for Rubin</title>
-    <link href="https://modal.com/blog/reprogramming-rubin" rel="alternate" type="text/html"/>
-    <id>https://modal.com/blog/reprogramming-rubin</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">Rubin is here. Read what we learned optimizing LLM inference on it.</summary>
-    <content type="text" xml:lang="en">Rubin is here. Read what we learned optimizing LLM inference on it.</content>
-    <author><name>Modal</name><uri>https://modal.com/</uri></author>
-    <category term="Performance"/>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Correct Software II: What Went Wrong</title>
-    <link href="https://brooker.co.za/blog/2026/12/08/incorrectness.html" rel="alternate" type="text/html"/>
-    <id>https://brooker.co.za/blog/2026/12/08/incorrectness.html</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">From Marc Brooker. Domain: Backend &amp; Architecture, Observability &amp; Perf, Eng &amp; Security. Tags: Distributed Systems, Testing, Debugging.</summary>
-    <content type="text" xml:lang="en">From Marc Brooker. Domain: Backend &amp; Architecture, Observability &amp; Perf, Eng &amp; Security. Tags: Distributed Systems, Testing, Debugging.</content>
-    <author><name>Marc Brooker</name><uri>https://brooker.co.za/blog/</uri></author>
-    <category term="Distributed Systems"/>
-    <category term="Testing"/>
-    <category term="Debugging"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
-    <link href="https://clickhouse.com/blog/epilot-clickhouse-data-platform" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/epilot-clickhouse-data-platform</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</summary>
-    <content type="text" xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="Data Engineering"/>
-    <category term="Databases"/>
-    <category term="Realtime"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site</title>
-    <link href="https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site" rel="alternate" type="text/html"/>
-    <id>https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary xml:lang="en">Agent Visibility Check, a free scanner from Evil Martians, scores how well ChatGPT, Claude, and coding agents can read your page: ten checks in the priority order our own server logs gave us, and a fix prompt for every failed one. It also runs as an API and an MCP server.</summary>
-    <content type="text" xml:lang="en">Agent Visibility Check, a free scanner from Evil Martians, scores how well ChatGPT, Claude, and coding agents can read your page: ten checks in the priority order our own server logs gave us, and a fix prompt for every failed one. It also runs as an API and an MCP server.</content>
-    <author><name>Evil Martians</name><uri>https://evilmartians.com/chronicles/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Frontend"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>A web app for running live transcription through Cohere Transcribe 2</title>
-    <link href="https://simonwillison.net/2026/Dec/7/transcribe-2/" rel="alternate" type="text/html"/>
-    <id>https://simonwillison.net/2026/Dec/7/transcribe-2/</id>
-    <published>2026-12-07T21:46:56Z</published>
-    <updated>2026-12-07T21:46:56Z</updated>
-    <summary xml:lang="en">Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…</summary>
-    <content type="text" xml:lang="en">Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…</content>
-    <author><name>Simon Willison</name><uri>https://simonwillison.net/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Frontend"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Why git blame is not enough to trace a production bug</title>
-    <link href="https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/" rel="alternate" type="text/html"/>
-    <id>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</id>
-    <published>2026-12-07T21:39:08Z</published>
-    <updated>2026-12-07T21:39:08Z</updated>
-    <summary xml:lang="en">From Stack Overflow. Domain: Observability &amp; Perf, Eng &amp; Security. Tags: Debugging, Git, Software Engineering.</summary>
-    <content type="text" xml:lang="en">From Stack Overflow. Domain: Observability &amp; Perf, Eng &amp; Security. Tags: Debugging, Git, Software Engineering.</content>
-    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
-    <category term="Debugging"/>
-    <category term="Git"/>
-    <category term="Software Engineering"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Goldilocks and Solinas Primes</title>
-    <link href="https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/" rel="alternate" type="text/html"/>
-    <id>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</id>
-    <published>2026-12-07T21:05:48Z</published>
-    <updated>2026-12-07T21:05:48Z</updated>
-    <summary xml:lang="en">The original Goldilocks prime Mark Hamburg called the prime number p = 2448 − 2224 − 1 the Goldilocks prime for two reasons. First, the number has the form of the polynomial whose root defines the golden ratio φ² − φ − 1. Second, the elliptic curve he designed for encryption, Ed448, has a base field of order […] The…</summary>
-    <content type="text" xml:lang="en">The original Goldilocks prime Mark Hamburg called the prime number p = 2448 − 2224 − 1 the Goldilocks prime for two reasons. First, the number has the form of the polynomial whose root defines the golden ratio φ² − φ − 1. Second, the elliptic curve he designed for encryption, Ed448, has a base field of order […] The…</content>
-    <author><name>John D. Cook</name><uri>https://www.johndcook.com/blog/</uri></author>
-    <category term="Security"/>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>The Raspberry Pi 5 can FINALLY go to sleep</title>
-    <link href="https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/" rel="alternate" type="text/html"/>
-    <id>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</id>
-    <published>2026-12-07T20:50:00Z</published>
-    <updated>2026-12-07T20:50:00Z</updated>
-    <summary xml:lang="en">The Raspberry Pi 5 finally has sleep—more specifically, Suspend to RAM . It&apos;s in beta for the Pi 5, 500, 500+, and Compute Module 5—any Pi running the BCM2712. This has been possible since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023…</summary>
-    <content type="text" xml:lang="en">The Raspberry Pi 5 finally has sleep—more specifically, Suspend to RAM . It&apos;s in beta for the Pi 5, 500, 500+, and Compute Module 5—any Pi running the BCM2712. This has been possible since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023…</content>
-    <author><name>Jeff Geerling</name><uri>https://www.jeffgeerling.com/</uri></author>
-    <category term="Linux"/>
-    <category term="Performance"/>
-    <category term="Platform Engineering"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-    <link href="https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2" rel="alternate" type="text/html"/>
-    <id>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</id>
-    <published>2026-12-07T20:01:01Z</published>
-    <updated>2026-12-07T20:01:01Z</updated>
-    <summary xml:lang="en">From Pinterest. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</summary>
-    <content type="text" xml:lang="en">From Pinterest. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</content>
-    <author><name>Pinterest</name><uri>https://medium.com/@Pinterest_Engineering</uri></author>
-    <category term="Machine Learning"/>
-    <category term="Data Engineering"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-    <link href="https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4" rel="alternate" type="text/html"/>
-    <id>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</id>
-    <published>2026-12-07T20:01:01Z</published>
-    <updated>2026-12-07T20:01:01Z</updated>
-    <summary xml:lang="en">From Pinterest Engineering. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</summary>
-    <content type="text" xml:lang="en">From Pinterest Engineering. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</content>
-    <author><name>Pinterest Engineering</name><uri>https://medium.com/</uri></author>
-    <category term="Machine Learning"/>
-    <category term="Data Engineering"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Accelerating Vector Search in the Lakehouse with Vector Optimization</title>
-    <link href="https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization</id>
-    <published>2026-12-07T19:00:00Z</published>
-    <updated>2026-12-07T19:00:00Z</updated>
-    <summary xml:lang="en">We’re excited to announce the Beta of Vector Optimization, which uses a vector index...</summary>
-    <content type="text" xml:lang="en">We’re excited to announce the Beta of Vector Optimization, which uses a vector index...</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Databases"/>
-    <category term="Performance"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Add semantic search to Jellyfin with the .NET AI stack</title>
-    <link href="https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/" rel="alternate" type="text/html"/>
-    <id>https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</id>
-    <published>2026-12-07T18:05:00Z</published>
-    <updated>2026-12-07T18:05:00Z</updated>
-    <summary xml:lang="en">Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .</summary>
-    <content type="text" xml:lang="en">Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .</content>
-    <author><name>.NET</name><uri>https://blogs.msdn.microsoft.com/dotnet/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Search &amp; Indexing"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>AI won&apos;t replace project managers, but it is reshaping how work gets done</title>
-    <link href="https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/" rel="alternate" type="text/html"/>
-    <id>https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</id>
-    <published>2026-12-07T17:57:41Z</published>
-    <updated>2026-12-07T17:57:41Z</updated>
-    <summary xml:lang="en">Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.</summary>
-    <content type="text" xml:lang="en">Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.</content>
-    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right</title>
-    <link href="https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/" rel="alternate" type="text/html"/>
-    <id>https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</id>
-    <published>2026-12-07T17:47:39Z</published>
-    <updated>2026-12-07T17:47:39Z</updated>
-    <summary xml:lang="en">From Stack Overflow. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Security, Software Engineering.</summary>
-    <content type="text" xml:lang="en">From Stack Overflow. Domain: AI &amp; Machine Learning, Eng &amp; Security. Tags: AI Engineering, Security, Software Engineering.</content>
-    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Security"/>
-    <category term="Software Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
-    <link href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4" rel="alternate" type="text/html"/>
-    <id>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</id>
-    <published>2026-12-07T17:01:02Z</published>
-    <updated>2026-12-07T17:01:02Z</updated>
-    <summary xml:lang="en">By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not…</summary>
-    <content type="text" xml:lang="en">By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not…</content>
-    <author><name>Netflix TechBlog</name><uri>https://netflixtechblog.com/</uri></author>
-    <category term="System Design"/>
-    <category term="Data Engineering"/>
-    <category term="Software Engineering"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</title>
-    <link href="https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/" rel="alternate" type="text/html"/>
-    <id>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</id>
-    <published>2026-12-07T17:00:57Z</published>
-    <updated>2026-12-07T17:00:57Z</updated>
-    <summary xml:lang="en">We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the…</summary>
-    <content type="text" xml:lang="en">We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the…</content>
-    <author><name>Engineering at Meta</name><uri>https://engineering.fb.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="Capacity &amp; HA"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Automating CI/CD and AgentOps for BigQuery data agents</title>
-    <link href="https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</id>
-    <published>2026-12-07T17:00:00Z</published>
-    <updated>2026-12-07T17:00:00Z</updated>
-    <summary xml:lang="en">From Google Cloud Blog. Domain: Data &amp; Storage, AI &amp; Machine Learning, Eng &amp; Security. Tags: CI/CD, AI Agent, Data Engineering.</summary>
-    <content type="text" xml:lang="en">From Google Cloud Blog. Domain: Data &amp; Storage, AI &amp; Machine Learning, Eng &amp; Security. Tags: CI/CD, AI Agent, Data Engineering.</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="CI/CD"/>
-    <category term="AI Agent"/>
-    <category term="Data Engineering"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How IBM automated IAM access key governance at enterprise scale</title>
-    <link href="https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/" rel="alternate" type="text/html"/>
-    <id>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</id>
-    <published>2026-12-07T16:59:46Z</published>
-    <updated>2026-12-07T16:59:46Z</updated>
-    <summary xml:lang="en">IBM&apos;s Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…</summary>
-    <content type="text" xml:lang="en">IBM&apos;s Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…</content>
-    <author><name>AWS Architecture Blog</name><uri>https://aws.amazon.com/</uri></author>
-    <category term="AWS"/>
-    <category term="Security"/>
-    <category term="Platform Engineering"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

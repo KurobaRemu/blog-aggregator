@@ -5,9 +5,36 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What can a self-evolving agent learn from Langfuse traces?</title>
+      <link>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of using Langfuse traces to diagnose a browser agent&apos;s coordinate bug and iteratively evolve its instructions and solver, with validation across layouts.</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI Agent</category>
+      <category>Debugging</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+    </item>
+    <item>
+      <title>When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM</title>
+      <link>https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed performance-debugging case study that uses roofline bounds and control experiments to show why a profiler trace misattributed stalls to all-reduce, tracing the real cause to host-side HIP graph capture and CPU contention.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>Performance</category>
+      <category>Debugging</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>The SD card that was empty... except it wasn&apos;t</title>
       <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
@@ -153,35 +180,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
-    </item>
-    <item>
-      <title>Correct Software II: What Went Wrong</title>
-      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Marc Brooker. Domain: Backend &amp; Architecture, Observability &amp; Perf, Eng &amp; Security. Tags: Distributed Systems, Testing, Debugging.</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Testing</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>Why git blame is not enough to trace a production bug</title>
-      <link>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:39:08 GMT</pubDate>
-      <description xml:lang="en">From Stack Overflow. Domain: Observability &amp; Perf, Eng &amp; Security. Tags: Debugging, Git, Software Engineering.</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>Debugging</category>
-      <category>Git</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
   </channel>
 </rss>

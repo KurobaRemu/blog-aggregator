@@ -5,9 +5,93 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How EOS built an AI agent for field service</title>
+      <link>https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a field-service AI agent, covering multi-source data governance, hybrid retrieval with reranking, part-number verification, and citation grounding, with transferable lessons for other teams.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Search &amp; Indexing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of building geospatial AI agents with ADK, covering skill packaging, domain-isolated RAG, SQL-to-multimodal chaining, and spatial visualization tooling.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)</title>
+      <link>https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on walkthrough of moving a Rust web app from an in-memory list to SQLite, covering migrations, typed models, validation, idempotent inserts, and ownership handling with concrete trade-offs.</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Rust</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>Verifying municipal laws with Lean</title>
+      <link>https://carlosbecker.com/posts/lean-brlaw/</link>
+      <guid isPermaLink="true">https://carlosbecker.com/posts/lean-brlaw/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of formalizing and verifying municipal statutes in Lean 4, covering the trust boundary between untrusted Python/OCR extraction and kernel-checked proofs, multi-city adapters, and concrete defect findings.</description>
+      <dc:creator>Carlos Becker</dc:creator>
+      <category>Type Systems</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://carlosbecker.com/index.xml">Carlos Becker</source>
+    </item>
+    <item>
+      <title>Database Mirroring: How Stripe tests database changes with production traffic</title>
+      <link>https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</link>
+      <guid isPermaLink="true">https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of how Stripe mirrors production traffic to test database changes, covering snapshot restore, oplog catch-up, and chained file copying with concrete trade-offs.</description>
+      <dc:creator>Stripe</dc:creator>
+      <category>Databases</category>
+      <category>Testing</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stripe.dev/blog/feed">Stripe</source>
+    </item>
+    <item>
+      <title>How to implement data retention policies with Auto-TTL</title>
+      <link>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</guid>
+      <pubDate>Mon, 14 Dec 2026 21:45:00 GMT</pubDate>
+      <description xml:lang="en">It explains the declarative retention mechanism, the asynchronous DELETE/PURGE/VACUUM timing and lag, how to back-calculate a hard deletion deadline, and how to monitor operations via system tables.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>Build an LLM RAG Chatbot With LangChain</title>
       <link>https://realpython.com/build-llm-rag-chatbot-with-langchain/</link>
@@ -248,161 +332,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 GMT</pubDate>
-      <description xml:lang="en">From Hugging Face. Domain: Data &amp; Storage, AI &amp; Machine Learning. Tags: AI Engineering, Search &amp; Indexing, LLM.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>Search &amp; Indexing</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
-      <link>https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Databases</category>
-      <category>AI Engineering</category>
-      <category>Stream Processing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Progress: Track Laravel Jobs and Item History</title>
-      <link>https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status. The post Progress: Track Laravel Jobs and Item History appeared first on Laravel News . Join the Laravel Newsletter to get Laravel articles like this directly in your inbox.</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Databases</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>Make a Location-Based Web App With Django and GeoDjango</title>
-      <link>https://realpython.com/location-based-app-with-geodjango-tutorial/</link>
-      <guid isPermaLink="true">https://realpython.com/location-based-app-with-geodjango-tutorial/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Databases</category>
-      <category>Python</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>SettingWithCopyWarning in pandas: Views vs Copies</title>
-      <link>https://realpython.com/pandas-settingwithcopywarning/</link>
-      <guid isPermaLink="true">https://realpython.com/pandas-settingwithcopywarning/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>We let a software factory work on database storage for a month</title>
-      <link>https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</link>
-      <guid isPermaLink="true">https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A software factory is a system where a swarm of coding agents does most of the work of shipping software. For the past month, I&apos;ve been running one focused on the storage layer behind Lakebase Postgres.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters</title>
-      <link>https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</link>
-      <guid isPermaLink="true">https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</guid>
-      <pubDate>Tue, 08 Dec 2026 08:07:07 GMT</pubDate>
-      <description xml:lang="en">Hundreds of production database clusters. A handful of experts. And an endless stream of alerts, slow queries, and performance questions. Here&apos;s how we built DBAid, an AI-powered database assistant that investigates production issues, delivers evidence-backed recommendations, and helps our DBAs focus on the decisions…</description>
-      <dc:creator>Wix Engineering</dc:creator>
-      <category>AI Agent</category>
-      <category>SRE</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
-    </item>
-    <item>
-      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://allenai.org/blog/specter3</link>
-      <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI Engineering</category>
-      <category>Search &amp; Indexing</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>Third-Party Extension Repositories for DuckDB</title>
-      <link>https://duckdb.org/2026/12/08/create-extension-repository.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/08/create-extension-repository.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide. Custom extension repositories can be served from HTTPS, HTTP, S3, or local paths.</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>Databases</category>
-      <category>Security</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>Accelerating Vector Search in the Lakehouse with Vector Optimization</title>
-      <link>https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization</guid>
-      <pubDate>Mon, 07 Dec 2026 19:00:00 GMT</pubDate>
-      <description xml:lang="en">We’re excited to announce the Beta of Vector Optimization, which uses a vector index...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Automating CI/CD and AgentOps for BigQuery data agents</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</guid>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">From Google Cloud Blog. Domain: Data &amp; Storage, AI &amp; Machine Learning, Eng &amp; Security. Tags: CI/CD, AI Agent, Data Engineering.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>CI/CD</category>
-      <category>AI Agent</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

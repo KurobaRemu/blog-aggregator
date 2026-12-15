@@ -5,9 +5,68 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>碎片：12月15日</title>
+      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇关于 agentic engineering 的工程实践观察，涵盖 AI 集成的数据溯源、数据契约、系统组合与 build/buy 取舍，具有可迁移的架构讨论价值。
+原题：Fragments: December 15</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>用 Lean 验证市政法规</title>
+      <link>https://carlosbecker.com/posts/lean-brlaw/</link>
+      <guid isPermaLink="true">https://carlosbecker.com/posts/lean-brlaw/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用 Lean 4 形式化验证巴西市政法规的工程实践，涵盖不可信 Python/OCR 抽取与内核验证的信任边界、多城市适配器流水线及具体缺陷案例，具有可迁移的工程细节。
+原题：Verifying municipal laws with Lean</description>
+      <dc:creator>Carlos Becker</dc:creator>
+      <category>类型系统</category>
+      <category>编译器与运行时</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://carlosbecker.com/index.xml">Carlos Becker</source>
+    </item>
+    <item>
+      <title>LLM 设定告警阈值</title>
+      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过实测多个 LLM 为告警阈值做统计推断的过程，深入分析了重尾分布、样本量不足与推理偏差，对 SRE 告警设计和 AI 工程都有可迁移的洞见。
+原题：LLMs set alert thresholds</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>SRE</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
+    <item>
+      <title>最古老的数字签名</title>
+      <link>https://upcoder.com/23/the-oldest-digital-signature</link>
+      <guid isPermaLink="true">https://upcoder.com/23/the-oldest-digital-signature</guid>
+      <pubDate>Mon, 14 Dec 2026 12:22:31 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了基于哈希的 Lamport 一次性签名方案，包含可运行的 Python 实现、密钥与签名尺寸对比、伪造安全性分析以及密钥复用导致安全逐步退化的定量说明，属于有技术细节的密码学工程文章。
+原题：The Oldest Digital Signature</description>
+      <dc:creator>Thomas Young</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://upcoder.com/feed">Thomas Young</source>
+    </item>
     <item>
       <title>那张空白的 SD 卡……其实并不空</title>
       <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
@@ -40,6 +99,18 @@
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
     <item>
+      <title>比较 Python 中的时区感知与朴素 datetime</title>
+      <link>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</link>
+      <guid isPermaLink="true">https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析 Python 中时区感知与朴素 datetime 比较的语义差异，涉及 DST 回退时的 fold 处理，属于有细节的语言特性分析。
+原题：Comparing timezone-aware and naive datetimes in Python</description>
+      <dc:creator>Lerner Consulting Blog</dc:creator>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
+    </item>
+    <item>
       <title>TinyGo 的冒险：编译器，编译你自己</title>
       <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
       <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
@@ -67,6 +138,18 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
+    </item>
+    <item>
+      <title>Python datetime fold：解决夏令时回拨时的歧义时间</title>
+      <link>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</link>
+      <guid isPermaLink="true">https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 Python datetime 在夏令时回拨时处理歧义时间的 fold 机制，属于有实际工程价值的语言细节分析。
+原题：Python datetime fold: Resolving ambiguous times at DST fall back</description>
+      <dc:creator>Lerner Consulting Blog</dc:creator>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
     </item>
     <item>
       <title>刻意吹毛求疵</title>
@@ -273,109 +356,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
-    </item>
-    <item>
-      <title>深入 Intel 8087 芯片：对数算法</title>
-      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
-      <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
-      <pubDate>Tue, 08 Dec 2026 17:33:50 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 Intel 8087 对数指令的微码实现、CORDIC 与多项式混合算法及历史渊源，属于底层硬件与算法工程细节。
-原题：Inside the Intel 8087 chip: logarithm algorithms</description>
-      <dc:creator>Ken Shirriff</dc:creator>
-      <category>编译器与运行时</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://www.righto.com/feeds/posts/default">Ken Shirriff</source>
-    </item>
-    <item>
-      <title>我们留下的链接</title>
-      <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:51:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了为静态博客恢复旧 WordPress 链接的工程实践，包括 URL 映射、nginx 重定向配置和 curl 验证，属于可迁移的实践经验。
-原题：The Links We Leave Behind</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>网络与协议</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
-    </item>
-    <item>
-      <title>正确的软件 II：问题出在哪里</title>
-      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者复盘了经过形式化验证的分布式锁客户端为何仍出现 35 个真实缺陷，深入分析了活性、规格缺口、集成代码与 fork 安全等工程取舍，具有很强可迁移性。
-原题：Correct Software II: What Went Wrong</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>分布式系统</category>
-      <category>测试工程</category>
-      <category>事故复盘</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>正确的软件 II：问题出在哪里</title>
-      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">AWS 工程师对形式化验证的租约客户端进行缺陷复盘，深入分析安全性、活性、fork 安全与集成代码中的 bug 来源，属于可迁移的工程实践经验。
-原题：Correct Software II: What Went Wrong</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>分布式系统</category>
-      <category>测试工程</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>一个通过 Cohere Transcribe 2 运行实时转写的 Web 应用</title>
-      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了用 Claude Code 构建语音转写 Web 应用，并详细说明了通过检测停顿、分段重处理来实现实时转写的工程技巧，具有可迁移的 AI 工程实践价值。
-原题：A web app for running live transcription through Cohere Transcribe 2</description>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
-    </item>
-    <item>
-      <title>Goldilocks 素数 与 Solinas 素数</title>
-      <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:05:48 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Goldilocks 与 Solinas 素数的数学结构及其在椭圆曲线密码学中加速模运算的工程动机，属于有技术细节的密码学工程内容。
-原题：Goldilocks and Solinas Primes</description>
-      <dc:creator>John D. Cook</dc:creator>
-      <category>安全</category>
-      <category>编译器与运行时</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>Raspberry Pi 5 终于可以休眠了</title>
-      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
-      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。
-原题：The Raspberry Pi 5 can FINALLY go to sleep</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>Linux</category>
-      <category>性能优化</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
   </channel>
 </rss>

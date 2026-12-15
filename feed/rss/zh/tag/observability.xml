@@ -5,9 +5,115 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/observability.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
+      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
+      <pubDate>Tue, 15 Dec 2026 21:09:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
+原题：Protein binder design with Deep Agents and open-weight models</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Netflix 如何洞察 GenAI 请求内部</title>
+      <link>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:43 GMT</pubDate>
+      <description xml:lang="zh-CN">Netflix 详细介绍了 GenAI 请求捕获管线的架构取舍：为何在 Envoy 代理层做统一观测点、如何应对多模态大负载与流式响应，以及从主机内捕获迁移到专用日志集群的演进，具备可迁移的工程经验。
+原题：How Netflix Sees Inside GenAI Requests</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>可观测性</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>生产环境中的 AI Agent LLM 评估：从分数到 SLO</title>
+      <link>https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos</guid>
+      <pubDate>Tue, 15 Dec 2026 17:18:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 AI Agent 场景下生产环境 LLM 评估的分层设计（最终回复、工具调用、轨迹、任务成功），并给出将评估结果转化为 SLO 的工程方法，包含离线评估局限性与真实故障案例，具备可迁移的实践经验。
+原题：LLM Evals in Production for AI Agents: Scores to SLOs</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>自演化 Agent 能从 Langfuse trace 中学到什么？</title>
+      <link>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了一个自演化 AI Agent 通过 Langfuse trace 定位浏览器 Agent 坐标错误、迭代修改指令与求解器并在多布局上验证的完整调试过程，具有可迁移的工程实践价值。
+原题：What can a self-evolving agent learn from Langfuse traces?</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI Agent</category>
+      <category>调试</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+    </item>
+    <item>
+      <title>LLM 设定告警阈值</title>
+      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过实测多个 LLM 为告警阈值做统计推断的过程，深入分析了重尾分布、样本量不足与推理偏差，对 SRE 告警设计和 AI 工程都有可迁移的洞见。
+原题：LLMs set alert thresholds</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>SRE</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
+    <item>
+      <title>生产级深度 Agent 背后的运行时</title>
+      <link>https://www.langchain.com/blog/runtime-behind-production-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/runtime-behind-production-deep-agents</guid>
+      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
+      <description xml:lang="zh-CN">LangChain 官方博客深入讲解生产级 AI Agent 运行时架构，涵盖持久化执行、检查点、记忆分层、多租户与可观测性等工程取舍，技术细节充分。
+原题：The Runtime Behind Production Deep Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>如何使用 Auto-TTL 实现数据保留策略</title>
+      <link>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</guid>
+      <pubDate>Mon, 14 Dec 2026 21:45:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 Auto-TTL 的声明式数据保留机制、DELETE/PURGE/VACUUM 的异步时序与延迟、硬删除截止时间的推算方法以及基于系统表的监控查询，具备可迁移的工程细节。
+原题：How to implement data retention policies with Auto-TTL</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据工程</category>
+      <category>数据库</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>通用可观测性 UI 的时代要结束了吗？</title>
       <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
@@ -68,35 +174,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Cogent Security 如何用 LangSmith 打造首个 AI 原生网络防御工厂</title>
-      <link>https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</guid>
-      <pubDate>Tue, 08 Dec 2026 19:32:12 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 AI 安全平台如何用 LangSmith 做 agent 可观测性与分层评估，包含 trace 规模、上下文引擎架构和 eval 循环等工程细节，属于可迁移的 AI 工程实践。
-原题：how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>如何评估 Agent trace</title>
-      <link>https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</link>
-      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解如何基于 trace 评估 AI Agent 的失败模式，涵盖通用与领域特定检查、代码评估器与 LLM 评判的取舍，属于可迁移的 AI 工程实践。
-原题：How to evaluate agent traces</description>
-      <dc:creator>Langfuse</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
     </item>
   </channel>
 </rss>

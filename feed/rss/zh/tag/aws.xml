@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/aws.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ClickHouse Managed Postgres 的自助式 AWS PrivateLink</title>
+      <link>https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</guid>
+      <pubDate>Tue, 15 Dec 2026 12:46:21 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了自服务 AWS PrivateLink 的架构设计，包括按可用区部署 NLB、端点服务与主库故障切换联动、显式审批机制等工程取舍，具有可迁移的实践经验。
+原题：Self-service AWS PrivateLink for ClickHouse Managed Postgres</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AWS</category>
+      <category>网络与协议</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Uber 如何将 150 万核与 750PB 数据湖迁移到云端</title>
+      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
+原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+    </item>
     <item>
       <title>加固云环境抵御机器速度账户接管的实用步骤</title>
       <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
@@ -69,21 +98,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>IBM 如何在企业规模上实现 IAM 访问密钥治理自动化</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:59:46 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 IBM 在多账号 AWS 环境下自动化 IAM 访问密钥治理的架构设计、分阶段通知与强制执行策略及异常管理，属于有深入工程细节的实践说明。
-原题：How IBM automated IAM access key governance at enterprise scale</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>AWS</category>
-      <category>安全</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
     </item>
   </channel>
 </rss>

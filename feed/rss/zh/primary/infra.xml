@@ -5,9 +5,114 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>隔离、观测与控制 AI Agent</title>
+      <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:53 GMT</pubDate>
+      <description xml:lang="zh-CN">Netflix 详细介绍了在现有运行时中用 bubblewrap/seatbelt 隔离 AI Agent、通过 MITM 代理实施网络策略与身份管理的工程方案，并讨论了安全与开发者生产力的取舍及推广落地经验。
+原题：Isolating, observing and controlling AI agents</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Snap 如何在 GKE 上用同样的 GPU 将强化学习训练提速 2.7 倍</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细剖析了推荐系统强化学习训练中的两个真实瓶颈（重复计算共享输入、Ray 调度 CPU 限流），并给出同节点 A/B 对照的量化收益，属于可迁移的性能优化实践。
+原题：How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>性能优化</category>
+      <category>Kubernetes</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>ClickHouse Managed Postgres 的自助式 AWS PrivateLink</title>
+      <link>https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</guid>
+      <pubDate>Tue, 15 Dec 2026 12:46:21 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了自服务 AWS PrivateLink 的架构设计，包括按可用区部署 NLB、端点服务与主库故障切换联动、显式审批机制等工程取舍，具有可迁移的实践经验。
+原题：Self-service AWS PrivateLink for ClickHouse Managed Postgres</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AWS</category>
+      <category>网络与协议</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>用 OIDC 为后量子身份认证提前做好准备</title>
+      <link>https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</link>
+      <guid isPermaLink="true">https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了后量子密码对身份认证的影响，并对比 SAML 与 OIDC 在密钥轮换和迁移上的工程取舍，具有可迁移的实践价值。
+原题：Future-Proof Your Apps Now for Post-Quantum Identity with OIDC</description>
+      <dc:creator>Okta</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://developer.okta.com/feed.xml">Okta</source>
+    </item>
+    <item>
+      <title>Uber 如何扩展工作负载认证</title>
+      <link>https://www.uber.com/us/en/blog/scaling-workload-authentication/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/scaling-workload-authentication/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Uber 将工作负载身份认证下沉到 Envoy 服务网格的架构设计，涵盖 eBPF/nftables 流量重定向、cgroup class_id 与 SO_MARK 关联身份、SPIRE 证书签发及异构编排平台的适配取舍，具有可迁移的工程细节。
+原题：Scaling Workload Authentication at Uber</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+    </item>
+    <item>
+      <title>LLM 设定告警阈值</title>
+      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过实测多个 LLM 为告警阈值做统计推断的过程，深入分析了重尾分布、样本量不足与推理偏差，对 SRE 告警设计和 AI 工程都有可迁移的洞见。
+原题：LLMs set alert thresholds</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>SRE</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
+    <item>
+      <title>GKE 细粒度 NAT：为每个命名空间提供可预测的出口 IP，无需代理集群</title>
+      <link>https://cloud.google.com/blog/products/networking/gke-granular-nat/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/gke-granular-nat/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 GKE 基于 Cloud NAT 源地址规则实现命名空间级出口 IP 隔离的设计机制、资源模型与典型部署模式，属于有工程细节的架构说明。
+原题：GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Kubernetes</category>
+      <category>网络与协议</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>以我的身份登录的 AI</title>
       <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
@@ -68,6 +173,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>Apple 平台上的后量子密码学</title>
+      <link>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</link>
+      <guid isPermaLink="true">https://nshipster.com/post-quantum-cryptography-on-apple-platforms</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
+原题：Post-Quantum Cryptography on Apple Platforms</description>
+      <dc:creator>NSHipster</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>iOS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://nshipster.com/feed.xml">NSHipster</source>
     </item>
     <item>
       <title>rm -rf 职业生涯</title>
@@ -232,65 +353,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>使用 NVIDIA Health Validation 评估 AI 工厂中的 GPU 节点健康</title>
-      <link>https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</guid>
-      <pubDate>Tue, 08 Dec 2026 18:23:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 GPU 节点健康校验工具的设计与实操，涵盖检查目录、测量契约、严重度判定与修复工作流，属于可迁移的 AI 基础设施工程实践。
-原题：Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>SRE</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>我们留下的链接</title>
-      <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:51:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了为静态博客恢复旧 WordPress 链接的工程实践，包括 URL 映射、nginx 重定向配置和 curl 验证，属于可迁移的实践经验。
-原题：The Links We Leave Behind</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>网络与协议</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
-    </item>
-    <item>
-      <title>Raspberry Pi 5 终于可以休眠了</title>
-      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
-      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。
-原题：The Raspberry Pi 5 can FINALLY go to sleep</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>Linux</category>
-      <category>性能优化</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>IBM 如何在企业规模上实现 IAM 访问密钥治理自动化</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:59:46 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 IBM 在多账号 AWS 环境下自动化 IAM 访问密钥治理的架构设计、分阶段通知与强制执行策略及异常管理，属于有深入工程细节的实践说明。
-原题：How IBM automated IAM access key governance at enterprise scale</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>AWS</category>
-      <category>安全</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
     </item>
   </channel>
 </rss>

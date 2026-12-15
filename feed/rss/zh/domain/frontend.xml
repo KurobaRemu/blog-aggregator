@@ -5,9 +5,41 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/frontend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>一个合成器、一个时间轴编辑器和一个单人 CMS：Orchestrated 背后的定制工具</title>
+      <link>https://tympanus.net/codrops/2026/12/15/orchestrated/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/15/orchestrated/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:20:58 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了一位动效设计师如何用 AI 辅助自建合成器、时间轴编辑器和无数据库 CMS 等定制工具，并分享了 WebGL 光照烘焙、参数导出回写等具体工程取舍，具有可迁移的实践经验。
+原题：A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>AI工程</category>
+      <category>前端工程</category>
+      <category>构建与工具链</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>用 AI 编程 Agent 捕捉 Jetpack Compose 性能陷阱</title>
+      <link>https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Jetpack Compose 中反向写入、组合期读取动画值等真实性能陷阱，并给出可迁移的修复思路与 AI Agent 辅助审查实践。
+原题：Catching Jetpack Compose performance gotchas with your AI coding agent</description>
+      <dc:creator>Android</dc:creator>
+      <category>Android</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
     <item>
       <title>如何用 Chromatic 把 Agent 变成 UI 专家</title>
       <link>https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</link>
@@ -23,6 +55,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>Apple 平台上的后量子密码学</title>
+      <link>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</link>
+      <guid isPermaLink="true">https://nshipster.com/post-quantum-cryptography-on-apple-platforms</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
+原题：Post-Quantum Cryptography on Apple Platforms</description>
+      <dc:creator>NSHipster</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>iOS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://nshipster.com/feed.xml">NSHipster</source>
     </item>
     <item>
       <title>AI Agent 正在改变软件抽象的经济学吗？</title>
@@ -114,51 +162,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>为什么 React 用相同值调用 setState 仍会重新渲染</title>
-      <link>https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss</guid>
-      <pubDate>Tue, 08 Dec 2026 19:16:02 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 React 状态比较与 bail-out 内部机制，包含 Object.is 语义、eager 与 render-phase bail-out 的取舍分析，属于有技术深度的前端工程文章。
-原题：Why React setState with the Same Value Still Renders</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>前端工程</category>
-      <category>React</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Agent 可见性检查：一份免费的 10 项扫描，展示 ChatGPT 和 Claude Code 如何读取你的网站</title>
-      <link>https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 AI agent 抓取网页时的真实行为差异（不执行 JS、Markdown 转换、读取预算），并给出可迁移的检测清单与工程取舍，属于 AI 工程实践。
-原题：Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>一个通过 Cohere Transcribe 2 运行实时转写的 Web 应用</title>
-      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了用 Claude Code 构建语音转写 Web 应用，并详细说明了通过检测停顿、分段重处理来实现实时转写的工程技巧，具有可迁移的 AI 工程实践价值。
-原题：A web app for running live transcription through Cohere Transcribe 2</description>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
     </item>
   </channel>
 </rss>

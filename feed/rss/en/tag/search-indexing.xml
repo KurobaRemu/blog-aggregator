@@ -5,51 +5,37 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/search-indexing.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 GMT</pubDate>
-      <description xml:lang="en">From Hugging Face. Domain: Data &amp; Storage, AI &amp; Machine Learning. Tags: AI Engineering, Search &amp; Indexing, LLM.</description>
-      <dc:creator>Hugging Face</dc:creator>
+      <title>How EOS built an AI agent for field service</title>
+      <link>https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a field-service AI agent, covering multi-source data governance, hybrid retrieval with reranking, part-number verification, and citation grounding, with transferable lessons for other teams.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
       <category>AI Engineering</category>
       <category>Search &amp; Indexing</category>
-      <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
-      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://allenai.org/blog/specter3</link>
-      <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI Engineering</category>
+      <title>Dynamically allocating vector search compute for 4× lower disk I/O</title>
+      <link>https://turbopuffer.com/blog/dynamic-vector-rescoring</link>
+      <guid isPermaLink="true">https://turbopuffer.com/blog/dynamic-vector-rescoring</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering analysis of quantization, rescoring, and cache-hierarchy tradeoffs in vector search, with a concrete design for dynamically allocating compute to cut disk I/O.</description>
+      <dc:creator>turbopuffer</dc:creator>
+      <category>Performance</category>
       <category>Search &amp; Indexing</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>Add semantic search to Jellyfin with the .NET AI stack</title>
-      <link>https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="en">Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI Engineering</category>
-      <category>Search &amp; Indexing</category>
-      <category>System Design</category>
+      <category>Caching</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://turbopuffer.com/blog/rss.xml">turbopuffer</source>
     </item>
   </channel>
 </rss>

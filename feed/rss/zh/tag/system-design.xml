@@ -5,9 +5,57 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Netflix 如何洞察 GenAI 请求内部</title>
+      <link>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:43 GMT</pubDate>
+      <description xml:lang="zh-CN">Netflix 详细介绍了 GenAI 请求捕获管线的架构取舍：为何在 Envoy 代理层做统一观测点、如何应对多模态大负载与流式响应，以及从主机内捕获迁移到专用日志集群的演进，具备可迁移的工程经验。
+原题：How Netflix Sees Inside GenAI Requests</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>可观测性</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>碎片：12月15日</title>
+      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇关于 agentic engineering 的工程实践观察，涵盖 AI 集成的数据溯源、数据契约、系统组合与 build/buy 取舍，具有可迁移的架构讨论价值。
+原题：Fragments: December 15</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>让医疗定价数据在浏览器中可访问</title>
+      <link>https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将 10TB 医疗定价数据通过 DuckDB-Wasm 与 Frozen DuckLake 迁移到浏览器端查询的架构设计、构建流程与成本取舍，具有可迁移的工程实践价值。
+原题：Making Healthcare Pricing Data Accessible in the Browser</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
     <item>
       <title>为增长实验搭建软件工厂</title>
       <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
@@ -22,6 +70,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>Uber 如何将 150 万核与 750PB 数据湖迁移到云端</title>
+      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
+原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
     </item>
     <item>
       <title>用流式处理和有界内存扩展 API 安全检测结果</title>
@@ -314,132 +377,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>SQL：供应链扫描器迎来续集</title>
-      <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
-      <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲述了从线性流水线到湖仓一体语料库的架构重构，包含数据建模、幂等性、覆盖率矩阵等具体工程取舍，属于可迁移的架构设计经验。
-原题：SQL: The Supply Chain Scanner Gets a Sequel</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>系统设计</category>
-      <category>数据工程</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer</title>
-      <link>https://shopify.engineering/rust</link>
-      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
-      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
-      <description xml:lang="zh-CN">Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。
-原题：Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>Rust</category>
-      <category>系统设计</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>Expedia Group 如何用 Sira 构建、发布与运维 AI Agent</title>
-      <link>https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</link>
-      <guid isPermaLink="true">https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</guid>
-      <pubDate>Tue, 08 Dec 2026 12:01:04 GMT</pubDate>
-      <description xml:lang="zh-CN">Expedia 工程团队详述内部 AI Agent 平台 EGen 的分层架构、开放协议选型与可替换性设计取舍，属于有深度的 AI 工程实践。
-原题：How Expedia Group Builds, Ships and Operates AI Agents with Sira</description>
-      <dc:creator>Expedia</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
-    </item>
-    <item>
-      <title>Postgres 19 为何而建，以及每 agent 一库的适用场景</title>
-      <link>https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</link>
-      <guid isPermaLink="true">https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章对比了 Postgres 19 面向共享大库的优化与 Turso 面向每 agent 一库的文件式架构，包含多租户隔离、生命周期与成本取舍的深入工程分析。
-原题：What Postgres 19 is built for, and where a database per agent fits</description>
-      <dc:creator>Turso</dc:creator>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://turso.tech/blog/feed.xml">Turso</source>
-    </item>
-    <item>
-      <title>Pinterest如何在上千个A/B实验中扩展安全指标测量</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了Pinterest如何通过共享校准和ML代理分数，在数千个A/B实验中低成本扩展内容安全指标的测量，包含采样、校准和SQL实现的工程取舍细节。
-原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>机器学习</category>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>Pinterest 如何在数千个 A/B 实验中扩展安全指标测量</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 如何通过共享校准和 ML 代理模型，在数千个 A/B 实验中低成本地扩展内容安全指标的测量，包含采样、校准、分桶估计等深入工程细节，具有可迁移的实践经验。
-原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>机器学习</category>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
-    </item>
-    <item>
-      <title>用 .NET AI 技术栈为 Jellyfin 添加语义搜索</title>
-      <link>https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用 .NET AI 技术栈为 Jellyfin 构建语义搜索插件的架构与实现，涵盖文档抽取、分块、向量存储和模型调用等工程细节，具有可迁移的设计参考价值。
-原题：Add semantic search to Jellyfin with the .NET AI stack</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI工程</category>
-      <category>搜索与索引</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
-    </item>
-    <item>
-      <title>捕捉增量：衡量广告对 Netflix 的影响</title>
-      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 工程博客详解 ghost ads 因果测量框架在实时竞价中的实现与取舍，具备可迁移的实验设计与工程细节。
-原题：To Catch an Uplift: Measuring the Impact of Ads on Netflix</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>系统设计</category>
-      <category>数据工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,112 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
+      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
+      <pubDate>Tue, 15 Dec 2026 21:09:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
+原题：Protein binder design with Deep Agents and open-weight models</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力</title>
+      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将表格基础模型编码器与 LLM 结合的多模态架构、投影器与 LoRA 训练方式、合成对齐语料构建及上下文窗口压缩等工程细节，具有可迁移的设计取舍价值。
+原题：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>使用语义缓存优化 token 用量</title>
+      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章解释了语义缓存的原理、参考架构与基准测试结果，包含向量相似度匹配、缓存命中率与 token 节省等可迁移的工程细节，而非单纯的产品部署教程。
+原题：Optimizing token usage with semantic caching</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>缓存</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>GitHub Copilot Fusion 如何在编码 Agent 任务中节省能耗</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于 Terminal-Bench 4.1 的 330 次尝试，拆解了多模型编排（cascade）在 token 用量、缓存输入与输出分布上的差异，并给出能耗估算方法与误差范围，属于有可迁移细节的 AI 工程效率分析。
+原题：How GitHub Copilot Fusion can save energy on coding agent tasks</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>LLM 设定告警阈值</title>
+      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过实测多个 LLM 为告警阈值做统计推断的过程，深入分析了重尾分布、样本量不足与推理偏差，对 SRE 告警设计和 AI 工程都有可迁移的洞见。
+原题：LLMs set alert thresholds</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>SRE</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
+    <item>
+      <title>为五个站点上超过一百万卖家个性化 Seller Forum 讨论内容</title>
+      <link>https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores</guid>
+      <pubDate>Mon, 14 Dec 2026 21:03:38 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了面向百万卖家的论坛个性化推荐系统架构，包含 XGBoost 排序、LLM 内容筛选的成本取舍、冷启动策略及 A/B 测试结果，具备可迁移的工程细节。
+原题：Personalizing Seller Forum discussions for over a million sellers across five stores</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>推荐系统</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上实现最快的 MLPerf v6.1 RL 训练</title>
+      <link>https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 RL 训练中 rollout 推理与在线服务的优化目标差异，并给出多 GPU 规模下的吞吐与延迟权衡设计，具备可迁移的工程细节。
+原题：NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>用 Jev 做决策：用 Fake 和真实样例测试 AI 规则</title>
       <link>https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
@@ -37,6 +140,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>拆分、共享、压缩：vLLM 注意力后端如何在 AMD Radeon 上读取 KV Cache</title>
+      <link>https://vllm.ai/blog/2026-12-14-radeon-attention</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-radeon-attention</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 vLLM 在 AMD Radeon 上六种注意力后端的 KV Cache 读取策略，包含并行度分析、实测数据与压缩取舍，属于有迁移价值的性能工程内容。
+原题：Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>在 Atlas 950 SuperPoD 上使用 vLLM Ascend 部署 DeepSeek-V4.1-Flash</title>
@@ -498,124 +616,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>SPECTER3：面向科学搜索与专利检索的嵌入模型</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 GMT</pubDate>
-      <description xml:lang="zh-CN">介绍科学检索与专利检索嵌入模型家族的设计、训练方法与工程取舍，含长上下文、任务指令、压缩感知目标等技术细节。
-原题：SPECTER3: Embeddings for scientific search and patent retrieval</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>搜索与索引</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>在 NVIDIA Vera Rubin 与 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码 Agent</title>
-      <link>https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</guid>
-      <pubDate>Tue, 08 Dec 2026 15:33:42 GMT</pubDate>
-      <description xml:lang="zh-CN">NVIDIA 工程团队详述 Ergo 大模型在 Blackwell/Vera Rubin 上的推理优化细节，包括混合注意力、稀疏专家通信与投机解码，属于有深度的 AI 工程实践。
-原题：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>解除 agent harness 的束缚</title>
-      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
-      <guid isPermaLink="true">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 agent harness 的常见反模式，并给出成本与性能的量化对比和可迁移的设计取舍，属于 AI 工程实践。
-原题：Unhobbling agent harnesses</description>
-      <dc:creator>claude.dev Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
-    </item>
-    <item>
-      <title>SPECTER3：面向科学搜索与专利检索的嵌入模型</title>
-      <link>https://allenai.org/blog/specter3</link>
-      <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Ai2 官方技术博客，详细说明了科学文献与专利检索嵌入模型的架构演进、训练目标、数据来源与模型选型取舍，属于有深入细节的 AI 工程文章。
-原题：SPECTER3: Embeddings for scientific search and patent retrieval</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI工程</category>
-      <category>搜索与索引</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>为 Rubin 重新编程内核</title>
-      <link>https://modal.com/blog/reprogramming-rubin</link>
-      <guid isPermaLink="true">https://modal.com/blog/reprogramming-rubin</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入分析 Rubin GPU 内核编程的硬件特性、die locality 与 megakernel 同步机制，属于有工程细节的 AI 基础设施性能优化文章。
-原题：Reprogramming kernels for Rubin</description>
-      <dc:creator>Modal</dc:creator>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>Agent 可见性检查：一份免费的 10 项扫描，展示 ChatGPT 和 Claude Code 如何读取你的网站</title>
-      <link>https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 AI agent 抓取网页时的真实行为差异（不执行 JS、Markdown 转换、读取预算），并给出可迁移的检测清单与工程取舍，属于 AI 工程实践。
-原题：Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>一个通过 Cohere Transcribe 2 运行实时转写的 Web 应用</title>
-      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了用 Claude Code 构建语音转写 Web 应用，并详细说明了通过检测停顿、分段重处理来实现实时转写的工程技巧，具有可迁移的 AI 工程实践价值。
-原题：A web app for running live transcription through Cohere Transcribe 2</description>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
-    </item>
-    <item>
-      <title>AI不会取代项目经理，但正在重塑工作方式</title>
-      <link>https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</guid>
-      <pubDate>Mon, 07 Dec 2026 17:57:41 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了AI Agent与LLM在技术项目管理中的工程化落地，包含数据质量、算法过度依赖等真实取舍与失败案例，具备可迁移的实践经验。
-原题：AI won&apos;t replace project managers, but it is reshaping how work gets done</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
   </channel>
 </rss>

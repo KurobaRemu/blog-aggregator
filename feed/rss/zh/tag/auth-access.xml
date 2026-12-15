@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/auth-access.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>设备授权流程 vs. CIBA：谁在传递会话？</title>
+      <link>https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入对比了 OAuth 设备授权与 CIBA 两种跨设备流程的会话传递机制、安全取舍与适用场景，具有可迁移的工程实践价值。
+原题：Device Authorization Grant vs. CIBA: Who Moves the Session?</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>用 OIDC 为后量子身份认证提前做好准备</title>
+      <link>https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</link>
+      <guid isPermaLink="true">https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了后量子密码对身份认证的影响，并对比 SAML 与 OIDC 在密钥轮换和迁移上的工程取舍，具有可迁移的实践价值。
+原题：Future-Proof Your Apps Now for Post-Quantum Identity with OIDC</description>
+      <dc:creator>Okta</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://developer.okta.com/feed.xml">Okta</source>
+    </item>
+    <item>
+      <title>Uber 如何扩展工作负载认证</title>
+      <link>https://www.uber.com/us/en/blog/scaling-workload-authentication/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/scaling-workload-authentication/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Uber 将工作负载身份认证下沉到 Envoy 服务网格的架构设计，涵盖 eBPF/nftables 流量重定向、cgroup class_id 与 SO_MARK 关联身份、SPIRE 证书签发及异构编排平台的适配取舍，具有可迁移的工程细节。
+原题：Scaling Workload Authentication at Uber</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+    </item>
     <item>
       <title>以我的身份登录的 AI</title>
       <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>

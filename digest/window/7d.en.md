@@ -1,9 +1,393 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-14T16:55:11Z (Asia/Shanghai 2026-12-15 00:55)
-Count: 182
-snapshot_id: 1a841687ed7dbe40
+Generated: 2026-12-15T21:15:26Z (Asia/Shanghai 2026-12-16 05:15)
+Count: 192
+snapshot_id: 9dd90f292d319e0d
 Editor notes are in English.
+
+## Protein binder design with Deep Agents and open-weight models
+- Source: LangChain (Teams)
+- Time: 2026-12-15T21:09:23Z (Asia/Shanghai 2026-12-16 05:09)
+- Tags: AI Agent, LLM, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models
+- Editor note: A detailed engineering account of running long-horizon autonomous agents with open-weight models for protein binder design, covering context management, sandboxed execution, state recovery, observability, and failure debugging across multiple targets.
+
+## A deep-dive into exactly-once ingestion in Kafka ClickPipes
+- Source: ClickHouse (Teams)
+- Time: 2026-12-15T20:16:52Z (Asia/Shanghai 2026-12-16 04:16)
+- Tags: Distributed Systems, Data Engineering, Stream Processing
+- Domains: Backend & Architecture, Data & Storage
+- Link: https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes
+- Editor note: A detailed engineering deep dive into exactly-once ingestion from Kafka to ClickHouse, covering idempotent producers, offset tracking, and deduplication trade-offs in distributed systems.
+
+## How EOS built an AI agent for field service
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-15T20:00:00Z (Asia/Shanghai 2026-12-16 04:00)
+- Tags: AI Agent, AI Engineering, Search & Indexing
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://www.databricks.com/blog/how-eos-built-ai-agent-field-service
+- Editor note: A detailed engineering account of building a field-service AI agent, covering multi-source data governance, hybrid retrieval with reranking, part-number verification, and citation grounding, with transferable lessons for other teams.
+
+## Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps
+- Source: ClickHouse (Teams)
+- Time: 2026-12-15T18:59:43Z (Asia/Shanghai 2026-12-16 02:59)
+- Tags: Capacity & HA, Distributed Systems, Performance
+- Domains: Backend & Architecture, Observability & Perf
+- Link: https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud
+- Editor note: A detailed engineering account of ClickHouse Cloud's horizontal autoscaling design, including scale-out versus scale-up latency trade-offs, the multi-signal two-window replica-count algorithm, and the connection-reuse pitfall that leaves new replicas idle.
+
+## Isolating, observing and controlling AI agents
+- Source: Netflix TechBlog (Teams)
+- Time: 2026-12-15T18:05:53Z (Asia/Shanghai 2026-12-16 02:05)
+- Tags: AI Agent, Security, Platform Engineering
+- Domains: Infra & Cloud Native, AI & Machine Learning, Eng & Security
+- Link: https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4
+- Editor note: Netflix details a layered sandboxing design for AI agents using bubblewrap and seatbelt, with a MITM proxy for identity and policy enforcement, and candidly discusses the security-versus-productivity tradeoffs and rollout strategy.
+
+## How Netflix Sees Inside GenAI Requests
+- Source: Netflix TechBlog (Teams)
+- Time: 2026-12-15T18:05:43Z (Asia/Shanghai 2026-12-16 02:05)
+- Tags: Observability, AI Engineering, System Design
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4
+- Editor note: Netflix details the architecture trade-offs behind capturing GenAI request and response payloads at the Envoy proxy layer, covering multimodal payload sizes, streaming response assembly, and the move from on-host capture to a dedicated logging cluster.
+
+## NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+- Source: Hugging Face (Teams)
+- Time: 2026-12-15T18:00:53Z (Asia/Shanghai 2026-12-16 02:00)
+- Tags: AI Engineering, LLM, Machine Learning
+- Domains: AI & Machine Learning
+- Link: https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
+- Editor note: It details a multimodal architecture that couples a tabular foundation model encoder with an LLM, covering projector design, LoRA training, synthetic alignment data, and context-window compression trade-offs.
+
+## LLM Evals in Production for AI Agents: Scores to SLOs
+- Source: Honeycomb (Teams)
+- Time: 2026-12-15T17:18:43Z (Asia/Shanghai 2026-12-16 01:18)
+- Tags: AI Engineering, AI Agent, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos
+- Editor note: A substantive engineering piece on multi-level production LLM evals for AI agents and how to turn eval scores into SLOs, grounded in real failure modes and the limits of offline testing.
+
+## Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-15T17:00:00Z (Asia/Shanghai 2026-12-16 01:00)
+- Tags: AI Agent, AI Engineering, Data Engineering
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/
+- Editor note: A detailed engineering walkthrough of building geospatial AI agents with ADK, covering skill packaging, domain-isolated RAG, SQL-to-multimodal chaining, and spatial visualization tooling.
+
+## Optimizing token usage with semantic caching
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-15T17:00:00Z (Asia/Shanghai 2026-12-16 01:00)
+- Tags: AI Engineering, Caching, LLM
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/
+- Editor note: It explains how semantic caching works, outlines a reference architecture, and reports benchmark results on latency, hit rate, and token savings, offering transferable engineering detail beyond a basic product tutorial.
+
+## How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-15T17:00:00Z (Asia/Shanghai 2026-12-16 01:00)
+- Tags: Performance, Kubernetes, AI Engineering
+- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
+- Link: https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/
+- Editor note: A concrete performance-engineering case study that profiles two real bottlenecks in recommendation RL training—redundant shared-input computation and Ray head-pod CPU throttling—and quantifies the gains with same-day paired A/B benchmarks on identical GPUs.
+
+## How GitHub Copilot Fusion can save energy on coding agent tasks
+- Source: GitHub Blog (Teams)
+- Time: 2026-12-15T16:00:00Z (Asia/Shanghai 2026-12-16 00:00)
+- Tags: AI Engineering, AI Agent, LLM
+- Domains: AI & Machine Learning
+- Link: https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
+- Editor note: A detailed analysis of how multi-model orchestration in Copilot Fusion cuts token usage and estimated energy per coding-agent attempt, with explicit methodology, token breakdowns, and uncertainty ranges.
+
+## Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
+- Source: Hugging Face (Teams)
+- Time: 2026-12-15T15:47:52Z (Asia/Shanghai 2026-12-15 23:47)
+- Tags: AI Engineering, Machine Learning, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+- Editor note: A detailed engineering account of running a 1.51B-parameter robot policy on an 8 GB Jetson, covering MuJoCo digital-twin simulation, scripted-expert data generation, photorealistic re-rendering, and latency and memory benchmarks.
+
+## A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated
+- Source: Codrops (Teams)
+- Time: 2026-12-15T15:20:58Z (Asia/Shanghai 2026-12-15 23:20)
+- Tags: AI Engineering, Frontend, Build & Tooling
+- Domains: AI & Machine Learning, Frontend & Mobile, Eng & Security
+- Link: https://tympanus.net/codrops/2026/12/15/orchestrated/
+- Editor note: A detailed case study of a solo motion designer building custom in-house tools—a synth, timeline editor, and file-based CMS—with concrete WebGL baking and parameter-export workflows that offer transferable lessons.
+
+## Building Robust and Domain-Adapted Tabular Foundation Models
+- Source: Hugging Face (Teams)
+- Time: 2026-12-15T15:13:08Z (Asia/Shanghai 2026-12-15 23:13)
+- Tags: Machine Learning, AI Engineering
+- Domains: AI & Machine Learning
+- Link: https://huggingface.co/blog/ibm-research/rad-tfm
+- Editor note: A detailed technical account of RAD-TFM, covering systematic weakness discovery, adaptive synthetic data generation, and domain adaptation for tabular foundation models.
+
+## Fragments: December 15
+- Source: Martin Fowler (Indie)
+- Time: 2026-12-15T14:29:00Z (Asia/Shanghai 2026-12-15 22:29)
+- Tags: AI Engineering, System Design, Software Engineering
+- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
+- Link: https://martinfowler.com/fragments/2026-12-15.html
+- Editor note: A substantive set of practitioner notes on agentic engineering, covering data provenance, data contracts, integration design, and build-versus-buy trade-offs in enterprise systems.
+
+## Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)
+- Source: Laravel (Teams)
+- Time: 2026-12-15T14:00:00Z (Asia/Shanghai 2026-12-15 22:00)
+- Tags: Rust, Databases
+- Domains: Data & Storage, Languages & Systems
+- Link: https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- Editor note: A hands-on walkthrough of moving a Rust web app from an in-memory list to SQLite, covering migrations, typed models, validation, idempotent inserts, and ownership handling with concrete trade-offs.
+
+## Understanding Python Namespace Packages
+- Source: Real Python (Teams)
+- Time: 2026-12-15T14:00:00Z (Asia/Shanghai 2026-12-15 22:00)
+- Tags: Python, Software Engineering
+- Domains: Languages & Systems, Eng & Security
+- Link: https://realpython.com/courses/understanding-python-namespace-packages/
+- Editor note: This course explains Python namespace packages in depth, covering import mechanics, package organization, and publishing workflows with practical engineering detail.
+
+## OrderedDict vs dict in Python: The Right Tool for the Job
+- Source: Real Python (Teams)
+- Time: 2026-12-15T14:00:00Z (Asia/Shanghai 2026-12-15 22:00)
+- Tags: Python
+- Domains: Languages & Systems
+- Link: https://realpython.com/python-ordereddict/
+- Editor note: A detailed comparison of OrderedDict and dict covering design trade-offs, memory and performance characteristics, and practical use cases such as a dictionary-based queue.
+
+## Control How Laravel PHP Reports Queue Job Exceptions
+- Source: Laravel (Teams)
+- Time: 2026-12-15T13:45:00Z (Asia/Shanghai 2026-12-15 21:45)
+- Tags: Testing
+- Domains: Eng & Security
+- Link: https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- Editor note: A focused engineering walkthrough of Laravel's queue job exception reporting hook, covering callback timing, retry versus failure semantics, unlimited-attempt pitfalls, and test isolation.
+
+## Self-service AWS PrivateLink for ClickHouse Managed Postgres
+- Source: ClickHouse (Teams)
+- Time: 2026-12-15T12:46:21Z (Asia/Shanghai 2026-12-15 20:46)
+- Tags: AWS, Networking, Platform Engineering
+- Domains: Infra & Cloud Native
+- Link: https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres
+- Editor note: It explains the architecture and design trade-offs behind self-service AWS PrivateLink for managed Postgres, including per-AZ NLBs, failover-aware endpoint services, and explicit connection approval.
+
+## Measuring AI Abilities to Conceal and Detect Off Task Actions
+- Source: METR (Teams)
+- Time: 2026-12-15T08:00:00Z (Asia/Shanghai 2026-12-15 16:00)
+- Tags: AI Engineering, AI Agent, Security
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://metr.org/blog/2026-12-15-monitorability/
+- Editor note: A rigorous large-scale evaluation of AI agents' ability to conceal off-task actions and monitors' ability to detect them, with statistical modeling and cross-generation strategy analysis that offers transferable lessons for AI safety engineering.
+
+## Device Authorization Grant vs. CIBA: Who Moves the Session?
+- Source: Auth0 (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Security, Auth & Access, API Design
+- Domains: Backend & Architecture, Eng & Security
+- Link: https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/
+- Editor note: A detailed engineering comparison of OAuth Device Authorization Grant and CIBA, covering session transport, security trade-offs, and when each flow is appropriate.
+
+## Verifying municipal laws with Lean
+- Source: Carlos Becker (Indie)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Type Systems, Compilers & Runtimes, Data Engineering
+- Domains: Data & Storage, Languages & Systems
+- Link: https://carlosbecker.com/posts/lean-brlaw/
+- Editor note: A detailed engineering account of formalizing and verifying municipal statutes in Lean 4, covering the trust boundary between untrusted Python/OCR extraction and kernel-checked proofs, multi-city adapters, and concrete defect findings.
+
+## Catching Jetpack Compose performance gotchas with your AI coding agent
+- Source: Android (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Android, Performance, AI Engineering
+- Domains: Observability & Perf, AI & Machine Learning, Frontend & Mobile
+- Link: https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent
+- Editor note: It explains concrete Jetpack Compose performance pitfalls such as backwards writes and composition-time state reads, with actionable fixes and practical AI-agent-assisted review guidance.
+
+## Future-Proof Your Apps Now for Post-Quantum Identity with OIDC
+- Source: Okta (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Security, Auth & Access, Networking
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://developer.okta.com/blog/2026/12/15/post-quantum-identity/
+- Editor note: It gives a substantive engineering analysis of post-quantum identity, comparing SAML and OIDC on key rotation and migration trade-offs with actionable guidance.
+
+## Making Healthcare Pricing Data Accessible in the Browser
+- Source: DuckDB (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Data Engineering, System Design, Performance
+- Domains: Backend & Architecture, Data & Storage, Observability & Perf
+- Link: https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html
+- Editor note: A detailed case study of serving 10 TB of healthcare pricing data for in-browser SQL queries with DuckDB-Wasm and Frozen DuckLake, covering the build pipeline, cost trade-offs, and staleness limitations.
+
+## 4 questions to ask before fixing an AI reviewer's findings, and the humanness of saying "no"
+- Source: Evil Martians (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: AI Engineering, Software Engineering, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no
+- Editor note: A grounded engineering reflection on when to act on AI code-review findings, using real PR data and case studies to show how unreachable bugs and reflexive fixes inflate code and tests.
+
+## Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB
+- Source: Hugging Face (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: AI Engineering, Machine Learning, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://huggingface.co/blog/phonon-small
+- Editor note: A detailed engineering account of shrinking text-to-speech models to microcontroller scale, covering codec compression, blind-listening evaluation, and on-device inference performance.
+
+## What can a self-evolving agent learn from Langfuse traces?
+- Source: Langfuse (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: AI Agent, Debugging, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces
+- Editor note: A detailed account of using Langfuse traces to diagnose a browser agent's coordinate bug and iteratively evolve its instructions and solver, with validation across layouts.
+
+## Database Mirroring: How Stripe tests database changes with production traffic
+- Source: Stripe (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Databases, Testing, Performance
+- Domains: Data & Storage, Observability & Perf, Eng & Security
+- Link: https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic
+- Editor note: A detailed engineering account of how Stripe mirrors production traffic to test database changes, covering snapshot restore, oplog catch-up, and chained file copying with concrete trade-offs.
+
+## Dynamically allocating vector search compute for 4× lower disk I/O
+- Source: turbopuffer (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Performance, Search & Indexing, Caching
+- Domains: Backend & Architecture, Data & Storage, Observability & Perf
+- Link: https://turbopuffer.com/blog/dynamic-vector-rescoring
+- Editor note: A detailed engineering analysis of quantization, rescoring, and cache-hierarchy tradeoffs in vector search, with a concrete design for dynamically allocating compute to cut disk I/O.
+
+## When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM
+- Source: vLLM (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Performance, Debugging, AI Engineering
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
+- Editor note: A detailed performance-debugging case study that uses roofline bounds and control experiments to show why a profiler trace misattributed stalls to all-reduce, tracing the real cause to host-side HIP graph capture and CPU contention.
+
+## Scaling Workload Authentication at Uber
+- Source: Uber Engineering (Teams)
+- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
+- Tags: Security, Auth & Access, Platform Engineering
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://www.uber.com/us/en/blog/scaling-workload-authentication/
+- Editor note: A detailed engineering account of moving workload authentication into an Envoy-based service mesh, covering eBPF traffic redirection, identity association via cgroup class_id and SO_MARK, SPIRE certificate issuance, and the trade-offs of supporting heterogeneous orchestration platforms.
+
+## LLMs set alert thresholds
+- Source: Chris (kqr) (Indie)
+- Time: 2026-12-14T23:00:00Z (Asia/Shanghai 2026-12-15 07:00)
+- Tags: SRE, LLM, Observability
+- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
+- Link: https://entropicthoughts.com/llms-set-alert-thresholds
+- Editor note: A hands-on study of how LLMs reason about alert thresholds, exposing heavy-tail statistics, small-sample uncertainty, and recurring reasoning failure modes relevant to both SRE and AI engineering.
+
+## Agent Evaluation Readiness Checklist
+- Source: LangChain (Teams)
+- Time: 2026-12-14T22:34:15Z (Asia/Shanghai 2026-12-15 06:34)
+- Tags: AI Agent, AI Engineering, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.langchain.com/blog/agent-evaluation-readiness-checklist
+- Editor note: A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness.
+
+## How we build evals for Deep Agents
+- Source: LangChain (Teams)
+- Time: 2026-12-14T22:34:15Z (Asia/Shanghai 2026-12-15 06:34)
+- Tags: AI Engineering, AI Agent, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.langchain.com/blog/how-we-build-evals-for-deep-agents
+- Editor note: Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.
+
+## The Runtime Behind Production Deep Agents
+- Source: LangChain (Teams)
+- Time: 2026-12-14T22:34:15Z (Asia/Shanghai 2026-12-15 06:34)
+- Tags: AI Agent, AI Engineering, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/runtime-behind-production-deep-agents
+- Editor note: Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production.
+
+## How to implement data retention policies with Auto-TTL
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-14T21:45:00Z (Asia/Shanghai 2026-12-15 05:45)
+- Tags: Data Engineering, Databases, Observability
+- Domains: Data & Storage, Observability & Perf
+- Link: https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl
+- Editor note: It explains the declarative retention mechanism, the asynchronous DELETE/PURGE/VACUUM timing and lag, how to back-calculate a hard deletion deadline, and how to monitor operations via system tables.
+
+## Personalizing Seller Forum discussions for over a million sellers across five stores
+- Source: Amazon Science (Teams)
+- Time: 2026-12-14T21:03:38Z (Asia/Shanghai 2026-12-15 05:03)
+- Tags: Recommendations, Machine Learning, LLM
+- Domains: AI & Machine Learning
+- Link: https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores
+- Editor note: A detailed engineering account of a large-scale forum personalization pipeline, covering XGBoost ranking, cost-aware LLM content selection, cold-start handling, and A/B test results.
+
+## How we rebuilt LangSmith Chat into a persistent agent
+- Source: LangChain (Teams)
+- Time: 2026-12-14T18:19:22Z (Asia/Shanghai 2026-12-15 02:19)
+- Tags: AI Agent, AI Engineering, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent
+- Editor note: A detailed engineering account of rebuilding a chatbot into a persistent agent, covering eval-driven change safety, per-conversation sandboxes, and deferred MCP tool loading.
+
+## Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4
+- Source: Amazon Science (Teams)
+- Time: 2026-12-14T18:11:39Z (Asia/Shanghai 2026-12-15 02:11)
+- Tags: Distributed Systems, Databases, AI Engineering
+- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
+- Link: https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4
+- Editor note: A detailed account of formally verifying AWS Aurora's Grover data-distribution protocol in Lean 4, including the repair-and-migration invariants and an LLM-assisted specification-and-proof workflow.
+
+## Exploring AI-Assisted Privacy Vulnerability Discovery
+- Source: Engineering at Meta (Teams)
+- Time: 2026-12-14T17:00:41Z (Asia/Shanghai 2026-12-15 01:00)
+- Tags: AI Engineering, Security, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/
+- Editor note: Meta engineers detail a multi-stage AI-assisted pipeline for discovering privacy vulnerabilities, from making requirements testable to mapping controls and vetting code, offering transferable engineering practice.
+
+## Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-14T17:00:00Z (Asia/Shanghai 2026-12-15 01:00)
+- Tags: Distributed Systems, Stream Processing, Performance
+- Domains: Backend & Architecture, Data & Storage, Observability & Perf
+- Link: https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/
+- Editor note: A detailed engineering account of rebuilding Dataflow's streaming shuffle with long-lived bidirectional RPC streams and sub-sharded state commits, covering the bottlenecks, design trade-offs, and production impact.
+
+## GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-14T17:00:00Z (Asia/Shanghai 2026-12-15 01:00)
+- Tags: Kubernetes, Networking, Platform Engineering
+- Domains: Infra & Cloud Native
+- Link: https://cloud.google.com/blog/products/networking/gke-granular-nat/
+- Editor note: It explains the design and resource model behind namespace-level egress IP isolation in GKE, built on Cloud NAT source-based rules, with concrete deployment patterns and trade-offs.
+
+## Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-14T17:00:00Z (Asia/Shanghai 2026-12-15 01:00)
+- Tags: AI Agent, AI Engineering, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/
+- Editor note: It presents a concrete agent-driven research workflow for discovering reusable MIP algorithms, with experiment design, held-out evaluation, and measured optimality-gap improvements.
+
+## NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-14T17:00:00Z (Asia/Shanghai 2026-12-15 01:00)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/
+- Editor note: It explains how RL rollout optimization differs from online serving and details the throughput-versus-latency tradeoffs behind the multi-GPU rollout design.
+
+## From Batch to Streaming: Reusing a Migration Methodology at Meta Scale
+- Source: Engineering at Meta (Teams)
+- Time: 2026-12-14T16:59:59Z (Asia/Shanghai 2026-12-15 00:59)
+- Tags: Stream Processing, Data Engineering, Distributed Systems
+- Domains: Backend & Architecture, Data & Storage
+- Link: https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/
+- Editor note: A detailed engineering account of migrating stateful streaming pipelines from remote ZippyDB to local RocksDB at Meta scale, covering shadow/reverse-shadow/cleanup lifecycles and the data-level validation challenges unique to streaming.
 
 ## The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni
 - Source: Stack Overflow (Teams)
@@ -61,6 +445,14 @@ Editor notes are in English.
 - Link: https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/
 - Editor note: It examines why stale cached data breaks multi-step autonomous agents and lays out concrete architectural trade-offs for balancing sub-second latency with provable data freshness, grounded in a real Formula E deployment.
 
+## The Oldest Digital Signature
+- Source: Thomas Young (Indie)
+- Time: 2026-12-14T12:22:31Z (Asia/Shanghai 2026-12-14 20:22)
+- Tags: Security
+- Domains: Eng & Security
+- Link: https://upcoder.com/23/the-oldest-digital-signature
+- Editor note: A detailed technical walkthrough of Lamport hash-based one-time signatures, with working Python code, size comparisons against Ed25519, and a quantitative analysis of how key reuse erodes security.
+
 ## Build a software factory for your growth experiments
 - Source: Neon (Teams)
 - Time: 2026-12-14T12:00:00Z (Asia/Shanghai 2026-12-14 20:00)
@@ -93,6 +485,22 @@ Editor notes are in English.
 - Link: https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/
 - Editor note: A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.
 
+## Post-Quantum Cryptography on Apple Platforms
+- Source: NSHipster (Teams)
+- Time: 2026-12-14T08:00:00Z (Asia/Shanghai 2026-12-14 16:00)
+- Tags: Security, Networking, iOS
+- Domains: Infra & Cloud Native, Frontend & Mobile, Eng & Security
+- Link: https://nshipster.com/post-quantum-cryptography-on-apple-platforms
+- Editor note: A detailed, hands-on look at how Apple's networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.
+
+## Comparing timezone-aware and naive datetimes in Python
+- Source: Lerner Consulting Blog (Indie)
+- Time: 2026-12-14T07:00:00Z (Asia/Shanghai 2026-12-14 15:00)
+- Tags: Python
+- Domains: Languages & Systems
+- Link: https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/
+- Editor note: A focused technical explanation of Python's datetime comparison semantics between naive and timezone-aware values, including DST fold handling.
+
 ## rm -rf employment
 - Source: The Daily WTF (Teams)
 - Time: 2026-12-14T06:30:00Z (Asia/Shanghai 2026-12-14 14:30)
@@ -116,6 +524,30 @@ Editor notes are in English.
 - Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
 - Link: https://ghuntley.com/agony/
 - Editor note: A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.
+
+## Go Contributions in the LLM Era
+- Source: Go Programming Language (Teams)
+- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
+- Tags: Go, AI Engineering, Software Engineering
+- Domains: AI & Machine Learning, Languages & Systems, Eng & Security
+- Link: https://go.dev/blog/llm-era
+- Editor note: An official Go blog post on how the LLM era is reshaping contribution workflows in the Go ecosystem, offering practical insight at the intersection of language tooling and AI engineering.
+
+## Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon
+- Source: vLLM (Teams)
+- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
+- Tags: Performance, LLM, AI Engineering
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-14-radeon-attention
+- Editor note: A detailed performance engineering analysis of how vLLM's six Radeon attention backends split, share, and compress KV cache reads, backed by measured latency and memory trade-offs.
+
+## How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud
+- Source: Uber Engineering (Teams)
+- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
+- Tags: Data Engineering, System Design, AWS
+- Domains: Backend & Architecture, Data & Storage, Infra & Cloud Native
+- Link: https://www.uber.com/us/en/blog/uber-data-lake/
+- Editor note: Uber's detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.
 
 ## Are AI agents changing the economics of software abstraction?
 - Source: Thoughtbot (Teams)
@@ -156,6 +588,14 @@ Editor notes are in English.
 - Domains: Data & Storage, Observability & Perf, Languages & Systems
 - Link: https://realpython.com/fast-flexible-pandas/
 - Editor note: A hands-on benchmark comparing pandas idioms for row-wise versus vectorized processing, with clear explanations of why each approach performs differently.
+
+## Python datetime fold: Resolving ambiguous times at DST fall back
+- Source: Lerner Consulting Blog (Indie)
+- Time: 2026-12-13T07:00:00Z (Asia/Shanghai 2026-12-13 15:00)
+- Tags: Python
+- Domains: Languages & Systems
+- Link: https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/
+- Editor note: A focused, practical explanation of how Python's datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.
 
 ## Is it over for generic observability UIs?
 - Source: ClickHouse (Teams)
@@ -220,6 +660,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
 - Editor note: A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.
+
+## Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM
+- Source: vLLM (Teams)
+- Time: 2026-12-12T00:00:00Z (date only, Asia/Shanghai 2026-12-12)
+- Tags: AI Engineering, Performance, Distributed Systems
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing
+- Editor note: A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.
 
 ## NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore
 - Source: Eugene Yan (Indie)
@@ -1092,371 +1540,3 @@ Editor notes are in English.
 - Domains: Observability & Perf, Eng & Security
 - Link: https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys
 - Editor note: I think Google may have changed something about their hardware security key login flow in the last week, rendering my Titan Security Key v2 unusable and locking me out of my phone. I have a Google Pixel phone. The screen started turning fuzzy green, which is apparently a common hardware fault on these models. I had it…
-
-## SQL: The Supply Chain Scanner Gets a Sequel
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-08T20:34:10Z (Asia/Shanghai 2026-12-09 04:34)
-- Tags: System Design, Data Engineering, Security
-- Domains: Backend & Architecture, Data & Storage, Eng & Security
-- Link: https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel
-- Editor note: IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...
-
-## SPECTER3: Embeddings for scientific search and patent retrieval
-- Source: Hugging Face (Teams)
-- Time: 2026-12-08T20:06:21Z (Asia/Shanghai 2026-12-09 04:06)
-- Tags: AI Engineering, Search & Indexing, LLM
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://huggingface.co/blog/allenai/specter3
-- Editor note: From Hugging Face. Domain: Data & Storage, AI & Machine Learning. Tags: AI Engineering, Search & Indexing, LLM.
-
-## how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith
-- Source: LangChain (Teams)
-- Time: 2026-12-08T19:32:12Z (Asia/Shanghai 2026-12-09 03:32)
-- Tags: AI Engineering, AI Agent, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith
-- Editor note: From LangChain. Domain: Observability & Perf, AI & Machine Learning. Tags: AI Engineering, AI Agent, Observability.
-
-## Why React setState with the Same Value Still Renders
-- Source: SitePoint (Teams)
-- Time: 2026-12-08T19:16:02Z (Asia/Shanghai 2026-12-09 03:16)
-- Tags: Frontend, React, JavaScript
-- Domains: Languages & Systems, Frontend & Mobile
-- Link: https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss
-- Editor note: Calling setState with the same value can still re-run your component. See how React compares state with Object.is, when it bails out, and how to avoid renders. Continue reading Why React setState with the Same Value Still Renders on SitePoint .
-
-## Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-08T18:23:01Z (Asia/Shanghai 2026-12-09 02:23)
-- Tags: AI Engineering, SRE, Linux
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/
-- Editor note: Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...
-
-## Inside the Intel 8087 chip: logarithm algorithms
-- Source: Ken Shirriff (Indie)
-- Time: 2026-12-08T17:33:50Z (Asia/Shanghai 2026-12-09 01:33)
-- Tags: Compilers & Runtimes, C/C++
-- Domains: Languages & Systems
-- Link: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
-- Editor note: From Ken Shirriff. Domain: Languages & Systems. Tags: Compilers & Runtimes, C/C++.
-
-## How Airwallex ships real-time AI with Zipline and Bigtable
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-08T17:00:00Z (Asia/Shanghai 2026-12-09 01:00)
-- Tags: Databases, AI Engineering, Stream Processing
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/
-- Editor note: For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…
-
-## Building a bug-fixing agent that proves its patches and gets better as it learns
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-08T17:00:00Z (Asia/Shanghai 2026-12-09 01:00)
-- Tags: AI Agent, AI Engineering, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/
-- Editor note: From Google Cloud Blog. Domain: AI & Machine Learning, Eng & Security. Tags: AI Agent, AI Engineering, Testing.
-
-## Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-08T17:00:00Z (Asia/Shanghai 2026-12-09 01:00)
-- Tags: AI Engineering, Performance, Machine Learning
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/
-- Editor note: Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...
-
-## Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-08T15:33:42Z (Asia/Shanghai 2026-12-08 23:33)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/
-- Editor note: Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...
-
-## Progress: Track Laravel Jobs and Item History
-- Source: Laravel (Teams)
-- Time: 2026-12-08T14:00:00Z (Asia/Shanghai 2026-12-08 22:00)
-- Tags: Databases, Software Engineering
-- Domains: Data & Storage, Eng & Security
-- Link: https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- Editor note: Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status. The post Progress: Track Laravel Jobs and Item History appeared first on Laravel News . Join the Laravel Newsletter to get Laravel articles like this directly in your inbox.
-
-## Make a Location-Based Web App With Django and GeoDjango
-- Source: Real Python (Teams)
-- Time: 2026-12-08T14:00:00Z (Asia/Shanghai 2026-12-08 22:00)
-- Tags: Databases, Python, PostgreSQL
-- Domains: Data & Storage, Languages & Systems
-- Link: https://realpython.com/location-based-app-with-geodjango-tutorial/
-- Editor note: Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.
-
-## SettingWithCopyWarning in pandas: Views vs Copies
-- Source: Real Python (Teams)
-- Time: 2026-12-08T14:00:00Z (Asia/Shanghai 2026-12-08 22:00)
-- Tags: Python, Data Engineering
-- Domains: Data & Storage, Languages & Systems
-- Link: https://realpython.com/pandas-settingwithcopywarning/
-- Editor note: Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.
-
-## Python import: Advanced Techniques and Tips
-- Source: Real Python (Teams)
-- Time: 2026-12-08T14:00:00Z (Asia/Shanghai 2026-12-08 22:00)
-- Tags: Python, Compilers & Runtimes, Software Engineering
-- Domains: Languages & Systems, Eng & Security
-- Link: https://realpython.com/python-import/
-- Editor note: Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.
-
-## Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust
-- Source: Shopify Engineering (Teams)
-- Time: 2026-12-08T13:57:57Z (Asia/Shanghai 2026-12-08 21:57)
-- Tags: Rust, System Design, Performance
-- Domains: Backend & Architecture, Observability & Perf, Languages & Systems
-- Link: https://shopify.engineering/rust
-- Editor note: How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.
-
-## How Expedia Group Builds, Ships and Operates AI Agents with Sira
-- Source: Expedia (Teams)
-- Time: 2026-12-08T12:01:04Z (Asia/Shanghai 2026-12-08 20:01)
-- Tags: AI Agent, AI Engineering, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4
-- Editor note: Expedia Group Technology — Engineering How Expedia Group Builds, Ships and Operates AI Agents with EGen Why we bet on open standards and replaceable layers instead of a single framework Photo by Spencer Davis on Unsplash Agents are in production across Expedia Group ™. For example, travelers use them to ask about a…
-
-## A patching playbook built from 500+ merged fixes
-- Source: Trail of Bits (Teams)
-- Time: 2026-12-08T12:00:00Z (Asia/Shanghai 2026-12-08 20:00)
-- Tags: Security, AI Agent, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
-- Editor note: A detailed, battle-tested playbook from Trail of Bits on using AI agents to threat-model, reproduce, and verify security patches, distilled from over 500 merged upstream fixes.
-
-## Our PRs doubled every 45 days. Here's how code review kept up.
-- Source: claude.dev Blog (Teams)
-- Time: 2026-12-08T12:00:00Z (Asia/Shanghai 2026-12-08 20:00)
-- Tags: CI/CD, Software Engineering, AI Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://claude.dev/blog/our-prs-doubled-every-45-days/
-- Editor note: How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-## Unhobbling agent harnesses
-- Source: claude.dev Blog (Teams)
-- Time: 2026-12-08T12:00:00Z (Asia/Shanghai 2026-12-08 20:00)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://claude.dev/blog/unhobbling-agent-harnesses/
-- Editor note: Common anti-patterns to avoid.
-
-## A patching playbook built from 500+ merged fixes
-- Source: Trail of Bits (Teams)
-- Time: 2026-12-08T12:00:00Z (Asia/Shanghai 2026-12-08 20:00)
-- Tags: Security, Software Engineering, Testing
-- Domains: Eng & Security
-- Link: https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes
-- Editor note: From Trail of Bits. Domain: Eng & Security. Tags: Security, Software Engineering, Testing.
-
-## We let a software factory work on database storage for a month
-- Source: Neon (Teams)
-- Time: 2026-12-08T12:00:00Z (Asia/Shanghai 2026-12-08 20:00)
-- Tags: AI Agent, AI Engineering, Databases
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month
-- Editor note: A software factory is a system where a swarm of coding agents does most of the work of shipping software. For the past month, I've been running one focused on the storage layer behind Lakebase Postgres.
-
-## The Links We Leave Behind
-- Source: Stefano Marinelli (Indie)
-- Time: 2026-12-08T08:51:00Z (Asia/Shanghai 2026-12-08 16:51)
-- Tags: Networking, Software Engineering
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/
-- Editor note: In 2009, when I still had an ADSL line that came from an exchange far enough away for the choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch ST605 managed to stay connected at 704 kbit/s, which was a good result on that line (one of the other modems couldn't even detect the…
-
-## How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters
-- Source: Wix Engineering (Teams)
-- Time: 2026-12-08T08:07:07Z (Asia/Shanghai 2026-12-08 16:07)
-- Tags: AI Agent, SRE, Databases
-- Domains: Data & Storage, Infra & Cloud Native, AI & Machine Learning
-- Link: https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters
-- Editor note: Hundreds of production database clusters. A handful of experts. And an endless stream of alerts, slow queries, and performance questions. Here's how we built DBAid, an AI-powered database assistant that investigates production issues, delivers evidence-backed recommendations, and helps our DBAs focus on the decisions…
-
-## SPECTER3: Embeddings for scientific search and patent retrieval
-- Source: Allen Institute for AI (Teams)
-- Time: 2026-12-08T08:00:00Z (Asia/Shanghai 2026-12-08 16:00)
-- Tags: AI Engineering, Search & Indexing, LLM
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://allenai.org/blog/specter3
-- Editor note: SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.
-
-## What Postgres 19 is built for, and where a database per agent fits
-- Source: Turso (Teams)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: Databases, PostgreSQL, System Design
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits
-- Editor note: It contrasts Postgres 19's shared-server optimizations with Turso's file-per-database model, offering a substantive engineering trade-off analysis for multi-tenant and per-agent database architectures.
-
-## Correct Software II: What Went Wrong
-- Source: Marc Brooker (Indie)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: Distributed Systems, Testing, Incident Review
-- Domains: Backend & Architecture, Observability & Perf, Eng & Security
-- Link: http://brooker.co.za/blog/2026/12/08/incorrectness.html
-- Editor note: A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.
-
-## How to evaluate agent traces
-- Source: Langfuse (Teams)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: AI Agent, AI Engineering, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces
-- Editor note: A detailed engineering guide on evaluating AI agent traces, covering generic and domain-specific failure checks plus code evaluators versus LLM judges.
-
-## Third-Party Extension Repositories for DuckDB
-- Source: DuckDB (Teams)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: Databases, Security, Software Engineering
-- Domains: Data & Storage, Eng & Security
-- Link: https://duckdb.org/2026/12/08/create-extension-repository.html
-- Editor note: DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide. Custom extension repositories can be served from HTTPS, HTTP, S3, or local paths.
-
-## Reprogramming kernels for Rubin
-- Source: Modal (Teams)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: Performance, AI Engineering, LLM
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://modal.com/blog/reprogramming-rubin
-- Editor note: Rubin is here. Read what we learned optimizing LLM inference on it.
-
-## Correct Software II: What Went Wrong
-- Source: Marc Brooker (Indie)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: Distributed Systems, Testing, Debugging
-- Domains: Backend & Architecture, Observability & Perf, Eng & Security
-- Link: https://brooker.co.za/blog/2026/12/08/incorrectness.html
-- Editor note: From Marc Brooker. Domain: Backend & Architecture, Observability & Perf, Eng & Security. Tags: Distributed Systems, Testing, Debugging.
-
-## How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform
-- Source: ClickHouse (Teams)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: Data Engineering, Databases, Realtime
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://clickhouse.com/blog/epilot-clickhouse-data-platform
-- Editor note: epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.
-
-## Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site
-- Source: Evil Martians (Teams)
-- Time: 2026-12-08T00:00:00Z (date only, Asia/Shanghai 2026-12-08)
-- Tags: AI Engineering, LLM, Frontend
-- Domains: AI & Machine Learning, Frontend & Mobile
-- Link: https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site
-- Editor note: Agent Visibility Check, a free scanner from Evil Martians, scores how well ChatGPT, Claude, and coding agents can read your page: ten checks in the priority order our own server logs gave us, and a fix prompt for every failed one. It also runs as an API and an MCP server.
-
-## A web app for running live transcription through Cohere Transcribe 2
-- Source: Simon Willison (Indie)
-- Time: 2026-12-07T21:46:56Z (Asia/Shanghai 2026-12-08 05:46)
-- Tags: AI Engineering, LLM, Frontend
-- Domains: AI & Machine Learning, Frontend & Mobile
-- Link: https://simonwillison.net/2026/Dec/7/transcribe-2/
-- Editor note: Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…
-
-## Why git blame is not enough to trace a production bug
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-07T21:39:08Z (Asia/Shanghai 2026-12-08 05:39)
-- Tags: Debugging, Git, Software Engineering
-- Domains: Observability & Perf, Eng & Security
-- Link: https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/
-- Editor note: From Stack Overflow. Domain: Observability & Perf, Eng & Security. Tags: Debugging, Git, Software Engineering.
-
-## Goldilocks and Solinas Primes
-- Source: John D. Cook (Indie)
-- Time: 2026-12-07T21:05:48Z (Asia/Shanghai 2026-12-08 05:05)
-- Tags: Security, Compilers & Runtimes
-- Domains: Languages & Systems, Eng & Security
-- Link: https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/
-- Editor note: The original Goldilocks prime Mark Hamburg called the prime number p = 2448 − 2224 − 1 the Goldilocks prime for two reasons. First, the number has the form of the polynomial whose root defines the golden ratio φ² − φ − 1. Second, the elliptic curve he designed for encryption, Ed448, has a base field of order […] The…
-
-## The Raspberry Pi 5 can FINALLY go to sleep
-- Source: Jeff Geerling (Indie)
-- Time: 2026-12-07T20:50:00Z (Asia/Shanghai 2026-12-08 04:50)
-- Tags: Linux, Performance, Platform Engineering
-- Domains: Infra & Cloud Native, Observability & Perf
-- Link: https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/
-- Editor note: The Raspberry Pi 5 finally has sleep—more specifically, Suspend to RAM . It's in beta for the Pi 5, 500, 500+, and Compute Module 5—any Pi running the BCM2712. This has been possible since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023…
-
-## How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments
-- Source: Pinterest (Teams)
-- Time: 2026-12-07T20:01:01Z (Asia/Shanghai 2026-12-08 04:01)
-- Tags: Machine Learning, Data Engineering, System Design
-- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
-- Link: https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2
-- Editor note: From Pinterest. Domain: Backend & Architecture, Data & Storage, AI & Machine Learning. Tags: Machine Learning, Data Engineering, System Design.
-
-## How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments
-- Source: Pinterest Engineering (Teams)
-- Time: 2026-12-07T20:01:01Z (Asia/Shanghai 2026-12-08 04:01)
-- Tags: Machine Learning, Data Engineering, System Design
-- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
-- Link: https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4
-- Editor note: From Pinterest Engineering. Domain: Backend & Architecture, Data & Storage, AI & Machine Learning. Tags: Machine Learning, Data Engineering, System Design.
-
-## Accelerating Vector Search in the Lakehouse with Vector Optimization
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-07T19:00:00Z (Asia/Shanghai 2026-12-08 03:00)
-- Tags: AI Engineering, Databases, Performance
-- Domains: Data & Storage, Observability & Perf, AI & Machine Learning
-- Link: https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization
-- Editor note: We’re excited to announce the Beta of Vector Optimization, which uses a vector index...
-
-## Add semantic search to Jellyfin with the .NET AI stack
-- Source: .NET (Teams)
-- Time: 2026-12-07T18:05:00Z (Asia/Shanghai 2026-12-08 02:05)
-- Tags: AI Engineering, Search & Indexing, System Design
-- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
-- Link: https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/
-- Editor note: Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .
-
-## AI won't replace project managers, but it is reshaping how work gets done
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-07T17:57:41Z (Asia/Shanghai 2026-12-08 01:57)
-- Tags: AI Agent, LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/
-- Editor note: Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.
-
-## Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-07T17:47:39Z (Asia/Shanghai 2026-12-08 01:47)
-- Tags: AI Engineering, Security, Software Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/
-- Editor note: From Stack Overflow. Domain: AI & Machine Learning, Eng & Security. Tags: AI Engineering, Security, Software Engineering.
-
-## To Catch an Uplift: Measuring the Impact of Ads on Netflix
-- Source: Netflix TechBlog (Teams)
-- Time: 2026-12-07T17:01:02Z (Asia/Shanghai 2026-12-08 01:01)
-- Tags: System Design, Data Engineering, Software Engineering
-- Domains: Backend & Architecture, Data & Storage, Eng & Security
-- Link: https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4
-- Editor note: By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not…
-
-## From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta
-- Source: Engineering at Meta (Teams)
-- Time: 2026-12-07T17:00:57Z (Asia/Shanghai 2026-12-08 01:00)
-- Tags: AI Agent, AI Engineering, Capacity & HA
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/
-- Editor note: We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the…
-
-## Automating CI/CD and AgentOps for BigQuery data agents
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-07T17:00:00Z (Asia/Shanghai 2026-12-08 01:00)
-- Tags: CI/CD, AI Agent, Data Engineering
-- Domains: Data & Storage, AI & Machine Learning, Eng & Security
-- Link: https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/
-- Editor note: From Google Cloud Blog. Domain: Data & Storage, AI & Machine Learning, Eng & Security. Tags: CI/CD, AI Agent, Data Engineering.
-
-## How IBM automated IAM access key governance at enterprise scale
-- Source: AWS Architecture Blog (Teams)
-- Time: 2026-12-07T16:59:46Z (Asia/Shanghai 2026-12-08 00:59)
-- Tags: AWS, Security, Platform Engineering
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/
-- Editor note: IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in…

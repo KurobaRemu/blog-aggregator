@@ -5,9 +5,169 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A deep-dive into exactly-once ingestion in Kafka ClickPipes</title>
+      <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</guid>
+      <pubDate>Tue, 15 Dec 2026 20:16:52 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep dive into exactly-once ingestion from Kafka to ClickHouse, covering idempotent producers, offset tracking, and deduplication trade-offs in distributed systems.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Data Engineering</category>
+      <category>Stream Processing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps</title>
+      <link>https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</guid>
+      <pubDate>Tue, 15 Dec 2026 18:59:43 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of ClickHouse Cloud&apos;s horizontal autoscaling design, including scale-out versus scale-up latency trade-offs, the multi-signal two-window replica-count algorithm, and the connection-reuse pitfall that leaves new replicas idle.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Capacity &amp; HA</category>
+      <category>Distributed Systems</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>How Netflix Sees Inside GenAI Requests</title>
+      <link>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:43 GMT</pubDate>
+      <description xml:lang="en">Netflix details the architecture trade-offs behind capturing GenAI request and response payloads at the Envoy proxy layer, covering multimodal payload sizes, streaming response assembly, and the move from on-host capture to a dedicated logging cluster.</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>Observability</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Optimizing token usage with semantic caching</title>
+      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains how semantic caching works, outlines a reference architecture, and reports benchmark results on latency, hit rate, and token savings, offering transferable engineering detail beyond a basic product tutorial.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Caching</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Fragments: December 15</title>
+      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
+      <description xml:lang="en">A substantive set of practitioner notes on agentic engineering, covering data provenance, data contracts, integration design, and build-versus-buy trade-offs in enterprise systems.</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>Device Authorization Grant vs. CIBA: Who Moves the Session?</title>
+      <link>https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering comparison of OAuth Device Authorization Grant and CIBA, covering session transport, security trade-offs, and when each flow is appropriate.</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>Making Healthcare Pricing Data Accessible in the Browser</title>
+      <link>https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed case study of serving 10 TB of healthcare pricing data for in-browser SQL queries with DuckDB-Wasm and Frozen DuckLake, covering the build pipeline, cost trade-offs, and staleness limitations.</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>Dynamically allocating vector search compute for 4× lower disk I/O</title>
+      <link>https://turbopuffer.com/blog/dynamic-vector-rescoring</link>
+      <guid isPermaLink="true">https://turbopuffer.com/blog/dynamic-vector-rescoring</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering analysis of quantization, rescoring, and cache-hierarchy tradeoffs in vector search, with a concrete design for dynamically allocating compute to cut disk I/O.</description>
+      <dc:creator>turbopuffer</dc:creator>
+      <category>Performance</category>
+      <category>Search &amp; Indexing</category>
+      <category>Caching</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://turbopuffer.com/blog/rss.xml">turbopuffer</source>
+    </item>
+    <item>
+      <title>Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4</title>
+      <link>https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</guid>
+      <pubDate>Mon, 14 Dec 2026 18:11:39 GMT</pubDate>
+      <description xml:lang="en">A detailed account of formally verifying AWS Aurora&apos;s Grover data-distribution protocol in Lean 4, including the repair-and-migration invariants and an LLM-assisted specification-and-proof workflow.</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Databases</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of rebuilding Dataflow&apos;s streaming shuffle with long-lived bidirectional RPC streams and sub-sharded state commits, covering the bottlenecks, design trade-offs, and production impact.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Stream Processing</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</title>
+      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of migrating stateful streaming pipelines from remote ZippyDB to local RocksDB at Meta scale, covering shadow/reverse-shadow/cleanup lifecycles and the data-level validation challenges unique to streaming.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Stream Processing</category>
+      <category>Data Engineering</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>Build a GitHub Release Watchlist with Laravel Rust</title>
       <link>https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
@@ -66,6 +226,20 @@
       <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
     </item>
     <item>
+      <title>How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</title>
+      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Uber&apos;s detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+    </item>
+    <item>
       <title>Scaling API security findings with streaming and bounded memory</title>
       <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
       <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
@@ -108,6 +282,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
+    </item>
+    <item>
+      <title>Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM</title>
+      <link>https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
@@ -511,168 +700,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>SQL: The Supply Chain Scanner Gets a Sequel</title>
-      <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
-      <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
-      <description xml:lang="en">IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
-      <link>https://shopify.engineering/rust</link>
-      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
-      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
-      <description xml:lang="en">How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.</description>
-      <dc:creator>Shopify Engineering</dc:creator>
-      <category>Rust</category>
-      <category>System Design</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://shopify.engineering/blog.atom">Shopify Engineering</source>
-    </item>
-    <item>
-      <title>How Expedia Group Builds, Ships and Operates AI Agents with Sira</title>
-      <link>https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</link>
-      <guid isPermaLink="true">https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</guid>
-      <pubDate>Tue, 08 Dec 2026 12:01:04 GMT</pubDate>
-      <description xml:lang="en">Expedia Group Technology — Engineering How Expedia Group Builds, Ships and Operates AI Agents with EGen Why we bet on open standards and replaceable layers instead of a single framework Photo by Spencer Davis on Unsplash Agents are in production across Expedia Group ™. For example, travelers use them to ask about a…</description>
-      <dc:creator>Expedia</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
-    </item>
-    <item>
-      <title>What Postgres 19 is built for, and where a database per agent fits</title>
-      <link>https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</link>
-      <guid isPermaLink="true">https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It contrasts Postgres 19&apos;s shared-server optimizations with Turso&apos;s file-per-database model, offering a substantive engineering trade-off analysis for multi-tenant and per-agent database architectures.</description>
-      <dc:creator>Turso</dc:creator>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://turso.tech/blog/feed.xml">Turso</source>
-    </item>
-    <item>
-      <title>Correct Software II: What Went Wrong</title>
-      <link>http://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">http://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A candid postmortem of a formally verified distributed lease client, tracing 35 real bugs to liveness gaps, spec incompleteness, and integration code, with lessons that transfer to other systems.</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Testing</category>
-      <category>Incident Review</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>Correct Software II: What Went Wrong</title>
-      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
-      <guid isPermaLink="true">https://brooker.co.za/blog/2026/12/08/incorrectness.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">From Marc Brooker. Domain: Backend &amp; Architecture, Observability &amp; Perf, Eng &amp; Security. Tags: Distributed Systems, Testing, Debugging.</description>
-      <dc:creator>Marc Brooker</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Testing</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://brooker.co.za/blog/rss.xml">Marc Brooker</source>
-    </item>
-    <item>
-      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
-      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Data Engineering</category>
-      <category>Databases</category>
-      <category>Realtime</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">From Pinterest. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>Machine Learning</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">From Pinterest Engineering. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>Machine Learning</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
-    </item>
-    <item>
-      <title>Add semantic search to Jellyfin with the .NET AI stack</title>
-      <link>https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="en">Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI Engineering</category>
-      <category>Search &amp; Indexing</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
-    </item>
-    <item>
-      <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
-      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
-      <description xml:lang="en">By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not…</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
     </item>
   </channel>
 </rss>

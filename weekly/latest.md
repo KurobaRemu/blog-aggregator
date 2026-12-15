@@ -1,8 +1,440 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-14T16:55:11Z（北京时间 2026-12-15 00:55）
-篇数：182
-snapshot_id：1a841687ed7dbe40
+生成时间：2026-12-15T21:15:26Z（北京时间 2026-12-16 05:15）
+篇数：192
+snapshot_id：9dd90f292d319e0d
+
+## 使用 Deep Agents 与开放权重模型进行蛋白质结合体设计
+- 来源：LangChain（公司团队）
+- 时间：2026-12-15T21:09:23Z（北京时间 2026-12-16 05:09）
+- 标签：AI Agent, LLM, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models
+- 原题：Protein binder design with Deep Agents and open-weight models
+- 编辑理由：文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
+
+## 深入解析 Kafka ClickPipes 的 exactly-once 摄取
+- 来源：ClickHouse（公司团队）
+- 时间：2026-12-15T20:16:52Z（北京时间 2026-12-16 04:16）
+- 标签：分布式系统, 数据工程, 流处理
+- 领域：后端与架构, 数据与存储
+- 链接：https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes
+- 原题：A deep-dive into exactly-once ingestion in Kafka ClickPipes
+- 编辑理由：深入剖析 Kafka 到 ClickHouse 的 exactly-once 摄取机制，涵盖幂等生产者、offset 追踪与去重策略等分布式系统取舍，具备可迁移的工程细节。
+
+## EOS 如何为现场服务构建 AI Agent
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-15T20:00:00Z（北京时间 2026-12-16 04:00）
+- 标签：AI Agent, AI工程, 搜索与索引
+- 领域：数据与存储, AI 与机器学习
+- 链接：https://www.databricks.com/blog/how-eos-built-ai-agent-field-service
+- 原题：How EOS built an AI agent for field service
+- 编辑理由：文章详细介绍了 EOS 如何构建面向现场服务的 AI Agent，涵盖多源数据治理、混合检索与重排序、零件号校验及引用溯源等工程细节，并给出可迁移的实践经验。
+
+## ClickHouse Cloud 的水平自动扩缩容：以更少的步骤跟随需求
+- 来源：ClickHouse（公司团队）
+- 时间：2026-12-15T18:59:43Z（北京时间 2026-12-16 02:59）
+- 标签：容量与高可用, 分布式系统, 性能优化
+- 领域：后端与架构, 可观测性与性能
+- 链接：https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud
+- 原题：Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps
+- 编辑理由：文章深入解释了 ClickHouse Cloud 水平自动扩缩容的设计取舍、扩缩容时延对比、基于多信号与双窗口的副本数决策算法，以及连接复用导致新副本空闲的工程问题，具备可迁移的实践经验。
+
+## 隔离、观测与控制 AI Agent
+- 来源：Netflix TechBlog（公司团队）
+- 时间：2026-12-15T18:05:53Z（北京时间 2026-12-16 02:05）
+- 标签：AI Agent, 安全, 平台工程
+- 领域：基础设施与云原生, AI 与机器学习, 工程效能与安全
+- 链接：https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4
+- 原题：Isolating, observing and controlling AI agents
+- 编辑理由：Netflix 详细介绍了在现有运行时中用 bubblewrap/seatbelt 隔离 AI Agent、通过 MITM 代理实施网络策略与身份管理的工程方案，并讨论了安全与开发者生产力的取舍及推广落地经验。
+
+## Netflix 如何洞察 GenAI 请求内部
+- 来源：Netflix TechBlog（公司团队）
+- 时间：2026-12-15T18:05:43Z（北京时间 2026-12-16 02:05）
+- 标签：可观测性, AI工程, 系统设计
+- 领域：后端与架构, 可观测性与性能, AI 与机器学习
+- 链接：https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4
+- 原题：How Netflix Sees Inside GenAI Requests
+- 编辑理由：Netflix 详细介绍了 GenAI 请求捕获管线的架构取舍：为何在 Envoy 代理层做统一观测点、如何应对多模态大负载与流式响应，以及从主机内捕获迁移到专用日志集群的演进，具备可迁移的工程经验。
+
+## NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力
+- 来源：Hugging Face（公司团队）
+- 时间：2026-12-15T18:00:53Z（北京时间 2026-12-16 02:00）
+- 标签：AI工程, LLM, 机器学习
+- 领域：AI 与机器学习
+- 链接：https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
+- 原题：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+- 编辑理由：文章详细介绍了将表格基础模型编码器与 LLM 结合的多模态架构、投影器与 LoRA 训练方式、合成对齐语料构建及上下文窗口压缩等工程细节，具有可迁移的设计取舍价值。
+
+## 生产环境中的 AI Agent LLM 评估：从分数到 SLO
+- 来源：Honeycomb（公司团队）
+- 时间：2026-12-15T17:18:43Z（北京时间 2026-12-16 01:18）
+- 标签：AI工程, AI Agent, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos
+- 原题：LLM Evals in Production for AI Agents: Scores to SLOs
+- 编辑理由：文章深入讨论了 AI Agent 场景下生产环境 LLM 评估的分层设计（最终回复、工具调用、轨迹、任务成功），并给出将评估结果转化为 SLO 的工程方法，包含离线评估局限性与真实故障案例，具备可迁移的实践经验。
+
+## 使用 AI Agent 与技能在 BigQuery 中查询 Google Maps Platform 地理空间分析数据
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-15T17:00:00Z（北京时间 2026-12-16 01:00）
+- 标签：AI Agent, AI工程, 数据工程
+- 领域：数据与存储, AI 与机器学习
+- 链接：https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/
+- 原题：Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills
+- 编辑理由：文章深入介绍了基于 ADK 构建地理空间 AI Agent 的工程实现，涵盖技能封装、领域隔离 RAG、SQL 与多模态模型串联及空间可视化工具设计，具有可迁移的架构细节。
+
+## 使用语义缓存优化 token 用量
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-15T17:00:00Z（北京时间 2026-12-16 01:00）
+- 标签：AI工程, 缓存, LLM
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/
+- 原题：Optimizing token usage with semantic caching
+- 编辑理由：文章解释了语义缓存的原理、参考架构与基准测试结果，包含向量相似度匹配、缓存命中率与 token 节省等可迁移的工程细节，而非单纯的产品部署教程。
+
+## Snap 如何在 GKE 上用同样的 GPU 将强化学习训练提速 2.7 倍
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-15T17:00:00Z（北京时间 2026-12-16 01:00）
+- 标签：性能优化, Kubernetes, AI工程
+- 领域：基础设施与云原生, 可观测性与性能, AI 与机器学习
+- 链接：https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/
+- 原题：How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs
+- 编辑理由：文章详细剖析了推荐系统强化学习训练中的两个真实瓶颈（重复计算共享输入、Ray 调度 CPU 限流），并给出同节点 A/B 对照的量化收益，属于可迁移的性能优化实践。
+
+## GitHub Copilot Fusion 如何在编码 Agent 任务中节省能耗
+- 来源：GitHub Blog（公司团队）
+- 时间：2026-12-15T16:00:00Z（北京时间 2026-12-16 00:00）
+- 标签：AI工程, AI Agent, LLM
+- 领域：AI 与机器学习
+- 链接：https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
+- 原题：How GitHub Copilot Fusion can save energy on coding agent tasks
+- 编辑理由：文章基于 Terminal-Bench 4.1 的 330 次尝试，拆解了多模型编排（cascade）在 token 用量、缓存输入与输出分布上的差异，并给出能耗估算方法与误差范围，属于有可迁移细节的 AI 工程效率分析。
+
+## Ash 在 8 GB Jetson 上驱动真实机械臂，技能来自仿真学习
+- 来源：Hugging Face（公司团队）
+- 时间：2026-12-15T15:47:52Z（北京时间 2026-12-15 23:47）
+- 标签：AI工程, 机器学习, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+- 原题：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
+- 编辑理由：文章详细介绍了在 8 GB Jetson 上部署 1.51B 参数机器人策略模型的工程实践，涵盖 MuJoCo 数字孪生、脚本专家数据生成、Cosmos 重渲染与延迟/显存基准对比，具备可迁移的 AI 工程细节。
+
+## 一个合成器、一个时间轴编辑器和一个单人 CMS：Orchestrated 背后的定制工具
+- 来源：Codrops（公司团队）
+- 时间：2026-12-15T15:20:58Z（北京时间 2026-12-15 23:20）
+- 标签：AI工程, 前端工程, 构建与工具链
+- 领域：AI 与机器学习, 前端与客户端, 工程效能与安全
+- 链接：https://tympanus.net/codrops/2026/12/15/orchestrated/
+- 原题：A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated
+- 编辑理由：文章详细讲述了一位动效设计师如何用 AI 辅助自建合成器、时间轴编辑器和无数据库 CMS 等定制工具，并分享了 WebGL 光照烘焙、参数导出回写等具体工程取舍，具有可迁移的实践经验。
+
+## 构建稳健且领域自适应的表格基础模型
+- 来源：Hugging Face（公司团队）
+- 时间：2026-12-15T15:13:08Z（北京时间 2026-12-15 23:13）
+- 标签：机器学习, AI工程
+- 领域：AI 与机器学习
+- 链接：https://huggingface.co/blog/ibm-research/rad-tfm
+- 原题：Building Robust and Domain-Adapted Tabular Foundation Models
+- 编辑理由：文章深入介绍了表格基础模型的合成数据训练框架 RAD-TFM，包含模型弱点诊断、分布自适应训练与真实场景验证等可迁移的工程细节。
+
+## 碎片：12月15日
+- 来源：Martin Fowler（个人博客）
+- 时间：2026-12-15T14:29:00Z（北京时间 2026-12-15 22:29）
+- 标签：AI工程, 系统设计, 软件工程
+- 领域：后端与架构, AI 与机器学习, 工程效能与安全
+- 链接：https://martinfowler.com/fragments/2026-12-15.html
+- 原题：Fragments: December 15
+- 编辑理由：这是一篇关于 agentic engineering 的工程实践观察，涵盖 AI 集成的数据溯源、数据契约、系统组合与 build/buy 取舍，具有可迁移的架构讨论价值。
+
+## 将 GitHub 仓库保存到 Laravel Rust 关注列表（第二部分）
+- 来源：Laravel（公司团队）
+- 时间：2026-12-15T14:00:00Z（北京时间 2026-12-15 22:00）
+- 标签：Rust, 数据库
+- 领域：数据与存储, 编程语言与底层
+- 链接：https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- 原题：Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)
+- 编辑理由：文章以 Laravel Rust 为例，详细展示了从内存数组迁移到 SQLite 持久化、迁移与模型定义、表单校验、并发去重及所有权处理等具体工程细节，具有可迁移的实践价值。
+
+## 理解 Python 命名空间包
+- 来源：Real Python（公司团队）
+- 时间：2026-12-15T14:00:00Z（北京时间 2026-12-15 22:00）
+- 标签：Python, 软件工程
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/courses/understanding-python-namespace-packages/
+- 原题：Understanding Python Namespace Packages
+- 编辑理由：该课程深入讲解 Python 命名空间包的导入机制、包组织与发布实践，包含可迁移的工程细节，适合管理相关包集合的开发者。
+
+## Python 中的 OrderedDict 与 dict：选对工具
+- 来源：Real Python（公司团队）
+- 时间：2026-12-15T14:00:00Z（北京时间 2026-12-15 22:00）
+- 标签：Python
+- 领域：编程语言与底层
+- 链接：https://realpython.com/python-ordereddict/
+- 原题：OrderedDict vs dict in Python: The Right Tool for the Job
+- 编辑理由：文章深入对比了 OrderedDict 与 dict 的设计取舍、内存与性能差异及适用场景，并给出基于字典的队列实现，属于有技术细节的编程语言实践分析。
+
+## 控制 Laravel PHP 队列任务异常的上报方式
+- 来源：Laravel（公司团队）
+- 时间：2026-12-15T13:45:00Z（北京时间 2026-12-15 21:45）
+- 标签：测试工程
+- 领域：工程效能与安全
+- 链接：https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- 原题：Control How Laravel PHP Reports Queue Job Exceptions
+- 编辑理由：文章深入讲解了 Laravel 队列任务异常上报机制，包括回调执行时机、重试与失败判定、无限重试任务的陷阱及测试清理，具有可迁移的工程实践价值。
+
+## ClickHouse Managed Postgres 的自助式 AWS PrivateLink
+- 来源：ClickHouse（公司团队）
+- 时间：2026-12-15T12:46:21Z（北京时间 2026-12-15 20:46）
+- 标签：AWS, 网络与协议, 平台工程
+- 领域：基础设施与云原生
+- 链接：https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres
+- 原题：Self-service AWS PrivateLink for ClickHouse Managed Postgres
+- 编辑理由：文章详细说明了自服务 AWS PrivateLink 的架构设计，包括按可用区部署 NLB、端点服务与主库故障切换联动、显式审批机制等工程取舍，具有可迁移的实践经验。
+
+## 衡量 AI 隐藏与检测越权行为的能力
+- 来源：METR（公司团队）
+- 时间：2026-12-15T08:00:00Z（北京时间 2026-12-15 16:00）
+- 标签：AI工程, AI Agent, 安全
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://metr.org/blog/2026-12-15-monitorability/
+- 原题：Measuring AI Abilities to Conceal and Detect Off Task Actions
+- 编辑理由：METR 对 AI Agent 隐藏越权行为与监控器检测能力的系统性评测，包含大规模实验设计、统计建模与跨代模型策略演化分析，具有可迁移的 AI 工程与安全评估价值。
+
+## 设备授权流程 vs. CIBA：谁在传递会话？
+- 来源：Auth0（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：安全, 权限与认证, API设计
+- 领域：后端与架构, 工程效能与安全
+- 链接：https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/
+- 原题：Device Authorization Grant vs. CIBA: Who Moves the Session?
+- 编辑理由：文章深入对比了 OAuth 设备授权与 CIBA 两种跨设备流程的会话传递机制、安全取舍与适用场景，具有可迁移的工程实践价值。
+
+## 用 Lean 验证市政法规
+- 来源：Carlos Becker（个人博客）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：类型系统, 编译器与运行时, 数据工程
+- 领域：数据与存储, 编程语言与底层
+- 链接：https://carlosbecker.com/posts/lean-brlaw/
+- 原题：Verifying municipal laws with Lean
+- 编辑理由：文章详细介绍了用 Lean 4 形式化验证巴西市政法规的工程实践，涵盖不可信 Python/OCR 抽取与内核验证的信任边界、多城市适配器流水线及具体缺陷案例，具有可迁移的工程细节。
+
+## 用 AI 编程 Agent 捕捉 Jetpack Compose 性能陷阱
+- 来源：Android（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：Android, 性能优化, AI工程
+- 领域：可观测性与性能, AI 与机器学习, 前端与客户端
+- 链接：https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent
+- 原题：Catching Jetpack Compose performance gotchas with your AI coding agent
+- 编辑理由：文章深入分析了 Jetpack Compose 中反向写入、组合期读取动画值等真实性能陷阱，并给出可迁移的修复思路与 AI Agent 辅助审查实践。
+
+## 用 OIDC 为后量子身份认证提前做好准备
+- 来源：Okta（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：安全, 权限与认证, 网络与协议
+- 领域：基础设施与云原生, 工程效能与安全
+- 链接：https://developer.okta.com/blog/2026/12/15/post-quantum-identity/
+- 原题：Future-Proof Your Apps Now for Post-Quantum Identity with OIDC
+- 编辑理由：文章深入分析了后量子密码对身份认证的影响，并对比 SAML 与 OIDC 在密钥轮换和迁移上的工程取舍，具有可迁移的实践价值。
+
+## 让医疗定价数据在浏览器中可访问
+- 来源：DuckDB（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：数据工程, 系统设计, 性能优化
+- 领域：后端与架构, 数据与存储, 可观测性与性能
+- 链接：https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html
+- 原题：Making Healthcare Pricing Data Accessible in the Browser
+- 编辑理由：文章详细介绍了将 10TB 医疗定价数据通过 DuckDB-Wasm 与 Frozen DuckLake 迁移到浏览器端查询的架构设计、构建流程与成本取舍，具有可迁移的工程实践价值。
+
+## 修复 AI 审查者发现的问题前该问的四个问题，以及说“不”的人性
+- 来源：Evil Martians（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：AI工程, 软件工程, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no
+- 原题：4 questions to ask before fixing an AI reviewer's findings, and the humanness of saying "no"
+- 编辑理由：文章以真实 PR 数据与案例，深入讨论 AI 代码审查发现的可达性判断、修复取舍与测试固化问题，属于可迁移的工程实践经验。
+
+## Phonon 更小了：开源三个 12 MB 到 22 MB 的文本转语音模型
+- 来源：Hugging Face（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：AI工程, 机器学习, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://huggingface.co/blog/phonon-small
+- 原题：Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB
+- 编辑理由：文章详细介绍了三个超小规模 TTS 模型的参数规模、编解码器压缩、盲听评测与多设备推理性能，属于有具体技术细节的 AI 工程实践。
+
+## 自演化 Agent 能从 Langfuse trace 中学到什么？
+- 来源：Langfuse（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：AI Agent, 调试, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces
+- 原题：What can a self-evolving agent learn from Langfuse traces?
+- 编辑理由：文章详细记录了一个自演化 AI Agent 通过 Langfuse trace 定位浏览器 Agent 坐标错误、迭代修改指令与求解器并在多布局上验证的完整调试过程，具有可迁移的工程实践价值。
+
+## 数据库镜像：Stripe 如何用生产流量测试数据库变更
+- 来源：Stripe（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：数据库, 测试工程, 性能优化
+- 领域：数据与存储, 可观测性与性能, 工程效能与安全
+- 链接：https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic
+- 原题：Database Mirroring: How Stripe tests database changes with production traffic
+- 编辑理由：文章详细介绍了 Stripe 如何用生产流量镜像测试数据库变更，涵盖快照恢复、oplog 追赶、链式文件复制等工程细节，具有可迁移的实践经验。
+
+## 动态分配向量检索计算资源，将磁盘 I/O 降低 4 倍
+- 来源：turbopuffer（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：性能优化, 搜索与索引, 缓存
+- 领域：后端与架构, 数据与存储, 可观测性与性能
+- 链接：https://turbopuffer.com/blog/dynamic-vector-rescoring
+- 原题：Dynamically allocating vector search compute for 4× lower disk I/O
+- 编辑理由：文章深入剖析了向量检索中量化、重打分与缓存层级之间的工程取舍，并给出动态分配计算以降低磁盘 I/O 的设计思路，具有可迁移的系统优化价值。
+
+## 当 Trace 把锅甩给 All-Reduce：在 vLLM 中用物理上界校验 Profiler
+- 来源：vLLM（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：性能优化, 调试, AI工程
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
+- 原题：When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM
+- 编辑理由：文章通过 roofline 分析与控制实验，纠正了 profiler 将 all-reduce 误判为瓶颈的结论，定位到 HIP graph 捕获不完整与 CPU 争用导致的 host 侧停顿，并给出可迁移的性能诊断方法。
+
+## Uber 如何扩展工作负载认证
+- 来源：Uber Engineering（公司团队）
+- 时间：2026-12-15T00:00:00Z（仅日期，北京时间 2026-12-15）
+- 标签：安全, 权限与认证, 平台工程
+- 领域：基础设施与云原生, 工程效能与安全
+- 链接：https://www.uber.com/us/en/blog/scaling-workload-authentication/
+- 原题：Scaling Workload Authentication at Uber
+- 编辑理由：文章深入介绍了 Uber 将工作负载身份认证下沉到 Envoy 服务网格的架构设计，涵盖 eBPF/nftables 流量重定向、cgroup class_id 与 SO_MARK 关联身份、SPIRE 证书签发及异构编排平台的适配取舍，具有可迁移的工程细节。
+
+## LLM 设定告警阈值
+- 来源：Chris (kqr)（个人博客）
+- 时间：2026-12-14T23:00:00Z（北京时间 2026-12-15 07:00）
+- 标签：SRE, LLM, 可观测性
+- 领域：基础设施与云原生, 可观测性与性能, AI 与机器学习
+- 链接：https://entropicthoughts.com/llms-set-alert-thresholds
+- 原题：LLMs set alert thresholds
+- 编辑理由：文章通过实测多个 LLM 为告警阈值做统计推断的过程，深入分析了重尾分布、样本量不足与推理偏差，对 SRE 告警设计和 AI 工程都有可迁移的洞见。
+
+## Agent 评估就绪清单
+- 来源：LangChain（公司团队）
+- 时间：2026-12-14T22:34:15Z（北京时间 2026-12-15 06:34）
+- 标签：AI Agent, AI工程, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/agent-evaluation-readiness-checklist
+- 原题：Agent Evaluation Readiness Checklist
+- 编辑理由：LangChain 工程博客关于 AI Agent 评估体系建设的实操清单，涵盖错误分析、评估分层与能力/回归评估分离等可迁移工程实践。
+
+## 我们如何为 Deep Agents 构建评测
+- 来源：LangChain（公司团队）
+- 时间：2026-12-14T22:34:15Z（北京时间 2026-12-15 06:34）
+- 标签：AI工程, AI Agent, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/how-we-build-evals-for-deep-agents
+- 原题：How we build evals for Deep Agents
+- 编辑理由：文章深入介绍了 Deep Agents 的评测体系设计，涵盖数据来源、指标定义、分类运行与失败模式分析，属于可迁移的 AI 工程实践经验。
+
+## 生产级深度 Agent 背后的运行时
+- 来源：LangChain（公司团队）
+- 时间：2026-12-14T22:34:15Z（北京时间 2026-12-15 06:34）
+- 标签：AI Agent, AI工程, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.langchain.com/blog/runtime-behind-production-deep-agents
+- 原题：The Runtime Behind Production Deep Agents
+- 编辑理由：LangChain 官方博客深入讲解生产级 AI Agent 运行时架构，涵盖持久化执行、检查点、记忆分层、多租户与可观测性等工程取舍，技术细节充分。
+
+## 如何使用 Auto-TTL 实现数据保留策略
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-14T21:45:00Z（北京时间 2026-12-15 05:45）
+- 标签：数据工程, 数据库, 可观测性
+- 领域：数据与存储, 可观测性与性能
+- 链接：https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl
+- 原题：How to implement data retention policies with Auto-TTL
+- 编辑理由：文章深入讲解了 Auto-TTL 的声明式数据保留机制、DELETE/PURGE/VACUUM 的异步时序与延迟、硬删除截止时间的推算方法以及基于系统表的监控查询，具备可迁移的工程细节。
+
+## 为五个站点上超过一百万卖家个性化 Seller Forum 讨论内容
+- 来源：Amazon Science（公司团队）
+- 时间：2026-12-14T21:03:38Z（北京时间 2026-12-15 05:03）
+- 标签：推荐系统, 机器学习, LLM
+- 领域：AI 与机器学习
+- 链接：https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores
+- 原题：Personalizing Seller Forum discussions for over a million sellers across five stores
+- 编辑理由：文章详细介绍了面向百万卖家的论坛个性化推荐系统架构，包含 XGBoost 排序、LLM 内容筛选的成本取舍、冷启动策略及 A/B 测试结果，具备可迁移的工程细节。
+
+## 我们如何将 LangSmith Chat 重构为持久化 Agent
+- 来源：LangChain（公司团队）
+- 时间：2026-12-14T18:19:22Z（北京时间 2026-12-15 02:19）
+- 标签：AI Agent, AI工程, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent
+- 原题：How we rebuilt LangSmith Chat into a persistent agent
+- 编辑理由：文章详细介绍了将聊天机器人重构为持久化 Agent 的工程实践，涵盖评测体系、沙箱隔离、MCP 工具按需加载等可迁移的设计取舍。
+
+## 用 Lean 4 证明 AWS Aurora 数据分发协议的健壮性
+- 来源：Amazon Science（公司团队）
+- 时间：2026-12-14T18:11:39Z（北京时间 2026-12-15 02:11）
+- 标签：分布式系统, 数据库, AI工程
+- 领域：后端与架构, 数据与存储, AI 与机器学习
+- 链接：https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4
+- 原题：Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4
+- 编辑理由：文章深入介绍了用 Lean 4 对 AWS Aurora 分布式存储协议 Grover 进行形式化验证的工程实践，涵盖冗余修复协议、LLM 辅助生成规格与证明的迭代流程，具有可迁移的技术细节。
+
+## 探索 AI 辅助的隐私漏洞发现
+- 来源：Engineering at Meta（公司团队）
+- 时间：2026-12-14T17:00:41Z（北京时间 2026-12-15 01:00）
+- 标签：AI工程, 安全, 软件工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/
+- 原题：Exploring AI-Assisted Privacy Vulnerability Discovery
+- 编辑理由：Meta 工程团队详细介绍了用 AI 辅助发现隐私漏洞的多阶段流水线，涵盖需求可测试化、控制点映射与代码验证，具有可迁移的工程实践价值。
+
+## 深入 Dataflow Streaming 内部：重构 shuffle 投递与状态提交
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-14T17:00:00Z（北京时间 2026-12-15 01:00）
+- 标签：分布式系统, 流处理, 性能优化
+- 领域：后端与架构, 数据与存储, 可观测性与性能
+- 链接：https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/
+- 原题：Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits
+- 编辑理由：文章深入剖析了 Dataflow 流式 shuffle 的两项核心重构：用长连接双向流替代逐 bundle RPC，以及用子分片状态提交隔离慢 key，包含问题背景、设计取舍与生产影响，属于可迁移的分布式系统工程实践。
+
+## GKE 细粒度 NAT：为每个命名空间提供可预测的出口 IP，无需代理集群
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-14T17:00:00Z（北京时间 2026-12-15 01:00）
+- 标签：Kubernetes, 网络与协议, 平台工程
+- 领域：基础设施与云原生
+- 链接：https://cloud.google.com/blog/products/networking/gke-granular-nat/
+- 原题：GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets
+- 编辑理由：文章深入解释了 GKE 基于 Cloud NAT 源地址规则实现命名空间级出口 IP 隔离的设计机制、资源模型与典型部署模式，属于有工程细节的架构说明。
+
+## 用编码 Agent 和 NVIDIA cuOpt 发现可复用的 MIP 算法
+- 来源：NVIDIA Developer（公司团队）
+- 时间：2026-12-14T17:00:00Z（北京时间 2026-12-15 01:00）
+- 标签：AI Agent, AI工程, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/
+- 原题：Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt
+- 编辑理由：文章详细介绍了用编码 Agent 自动探索 MIP 求解算法的工作流，包含实验设计、留出集评估和具体性能数据，属于有工程细节的 AI 工程实践。
+
+## NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上实现最快的 MLPerf v6.1 RL 训练
+- 来源：NVIDIA Developer（公司团队）
+- 时间：2026-12-14T17:00:00Z（北京时间 2026-12-15 01:00）
+- 标签：AI工程, LLM, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/
+- 原题：NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin
+- 编辑理由：文章深入剖析了 RL 训练中 rollout 推理与在线服务的优化目标差异，并给出多 GPU 规模下的吞吐与延迟权衡设计，具备可迁移的工程细节。
+
+## 从批处理到流处理：在 Meta 规模下复用迁移方法论
+- 来源：Engineering at Meta（公司团队）
+- 时间：2026-12-14T16:59:59Z（北京时间 2026-12-15 00:59）
+- 标签：流处理, 数据工程, 分布式系统
+- 领域：后端与架构, 数据与存储
+- 链接：https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/
+- 原题：From Batch to Streaming: Reusing a Migration Methodology at Meta Scale
+- 编辑理由：Meta 工程团队详细复盘了将广告排序实时流处理管道的状态从远程 ZippyDB 迁移到本地 RocksDB 的工程方法，包含影子/反向影子/清理三阶段生命周期、流式场景下数据一致性校验与预热等取舍细节，具备可迁移的实践经验。
 
 ## 追猎“黑色十月”：与 Nasuni 的 Elyse Gunn 谈安全漏洞
 - 来源：Stack Overflow（公司团队）
@@ -67,6 +499,15 @@ snapshot_id：1a841687ed7dbe40
 - 原题：Why “fast wrong answers” break autonomous AI — and the right approach to fix it
 - 编辑理由：文章深入讨论了自主 AI Agent 在实时数据场景下“快速但错误答案”的架构问题，结合 Formula E 案例分析了缓存新鲜度、多步推理与数据一致性之间的工程取舍，具有可迁移的设计经验。
 
+## 最古老的数字签名
+- 来源：Thomas Young（个人博客）
+- 时间：2026-12-14T12:22:31Z（北京时间 2026-12-14 20:22）
+- 标签：安全
+- 领域：工程效能与安全
+- 链接：https://upcoder.com/23/the-oldest-digital-signature
+- 原题：The Oldest Digital Signature
+- 编辑理由：文章深入讲解了基于哈希的 Lamport 一次性签名方案，包含可运行的 Python 实现、密钥与签名尺寸对比、伪造安全性分析以及密钥复用导致安全逐步退化的定量说明，属于有技术细节的密码学工程文章。
+
 ## 为增长实验搭建软件工厂
 - 来源：Neon（公司团队）
 - 时间：2026-12-14T12:00:00Z（北京时间 2026-12-14 20:00）
@@ -103,6 +544,24 @@ snapshot_id：1a841687ed7dbe40
 - 原题：I Already Had OpenSSH
 - 编辑理由：文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
 
+## Apple 平台上的后量子密码学
+- 来源：NSHipster（公司团队）
+- 时间：2026-12-14T08:00:00Z（北京时间 2026-12-14 16:00）
+- 标签：安全, 网络与协议, iOS
+- 领域：基础设施与云原生, 前端与客户端, 工程效能与安全
+- 链接：https://nshipster.com/post-quantum-cryptography-on-apple-platforms
+- 原题：Post-Quantum Cryptography on Apple Platforms
+- 编辑理由：文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
+
+## 比较 Python 中的时区感知与朴素 datetime
+- 来源：Lerner Consulting Blog（个人博客）
+- 时间：2026-12-14T07:00:00Z（北京时间 2026-12-14 15:00）
+- 标签：Python
+- 领域：编程语言与底层
+- 链接：https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/
+- 原题：Comparing timezone-aware and naive datetimes in Python
+- 编辑理由：文章深入剖析 Python 中时区感知与朴素 datetime 比较的语义差异，涉及 DST 回退时的 fold 处理，属于有细节的语言特性分析。
+
 ## rm -rf 职业生涯
 - 来源：The Daily WTF（公司团队）
 - 时间：2026-12-14T06:30:00Z（北京时间 2026-12-14 14:30）
@@ -129,6 +588,33 @@ snapshot_id：1a841687ed7dbe40
 - 链接：https://ghuntley.com/agony/
 - 原题：automatically verifying software via loops of agony
 - 编辑理由：文章深入讨论了用属性测试与确定性模拟测试自动验证 AI 生成软件的方法，并分析了形式化验证与测试的取舍，具有可迁移的工程实践价值。
+
+## LLM 时代的 Go 贡献
+- 来源：Go Programming Language（公司团队）
+- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
+- 标签：Go, AI工程, 软件工程
+- 领域：AI 与机器学习, 编程语言与底层, 工程效能与安全
+- 链接：https://go.dev/blog/llm-era
+- 原题：Go Contributions in the LLM Era
+- 编辑理由：Go 官方博客讨论 LLM 时代对 Go 语言贡献流程的影响，属于语言生态与 AI 工程交叉的实践性内容。
+
+## 拆分、共享、压缩：vLLM 注意力后端如何在 AMD Radeon 上读取 KV Cache
+- 来源：vLLM（公司团队）
+- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
+- 标签：性能优化, LLM, AI工程
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-14-radeon-attention
+- 原题：Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon
+- 编辑理由：文章深入剖析了 vLLM 在 AMD Radeon 上六种注意力后端的 KV Cache 读取策略，包含并行度分析、实测数据与压缩取舍，属于有迁移价值的性能工程内容。
+
+## Uber 如何将 150 万核与 750PB 数据湖迁移到云端
+- 来源：Uber Engineering（公司团队）
+- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
+- 标签：数据工程, 系统设计, AWS
+- 领域：后端与架构, 数据与存储, 基础设施与云原生
+- 链接：https://www.uber.com/us/en/blog/uber-data-lake/
+- 原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud
+- 编辑理由：Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
 
 ## AI Agent 正在改变软件抽象的经济学吗？
 - 来源：Thoughtbot（公司团队）
@@ -174,6 +660,15 @@ snapshot_id：1a841687ed7dbe40
 - 链接：https://realpython.com/fast-flexible-pandas/
 - 原题：Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects
 - 编辑理由：文章通过同一数据集实测对比 pandas 多种写法（向量化、itertuples、apply、isin、NumPy、HDFStore）的性能差异，并解释底层 C/NumPy 原理，属于可迁移的性能优化实践。
+
+## Python datetime fold：解决夏令时回拨时的歧义时间
+- 来源：Lerner Consulting Blog（个人博客）
+- 时间：2026-12-13T07:00:00Z（北京时间 2026-12-13 15:00）
+- 标签：Python
+- 领域：编程语言与底层
+- 链接：https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/
+- 原题：Python datetime fold: Resolving ambiguous times at DST fall back
+- 编辑理由：文章深入讲解了 Python datetime 在夏令时回拨时处理歧义时间的 fold 机制，属于有实际工程价值的语言细节分析。
 
 ## 通用可观测性 UI 的时代要结束了吗？
 - 来源：ClickHouse（公司团队）
@@ -246,6 +741,15 @@ snapshot_id：1a841687ed7dbe40
 - 链接：https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
 - 原题：How US and Chinese LLMs Build on Each Other
 - 编辑理由：系统梳理中美实验室在现代 LLM 架构组件上的相互借鉴与传播路径，属于有技术深度的 AI 工程分析。
+
+## Cov-EPLB：vLLM 中面向 MoE 服务的协方差感知专家负载均衡
+- 来源：vLLM（公司团队）
+- 时间：2026-12-12T00:00:00Z（仅日期，北京时间 2026-12-12）
+- 标签：AI工程, 性能优化, 分布式系统
+- 领域：后端与架构, 可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing
+- 原题：Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM
+- 编辑理由：文章深入分析了 MoE 专家并行中二阶负载波动的成因，并给出无需额外副本的协方差感知负载均衡方案及实测数据，属于有取舍分析和可迁移经验的工程文章。
 
 ## NeurIPS 2026 主题演讲：评测——冰山之下与待探索的地平线
 - 来源：Eugene Yan（个人博客）
@@ -1226,417 +1730,3 @@ snapshot_id：1a841687ed7dbe40
 - 链接：https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys
 - 原题：Did Google Break Their Hardware Security Keys?
 - 编辑理由：这是一篇关于硬件安全密钥登录流程故障的深入技术排查与用户体验分析，涉及 WebAuthn、FIDO、udev 权限等工程细节，具有可迁移的实践经验。
-
-## SQL：供应链扫描器迎来续集
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-08T20:34:10Z（北京时间 2026-12-09 04:34）
-- 标签：系统设计, 数据工程, 安全
-- 领域：后端与架构, 数据与存储, 工程效能与安全
-- 链接：https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel
-- 原题：SQL: The Supply Chain Scanner Gets a Sequel
-- 编辑理由：文章深入讲述了从线性流水线到湖仓一体语料库的架构重构，包含数据建模、幂等性、覆盖率矩阵等具体工程取舍，属于可迁移的架构设计经验。
-
-## SPECTER3：面向科学搜索与专利检索的嵌入模型
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-08T20:06:21Z（北京时间 2026-12-09 04:06）
-- 标签：AI工程, 搜索与索引, LLM
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://huggingface.co/blog/allenai/specter3
-- 原题：SPECTER3: Embeddings for scientific search and patent retrieval
-- 编辑理由：介绍科学检索与专利检索嵌入模型家族的设计、训练方法与工程取舍，含长上下文、任务指令、压缩感知目标等技术细节。
-
-## Cogent Security 如何用 LangSmith 打造首个 AI 原生网络防御工厂
-- 来源：LangChain（公司团队）
-- 时间：2026-12-08T19:32:12Z（北京时间 2026-12-09 03:32）
-- 标签：AI工程, AI Agent, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith
-- 原题：how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith
-- 编辑理由：文章深入介绍了 AI 安全平台如何用 LangSmith 做 agent 可观测性与分层评估，包含 trace 规模、上下文引擎架构和 eval 循环等工程细节，属于可迁移的 AI 工程实践。
-
-## 为什么 React 用相同值调用 setState 仍会重新渲染
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-08T19:16:02Z（北京时间 2026-12-09 03:16）
-- 标签：前端工程, React, JavaScript
-- 领域：编程语言与底层, 前端与客户端
-- 链接：https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss
-- 原题：Why React setState with the Same Value Still Renders
-- 编辑理由：深入剖析 React 状态比较与 bail-out 内部机制，包含 Object.is 语义、eager 与 render-phase bail-out 的取舍分析，属于有技术深度的前端工程文章。
-
-## 使用 NVIDIA Health Validation 评估 AI 工厂中的 GPU 节点健康
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-08T18:23:01Z（北京时间 2026-12-09 02:23）
-- 标签：AI工程, SRE, Linux
-- 领域：基础设施与云原生, AI 与机器学习
-- 链接：https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/
-- 原题：Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation
-- 编辑理由：文章深入介绍了 GPU 节点健康校验工具的设计与实操，涵盖检查目录、测量契约、严重度判定与修复工作流，属于可迁移的 AI 基础设施工程实践。
-
-## 深入 Intel 8087 芯片：对数算法
-- 来源：Ken Shirriff（个人博客）
-- 时间：2026-12-08T17:33:50Z（北京时间 2026-12-09 01:33）
-- 标签：编译器与运行时, C/C++
-- 领域：编程语言与底层
-- 链接：http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
-- 原题：Inside the Intel 8087 chip: logarithm algorithms
-- 编辑理由：深入剖析 Intel 8087 对数指令的微码实现、CORDIC 与多项式混合算法及历史渊源，属于底层硬件与算法工程细节。
-
-## Airwallex 如何借助 Zipline 与 Bigtable 交付实时 AI
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-08T17:00:00Z（北京时间 2026-12-09 01:00）
-- 标签：数据库, AI工程, 流处理
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/
-- 原题：How Airwallex ships real-time AI with Zipline and Bigtable
-- 编辑理由：文章深入介绍了 Airwallex 基于 Chronon/Zipline 与 Bigtable 构建实时 AI 特征服务的架构设计，涵盖预聚合分片、批流分离、延迟与成本取舍等可迁移的工程细节。
-
-## 构建一个能证明其补丁有效并持续学习的缺陷修复 Agent
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-08T17:00:00Z（北京时间 2026-12-09 01:00）
-- 标签：AI Agent, AI工程, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/
-- 原题：Building a bug-fixing agent that proves its patches and gets better as it learns
-- 编辑理由：文章深入介绍了 BugFixAgent 的工程实现，包括双向单元测试验证、结构化知识库和仓库绑定等设计取舍，属于可迁移的 AI 工程实践经验。
-
-## 以 50 倍能效运行全球公里级天气模拟
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-08T17:00:00Z（北京时间 2026-12-09 01:00）
-- 标签：AI工程, 性能优化, 机器学习
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/
-- 原题：Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency
-- 编辑理由：文章深入分析了 AI 模拟器如何通过 roofline 模型将内存受限的物理求解器转为计算密集型矩阵乘法，实现 50 倍能效提升，包含架构设计与性能取舍细节。
-
-## 在 NVIDIA Vera Rubin 与 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码 Agent
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-08T15:33:42Z（北京时间 2026-12-08 23:33）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/
-- 原题：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell
-- 编辑理由：NVIDIA 工程团队详述 Ergo 大模型在 Blackwell/Vera Rubin 上的推理优化细节，包括混合注意力、稀疏专家通信与投机解码，属于有深度的 AI 工程实践。
-
-## Progress：追踪 Laravel 任务与条目历史
-- 来源：Laravel（公司团队）
-- 时间：2026-12-08T14:00:00Z（北京时间 2026-12-08 22:00）
-- 标签：数据库, 软件工程
-- 领域：数据与存储, 工程效能与安全
-- 链接：https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- 原题：Progress: Track Laravel Jobs and Item History
-- 编辑理由：介绍 Laravel 队列任务进度追踪包的设计与用法，涵盖重试语义、事务计数和批量任务共享 run 等工程细节，具备可迁移的实践经验。
-
-## 用 Django 和 GeoDjango 构建基于位置的 Web 应用
-- 来源：Real Python（公司团队）
-- 时间：2026-12-08T14:00:00Z（北京时间 2026-12-08 22:00）
-- 标签：数据库, Python, PostgreSQL
-- 领域：数据与存储, 编程语言与底层
-- 链接：https://realpython.com/location-based-app-with-geodjango-tutorial/
-- 原题：Make a Location-Based Web App With Django and GeoDjango
-- 编辑理由：Real Python 的 GeoDjango 实战教程，涵盖空间数据库、PostGIS、空间查询与数据迁移等具体工程细节，具备可迁移的实践价值。
-
-## pandas 中的 SettingWithCopyWarning：视图与副本
-- 来源：Real Python（公司团队）
-- 时间：2026-12-08T14:00:00Z（北京时间 2026-12-08 22:00）
-- 标签：Python, 数据工程
-- 领域：数据与存储, 编程语言与底层
-- 链接：https://realpython.com/pandas-settingwithcopywarning/
-- 原题：SettingWithCopyWarning in pandas: Views vs Copies
-- 编辑理由：深入讲解 pandas 视图与副本机制、链式赋值陷阱及 Copy-on-Write 语义变化，属于有技术深度的库内部机制与最佳实践分析。
-
-## Python import：高级技巧与提示
-- 来源：Real Python（公司团队）
-- 时间：2026-12-08T14:00:00Z（北京时间 2026-12-08 22:00）
-- 标签：Python, 编译器与运行时, 软件工程
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-import/
-- 原题：Python import: Advanced Techniques and Tips
-- 编辑理由：系统讲解 Python import 机制、importlib 动态导入、自定义 finder/loader 与插件架构，属于有深度的语言运行时与工程实践内容。
-
-## 90 天冲刺黑五：用 Rust 重写 Shopify 的 Storefront Renderer
-- 来源：Shopify Engineering（公司团队）
-- 时间：2026-12-08T13:57:57Z（北京时间 2026-12-08 21:57）
-- 标签：Rust, 系统设计, 性能优化
-- 领域：后端与架构, 可观测性与性能, 编程语言与底层
-- 链接：https://shopify.engineering/rust
-- 原题：Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust
-- 编辑理由：Shopify 工程团队详述用 Rust 重写 Storefront Renderer 的架构取舍、AI Agent 闭环验证与生产流量压测，技术细节深入且可迁移。
-
-## Expedia Group 如何用 Sira 构建、发布与运维 AI Agent
-- 来源：Expedia（公司团队）
-- 时间：2026-12-08T12:01:04Z（北京时间 2026-12-08 20:01）
-- 标签：AI Agent, AI工程, 系统设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4
-- 原题：How Expedia Group Builds, Ships and Operates AI Agents with Sira
-- 编辑理由：Expedia 工程团队详述内部 AI Agent 平台 EGen 的分层架构、开放协议选型与可替换性设计取舍，属于有深度的 AI 工程实践。
-
-## 基于 500+ 合并修复构建的补丁工作手册
-- 来源：Trail of Bits（公司团队）
-- 时间：2026-12-08T12:00:00Z（北京时间 2026-12-08 20:00）
-- 标签：安全, AI Agent, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
-- 原题：A patching playbook built from 500+ merged fixes
-- 编辑理由：来自 Trail of Bits 的实战经验总结，基于 500+ 上游合并补丁，系统讲解用 AI Agent 做威胁建模、漏洞复现与修复验证的工程化流程，细节扎实且可迁移。
-
-## 我们的 PR 每 45 天翻一番，代码审查是如何跟上的
-- 来源：claude.dev Blog（公司团队）
-- 时间：2026-12-08T12:00:00Z（北京时间 2026-12-08 20:00）
-- 标签：CI/CD, 软件工程, AI工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://claude.dev/blog/our-prs-doubled-every-45-days/
-- 原题：Our PRs doubled every 45 days. Here's how code review kept up.
-- 编辑理由：文章深入介绍了 Anthropic 如何用确定性审批策略、基于真实事故/回滚构建的评测集和 AI 代码审查来应对 PR 数量指数增长，包含可迁移的工程取舍与数据驱动实践。
-
-## 解除 agent harness 的束缚
-- 来源：claude.dev Blog（公司团队）
-- 时间：2026-12-08T12:00:00Z（北京时间 2026-12-08 20:00）
-- 标签：AI Agent, AI工程, LLM
-- 领域：AI 与机器学习
-- 链接：https://claude.dev/blog/unhobbling-agent-harnesses/
-- 原题：Unhobbling agent harnesses
-- 编辑理由：文章深入分析了 agent harness 的常见反模式，并给出成本与性能的量化对比和可迁移的设计取舍，属于 AI 工程实践。
-
-## 基于 500+ 合并修复构建的补丁工作手册
-- 来源：Trail of Bits（公司团队）
-- 时间：2026-12-08T12:00:00Z（北京时间 2026-12-08 20:00）
-- 标签：安全, 软件工程, 测试工程
-- 领域：工程效能与安全
-- 链接：https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes
-- 原题：A patching playbook built from 500+ merged fixes
-- 编辑理由：来自 Trail of Bits 的工程实践文章，基于 500+ 合并修复总结出可迁移的漏洞修补工作流，涵盖威胁建模、复现验证与回归检查等深入细节。
-
-## 我们让一个软件工厂做了一个月的数据库存储开发
-- 来源：Neon（公司团队）
-- 时间：2026-12-08T12:00:00Z（北京时间 2026-12-08 20:00）
-- 标签：AI Agent, AI工程, 数据库
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month
-- 原题：We let a software factory work on database storage for a month
-- 编辑理由：Neon 工程团队详述用编码智能体集群开发数据库存储层的实践，包含 token 成本拆解、架构设计与瓶颈分析，属于可迁移的 AI 工程经验。
-
-## 我们留下的链接
-- 来源：Stefano Marinelli（个人博客）
-- 时间：2026-12-08T08:51:00Z（北京时间 2026-12-08 16:51）
-- 标签：网络与协议, 软件工程
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/
-- 原题：The Links We Leave Behind
-- 编辑理由：文章详细记录了为静态博客恢复旧 WordPress 链接的工程实践，包括 URL 映射、nginx 重定向配置和 curl 验证，属于可迁移的实践经验。
-
-## 小型 DBA 团队如何将专业能力扩展到数百个生产数据库集群
-- 来源：Wix Engineering（公司团队）
-- 时间：2026-12-08T08:07:07Z（北京时间 2026-12-08 16:07）
-- 标签：AI Agent, SRE, 数据库
-- 领域：数据与存储, 基础设施与云原生, AI 与机器学习
-- 链接：https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters
-- 原题：How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters
-- 编辑理由：文章深入介绍了 Wix 如何用 AI Agent 构建数据库运维助手，包含主动巡检、告警自动诊断、工具约束与时间预算等具体工程取舍，属于可迁移的 AI 工程与 SRE 实践。
-
-## SPECTER3：面向科学搜索与专利检索的嵌入模型
-- 来源：Allen Institute for AI（公司团队）
-- 时间：2026-12-08T08:00:00Z（北京时间 2026-12-08 16:00）
-- 标签：AI工程, 搜索与索引, LLM
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://allenai.org/blog/specter3
-- 原题：SPECTER3: Embeddings for scientific search and patent retrieval
-- 编辑理由：Ai2 官方技术博客，详细说明了科学文献与专利检索嵌入模型的架构演进、训练目标、数据来源与模型选型取舍，属于有深入细节的 AI 工程文章。
-
-## Postgres 19 为何而建，以及每 agent 一库的适用场景
-- 来源：Turso（公司团队）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：数据库, PostgreSQL, 系统设计
-- 领域：后端与架构, 数据与存储
-- 链接：https://turso.tech/blog/what-postgres-19-is-built-for-and-where-a-database-per-agent-fits
-- 原题：What Postgres 19 is built for, and where a database per agent fits
-- 编辑理由：文章对比了 Postgres 19 面向共享大库的优化与 Turso 面向每 agent 一库的文件式架构，包含多租户隔离、生命周期与成本取舍的深入工程分析。
-
-## 正确的软件 II：问题出在哪里
-- 来源：Marc Brooker（个人博客）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：分布式系统, 测试工程, 事故复盘
-- 领域：后端与架构, 可观测性与性能, 工程效能与安全
-- 链接：http://brooker.co.za/blog/2026/12/08/incorrectness.html
-- 原题：Correct Software II: What Went Wrong
-- 编辑理由：作者复盘了经过形式化验证的分布式锁客户端为何仍出现 35 个真实缺陷，深入分析了活性、规格缺口、集成代码与 fork 安全等工程取舍，具有很强可迁移性。
-
-## 如何评估 Agent trace
-- 来源：Langfuse（公司团队）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：AI Agent, AI工程, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces
-- 原题：How to evaluate agent traces
-- 编辑理由：文章深入讲解如何基于 trace 评估 AI Agent 的失败模式，涵盖通用与领域特定检查、代码评估器与 LLM 评判的取舍，属于可迁移的 AI 工程实践。
-
-## DuckDB 的第三方扩展仓库
-- 来源：DuckDB（公司团队）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：数据库, 安全, 软件工程
-- 领域：数据与存储, 工程效能与安全
-- 链接：https://duckdb.org/2026/12/08/create-extension-repository.html
-- 原题：Third-Party Extension Repositories for DuckDB
-- 编辑理由：文章深入讲解了 DuckDB 第三方扩展仓库的签名信任模型、元数据格式与验证流程，属于有技术细节的设计说明。
-
-## 为 Rubin 重新编程内核
-- 来源：Modal（公司团队）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：性能优化, AI工程, LLM
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://modal.com/blog/reprogramming-rubin
-- 原题：Reprogramming kernels for Rubin
-- 编辑理由：深入分析 Rubin GPU 内核编程的硬件特性、die locality 与 megakernel 同步机制，属于有工程细节的 AI 基础设施性能优化文章。
-
-## 正确的软件 II：问题出在哪里
-- 来源：Marc Brooker（个人博客）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：分布式系统, 测试工程, 调试
-- 领域：后端与架构, 可观测性与性能, 工程效能与安全
-- 链接：https://brooker.co.za/blog/2026/12/08/incorrectness.html
-- 原题：Correct Software II: What Went Wrong
-- 编辑理由：AWS 工程师对形式化验证的租约客户端进行缺陷复盘，深入分析安全性、活性、fork 安全与集成代码中的 bug 来源，属于可迁移的工程实践经验。
-
-## epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：数据工程, 数据库, 实时通信
-- 领域：后端与架构, 数据与存储
-- 链接：https://clickhouse.com/blog/epilot-clickhouse-data-platform
-- 原题：How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform
-- 编辑理由：文章详述了 epilot 从 Redshift 等多存储迁移到 ClickHouse 的架构取舍、实时摄取管道与多租户行级权限治理，包含具体性能与成本数据，属于有深度的数据平台工程实践。
-
-## Agent 可见性检查：一份免费的 10 项扫描，展示 ChatGPT 和 Claude Code 如何读取你的网站
-- 来源：Evil Martians（公司团队）
-- 时间：2026-12-08T00:00:00Z（仅日期，北京时间 2026-12-08）
-- 标签：AI工程, LLM, 前端工程
-- 领域：AI 与机器学习, 前端与客户端
-- 链接：https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site
-- 原题：Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site
-- 编辑理由：文章深入分析了 AI agent 抓取网页时的真实行为差异（不执行 JS、Markdown 转换、读取预算），并给出可迁移的检测清单与工程取舍，属于 AI 工程实践。
-
-## 一个通过 Cohere Transcribe 2 运行实时转写的 Web 应用
-- 来源：Simon Willison（个人博客）
-- 时间：2026-12-07T21:46:56Z（北京时间 2026-12-08 05:46）
-- 标签：AI工程, LLM, 前端工程
-- 领域：AI 与机器学习, 前端与客户端
-- 链接：https://simonwillison.net/2026/Dec/7/transcribe-2/
-- 原题：A web app for running live transcription through Cohere Transcribe 2
-- 编辑理由：文章介绍了用 Claude Code 构建语音转写 Web 应用，并详细说明了通过检测停顿、分段重处理来实现实时转写的工程技巧，具有可迁移的 AI 工程实践价值。
-
-## 为什么 git blame 不足以追踪生产环境 bug
-- 来源：Stack Overflow（公司团队）
-- 时间：2026-12-07T21:39:08Z（北京时间 2026-12-08 05:39）
-- 标签：调试, Git, 软件工程
-- 领域：可观测性与性能, 工程效能与安全
-- 链接：https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/
-- 原题：Why git blame is not enough to trace a production bug
-- 编辑理由：文章深入分析了 git blame 在追踪生产 bug 时的局限，引用了实证研究和 AI Agent 方法的对比数据，属于有技术细节的调试与工程实践讨论。
-
-## Goldilocks 素数 与 Solinas 素数
-- 来源：John D. Cook（个人博客）
-- 时间：2026-12-07T21:05:48Z（北京时间 2026-12-08 05:05）
-- 标签：安全, 编译器与运行时
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/
-- 原题：Goldilocks and Solinas Primes
-- 编辑理由：文章深入解释了 Goldilocks 与 Solinas 素数的数学结构及其在椭圆曲线密码学中加速模运算的工程动机，属于有技术细节的密码学工程内容。
-
-## Raspberry Pi 5 终于可以休眠了
-- 来源：Jeff Geerling（个人博客）
-- 时间：2026-12-07T20:50:00Z（北京时间 2026-12-08 04:50）
-- 标签：Linux, 性能优化, 平台工程
-- 领域：基础设施与云原生, 可观测性与性能
-- 链接：https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/
-- 原题：The Raspberry Pi 5 can FINALLY go to sleep
-- 编辑理由：作者实测 Raspberry Pi 5 的 Suspend to RAM 功能，给出功耗数据、唤醒方式与限制等一手工程细节，具备可迁移的实践价值。
-
-## Pinterest如何在上千个A/B实验中扩展安全指标测量
-- 来源：Pinterest（公司团队）
-- 时间：2026-12-07T20:01:01Z（北京时间 2026-12-08 04:01）
-- 标签：机器学习, 数据工程, 系统设计
-- 领域：后端与架构, 数据与存储, AI 与机器学习
-- 链接：https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2
-- 原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments
-- 编辑理由：文章详细介绍了Pinterest如何通过共享校准和ML代理分数，在数千个A/B实验中低成本扩展内容安全指标的测量，包含采样、校准和SQL实现的工程取舍细节。
-
-## Pinterest 如何在数千个 A/B 实验中扩展安全指标测量
-- 来源：Pinterest Engineering（公司团队）
-- 时间：2026-12-07T20:01:01Z（北京时间 2026-12-08 04:01）
-- 标签：机器学习, 数据工程, 系统设计
-- 领域：后端与架构, 数据与存储, AI 与机器学习
-- 链接：https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4
-- 原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments
-- 编辑理由：文章详细介绍了 Pinterest 如何通过共享校准和 ML 代理模型，在数千个 A/B 实验中低成本地扩展内容安全指标的测量，包含采样、校准、分桶估计等深入工程细节，具有可迁移的实践经验。
-
-## 利用向量优化加速湖仓中的向量搜索
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-07T19:00:00Z（北京时间 2026-12-08 03:00）
-- 标签：AI工程, 数据库, 性能优化
-- 领域：数据与存储, 可观测性与性能, AI 与机器学习
-- 链接：https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization
-- 原题：Accelerating Vector Search in the Lakehouse with Vector Optimization
-- 编辑理由：Databricks 工程博客介绍湖仓内向量索引加速 ANN 搜索的设计与实现，包含批量向量检索的取舍分析和 SQL 示例，属于 AI 工程与数据库交叉的深入技术内容。
-
-## 用 .NET AI 技术栈为 Jellyfin 添加语义搜索
-- 来源：.NET（公司团队）
-- 时间：2026-12-07T18:05:00Z（北京时间 2026-12-08 02:05）
-- 标签：AI工程, 搜索与索引, 系统设计
-- 领域：后端与架构, 数据与存储, AI 与机器学习
-- 链接：https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/
-- 原题：Add semantic search to Jellyfin with the .NET AI stack
-- 编辑理由：文章详细介绍了用 .NET AI 技术栈为 Jellyfin 构建语义搜索插件的架构与实现，涵盖文档抽取、分块、向量存储和模型调用等工程细节，具有可迁移的设计参考价值。
-
-## AI不会取代项目经理，但正在重塑工作方式
-- 来源：Stack Overflow（公司团队）
-- 时间：2026-12-07T17:57:41Z（北京时间 2026-12-08 01:57）
-- 标签：AI Agent, LLM, AI工程
-- 领域：AI 与机器学习
-- 链接：https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/
-- 原题：AI won't replace project managers, but it is reshaping how work gets done
-- 编辑理由：文章深入讨论了AI Agent与LLM在技术项目管理中的工程化落地，包含数据质量、算法过度依赖等真实取舍与失败案例，具备可迁移的实践经验。
-
-## 为什么大多数桌面演练会失败，以及AI版本必须做对什么
-- 来源：Stack Overflow（公司团队）
-- 时间：2026-12-07T17:47:39Z（北京时间 2026-12-08 01:47）
-- 标签：AI工程, 安全, 软件工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/
-- 原题：Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right
-- 编辑理由：文章深入分析了桌面演练失败的设计原因，并给出情境化、注入、度量三个工程方案及实践案例，涉及AI系统构建中的失败模式，属于可迁移的工程实践经验。
-
-## 捕捉增量：衡量广告对 Netflix 的影响
-- 来源：Netflix TechBlog（公司团队）
-- 时间：2026-12-07T17:01:02Z（北京时间 2026-12-08 01:01）
-- 标签：系统设计, 数据工程, 软件工程
-- 领域：后端与架构, 数据与存储, 工程效能与安全
-- 链接：https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4
-- 原题：To Catch an Uplift: Measuring the Impact of Ads on Netflix
-- 编辑理由：Netflix 工程博客详解 ghost ads 因果测量框架在实时竞价中的实现与取舍，具备可迁移的实验设计与工程细节。
-
-## 从领域专长到 AI Agent：Meta 如何规模化优化广告推理集群
-- 来源：Engineering at Meta（公司团队）
-- 时间：2026-12-07T17:00:57Z（北京时间 2026-12-08 01:00）
-- 标签：AI Agent, AI工程, 容量与高可用
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/
-- 原题：From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta
-- 编辑理由：Meta 工程博客详述 ASEA 多智能体系统在广告推理集群容量优化中的架构、领域技能编码与验证瓶颈取舍，具备可迁移的 AI 工程与 SRE 实践细节。
-
-## 为 BigQuery 数据 agent 自动化 CI/CD 与 AgentOps
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-07T17:00:00Z（北京时间 2026-12-08 01:00）
-- 标签：CI/CD, AI Agent, 数据工程
-- 领域：数据与存储, AI 与机器学习, 工程效能与安全
-- 链接：https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/
-- 原题：Automating CI/CD and AgentOps for BigQuery data agents
-- 编辑理由：文章给出了将无代码 BigQuery 数据 agent 纳入 Git 版本控制、用 Cloud Build 做跨环境提升的完整 CI/CD 工程方案，包含配置导出、引用重映射等可迁移细节。
-
-## IBM 如何在企业规模上实现 IAM 访问密钥治理自动化
-- 来源：AWS Architecture Blog（公司团队）
-- 时间：2026-12-07T16:59:46Z（北京时间 2026-12-08 00:59）
-- 标签：AWS, 安全, 平台工程
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/
-- 原题：How IBM automated IAM access key governance at enterprise scale
-- 编辑理由：文章详细介绍了 IBM 在多账号 AWS 环境下自动化 IAM 访问密钥治理的架构设计、分阶段通知与强制执行策略及异常管理，属于有深入工程细节的实践说明。

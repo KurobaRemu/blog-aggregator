@@ -5,9 +5,108 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A deep-dive into exactly-once ingestion in Kafka ClickPipes</title>
+      <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</guid>
+      <pubDate>Tue, 15 Dec 2026 20:16:52 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep dive into exactly-once ingestion from Kafka to ClickHouse, covering idempotent producers, offset tracking, and deduplication trade-offs in distributed systems.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Data Engineering</category>
+      <category>Stream Processing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of building geospatial AI agents with ADK, covering skill packaging, domain-isolated RAG, SQL-to-multimodal chaining, and spatial visualization tooling.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Verifying municipal laws with Lean</title>
+      <link>https://carlosbecker.com/posts/lean-brlaw/</link>
+      <guid isPermaLink="true">https://carlosbecker.com/posts/lean-brlaw/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of formalizing and verifying municipal statutes in Lean 4, covering the trust boundary between untrusted Python/OCR extraction and kernel-checked proofs, multi-city adapters, and concrete defect findings.</description>
+      <dc:creator>Carlos Becker</dc:creator>
+      <category>Type Systems</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://carlosbecker.com/index.xml">Carlos Becker</source>
+    </item>
+    <item>
+      <title>Making Healthcare Pricing Data Accessible in the Browser</title>
+      <link>https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed case study of serving 10 TB of healthcare pricing data for in-browser SQL queries with DuckDB-Wasm and Frozen DuckLake, covering the build pipeline, cost trade-offs, and staleness limitations.</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>How to implement data retention policies with Auto-TTL</title>
+      <link>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</guid>
+      <pubDate>Mon, 14 Dec 2026 21:45:00 GMT</pubDate>
+      <description xml:lang="en">It explains the declarative retention mechanism, the asynchronous DELETE/PURGE/VACUUM timing and lag, how to back-calculate a hard deletion deadline, and how to monitor operations via system tables.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Data Engineering</category>
+      <category>Databases</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</title>
+      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of migrating stateful streaming pipelines from remote ZippyDB to local RocksDB at Meta scale, covering shadow/reverse-shadow/cleanup lifecycles and the data-level validation challenges unique to streaming.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Stream Processing</category>
+      <category>Data Engineering</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</title>
+      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Uber&apos;s detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+    </item>
     <item>
       <title>Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects</title>
       <link>https://realpython.com/fast-flexible-pandas/</link>
@@ -148,108 +247,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>SQL: The Supply Chain Scanner Gets a Sequel</title>
-      <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
-      <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
-      <description xml:lang="en">IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>SettingWithCopyWarning in pandas: Views vs Copies</title>
-      <link>https://realpython.com/pandas-settingwithcopywarning/</link>
-      <guid isPermaLink="true">https://realpython.com/pandas-settingwithcopywarning/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</title>
-      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">epilot uses ClickHouse Cloud to power real-time analytics, a paid customer data lake, and AI agents for more than 200 energy companies.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Data Engineering</category>
-      <category>Databases</category>
-      <category>Realtime</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">From Pinterest. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>Machine Learning</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">From Pinterest Engineering. Domain: Backend &amp; Architecture, Data &amp; Storage, AI &amp; Machine Learning. Tags: Machine Learning, Data Engineering, System Design.</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>Machine Learning</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
-    </item>
-    <item>
-      <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
-      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
-      <description xml:lang="en">By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not…</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>Automating CI/CD and AgentOps for BigQuery data agents</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</guid>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">From Google Cloud Blog. Domain: Data &amp; Storage, AI &amp; Machine Learning, Eng &amp; Security. Tags: CI/CD, AI Agent, Data Engineering.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>CI/CD</category>
-      <category>AI Agent</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

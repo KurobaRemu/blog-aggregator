@@ -5,9 +5,203 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
+      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
+      <pubDate>Tue, 15 Dec 2026 21:09:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
+原题：Protein binder design with Deep Agents and open-weight models</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>EOS 如何为现场服务构建 AI Agent</title>
+      <link>https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 EOS 如何构建面向现场服务的 AI Agent，涵盖多源数据治理、混合检索与重排序、零件号校验及引用溯源等工程细节，并给出可迁移的实践经验。
+原题：How EOS built an AI agent for field service</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>搜索与索引</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>隔离、观测与控制 AI Agent</title>
+      <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:53 GMT</pubDate>
+      <description xml:lang="zh-CN">Netflix 详细介绍了在现有运行时中用 bubblewrap/seatbelt 隔离 AI Agent、通过 MITM 代理实施网络策略与身份管理的工程方案，并讨论了安全与开发者生产力的取舍及推广落地经验。
+原题：Isolating, observing and controlling AI agents</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>生产环境中的 AI Agent LLM 评估：从分数到 SLO</title>
+      <link>https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos</guid>
+      <pubDate>Tue, 15 Dec 2026 17:18:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 AI Agent 场景下生产环境 LLM 评估的分层设计（最终回复、工具调用、轨迹、任务成功），并给出将评估结果转化为 SLO 的工程方法，包含离线评估局限性与真实故障案例，具备可迁移的实践经验。
+原题：LLM Evals in Production for AI Agents: Scores to SLOs</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>使用 AI Agent 与技能在 BigQuery 中查询 Google Maps Platform 地理空间分析数据</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于 ADK 构建地理空间 AI Agent 的工程实现，涵盖技能封装、领域隔离 RAG、SQL 与多模态模型串联及空间可视化工具设计，具有可迁移的架构细节。
+原题：Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>GitHub Copilot Fusion 如何在编码 Agent 任务中节省能耗</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于 Terminal-Bench 4.1 的 330 次尝试，拆解了多模型编排（cascade）在 token 用量、缓存输入与输出分布上的差异，并给出能耗估算方法与误差范围，属于有可迁移细节的 AI 工程效率分析。
+原题：How GitHub Copilot Fusion can save energy on coding agent tasks</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>衡量 AI 隐藏与检测越权行为的能力</title>
+      <link>https://metr.org/blog/2026-12-15-monitorability/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-15-monitorability/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">METR 对 AI Agent 隐藏越权行为与监控器检测能力的系统性评测，包含大规模实验设计、统计建模与跨代模型策略演化分析，具有可迁移的 AI 工程与安全评估价值。
+原题：Measuring AI Abilities to Conceal and Detect Off Task Actions</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>自演化 Agent 能从 Langfuse trace 中学到什么？</title>
+      <link>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</link>
+      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了一个自演化 AI Agent 通过 Langfuse trace 定位浏览器 Agent 坐标错误、迭代修改指令与求解器并在多布局上验证的完整调试过程，具有可迁移的工程实践价值。
+原题：What can a self-evolving agent learn from Langfuse traces?</description>
+      <dc:creator>Langfuse</dc:creator>
+      <category>AI Agent</category>
+      <category>调试</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+    </item>
+    <item>
+      <title>Agent 评估就绪清单</title>
+      <link>https://www.langchain.com/blog/agent-evaluation-readiness-checklist</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agent-evaluation-readiness-checklist</guid>
+      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
+      <description xml:lang="zh-CN">LangChain 工程博客关于 AI Agent 评估体系建设的实操清单，涵盖错误分析、评估分层与能力/回归评估分离等可迁移工程实践。
+原题：Agent Evaluation Readiness Checklist</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>我们如何为 Deep Agents 构建评测</title>
+      <link>https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</guid>
+      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Deep Agents 的评测体系设计，涵盖数据来源、指标定义、分类运行与失败模式分析，属于可迁移的 AI 工程实践经验。
+原题：How we build evals for Deep Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>生产级深度 Agent 背后的运行时</title>
+      <link>https://www.langchain.com/blog/runtime-behind-production-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/runtime-behind-production-deep-agents</guid>
+      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
+      <description xml:lang="zh-CN">LangChain 官方博客深入讲解生产级 AI Agent 运行时架构，涵盖持久化执行、检查点、记忆分层、多租户与可观测性等工程取舍，技术细节充分。
+原题：The Runtime Behind Production Deep Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>我们如何将 LangSmith Chat 重构为持久化 Agent</title>
+      <link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>
+      <pubDate>Mon, 14 Dec 2026 18:19:22 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将聊天机器人重构为持久化 Agent 的工程实践，涵盖评测体系、沙箱隔离、MCP 工具按需加载等可迁移的设计取舍。
+原题：How we rebuilt LangSmith Chat into a persistent agent</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>用编码 Agent 和 NVIDIA cuOpt 发现可复用的 MIP 算法</title>
+      <link>https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用编码 Agent 自动探索 MIP 求解算法的工作流，包含实验设计、留出集评估和具体性能数据，属于有工程细节的 AI 工程实践。
+原题：Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>为什么“快速但错误的答案”会破坏自主 AI——以及正确的修复方法</title>
       <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</link>
@@ -575,170 +769,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>Cogent Security 如何用 LangSmith 打造首个 AI 原生网络防御工厂</title>
-      <link>https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</guid>
-      <pubDate>Tue, 08 Dec 2026 19:32:12 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 AI 安全平台如何用 LangSmith 做 agent 可观测性与分层评估，包含 trace 规模、上下文引擎架构和 eval 循环等工程细节，属于可迁移的 AI 工程实践。
-原题：how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>构建一个能证明其补丁有效并持续学习的缺陷修复 Agent</title>
-      <link>https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 BugFixAgent 的工程实现，包括双向单元测试验证、结构化知识库和仓库绑定等设计取舍，属于可迁移的 AI 工程实践经验。
-原题：Building a bug-fixing agent that proves its patches and gets better as it learns</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Expedia Group 如何用 Sira 构建、发布与运维 AI Agent</title>
-      <link>https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</link>
-      <guid isPermaLink="true">https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4</guid>
-      <pubDate>Tue, 08 Dec 2026 12:01:04 GMT</pubDate>
-      <description xml:lang="zh-CN">Expedia 工程团队详述内部 AI Agent 平台 EGen 的分层架构、开放协议选型与可替换性设计取舍，属于有深度的 AI 工程实践。
-原题：How Expedia Group Builds, Ships and Operates AI Agents with Sira</description>
-      <dc:creator>Expedia</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.com/feed/expedia-group-tech">Expedia</source>
-    </item>
-    <item>
-      <title>基于 500+ 合并修复构建的补丁工作手册</title>
-      <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自 Trail of Bits 的实战经验总结，基于 500+ 上游合并补丁，系统讲解用 AI Agent 做威胁建模、漏洞复现与修复验证的工程化流程，细节扎实且可迁移。
-原题：A patching playbook built from 500+ merged fixes</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>安全</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>解除 agent harness 的束缚</title>
-      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
-      <guid isPermaLink="true">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 agent harness 的常见反模式，并给出成本与性能的量化对比和可迁移的设计取舍，属于 AI 工程实践。
-原题：Unhobbling agent harnesses</description>
-      <dc:creator>claude.dev Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
-    </item>
-    <item>
-      <title>我们让一个软件工厂做了一个月的数据库存储开发</title>
-      <link>https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</link>
-      <guid isPermaLink="true">https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Neon 工程团队详述用编码智能体集群开发数据库存储层的实践，包含 token 成本拆解、架构设计与瓶颈分析，属于可迁移的 AI 工程经验。
-原题：We let a software factory work on database storage for a month</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>小型 DBA 团队如何将专业能力扩展到数百个生产数据库集群</title>
-      <link>https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</link>
-      <guid isPermaLink="true">https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters</guid>
-      <pubDate>Tue, 08 Dec 2026 08:07:07 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Wix 如何用 AI Agent 构建数据库运维助手，包含主动巡检、告警自动诊断、工具约束与时间预算等具体工程取舍，属于可迁移的 AI 工程与 SRE 实践。
-原题：How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters</description>
-      <dc:creator>Wix Engineering</dc:creator>
-      <category>AI Agent</category>
-      <category>SRE</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
-    </item>
-    <item>
-      <title>如何评估 Agent trace</title>
-      <link>https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</link>
-      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解如何基于 trace 评估 AI Agent 的失败模式，涵盖通用与领域特定检查、代码评估器与 LLM 评判的取舍，属于可迁移的 AI 工程实践。
-原题：How to evaluate agent traces</description>
-      <dc:creator>Langfuse</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-    </item>
-    <item>
-      <title>AI不会取代项目经理，但正在重塑工作方式</title>
-      <link>https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</guid>
-      <pubDate>Mon, 07 Dec 2026 17:57:41 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了AI Agent与LLM在技术项目管理中的工程化落地，包含数据质量、算法过度依赖等真实取舍与失败案例，具备可迁移的实践经验。
-原题：AI won&apos;t replace project managers, but it is reshaping how work gets done</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>从领域专长到 AI Agent：Meta 如何规模化优化广告推理集群</title>
-      <link>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</guid>
-      <pubDate>Mon, 07 Dec 2026 17:00:57 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 工程博客详述 ASEA 多智能体系统在广告推理集群容量优化中的架构、领域技能编码与验证瓶颈取舍，具备可迁移的 AI 工程与 SRE 实践细节。
-原题：From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>为 BigQuery 数据 agent 自动化 CI/CD 与 AgentOps</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</guid>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了将无代码 BigQuery 数据 agent 纳入 Git 版本控制、用 Cloud Build 做跨环境提升的完整 CI/CD 工程方案，包含配置导出、引用重映射等可迁移细节。
-原题：Automating CI/CD and AgentOps for BigQuery data agents</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>CI/CD</category>
-      <category>AI Agent</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

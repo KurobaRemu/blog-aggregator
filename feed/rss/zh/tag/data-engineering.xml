@@ -5,9 +5,115 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>深入解析 Kafka ClickPipes 的 exactly-once 摄取</title>
+      <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</guid>
+      <pubDate>Tue, 15 Dec 2026 20:16:52 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 Kafka 到 ClickHouse 的 exactly-once 摄取机制，涵盖幂等生产者、offset 追踪与去重策略等分布式系统取舍，具备可迁移的工程细节。
+原题：A deep-dive into exactly-once ingestion in Kafka ClickPipes</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>分布式系统</category>
+      <category>数据工程</category>
+      <category>流处理</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>使用 AI Agent 与技能在 BigQuery 中查询 Google Maps Platform 地理空间分析数据</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于 ADK 构建地理空间 AI Agent 的工程实现，涵盖技能封装、领域隔离 RAG、SQL 与多模态模型串联及空间可视化工具设计，具有可迁移的架构细节。
+原题：Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>用 Lean 验证市政法规</title>
+      <link>https://carlosbecker.com/posts/lean-brlaw/</link>
+      <guid isPermaLink="true">https://carlosbecker.com/posts/lean-brlaw/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用 Lean 4 形式化验证巴西市政法规的工程实践，涵盖不可信 Python/OCR 抽取与内核验证的信任边界、多城市适配器流水线及具体缺陷案例，具有可迁移的工程细节。
+原题：Verifying municipal laws with Lean</description>
+      <dc:creator>Carlos Becker</dc:creator>
+      <category>类型系统</category>
+      <category>编译器与运行时</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://carlosbecker.com/index.xml">Carlos Becker</source>
+    </item>
+    <item>
+      <title>让医疗定价数据在浏览器中可访问</title>
+      <link>https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将 10TB 医疗定价数据通过 DuckDB-Wasm 与 Frozen DuckLake 迁移到浏览器端查询的架构设计、构建流程与成本取舍，具有可迁移的工程实践价值。
+原题：Making Healthcare Pricing Data Accessible in the Browser</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>如何使用 Auto-TTL 实现数据保留策略</title>
+      <link>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</guid>
+      <pubDate>Mon, 14 Dec 2026 21:45:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 Auto-TTL 的声明式数据保留机制、DELETE/PURGE/VACUUM 的异步时序与延迟、硬删除截止时间的推算方法以及基于系统表的监控查询，具备可迁移的工程细节。
+原题：How to implement data retention policies with Auto-TTL</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据工程</category>
+      <category>数据库</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>从批处理到流处理：在 Meta 规模下复用迁移方法论</title>
+      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 工程团队详细复盘了将广告排序实时流处理管道的状态从远程 ZippyDB 迁移到本地 RocksDB 的工程方法，包含影子/反向影子/清理三阶段生命周期、流式场景下数据一致性校验与预热等取舍细节，具备可迁移的实践经验。
+原题：From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>流处理</category>
+      <category>数据工程</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>Uber 如何将 150 万核与 750PB 数据湖迁移到云端</title>
+      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
+原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+    </item>
     <item>
       <title>快速、灵活、简单、直观：如何加速你的 pandas 项目</title>
       <link>https://realpython.com/fast-flexible-pandas/</link>
@@ -158,115 +264,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>SQL：供应链扫描器迎来续集</title>
-      <link>https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel</guid>
-      <pubDate>Tue, 08 Dec 2026 20:34:10 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲述了从线性流水线到湖仓一体语料库的架构重构，包含数据建模、幂等性、覆盖率矩阵等具体工程取舍，属于可迁移的架构设计经验。
-原题：SQL: The Supply Chain Scanner Gets a Sequel</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>系统设计</category>
-      <category>数据工程</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>pandas 中的 SettingWithCopyWarning：视图与副本</title>
-      <link>https://realpython.com/pandas-settingwithcopywarning/</link>
-      <guid isPermaLink="true">https://realpython.com/pandas-settingwithcopywarning/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 pandas 视图与副本机制、链式赋值陷阱及 Copy-on-Write 语义变化，属于有技术深度的库内部机制与最佳实践分析。
-原题：SettingWithCopyWarning in pandas: Views vs Copies</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>epilot 如何借助 ClickHouse 平台支撑实时分析、客户数据湖与 AI Agent</title>
-      <link>https://clickhouse.com/blog/epilot-clickhouse-data-platform</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/epilot-clickhouse-data-platform</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详述了 epilot 从 Redshift 等多存储迁移到 ClickHouse 的架构取舍、实时摄取管道与多租户行级权限治理，包含具体性能与成本数据，属于有深度的数据平台工程实践。
-原题：How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据工程</category>
-      <category>数据库</category>
-      <category>实时通信</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Pinterest如何在上千个A/B实验中扩展安全指标测量</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了Pinterest如何通过共享校准和ML代理分数，在数千个A/B实验中低成本扩展内容安全指标的测量，包含采样、校准和SQL实现的工程取舍细节。
-原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>机器学习</category>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>Pinterest 如何在数千个 A/B 实验中扩展安全指标测量</title>
-      <link>https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 如何通过共享校准和 ML 代理模型，在数千个 A/B 实验中低成本地扩展内容安全指标的测量，包含采样、校准、分桶估计等深入工程细节，具有可迁移的实践经验。
-原题：How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>机器学习</category>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
-    </item>
-    <item>
-      <title>捕捉增量：衡量广告对 Netflix 的影响</title>
-      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 工程博客详解 ghost ads 因果测量框架在实时竞价中的实现与取舍，具备可迁移的实验设计与工程细节。
-原题：To Catch an Uplift: Measuring the Impact of Ads on Netflix</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>系统设计</category>
-      <category>数据工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>为 BigQuery 数据 agent 自动化 CI/CD 与 AgentOps</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</guid>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了将无代码 BigQuery 数据 agent 纳入 Git 版本控制、用 Cloud Build 做跨环境提升的完整 CI/CD 工程方案，包含配置导出、引用重映射等可迁移细节。
-原题：Automating CI/CD and AgentOps for BigQuery data agents</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>CI/CD</category>
-      <category>AI Agent</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

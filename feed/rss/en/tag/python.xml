@@ -5,9 +5,44 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:55:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/python.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Understanding Python Namespace Packages</title>
+      <link>https://realpython.com/courses/understanding-python-namespace-packages/</link>
+      <guid isPermaLink="true">https://realpython.com/courses/understanding-python-namespace-packages/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">This course explains Python namespace packages in depth, covering import mechanics, package organization, and publishing workflows with practical engineering detail.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>OrderedDict vs dict in Python: The Right Tool for the Job</title>
+      <link>https://realpython.com/python-ordereddict/</link>
+      <guid isPermaLink="true">https://realpython.com/python-ordereddict/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed comparison of OrderedDict and dict covering design trade-offs, memory and performance characteristics, and practical use cases such as a dictionary-based queue.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Comparing timezone-aware and naive datetimes in Python</title>
+      <link>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</link>
+      <guid isPermaLink="true">https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="en">A focused technical explanation of Python&apos;s datetime comparison semantics between naive and timezone-aware values, including DST fold handling.</description>
+      <dc:creator>Lerner Consulting Blog</dc:creator>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
+    </item>
     <item>
       <title>Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects</title>
       <link>https://realpython.com/fast-flexible-pandas/</link>
@@ -22,6 +57,17 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python datetime fold: Resolving ambiguous times at DST fall back</title>
+      <link>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</link>
+      <guid isPermaLink="true">https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="en">A focused, practical explanation of how Python&apos;s datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.</description>
+      <dc:creator>Lerner Consulting Blog</dc:creator>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
     </item>
     <item>
       <title>Build a Recommendation Engine With Collaborative Filtering</title>
@@ -113,47 +159,6 @@
       <category>Software Engineering</category>
       <category>Python</category>
       <category>Build &amp; Tooling</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Make a Location-Based Web App With Django and GeoDjango</title>
-      <link>https://realpython.com/location-based-app-with-geodjango-tutorial/</link>
-      <guid isPermaLink="true">https://realpython.com/location-based-app-with-geodjango-tutorial/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Databases</category>
-      <category>Python</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>SettingWithCopyWarning in pandas: Views vs Copies</title>
-      <link>https://realpython.com/pandas-settingwithcopywarning/</link>
-      <guid isPermaLink="true">https://realpython.com/pandas-settingwithcopywarning/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python import: Advanced Techniques and Tips</title>
-      <link>https://realpython.com/python-import/</link>
-      <guid isPermaLink="true">https://realpython.com/python-import/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Software Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
