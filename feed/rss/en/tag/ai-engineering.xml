@@ -5,9 +5,52 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building a 3D Chess Game with Animated Characters in Three.js and WebGPU</title>
+      <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</guid>
+      <pubDate>Wed, 16 Dec 2026 13:04:56 GMT</pubDate>
+      <description xml:lang="en">A detailed walkthrough of building a 3D chess game with Three.js WebGPU and TSL, covering toon shading, outlines, asset and rigging pipelines, and practical trade-offs in AI-assisted development.</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>Frontend</category>
+      <category>AI Engineering</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</title>
+      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
+      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on account of booting macOS natively on Raspberry Pi 5 via bare-metal XNU, covering GPU rendering, NVMe/Ethernet bring-up, and using AI tooling to speed up kernel panic debugging.</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>C/C++</category>
+      <category>AI Engineering</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>How agent harnesses reduce political censorship in open-weight models</title>
+      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
+      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
+      <description xml:lang="en">It provides a detailed engineering account of how agent harnesses affect political censorship in open-weight models, including an on-policy fine-tuning approach, dataset construction, and evaluation design.</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
     <item>
       <title>How EOS built an AI agent for field service</title>
       <link>https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</link>
@@ -36,6 +79,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</title>
+      <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
+      <description xml:lang="en">Introduces the experimental IDecisionClient abstraction for probability-based decision models in .NET, with practical guidance on local models, abstention handling, and tool integration.</description>
+      <dc:creator>.NET</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
     </item>
     <item>
       <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
@@ -177,6 +234,20 @@
       <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
     </item>
     <item>
+      <title>From Lean to everyday QA: Formal methods for technical docs</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of pairing an SMT solver with an LLM to catch logical contradictions in technical documentation, complete with solver internals and runnable examples.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
       <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
       <link>https://metr.org/blog/2026-12-15-monitorability/</link>
       <guid isPermaLink="true">https://metr.org/blog/2026-12-15-monitorability/</guid>
@@ -189,6 +260,35 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</title>
+      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of achieving bitwise-identical rollout-to-trainer log-probabilities across NVIDIA GPUs and Atlas 950 NPUs, covering cross-ISA numerical drift mechanisms, layer-by-layer verification, and memory-constrained backward recomputation.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Hosting an AI Language Model Inside a 512MB Twilio Function</title>
+      <link>https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function</link>
+      <guid isPermaLink="true">https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of fitting a language model into a 512MB, 10-second serverless function, covering inference engine selection, binary bundling, model sharding, and cold-start trade-offs.</description>
+      <dc:creator>Twilio</dc:creator>
+      <category>Serverless</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.twilio.com/blog/feed">Twilio</source>
     </item>
     <item>
       <title>Catching Jetpack Compose performance gotchas with your AI coding agent</title>
@@ -742,6 +842,20 @@
       <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
     <item>
+      <title>vLLM-GR in Production: Serving OneTrans at TikTok</title>
+      <link>https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed production engineering account of serving OneTrans with vLLM-GR at TikTok, covering low-overhead request paths, prefix-cache-aware routing, batching, and overload protection with concrete design trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Recommendations</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
       <title>The Durable Execution behind always-on agents</title>
       <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
       <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
@@ -1050,129 +1164,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>The Citizen Evaluator: the missing half of the Citizen Developer</title>
-      <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
-      <pubDate>Wed, 09 Dec 2026 11:33:07 GMT</pubDate>
-      <description xml:lang="en">It argues for a Citizen Evaluator role in agent development and details how SMEs and engineers should split evaluation and observability work, offering transferable AI engineering practice.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Building Persistent Agents</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-      <pubDate>Wed, 09 Dec 2026 11:33:07 GMT</pubDate>
-      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>The State of Production AI in 2026</title>
-      <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
-      <guid isPermaLink="true">https://vercel.com/blog/the-state-of-production-ai-in-2026</guid>
-      <pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate>
-      <description xml:lang="en">A data-driven analysis of production AI adoption, open-weight versus closed-model economics, and inference hosting patterns with concrete engineering implications.</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>Building Twist, a multimodal content understanding platform</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
-      <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
-      <description xml:lang="en">An editor needs the romantic beat from a film&apos;s climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>3 things to protect when agents are writing disposable code</title>
-      <link>https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering essay on designing for replaceability when coding agents generate disposable code, with concrete trade-offs around interfaces, state, and reversibility.</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>AI Agents Need Persistent Awareness, Not Just External Memory</title>
-      <link>https://machinelearning.apple.com/research/persistent-awareness-external-memory</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/persistent-awareness-external-memory</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A position paper from Apple researchers that analyzes the trade-offs in long-horizon agent memory architectures and proposes persistent-awareness mechanisms, offering transferable design insight for AI engineering.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>How vLLM and NVIDIA NIM Accelerate Open Model Inference</title>
-      <link>https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It details practical inference-serving engineering across vLLM and NVIDIA NIM, including hardware-specific tuning, Blackwell kernel work, disaggregated serving, and Kubernetes orchestration.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Kubernetes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Part 1: Grading an analytics agent like an exam</title>
-      <link>https://engineering.grab.com/part-1-grading-an-analytics-agent</link>
-      <guid isPermaLink="true">https://engineering.grab.com/part-1-grading-an-analytics-agent</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Teams across Grab ask an artificial intelligence (AI) agent about fulfilment metrics, and its answers read confidently whether or not they are right. We measure that reliability with an exam written by the analysts who own each topic, a triage rule that routes each failure to the person who can fix it, and a human…</description>
-      <dc:creator>Grab</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>Global models, local rivers: our flood forecasting pilot with the WMO</title>
-      <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
-      <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
-      <pubDate>Tue, 08 Dec 2026 22:34:04 GMT</pubDate>
-      <description xml:lang="en">Climate &amp; Sustainability</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
     </item>
   </channel>
 </rss>

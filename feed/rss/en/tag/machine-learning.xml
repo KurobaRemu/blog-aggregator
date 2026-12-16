@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How agent harnesses reduce political censorship in open-weight models</title>
+      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
+      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
+      <description xml:lang="en">It provides a detailed engineering account of how agent harnesses affect political censorship in open-weight models, including an on-policy fine-tuning approach, dataset construction, and evaluation design.</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
     <item>
       <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
       <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
@@ -46,6 +59,20 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</title>
+      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of achieving bitwise-identical rollout-to-trainer log-probabilities across NVIDIA GPUs and Atlas 950 NPUs, covering cross-ISA numerical drift mechanisms, layer-by-layer verification, and memory-constrained backward recomputation.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
@@ -218,19 +245,6 @@
       <category>Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Global models, local rivers: our flood forecasting pilot with the WMO</title>
-      <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
-      <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
-      <pubDate>Tue, 08 Dec 2026 22:34:04 GMT</pubDate>
-      <description xml:lang="en">Climate &amp; Sustainability</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
     </item>
   </channel>
 </rss>

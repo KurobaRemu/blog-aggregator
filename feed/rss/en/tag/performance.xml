@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</title>
+      <link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of multi-node disaggregated inference on AMD MI355X, covering parallelism trade-offs, KV offloading, kernel specialization, and throughput-per-dollar results.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>How we make Vercel Flags fast</title>
+      <link>https://vercel.com/blog/how-we-make-vercel-flags-fast</link>
+      <guid isPermaLink="true">https://vercel.com/blog/how-we-make-vercel-flags-fast</guid>
+      <pubDate>Tue, 15 Dec 2026 22:05:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of how Vercel Flags avoids network round trips by embedding datafiles at build time, piggybacking config versions on proxy request headers, and tracking updates via a global DynamoDB timestamp, with concrete latency data.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category>Caching</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
     <item>
       <title>Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps</title>
       <link>https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</link>
@@ -50,6 +79,35 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</title>
+      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of achieving bitwise-identical rollout-to-trainer log-probabilities across NVIDIA GPUs and Atlas 950 NPUs, covering cross-ISA numerical drift mechanisms, layer-by-layer verification, and memory-constrained backward recomputation.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Hosting an AI Language Model Inside a 512MB Twilio Function</title>
+      <link>https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function</link>
+      <guid isPermaLink="true">https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of fitting a language model into a 512MB, 10-second serverless function, covering inference engine selection, binary bundling, model sharding, and cold-start trade-offs.</description>
+      <dc:creator>Twilio</dc:creator>
+      <category>Serverless</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.twilio.com/blog/feed">Twilio</source>
     </item>
     <item>
       <title>Catching Jetpack Compose performance gotchas with your AI coding agent</title>
@@ -327,6 +385,20 @@
       <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
     </item>
     <item>
+      <title>vLLM-GR in Production: Serving OneTrans at TikTok</title>
+      <link>https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed production engineering account of serving OneTrans with vLLM-GR at TikTok, covering low-overhead request paths, prefix-cache-aware routing, batching, and overload protection with concrete design trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Recommendations</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
       <title>Looking at IR is good, actually</title>
       <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
       <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
@@ -424,21 +496,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Spark is now the best engine for batch and real-time processing</title>
-      <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">If you run Apache Spark™ and need millisecond latency, the answer had previously...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Stream Processing</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

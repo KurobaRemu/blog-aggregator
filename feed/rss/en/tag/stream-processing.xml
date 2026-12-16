@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/stream-processing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building Databricks’ cross-cloud billing and rating engine</title>
+      <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</guid>
+      <pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of a cross-cloud billing and rating engine, covering streaming pipelines, immutable ledgers, append-only corrections, and transactional state with concrete design trade-offs.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Data Engineering</category>
+      <category>Stream Processing</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>A deep-dive into exactly-once ingestion in Kafka ClickPipes</title>
       <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
@@ -63,21 +77,6 @@
       <category>Databases</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Spark is now the best engine for batch and real-time processing</title>
-      <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">If you run Apache Spark™ and need millisecond latency, the answer had previously...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Stream Processing</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

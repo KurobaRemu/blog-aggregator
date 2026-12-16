@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</title>
+      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
+      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on account of booting macOS natively on Raspberry Pi 5 via bare-metal XNU, covering GPU rendering, NVMe/Ethernet bring-up, and using AI tooling to speed up kernel panic debugging.</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>C/C++</category>
+      <category>AI Engineering</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>Fragments: December 15</title>
       <link>https://martinfowler.com/fragments/2026-12-15.html</link>
@@ -51,6 +66,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
+    <item>
+      <title>Why didn’t Explorer automatically clean up broken notification icons?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed historical account of the engineering trade-offs behind Windows notification icon cleanup, covering thread pools, process monitoring, and API design decisions that generalize to other systems.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>System Design</category>
+      <category>Concurrency</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>The Oldest Digital Signature</title>
@@ -211,6 +239,19 @@
       <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
     </item>
     <item>
+      <title>How can I hook the Paste operation in Windows Explorer?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the Windows virtual-file clipboard mechanism in concrete detail, showing why hooking Explorer is unnecessary and how delayed rendering via IDataObject works.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API Design</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
       <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
       <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
       <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
@@ -303,35 +344,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title>
-      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
-      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
-      <description xml:lang="en">A detailed technical walkthrough of how dbshare.town stores SQLite databases on AT Protocol PDS using scoped OAuth, Spaces, and CORS-enabled blob uploads, with useful notes on outsourcing hosting liability.</description>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Databases</category>
-      <category>Networking</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
-    </item>
-    <item>
-      <title>Did Google Break Their Hardware Security Keys?</title>
-      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
-      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
-      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
-      <description xml:lang="en">I think Google may have changed something about their hardware security key login flow in the last week, rendering my Titan Security Key v2 unusable and locking me out of my phone. I have a Google Pixel phone. The screen started turning fuzzy green, which is apparently a common hardware fault on these models. I had it…</description>
-      <dc:creator>Kyle Kingsbury</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
     </item>
   </channel>
 </rss>

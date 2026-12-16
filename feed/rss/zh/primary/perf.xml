@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -52,6 +52,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>在 DeepSeek-V4.1-Flash 上实现 NVIDIA GPU 与 Atlas 950 的零失配</title>
+      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了跨 NVIDIA GPU 与 Atlas 950 NPU 的 RL rollout/训练数值对齐问题，给出五类跨 ISA 漂移机制、逐层位级一致性验证与内存受限下的反向重算方案，属于有实质技术细节的工程实践。
+原题：Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>用 AI 编程 Agent 捕捉 Jetpack Compose 性能陷阱</title>
@@ -250,6 +265,21 @@
       <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
     </item>
     <item>
+      <title>vLLM-GR 生产实践：在 TikTok 服务 OneTrans</title>
+      <link>https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构设计，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护等具体工程取舍，具有可迁移的实践经验。
+原题：vLLM-GR in Production: Serving OneTrans at TikTok</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>推荐系统</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
       <title>看 IR 其实很有用</title>
       <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
       <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
@@ -354,36 +384,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>公民评估者：公民开发者缺失的另一半</title>
-      <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
-      <pubDate>Wed, 09 Dec 2026 11:33:07 GMT</pubDate>
-      <description xml:lang="zh-CN">文章提出并论证了 AI Agent 开发中“Citizen Evaluator”这一角色，深入讨论了 SME 与工程师在评估与可观测性上的分工，属于 AI 工程实践与组织协作的设计分析。
-原题：The Citizen Evaluator: the missing half of the Citizen Developer</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Google 弄坏了自家的硬件安全密钥吗？</title>
-      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
-      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
-      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇关于硬件安全密钥登录流程故障的深入技术排查与用户体验分析，涉及 WebAuthn、FIDO、udev 权限等工程细节，具有可迁移的实践经验。
-原题：Did Google Break Their Hardware Security Keys?</description>
-      <dc:creator>Kyle Kingsbury</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
     </item>
   </channel>
 </rss>

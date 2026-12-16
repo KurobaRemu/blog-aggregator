@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Agent harness 如何减少开放权重模型中的政治审查</title>
+      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
+      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 agent harness 如何影响开放权重模型的政治审查行为，并给出基于 on-policy 微调的去审查方法、数据集构建与评测设计，属于有技术细节的 AI 工程实践。
+原题：How agent harnesses reduce political censorship in open-weight models</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
     <item>
       <title>NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力</title>
       <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
@@ -49,6 +63,21 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>在 DeepSeek-V4.1-Flash 上实现 NVIDIA GPU 与 Atlas 950 的零失配</title>
+      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了跨 NVIDIA GPU 与 Atlas 950 NPU 的 RL rollout/训练数值对齐问题，给出五类跨 ISA 漂移机制、逐层位级一致性验证与内存受限下的反向重算方案，属于有实质技术细节的工程实践。
+原题：Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>Phonon 更小了：开源三个 12 MB 到 22 MB 的文本转语音模型</title>
@@ -234,20 +263,6 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>全球模型，本地河流：我们与 WMO 的洪水预报试点</title>
-      <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
-      <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
-      <pubDate>Tue, 08 Dec 2026 22:34:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Google 与 WMO 合作的洪水预报试点，包含 LSTM 模型设计、跨流域泛化评估与本地观测增益的工程取舍分析，属于有深度的 AI 工程实践。
-原题：Global models, local rivers: our flood forecasting pilot with the WMO</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
     </item>
   </channel>
 </rss>

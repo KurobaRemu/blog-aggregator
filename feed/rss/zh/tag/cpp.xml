@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/cpp.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）</title>
+      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
+      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者亲自动手在 Raspberry Pi 5 上裸机启动 XNU 内核并移植 macOS，记录了 GPU 渲染、NVMe 启动、以太网等硬件适配细节，以及用 AI 工具加速内核崩溃调试的实践经验，属于有深度的底层移植工程记录。
+原题：macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>C/C++</category>
+      <category>AI工程</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>Python 中的指针：意义何在？</title>
       <link>https://realpython.com/pointers-in-python/</link>
@@ -20,6 +36,20 @@
       <category>C/C++</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>如何在 Windows 资源管理器中钩住粘贴操作？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Windows 剪贴板虚拟文件机制（CFSTR_FILEGROUPDESCRIPTOR 与 CFSTR_FILECONTENTS）的实现细节，纠正了“钩住资源管理器”的错误思路，具有可迁移的 API 设计经验。
+原题：How can I hook the Paste operation in Windows Explorer?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>使用 MockOptix 更快开发 NVIDIA OptiX 应用</title>

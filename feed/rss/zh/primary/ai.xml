@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 Three.js 和 WebGPU 构建带角色动画的 3D 国际象棋游戏</title>
+      <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</guid>
+      <pubDate>Wed, 16 Dec 2026 13:04:56 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用 Three.js WebGPU 与 TSL 实现 3D 国际象棋的渲染管线、卡通材质与描边、模型与骨骼动画制作流程，并讨论了 AI 辅助开发中的取舍，具备可迁移的工程细节。
+原题：Building a 3D Chess Game with Animated Characters in Three.js and WebGPU</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>AI工程</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>Agent harness 如何减少开放权重模型中的政治审查</title>
+      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
+      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 agent harness 如何影响开放权重模型的政治审查行为，并给出基于 on-policy 微调的去审查方法、数据集构建与评测设计，属于有技术细节的 AI 工程实践。
+原题：How agent harnesses reduce political censorship in open-weight models</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
     <item>
       <title>NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力</title>
       <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
@@ -64,6 +94,21 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>从 Lean 到日常 QA：面向技术文档的形式化方法</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了如何用 Z3 约束求解器与 LLM 结合自动检查技术文档中的逻辑矛盾，包含 SMT 求解原理、CDCL 冲突学习机制和可运行的 Python 示例，属于可迁移的工程实践。
+原题：From Lean to everyday QA: Formal methods for technical docs</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
       <title>衡量 AI 隐藏与检测越权行为的能力</title>
@@ -739,92 +784,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>构建持久化 Agent</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-      <pubDate>Wed, 09 Dec 2026 11:33:07 GMT</pubDate>
-      <description xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
-原题：Building Persistent Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>2026 年生产环境 AI 现状</title>
-      <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
-      <guid isPermaLink="true">https://vercel.com/blog/the-state-of-production-ai-in-2026</guid>
-      <pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">基于真实网关数据对生产环境 AI 模型采用、开源权重与闭源模型分化、推理托管格局做了深入量化分析，具备可迁移的工程与商业洞察。
-原题：The State of Production AI in 2026</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>你的 Agent 记忆能找到答案吗？recall-eval 简介</title>
-      <link>https://huggingface.co/blog/recall-eval</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/recall-eval</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了一个面向编码 Agent 记忆检索的评测数据集与评分方法，包含数据构建、防泄漏出题规则、基线实现与指标设计，属于有细节的 AI 工程实践。
-原题：Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>AI Agent 需要持久感知，而非仅靠外部记忆</title>
-      <link>https://machinelearning.apple.com/research/persistent-awareness-external-memory</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/persistent-awareness-external-memory</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Apple 研究团队立场论文，系统分析 AI Agent 长期记忆架构的取舍，提出持久感知机制并给出研究议程，具有可迁移的工程与设计价值。
-原题：AI Agents Need Persistent Awareness, Not Just External Memory</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>第一部分：像考试一样给分析型 Agent 打分</title>
-      <link>https://engineering.grab.com/part-1-grading-an-analytics-agent</link>
-      <guid isPermaLink="true">https://engineering.grab.com/part-1-grading-an-analytics-agent</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Grab 工程团队详细介绍了分析型 AI Agent 的评测体系设计，包括 golden dataset 规范、失败归因路由和人工审核防过拟合，属于有深入细节的 AI 工程实践。
-原题：Part 1: Grading an analytics agent like an exam</description>
-      <dc:creator>Grab</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>全球模型，本地河流：我们与 WMO 的洪水预报试点</title>
-      <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
-      <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
-      <pubDate>Tue, 08 Dec 2026 22:34:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Google 与 WMO 合作的洪水预报试点，包含 LSTM 模型设计、跨流域泛化评估与本地观测增益的工程取舍分析，属于有深度的 AI 工程实践。
-原题：Global models, local rivers: our flood forecasting pilot with the WMO</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
     </item>
   </channel>
 </rss>

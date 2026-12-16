@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How post-quantum ready is the web? We scanned 365.8M domains to find out</title>
+      <link>https://www.hostinger.com/blog/post-quantum-readiness-data/</link>
+      <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-readiness-data/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:57:28 GMT</pubDate>
+      <description xml:lang="en">A large-scale measurement study of post-quantum key exchange adoption across 365.8M domains, with useful breakdowns by CDN, hosting platform, and cloud provider.</description>
+      <dc:creator>Hostinger</dc:creator>
+      <category>Networking</category>
+      <category>Security</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
     <item>
       <title>Isolating, observing and controlling AI agents</title>
       <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</link>
@@ -52,6 +67,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>From Lean to everyday QA: Formal methods for technical docs</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of pairing an SMT solver with an LLM to catch logical contradictions in technical documentation, complete with solver internals and runnable examples.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
       <title>Understanding Python Namespace Packages</title>
@@ -939,63 +968,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>3 things to protect when agents are writing disposable code</title>
-      <link>https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering essay on designing for replaceability when coding agents generate disposable code, with concrete trade-offs around interfaces, state, and reversibility.</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval</title>
-      <link>https://huggingface.co/blog/recall-eval</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/recall-eval</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a benchmark dataset and scoring methodology for coding-agent memory retrieval, with concrete design details on question construction, leakage avoidance, baselines, and metrics.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Part 1: Grading an analytics agent like an exam</title>
-      <link>https://engineering.grab.com/part-1-grading-an-analytics-agent</link>
-      <guid isPermaLink="true">https://engineering.grab.com/part-1-grading-an-analytics-agent</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Teams across Grab ask an artificial intelligence (AI) agent about fulfilment metrics, and its answers read confidently whether or not they are right. We measure that reliability with an exam written by the analysts who own each topic, a triage rule that routes each failure to the person who can fix it, and a human…</description>
-      <dc:creator>Grab</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>Did Google Break Their Hardware Security Keys?</title>
-      <link>https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</link>
-      <guid isPermaLink="true">https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys</guid>
-      <pubDate>Tue, 08 Dec 2026 21:29:05 GMT</pubDate>
-      <description xml:lang="en">I think Google may have changed something about their hardware security key login flow in the last week, rendering my Titan Security Key v2 unusable and locking me out of my phone. I have a Google Pixel phone. The screen started turning fuzzy green, which is apparently a common hardware fault on these models. I had it…</description>
-      <dc:creator>Kyle Kingsbury</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://aphyr.com/posts.atom">Kyle Kingsbury</source>
     </item>
   </channel>
 </rss>

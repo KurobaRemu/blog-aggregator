@@ -5,9 +5,52 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building Databricks’ cross-cloud billing and rating engine</title>
+      <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</guid>
+      <pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of a cross-cloud billing and rating engine, covering streaming pipelines, immutable ledgers, append-only corrections, and transactional state with concrete design trade-offs.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Data Engineering</category>
+      <category>Stream Processing</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</title>
+      <link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of multi-node disaggregated inference on AMD MI355X, covering parallelism trade-offs, KV offloading, kernel specialization, and throughput-per-dollar results.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>How we make Vercel Flags fast</title>
+      <link>https://vercel.com/blog/how-we-make-vercel-flags-fast</link>
+      <guid isPermaLink="true">https://vercel.com/blog/how-we-make-vercel-flags-fast</guid>
+      <pubDate>Tue, 15 Dec 2026 22:05:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of how Vercel Flags avoids network round trips by embedding datafiles at build time, piggybacking config versions on proxy request headers, and tracking updates via a global DynamoDB timestamp, with concrete latency data.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>System Design</category>
+      <category>Performance</category>
+      <category>Caching</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
     <item>
       <title>A deep-dive into exactly-once ingestion in Kafka ClickPipes</title>
       <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
@@ -50,6 +93,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</title>
+      <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
+      <description xml:lang="en">Introduces the experimental IDecisionClient abstraction for probability-based decision models in .NET, with practical guidance on local models, abstention handling, and tool integration.</description>
+      <dc:creator>.NET</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
     </item>
     <item>
       <title>Optimizing token usage with semantic caching</title>
@@ -167,6 +224,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>Why didn’t Explorer automatically clean up broken notification icons?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed historical account of the engineering trade-offs behind Windows notification icon cleanup, covering thread pools, process monitoring, and API design decisions that generalize to other systems.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>System Design</category>
+      <category>Concurrency</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>Build a GitHub Release Watchlist with Laravel Rust</title>
@@ -340,6 +410,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>How can I hook the Paste operation in Windows Explorer?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the Windows virtual-file clipboard mechanism in concrete detail, showing why hooking Explorer is unnecessary and how delayed rendering via IDataObject works.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API Design</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>Material Lighting Nodes: Taking Control of Light in EEVEE</title>
@@ -611,95 +694,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</title>
-      <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
-      <guid isPermaLink="true">https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:40:52 GMT</pubDate>
-      <description xml:lang="en">It explains the new million-instance workload shape created by AI agent platforms and details TiDB X&apos;s compute-storage and compute-compute separation trade-offs with concrete latency data.</description>
-      <dc:creator>PingCAP</dc:creator>
-      <category>System Design</category>
-      <category>AI Agent</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.pingcap.com/feed/">PingCAP</source>
-    </item>
-    <item>
-      <title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title>
-      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
-      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
-      <description xml:lang="en">A detailed technical walkthrough of how dbshare.town stores SQLite databases on AT Protocol PDS using scoped OAuth, Spaces, and CORS-enabled blob uploads, with useful notes on outsourcing hosting liability.</description>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Databases</category>
-      <category>Networking</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
-    </item>
-    <item>
-      <title>Building Twist, a multimodal content understanding platform</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/</guid>
-      <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
-      <description xml:lang="en">An editor needs the romantic beat from a film&apos;s climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>3 things to protect when agents are writing disposable code</title>
-      <link>https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering essay on designing for replaceability when coding agents generate disposable code, with concrete trade-offs around interfaces, state, and reversibility.</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>The Workflow/Activity boundary, explained through trial and error</title>
-      <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
-      <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete incident walkthrough that explains Temporal&apos;s deterministic replay model and the Workflow/Activity boundary, with a transferable lesson on environment reads in Workflow code.</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Debugging</category>
-      <category>TypeScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>Spark is now the best engine for batch and real-time processing</title>
-      <link>https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">If you run Apache Spark™ and need millisecond latency, the answer had previously...</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Stream Processing</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

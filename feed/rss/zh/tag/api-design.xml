@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/api-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>推出 IDecisionClient（实验性）：在 .NET 中让 AI 模型做决策</title>
+      <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
+      <description xml:lang="zh-CN">介绍 .NET 中决策模型抽象 IDecisionClient 的设计与用法，包含概率化决策、本地模型运行、拒答处理及工具调用等工程细节，具有可迁移的 AI 工程实践价值。
+原题：Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</description>
+      <dc:creator>.NET</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+    </item>
     <item>
       <title>设备授权流程 vs. CIBA：谁在传递会话？</title>
       <link>https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</link>
@@ -24,6 +39,20 @@
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
     </item>
     <item>
+      <title>为什么 Explorer 不自动清理失效的通知图标？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Windows 通知区域图标清理机制背后的历史工程取舍，涉及线程池、进程监控与 API 设计权衡，具有可迁移的系统设计经验。
+原题：Why didn’t Explorer automatically clean up broken notification icons?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>系统设计</category>
+      <category>并发编程</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
       <title>用 Laravel Rust 构建 GitHub Release 监控列表</title>
       <link>https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
       <guid isPermaLink="true">https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
@@ -36,6 +65,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>如何在 Windows 资源管理器中钩住粘贴操作？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Windows 剪贴板虚拟文件机制（CFSTR_FILEGROUPDESCRIPTOR 与 CFSTR_FILECONTENTS）的实现细节，纠正了“钩住资源管理器”的错误思路，具有可迁移的 API 设计经验。
+原题：How can I hook the Paste operation in Windows Explorer?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

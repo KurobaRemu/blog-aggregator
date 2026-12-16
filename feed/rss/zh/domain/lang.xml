@@ -5,9 +5,41 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 Three.js 和 WebGPU 构建带角色动画的 3D 国际象棋游戏</title>
+      <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</guid>
+      <pubDate>Wed, 16 Dec 2026 13:04:56 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用 Three.js WebGPU 与 TSL 实现 3D 国际象棋的渲染管线、卡通材质与描边、模型与骨骼动画制作流程，并讨论了 AI 辅助开发中的取舍，具备可迁移的工程细节。
+原题：Building a 3D Chess Game with Animated Characters in Three.js and WebGPU</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>AI工程</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）</title>
+      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
+      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者亲自动手在 Raspberry Pi 5 上裸机启动 XNU 内核并移植 macOS，记录了 GPU 渲染、NVMe 启动、以太网等硬件适配细节，以及用 AI 工具加速内核崩溃调试的实践经验，属于有深度的底层移植工程记录。
+原题：macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>C/C++</category>
+      <category>AI工程</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>将 GitHub 仓库保存到 Laravel Rust 关注列表（第二部分）</title>
       <link>https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
@@ -203,6 +235,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>如何在 Windows 资源管理器中钩住粘贴操作？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Windows 剪贴板虚拟文件机制（CFSTR_FILEGROUPDESCRIPTOR 与 CFSTR_FILECONTENTS）的实现细节，纠正了“钩住资源管理器”的错误思路，具有可迁移的 API 设计经验。
+原题：How can I hook the Paste operation in Windows Explorer?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>开源 Infire：用 Rust 构建推理引擎的经验教训</title>
@@ -441,37 +487,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>用 jOOQ 与 DuckDB 在 Java 中构建动态分析查询</title>
-      <link>https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章由 jOOQ 作者撰写，深入讲解了在 Java 中用 jOOQ 与 DuckDB 构建动态分析查询的架构与类型安全取舍，包含代码示例和设计动机，属于可迁移的工程实践。
-原题：Building Dynamic Analytical Queries in Java with jOOQ and DuckDB</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>数据库</category>
-      <category>Java</category>
-      <category>SQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>通过试错理解 Workflow/Activity 边界</title>
-      <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
-      <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">通过真实事故复盘深入讲解 Temporal 中 Workflow/Activity 边界与确定性重放机制，包含可迁移的工程教训与修复方案。
-原题：The Workflow/Activity boundary, explained through trial and error</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>分布式系统</category>
-      <category>调试</category>
-      <category>TypeScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
   </channel>
 </rss>

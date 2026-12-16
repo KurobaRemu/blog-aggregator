@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/databases.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -280,68 +280,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>为什么 Agent 平台需要数百万个数据库，以及 TiDB X 如何支撑它们</title>
-      <link>https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</link>
-      <guid isPermaLink="true">https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:40:52 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 AI Agent 平台带来的百万级数据库实例新负载形态，并给出 TiDB X 计算与存储分离、计算与计算分离的架构取舍及 P999 延迟实测数据，属于有技术深度的系统设计说明。
-原题：Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</description>
-      <dc:creator>PingCAP</dc:creator>
-      <category>系统设计</category>
-      <category>AI Agent</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.pingcap.com/feed/">PingCAP</source>
-    </item>
-    <item>
-      <title>dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</title>
-      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town/</guid>
-      <pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 dbshare.town 如何利用 AT Protocol 的 PDS、Spaces 和 CORS 机制托管 SQLite 数据库，涉及授权 scope、blob 上传和内容托管责任外包等具体工程细节，具有可迁移的设计参考价值。
-原题：dbshare.town publishes SQLite databases via AT Protocol and Bluesky</description>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>数据库</category>
-      <category>网络与协议</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://simonwillison.net/atom/entries/">Simon Willison</source>
-    </item>
-    <item>
-      <title>用 jOOQ 与 DuckDB 在 Java 中构建动态分析查询</title>
-      <link>https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章由 jOOQ 作者撰写，深入讲解了在 Java 中用 jOOQ 与 DuckDB 构建动态分析查询的架构与类型安全取舍，包含代码示例和设计动机，属于可迁移的工程实践。
-原题：Building Dynamic Analytical Queries in Java with jOOQ and DuckDB</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>数据库</category>
-      <category>Java</category>
-      <category>SQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>急什么？PlanetScale 上的 Postgres 19.0</title>
-      <link>https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于 Postgres git 历史数据分析了 .0 版本发布后修复速率的规律，并给出升级风险与准备建议，属于有数据支撑的数据库工程实践分析。
-原题：What&apos;s the rush? Postgres 19.0 at PlanetScale</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>PostgreSQL</category>
-      <category>数据库</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
   </channel>
 </rss>

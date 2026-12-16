@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/api-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</title>
+      <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
+      <description xml:lang="en">Introduces the experimental IDecisionClient abstraction for probability-based decision models in .NET, with practical guidance on local models, abstention handling, and tool integration.</description>
+      <dc:creator>.NET</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+    </item>
     <item>
       <title>Device Authorization Grant vs. CIBA: Who Moves the Session?</title>
       <link>https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</link>
@@ -23,6 +37,19 @@
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
     </item>
     <item>
+      <title>Why didn’t Explorer automatically clean up broken notification icons?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed historical account of the engineering trade-offs behind Windows notification icon cleanup, covering thread pools, process monitoring, and API design decisions that generalize to other systems.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>System Design</category>
+      <category>Concurrency</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
       <title>Build a GitHub Release Watchlist with Laravel Rust</title>
       <link>https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
       <guid isPermaLink="true">https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
@@ -34,6 +61,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>How can I hook the Paste operation in Windows Explorer?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the Windows virtual-file clipboard mechanism in concrete detail, showing why hooking Explorer is unnecessary and how delayed rendering via IDataObject works.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API Design</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

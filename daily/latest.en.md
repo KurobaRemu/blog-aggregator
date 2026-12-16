@@ -1,9 +1,65 @@
 # Engineering Blogs · Daily · 2026-12-16
 
-Generated: 2026-12-15T21:15:26Z (Asia/Shanghai 2026-12-16 05:15)
-Count: 12
-snapshot_id: 7d0586b659e31d1b
+Generated: 2026-12-16T13:12:27Z (Asia/Shanghai 2026-12-16 21:12)
+Count: 20
+snapshot_id: d01bf57ac527d908
 Editor notes are in English.
+
+## Building a 3D Chess Game with Animated Characters in Three.js and WebGPU
+- Source: Codrops (Teams)
+- Time: 2026-12-16T13:04:56Z (Asia/Shanghai 2026-12-16 21:04)
+- Tags: Frontend, AI Engineering, JavaScript
+- Domains: AI & Machine Learning, Languages & Systems, Frontend & Mobile
+- Link: https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/
+- Editor note: A detailed walkthrough of building a 3D chess game with Three.js WebGPU and TSL, covering toon shading, outlines, asset and rigging pipelines, and practical trade-offs in AI-assisted development.
+
+## How post-quantum ready is the web? We scanned 365.8M domains to find out
+- Source: Hostinger (Teams)
+- Time: 2026-12-16T08:57:28Z (Asia/Shanghai 2026-12-16 16:57)
+- Tags: Networking, Security, Observability
+- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
+- Link: https://www.hostinger.com/blog/post-quantum-readiness-data/
+- Editor note: A large-scale measurement study of post-quantum key exchange adoption across 365.8M domains, with useful breakdowns by CDN, hosting platform, and cloud provider.
+
+## Building Databricks’ cross-cloud billing and rating engine
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-16T04:00:00Z (Asia/Shanghai 2026-12-16 12:00)
+- Tags: Data Engineering, Stream Processing, System Design
+- Domains: Backend & Architecture, Data & Storage
+- Link: https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine
+- Editor note: A detailed engineering account of a cross-cloud billing and rating engine, covering streaming pipelines, immutable ledgers, append-only corrections, and transactional state with concrete design trade-offs.
+
+## macOS 27 runs on Raspberry Pi 5 (bare metal XNU)
+- Source: Jeff Geerling (Indie)
+- Time: 2026-12-16T03:50:00Z (Asia/Shanghai 2026-12-16 11:50)
+- Tags: C/C++, AI Engineering, Linux
+- Domains: Infra & Cloud Native, AI & Machine Learning, Languages & Systems
+- Link: https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/
+- Editor note: A hands-on account of booting macOS natively on Raspberry Pi 5 via bare-metal XNU, covering GPU rendering, NVMe/Ethernet bring-up, and using AI tooling to speed up kernel panic debugging.
+
+## How agent harnesses reduce political censorship in open-weight models
+- Source: Modal (Teams)
+- Time: 2026-12-16T02:00:00Z (Asia/Shanghai 2026-12-16 10:00)
+- Tags: AI Engineering, LLM, Machine Learning
+- Domains: AI & Machine Learning
+- Link: https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness
+- Editor note: It provides a detailed engineering account of how agent harnesses affect political censorship in open-weight models, including an on-policy fine-tuning approach, dataset construction, and evaluation design.
+
+## Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM
+- Source: vLLM (Teams)
+- Time: 2026-12-16T00:00:00Z (date only, Asia/Shanghai 2026-12-16)
+- Tags: LLM, Performance, System Design
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x
+- Editor note: A detailed engineering account of multi-node disaggregated inference on AMD MI355X, covering parallelism trade-offs, KV offloading, kernel specialization, and throughput-per-dollar results.
+
+## How we make Vercel Flags fast
+- Source: Vercel (Teams)
+- Time: 2026-12-15T22:05:00Z (Asia/Shanghai 2026-12-16 06:05)
+- Tags: System Design, Performance, Caching
+- Domains: Backend & Architecture, Observability & Perf
+- Link: https://vercel.com/blog/how-we-make-vercel-flags-fast
+- Editor note: A detailed engineering account of how Vercel Flags avoids network round trips by embedding datafiles at build time, piggybacking config versions on proxy request headers, and tracking updates via a global DynamoDB timestamp, with concrete latency data.
 
 ## Protein binder design with Deep Agents and open-weight models
 - Source: LangChain (Teams)
@@ -52,6 +108,14 @@ Editor notes are in English.
 - Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
 - Link: https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4
 - Editor note: Netflix details the architecture trade-offs behind capturing GenAI request and response payloads at the Envoy proxy layer, covering multimodal payload sizes, streaming response assembly, and the move from on-host capture to a dedicated logging cluster.
+
+## Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET
+- Source: .NET (Teams)
+- Time: 2026-12-15T18:05:00Z (Asia/Shanghai 2026-12-16 02:05)
+- Tags: AI Engineering, LLM, API Design
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/
+- Editor note: Introduces the experimental IDecisionClient abstraction for probability-based decision models in .NET, with practical guidance on local models, abstention handling, and tool integration.
 
 ## NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
 - Source: Hugging Face (Teams)
