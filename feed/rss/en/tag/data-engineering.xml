@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of re-architecting petabyte-scale ad bid pipelines onto an Iceberg lakehouse, covering storage-compute decoupling, idempotent partition commits, OOM mitigation, and join optimization trade-offs.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Data Engineering</category>
+      <category>Performance</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Streaming Market Data at Scale with NVIDIA Holoscan Finance</title>
+      <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a GPU streaming market-data pipeline with FIX SBE decoding, rolling risk analytics, backpressure-aware execution graph design, and numerical validation against CPU references.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>Stream Processing</category>
+      <category>Performance</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>Building Databricks’ cross-cloud billing and rating engine</title>
       <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
@@ -205,62 +234,6 @@
       <category>Data Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</title>
-      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
-      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
-      <description xml:lang="en">It explains the LTAP architecture that decouples compute from storage and transcodes transactional writes directly into columnar Parquet, eliminating CDC pipelines and duplicate copies, with a clear OLTP-versus-OLAP trade-off analysis.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Databases</category>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a concrete Dataflow-based architecture for bulk migration and continuous CDC synchronization from Delta Lake to Iceberg, covering connectors, change ordering, and schema evolution handling.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category>Stream Processing</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a concrete design for constraining AI agents to approved semantic-model metrics and dimensions, with version pinning and guardrails that generalize to other agent-on-data systems.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</title>
-      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
-      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering case study of migrating trillion-scale sensor data from ScyllaDB to ClickHouse, covering query performance trade-offs and in-database reduction design.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Data Engineering</category>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,117 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Moloco 如何用 Google Cloud 的无边界 Lakehouse 处理 1 万亿次竞价请求</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Moloco 在万亿级竞价请求场景下将数据管道迁移到 Iceberg Lakehouse 的架构取舍，涵盖存储计算解耦、幂等分区提交、OOM 治理与多表连接优化等可迁移的工程实践。
+原题：How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>数据工程</category>
+      <category>性能优化</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>使用 NVIDIA Holoscan Finance 大规模流式处理市场数据</title>
+      <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于 GPU 的流式行情数据处理管线，涵盖 FIX SBE 解码、滚动风险计算、执行图背压策略与数值一致性验证，具有可迁移的工程细节。
+原题：Streaming Market Data at Scale with NVIDIA Holoscan Finance</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>流处理</category>
+      <category>性能优化</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>自动并行副本正式 GA：无需逐查询调优即可加速重查询</title>
+      <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</guid>
+      <pubDate>Wed, 16 Dec 2026 15:55:48 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 ClickHouse 自动并行副本的统计采样、代价模型与漂移重测机制，并给出基准与生产负载数据，属于有深入取舍分析的数据库工程内容。
+原题：Automatic parallel replicas are GA: Faster heavy queries without per-query tuning</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>大量爬取被浪费：我们研究了如何让它更智能</title>
+      <link>https://blog.cloudflare.com/crawler-waste-freshness/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/crawler-waste-freshness/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">基于全网请求日志对爬虫冗余抓取进行量化分析，给出分类、测量方法与可迁移的优化方向，属于有数据支撑的工程研究。
+原题：So much crawling goes to waste. We looked at how to make it smarter.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>性能优化</category>
+      <category>网络与协议</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>为 Linux 内核打补丁，让构建缓存初始化提速 99%</title>
+      <link>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</link>
+      <guid isPermaLink="true">https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</guid>
+      <pubDate>Wed, 16 Dec 2026 03:02:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章完整复盘了从生产性能回归定位到 Linux 内核 loop 设备脏数据等待、编写补丁并上游修复的全过程，具备扎实的内核与性能调试细节，可迁移性强。
+原题：Patching the Linux kernel for 99% faster build cache initialization</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>Linux</category>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+    <item>
+      <title>tokenizers v1.0.0：更快、更正确、无处不在</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 tokenizers v1.0.0 的性能优化手段（SIMD 预分词、完美哈希词表查找、词缓存）、跨平台 WebAssembly 支持，以及针对 3611 个 tokenizer 的大规模一致性验证，属于有深入技术细节的工程实践。
+原题：tokenizers v1.0.0: Faster. Correct. Everywhere.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>vLLM-GR 生产实践：在 TikTok 上服务 OneTrans</title>
+      <link>https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构与工程取舍，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护、在线权重与目录更新等可迁移的实践经验。
+原题：vLLM-GR in Production: Serving OneTrans at TikTok</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>推荐系统</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>在 AMD Instinct MI355X 上通过 vLLM 多节点分离式推理扩展 Kimi K3.1 Pro</title>
       <link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link>
@@ -515,21 +623,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://fly.io/blog/feed.xml">Fly.io</source>
-    </item>
-    <item>
-      <title>Tractian 如何在 ClickHouse Cloud 上处理 1.05 万亿条传感器读数及其全部分析</title>
-      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
-      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Tractian 如何用 ClickHouse 存储万亿级传感器读数，并深入分析了从 ScyllaDB 迁移到 ClickHouse 的查询性能取舍与降采样设计，属于有技术深度的数据工程实践。
-原题：How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据工程</category>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

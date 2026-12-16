@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/databases.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Automatic parallel replicas are GA: Faster heavy queries without per-query tuning</title>
+      <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</guid>
+      <pubDate>Wed, 16 Dec 2026 15:55:48 GMT</pubDate>
+      <description xml:lang="en">It explains the statistics sampling, cost model, and drift re-measurement behind ClickHouse&apos;s automatic parallel replicas, backed by benchmark and production workload data.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)</title>
       <link>https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
@@ -207,61 +222,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</title>
-      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
-      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
-      <description xml:lang="en">It explains the LTAP architecture that decouples compute from storage and transcodes transactional writes directly into columnar Parquet, eliminating CDC pipelines and duplicate copies, with a clear OLTP-versus-OLAP trade-off analysis.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Databases</category>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Why Postgres synchronous replication doesn&apos;t have to cost 3x</title>
-      <link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
-      <pubDate>Wed, 09 Dec 2026 17:32:58 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture trade-off analysis of replacing a second Postgres standby with a lightweight WAL persistence component, covering durability, cross-AZ HA, and NVMe latency considerations.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Databases</category>
-      <category>Capacity &amp; HA</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a concrete Dataflow-based architecture for bulk migration and continuous CDC synchronization from Delta Lake to Iceberg, covering connectors, change ordering, and schema evolution handling.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category>Stream Processing</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</title>
-      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
-      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering case study of migrating trillion-scale sensor data from ScyllaDB to ClickHouse, covering query performance trade-offs and in-database reduction design.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Data Engineering</category>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

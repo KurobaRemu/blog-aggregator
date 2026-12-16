@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/stream-processing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>使用 NVIDIA Holoscan Finance 大规模流式处理市场数据</title>
+      <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于 GPU 的流式行情数据处理管线，涵盖 FIX SBE 解码、滚动风险计算、执行图背压策略与数值一致性验证，具有可迁移的工程细节。
+原题：Streaming Market Data at Scale with NVIDIA Holoscan Finance</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>流处理</category>
+      <category>性能优化</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>构建 Databricks 的跨云计费与定价引擎</title>
       <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
@@ -68,20 +83,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>使用 Cloud Dataflow 在 Delta Lake 与无边界 Lakehouse 之间同步数据</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了基于 Dataflow 的 Delta Lake 到 Iceberg Lakehouse 的批量迁移与 CDC 增量同步方案，涵盖连接器架构、变更数据捕获、主键与提交版本排序、模式演进处理等工程细节，具有可迁移的实践价值。
-原题：Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>数据工程</category>
-      <category>流处理</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

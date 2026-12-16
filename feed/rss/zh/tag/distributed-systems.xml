@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>自动并行副本正式 GA：无需逐查询调优即可加速重查询</title>
+      <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</guid>
+      <pubDate>Wed, 16 Dec 2026 15:55:48 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 ClickHouse 自动并行副本的统计采样、代价模型与漂移重测机制，并给出基准与生产负载数据，属于有深入取舍分析的数据库工程内容。
+原题：Automatic parallel replicas are GA: Faster heavy queries without per-query tuning</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>用 Signal 将 Kafka 桥接到 Temporal</title>
+      <link>https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</link>
+      <guid isPermaLink="true">https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了用 Temporal Signal 桥接 Kafka 回复的架构取舍，涵盖 CloudEvent 信封契约、路由与追踪设计、超时与幂等处理，具备可迁移的工程细节。
+原题：Bridging Kafka to Temporal with Signals</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>事件驱动</category>
+      <category>分布式系统</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
     <item>
       <title>深入解析 Kafka ClickPipes 的 exactly-once 摄取</title>
       <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
@@ -208,21 +238,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>利用运行时诊断更快解决 NCCL 通信问题</title>
-      <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:09:51 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 NCCL 2.32 运行时诊断机制的设计与两类诊断的取舍，并给出真实排障案例，属于可迁移的分布式训练基础设施调试经验。
-原题：Solve NCCL Communication Issues Faster with Runtime Diagnostics</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>可观测性</category>
-      <category>调试</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

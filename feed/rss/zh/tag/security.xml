@@ -5,9 +5,71 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>信任字节：机器码级别的自动化形式化验证</title>
+      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
+      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用 LLM 生成证明对机器码级二进制进行自动化形式化验证的工程实践，包含跨函数优化、独立检查器复核与规范一致性校验等可迁移细节。
+原题：Trusting the bytes: Automated formal verification at the machine code level</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>AI工程</category>
+      <category>编译器与运行时</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>通过可验证的 OCI 打包技能提升 Agent 制品分发的安全性</title>
+      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了如何用 OCI 打包、签名与验证机制分发 AI Agent 技能和插件，并给出可复现的校验与安装流程，属于有工程细节的供应链安全实践。
+原题：Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Worker 看不到的 OIDC token 无法泄露：Workers 的 OIDC 绑定</title>
+      <link>https://blog.cloudflare.com/oidc-workers-bindings/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/oidc-workers-bindings/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Workers 运行时中 OIDC 与联邦凭证绑定的设计取舍，对比了静态密钥、自建出口代理和标准 OIDC 的凭证暴露面，并给出 AWS 信任策略与代码示例，属于有工程细节的安全架构说明。
+原题：You can&apos;t leak an OIDC token your Worker never sees: OIDC bindings for Workers</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>如何保护 Python RAG 应用免受提示注入攻击</title>
+      <link>https://realpython.com/prompt-injection-python/</link>
+      <guid isPermaLink="true">https://realpython.com/prompt-injection-python/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以可运行的 Python RAG 示例逐步演示间接提示注入的四种防御层，包含具体实现细节与局限性分析，属于有迁移价值的 AI 工程实践。
+原题：How to Defend a Python RAG App Against Prompt Injection</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>Web 距离后量子就绪还有多远？我们扫描了 3.658 亿个域名</title>
       <link>https://www.hostinger.com/blog/post-quantum-readiness-data/</link>
@@ -23,6 +85,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
+    <item>
+      <title>Inductive 如何在 Modal 上大规模运行快速、隔离的 FEP 模拟</title>
+      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
+      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
+原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI工程</category>
+      <category>Serverless</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
     <item>
       <title>隔离、观测与控制 AI Agent</title>
@@ -555,21 +633,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://fly.io/blog/feed.xml">Fly.io</source>
-    </item>
-    <item>
-      <title>开源新的安全审计 skill：源自我们找到的漏洞与漏掉的那些</title>
-      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
-      <description xml:lang="zh-CN">Cloudflare 详细介绍了其开源安全审计工具从纯 prompt 演进为代码化 harness 的工程取舍，涵盖多 agent 审查、跨单元检查与证据核验，属于可迁移的 AI 工程与安全实践。
-原题：Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

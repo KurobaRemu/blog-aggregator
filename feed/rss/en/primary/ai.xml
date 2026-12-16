@@ -5,9 +5,64 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Trusting the bytes: Automated formal verification at the machine code level</title>
+      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
+      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>AI Engineering</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:54 GMT</pubDate>
+      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Which ADK runtime control to choose and when</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It maps common production agent failure modes to deterministic ADK runtime controls, with concrete trade-offs and guidance on when each control should be skipped.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>How to Defend a Python RAG App Against Prompt Injection</title>
+      <link>https://realpython.com/prompt-injection-python/</link>
+      <guid isPermaLink="true">https://realpython.com/prompt-injection-python/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on Python RAG tutorial that walks through four concrete defense layers against indirect prompt injection, with implementation details and honest discussion of their limits.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>Building a 3D Chess Game with Animated Characters in Three.js and WebGPU</title>
       <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
@@ -24,6 +79,20 @@
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
     <item>
+      <title>Rethinking Claude Code best practices</title>
+      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering playbook on configuring long-running AI agent sessions, covering instruction hygiene, approval boundaries, verification, and multi-session orchestration.</description>
+      <dc:creator>claude.dev Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
+    </item>
+    <item>
       <title>How agent harnesses reduce political censorship in open-weight models</title>
       <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
       <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
@@ -35,6 +104,31 @@
       <category>Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>PhotoPeel: Decomposing Photos into Multiple Layers</title>
+      <link>https://machinelearning.apple.com/research/photopeel-layer-decomposition</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/photopeel-layer-decomposition</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a practical method for multi-layer image decomposition that keeps the pretrained RGB-VAE frozen, with dataset construction and training details that make it useful engineering reading.</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</title>
+      <link>https://www.uber.com/us/en/blog/uber-swe-benchmark/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-swe-benchmark/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Uber details how it built a coding-agent benchmark from its own merged pull requests, covering task mining, sandboxed replay, grading, and cost-per-task measurement, with transferable lessons on model selection and cost trade-offs.</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
     </item>
     <item>
       <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
@@ -102,6 +196,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Making the web agent-native with WebMCP</title>
+      <link>https://vercel.com/blog/making-the-web-agent-native-with-webmcp</link>
+      <guid isPermaLink="true">https://vercel.com/blog/making-the-web-agent-native-with-webmcp</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering look at WebMCP&apos;s design trade-offs versus MCP, its benchmark results, and browser support status for agent-native web pages.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Frontend</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://vercel.com/atom">Vercel</source>
     </item>
     <item>
       <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
@@ -663,75 +771,6 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
-      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
-      <description xml:lang="en">Cloudflare details the engineering trade-offs behind turning a prompt-based security audit into a code-driven harness with per-unit reviewers, cross-unit passes, and evidence verification, offering transferable lessons in AI engineering and application security.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</title>
-      <link>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</link>
-      <guid isPermaLink="true">https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</guid>
-      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="en">Dropbox engineers detail the architecture of their internal AI agent platform Nova, covering isolated monorepo environments, deterministic-vs-model task division, PR-based review, and tying token spend to measurable engineering outcomes.</description>
-      <dc:creator>Dropbox Tech</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://dropbox.tech/feed">Dropbox Tech</source>
-    </item>
-    <item>
-      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of training, quantizing, and serving multiple small language models concurrently with a continuous-learning loop on a single GB10 workstation, including measured numbers and honest limitations.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Speck: We moved the agent, not the work</title>
-      <link>https://slack.engineering/speck-we-moved-the-agent-not-the-work/</link>
-      <guid isPermaLink="true">https://slack.engineering/speck-we-moved-the-agent-not-the-work/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:24:35 GMT</pubDate>
-      <description xml:lang="en">Slack engineers give a detailed account of iterating an internal coding agent through three architectures, including the limits of the sidecar pattern and the trade-offs behind building a custom harness.</description>
-      <dc:creator>Engineering at Slack</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://slack.engineering/feed/">Engineering at Slack</source>
-    </item>
-    <item>
-      <title>Spec-Driven Development With AI: A Hands-on OpenSpec Guide</title>
-      <link>https://realpython.com/sdd-openspec/</link>
-      <guid isPermaLink="true">https://realpython.com/sdd-openspec/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed hands-on guide to spec-driven development with AI coding agents, covering the OpenSpec workflow and when the trade-offs actually pay off.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

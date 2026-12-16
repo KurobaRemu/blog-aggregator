@@ -5,9 +5,204 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/company.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>信任字节：机器码级别的自动化形式化验证</title>
+      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
+      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用 LLM 生成证明对机器码级二进制进行自动化形式化验证的工程实践，包含跨函数优化、独立检查器复核与规范一致性校验等可迁移细节。
+原题：Trusting the bytes: Automated formal verification at the machine code level</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>AI工程</category>
+      <category>编译器与运行时</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>我们如何构建 raven-1 来评估百万 token 的 Agent 轨迹</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:54 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了面向百万 token 级 Agent 轨迹评估的模型架构、两阶段投影与决策设计、蒸馏训练及单卡推理优化，属于有实质技术细节的 AI 工程实践。
+原题：How we built raven-1 to evaluate million-token agent trajectories</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>用一个语义模型打通从 AI 洞察到行动的闭环</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了让 AI Agent 安全执行写操作的核心工程难题，提出用统一语义模型连接洞察与行动，并给出输入约束、影响声明、确定性规则和可逆性等具体设计要点，具有可迁移的架构参考价值。
+原题：Closing the loop from AI insights to action with one semantic model</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Moloco 如何用 Google Cloud 的无边界 Lakehouse 处理 1 万亿次竞价请求</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Moloco 在万亿级竞价请求场景下将数据管道迁移到 Iceberg Lakehouse 的架构取舍，涵盖存储计算解耦、幂等分区提交、OOM 治理与多表连接优化等可迁移的工程实践。
+原题：How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>数据工程</category>
+      <category>性能优化</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>使用 ADK、MCP 和 A2UI 将 Gemini 智能体连接到任意 Oracle 数据库</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了基于 ADK、A2A 与 MCP 的多智能体架构，并详细说明五种 MCP 传输方案在 VPC、WAF、IAM 等生产网络边界下的取舍，具备可迁移的工程细节。
+原题：Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>如何选择 ADK 运行时控制手段及其适用场景</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章针对生产环境 AI Agent 的循环调用、会话成本失控、上下文膨胀和工具参数错误等失败模式，给出 ADK 运行时控制手段的取舍矩阵与组合方式，具有可迁移的工程细节。
+原题：Which ADK runtime control to choose and when</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>通过可验证的 OCI 打包技能提升 Agent 制品分发的安全性</title>
+      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了如何用 OCI 打包、签名与验证机制分发 AI Agent 技能和插件，并给出可复现的校验与安装流程，属于有工程细节的供应链安全实践。
+原题：Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>使用 NVIDIA Holoscan Finance 大规模流式处理市场数据</title>
+      <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于 GPU 的流式行情数据处理管线，涵盖 FIX SBE 解码、滚动风险计算、执行图背压策略与数值一致性验证，具有可迁移的工程细节。
+原题：Streaming Market Data at Scale with NVIDIA Holoscan Finance</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>流处理</category>
+      <category>性能优化</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>自动并行副本正式 GA：无需逐查询调优即可加速重查询</title>
+      <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</guid>
+      <pubDate>Wed, 16 Dec 2026 15:55:48 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 ClickHouse 自动并行副本的统计采样、代价模型与漂移重测机制，并给出基准与生产负载数据，属于有深入取舍分析的数据库工程内容。
+原题：Automatic parallel replicas are GA: Faster heavy queries without per-query tuning</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>大量爬取被浪费：我们研究了如何让它更智能</title>
+      <link>https://blog.cloudflare.com/crawler-waste-freshness/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/crawler-waste-freshness/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">基于全网请求日志对爬虫冗余抓取进行量化分析，给出分类、测量方法与可迁移的优化方向，属于有数据支撑的工程研究。
+原题：So much crawling goes to waste. We looked at how to make it smarter.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>性能优化</category>
+      <category>网络与协议</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Worker 看不到的 OIDC token 无法泄露：Workers 的 OIDC 绑定</title>
+      <link>https://blog.cloudflare.com/oidc-workers-bindings/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/oidc-workers-bindings/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Workers 运行时中 OIDC 与联邦凭证绑定的设计取舍，对比了静态密钥、自建出口代理和标准 OIDC 的凭证暴露面，并给出 AWS 信任策略与代码示例，属于有工程细节的安全架构说明。
+原题：You can&apos;t leak an OIDC token your Worker never sees: OIDC bindings for Workers</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>如何保护 Python RAG 应用免受提示注入攻击</title>
+      <link>https://realpython.com/prompt-injection-python/</link>
+      <guid isPermaLink="true">https://realpython.com/prompt-injection-python/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以可运行的 Python RAG 示例逐步演示间接提示注入的四种防御层，包含具体实现细节与局限性分析，属于有迁移价值的 AI 工程实践。
+原题：How to Defend a Python RAG App Against Prompt Injection</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python 元类</title>
+      <link>https://realpython.com/python-metaclasses/</link>
+      <guid isPermaLink="true">https://realpython.com/python-metaclasses/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python 元类机制、type 与类的实例链、动态创建类及标准库中的实际用法，并给出何时不该使用元类的取舍分析，属于有深度的语言底层工程内容。
+原题：Python Metaclasses</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>用 Three.js 和 WebGPU 构建带角色动画的 3D 国际象棋游戏</title>
       <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
@@ -23,6 +218,36 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>重新思考 Claude Code 最佳实践</title>
+      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了长时运行 AI Agent 会话的工程化配置，涵盖指令精简、权限审批、结果校验与多会话编排等可迁移的实践取舍。
+原题：Rethinking Claude Code best practices</description>
+      <dc:creator>claude.dev Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
+    </item>
+    <item>
+      <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
+      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
+      <pubDate>Wed, 16 Dec 2026 10:03:27 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
+原题：Protein binder design with Deep Agents and open-weight models</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Web 距离后量子就绪还有多远？我们扫描了 3.658 亿个域名</title>
@@ -56,6 +281,21 @@
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
+      <title>为 Linux 内核打补丁，让构建缓存初始化提速 99%</title>
+      <link>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</link>
+      <guid isPermaLink="true">https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</guid>
+      <pubDate>Wed, 16 Dec 2026 03:02:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章完整复盘了从生产性能回归定位到 Linux 内核 loop 设备脏数据等待、编写补丁并上游修复的全过程，具备扎实的内核与性能调试细节，可迁移性强。
+原题：Patching the Linux kernel for 99% faster build cache initialization</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>Linux</category>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+    <item>
       <title>Agent harness 如何减少开放权重模型中的政治审查</title>
       <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
       <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
@@ -68,6 +308,138 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>与 Nous Research 一起养育 Agent</title>
+      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
+      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以 Nous Research 的 Hermes Cloud 为例，深入讨论了 agent 常驻运行、休眠唤醒、多租户隔离与 gateway-gateway 等真实工程取舍，具有可迁移的架构经验。
+原题：Raising Agents With Nous Research</description>
+      <dc:creator>Fly.io</dc:creator>
+      <category>AI Agent</category>
+      <category>系统设计</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
+    </item>
+    <item>
+      <title>tokenizers v1.0.0：更快、更正确、无处不在</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 tokenizers v1.0.0 的性能优化手段（SIMD 预分词、完美哈希词表查找、词缓存）、跨平台 WebAssembly 支持，以及针对 3611 个 tokenizer 的大规模一致性验证，属于有深入技术细节的工程实践。
+原题：tokenizers v1.0.0: Faster. Correct. Everywhere.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>PhotoPeel：将照片分解为多个图层</title>
+      <link>https://machinelearning.apple.com/research/photopeel-layer-decomposition</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/photopeel-layer-decomposition</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该文介绍了一种无需训练专用 RGBA-VAE 的多层图像分解方法，并给出数据集构建与训练细节，属于有技术深度的 AI 工程研究。
+原题：PhotoPeel: Decomposing Photos into Multiple Layers</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Inductive 如何在 Modal 上大规模运行快速、隔离的 FEP 模拟</title>
+      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
+      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
+原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI工程</category>
+      <category>Serverless</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>Go 与 Rust：底层究竟发生了什么</title>
+      <link>https://planetscale.com/blog/go-vs-rust</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/go-vs-rust</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从编译流程、内存管理与并发模型等底层机制对比 Go 与 Rust，包含构建耗时与运行时取舍的具体分析，具备可迁移的工程参考价值。
+原题：Go vs Rust: What happens under the hood</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>Go</category>
+      <category>Rust</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
+    </item>
+    <item>
+      <title>用 Signal 将 Kafka 桥接到 Temporal</title>
+      <link>https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</link>
+      <guid isPermaLink="true">https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了用 Temporal Signal 桥接 Kafka 回复的架构取舍，涵盖 CloudEvent 信封契约、路由与追踪设计、超时与幂等处理，具备可迁移的工程细节。
+原题：Bridging Kafka to Temporal with Signals</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>事件驱动</category>
+      <category>分布式系统</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>SDK 变更时，如何防止文档中的代码示例失效？</title>
+      <link>https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change</link>
+      <guid isPermaLink="true">https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了文档代码示例的 CI 测试与同步机制，包含具体工具、覆盖率变化和实际发现的 SDK 破坏性变更，属于可迁移的工程实践经验。
+原题：How do you keep docs code examples from breaking when SDKs change?</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>CI/CD</category>
+      <category>测试工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
+    <item>
+      <title>vLLM-GR 生产实践：在 TikTok 上服务 OneTrans</title>
+      <link>https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构与工程取舍，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护、在线权重与目录更新等可迁移的实践经验。
+原题：vLLM-GR in Production: Serving OneTrans at TikTok</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>推荐系统</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Uber SWE Benchmark：用我们已合并的 Pull Request 为编码 Agent 打分</title>
+      <link>https://www.uber.com/us/en/blog/uber-swe-benchmark/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-swe-benchmark/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Uber 如何基于自有 monorepo 中已合并的 PR 构建编码 Agent 基准，涵盖任务挖掘、沙箱复现、评分与成本度量，并给出模型选择与成本权衡的实证结论，具有可迁移的工程实践价值。
+原题：Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
     </item>
     <item>
       <title>在 AMD Instinct MI355X 上通过 vLLM 多节点分离式推理扩展 Kimi K3.1 Pro</title>
@@ -99,21 +471,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
-      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
-      <pubDate>Tue, 15 Dec 2026 21:09:23 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
-原题：Protein binder design with Deep Agents and open-weight models</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>深入解析 Kafka ClickPipes 的 exactly-once 摄取</title>
@@ -406,6 +763,21 @@
       <category>测试工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>用 WebMCP 让 Web 原生支持 AI Agent</title>
+      <link>https://vercel.com/blog/making-the-web-agent-native-with-webmcp</link>
+      <guid isPermaLink="true">https://vercel.com/blog/making-the-web-agent-native-with-webmcp</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 WebMCP 这一浏览器端 AI Agent 工具调用 API 的设计取舍、与 MCP 的差异、性能基准和浏览器支持现状，属于有技术细节的 AI 工程实践。
+原题：Making the web agent-native with WebMCP</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://vercel.com/atom">Vercel</source>
     </item>
     <item>
       <title>ClickHouse Managed Postgres 的自助式 AWS PrivateLink</title>
@@ -2235,228 +2607,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>行与列，同一个湖：在 Lakebase Postgres 与 Lakehouse 之间做选择</title>
-      <link>https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse</guid>
-      <pubDate>Wed, 09 Dec 2026 21:06:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 LTAP 架构如何通过解耦计算与存储、将事务数据直接转码写入 Parquet 列式布局，从而消除 CDC 管道与数据副本，属于有取舍分析的设计说明。
-原题：Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据库</category>
-      <category>系统设计</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>开源新的安全审计 skill：源自我们找到的漏洞与漏掉的那些</title>
-      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
-      <description xml:lang="zh-CN">Cloudflare 详细介绍了其开源安全审计工具从纯 prompt 演进为代码化 harness 的工程取舍，涵盖多 agent 审查、跨单元检查与证据核验，属于可迁移的 AI 工程与安全实践。
-原题：Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Nova 如何帮助 Dropbox 将 AI token 支出与可衡量的工程 ROI 关联起来</title>
-      <link>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</link>
-      <guid isPermaLink="true">https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</guid>
-      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Dropbox 工程团队详细介绍了内部 AI Agent 平台 Nova 的架构设计，包括隔离环境、确定性步骤与模型分工、PR 集成和 token 成本与工程产出关联，属于有取舍分析的 AI 工程实践。
-原题：How Nova helps Dropbox connect AI token spend to measurable engineering ROI</description>
-      <dc:creator>Dropbox Tech</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://dropbox.tech/feed">Dropbox Tech</source>
-    </item>
-    <item>
-      <title>在 Lenovo ThinkStation PGX（NVIDIA GB10）上用小型语言模型 24 小时能构建什么</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了在单台 GB10 工作站上训练、量化、并发服务多个小模型并搭建持续学习闭环的架构与实测数据，属于有取舍分析和可迁移经验的 AI 工程实践。
-原题：What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Speck：我们迁移的是 Agent，而非工作本身</title>
-      <link>https://slack.engineering/speck-we-moved-the-agent-not-the-work/</link>
-      <guid isPermaLink="true">https://slack.engineering/speck-we-moved-the-agent-not-the-work/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:24:35 GMT</pubDate>
-      <description xml:lang="zh-CN">Slack 工程团队详细复盘了内部 AI 编码 Agent 三代架构演进、sidecar 模式局限与自研 harness 的取舍，属于有深度的 AI 工程实践。
-原题：Speck: We moved the agent, not the work</description>
-      <dc:creator>Engineering at Slack</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://slack.engineering/feed/">Engineering at Slack</source>
-    </item>
-    <item>
-      <title>利用运行时诊断更快解决 NCCL 通信问题</title>
-      <link>https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:09:51 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 NCCL 2.32 运行时诊断机制的设计与两类诊断的取舍，并给出真实排障案例，属于可迁移的分布式训练基础设施调试经验。
-原题：Solve NCCL Communication Issues Faster with Runtime Diagnostics</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>可观测性</category>
-      <category>调试</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>为什么 Postgres 同步复制不必付出三倍成本</title>
-      <link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
-      <pubDate>Wed, 09 Dec 2026 17:32:58 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了用轻量 WalListener 替代第二个 standby 的同步复制架构取舍，涉及 WAL 持久化、跨 AZ 高可用与 NVMe 延迟等工程细节，具有可迁移的设计参考价值。
-原题：Why Postgres synchronous replication doesn&apos;t have to cost 3x</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>PostgreSQL</category>
-      <category>数据库</category>
-      <category>容量与高可用</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>会自己醒来的 Agent：CUGA 如何监听、行动并回报</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
-      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 CUGA 事件驱动与多渠道分发的 agent 架构，包含运行时层与 agentic 层的职责划分、触发机制与延迟取舍，具备可迁移的工程细节。
-原题：Agents That Wake Up: How CUGA Listens, Acts and Reports Back</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>事件驱动</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>使用 Cloud Dataflow 在 Delta Lake 与无边界 Lakehouse 之间同步数据</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了基于 Dataflow 的 Delta Lake 到 Iceberg Lakehouse 的批量迁移与 CDC 增量同步方案，涵盖连接器架构、变更数据捕获、主键与提交版本排序、模式演进处理等工程细节，具有可迁移的实践价值。
-原题：Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>数据工程</category>
-      <category>流处理</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>用 OKF 概念与 Apache Ossie 模型构建准确可信的 AI Agent</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了用 OKF 概念与 Apache Ossie 语义模型约束 AI Agent 计算业务指标的设计方案，包含版本哈希校验、受控查询维度等具体工程取舍，具有可迁移的实践价值。
-原题：Accurate, trustworthy agents via OKF concepts and Apache Ossie models</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>醒时之站，梦中之境：Daiki Fujita 2026 作品集</title>
-      <link>https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:20:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了用 Three.js/WebGL 在浏览器中程序化生成冰晶几何体、实时折射页面内容以及编排破碎与坠落动画的工程实现，属于有技术细节的前端图形实践。
-原题：Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>前端工程</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Tractian 如何在 ClickHouse Cloud 上处理 1.05 万亿条传感器读数及其全部分析</title>
-      <link>https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud</guid>
-      <pubDate>Wed, 09 Dec 2026 14:29:44 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Tractian 如何用 ClickHouse 存储万亿级传感器读数，并深入分析了从 ScyllaDB 迁移到 ClickHouse 的查询性能取舍与降采样设计，属于有技术深度的数据工程实践。
-原题：How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据工程</category>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>用 PyQt 的 QThread 避免 GUI 卡死</title>
-      <link>https://realpython.com/python-pyqt-qthread/</link>
-      <guid isPermaLink="true">https://realpython.com/python-pyqt-qthread/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 PyQt 中 QThread、线程池、信号槽与互斥锁的工程实践，包含可迁移的并发编程细节。
-原题：Use PyQt&apos;s QThread to Prevent Freezing GUIs</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>并发编程</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>为简洁而重构 Python 应用</title>
-      <link>https://realpython.com/python-refactoring/</link>
-      <guid isPermaLink="true">https://realpython.com/python-refactoring/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">系统讲解 Python 重构的复杂度度量、工具链与常见反模式，含可迁移的工程实践细节。
-原题：Refactoring Python Applications for Simplicity</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>软件工程</category>
-      <category>Python</category>
-      <category>构建与工具链</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>AI 时代的规格驱动开发：OpenSpec 实战指南</title>
-      <link>https://realpython.com/sdd-openspec/</link>
-      <guid isPermaLink="true">https://realpython.com/sdd-openspec/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 OpenSpec 为例深入讲解 AI 编码代理的规格驱动开发工作流，包含取舍分析与适用边界讨论，属于可迁移的 AI 工程实践。
-原题：Spec-Driven Development With AI: A Hands-on OpenSpec Guide</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

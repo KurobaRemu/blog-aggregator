@@ -5,9 +5,63 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:54 GMT</pubDate>
+      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Which ADK runtime control to choose and when</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It maps common production agent failure modes to deterministic ADK runtime controls, with concrete trade-offs and guidance on when each control should be skipped.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>How to Defend a Python RAG App Against Prompt Injection</title>
+      <link>https://realpython.com/prompt-injection-python/</link>
+      <guid isPermaLink="true">https://realpython.com/prompt-injection-python/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on Python RAG tutorial that walks through four concrete defense layers against indirect prompt injection, with implementation details and honest discussion of their limits.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Protein binder design with Deep Agents and open-weight models</title>
+      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
+      <pubDate>Wed, 16 Dec 2026 10:03:27 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of running long-horizon autonomous agents with open-weight models for protein binder design, covering context management, sandboxed execution, state recovery, observability, and failure debugging across multiple targets.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>How agent harnesses reduce political censorship in open-weight models</title>
       <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
@@ -35,20 +89,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Protein binder design with Deep Agents and open-weight models</title>
-      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
-      <pubDate>Tue, 15 Dec 2026 21:09:23 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of running long-horizon autonomous agents with open-weight models for protein binder design, covering context management, sandboxed execution, state recovery, observability, and failure debugging across multiple targets.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</title>
@@ -510,19 +550,6 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of training, quantizing, and serving multiple small language models concurrently with a continuous-learning loop on a single GB10 workstation, including measured numbers and honest limitations.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

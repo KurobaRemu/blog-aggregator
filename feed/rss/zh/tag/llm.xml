@@ -5,9 +5,67 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何构建 raven-1 来评估百万 token 的 Agent 轨迹</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:54 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了面向百万 token 级 Agent 轨迹评估的模型架构、两阶段投影与决策设计、蒸馏训练及单卡推理优化，属于有实质技术细节的 AI 工程实践。
+原题：How we built raven-1 to evaluate million-token agent trajectories</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>如何选择 ADK 运行时控制手段及其适用场景</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章针对生产环境 AI Agent 的循环调用、会话成本失控、上下文膨胀和工具参数错误等失败模式，给出 ADK 运行时控制手段的取舍矩阵与组合方式，具有可迁移的工程细节。
+原题：Which ADK runtime control to choose and when</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>如何保护 Python RAG 应用免受提示注入攻击</title>
+      <link>https://realpython.com/prompt-injection-python/</link>
+      <guid isPermaLink="true">https://realpython.com/prompt-injection-python/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以可运行的 Python RAG 示例逐步演示间接提示注入的四种防御层，包含具体实现细节与局限性分析，属于有迁移价值的 AI 工程实践。
+原题：How to Defend a Python RAG App Against Prompt Injection</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
+      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
+      <pubDate>Wed, 16 Dec 2026 10:03:27 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
+原题：Protein binder design with Deep Agents and open-weight models</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>Agent harness 如何减少开放权重模型中的政治审查</title>
       <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
@@ -37,21 +95,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
-      <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
-      <pubDate>Tue, 15 Dec 2026 21:09:23 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
-原题：Protein binder design with Deep Agents and open-weight models</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>推出 IDecisionClient（实验性）：在 .NET 中让 AI 模型做决策</title>
@@ -546,20 +589,6 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>在 Lenovo ThinkStation PGX（NVIDIA GB10）上用小型语言模型 24 小时能构建什么</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细描述了在单台 GB10 工作站上训练、量化、并发服务多个小模型并搭建持续学习闭环的架构与实测数据，属于有取舍分析和可迁移经验的 AI 工程实践。
-原题：What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

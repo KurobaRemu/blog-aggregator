@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>信任字节：机器码级别的自动化形式化验证</title>
+      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
+      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用 LLM 生成证明对机器码级二进制进行自动化形式化验证的工程实践，包含跨函数优化、独立检查器复核与规范一致性校验等可迁移细节。
+原题：Trusting the bytes: Automated formal verification at the machine code level</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>AI工程</category>
+      <category>编译器与运行时</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
+    <item>
+      <title>Python 元类</title>
+      <link>https://realpython.com/python-metaclasses/</link>
+      <guid isPermaLink="true">https://realpython.com/python-metaclasses/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python 元类机制、type 与类的实例链、动态创建类及标准库中的实际用法，并给出何时不该使用元类的取舍分析，属于有深度的语言底层工程内容。
+原题：Python Metaclasses</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>用 Three.js 和 WebGPU 构建带角色动画的 3D 国际象棋游戏</title>
       <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
@@ -39,6 +68,36 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>tokenizers v1.0.0：更快、更正确、无处不在</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 tokenizers v1.0.0 的性能优化手段（SIMD 预分词、完美哈希词表查找、词缓存）、跨平台 WebAssembly 支持，以及针对 3611 个 tokenizer 的大规模一致性验证，属于有深入技术细节的工程实践。
+原题：tokenizers v1.0.0: Faster. Correct. Everywhere.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Go 与 Rust：底层究竟发生了什么</title>
+      <link>https://planetscale.com/blog/go-vs-rust</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/go-vs-rust</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从编译流程、内存管理与并发模型等底层机制对比 Go 与 Rust，包含构建耗时与运行时取舍的具体分析，具备可迁移的工程参考价值。
+原题：Go vs Rust: What happens under the hood</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>Go</category>
+      <category>Rust</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>将 GitHub 仓库保存到 Laravel Rust 关注列表（第二部分）</title>
@@ -430,63 +489,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
-    </item>
-    <item>
-      <title>醒时之站，梦中之境：Daiki Fujita 2026 作品集</title>
-      <link>https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:20:01 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了用 Three.js/WebGL 在浏览器中程序化生成冰晶几何体、实时折射页面内容以及编排破碎与坠落动画的工程实现，属于有技术细节的前端图形实践。
-原题：Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>前端工程</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>为什么未定义操作码异常被定义为 fault 而不是 trap？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从 x86 变长指令编码的角度，深入解释了未定义操作码异常为何被定义为 fault 而非 trap，属于有技术深度的底层架构设计分析。
-原题：Why was the undefined opcode fault defined as a fault rather than a trap?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>编译器与运行时</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>用 PyQt 的 QThread 避免 GUI 卡死</title>
-      <link>https://realpython.com/python-pyqt-qthread/</link>
-      <guid isPermaLink="true">https://realpython.com/python-pyqt-qthread/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 PyQt 中 QThread、线程池、信号槽与互斥锁的工程实践，包含可迁移的并发编程细节。
-原题：Use PyQt&apos;s QThread to Prevent Freezing GUIs</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>并发编程</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>为简洁而重构 Python 应用</title>
-      <link>https://realpython.com/python-refactoring/</link>
-      <guid isPermaLink="true">https://realpython.com/python-refactoring/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">系统讲解 Python 重构的复杂度度量、工具链与常见反模式，含可迁移的工程实践细节。
-原题：Refactoring Python Applications for Simplicity</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>软件工程</category>
-      <category>Python</category>
-      <category>构建与工具链</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,70 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>使用 ADK、MCP 和 A2UI 将 Gemini 智能体连接到任意 Oracle 数据库</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了基于 ADK、A2A 与 MCP 的多智能体架构，并详细说明五种 MCP 传输方案在 VPC、WAF、IAM 等生产网络边界下的取舍，具备可迁移的工程细节。
+原题：Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>通过可验证的 OCI 打包技能提升 Agent 制品分发的安全性</title>
+      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了如何用 OCI 打包、签名与验证机制分发 AI Agent 技能和插件，并给出可复现的校验与安装流程，属于有工程细节的供应链安全实践。
+原题：Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>大量爬取被浪费：我们研究了如何让它更智能</title>
+      <link>https://blog.cloudflare.com/crawler-waste-freshness/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/crawler-waste-freshness/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">基于全网请求日志对爬虫冗余抓取进行量化分析，给出分类、测量方法与可迁移的优化方向，属于有数据支撑的工程研究。
+原题：So much crawling goes to waste. We looked at how to make it smarter.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>性能优化</category>
+      <category>网络与协议</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Worker 看不到的 OIDC token 无法泄露：Workers 的 OIDC 绑定</title>
+      <link>https://blog.cloudflare.com/oidc-workers-bindings/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/oidc-workers-bindings/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Workers 运行时中 OIDC 与联邦凭证绑定的设计取舍，对比了静态密钥、自建出口代理和标准 OIDC 的凭证暴露面，并给出 AWS 信任策略与代码示例，属于有工程细节的安全架构说明。
+原题：You can&apos;t leak an OIDC token your Worker never sees: OIDC bindings for Workers</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>Web 距离后量子就绪还有多远？我们扫描了 3.658 亿个域名</title>
       <link>https://www.hostinger.com/blog/post-quantum-readiness-data/</link>
@@ -39,6 +100,53 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>为 Linux 内核打补丁，让构建缓存初始化提速 99%</title>
+      <link>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</link>
+      <guid isPermaLink="true">https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</guid>
+      <pubDate>Wed, 16 Dec 2026 03:02:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章完整复盘了从生产性能回归定位到 Linux 内核 loop 设备脏数据等待、编写补丁并上游修复的全过程，具备扎实的内核与性能调试细节，可迁移性强。
+原题：Patching the Linux kernel for 99% faster build cache initialization</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>Linux</category>
+      <category>性能优化</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+    <item>
+      <title>与 Nous Research 一起养育 Agent</title>
+      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
+      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以 Nous Research 的 Hermes Cloud 为例，深入讨论了 agent 常驻运行、休眠唤醒、多租户隔离与 gateway-gateway 等真实工程取舍，具有可迁移的架构经验。
+原题：Raising Agents With Nous Research</description>
+      <dc:creator>Fly.io</dc:creator>
+      <category>AI Agent</category>
+      <category>系统设计</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
+    </item>
+    <item>
+      <title>Inductive 如何在 Modal 上大规模运行快速、隔离的 FEP 模拟</title>
+      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
+      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
+原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI工程</category>
+      <category>Serverless</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
     <item>
       <title>隔离、观测与控制 AI Agent</title>
@@ -477,7 +585,7 @@
       <guid isPermaLink="true">https://computer.rip/2026-12-10-advent-10.html</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="zh-CN">文章深入记录了 AT&amp;T 微波中继站的历史、天线配置与网络路由，属于有技术细节的基础设施考察。
-原题：advent of places - AT&amp;T; searchlight</description>
+原题：advent of places - AT&amp;T searchlight</description>
       <dc:creator>J. B. Crawford</dc:creator>
       <category>网络与协议</category>
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>

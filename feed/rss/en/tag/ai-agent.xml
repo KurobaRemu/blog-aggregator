@@ -5,14 +5,97 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:54 GMT</pubDate>
+      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Closing the loop from AI insights to action with one semantic model</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:00 GMT</pubDate>
+      <description xml:lang="en">It offers a substantive engineering design for safely closing the loop from AI insights to actions, detailing how a shared semantic model can constrain inputs, declare impact, enforce deterministic rules, and support reversibility.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a concrete multi-agent architecture with ADK, A2A, and MCP, and explains the trade-offs among five MCP transport options under real production network boundaries such as VPCs, WAFs, and IAM.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Which ADK runtime control to choose and when</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It maps common production agent failure modes to deterministic ADK runtime controls, with concrete trade-offs and guidance on when each control should be skipped.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</title>
+      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains a concrete, verifiable OCI-based distribution and signing workflow for agent skills and plugins, with enough implementation detail to be useful for supply-chain security work.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Rethinking Claude Code best practices</title>
+      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering playbook on configuring long-running AI agent sessions, covering instruction hygiene, approval boundaries, verification, and multi-session orchestration.</description>
+      <dc:creator>claude.dev Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
+    </item>
     <item>
       <title>Protein binder design with Deep Agents and open-weight models</title>
       <link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link>
       <guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
-      <pubDate>Tue, 15 Dec 2026 21:09:23 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:03:27 GMT</pubDate>
       <description xml:lang="en">A detailed engineering account of running long-horizon autonomous agents with open-weight models for protein binder design, covering context management, sandboxed execution, state recovery, observability, and failure debugging across multiple targets.</description>
       <dc:creator>LangChain</dc:creator>
       <category>AI Agent</category>
@@ -21,6 +104,34 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Raising Agents With Nous Research</title>
+      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
+      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A concrete engineering case study of running always-on agents, covering sleep/wake orchestration, per-agent isolation, and the multi-tenant gateway design behind Hermes Cloud.</description>
+      <dc:creator>Fly.io</dc:creator>
+      <category>AI Agent</category>
+      <category>System Design</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
+    </item>
+    <item>
+      <title>Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</title>
+      <link>https://www.uber.com/us/en/blog/uber-swe-benchmark/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-swe-benchmark/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Uber details how it built a coding-agent benchmark from its own merged pull requests, covering task mining, sandboxed replay, grading, and cost-per-task measurement, with transferable lessons on model selection and cost trade-offs.</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
     </item>
     <item>
       <title>How EOS built an AI agent for field service</title>
@@ -91,6 +202,20 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>Making the web agent-native with WebMCP</title>
+      <link>https://vercel.com/blog/making-the-web-agent-native-with-webmcp</link>
+      <guid isPermaLink="true">https://vercel.com/blog/making-the-web-agent-native-with-webmcp</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering look at WebMCP&apos;s design trade-offs versus MCP, its benchmark results, and browser support status for agent-native web pages.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Frontend</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://vercel.com/atom">Vercel</source>
     </item>
     <item>
       <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
@@ -538,91 +663,6 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
-      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
-      <description xml:lang="en">Cloudflare details the engineering trade-offs behind turning a prompt-based security audit into a code-driven harness with per-unit reviewers, cross-unit passes, and evidence verification, offering transferable lessons in AI engineering and application security.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</title>
-      <link>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</link>
-      <guid isPermaLink="true">https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</guid>
-      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="en">Dropbox engineers detail the architecture of their internal AI agent platform Nova, covering isolated monorepo environments, deterministic-vs-model task division, PR-based review, and tying token spend to measurable engineering outcomes.</description>
-      <dc:creator>Dropbox Tech</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://dropbox.tech/feed">Dropbox Tech</source>
-    </item>
-    <item>
-      <title>Speck: We moved the agent, not the work</title>
-      <link>https://slack.engineering/speck-we-moved-the-agent-not-the-work/</link>
-      <guid isPermaLink="true">https://slack.engineering/speck-we-moved-the-agent-not-the-work/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:24:35 GMT</pubDate>
-      <description xml:lang="en">Slack engineers give a detailed account of iterating an internal coding agent through three architectures, including the limits of the sidecar pattern and the trade-offs behind building a custom harness.</description>
-      <dc:creator>Engineering at Slack</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://slack.engineering/feed/">Engineering at Slack</source>
-    </item>
-    <item>
-      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
-      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
-      <description xml:lang="en">It details an event-driven agent architecture with a separate runtime layer for triggers, scheduling, and channel delivery, offering transferable design trade-offs for building proactive agents.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>Event-Driven</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a concrete design for constraining AI agents to approved semantic-model metrics and dimensions, with version pinning and guardrails that generalize to other agent-on-data systems.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Spec-Driven Development With AI: A Hands-on OpenSpec Guide</title>
-      <link>https://realpython.com/sdd-openspec/</link>
-      <guid isPermaLink="true">https://realpython.com/sdd-openspec/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed hands-on guide to spec-driven development with AI coding agents, covering the OpenSpec workflow and when the trade-offs actually pay off.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

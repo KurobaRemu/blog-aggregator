@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/serverless.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>You can&apos;t leak an OIDC token your Worker never sees: OIDC bindings for Workers</title>
+      <link>https://blog.cloudflare.com/oidc-workers-bindings/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/oidc-workers-bindings/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the design trade-offs behind OIDC and federated credential bindings in the Workers runtime, comparing credential exposure across static keys, egress proxies, and standard OIDC with concrete AWS trust-policy and code examples.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Raising Agents With Nous Research</title>
+      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
+      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A concrete engineering case study of running always-on agents, covering sleep/wake orchestration, per-agent isolation, and the multi-tenant gateway design behind Hermes Cloud.</description>
+      <dc:creator>Fly.io</dc:creator>
+      <category>AI Agent</category>
+      <category>System Design</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
+    </item>
+    <item>
+      <title>How Inductive runs fast, isolated FEP simulations at scale on Modal</title>
+      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
+      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of running bursty, GPU-heavy FEP simulations with per-customer isolation, ephemeral containers, and right-sized elastic GPU scaling, backed by concrete benchmark results.</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Engineering</category>
+      <category>Serverless</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
     <item>
       <title>Hosting an AI Language Model Inside a 512MB Twilio Function</title>
       <link>https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function</link>
