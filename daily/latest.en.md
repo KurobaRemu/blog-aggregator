@@ -1,9 +1,25 @@
 # Engineering Blogs · Daily · 2026-12-17
 
-Generated: 2026-12-16T22:04:00Z (Asia/Shanghai 2026-12-17 06:04)
-Count: 8
-snapshot_id: 9cd8b9cf1dd8a4c8
+Generated: 2026-12-17T08:05:08Z (Asia/Shanghai 2026-12-17 16:05)
+Count: 10
+snapshot_id: ba91812c7c7d3b3c
 Editor notes are in English.
+
+## A Lean introduction to dependent types
+- Source: Eli Bendersky (Indie)
+- Time: 2026-12-17T01:56:00Z (Asia/Shanghai 2026-12-17 09:56)
+- Tags: Type Systems, Functional Programming
+- Domains: Languages & Systems
+- Link: https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/
+- Editor note: A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.
+
+## A Framework for Anonymizing Unstructured Data
+- Source: Engineering at Meta (Teams)
+- Time: 2026-12-17T00:30:37Z (Asia/Shanghai 2026-12-17 08:30)
+- Tags: Security, AI Engineering, Data Engineering
+- Domains: Data & Storage, AI & Machine Learning, Eng & Security
+- Link: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
+- Editor note: Meta's engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.
 
 ## Trusting the bytes: Automated formal verification at the machine code level
 - Source: Amazon Science (Teams)

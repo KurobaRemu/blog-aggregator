@@ -1,8 +1,26 @@
 # 工程博客聚合 · 日报 · 2026-12-17
 
-生成时间：2026-12-16T22:04:00Z（北京时间 2026-12-17 06:04）
-篇数：8
-snapshot_id：9cd8b9cf1dd8a4c8
+生成时间：2026-12-17T08:05:08Z（北京时间 2026-12-17 16:05）
+篇数：10
+snapshot_id：ba91812c7c7d3b3c
+
+## Lean 依赖类型简明入门
+- 来源：Eli Bendersky（个人博客）
+- 时间：2026-12-17T01:56:00Z（北京时间 2026-12-17 09:56）
+- 标签：类型系统, 函数式编程
+- 领域：编程语言与底层
+- 链接：https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/
+- 原题：A Lean introduction to dependent types
+- 编辑理由：文章以 zip 为例，清晰讲解了 Lean 4 依赖类型如何把长度编码进类型并在编译期检查，还对比了 Rust const generics 的局限，具有可迁移的类型系统与函数式编程洞见。
+
+## 非结构化数据匿名化框架
+- 来源：Engineering at Meta（公司团队）
+- 时间：2026-12-17T00:30:37Z（北京时间 2026-12-17 08:30）
+- 标签：安全, AI工程, 数据工程
+- 领域：数据与存储, AI 与机器学习, 工程效能与安全
+- 链接：https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
+- 原题：A Framework for Anonymizing Unstructured Data
+- 编辑理由：Meta 工程团队详细介绍了非结构化数据匿名化的六步框架，涵盖标识符检测、可识别性风险评估与残余风险度量，并讨论了实际部署中的取舍，具有可迁移的工程价值。
 
 ## 信任字节：机器码级别的自动化形式化验证
 - 来源：Amazon Science（公司团队）

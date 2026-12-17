@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A Framework for Anonymizing Unstructured Data</title>
+      <link>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:30:37 GMT</pubDate>
+      <description xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>Trusting the bytes: Automated formal verification at the machine code level</title>
       <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
@@ -1155,126 +1170,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Training the next Olmo with Google Cloud TPUs</title>
-      <link>https://allenai.org/blog/google-cloud-neurips</link>
-      <guid isPermaLink="true">https://allenai.org/blog/google-cloud-neurips</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">Ai2 gives a detailed engineering account of pretraining a 72.6B mixture-of-experts model on 3,072 TPU v4 chips, covering cross-framework training parity, MFU optimization, hybrid attention, and expert routing trade-offs.</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>MiniCPM-OCR Ships a Parser and a Model That Checks Its Work</title>
-      <link>https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss</guid>
-      <pubDate>Thu, 10 Dec 2026 07:33:20 GMT</pubDate>
-      <description xml:lang="en">It digs into MiniCPM-OCR&apos;s parser-plus-verifier design, the trust problem of fluent-but-wrong OCR output, and multi-benchmark trade-offs that transfer to real document pipelines.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Accelerating Color’s beta development with open models</title>
-      <link>https://huggingface.co/blog/color-speech</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/color-speech</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building a real-time speech pipeline with open models, including quantified endpointing trade-offs, latency and CPU savings, and the decision to drop a forked inference engine.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300</title>
-      <link>https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering deep dive into parallelism layouts, KV cache pooling, and kernel optimizations for serving a large MoE model, with concrete trade-off analysis transferable to other inference stacks.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass</title>
-      <link>https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering write-up on implementing single-forward self-speculative diffusion decoding in vLLM, covering attention-mask design, kernels, and measured throughput trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber</title>
-      <link>https://www.uber.com/us/en/blog/ai-vibe-coding/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/ai-vibe-coding/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Uber engineers detail the architecture of their internal AI app platform, covering MCP gateway design, agent skills, end-to-end verification, and custom versioning, offering transferable lessons for building AI-native internal tooling.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-    </item>
-    <item>
-      <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
-      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/evaleval-eu-ai-office</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It documents an open, standardized reporting schema and reproducible run details for EU AI Office harmful-manipulation evaluations, offering transferable practices for AI evaluation engineering.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>A Unified Framework for Probability Estimation of Data-Dependent Events</title>
-      <link>https://machinelearning.apple.com/research/unified-framework-probability-estimation</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/unified-framework-probability-estimation</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">An Apple research paper that unifies probability estimation for data-dependent events, with concrete estimators and VC-dimension and mutual-information error bounds relevant to adaptive data analysis and predictor error estimation.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>Machine Learning</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
-      <link>https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</link>
-      <guid isPermaLink="true">https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of using ontology modeling to ground an LLM agent in business data, with ablation results and a layered evaluation framework that generalize beyond search operations.</description>
-      <dc:creator>美团技术团队</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
     </item>
   </channel>
 </rss>

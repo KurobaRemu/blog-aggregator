@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -354,67 +354,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>测试无处不在的二进制格式，第 1 部分：zlib(s)</title>
-      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
-      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Project Zero 深入介绍用 LLM 智能体构建二进制格式合成器与中间语言模糊测试工具，并以 zlib 为例分析解压内部实现与未初始化内存泄露漏洞，工程细节与可迁移方法都很扎实。
-原题：Testing ubiquitous binary formats, Part 1: zlib(s)</description>
-      <dc:creator>Google Project Zero</dc:creator>
-      <category>安全</category>
-      <category>调试</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
-    </item>
-    <item>
-      <title>用开放模型加速 Color 的 beta 开发</title>
-      <link>https://huggingface.co/blog/color-speech</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/color-speech</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了基于开源语音模型构建实时语音管线的工程实践，包含端点检测模型替换的量化对比、延迟与 CPU 开销优化，以及推理引擎去 fork 化的取舍分析，属于有深度的 AI 工程实践。
-原题：Accelerating Color’s beta development with open models</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro：吞吐量最高达 GB300 的 8 倍</title>
-      <link>https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">vLLM 团队详细拆解了在 NVIDIA Vera Rubin 上服务 Kimi K3.1 Pro 的并行策略、KV 缓存与内核优化，包含大量可迁移的推理系统工程取舍细节。
-原题：Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>ZAYA1.5-8B-Diffusion 在 vLLM 上：一次前向完成草稿与验证</title>
-      <link>https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解 vLLM 中单次前向自推测扩散解码的注意力掩码设计、内核实现与吞吐收益，属于有取舍分析的 AI 工程细节。
-原题：ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
   </channel>
 </rss>

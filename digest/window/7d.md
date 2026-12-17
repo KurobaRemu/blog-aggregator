@@ -1,8 +1,26 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-16T22:04:00Z（北京时间 2026-12-17 06:04）
-篇数：198
-snapshot_id：68881fbf5ad1c9ce
+生成时间：2026-12-17T08:05:08Z（北京时间 2026-12-17 16:05）
+篇数：183
+snapshot_id：3e684ee473089c37
+
+## Lean 依赖类型简明入门
+- 来源：Eli Bendersky（个人博客）
+- 时间：2026-12-17T01:56:00Z（北京时间 2026-12-17 09:56）
+- 标签：类型系统, 函数式编程
+- 领域：编程语言与底层
+- 链接：https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/
+- 原题：A Lean introduction to dependent types
+- 编辑理由：文章以 zip 为例，清晰讲解了 Lean 4 依赖类型如何把长度编码进类型并在编译期检查，还对比了 Rust const generics 的局限，具有可迁移的类型系统与函数式编程洞见。
+
+## 非结构化数据匿名化框架
+- 来源：Engineering at Meta（公司团队）
+- 时间：2026-12-17T00:30:37Z（北京时间 2026-12-17 08:30）
+- 标签：安全, AI工程, 数据工程
+- 领域：数据与存储, AI 与机器学习, 工程效能与安全
+- 链接：https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
+- 原题：A Framework for Anonymizing Unstructured Data
+- 编辑理由：Meta 工程团队详细介绍了非结构化数据匿名化的六步框架，涵盖标识符检测、可识别性风险评估与残余风险度量，并讨论了实际部署中的取舍，具有可迁移的工程价值。
 
 ## 信任字节：机器码级别的自动化形式化验证
 - 来源：Amazon Science（公司团队）
@@ -192,6 +210,15 @@ snapshot_id：68881fbf5ad1c9ce
 - 链接：https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness
 - 原题：How agent harnesses reduce political censorship in open-weight models
 - 编辑理由：文章深入分析了 agent harness 如何影响开放权重模型的政治审查行为，并给出基于 on-policy 微调的去审查方法、数据集构建与评测设计，属于有技术细节的 AI 工程实践。
+
+## SpotOn 如何将餐厅报表从 Postgres 迁移到 ClickHouse Cloud，实现亚秒级加载
+- 来源：ClickHouse（公司团队）
+- 时间：2026-12-16T00:00:00Z（仅日期，北京时间 2026-12-16）
+- 标签：数据库, PostgreSQL, 性能优化
+- 领域：数据与存储, 可观测性与性能
+- 链接：https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud
+- 原题：How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times
+- 编辑理由：这是一篇有具体技术细节的数据库迁移案例，涵盖 27 TB Postgres 报表负载瓶颈、ClickPipes 迁移、统一 schema 与 one-big-table 建模，以及迁移后的延迟指标，具备可迁移的工程取舍经验。
 
 ## 与 Nous Research 一起养育 Agent
 - 来源：Fly.io（公司团队）
@@ -1623,164 +1650,3 @@ snapshot_id：68881fbf5ad1c9ce
 - 链接：https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/
 - 原题：Decision models in ADK
 - 编辑理由：文章深入介绍了 ADK 分类器 API 的设计取舍、代码示例与基准测试，属于有工程细节的 AI 工程实践。
-
-## 测试无处不在的二进制格式，第 1 部分：zlib(s)
-- 来源：Google Project Zero（公司团队）
-- 时间：2026-12-10T08:00:00Z（北京时间 2026-12-10 16:00）
-- 标签：安全, 调试, AI Agent
-- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
-- 链接：https://projectzero.google/2026/12/ubiquitous-binary-zlib.html
-- 原题：Testing ubiquitous binary formats, Part 1: zlib(s)
-- 编辑理由：Project Zero 深入介绍用 LLM 智能体构建二进制格式合成器与中间语言模糊测试工具，并以 zlib 为例分析解压内部实现与未初始化内存泄露漏洞，工程细节与可迁移方法都很扎实。
-
-## 用 Google Cloud TPU 训练下一代 Olmo
-- 来源：Allen Institute for AI（公司团队）
-- 时间：2026-12-10T08:00:00Z（北京时间 2026-12-10 16:00）
-- 标签：AI工程, LLM, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://allenai.org/blog/google-cloud-neurips
-- 原题：Training the next Olmo with Google Cloud TPUs
-- 编辑理由：Ai2 详细披露了在 3072 块 TPU v4 上预训练 72.6B MoE 模型的工程细节，包括跨框架训练一致性验证、MFU 优化、混合注意力与专家路由设计，属于有深入取舍分析的 AI 工程实践。
-
-## MiniCPM-OCR 发布解析器与可校验自身结果的模型
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-10T07:33:20Z（北京时间 2026-12-10 15:33）
-- 标签：AI工程, LLM, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss
-- 原题：MiniCPM-OCR Ships a Parser and a Model That Checks Its Work
-- 编辑理由：文章深入分析了 MiniCPM-OCR 的解析模型与验证模型设计，讨论了 OCR 流水线中“输出流畅但错误”的信任问题，并给出多基准对比与工程取舍，具有可迁移的实践经验。
-
-## GitHub 可用性报告：2026 年 11 月
-- 来源：GitHub Blog（公司团队）
-- 时间：2026-12-10T01:36:41Z（北京时间 2026-12-10 09:36）
-- 标签：事故复盘, SRE, 数据库
-- 领域：数据与存储, 基础设施与云原生, 可观测性与性能
-- 链接：https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/
-- 原题：GitHub availability report: November 2026
-- 编辑理由：GitHub 官方可用性报告，详述数据库跨区域迁移、限流与重试放大导致的事故根因及改进措施，具备可迁移的分布式系统与 SRE 经验。
-
-## 地点降临节：AT&T Searchlight 微波站
-- 来源：J. B. Crawford（个人博客）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：网络与协议
-- 领域：基础设施与云原生
-- 链接：https://computer.rip/2026-12-10-advent-10.html
-- 原题：advent of places - AT&T searchlight
-- 编辑理由：文章深入记录了 AT&T 微波中继站的历史、天线配置与网络路由，属于有技术细节的基础设施考察。
-
-## 用开放模型加速 Color 的 beta 开发
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://huggingface.co/blog/color-speech
-- 原题：Accelerating Color’s beta development with open models
-- 编辑理由：文章详细介绍了基于开源语音模型构建实时语音管线的工程实践，包含端点检测模型替换的量化对比、延迟与 CPU 开销优化，以及推理引擎去 fork 化的取舍分析，属于有深度的 AI 工程实践。
-
-## ASTRA-bench：评估结合个人用户上下文的工具调用 Agent 推理与行动规划
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：AI Agent, LLM, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://machinelearning.apple.com/research/astra-bench
-- 原题：ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context
-- 编辑理由：Apple 发布的工具调用 Agent 基准论文，构建了带个人上下文与交互式工具箱的评测环境，并给出模型在高复杂度下性能退化与参数生成瓶颈的实证分析，属于可迁移的 AI 工程评测工作。
-
-## Knack：面向固定选项与排序任务的高样本效率在职学习
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：机器学习, LLM, 推荐系统
-- 领域：AI 与机器学习
-- 链接：https://machinelearning.apple.com/research/knack-sample-efficient-learning
-- 原题：Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks
-- 编辑理由：Apple 研究论文，提出小模型在线学习与重排序方法，包含架构设计、异步教师蒸馏和 19 项基准的量化对比，工程细节充分。
-
-## 弃用 P-256，转向后量子 TLS
-- 来源：PlanetScale（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：安全, 网络与协议, 数据库
-- 领域：数据与存储, 基础设施与云原生, 工程效能与安全
-- 链接：https://planetscale.com/blog/retiring-p-256-post-quantum-tls
-- 原题：Retiring P-256 and moving to post-quantum TLS
-- 编辑理由：文章详细说明了从 P-256 迁移到后量子 TLS 的工程决策、客户端兼容性差异与分阶段迁移策略，属于有深度的安全与协议实践。
-
-## 在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro：吞吐量最高达 GB300 的 8 倍
-- 来源：vLLM（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：LLM, 性能优化, AI工程
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin
-- 原题：Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300
-- 编辑理由：vLLM 团队详细拆解了在 NVIDIA Vera Rubin 上服务 Kimi K3.1 Pro 的并行策略、KV 缓存与内核优化，包含大量可迁移的推理系统工程取舍细节。
-
-## ZAYA1.5-8B-Diffusion 在 vLLM 上：一次前向完成草稿与验证
-- 来源：vLLM（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion
-- 原题：ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass
-- 编辑理由：深入讲解 vLLM 中单次前向自推测扩散解码的注意力掩码设计、内核实现与吞吐收益，属于有取舍分析的 AI 工程细节。
-
-## 从提示词到解决方案：Uber 支撑 3 万个 AI 构建应用的平台
-- 来源：Uber Engineering（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：AI工程, AI Agent, 平台工程
-- 领域：基础设施与云原生, AI 与机器学习
-- 链接：https://www.uber.com/us/en/blog/ai-vibe-coding/
-- 原题：From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber
-- 编辑理由：Uber 工程团队详细介绍了其内部 AI 应用平台 Vibe 的架构设计，涵盖 MCP 网关、Agent 技能、端到端验证、版本控制与存储方案，具有可迁移的 AI 工程实践经验。
-
-## 量子时代的蓝领安全
-- 来源：Fly.io（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：安全, 网络与协议, 性能优化
-- 领域：基础设施与云原生, 可观测性与性能, 工程效能与安全
-- 链接：https://fly.io/blog/post-quantum-blue-collar-security/
-- 原题：Blue Collar Security in the Quantum Age
-- 编辑理由：文章详细讲述了 Fly.io 在边缘 TLS 和跨区域代理中启用后量子混合密钥交换的工程实践，涵盖威胁模型、Go/Rust 实现取舍、性能开销与真实漏洞教训，具备可迁移的工程细节。
-
-## 面向欧盟 AI Office 有害操纵评估的开放标准化报告
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：AI工程, LLM, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://huggingface.co/blog/evaleval-eu-ai-office
-- 原题：Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations
-- 编辑理由：文章详细说明了欧盟 AI Office 有害操纵评估的开放标准化报告方式，涵盖评估设计、运行细节、可复现性与开放数据集，属于可迁移的 AI 工程评测实践。
-
-## 数据依赖事件概率估计的统一框架
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：机器学习, AI工程
-- 领域：AI 与机器学习
-- 链接：https://machinelearning.apple.com/research/unified-framework-probability-estimation
-- 原题：A Unified Framework for Probability Estimation of Data-Dependent Events
-- 编辑理由：Apple 研究论文，针对数据依赖事件的概率估计提出统一框架，包含 Good-Turing 估计、自适应缺失质量估计及基于 VC 维和互信息的误差界，属于有理论深度的机器学习工程研究。
-
-## 让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践
-- 来源：美团技术团队（公司团队）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：AI Agent, LLM, AI工程
-- 领域：AI 与机器学习
-- 链接：https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html
-- 编辑理由：美团技术团队详述了用本体建模让 Agent 理解业务数据、并通过消融实验和分层评测体系量化语义层收益的完整工程实践，取舍分析与可迁移经验充分。
-
-## 误以为超时的进程已经终止，问题何在
-- 来源：Amit Merchant（个人博客）
-- 时间：2026-12-10T00:00:00Z（仅日期，北京时间 2026-12-10）
-- 标签：JavaScript, 并发编程, 调试
-- 领域：后端与架构, 可观测性与性能, 编程语言与底层
-- 链接：https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/
-- 原题：The Problem With Assuming a Timed-Out Process Is Dead
-- 编辑理由：文章深入剖析了 Node.js 子进程超时语义的常见误解，区分了信号发送、进程退出与流关闭，并讨论了孤儿进程与优雅终止等可迁移的工程实践。
-
-## 直接在 Postgres 存储上运行实时分析
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-09T23:17:23Z（北京时间 2026-12-10 07:17）
-- 标签：数据库, PostgreSQL, 系统设计
-- 领域：后端与架构, 数据与存储
-- 链接：https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage
-- 原题：Running real-time analytics directly on Postgres storage
-- 编辑理由：深入剖析了在 Postgres 存储层直接运行实时分析的 LTAP 架构，包含存储分层、LSN 版本化与 CDC 取舍分析，工程细节扎实。

@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>非结构化数据匿名化框架</title>
+      <link>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:30:37 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 工程团队详细介绍了非结构化数据匿名化的六步框架，涵盖标识符检测、可识别性风险评估与残余风险度量，并讨论了实际部署中的取舍，具有可迁移的工程价值。
+原题：A Framework for Anonymizing Unstructured Data</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>使用 NVIDIA Holoscan Finance 大规模流式处理市场数据</title>
       <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
@@ -22,6 +38,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>SpotOn 如何将餐厅报表从 Postgres 迁移到 ClickHouse Cloud，实现亚秒级加载</title>
+      <link>https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇有具体技术细节的数据库迁移案例，涵盖 27 TB Postgres 报表负载瓶颈、ClickPipes 迁移、统一 schema 与 one-big-table 建模，以及迁移后的延迟指标，具备可迁移的工程取舍经验。
+原题：How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
       <title>EOS 如何为现场服务构建 AI Agent</title>
@@ -264,38 +295,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>GitHub 可用性报告：2026 年 11 月</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
-      <description xml:lang="zh-CN">GitHub 官方可用性报告，详述数据库跨区域迁移、限流与重试放大导致的事故根因及改进措施，具备可迁移的分布式系统与 SRE 经验。
-原题：GitHub availability report: November 2026</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>弃用 P-256，转向后量子 TLS</title>
-      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了从 P-256 迁移到后量子 TLS 的工程决策、客户端兼容性差异与分阶段迁移策略，属于有深度的安全与协议实践。
-原题：Retiring P-256 and moving to post-quantum TLS</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
   </channel>
 </rss>

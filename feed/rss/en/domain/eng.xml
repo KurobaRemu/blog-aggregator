@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A Framework for Anonymizing Unstructured Data</title>
+      <link>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:30:37 GMT</pubDate>
+      <description xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>Trusting the bytes: Automated formal verification at the machine code level</title>
       <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
@@ -938,79 +953,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Testing ubiquitous binary formats, Part 1: zlib(s)</title>
-      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
-      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building LLM-agent-driven synthesizers and IL-based fuzzers for binary formats, with a deep dive into zlib inflate internals and a newly found uninitialized-memory disclosure.</description>
-      <dc:creator>Google Project Zero</dc:creator>
-      <category>Security</category>
-      <category>Debugging</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
-    </item>
-    <item>
-      <title>ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context</title>
-      <link>https://machinelearning.apple.com/research/astra-bench</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/astra-bench</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Apple&apos;s ASTRA-bench paper introduces a context-rich, interactive benchmark for tool-use agents and reports concrete failure modes and bottlenecks in state-of-the-art models, offering transferable insight for AI agent engineering.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Retiring P-256 and moving to post-quantum TLS</title>
-      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of retiring P-256 and adopting post-quantum TLS, covering client compatibility trade-offs and a phased migration plan.</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>Blue Collar Security in the Quantum Age</title>
-      <link>https://fly.io/blog/post-quantum-blue-collar-security/</link>
-      <guid isPermaLink="true">https://fly.io/blog/post-quantum-blue-collar-security/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of rolling out post-quantum hybrid key exchange at the edge and between proxies, covering threat modeling, Go/Rust implementation trade-offs, performance costs, and real-world vulnerability lessons.</description>
-      <dc:creator>Fly.io</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
-    </item>
-    <item>
-      <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
-      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/evaleval-eu-ai-office</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It documents an open, standardized reporting schema and reproducible run details for EU AI Office harmful-manipulation evaluations, offering transferable practices for AI evaluation engineering.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

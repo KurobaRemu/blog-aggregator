@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/databases.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -20,6 +20,21 @@
       <category>性能优化</category>
       <category>分布式系统</category>
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>SpotOn 如何将餐厅报表从 Postgres 迁移到 ClickHouse Cloud，实现亚秒级加载</title>
+      <link>https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇有具体技术细节的数据库迁移案例，涵盖 27 TB Postgres 报表负载瓶颈、ClickPipes 迁移、统一 schema 与 one-big-table 建模，以及迁移后的延迟指标，具备可迁移的工程取舍经验。
+原题：How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>性能优化</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
@@ -190,53 +205,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>GitHub 可用性报告：2026 年 11 月</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
-      <description xml:lang="zh-CN">GitHub 官方可用性报告，详述数据库跨区域迁移、限流与重试放大导致的事故根因及改进措施，具备可迁移的分布式系统与 SRE 经验。
-原题：GitHub availability report: November 2026</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>弃用 P-256，转向后量子 TLS</title>
-      <link>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/retiring-p-256-post-quantum-tls</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了从 P-256 迁移到后量子 TLS 的工程决策、客户端兼容性差异与分阶段迁移策略，属于有深度的安全与协议实践。
-原题：Retiring P-256 and moving to post-quantum TLS</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>直接在 Postgres 存储上运行实时分析</title>
-      <link>https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</guid>
-      <pubDate>Wed, 09 Dec 2026 23:17:23 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析了在 Postgres 存储层直接运行实时分析的 LTAP 架构，包含存储分层、LSN 版本化与 CDC 取舍分析，工程细节扎实。
-原题：Running real-time analytics directly on Postgres storage</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

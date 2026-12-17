@@ -4,9 +4,38 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-16T22:04:00Z</updated>
+  <updated>2026-12-17T08:05:08Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>A Lean introduction to dependent types</title>
+    <link href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/" rel="alternate" type="text/html"/>
+    <id>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</id>
+    <published>2026-12-17T01:56:00Z</published>
+    <updated>2026-12-17T01:56:00Z</updated>
+    <summary xml:lang="en">A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.</summary>
+    <content type="text" xml:lang="en">A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.</content>
+    <author><name>Eli Bendersky</name><uri>http://eli.thegreenplace.net/</uri></author>
+    <category term="Type Systems"/>
+    <category term="Functional Programming"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>A Framework for Anonymizing Unstructured Data</title>
+    <link href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/" rel="alternate" type="text/html"/>
+    <id>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</id>
+    <published>2026-12-17T00:30:37Z</published>
+    <updated>2026-12-17T00:30:37Z</updated>
+    <summary xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</summary>
+    <content type="text" xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</content>
+    <author><name>Engineering at Meta</name><uri>https://engineering.fb.com/</uri></author>
+    <category term="Security"/>
+    <category term="AI Engineering"/>
+    <category term="Data Engineering"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Trusting the bytes: Automated formal verification at the machine code level</title>
     <link href="https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level" rel="alternate" type="text/html"/>
@@ -323,6 +352,21 @@
     <category term="LLM"/>
     <category term="Machine Learning"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times</title>
+    <link href="https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud" rel="alternate" type="text/html"/>
+    <id>https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed migration case study covering a 27 TB Postgres reporting bottleneck, ClickPipes-based migration, unified schema design, and measured latency improvements.</summary>
+    <content type="text" xml:lang="en">A detailed migration case study covering a 27 TB Postgres reporting bottleneck, ClickPipes-based migration, unified schema design, and measured latency improvements.</content>
+    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
+    <category term="Databases"/>
+    <category term="PostgreSQL"/>
+    <category term="Performance"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Raising Agents With Nous Research</title>
@@ -2694,271 +2738,5 @@
     <category term="AI Agent"/>
     <category term="LLM"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Testing ubiquitous binary formats, Part 1: zlib(s)</title>
-    <link href="https://projectzero.google/2026/12/ubiquitous-binary-zlib.html" rel="alternate" type="text/html"/>
-    <id>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</id>
-    <published>2026-12-10T08:00:00Z</published>
-    <updated>2026-12-10T08:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of building LLM-agent-driven synthesizers and IL-based fuzzers for binary formats, with a deep dive into zlib inflate internals and a newly found uninitialized-memory disclosure.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of building LLM-agent-driven synthesizers and IL-based fuzzers for binary formats, with a deep dive into zlib inflate internals and a newly found uninitialized-memory disclosure.</content>
-    <author><name>Google Project Zero</name><uri>https://projectzero.google/</uri></author>
-    <category term="Security"/>
-    <category term="Debugging"/>
-    <category term="AI Agent"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Training the next Olmo with Google Cloud TPUs</title>
-    <link href="https://allenai.org/blog/google-cloud-neurips" rel="alternate" type="text/html"/>
-    <id>https://allenai.org/blog/google-cloud-neurips</id>
-    <published>2026-12-10T08:00:00Z</published>
-    <updated>2026-12-10T08:00:00Z</updated>
-    <summary xml:lang="en">Ai2 gives a detailed engineering account of pretraining a 72.6B mixture-of-experts model on 3,072 TPU v4 chips, covering cross-framework training parity, MFU optimization, hybrid attention, and expert routing trade-offs.</summary>
-    <content type="text" xml:lang="en">Ai2 gives a detailed engineering account of pretraining a 72.6B mixture-of-experts model on 3,072 TPU v4 chips, covering cross-framework training parity, MFU optimization, hybrid attention, and expert routing trade-offs.</content>
-    <author><name>Allen Institute for AI</name><uri>https://allenai.org/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Machine Learning"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>MiniCPM-OCR Ships a Parser and a Model That Checks Its Work</title>
-    <link href="https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss</id>
-    <published>2026-12-10T07:33:20Z</published>
-    <updated>2026-12-10T07:33:20Z</updated>
-    <summary xml:lang="en">It digs into MiniCPM-OCR&apos;s parser-plus-verifier design, the trust problem of fluent-but-wrong OCR output, and multi-benchmark trade-offs that transfer to real document pipelines.</summary>
-    <content type="text" xml:lang="en">It digs into MiniCPM-OCR&apos;s parser-plus-verifier design, the trust problem of fluent-but-wrong OCR output, and multi-benchmark trade-offs that transfer to real document pipelines.</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Machine Learning"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>GitHub availability report: November 2026</title>
-    <link href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/" rel="alternate" type="text/html"/>
-    <id>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</id>
-    <published>2026-12-10T01:36:41Z</published>
-    <updated>2026-12-10T01:36:41Z</updated>
-    <summary xml:lang="en">A detailed GitHub availability report covering a multi-region database migration and a rate-limit/retry amplification incident, with concrete root causes and remediation lessons for distributed systems and SRE teams.</summary>
-    <content type="text" xml:lang="en">A detailed GitHub availability report covering a multi-region database migration and a rate-limit/retry amplification incident, with concrete root causes and remediation lessons for distributed systems and SRE teams.</content>
-    <author><name>GitHub Blog</name><uri>https://github.com/blog/category/engineering</uri></author>
-    <category term="Incident Review"/>
-    <category term="SRE"/>
-    <category term="Databases"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>advent of places - AT&amp;T searchlight</title>
-    <link href="https://computer.rip/2026-12-10-advent-10.html" rel="alternate" type="text/html"/>
-    <id>https://computer.rip/2026-12-10-advent-10.html</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed field study of an AT&amp;T microwave relay station, covering its route history, antenna configuration, and network role.</summary>
-    <content type="text" xml:lang="en">A detailed field study of an AT&amp;T microwave relay station, covering its route history, antenna configuration, and network role.</content>
-    <author><name>J. B. Crawford</name><uri>https://computer.rip/</uri></author>
-    <category term="Networking"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Accelerating Color’s beta development with open models</title>
-    <link href="https://huggingface.co/blog/color-speech" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/color-speech</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of building a real-time speech pipeline with open models, including quantified endpointing trade-offs, latency and CPU savings, and the decision to drop a forked inference engine.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of building a real-time speech pipeline with open models, including quantified endpointing trade-offs, latency and CPU savings, and the decision to drop a forked inference engine.</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context</title>
-    <link href="https://machinelearning.apple.com/research/astra-bench" rel="alternate" type="text/html"/>
-    <id>https://machinelearning.apple.com/research/astra-bench</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">Apple&apos;s ASTRA-bench paper introduces a context-rich, interactive benchmark for tool-use agents and reports concrete failure modes and bottlenecks in state-of-the-art models, offering transferable insight for AI agent engineering.</summary>
-    <content type="text" xml:lang="en">Apple&apos;s ASTRA-bench paper introduces a context-rich, interactive benchmark for tool-use agents and reports concrete failure modes and bottlenecks in state-of-the-art models, offering transferable insight for AI agent engineering.</content>
-    <author><name>Apple Machine Learning Research</name><uri>https://machinelearning.apple.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="Testing"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks</title>
-    <link href="https://machinelearning.apple.com/research/knack-sample-efficient-learning" rel="alternate" type="text/html"/>
-    <id>https://machinelearning.apple.com/research/knack-sample-efficient-learning</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">An Apple research paper detailing a sample-efficient online learning and reranking architecture for small models, with concrete design choices and benchmark comparisons.</summary>
-    <content type="text" xml:lang="en">An Apple research paper detailing a sample-efficient online learning and reranking architecture for small models, with concrete design choices and benchmark comparisons.</content>
-    <author><name>Apple Machine Learning Research</name><uri>https://machinelearning.apple.com/</uri></author>
-    <category term="Machine Learning"/>
-    <category term="LLM"/>
-    <category term="Recommendations"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Retiring P-256 and moving to post-quantum TLS</title>
-    <link href="https://planetscale.com/blog/retiring-p-256-post-quantum-tls" rel="alternate" type="text/html"/>
-    <id>https://planetscale.com/blog/retiring-p-256-post-quantum-tls</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of retiring P-256 and adopting post-quantum TLS, covering client compatibility trade-offs and a phased migration plan.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of retiring P-256 and adopting post-quantum TLS, covering client compatibility trade-offs and a phased migration plan.</content>
-    <author><name>PlanetScale</name><uri>https://planetscale.com/</uri></author>
-    <category term="Security"/>
-    <category term="Networking"/>
-    <category term="Databases"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300</title>
-    <link href="https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering deep dive into parallelism layouts, KV cache pooling, and kernel optimizations for serving a large MoE model, with concrete trade-off analysis transferable to other inference stacks.</summary>
-    <content type="text" xml:lang="en">A detailed engineering deep dive into parallelism layouts, KV cache pooling, and kernel optimizations for serving a large MoE model, with concrete trade-off analysis transferable to other inference stacks.</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="LLM"/>
-    <category term="Performance"/>
-    <category term="AI Engineering"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass</title>
-    <link href="https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering write-up on implementing single-forward self-speculative diffusion decoding in vLLM, covering attention-mask design, kernels, and measured throughput trade-offs.</summary>
-    <content type="text" xml:lang="en">A detailed engineering write-up on implementing single-forward self-speculative diffusion decoding in vLLM, covering attention-mask design, kernels, and measured throughput trade-offs.</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber</title>
-    <link href="https://www.uber.com/us/en/blog/ai-vibe-coding/" rel="alternate" type="text/html"/>
-    <id>https://www.uber.com/us/en/blog/ai-vibe-coding/</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">Uber engineers detail the architecture of their internal AI app platform, covering MCP gateway design, agent skills, end-to-end verification, and custom versioning, offering transferable lessons for building AI-native internal tooling.</summary>
-    <content type="text" xml:lang="en">Uber engineers detail the architecture of their internal AI app platform, covering MCP gateway design, agent skills, end-to-end verification, and custom versioning, offering transferable lessons for building AI-native internal tooling.</content>
-    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="Platform Engineering"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Blue Collar Security in the Quantum Age</title>
-    <link href="https://fly.io/blog/post-quantum-blue-collar-security/" rel="alternate" type="text/html"/>
-    <id>https://fly.io/blog/post-quantum-blue-collar-security/</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of rolling out post-quantum hybrid key exchange at the edge and between proxies, covering threat modeling, Go/Rust implementation trade-offs, performance costs, and real-world vulnerability lessons.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of rolling out post-quantum hybrid key exchange at the edge and between proxies, covering threat modeling, Go/Rust implementation trade-offs, performance costs, and real-world vulnerability lessons.</content>
-    <author><name>Fly.io</name><uri>https://fly.io/</uri></author>
-    <category term="Security"/>
-    <category term="Networking"/>
-    <category term="Performance"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
-    <link href="https://huggingface.co/blog/evaleval-eu-ai-office" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/evaleval-eu-ai-office</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">It documents an open, standardized reporting schema and reproducible run details for EU AI Office harmful-manipulation evaluations, offering transferable practices for AI evaluation engineering.</summary>
-    <content type="text" xml:lang="en">It documents an open, standardized reporting schema and reproducible run details for EU AI Office harmful-manipulation evaluations, offering transferable practices for AI evaluation engineering.</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Testing"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>A Unified Framework for Probability Estimation of Data-Dependent Events</title>
-    <link href="https://machinelearning.apple.com/research/unified-framework-probability-estimation" rel="alternate" type="text/html"/>
-    <id>https://machinelearning.apple.com/research/unified-framework-probability-estimation</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">An Apple research paper that unifies probability estimation for data-dependent events, with concrete estimators and VC-dimension and mutual-information error bounds relevant to adaptive data analysis and predictor error estimation.</summary>
-    <content type="text" xml:lang="en">An Apple research paper that unifies probability estimation for data-dependent events, with concrete estimators and VC-dimension and mutual-information error bounds relevant to adaptive data analysis and predictor error estimation.</content>
-    <author><name>Apple Machine Learning Research</name><uri>https://machinelearning.apple.com/</uri></author>
-    <category term="Machine Learning"/>
-    <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
-    <link href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html" rel="alternate" type="text/html"/>
-    <id>https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of using ontology modeling to ground an LLM agent in business data, with ablation results and a layered evaluation framework that generalize beyond search operations.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of using ontology modeling to ground an LLM agent in business data, with ablation results and a layered evaluation framework that generalize beyond search operations.</content>
-    <author><name>美团技术团队</name><uri>https://tech.meituan.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>The Problem With Assuming a Timed-Out Process Is Dead</title>
-    <link href="https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/" rel="alternate" type="text/html"/>
-    <id>https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary xml:lang="en">It clarifies a subtle but widely misunderstood aspect of Node.js subprocess timeouts, distinguishing signal delivery from actual process exit and covering orphaned processes and graceful termination.</summary>
-    <content type="text" xml:lang="en">It clarifies a subtle but widely misunderstood aspect of Node.js subprocess timeouts, distinguishing signal delivery from actual process exit and covering orphaned processes and graceful termination.</content>
-    <author><name>Amit Merchant</name><uri>https://www.amitmerchant.com/</uri></author>
-    <category term="JavaScript"/>
-    <category term="Concurrency"/>
-    <category term="Debugging"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Running real-time analytics directly on Postgres storage</title>
-    <link href="https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage</id>
-    <published>2026-12-09T23:17:23Z</published>
-    <updated>2026-12-09T23:17:23Z</updated>
-    <summary xml:lang="en">A detailed architecture deep dive into running real-time analytics directly on Postgres storage, covering storage tiering, LSN versioning, and the tradeoffs against CDC pipelines.</summary>
-    <content type="text" xml:lang="en">A detailed architecture deep dive into running real-time analytics directly on Postgres storage, covering storage tiering, LSN versioning, and the tradeoffs against CDC pipelines.</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="Databases"/>
-    <category term="PostgreSQL"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

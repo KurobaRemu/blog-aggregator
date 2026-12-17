@@ -1,9 +1,25 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-16T22:04:00Z (Asia/Shanghai 2026-12-17 06:04)
-Count: 198
-snapshot_id: 68881fbf5ad1c9ce
+Generated: 2026-12-17T08:05:08Z (Asia/Shanghai 2026-12-17 16:05)
+Count: 183
+snapshot_id: 3e684ee473089c37
 Editor notes are in English.
+
+## A Lean introduction to dependent types
+- Source: Eli Bendersky (Indie)
+- Time: 2026-12-17T01:56:00Z (Asia/Shanghai 2026-12-17 09:56)
+- Tags: Type Systems, Functional Programming
+- Domains: Languages & Systems
+- Link: https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/
+- Editor note: A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.
+
+## A Framework for Anonymizing Unstructured Data
+- Source: Engineering at Meta (Teams)
+- Time: 2026-12-17T00:30:37Z (Asia/Shanghai 2026-12-17 08:30)
+- Tags: Security, AI Engineering, Data Engineering
+- Domains: Data & Storage, AI & Machine Learning, Eng & Security
+- Link: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
+- Editor note: Meta's engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.
 
 ## Trusting the bytes: Automated formal verification at the machine code level
 - Source: Amazon Science (Teams)
@@ -172,6 +188,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness
 - Editor note: It provides a detailed engineering account of how agent harnesses affect political censorship in open-weight models, including an on-policy fine-tuning approach, dataset construction, and evaluation design.
+
+## How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times
+- Source: ClickHouse (Teams)
+- Time: 2026-12-16T00:00:00Z (date only, Asia/Shanghai 2026-12-16)
+- Tags: Databases, PostgreSQL, Performance
+- Domains: Data & Storage, Observability & Perf
+- Link: https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud
+- Editor note: A detailed migration case study covering a 27 TB Postgres reporting bottleneck, ClickPipes-based migration, unified schema design, and measured latency improvements.
 
 ## Raising Agents With Nous Research
 - Source: Fly.io (Teams)
@@ -1444,147 +1468,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/
 - Editor note: It explains the design trade-offs, code patterns, and benchmarks behind ADK's classifier API for making fast, low-cost agent decisions without full LLM calls.
-
-## Testing ubiquitous binary formats, Part 1: zlib(s)
-- Source: Google Project Zero (Teams)
-- Time: 2026-12-10T08:00:00Z (Asia/Shanghai 2026-12-10 16:00)
-- Tags: Security, Debugging, AI Agent
-- Domains: Observability & Perf, AI & Machine Learning, Eng & Security
-- Link: https://projectzero.google/2026/12/ubiquitous-binary-zlib.html
-- Editor note: A detailed engineering account of building LLM-agent-driven synthesizers and IL-based fuzzers for binary formats, with a deep dive into zlib inflate internals and a newly found uninitialized-memory disclosure.
-
-## Training the next Olmo with Google Cloud TPUs
-- Source: Allen Institute for AI (Teams)
-- Time: 2026-12-10T08:00:00Z (Asia/Shanghai 2026-12-10 16:00)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://allenai.org/blog/google-cloud-neurips
-- Editor note: Ai2 gives a detailed engineering account of pretraining a 72.6B mixture-of-experts model on 3,072 TPU v4 chips, covering cross-framework training parity, MFU optimization, hybrid attention, and expert routing trade-offs.
-
-## MiniCPM-OCR Ships a Parser and a Model That Checks Its Work
-- Source: SitePoint (Teams)
-- Time: 2026-12-10T07:33:20Z (Asia/Shanghai 2026-12-10 15:33)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss
-- Editor note: It digs into MiniCPM-OCR's parser-plus-verifier design, the trust problem of fluent-but-wrong OCR output, and multi-benchmark trade-offs that transfer to real document pipelines.
-
-## GitHub availability report: November 2026
-- Source: GitHub Blog (Teams)
-- Time: 2026-12-10T01:36:41Z (Asia/Shanghai 2026-12-10 09:36)
-- Tags: Incident Review, SRE, Databases
-- Domains: Data & Storage, Infra & Cloud Native, Observability & Perf
-- Link: https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/
-- Editor note: A detailed GitHub availability report covering a multi-region database migration and a rate-limit/retry amplification incident, with concrete root causes and remediation lessons for distributed systems and SRE teams.
-
-## advent of places - AT&T searchlight
-- Source: J. B. Crawford (Indie)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: Networking
-- Domains: Infra & Cloud Native
-- Link: https://computer.rip/2026-12-10-advent-10.html
-- Editor note: A detailed field study of an AT&T microwave relay station, covering its route history, antenna configuration, and network role.
-
-## Accelerating Color’s beta development with open models
-- Source: Hugging Face (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://huggingface.co/blog/color-speech
-- Editor note: A detailed engineering account of building a real-time speech pipeline with open models, including quantified endpointing trade-offs, latency and CPU savings, and the decision to drop a forked inference engine.
-
-## ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: AI Agent, LLM, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://machinelearning.apple.com/research/astra-bench
-- Editor note: Apple's ASTRA-bench paper introduces a context-rich, interactive benchmark for tool-use agents and reports concrete failure modes and bottlenecks in state-of-the-art models, offering transferable insight for AI agent engineering.
-
-## Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: Machine Learning, LLM, Recommendations
-- Domains: AI & Machine Learning
-- Link: https://machinelearning.apple.com/research/knack-sample-efficient-learning
-- Editor note: An Apple research paper detailing a sample-efficient online learning and reranking architecture for small models, with concrete design choices and benchmark comparisons.
-
-## Retiring P-256 and moving to post-quantum TLS
-- Source: PlanetScale (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: Security, Networking, Databases
-- Domains: Data & Storage, Infra & Cloud Native, Eng & Security
-- Link: https://planetscale.com/blog/retiring-p-256-post-quantum-tls
-- Editor note: A detailed engineering account of retiring P-256 and adopting post-quantum TLS, covering client compatibility trade-offs and a phased migration plan.
-
-## Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300
-- Source: vLLM (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: LLM, Performance, AI Engineering
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin
-- Editor note: A detailed engineering deep dive into parallelism layouts, KV cache pooling, and kernel optimizations for serving a large MoE model, with concrete trade-off analysis transferable to other inference stacks.
-
-## ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass
-- Source: vLLM (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion
-- Editor note: A detailed engineering write-up on implementing single-forward self-speculative diffusion decoding in vLLM, covering attention-mask design, kernels, and measured throughput trade-offs.
-
-## From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber
-- Source: Uber Engineering (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: AI Engineering, AI Agent, Platform Engineering
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://www.uber.com/us/en/blog/ai-vibe-coding/
-- Editor note: Uber engineers detail the architecture of their internal AI app platform, covering MCP gateway design, agent skills, end-to-end verification, and custom versioning, offering transferable lessons for building AI-native internal tooling.
-
-## Blue Collar Security in the Quantum Age
-- Source: Fly.io (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: Security, Networking, Performance
-- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
-- Link: https://fly.io/blog/post-quantum-blue-collar-security/
-- Editor note: A detailed engineering account of rolling out post-quantum hybrid key exchange at the edge and between proxies, covering threat modeling, Go/Rust implementation trade-offs, performance costs, and real-world vulnerability lessons.
-
-## Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations
-- Source: Hugging Face (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: AI Engineering, LLM, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://huggingface.co/blog/evaleval-eu-ai-office
-- Editor note: It documents an open, standardized reporting schema and reproducible run details for EU AI Office harmful-manipulation evaluations, offering transferable practices for AI evaluation engineering.
-
-## A Unified Framework for Probability Estimation of Data-Dependent Events
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: Machine Learning, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://machinelearning.apple.com/research/unified-framework-probability-estimation
-- Editor note: An Apple research paper that unifies probability estimation for data-dependent events, with concrete estimators and VC-dimension and mutual-information error bounds relevant to adaptive data analysis and predictor error estimation.
-
-## 让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践
-- Source: 美团技术团队 (Teams)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: AI Agent, LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html
-- Editor note: A detailed engineering account of using ontology modeling to ground an LLM agent in business data, with ablation results and a layered evaluation framework that generalize beyond search operations.
-
-## The Problem With Assuming a Timed-Out Process Is Dead
-- Source: Amit Merchant (Indie)
-- Time: 2026-12-10T00:00:00Z (date only, Asia/Shanghai 2026-12-10)
-- Tags: JavaScript, Concurrency, Debugging
-- Domains: Backend & Architecture, Observability & Perf, Languages & Systems
-- Link: https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/
-- Editor note: It clarifies a subtle but widely misunderstood aspect of Node.js subprocess timeouts, distinguishing signal delivery from actual process exit and covering orphaned processes and graceful termination.
-
-## Running real-time analytics directly on Postgres storage
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-09T23:17:23Z (Asia/Shanghai 2026-12-10 07:17)
-- Tags: Databases, PostgreSQL, System Design
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage
-- Editor note: A detailed architecture deep dive into running real-time analytics directly on Postgres storage, covering storage tiering, LSN versioning, and the tradeoffs against CDC pipelines.
