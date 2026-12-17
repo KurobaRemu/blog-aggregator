@@ -5,9 +5,117 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何在 Merck &amp; Co., Inc. 构建可组合的临床数据层</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:37:53 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了默克临床数据层的架构设计，包括能力解耦、元数据发现、规格驱动编排与可追溯性等工程取舍，具有可迁移的实践经验。
+原题：How we built a composable clinical data layer at Merck &amp; Co., Inc.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>系统设计</category>
+      <category>Serverless</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>我们如何在 Databricks 将数千个数据库升级到 MySQL 8.4</title>
+      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
+      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了在 70+ 区域、多云环境下将数千个 MySQL 实例升级到 8.4 的工程实践，涵盖基于 Temporal 的持久化升级控制面、写密集库切换优化、反向复制应急恢复验证，以及用编码代理压缩兼容性修复成本，具备可迁移的取舍与经验。
+原题：How we upgraded thousands of databases to MySQL 8.4 at Databricks</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据库</category>
+      <category>MySQL</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>把混沌实验排上日程：用 Cloud Workflows 自动化故障实验</title>
+      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了如何用 Cloud Workflows 编排定时混沌实验，包含五阶段生命周期、PromQL 熔断与自动回滚等可迁移的工程细节。
+原题：Put chaos on a schedule: Automating fault experiments with Cloud Workflows</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>SRE</category>
+      <category>可观测性</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>28 秒内启动 100 万个沙箱：为强化学习扩展 GKE 上的 Agent Substrate</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在 GKE 上为强化学习扩展百万级沙箱的架构取舍，涵盖控制面设计、镜像流式加载、尾延迟与隔离可靠性等工程细节，具有可迁移的实践经验。
+原题：1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Kubernetes</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>你的工作站，随笔记本而行：Rune 的 Tailscale 集成</title>
+      <link>https://tailscale.com/blog/rune-remote-workspace-tsnet</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/rune-remote-workspace-tsnet</guid>
+      <pubDate>Thu, 17 Dec 2026 15:45:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章具体说明了 Rune 如何通过 Tailscale LocalAPI 与嵌入式 tsnet 实现远程工作区访问，包含端口暴露、身份鉴权、策略授权与权限撤销等可迁移的工程细节。
+原题：Your workstation, wherever your laptop is: Rune&apos;s Tailscale integration</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>网络与协议</category>
+      <category>权限与认证</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>什么是 AI SRE？面向站点可靠性工程的 AI Agent 指南</title>
+      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统区分了 AI SRE 与 AI Agent 可观测性、AIOps 的边界，并给出调查循环、基准任务案例和上线前评估问题，具备可迁移的工程实践价值。
+原题：What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>SRE</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
+      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
+      <pubDate>Thu, 17 Dec 2026 06:25:14 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
+原题：How Databricks runs 700+ software factories on Omnigent</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>使用 ADK、MCP 和 A2UI 将 Gemini 智能体连接到任意 Oracle 数据库</title>
       <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
@@ -452,116 +560,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>在混合架构中使用自管理 Active Directory 为 Amazon RDS for SQL Server 配置 MSDTC</title>
-      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了在混合架构下为 RDS for SQL Server 配置 MSDTC 的认证模型、网络流量与事务提升验证，包含 Kerberos 双向认证和架构取舍，属于有工程细节的设计说明。
-原题：Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>数据库</category>
-      <category>网络与协议</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Oblivious HTTP (OHTTP)：Meta 如何提升隐私保护标准</title>
-      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 工程博客详解 OHTTP 在 WhatsApp/Messenger 的落地实现，涵盖 HPKE 加密、第三方中继路由、Chunked OHTTP 流式响应及面向数十亿用户的可扩展性与不可定向性设计取舍，具备可迁移的工程细节。
-原题：Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>如何为你的 AI Agent 选择合适的架构</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 AI Agent 在 Kubernetes 上的三种部署拓扑及其安全与性能取舍，属于有工程细节的架构设计说明。
-原题：How to choose the right architecture for your AI agents</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Kubernetes</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>推出 Cloud Workload Security：在云变更前进行策略检查</title>
-      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了将策略检查嵌入云 API 请求路径的工程架构，包含具体实现机制、跨工具统一策略和运行时防护的取舍分析，具有可迁移的设计参考价值。
-原题：Introducing Cloud Workload Security: A policy check before cloud changes</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>安全</category>
-      <category>AWS</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Postgres 的抗量子 TLS：应采取的措施及 Neon 的安全实践</title>
-      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 Postgres 与 Neon 在抗量子 TLS 上的具体配置、客户端兼容性与证书取舍，属于可迁移的安全工程实践。
-原题：Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>从边缘设备到无文件 Windows 驻留：PLUME CASTLE 部署 FLASHHILL Bootkit 与 COLDSTART 纯内存框架</title>
-      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Google 威胁情报团队对 PLUME CASTLE 攻击行动的深度技术分析，涵盖 NetScaler 固件级 bootkit、无文件 Windows 驻留、零日漏洞利用链与完整恶意软件家族逆向细节，具备高价值的攻防工程参考意义。
-原题：From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>调试</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Cloudflare 被迫从比利时撤出 1.1.1.1</title>
-      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详述法院强制 DNS 解析器按国别屏蔽网站的技术与法律冲突，涉及 DNS 架构、隐私与互联网基础设施治理，具有可迁移的工程与政策分析价值。
-原题：Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

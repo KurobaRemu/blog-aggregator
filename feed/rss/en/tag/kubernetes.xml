@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/kubernetes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details the architecture and trade-offs behind scaling a million concurrent RL sandboxes on GKE, covering control-plane design, on-demand image streaming, tail latency, and durable isolation.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Kubernetes</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</title>
       <link>https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</link>
@@ -34,21 +49,6 @@
       <category>Networking</category>
       <category>Platform Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>How to choose the right architecture for your AI agents</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture piece comparing three agent execution topologies on Kubernetes, with concrete trade-offs around credential isolation, sandboxing, and compute lifecycle.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Kubernetes</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>

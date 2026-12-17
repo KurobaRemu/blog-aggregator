@@ -5,9 +5,52 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/sre.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we upgraded thousands of databases to MySQL 8.4 at Databricks</title>
+      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
+      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of upgrading thousands of MySQL instances across 70+ regions and three clouds, covering a Temporal-based durable upgrade control plane, switchover optimization for write-heavy databases, reverse replication for emergency recovery, and using coding agents to compress compatibility remediation.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>MySQL</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
+      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a five-stage Cloud Workflows orchestration for scheduled chaos experiments, including PromQL-based circuit breaking and automated rollback, offering transferable reliability engineering practice.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>SRE</category>
+      <category>Observability</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</title>
+      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It clearly separates AI SRE from AI agent observability and AIOps, then walks through the investigation loop, a concrete benchmark case, and vendor questions to ask before granting production write access.</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>SRE</category>
+      <category>AI Agent</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
     <item>
       <title>LLMs set alert thresholds</title>
       <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>

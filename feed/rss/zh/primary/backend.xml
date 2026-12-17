@@ -5,9 +5,70 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何在 Merck &amp; Co., Inc. 构建可组合的临床数据层</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:37:53 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了默克临床数据层的架构设计，包括能力解耦、元数据发现、规格驱动编排与可追溯性等工程取舍，具有可迁移的实践经验。
+原题：How we built a composable clinical data layer at Merck &amp; Co., Inc.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>系统设计</category>
+      <category>Serverless</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>从 24 小时到 6 秒：基于 ADK 与 Cloud SQL 的支持智能体</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了从批量爬取到事件驱动 RAG 的完整架构演进，包含五个子任务的延迟预算、AST 分块与数据库内向量化等具体工程取舍，具备可迁移的实践价值。
+原题：From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>数据库</category>
+      <category>事件驱动</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Story Tools：Blender 中分镜的混合式方案</title>
+      <link>https://code.blender.org/2026/12/story-tools/</link>
+      <guid isPermaLink="true">https://code.blender.org/2026/12/story-tools/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:55:41 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Blender Story Tools 的 2D/3D 混合分镜架构，包括 Edit Scene 概念、场景时间同步与 Scene Assets 等设计取舍，属于有工程细节的工具设计说明。
+原题：Story Tools: Hybrid Approach to Storyboards in Blender</description>
+      <dc:creator>Blender</dc:creator>
+      <category>系统设计</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>我们如何用 Temporal 构建持久化的 TB 级数据同步</title>
+      <link>https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</link>
+      <guid isPermaLink="true">https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了将 TB 级数据同步从 BullMQ 迁移到 Temporal 的架构演进，涵盖阶段拆分、重试边界、S3 数据交接与超时限制等真实工程取舍，具有可迁移的实践经验。
+原题：How we built durable, terabyte-scale data sync with Temporal</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>分布式系统</category>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
     <item>
       <title>用一个语义模型打通从 AI 洞察到行动的闭环</title>
       <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</link>
@@ -606,99 +667,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Oblivious HTTP (OHTTP)：Meta 如何提升隐私保护标准</title>
-      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 工程博客详解 OHTTP 在 WhatsApp/Messenger 的落地实现，涵盖 HPKE 加密、第三方中继路由、Chunked OHTTP 流式响应及面向数十亿用户的可扩展性与不可定向性设计取舍，具备可迁移的工程细节。
-原题：Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>如何为你的 AI Agent 选择合适的架构</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 AI Agent 在 Kubernetes 上的三种部署拓扑及其安全与性能取舍，属于有工程细节的架构设计说明。
-原题：How to choose the right architecture for your AI agents</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Kubernetes</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>三个月扩展到 4000 万个 Git 仓库的经验总结</title>
-      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
-      <description xml:lang="zh-CN">Cloudflare 工程团队详述用 Durable Objects 为每个仓库提供隔离计算与 SQLite 存储来支撑千万级 Git 仓库的架构取舍，包含并发、隔离、鉴权与性能细节，可迁移性强。
-原题：What we learned from scaling Git to 40 million repos in 3 months</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>分布式系统</category>
-      <category>数据库</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>推出 Cloud Workload Security：在云变更前进行策略检查</title>
-      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了将策略检查嵌入云 API 请求路径的工程架构，包含具体实现机制、跨工具统一策略和运行时防护的取舍分析，具有可迁移的设计参考价值。
-原题：Introducing Cloud Workload Security: A policy check before cloud changes</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>安全</category>
-      <category>AWS</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>orjson 中未修复的严重漏洞</title>
-      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Trail of Bits 与 OpenAI 披露 orjson 未修复的严重反序列化与代码执行漏洞，包含可复现的 JWT 伪造与缓存投毒示例及迁移建议，属于高价值安全工程分析。
-原题：Unpatched critical vulnerabilities in orjson</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>安全</category>
-      <category>Python</category>
-      <category>缓存</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>微服务中的消息传递：Apache Kafka 入门指南</title>
-      <link>https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</link>
-      <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</guid>
-      <pubDate>Thu, 10 Dec 2026 11:25:05 GMT</pubDate>
-      <description xml:lang="zh-CN">以 Kotlin/Spring Boot 示例逐步演示从同步 REST 迁移到 Kafka 事件驱动，涵盖类型化事件、协程确认、重试、死信主题与分区并发等工程细节。
-原题：Messaging in Microservices: A Beginner’s Guide to Apache Kafka</description>
-      <dc:creator>Kotlin</dc:creator>
-      <category>事件驱动</category>
-      <category>微服务</category>
-      <category>并发编程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <source url="https://blog.jetbrains.com/kotlin/feed/">Kotlin</source>
     </item>
   </channel>
 </rss>

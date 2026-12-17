@@ -5,9 +5,148 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>数据资产中最被低估的数据集</title>
+      <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 AI Agent trace 数据作为一等数据资产的工程价值，涵盖保留策略、治理、评估闭环与容量增长分析，具有可迁移的实践经验。
+原题：The Most Underestimated Dataset In Your Data Estate</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>CCCL 中灵活的浮点精度与分析</title>
+      <link>https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:39:15 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 CCCL 中 float-float、double-double 与整数模拟 FP64 的精度与性能取舍，并给出代码示例和精度分析工具，属于有技术细节的工程实践。
+原题：Flexible Floating Point Precision and Analysis in CCCL</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>C/C++</category>
+      <category>性能优化</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>把混沌实验排上日程：用 Cloud Workflows 自动化故障实验</title>
+      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了如何用 Cloud Workflows 编排定时混沌实验，包含五阶段生命周期、PromQL 熔断与自动回滚等可迁移的工程细节。
+原题：Put chaos on a schedule: Automating fault experiments with Cloud Workflows</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>SRE</category>
+      <category>可观测性</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>28 秒内启动 100 万个沙箱：为强化学习扩展 GKE 上的 Agent Substrate</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在 GKE 上为强化学习扩展百万级沙箱的架构取舍，涵盖控制面设计、镜像流式加载、尾延迟与隔离可靠性等工程细节，具有可迁移的实践经验。
+原题：1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Kubernetes</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>使用 OpenShell 与 NVIDIA NeMo Relay 控制并追踪持久化仿真 Agent</title>
+      <link>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了长时运行仿真 Agent 的沙箱隔离、Temporal 持久化工作流、调用链追踪与物理仿真校验的架构取舍，具备可迁移的工程细节。
+原题：Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>使用 Torch-TensorRT-RTX 降低 RTX GPU 上的扩散模型延迟</title>
+      <link>https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了将扩散模型去噪 transformer 通过 torch.export 与 Torch-TensorRT-RTX 编译为 TensorRT RTX 引擎并接回 Diffusers 管线的完整工程流程，包含 FP8 量化、激活校准与实测加速/显存数据，属于有细节的推理性能优化实践。
+原题：Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>嵌入式 Python：在 BBC micro:bit 上构建游戏</title>
+      <link>https://realpython.com/embedded-python/</link>
+      <guid isPermaLink="true">https://realpython.com/embedded-python/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统讨论了嵌入式 Python 的适用场景、内存与性能取舍，并给出 micro:bit 上的完整实践项目，具备可迁移的工程细节。
+原题：Embedded Python: Build a Game on the BBC micro:bit</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>性能优化</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>什么是 AI SRE？面向站点可靠性工程的 AI Agent 指南</title>
+      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统区分了 AI SRE 与 AI Agent 可观测性、AIOps 的边界，并给出调查循环、基准任务案例和上线前评估问题，具备可迁移的工程实践价值。
+原题：What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>SRE</category>
+      <category>AI Agent</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>无需向量索引的向量搜索：ClickHouse 中的量化编解码器</title>
+      <link>https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</guid>
+      <pubDate>Thu, 17 Dec 2026 10:40:34 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 ClickHouse 量化编解码器实现向量检索的设计取舍，包含两阶段召回重排机制、与 HNSW 及精确扫描的对比实验和持续写入场景下的性能分析，具备可迁移的工程细节。
+原题：Vector search without a vector index: quantized codecs in ClickHouse</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>搜索与索引</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>Moloco 如何用 Google Cloud 的无边界 Lakehouse 处理 1 万亿次竞价请求</title>
       <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
@@ -792,37 +931,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>PyPy：以最小代价让 Python 更快</title>
-      <link>https://realpython.com/pypy-faster-python/</link>
-      <guid isPermaLink="true">https://realpython.com/pypy-faster-python/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解 PyPy 的 JIT 编译、垃圾回收机制及其在 C 扩展和长运行程序上的取舍限制，属于有技术深度的运行时性能分析。
-原题：PyPy: Faster Python With Minimal Effort</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>编译器与运行时</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>从边缘设备到无文件 Windows 驻留：PLUME CASTLE 部署 FLASHHILL Bootkit 与 COLDSTART 纯内存框架</title>
-      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Google 威胁情报团队对 PLUME CASTLE 攻击行动的深度技术分析，涵盖 NetScaler 固件级 bootkit、无文件 Windows 驻留、零日漏洞利用链与完整恶意软件家族逆向细节，具备高价值的攻防工程参考意义。
-原题：From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>调试</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

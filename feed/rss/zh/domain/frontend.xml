@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/frontend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Story Tools：Blender 中分镜的混合式方案</title>
+      <link>https://code.blender.org/2026/12/story-tools/</link>
+      <guid isPermaLink="true">https://code.blender.org/2026/12/story-tools/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:55:41 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Blender Story Tools 的 2D/3D 混合分镜架构，包括 Edit Scene 概念、场景时间同步与 Scene Assets 等设计取舍，属于有工程细节的工具设计说明。
+原题：Story Tools: Hybrid Approach to Storyboards in Blender</description>
+      <dc:creator>Blender</dc:creator>
+      <category>系统设计</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://code.blender.org/rss">Blender</source>
+    </item>
     <item>
       <title>用 Three.js 和 WebGPU 构建带角色动画的 3D 国际象棋游戏</title>
       <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
@@ -23,6 +37,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>打造“One trivago”：我们如何用 KMP 统一 iOS 与 Android</title>
+      <link>https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了将 iOS 与 Android 双端代码库统一为 Kotlin Multiplatform 的工程决策，包含 React Native、Flutter、Swift for Android 等方案的取舍分析，以及架构测试、UI 测试和 AI 辅助迁移的实践经验，具有可迁移的工程价值。
+原题：Building &quot;One trivago&quot;: How We Unified iOS and Android With KMP</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>iOS</category>
+      <category>Android</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
     </item>
     <item>
       <title>一个合成器、一个时间轴编辑器和一个单人 CMS：Orchestrated 背后的定制工具</title>
@@ -165,20 +194,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>当你在带绑定的 XAML 属性上设置本地值时会发生什么？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 XAML 绑定与本地值交互的六种情形，并给出可操作的 ClearValue 语义差异，属于框架运行时的细节设计说明。
-原题：What happens when you set a local value on a XAML property that has a binding?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>前端工程</category>
-      <category>类型系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

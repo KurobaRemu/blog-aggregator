@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/platform-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Your workstation, wherever your laptop is: Rune&apos;s Tailscale integration</title>
+      <link>https://tailscale.com/blog/rune-remote-workspace-tsnet</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/rune-remote-workspace-tsnet</guid>
+      <pubDate>Thu, 17 Dec 2026 15:45:00 GMT</pubDate>
+      <description xml:lang="en">It explains how Rune combines Tailscale&apos;s LocalAPI with embedded tsnet to enable remote workspaces, including port exposure, identity checks, policy grants, and near-instant access revocation.</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>Networking</category>
+      <category>Auth &amp; Access</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>How Databricks runs 700+ software factories on Omnigent</title>
+      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
+      <pubDate>Thu, 17 Dec 2026 06:25:14 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</title>
       <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
@@ -100,20 +128,6 @@
       <dc:creator>Cloudflare</dc:creator>
       <category>Security</category>
       <category>Networking</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
-      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="en">It details the technical and legal conflict over court-ordered country-specific DNS blocking, offering transferable lessons on DNS architecture, privacy, and Internet infrastructure governance.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
       <category>Platform Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>

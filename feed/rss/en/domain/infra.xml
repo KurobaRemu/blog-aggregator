@@ -5,9 +5,110 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we built a composable clinical data layer at Merck &amp; Co., Inc.</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:37:53 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture case study on building a composable, specification-driven clinical data layer with serverless orchestration, capability discovery, and traceability trade-offs.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>System Design</category>
+      <category>Serverless</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>How we upgraded thousands of databases to MySQL 8.4 at Databricks</title>
+      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
+      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of upgrading thousands of MySQL instances across 70+ regions and three clouds, covering a Temporal-based durable upgrade control plane, switchover optimization for write-heavy databases, reverse replication for emergency recovery, and using coding agents to compress compatibility remediation.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>MySQL</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
+      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a five-stage Cloud Workflows orchestration for scheduled chaos experiments, including PromQL-based circuit breaking and automated rollback, offering transferable reliability engineering practice.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>SRE</category>
+      <category>Observability</category>
+      <category>Serverless</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It details the architecture and trade-offs behind scaling a million concurrent RL sandboxes on GKE, covering control-plane design, on-demand image streaming, tail latency, and durable isolation.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>Kubernetes</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Your workstation, wherever your laptop is: Rune&apos;s Tailscale integration</title>
+      <link>https://tailscale.com/blog/rune-remote-workspace-tsnet</link>
+      <guid isPermaLink="true">https://tailscale.com/blog/rune-remote-workspace-tsnet</guid>
+      <pubDate>Thu, 17 Dec 2026 15:45:00 GMT</pubDate>
+      <description xml:lang="en">It explains how Rune combines Tailscale&apos;s LocalAPI with embedded tsnet to enable remote workspaces, including port exposure, identity checks, policy grants, and near-instant access revocation.</description>
+      <dc:creator>Tailscale</dc:creator>
+      <category>Networking</category>
+      <category>Auth &amp; Access</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
+    </item>
+    <item>
+      <title>What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</title>
+      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It clearly separates AI SRE from AI agent observability and AIOps, then walks through the investigation loop, a concrete benchmark case, and vendor questions to ask before granting production write access.</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>SRE</category>
+      <category>AI Agent</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>How Databricks runs 700+ software factories on Omnigent</title>
+      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
+      <pubDate>Thu, 17 Dec 2026 06:25:14 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
       <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
@@ -423,109 +524,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</title>
-      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
-      <description xml:lang="en">A detailed design walkthrough of configuring MSDTC for RDS for SQL Server across hybrid AD architectures, covering Kerberos mutual authentication, network requirements, and transaction promotion trade-offs.</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>Databases</category>
-      <category>Networking</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</title>
-      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of Meta&apos;s OHTTP deployment, covering HPKE encryption, third-party relay routing, chunked streaming, and scalability and non-targetability trade-offs at billions-of-users scale.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>How to choose the right architecture for your AI agents</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture piece comparing three agent execution topologies on Kubernetes, with concrete trade-offs around credential isolation, sandboxing, and compute lifecycle.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Kubernetes</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
-      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It details an inline policy-enforcement architecture in the cloud API request path, with concrete implementation mechanics and design trade-offs that generalize beyond the product.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>AWS</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</title>
-      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of post-quantum TLS hardening for Postgres and Neon, covering server settings, client compatibility, and certificate trade-offs.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Security</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
-      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed threat-intelligence deep dive into a sophisticated espionage campaign, covering firmware-level bootkits, fileless Windows persistence, zero-day exploitation chains, and reverse-engineered malware families with actionable hunting guidance.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>Debugging</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
-      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="en">It details the technical and legal conflict over court-ordered country-specific DNS blocking, offering transferable lessons on DNS architecture, privacy, and Internet infrastructure governance.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

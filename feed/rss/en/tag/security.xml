@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/security.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -473,95 +473,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</title>
-      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of Meta&apos;s OHTTP deployment, covering HPKE encryption, third-party relay routing, chunked streaming, and scalability and non-targetability trade-offs at billions-of-users scale.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
-      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It details an inline policy-enforcement architecture in the cloud API request path, with concrete implementation mechanics and design trade-offs that generalize beyond the product.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>AWS</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</title>
-      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of post-quantum TLS hardening for Postgres and Neon, covering server settings, client compatibility, and certificate trade-offs.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Security</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>Unpatched critical vulnerabilities in orjson</title>
-      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed security disclosure of unpatched orjson deserialization and code-execution vulnerabilities, with reproducible JWT forgery and cache-poisoning examples plus migration guidance.</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>Security</category>
-      <category>Python</category>
-      <category>Caching</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
-      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed threat-intelligence deep dive into a sophisticated espionage campaign, covering firmware-level bootkits, fileless Windows persistence, zero-day exploitation chains, and reverse-engineered malware families with actionable hunting guidance.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>Debugging</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
-      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description xml:lang="en">It details the technical and legal conflict over court-ordered country-specific DNS blocking, offering transferable lessons on DNS architecture, privacy, and Internet infrastructure governance.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/event-driven.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>从 24 小时到 6 秒：基于 ADK 与 Cloud SQL 的支持智能体</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了从批量爬取到事件驱动 RAG 的完整架构演进，包含五个子任务的延迟预算、AST 分块与数据库内向量化等具体工程取舍，具备可迁移的实践价值。
+原题：From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>数据库</category>
+      <category>事件驱动</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
     <item>
       <title>用 Signal 将 Kafka 桥接到 Temporal</title>
       <link>https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</link>
@@ -21,20 +37,6 @@
       <category>系统设计</category>
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>微服务中的消息传递：Apache Kafka 入门指南</title>
-      <link>https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</link>
-      <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</guid>
-      <pubDate>Thu, 10 Dec 2026 11:25:05 GMT</pubDate>
-      <description xml:lang="zh-CN">以 Kotlin/Spring Boot 示例逐步演示从同步 REST 迁移到 Kafka 事件驱动，涵盖类型化事件、协程确认、重试、死信主题与分区并发等工程细节。
-原题：Messaging in Microservices: A Beginner’s Guide to Apache Kafka</description>
-      <dc:creator>Kotlin</dc:creator>
-      <category>事件驱动</category>
-      <category>微服务</category>
-      <category>并发编程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <source url="https://blog.jetbrains.com/kotlin/feed/">Kotlin</source>
     </item>
   </channel>
 </rss>

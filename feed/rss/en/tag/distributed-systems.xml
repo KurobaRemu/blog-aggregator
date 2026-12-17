@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we built durable, terabyte-scale data sync with Temporal</title>
+      <link>https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</link>
+      <guid isPermaLink="true">https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of migrating terabyte-scale data sync from BullMQ to Temporal, covering stage decomposition, retry boundaries, S3 handoffs, and timeout constraints with transferable lessons.</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
     <item>
       <title>Automatic parallel replicas are GA: Faster heavy queries without per-query tuning</title>
       <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
@@ -209,20 +223,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
-      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture account of backing each Git repository with a Durable Object and embedded SQLite, covering isolation, concurrency, auth, and latency trade-offs at tens of millions of repos.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Databases</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

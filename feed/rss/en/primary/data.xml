@@ -5,9 +5,51 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we upgraded thousands of databases to MySQL 8.4 at Databricks</title>
+      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
+      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of upgrading thousands of MySQL instances across 70+ regions and three clouds, covering a Temporal-based durable upgrade control plane, switchover optimization for write-heavy databases, reverse replication for emergency recovery, and using coding agents to compress compatibility remediation.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>MySQL</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Ground Agents in Business Context with NVIDIA Auto-Ontology</title>
+      <link>https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a concrete engineering approach to grounding analytics agents in reusable business semantics, covering ontology generation from schema metadata, MCP/REST integration, accuracy evaluation, and cross-platform exchange with benchmark results.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>SQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Vector search without a vector index: quantized codecs in ClickHouse</title>
+      <link>https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</guid>
+      <pubDate>Thu, 17 Dec 2026 10:40:34 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep dive into ClickHouse&apos;s quantized codecs for vector search, covering the two-stage shortlist-and-rescore design, trade-offs against HNSW and exact scans, and measured behavior under continuous ingestion.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category>Search &amp; Indexing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>A Framework for Anonymizing Unstructured Data</title>
       <link>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</link>
@@ -234,48 +276,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</title>
-      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
-      <description xml:lang="en">A detailed design walkthrough of configuring MSDTC for RDS for SQL Server across hybrid AD architectures, covering Kerberos mutual authentication, network requirements, and transaction promotion trade-offs.</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>Databases</category>
-      <category>Networking</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification</title>
-      <link>https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:23:09 GMT</pubDate>
-      <description xml:lang="en">A detailed migration deep dive that weighs data-model tradeoffs, makes implicit hierarchy constraints explicit, and verifies semantic parity when moving from SQL Server hierarchyid to Aurora PostgreSQL.</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Post-quantum TLS for Postgres: Measures to take, and how Neon is secured</title>
-      <link>https://neon.com/blog/post-quantum-tls-for-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/post-quantum-tls-for-postgres</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of post-quantum TLS hardening for Postgres and Neon, covering server settings, client compatibility, and certificate trade-offs.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Security</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

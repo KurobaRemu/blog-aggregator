@@ -1,9 +1,185 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-17T08:05:08Z (Asia/Shanghai 2026-12-17 16:05)
-Count: 183
-snapshot_id: 3e684ee473089c37
+Generated: 2026-12-17T18:50:43Z (Asia/Shanghai 2026-12-18 02:50)
+Count: 190
+snapshot_id: 03910cd8fbc3a948
 Editor notes are in English.
+
+## How we built a composable clinical data layer at Merck & Co., Inc.
+- Source: AWS Architecture Blog (Teams)
+- Time: 2026-12-17T18:37:53Z (Asia/Shanghai 2026-12-18 02:37)
+- Tags: System Design, Serverless, Data Engineering
+- Domains: Backend & Architecture, Data & Storage, Infra & Cloud Native
+- Link: https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/
+- Editor note: A detailed architecture case study on building a composable, specification-driven clinical data layer with serverless orchestration, capability discovery, and traceability trade-offs.
+
+## How we upgraded thousands of databases to MySQL 8.4 at Databricks
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-17T18:30:00Z (Asia/Shanghai 2026-12-18 02:30)
+- Tags: Databases, MySQL, SRE
+- Domains: Data & Storage, Infra & Cloud Native
+- Link: https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks
+- Editor note: A detailed engineering account of upgrading thousands of MySQL instances across 70+ regions and three clouds, covering a Temporal-based durable upgrade control plane, switchover optimization for write-heavy databases, reverse replication for emergency recovery, and using coding agents to compress compatibility remediation.
+
+## The Most Underestimated Dataset In Your Data Estate
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-17T18:00:00Z (Asia/Shanghai 2026-12-18 02:00)
+- Tags: AI Engineering, AI Agent, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate
+- Editor note: It makes a substantive engineering case for treating AI agent traces as governed first-class data, covering retention trade-offs, evaluation loops, and compounding storage and governance costs.
+
+## Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
+- Source: Hugging Face (Teams)
+- Time: 2026-12-17T17:52:43Z (Asia/Shanghai 2026-12-18 01:52)
+- Tags: AI Engineering, LLM, AI Agent
+- Domains: AI & Machine Learning
+- Link: https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
+- Editor note: It details the retrained Decision adapter, a production routing deployment at AskIBM with measured latency and accuracy trade-offs, and an MCP-based pattern for augmenting frontier models with focused agent functions.
+
+## Flexible Floating Point Precision and Analysis in CCCL
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-17T17:39:15Z (Asia/Shanghai 2026-12-18 01:39)
+- Tags: C/C++, Performance, Compilers & Runtimes
+- Domains: Observability & Perf, Languages & Systems
+- Link: https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/
+- Editor note: It explains the precision-performance trade-offs of float-float, double-double, and integer-based FP64 emulation in CCCL, with code examples and analysis tooling for matching application error tolerances.
+
+## Put chaos on a schedule: Automating fault experiments with Cloud Workflows
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: SRE, Observability, Serverless
+- Domains: Infra & Cloud Native, Observability & Perf
+- Link: https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/
+- Editor note: It details a five-stage Cloud Workflows orchestration for scheduled chaos experiments, including PromQL-based circuit breaking and automated rollback, offering transferable reliability engineering practice.
+
+## 1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: Kubernetes, AI Engineering, Performance
+- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
+- Link: https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/
+- Editor note: It details the architecture and trade-offs behind scaling a million concurrent RL sandboxes on GKE, covering control-plane design, on-demand image streaming, tail latency, and durable isolation.
+
+## From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: AI Engineering, Databases, Event-Driven
+- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
+- Link: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
+- Editor note: A detailed architecture walkthrough of replacing batch-crawled RAG with an event-driven pipeline, including per-stage latency budgets, AST-based chunking, and in-database vector indexing.
+
+## Ground Agents in Business Context with NVIDIA Auto-Ontology
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: AI Agent, AI Engineering, SQL
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/
+- Editor note: It presents a concrete engineering approach to grounding analytics agents in reusable business semantics, covering ontology generation from schema metadata, MCP/REST integration, accuracy evaluation, and cross-platform exchange with benchmark results.
+
+## How AI Protected helps creators share their work with an invisible watermark
+- Source: Dropbox Tech (Teams)
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: AI Engineering, Machine Learning
+- Domains: AI & Machine Learning
+- Link: https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark
+- Editor note: A detailed engineering account of designing bounded adversarial perturbations for invisible watermarks and evaluating them against LoRA fine-tuning, with concrete tradeoffs between imperceptibility and protection strength.
+
+## Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-17T16:00:00Z (Asia/Shanghai 2026-12-18 00:00)
+- Tags: AI Agent, AI Engineering, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/
+- Editor note: It details a reference architecture for long-running simulation agents, covering sandboxed code execution, durable Temporal workflows, call tracing, and physics-based validation with concrete engineering trade-offs.
+
+## Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-17T16:00:00Z (Asia/Shanghai 2026-12-18 00:00)
+- Tags: Performance, AI Engineering, Python
+- Domains: Observability & Perf, AI & Machine Learning, Languages & Systems
+- Link: https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
+- Editor note: A concrete inference-optimization walkthrough that exports and compiles a diffusion denoising transformer into a TensorRT RTX engine, covering FP8 quantization, activation calibration, and measured latency and memory gains.
+
+## Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent
+- Source: Codrops (Teams)
+- Time: 2026-12-17T15:45:48Z (Asia/Shanghai 2026-12-17 23:45)
+- Tags: AI Agent, Build & Tooling, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/
+- Editor note: A detailed account of building a variable font with an AI agent, covering metric tokens, coordinate-system conversion, contour validation, and batch export—practical details that transfer beyond typography.
+
+## Your workstation, wherever your laptop is: Rune's Tailscale integration
+- Source: Tailscale (Teams)
+- Time: 2026-12-17T15:45:00Z (Asia/Shanghai 2026-12-17 23:45)
+- Tags: Networking, Auth & Access, Platform Engineering
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://tailscale.com/blog/rune-remote-workspace-tsnet
+- Editor note: It explains how Rune combines Tailscale's LocalAPI with embedded tsnet to enable remote workspaces, including port exposure, identity checks, policy grants, and near-instant access revocation.
+
+## Embedded Python: Build a Game on the BBC micro:bit
+- Source: Real Python (Teams)
+- Time: 2026-12-17T14:00:00Z (Asia/Shanghai 2026-12-17 22:00)
+- Tags: Python, Performance, Software Engineering
+- Domains: Observability & Perf, Languages & Systems, Eng & Security
+- Link: https://realpython.com/embedded-python/
+- Editor note: It offers a practical, trade-off-driven look at embedded Python, covering memory and performance constraints alongside a hands-on micro:bit project.
+
+## How to Run Parallel AI Agents With Git Worktrees
+- Source: Real Python (Teams)
+- Time: 2026-12-17T14:00:00Z (Asia/Shanghai 2026-12-17 22:00)
+- Tags: AI Agent, Git, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://realpython.com/git-worktree-ai-agents/
+- Editor note: A hands-on engineering walkthrough of running parallel AI coding agents with Git worktrees, including practical conflict resolution and workflow pitfalls.
+
+## What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering
+- Source: Honeycomb (Teams)
+- Time: 2026-12-17T14:00:00Z (Asia/Shanghai 2026-12-17 22:00)
+- Tags: SRE, AI Agent, Observability
+- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
+- Link: https://www.honeycomb.io/blog/what-is-an-ai-sre-guide
+- Editor note: It clearly separates AI SRE from AI agent observability and AIOps, then walks through the investigation loop, a concrete benchmark case, and vendor questions to ask before granting production write access.
+
+## Test Batched Jobs in Laravel PHP With assertBatchedJob()
+- Source: Laravel (Teams)
+- Time: 2026-12-17T13:45:00Z (Asia/Shanghai 2026-12-17 21:45)
+- Tags: Testing, Software Engineering
+- Domains: Eng & Security
+- Link: https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- Editor note: A focused testing-engineering piece that contrasts positional batch assertions with per-job assertions, covering matching semantics, failure messages, and when each API is appropriate.
+
+## Story Tools: Hybrid Approach to Storyboards in Blender
+- Source: Blender (Teams)
+- Time: 2026-12-17T10:55:41Z (Asia/Shanghai 2026-12-17 18:55)
+- Tags: System Design, Frontend
+- Domains: Backend & Architecture, Frontend & Mobile
+- Link: https://code.blender.org/2026/12/story-tools/
+- Editor note: It explains the design trade-offs behind Blender's hybrid 2D/3D storyboarding architecture, including the Edit Scene concept, scene time synchronization, and reusable scene assets.
+
+## Vector search without a vector index: quantized codecs in ClickHouse
+- Source: ClickHouse (Teams)
+- Time: 2026-12-17T10:40:34Z (Asia/Shanghai 2026-12-17 18:40)
+- Tags: Databases, Performance, Search & Indexing
+- Domains: Data & Storage, Observability & Perf
+- Link: https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse
+- Editor note: A detailed engineering deep dive into ClickHouse's quantized codecs for vector search, covering the two-stage shortlist-and-rescore design, trade-offs against HNSW and exact scans, and measured behavior under continuous ingestion.
+
+## Lies, Damned Lies, and AI Benchmarks
+- Source: Hamel Husain (Indie)
+- Time: 2026-12-17T08:00:00Z (Asia/Shanghai 2026-12-17 16:00)
+- Tags: AI Engineering, LLM, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://hamel.dev/blog/posts/benchmarks/
+- Editor note: A detailed critique of public AI benchmarks—grader bugs, harness flaws, and perverse incentives—with practical guidance on validating benchmarks by reading agent traces before trusting their scores.
+
+## How Databricks runs 700+ software factories on Omnigent
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-17T06:25:14Z (Asia/Shanghai 2026-12-17 14:25)
+- Tags: AI Engineering, AI Agent, Platform Engineering
+- Domains: Infra & Cloud Native, AI & Machine Learning
+- Link: https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent
+- Editor note: A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.
 
 ## A Lean introduction to dependent types
 - Source: Eli Bendersky (Indie)
@@ -20,6 +196,30 @@ Editor notes are in English.
 - Domains: Data & Storage, AI & Machine Learning, Eng & Security
 - Link: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
 - Editor note: Meta's engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.
+
+## SmolSwarm: learning to collaborate through self-distillation
+- Source: Hugging Face (Teams)
+- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
+- Tags: AI Engineering, AI Agent, LLM
+- Domains: AI & Machine Learning
+- Link: https://huggingface.co/blog/smolswarm
+- Editor note: A detailed engineering account of a self-distillation recipe for multi-agent collaboration, including evaluation methodology and accuracy-token-latency trade-offs.
+
+## How we built durable, terabyte-scale data sync with Temporal
+- Source: Temporal (Teams)
+- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
+- Tags: Distributed Systems, Data Engineering, System Design
+- Domains: Backend & Architecture, Data & Storage
+- Link: https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal
+- Editor note: A detailed engineering account of migrating terabyte-scale data sync from BullMQ to Temporal, covering stage decomposition, retry boundaries, S3 handoffs, and timeout constraints with transferable lessons.
+
+## How we measured whether our CI/CD tooling was ready for AI agents
+- Source: Datadog Engineering (Teams)
+- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
+- Tags: AI Engineering, AI Agent, CI/CD
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.datadoghq.com/blog/engineering/measuring-agent-experience/
+- Editor note: It presents a concrete, evidence-based maturity model for evaluating whether CI/CD tooling is usable by AI agents, with a real task baseline that informs product priorities.
 
 ## Trusting the bytes: Automated formal verification at the machine code level
 - Source: Amazon Science (Teams)
@@ -188,6 +388,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness
 - Editor note: It provides a detailed engineering account of how agent harnesses affect political censorship in open-weight models, including an on-policy fine-tuning approach, dataset construction, and evaluation design.
+
+## Building "One trivago": How We Unified iOS and Android With KMP
+- Source: Trivago (Teams)
+- Time: 2026-12-16T00:00:00Z (date only, Asia/Shanghai 2026-12-16)
+- Tags: iOS, Android, Software Engineering
+- Domains: Frontend & Mobile, Eng & Security
+- Link: https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/
+- Editor note: A detailed engineering case study of unifying iOS and Android into a single Kotlin Multiplatform app, covering option trade-offs, migration strategy, and the testing and AI-assisted tooling that made it safe.
 
 ## How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times
 - Source: ClickHouse (Teams)
@@ -1316,155 +1524,3 @@ Editor notes are in English.
 - Domains: Data & Storage, AI & Machine Learning
 - Link: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 - Editor note: It details how NVIDIA builds and releases Nemotron's pretraining and post-training datasets, including synthetic data generation and verification pipelines, offering transferable AI data engineering practice.
-
-## Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-10T18:26:23Z (Asia/Shanghai 2026-12-11 02:26)
-- Tags: Databases, Networking, AWS
-- Domains: Data & Storage, Infra & Cloud Native
-- Link: https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/
-- Editor note: A detailed design walkthrough of configuring MSDTC for RDS for SQL Server across hybrid AD architectures, covering Kerberos mutual authentication, network requirements, and transaction promotion trade-offs.
-
-## Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-10T18:23:09Z (Asia/Shanghai 2026-12-11 02:23)
-- Tags: Databases, PostgreSQL, Data Engineering
-- Domains: Data & Storage
-- Link: https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/
-- Editor note: A detailed migration deep dive that weighs data-model tradeoffs, makes implicit hierarchy constraints explicit, and verifies semantic parity when moving from SQL Server hierarchyid to Aurora PostgreSQL.
-
-## Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta
-- Source: Engineering at Meta (Teams)
-- Time: 2026-12-10T18:00:32Z (Asia/Shanghai 2026-12-11 02:00)
-- Tags: Networking, Security, System Design
-- Domains: Backend & Architecture, Infra & Cloud Native, Eng & Security
-- Link: https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/
-- Editor note: A detailed engineering account of Meta's OHTTP deployment, covering HPKE encryption, third-party relay routing, chunked streaming, and scalability and non-targetability trade-offs at billions-of-users scale.
-
-## How to choose the right architecture for your AI agents
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-10T17:00:00Z (Asia/Shanghai 2026-12-11 01:00)
-- Tags: AI Agent, Kubernetes, System Design
-- Domains: Backend & Architecture, Infra & Cloud Native, AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/
-- Editor note: A detailed architecture piece comparing three agent execution topologies on Kubernetes, with concrete trade-offs around credential isolation, sandboxing, and compute lifecycle.
-
-## Develop NVIDIA OptiX Applications Faster with MockOptix
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-10T17:00:00Z (Asia/Shanghai 2026-12-11 01:00)
-- Tags: Testing, C/C++, Build & Tooling
-- Domains: Languages & Systems, Eng & Security
-- Link: https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/
-- Editor note: It presents a concrete, reusable testing approach that intercepts OptiX API calls with Google Mock to enable characterization tests, TDD, and error injection without GPU execution.
-
-## Formal Methods Theater
-- Source: Hillel Wayne (Indie)
-- Time: 2026-12-10T15:37:33Z (Asia/Shanghai 2026-12-10 23:37)
-- Tags: Software Engineering, Testing, AI Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://buttondown.com/hillelwayne/archive/formal-methods-theater/
-- Editor note: A seasoned practitioner catalogs concrete anti-patterns of performative formal verification, offering transferable lessons on tool choice, spec readability, and the assumptions behind proofs.
-
-## Training the next Olmo with Google Cloud TPUs
-- Source: Hugging Face (Teams)
-- Time: 2026-12-10T15:05:52Z (Asia/Shanghai 2026-12-10 23:05)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://huggingface.co/blog/allenai/google-cloud-neurips
-- Editor note: Ai2 and Google Cloud detail the engineering of pretraining a 72.6B-parameter MoE model on TPUs, covering hardware-aware architecture co-design, JAX/MaxText stack optimization, routing fixes, and MFU gains.
-
-## What happens when you set a local value on a XAML property that has a binding?
-- Source: Raymond Chen (Indie)
-- Time: 2026-12-10T15:00:00Z (Asia/Shanghai 2026-12-10 23:00)
-- Tags: Frontend, Type Systems
-- Domains: Languages & Systems, Frontend & Mobile
-- Link: https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/
-- Editor note: A precise breakdown of how local values interact with classic and compiled XAML bindings, with a clear table of ClearValue semantics worth remembering.
-
-## What we learned from scaling Git to 40 million repos in 3 months
-- Source: Cloudflare (Teams)
-- Time: 2026-12-10T14:02:57Z (Asia/Shanghai 2026-12-10 22:02)
-- Tags: Distributed Systems, Databases, System Design
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
-- Editor note: A detailed architecture account of backing each Git repository with a Durable Object and embedded SQLite, covering isolation, concurrency, auth, and latency trade-offs at tens of millions of repos.
-
-## Your Guide to the CPython Source Code
-- Source: Real Python (Teams)
-- Time: 2026-12-10T14:00:00Z (Asia/Shanghai 2026-12-10 22:00)
-- Tags: Compilers & Runtimes, Python
-- Domains: Languages & Systems
-- Link: https://realpython.com/cpython-source-code-guide/
-- Editor note: A detailed walkthrough of the CPython source code covering compilation, the evaluation loop, memory management, and object internals, offering transferable insight into interpreter engineering.
-
-## PyPy: Faster Python With Minimal Effort
-- Source: Real Python (Teams)
-- Time: 2026-12-10T14:00:00Z (Asia/Shanghai 2026-12-10 22:00)
-- Tags: Python, Compilers & Runtimes, Performance
-- Domains: Observability & Perf, Languages & Systems
-- Link: https://realpython.com/pypy-faster-python/
-- Editor note: A detailed technical walkthrough of PyPy's JIT and garbage collection, with honest trade-off analysis of its limitations around C extensions and short-lived programs.
-
-## Introducing Cloud Workload Security: A policy check before cloud changes
-- Source: Cloudflare (Teams)
-- Time: 2026-12-10T14:00:00Z (Asia/Shanghai 2026-12-10 22:00)
-- Tags: Security, AWS, System Design
-- Domains: Backend & Architecture, Infra & Cloud Native, Eng & Security
-- Link: https://blog.cloudflare.com/introducing-cloud-workload-security/
-- Editor note: It details an inline policy-enforcement architecture in the cloud API request path, with concrete implementation mechanics and design trade-offs that generalize beyond the product.
-
-## AlphaFold Kinome: Mapping the internal wiring of the cell
-- Source: Google DeepMind (Teams)
-- Time: 2026-12-10T13:59:25Z (Asia/Shanghai 2026-12-10 21:59)
-- Tags: AI Engineering, Machine Learning, LLM
-- Domains: AI & Machine Learning
-- Link: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
-- Editor note: DeepMind gives a detailed technical account of how AlphaFold Kinome models kinase-substrate interactions in 3D with calibrated confidence tiers and abstention, making it a substantive AI engineering design write-up.
-
-## Post-quantum TLS for Postgres: Measures to take, and how Neon is secured
-- Source: Neon (Teams)
-- Time: 2026-12-10T12:00:00Z (Asia/Shanghai 2026-12-10 20:00)
-- Tags: PostgreSQL, Security, Networking
-- Domains: Data & Storage, Infra & Cloud Native, Eng & Security
-- Link: https://neon.com/blog/post-quantum-tls-for-postgres
-- Editor note: A detailed engineering walkthrough of post-quantum TLS hardening for Postgres and Neon, covering server settings, client compatibility, and certificate trade-offs.
-
-## Unpatched critical vulnerabilities in orjson
-- Source: Trail of Bits (Teams)
-- Time: 2026-12-10T12:00:00Z (Asia/Shanghai 2026-12-10 20:00)
-- Tags: Security, Python, Caching
-- Domains: Backend & Architecture, Languages & Systems, Eng & Security
-- Link: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
-- Editor note: A detailed security disclosure of unpatched orjson deserialization and code-execution vulnerabilities, with reproducible JWT forgery and cache-poisoning examples plus migration guidance.
-
-## Messaging in Microservices: A Beginner’s Guide to Apache Kafka
-- Source: Kotlin (Teams)
-- Time: 2026-12-10T11:25:05Z (Asia/Shanghai 2026-12-10 19:25)
-- Tags: Event-Driven, Microservices, Concurrency
-- Domains: Backend & Architecture
-- Link: https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/
-- Editor note: A hands-on walkthrough of migrating a Kotlin/Spring Boot service from synchronous REST to Kafka event-driven messaging, covering typed events, coroutine-based publish confirmation, retries, dead-letter topics, and partition-level concurrency.
-
-## From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-10T10:00:00Z (Asia/Shanghai 2026-12-10 18:00)
-- Tags: Security, Debugging, Linux
-- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
-- Link: https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/
-- Editor note: A detailed threat-intelligence deep dive into a sophisticated espionage campaign, covering firmware-level bootkits, fileless Windows persistence, zero-day exploitation chains, and reverse-engineered malware families with actionable hunting guidance.
-
-## Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
-- Source: Cloudflare (Teams)
-- Time: 2026-12-10T10:00:00Z (Asia/Shanghai 2026-12-10 18:00)
-- Tags: Networking, Security, Platform Engineering
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
-- Editor note: It details the technical and legal conflict over court-ordered country-specific DNS blocking, offering transferable lessons on DNS architecture, privacy, and Internet infrastructure governance.
-
-## Decision models in ADK
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-10T09:00:00Z (Asia/Shanghai 2026-12-10 17:00)
-- Tags: AI Engineering, AI Agent, LLM
-- Domains: AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/
-- Editor note: It explains the design trade-offs, code patterns, and benchmarks behind ADK's classifier API for making fast, low-cost agent decisions without full LLM calls.

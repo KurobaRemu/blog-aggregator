@@ -5,9 +5,55 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/databases.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何在 Databricks 将数千个数据库升级到 MySQL 8.4</title>
+      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
+      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了在 70+ 区域、多云环境下将数千个 MySQL 实例升级到 8.4 的工程实践，涵盖基于 Temporal 的持久化升级控制面、写密集库切换优化、反向复制应急恢复验证，以及用编码代理压缩兼容性修复成本，具备可迁移的取舍与经验。
+原题：How we upgraded thousands of databases to MySQL 8.4 at Databricks</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据库</category>
+      <category>MySQL</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>从 24 小时到 6 秒：基于 ADK 与 Cloud SQL 的支持智能体</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了从批量爬取到事件驱动 RAG 的完整架构演进，包含五个子任务的延迟预算、AST 分块与数据库内向量化等具体工程取舍，具备可迁移的实践价值。
+原题：From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>数据库</category>
+      <category>事件驱动</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>无需向量索引的向量搜索：ClickHouse 中的量化编解码器</title>
+      <link>https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</guid>
+      <pubDate>Thu, 17 Dec 2026 10:40:34 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 ClickHouse 量化编解码器实现向量检索的设计取舍，包含两阶段召回重排机制、与 HNSW 及精确扫描的对比实验和持续写入场景下的性能分析，具备可迁移的工程细节。
+原题：Vector search without a vector index: quantized codecs in ClickHouse</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>搜索与索引</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>自动并行副本正式 GA：无需逐查询调优即可加速重查询</title>
       <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
@@ -161,50 +207,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>在混合架构中使用自管理 Active Directory 为 Amazon RDS for SQL Server 配置 MSDTC</title>
-      <link>https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:26:23 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了在混合架构下为 RDS for SQL Server 配置 MSDTC 的认证模型、网络流量与事务提升验证，包含 Kerberos 双向认证和架构取舍，属于有工程细节的设计说明。
-原题：Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>数据库</category>
-      <category>网络与协议</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>将 SQL Server hierarchyid 迁移到 Aurora PostgreSQL：带完整性校验的迁移指南</title>
-      <link>https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:23:09 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 SQL Server hierarchyid 迁移到 Aurora PostgreSQL 的数据模型取舍，涵盖约束设计、递归 CTE 重写与完整性校验，属于有实质工程细节的迁移实践。
-原题：Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>三个月扩展到 4000 万个 Git 仓库的经验总结</title>
-      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
-      <description xml:lang="zh-CN">Cloudflare 工程团队详述用 Durable Objects 为每个仓库提供隔离计算与 SQLite 存储来支撑千万级 Git 仓库的架构取舍，包含并发、隔离、鉴权与性能细节，可迁移性强。
-原题：What we learned from scaling Git to 40 million repos in 3 months</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>分布式系统</category>
-      <category>数据库</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

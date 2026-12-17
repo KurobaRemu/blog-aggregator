@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we built a composable clinical data layer at Merck &amp; Co., Inc.</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:37:53 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture case study on building a composable, specification-driven clinical data layer with serverless orchestration, capability discovery, and traceability trade-offs.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>System Design</category>
+      <category>Serverless</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture walkthrough of replacing batch-crawled RAG with an event-driven pipeline, including per-stage latency budgets, AST-based chunking, and in-database vector indexing.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Databases</category>
+      <category>Event-Driven</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Story Tools: Hybrid Approach to Storyboards in Blender</title>
+      <link>https://code.blender.org/2026/12/story-tools/</link>
+      <guid isPermaLink="true">https://code.blender.org/2026/12/story-tools/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:55:41 GMT</pubDate>
+      <description xml:lang="en">It explains the design trade-offs behind Blender&apos;s hybrid 2D/3D storyboarding architecture, including the Edit Scene concept, scene time synchronization, and reusable scene assets.</description>
+      <dc:creator>Blender</dc:creator>
+      <category>System Design</category>
+      <category>Frontend</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>How we built durable, terabyte-scale data sync with Temporal</title>
+      <link>https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</link>
+      <guid isPermaLink="true">https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of migrating terabyte-scale data sync from BullMQ to Temporal, covering stage decomposition, retry boundaries, S3 handoffs, and timeout constraints with transferable lessons.</description>
+      <dc:creator>Temporal</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
+    </item>
     <item>
       <title>Closing the loop from AI insights to action with one semantic model</title>
       <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</link>
@@ -567,93 +624,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</title>
-      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of Meta&apos;s OHTTP deployment, covering HPKE encryption, third-party relay routing, chunked streaming, and scalability and non-targetability trade-offs at billions-of-users scale.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>How to choose the right architecture for your AI agents</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture piece comparing three agent execution topologies on Kubernetes, with concrete trade-offs around credential isolation, sandboxing, and compute lifecycle.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Kubernetes</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
-      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture account of backing each Git repository with a Durable Object and embedded SQLite, covering isolation, concurrency, auth, and latency trade-offs at tens of millions of repos.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Databases</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
-      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It details an inline policy-enforcement architecture in the cloud API request path, with concrete implementation mechanics and design trade-offs that generalize beyond the product.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>AWS</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Unpatched critical vulnerabilities in orjson</title>
-      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed security disclosure of unpatched orjson deserialization and code-execution vulnerabilities, with reproducible JWT forgery and cache-poisoning examples plus migration guidance.</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>Security</category>
-      <category>Python</category>
-      <category>Caching</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>Messaging in Microservices: A Beginner’s Guide to Apache Kafka</title>
-      <link>https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</link>
-      <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</guid>
-      <pubDate>Thu, 10 Dec 2026 11:25:05 GMT</pubDate>
-      <description xml:lang="en">A hands-on walkthrough of migrating a Kotlin/Spring Boot service from synchronous REST to Kafka event-driven messaging, covering typed events, coroutine-based publish confirmation, retries, dead-letter topics, and partition-level concurrency.</description>
-      <dc:creator>Kotlin</dc:creator>
-      <category>Event-Driven</category>
-      <category>Microservices</category>
-      <category>Concurrency</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <source url="https://blog.jetbrains.com/kotlin/feed/">Kotlin</source>
     </item>
   </channel>
 </rss>

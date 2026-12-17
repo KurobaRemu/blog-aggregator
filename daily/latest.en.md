@@ -1,86 +1,102 @@
-# Engineering Blogs · Daily · 2026-12-17
+# Engineering Blogs · Daily · 2026-12-18
 
-Generated: 2026-12-17T08:05:08Z (Asia/Shanghai 2026-12-17 16:05)
-Count: 10
-snapshot_id: ba91812c7c7d3b3c
+Generated: 2026-12-17T18:50:43Z (Asia/Shanghai 2026-12-18 02:50)
+Count: 12
+snapshot_id: 9b2a8a65d5842a0d
 Editor notes are in English.
 
-## A Lean introduction to dependent types
-- Source: Eli Bendersky (Indie)
-- Time: 2026-12-17T01:56:00Z (Asia/Shanghai 2026-12-17 09:56)
-- Tags: Type Systems, Functional Programming
-- Domains: Languages & Systems
-- Link: https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/
-- Editor note: A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.
+## How we built a composable clinical data layer at Merck & Co., Inc.
+- Source: AWS Architecture Blog (Teams)
+- Time: 2026-12-17T18:37:53Z (Asia/Shanghai 2026-12-18 02:37)
+- Tags: System Design, Serverless, Data Engineering
+- Domains: Backend & Architecture, Data & Storage, Infra & Cloud Native
+- Link: https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/
+- Editor note: A detailed architecture case study on building a composable, specification-driven clinical data layer with serverless orchestration, capability discovery, and traceability trade-offs.
 
-## A Framework for Anonymizing Unstructured Data
-- Source: Engineering at Meta (Teams)
-- Time: 2026-12-17T00:30:37Z (Asia/Shanghai 2026-12-17 08:30)
-- Tags: Security, AI Engineering, Data Engineering
-- Domains: Data & Storage, AI & Machine Learning, Eng & Security
-- Link: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
-- Editor note: Meta's engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.
+## How we upgraded thousands of databases to MySQL 8.4 at Databricks
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-17T18:30:00Z (Asia/Shanghai 2026-12-18 02:30)
+- Tags: Databases, MySQL, SRE
+- Domains: Data & Storage, Infra & Cloud Native
+- Link: https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks
+- Editor note: A detailed engineering account of upgrading thousands of MySQL instances across 70+ regions and three clouds, covering a Temporal-based durable upgrade control plane, switchover optimization for write-heavy databases, reverse replication for emergency recovery, and using coding agents to compress compatibility remediation.
 
-## Trusting the bytes: Automated formal verification at the machine code level
-- Source: Amazon Science (Teams)
-- Time: 2026-12-16T21:39:50Z (Asia/Shanghai 2026-12-17 05:39)
-- Tags: AI Engineering, Compilers & Runtimes, Security
-- Domains: AI & Machine Learning, Languages & Systems, Eng & Security
-- Link: https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level
-- Editor note: A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.
+## The Most Underestimated Dataset In Your Data Estate
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-17T18:00:00Z (Asia/Shanghai 2026-12-18 02:00)
+- Tags: AI Engineering, AI Agent, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate
+- Editor note: It makes a substantive engineering case for treating AI agent traces as governed first-class data, covering retention trade-offs, evaluation loops, and compounding storage and governance costs.
 
-## How we built raven-1 to evaluate million-token agent trajectories
-- Source: LangChain (Teams)
-- Time: 2026-12-16T20:03:54Z (Asia/Shanghai 2026-12-17 04:03)
+## Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
+- Source: Hugging Face (Teams)
+- Time: 2026-12-17T17:52:43Z (Asia/Shanghai 2026-12-18 01:52)
 - Tags: AI Engineering, LLM, AI Agent
 - Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
-- Editor note: It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.
+- Link: https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
+- Editor note: It details the retrained Decision adapter, a production routing deployment at AskIBM with measured latency and accuracy trade-offs, and an MCP-based pattern for augmenting frontier models with focused agent functions.
 
-## Closing the loop from AI insights to action with one semantic model
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T18:30:00Z (Asia/Shanghai 2026-12-17 02:30)
-- Tags: AI Agent, AI Engineering, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/
-- Editor note: It offers a substantive engineering design for safely closing the loop from AI insights to actions, detailing how a shared semantic model can constrain inputs, declare impact, enforce deterministic rules, and support reversibility.
+## Flexible Floating Point Precision and Analysis in CCCL
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-17T17:39:15Z (Asia/Shanghai 2026-12-18 01:39)
+- Tags: C/C++, Performance, Compilers & Runtimes
+- Domains: Observability & Perf, Languages & Systems
+- Link: https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/
+- Editor note: It explains the precision-performance trade-offs of float-float, double-double, and integer-based FP64 emulation in CCCL, with code examples and analysis tooling for matching application error tolerances.
 
-## How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse
+## Put chaos on a schedule: Automating fault experiments with Cloud Workflows
 - Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: Data Engineering, Performance, System Design
-- Domains: Backend & Architecture, Data & Storage, Observability & Perf
-- Link: https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/
-- Editor note: A detailed engineering account of re-architecting petabyte-scale ad bid pipelines onto an Iceberg lakehouse, covering storage-compute decoupling, idempotent partition commits, OOM mitigation, and join optimization trade-offs.
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: SRE, Observability, Serverless
+- Domains: Infra & Cloud Native, Observability & Perf
+- Link: https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/
+- Editor note: It details a five-stage Cloud Workflows orchestration for scheduled chaos experiments, including PromQL-based circuit breaking and automated rollback, offering transferable reliability engineering practice.
 
-## Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI
+## 1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL
 - Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: AI Agent, AI Engineering, Networking
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/
-- Editor note: It presents a concrete multi-agent architecture with ADK, A2A, and MCP, and explains the trade-offs among five MCP transport options under real production network boundaries such as VPCs, WAFs, and IAM.
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: Kubernetes, AI Engineering, Performance
+- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
+- Link: https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/
+- Editor note: It details the architecture and trade-offs behind scaling a million concurrent RL sandboxes on GKE, covering control-plane design, on-demand image streaming, tail latency, and durable isolation.
 
-## Which ADK runtime control to choose and when
+## From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL
 - Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: AI Agent, AI Engineering, LLM
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: AI Engineering, Databases, Event-Driven
+- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
+- Link: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
+- Editor note: A detailed architecture walkthrough of replacing batch-crawled RAG with an event-driven pipeline, including per-stage latency budgets, AST-based chunking, and in-database vector indexing.
+
+## Ground Agents in Business Context with NVIDIA Auto-Ontology
+- Source: NVIDIA Developer (Teams)
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: AI Agent, AI Engineering, SQL
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/
+- Editor note: It presents a concrete engineering approach to grounding analytics agents in reusable business semantics, covering ontology generation from schema metadata, MCP/REST integration, accuracy evaluation, and cross-platform exchange with benchmark results.
+
+## How AI Protected helps creators share their work with an invisible watermark
+- Source: Dropbox Tech (Teams)
+- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
+- Tags: AI Engineering, Machine Learning
 - Domains: AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/
-- Editor note: It maps common production agent failure modes to deterministic ADK runtime controls, with concrete trade-offs and guidance on when each control should be skipped.
+- Link: https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark
+- Editor note: A detailed engineering account of designing bounded adversarial perturbations for invisible watermarks and evaluating them against LoRA fine-tuning, with concrete tradeoffs between imperceptibility and protection strength.
 
-## Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills
+## Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay
 - Source: NVIDIA Developer (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: AI Agent, Security, Platform Engineering
-- Domains: Infra & Cloud Native, AI & Machine Learning, Eng & Security
-- Link: https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
-- Editor note: It explains a concrete, verifiable OCI-based distribution and signing workflow for agent skills and plugins, with enough implementation detail to be useful for supply-chain security work.
+- Time: 2026-12-17T16:00:00Z (Asia/Shanghai 2026-12-18 00:00)
+- Tags: AI Agent, AI Engineering, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/
+- Editor note: It details a reference architecture for long-running simulation agents, covering sandboxed code execution, durable Temporal workflows, call tracing, and physics-based validation with concrete engineering trade-offs.
 
-## Streaming Market Data at Scale with NVIDIA Holoscan Finance
+## Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX
 - Source: NVIDIA Developer (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: Stream Processing, Performance, Data Engineering
-- Domains: Data & Storage, Observability & Perf
-- Link: https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/
-- Editor note: It details a GPU streaming market-data pipeline with FIX SBE decoding, rolling risk analytics, backpressure-aware execution graph design, and numerical validation against CPU references.
+- Time: 2026-12-17T16:00:00Z (Asia/Shanghai 2026-12-18 00:00)
+- Tags: Performance, AI Engineering, Python
+- Domains: Observability & Perf, AI & Machine Learning, Languages & Systems
+- Link: https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
+- Editor note: A concrete inference-optimization walkthrough that exports and compiles a diffusion denoising transformer into a TensorRT RTX engine, covering FP8 quantization, activation calibration, and measured latency and memory gains.
