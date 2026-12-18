@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</title>
+      <link>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed design write-up on decoupling inference engines via a versioned gRPC sidecar, using Rust to bypass the Python GIL on the request path, with benchmark results and failure-isolation trade-offs.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Engineering</category>
+      <category>Kubernetes</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
+      <description xml:lang="en">A detailed incident analysis of how an RPKI trust anchor failure affected BGP route validation, relying party behavior, and real-world routing data.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Networking</category>
+      <category>Incident Review</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
       <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</link>
@@ -180,6 +210,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+    <item>
+      <title>From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</title>
+      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the identity and credential-lifecycle problem in cloud development environments, separating human from machine identity and showing a concrete Kubernetes service-account-based tbot configuration.</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
     </item>
     <item>
       <title>How Inductive runs fast, isolated FEP simulations at scale on Modal</title>
@@ -409,48 +453,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
-    </item>
-    <item>
-      <title>Practical steps to harden your cloud against machine-speed account takeover</title>
-      <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:20:00 GMT</pubDate>
-      <description xml:lang="en">A concrete cloud identity-hardening guide from Google Cloud&apos;s CISO that maps account-takeover risks to actionable credential and IAM controls.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Ahead of the deadline: How Cloudflare is upgrading your domain&apos;s cryptography</title>
-      <link>https://blog.cloudflare.com/pq-your-domain/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
-      <description xml:lang="en">It gives a detailed engineering account of migrating TLS encryption and certificates to post-quantum cryptography across Cloudflare&apos;s two-leg proxy architecture, including timelines, compatibility trade-offs, and concrete operator guidance.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
-      <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on engineering write-up of a coherent 8-channel SDR covering hardware design, phase calibration, and real-world direction-finding experiments.</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>Networking</category>
-      <category>Debugging</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
   </channel>
 </rss>

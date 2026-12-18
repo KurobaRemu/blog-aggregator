@@ -5,9 +5,103 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Agent 正在走向异步</title>
+      <link>https://www.langchain.com/blog/agents-are-going-async</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-are-going-async</guid>
+      <pubDate>Fri, 18 Dec 2026 16:20:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了异步子代理的架构设计，包括编排器与后台工作者的拆分、任务管理工具和通知机制，属于有技术细节的 AI 工程设计说明。
+原题：Agents Are Going Async</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>能付款的 Agent：用 Stripe Link 与 Managed Deep Agents 构建 Restock</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了可支付 AI Agent 的架构设计，涵盖 MPP 支付协议、凭证隔离、人工审批与预算控制等工程取舍，具有可迁移的实践价值。
+原题：Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API设计</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>个人 Agent 如何通过 Poppy 登录</title>
+      <link>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
+原题：How Personal Agents Sign In with Poppy</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>使用 Auth0 CIBA 为 AI Agent 添加人工审批</title>
+      <link>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/add-human-approval-ai-agents-ciba/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:25:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
+原题：Add Human Approval to AI Agents with Auth0 CIBA</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>我们如何构建 ChatGPT 中的 Intelligent UI</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 ChatGPT 响应系统的架构演进，对比 Markdown、预置卡片与 HTML 的取舍，并说明服务端编译器、客户端运行时和原生渲染器的设计，属于有细节的系统设计实践。
+原题：How we built Intelligent UI in ChatGPT</description>
+      <dc:creator>OpenAI Engineering</dc:creator>
+      <category>系统设计</category>
+      <category>前端工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://openai.com/news/engineering/rss.xml">OpenAI Engineering</source>
+    </item>
+    <item>
+      <title>利用 RSS 与 IP 分片实现 Linux IP 栈中的并发处理</title>
+      <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2026/12/linux-ip-concurrency.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析 Linux 内核网络栈中 RSS 与 IP 分片交互导致同一 TCP 连接并发处理的机制，属于高价值的内核并发与安全工程分析。
+原题：Concurrency in the Linux IP stack using RSS and IP fragmentation</description>
+      <dc:creator>Google Project Zero</dc:creator>
+      <category>Linux</category>
+      <category>并发编程</category>
+      <category>网络与协议</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
+    </item>
     <item>
       <title>为 coding agent 构建 CLI</title>
       <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
@@ -22,6 +116,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Neki 推出外部分片功能</title>
+      <link>https://planetscale.com/blog/announcing-external-shards-in-neki</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/announcing-external-shards-in-neki</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 Neki 外部分片如何通过路由器和后台复制实现 Postgres 零停机迁移，包含拓扑配置、MoveTables 流程、序列同步与流量切换等可迁移的工程细节。
+原题：Announcing external shards in Neki</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
     </item>
     <item>
       <title>别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB</title>
@@ -84,6 +193,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>Pinterest 用强化学习实现更智能、更安全的自动出价</title>
+      <link>https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</link>
+      <guid isPermaLink="true">https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</guid>
+      <pubDate>Thu, 17 Dec 2026 18:01:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 将强化学习作为 PID 控制器的元控制器来调节自动出价参数的工程设计与安全取舍，包含状态、动作、奖励设计及在线探索与训练细节，具有可迁移的实践经验。
+原题：Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</description>
+      <dc:creator>Pinterest</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
     </item>
     <item>
       <title>从 24 小时到 6 秒：基于 ADK 与 Cloud SQL 的支持智能体</title>
@@ -622,80 +746,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Netflix 模型服务中的推理：从经典机器学习到 LLM</title>
-      <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Fri, 11 Dec 2026 17:01:03 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 工程博客详述模型推理从进程内 JVM 执行演进到基于 Triton 与 Open Inference Protocol 的统一推理服务，包含架构取舍与规模化经验，具备可迁移的工程价值。
-原题：Inference in Netflix’s Model Serving: From Classical ML to LLMs</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>用这套参考架构基于 Gemini 构建生产级语音与视频 Agent</title>
-      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了实时多模态语音/视频 Agent 的解耦参考架构，涵盖媒体网关、会话编排、异步遥测及打断协议等具体工程取舍，具备可迁移的设计细节。
-原题：Build production-grade voice and video agents with Gemini with this reference architecture</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>系统设计</category>
-      <category>实时通信</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>避免 Next.js Service Worker 缓存认证重定向</title>
-      <link>https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:33 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 Next.js Service Worker 缓存认证重定向导致会话串页的问题，给出了缓存分层、静态资源白名单和旧缓存清理的具体工程方案，具有可迁移的实践经验。
-原题：Keep Next.js Service Workers from Caching Auth Redirects</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>前端工程</category>
-      <category>缓存</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>如何在 Windows 资源管理器中钩住粘贴操作？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Windows 剪贴板虚拟文件机制（CFSTR_FILEGROUPDESCRIPTOR 与 CFSTR_FILECONTENTS）的实现细节，纠正了“钩住资源管理器”的错误思路，具有可迁移的 API 设计经验。
-原题：How can I hook the Paste operation in Windows Explorer?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API设计</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>材质光照节点：在 EEVEE 中掌控光照</title>
-      <link>https://code.blender.org/2026/12/material-lighting-nodes-eevee/</link>
-      <guid isPermaLink="true">https://code.blender.org/2026/12/material-lighting-nodes-eevee/</guid>
-      <pubDate>Fri, 11 Dec 2026 11:24:41 GMT</pubDate>
-      <description xml:lang="zh-CN">Blender 官方开发者博客深入讲解 EEVEE 材质光照节点的编译器实现（光照迭代区）与 NPR 着色设计取舍，属于渲染引擎架构与图形工程细节。
-原题：Material Lighting Nodes: Taking Control of Light in EEVEE</description>
-      <dc:creator>Blender</dc:creator>
-      <category>编译器与运行时</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://code.blender.org/rss">Blender</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,52 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
+      <description xml:lang="en">A detailed incident analysis of how an RPKI trust anchor failure affected BGP route validation, relying party behavior, and real-world routing data.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Networking</category>
+      <category>Incident Review</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
+      <description xml:lang="en">Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe&apos;s Link over the Machine Payments Protocol.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API Design</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Adding custom CodeQL queries to Code Scanning</title>
+      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering guide to configuring CodeQL code scanning, covering workflow setup, build modes, and custom query suites with concrete repository examples.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>Security</category>
+      <category>CI/CD</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
     <item>
       <title>In knots about curves</title>
       <link>https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/</link>
@@ -119,6 +162,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
+    </item>
+    <item>
+      <title>From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</title>
+      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the identity and credential-lifecycle problem in cloud development environments, separating human from machine identity and showing a concrete Kubernetes service-account-based tbot configuration.</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
     </item>
     <item>
       <title>How Inductive runs fast, isolated FEP simulations at scale on Modal</title>
@@ -315,120 +372,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
-    </item>
-    <item>
-      <title>Practical steps to harden your cloud against machine-speed account takeover</title>
-      <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:20:00 GMT</pubDate>
-      <description xml:lang="en">A concrete cloud identity-hardening guide from Google Cloud&apos;s CISO that maps account-takeover risks to actionable credential and IAM controls.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
-      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It details how Thales models security telemetry as a property graph in BigQuery, using GQL multi-hop traversal and graph algorithms to correlate isolated alerts into attack stories, with concrete design trade-offs worth reusing.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Databases</category>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Dispatches from O&apos;Reilly: The interfaces are arriving</title>
-      <link>https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:26:38 GMT</pubDate>
-      <description xml:lang="en">A substantive analysis of how standardizing agent interfaces like MCP and A2A reshapes integration reuse and security boundaries for engineering teams.</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Ahead of the deadline: How Cloudflare is upgrading your domain&apos;s cryptography</title>
-      <link>https://blog.cloudflare.com/pq-your-domain/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
-      <description xml:lang="en">It gives a detailed engineering account of migrating TLS encryption and certificates to post-quantum cryptography across Cloudflare&apos;s two-leg proxy architecture, including timelines, compatibility trade-offs, and concrete operator guidance.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>GitLab AI Context: Keep Issue Text from Steering Agents</title>
-      <link>https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:37 GMT</pubDate>
-      <description xml:lang="en">It examines a concrete GitLab change to argue that page content must never expand an agent&apos;s authority, with practical guidance on least-privilege credentials, tool policy, and boundary testing.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Keep Next.js Service Workers from Caching Auth Redirects</title>
-      <link>https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:33 GMT</pubDate>
-      <description xml:lang="en">It explains a subtle service worker caching pitfall that leaks authenticated redirects and offers a concrete allow-list and cache-retirement strategy with test guidance.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>Frontend</category>
-      <category>Caching</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>clickhousectl 1.0: rethinking how agents get cloud access</title>
-      <link>https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</guid>
-      <pubDate>Fri, 11 Dec 2026 13:30:27 GMT</pubDate>
-      <description xml:lang="en">A detailed design write-up on permission negotiation for AI agents, covering least-privilege scoping, short-lived credentials, and human-in-the-loop approval with concrete implementation details.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>AI Agent</category>
-      <category>Auth &amp; Access</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>How do AI agents behave when facing human and AI adversaries?</title>
-      <link>https://metr.org/notes/2026-12-11-agents-vs-adversaries/</link>
-      <guid isPermaLink="true">https://metr.org/notes/2026-12-11-agents-vs-adversaries/</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">METR presents preliminary case studies of AI agents in adversarial settings, with concrete experimental setups and transferable observations about agent behavior.</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://metr.org/feed.xml">METR</source>
     </item>
   </channel>
 </rss>

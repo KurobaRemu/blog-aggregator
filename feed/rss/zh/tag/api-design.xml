@@ -5,9 +5,57 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/api-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>能付款的 Agent：用 Stripe Link 与 Managed Deep Agents 构建 Restock</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了可支付 AI Agent 的架构设计，涵盖 MPP 支付协议、凭证隔离、人工审批与预算控制等工程取舍，具有可迁移的实践价值。
+原题：Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API设计</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>个人 Agent 如何通过 Poppy 登录</title>
+      <link>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
+原题：How Personal Agents Sign In with Poppy</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>使用 Auth0 CIBA 为 AI Agent 添加人工审批</title>
+      <link>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/add-human-approval-ai-agents-ciba/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:25:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
+原题：Add Human Approval to AI Agents with Auth0 CIBA</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
     <item>
       <title>为 coding agent 构建 CLI</title>
       <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
@@ -80,20 +128,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>如何在 Windows 资源管理器中钩住粘贴操作？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Windows 剪贴板虚拟文件机制（CFSTR_FILEGROUPDESCRIPTOR 与 CFSTR_FILECONTENTS）的实现细节，纠正了“钩住资源管理器”的错误思路，具有可迁移的 API 设计经验。
-原题：How can I hook the Paste operation in Windows Explorer?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API设计</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

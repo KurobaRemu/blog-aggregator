@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/frontend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>技术即情感：将 Emotion Agency 网站构建为一个连续世界</title>
+      <link>https://tympanus.net/codrops/2026/12/18/emotion-agency/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/18/emotion-agency/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:03:05 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了从 WebGPU 计算着色器粒子模拟迁移到 WebGL 的工程取舍，以及 DOM 与 WebGL 分层、跨页面连续场景和真实设备性能的实践细节，具备可迁移的技术深度。
+原题：Technology as Emotion: Building the Emotion Agency Website as a Single World</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>Web性能</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>我们如何构建 ChatGPT 中的 Intelligent UI</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 ChatGPT 响应系统的架构演进，对比 Markdown、预置卡片与 HTML 的取舍，并说明服务端编译器、客户端运行时和原生渲染器的设计，属于有细节的系统设计实践。
+原题：How we built Intelligent UI in ChatGPT</description>
+      <dc:creator>OpenAI Engineering</dc:creator>
+      <category>系统设计</category>
+      <category>前端工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://openai.com/news/engineering/rss.xml">OpenAI Engineering</source>
+    </item>
     <item>
       <title>Story Tools：Blender 中分镜的混合式方案</title>
       <link>https://code.blender.org/2026/12/story-tools/</link>
@@ -115,22 +146,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="http://tech.trivago.com/rss.xml">Trivago</source>
-    </item>
-    <item>
-      <title>避免 Next.js Service Worker 缓存认证重定向</title>
-      <link>https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:33 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 Next.js Service Worker 缓存认证重定向导致会话串页的问题，给出了缓存分层、静态资源白名单和旧缓存清理的具体工程方案，具有可迁移的实践经验。
-原题：Keep Next.js Service Workers from Caching Auth Redirects</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>前端工程</category>
-      <category>缓存</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
   </channel>
 </rss>

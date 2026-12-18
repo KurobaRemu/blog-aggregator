@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>理解评估，第 1 部分：机器学习评估</title>
+      <link>https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:02:28 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统讲解机器学习评估中的常见陷阱，涵盖损失函数与评估指标的区别、数据划分与交叉验证策略、分类指标，并强调指标误导的工程判断，具有可迁移的实践价值。
+原题：Understanding evals, Part 1: Machine learning evaluation</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>机器学习</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
     <item>
       <title>NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要</title>
       <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
@@ -20,6 +33,63 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理档位高效完成 agentic coding</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用单一 LoRA 适配器覆盖多个推理档位的 RL 训练方法，并对比了多家团队在推理预算控制与效率奖励上的设计取舍，具有可迁移的工程细节。
+原题：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>纯语音语言模型的缩放定律</title>
+      <link>https://machinelearning.apple.com/research/scaling-laws-speech-models</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/scaling-laws-speech-models</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该论文基于 7M 小时语料和 50 余组模型配置，系统推导语音语言模型的神经缩放定律，并给出容量与数据的最优分配及与文本模型的对比，属于有深入实验细节的 AI 工程研究。
+原题：Scaling Laws for Speech-Only Language Models</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>模型用多少个神经元存储一个人的生日？</title>
+      <link>https://transformer-circuits.pub/2026/birthyears/index.html</link>
+      <guid isPermaLink="true">https://transformer-circuits.pub/2026/birthyears/index.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该文通过消融与神经元恢复实验，量化了 MoE 模型中出生年份事实的分布式存储与单神经元可解释性边界，属于有方法细节和可迁移结论的 AI 工程研究。
+原题：How many neurons does a model use to store someone’s birthday?</description>
+      <dc:creator>Transformer Circuits</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
+    </item>
+    <item>
+      <title>Pinterest 用强化学习实现更智能、更安全的自动出价</title>
+      <link>https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</link>
+      <guid isPermaLink="true">https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</guid>
+      <pubDate>Thu, 17 Dec 2026 18:01:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 将强化学习作为 PID 控制器的元控制器来调节自动出价参数的工程设计与安全取舍，包含状态、动作、奖励设计及在线探索与训练细节，具有可迁移的实践经验。
+原题：Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</description>
+      <dc:creator>Pinterest</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
     </item>
     <item>
       <title>AI Protected 如何通过不可见水印帮助创作者分享作品</title>
@@ -190,36 +260,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>十年：从一篇里程碑论文到一百万次 AI 眼底筛查</title>
-      <link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
-      <guid isPermaLink="true">https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:02 GMT</pubDate>
-      <description xml:lang="zh-CN">Google Research 回顾了糖尿病视网膜病变 AI 筛查模型从论文到百万级临床部署的十年历程，包含本地合作、监管审批、公平性与真实世界验证等可迁移的工程与落地经验。
-原题：10 years: From a landmark paper to one million AI eye screenings</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>缓解电网拥塞：CANOS-PST 与 CANOS-Switch</title>
-      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
-      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
-      <description xml:lang="zh-CN">DeepMind 详细介绍了用图神经网络加可微潮流求解器优化电网拥塞控制的方法，包含模型设计、基准对比和工程落地考量，属于有技术深度的 AI 工程文章。
-原题：Easing power grid congestion</description>
-      <dc:creator>Google DeepMind</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
     </item>
   </channel>
 </rss>

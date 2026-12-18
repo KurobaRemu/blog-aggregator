@@ -5,9 +5,56 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/auth-access.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>构建“公司级 Agent 框架”的五个组件</title>
+      <link>https://www.langchain.com/blog/components-building-company-harness</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/components-building-company-harness</guid>
+      <pubDate>Fri, 18 Dec 2026 16:13:19 GMT</pubDate>
+      <description xml:lang="zh-CN">LangChain 工程团队系统总结了构建企业内部 AI Agent 的五个核心组件（身份、记忆、沙箱执行、定时运行、交互界面），并给出真实取舍分析，属于可迁移的 AI 工程实践经验。
+原题：The five components of building a &quot;company harness&quot;</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>个人 Agent 如何通过 Poppy 登录</title>
+      <link>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:50:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
+原题：How Personal Agents Sign In with Poppy</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>使用 Auth0 CIBA 为 AI Agent 添加人工审批</title>
+      <link>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/add-human-approval-ai-agents-ciba/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:25:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
+原题：Add Human Approval to AI Agents with Auth0 CIBA</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>权限与认证</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
     <item>
       <title>你的工作站，随笔记本而行：Rune 的 Tailscale 集成</title>
       <link>https://tailscale.com/blog/rune-remote-workspace-tsnet</link>
@@ -37,6 +84,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>从堡垒机到 Workspace：无需 VPN 或静态密钥的云开发环境安全方案</title>
+      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了云开发环境中的身份与凭证生命周期问题，区分人类身份与机器身份，并给出基于 Kubernetes service account 的 tbot 配置示例，具有可迁移的工程实践价值。
+原题：From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
     </item>
     <item>
       <title>设备授权流程 vs. CIBA：谁在传递会话？</title>
@@ -96,51 +158,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
-    </item>
-    <item>
-      <title>加固云环境抵御机器速度账户接管的实用步骤</title>
-      <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:20:00 GMT</pubDate>
-      <description xml:lang="zh-CN">来自 Google Cloud CISO 的云安全加固实践指南，围绕账户接管风险给出具体可落地的身份与凭据控制措施，具备工程细节和可迁移性。
-原题：Practical steps to harden your cloud against machine-speed account takeover</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>GitLab AI 上下文：防止 issue 文本操纵 Agent</title>
-      <link>https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:37 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从 GitLab issue 页面注入 AI 上下文这一具体变更出发，深入讨论了 AI Agent 的提示注入边界、最小权限与工具策略设计，并给出可复用的测试方法，属于有工程取舍的 AI 安全实践。
-原题：GitLab AI Context: Keep Issue Text from Steering Agents</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>clickhousectl 1.0：重新思考 Agent 如何获取云访问权限</title>
-      <link>https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</guid>
-      <pubDate>Fri, 11 Dec 2026 13:30:27 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了为 AI Agent 设计权限协商机制的设计取舍与实现细节，涉及最小权限、短时凭证和人在回路，具有可迁移的工程实践价值。
-原题：clickhousectl 1.0: rethinking how agents get cloud access</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>AI Agent</category>
-      <category>权限与认证</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

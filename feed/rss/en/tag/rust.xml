@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/rust.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</title>
+      <link>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed design write-up on decoupling inference engines via a versioned gRPC sidecar, using Rust to bypass the Python GIL on the request path, with benchmark results and failure-isolation trade-offs.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Engineering</category>
+      <category>Kubernetes</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
     <item>
       <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
       <link>https://huggingface.co/blog/tokenizers-v1-release</link>
@@ -75,21 +90,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
-    </item>
-    <item>
-      <title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
-      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
-      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Cloudflare open-sources its Rust inference engine with concrete details on MoE/MLA model support, GPU kernel tuning, and prefill/decode disaggregation trade-offs.</description>
-      <dc:creator>Cloudflare Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Rust</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
     </item>
   </channel>
 </rss>

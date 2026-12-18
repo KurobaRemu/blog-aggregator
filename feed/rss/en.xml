@@ -3,11 +3,341 @@
   <channel>
     <title>Engineering Blogs</title>
     <link>https://blog-aggregator.pages.dev/en/</link>
-    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai. This file is truncated to the newest 200 items.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</title>
+      <link>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed design write-up on decoupling inference engines via a versioned gRPC sidecar, using Rust to bypass the Python GIL on the request path, with benchmark results and failure-isolation trade-offs.</description>
+      <dc:creator>NVIDIA Developer</dc:creator>
+      <category>AI Engineering</category>
+      <category>Kubernetes</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
+      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
+      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:53:57 GMT</pubDate>
+      <description xml:lang="en">Describes an autonomous agent system that automates data validation, metric selection, and routing between fine-tuning and prompt optimization, with quantified benchmark results and concrete handling of data-leakage and class-imbalance pitfalls.</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
+      <description xml:lang="en">A detailed incident analysis of how an RPKI trust anchor failure affected BGP route validation, relying party behavior, and real-world routing data.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Networking</category>
+      <category>Incident Review</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>How we co-designed and trained the next fully open Olmo on Google Cloud TPUs</title>
+      <link>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:30:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of co-designing a 72.6B-parameter MoE model on TPU v4, covering architecture ablations, custom Pallas kernels, sharding and XLA tuning that tripled MFU, plus measured goodput and resilience during a 14-trillion-token pretraining run.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Agents Are Going Async</title>
+      <link>https://www.langchain.com/blog/agents-are-going-async</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-are-going-async</guid>
+      <pubDate>Fri, 18 Dec 2026 16:20:23 GMT</pubDate>
+      <description xml:lang="en">Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Building Persistent Agents</title>
+      <link>https://www.langchain.com/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+      <pubDate>Fri, 18 Dec 2026 16:19:37 GMT</pubDate>
+      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>New context engineering challenges in late 2026</title>
+      <link>https://www.langchain.com/blog/context-engineering-challenges-late-2026</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/context-engineering-challenges-late-2026</guid>
+      <pubDate>Fri, 18 Dec 2026 16:18:54 GMT</pubDate>
+      <description xml:lang="en">LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How We Optimized Browser Use for Deep Agents</title>
+      <link>https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</guid>
+      <pubDate>Fri, 18 Dec 2026 16:17:42 GMT</pubDate>
+      <description xml:lang="en">We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here&apos;s what we learned.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How We Built LangChain’s Paid Media Agent</title>
+      <link>https://www.langchain.com/blog/paid-media-agent</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/paid-media-agent</guid>
+      <pubDate>Fri, 18 Dec 2026 16:15:31 GMT</pubDate>
+      <description xml:lang="en">How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How our GTM Agent builds consistent, high-quality sales artifacts</title>
+      <link>https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts</guid>
+      <pubDate>Fri, 18 Dec 2026 16:15:22 GMT</pubDate>
+      <description xml:lang="en">Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>The five components of building a &quot;company harness&quot;</title>
+      <link>https://www.langchain.com/blog/components-building-company-harness</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/components-building-company-harness</guid>
+      <pubDate>Fri, 18 Dec 2026 16:13:19 GMT</pubDate>
+      <description xml:lang="en">Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How We Built Our Design Agent</title>
+      <link>https://www.langchain.com/blog/design-agent</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/design-agent</guid>
+      <pubDate>Fri, 18 Dec 2026 16:12:27 GMT</pubDate>
+      <description xml:lang="en">How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How to build a knowledge factory for AI agents</title>
+      <link>https://www.langchain.com/blog/knowledge-factory</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/knowledge-factory</guid>
+      <pubDate>Fri, 18 Dec 2026 16:10:16 GMT</pubDate>
+      <description xml:lang="en">The knowledge factory is how LangChain keeps its agents&apos; company knowledge current: agents flag what&apos;s missing, and a curator agent fixes it in the background.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
+      <description xml:lang="en">Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe&apos;s Link over the Machine Payments Protocol.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API Design</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Managed Agents v0.10: Browser Use and Async Subagents</title>
+      <link>https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents</guid>
+      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
+      <description xml:lang="en">Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Adding custom CodeQL queries to Code Scanning</title>
+      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering guide to configuring CodeQL code scanning, covering workflow setup, build modes, and custom query suites with concrete repository examples.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>Security</category>
+      <category>CI/CD</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>Understanding evals, Part 1: Machine learning evaluation</title>
+      <link>https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:02:28 GMT</pubDate>
+      <description xml:lang="en">A practical, detail-rich guide to ML evaluation pitfalls, covering loss versus metrics, validation and cross-validation strategies, and classification metrics with an emphasis on spotting misleading numbers.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>Machine Learning</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>Using Lakebase to make Lakebase more reliable</title>
+      <link>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</guid>
+      <pubDate>Fri, 18 Dec 2026 14:21:30 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of an agent-driven reliability investigation pipeline, covering Postgres-backed state, transaction-scoped locking, evidence validation, and human approval gates.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>SRE</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Technology as Emotion: Building the Emotion Agency Website as a Single World</title>
+      <link>https://tympanus.net/codrops/2026/12/18/emotion-agency/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/18/emotion-agency/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:03:05 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering case study on migrating a GPU particle simulation from WebGPU compute shaders to WebGL, plus DOM/WebGL layering and continuous-scene architecture decisions.</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>Frontend</category>
+      <category>Web Performance</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>Fail Queued Notifications Without Retries in Laravel PHP</title>
+      <link>https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the retry trade-offs of FailOnException middleware for queued Laravel notifications, including the serialization bug and fix, with practical error-classification and testing guidance.</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Software Engineering</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>How Personal Agents Sign In with Poppy</title>
+      <link>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:50:00 GMT</pubDate>
+      <description xml:lang="en">It explains the Poppy protocol&apos;s discovery, signed agent identity, OAuth-based authorization, and privacy model for personal agents acting on behalf of users, offering concrete protocol design details.</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>Auth &amp; Access</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>Add Human Approval to AI Agents with Auth0 CIBA</title>
+      <link>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/add-human-approval-ai-agents-ciba/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:25:00 GMT</pubDate>
+      <description xml:lang="en">A detailed walkthrough of adding asynchronous human approval to AI agents with CIBA, covering the protocol mechanics, Auth0 configuration, and backend implementation for gating destructive actions.</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Agent</category>
+      <category>Auth &amp; Access</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of redesigning ChatGPT&apos;s response stack, comparing Markdown, prebuilt cards, and HTML and explaining the server-side compiler, client runtime, and native renderers behind Intelligent UI.</description>
+      <dc:creator>OpenAI Engineering</dc:creator>
+      <category>System Design</category>
+      <category>Frontend</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://openai.com/news/engineering/rss.xml">OpenAI Engineering</source>
+    </item>
+    <item>
+      <title>Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
+      <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2026/12/linux-ip-concurrency.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed kernel-level analysis of how Receive-Side Scaling and IP fragmentation interact to cause concurrent processing of a single TCP connection, offering transferable insight into concurrency and security remediation.</description>
+      <dc:creator>Google Project Zero</dc:creator>
+      <category>Linux</category>
+      <category>Concurrency</category>
+      <category>Networking</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
+    </item>
     <item>
       <title>Accelerating Full-Text Search in the Lakehouse with Search Optimization</title>
       <link>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</link>
@@ -47,6 +377,59 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It details a single LoRA adapter trained across multiple reasoning levels and compares how other teams control reasoning effort and reward token efficiency, offering transferable engineering trade-offs.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Scaling Laws for Speech-Only Language Models</title>
+      <link>https://machinelearning.apple.com/research/scaling-laws-speech-models</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/scaling-laws-speech-models</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A rigorous empirical study deriving neural scaling laws for speech-only language models from over 50 configurations on a 7M-hour corpus, with compute-optimal allocation analysis and a direct comparison to text LMs.</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>Machine Learning</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
+    <item>
+      <title>Announcing external shards in Neki</title>
+      <link>https://planetscale.com/blog/announcing-external-shards-in-neki</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/announcing-external-shards-in-neki</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains how Neki external shards enable zero-downtime Postgres migrations through routing, background replication, topology changes, sequence handling, and reversible traffic cutover.</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
+    </item>
+    <item>
+      <title>How many neurons does a model use to store someone’s birthday?</title>
+      <link>https://transformer-circuits.pub/2026/birthyears/index.html</link>
+      <guid isPermaLink="true">https://transformer-circuits.pub/2026/birthyears/index.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It quantifies how birth-year facts are distributed across neurons in a 550B MoE model using ablation and neuron-restoration experiments, offering concrete, transferable insight into interpretability and distributed storage.</description>
+      <dc:creator>Transformer Circuits</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
     </item>
     <item>
       <title>Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</title>
@@ -162,6 +545,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</title>
+      <link>https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</link>
+      <guid isPermaLink="true">https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</guid>
+      <pubDate>Thu, 17 Dec 2026 18:01:02 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of using reinforcement learning as a meta-controller over a production PID auto-bidding system, covering safety constraints, state/action/reward design, and online exploration trade-offs.</description>
+      <dc:creator>Pinterest</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
     </item>
     <item>
       <title>The Most Underestimated Dataset In Your Data Estate</title>
@@ -438,6 +835,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Open-Source Agent Evaluation Platform</title>
+      <link>https://metr.org/blog/2026-12-17-hawk/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-17-hawk/</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">It details the architecture of an open-source agent evaluation platform, covering gateway-based isolation against evaluation cheating, flexible task specifications, and the engineering trade-offs of running large-scale, long-duration agentic evaluations.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://metr.org/feed.xml">METR</source>
     </item>
     <item>
       <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
@@ -900,6 +1310,20 @@
       <category>Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</title>
+      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
+      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the identity and credential-lifecycle problem in cloud development environments, separating human from machine identity and showing a concrete Kubernetes service-account-based tbot configuration.</description>
+      <dc:creator>Teleport</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
     </item>
     <item>
       <title>Building &quot;One trivago&quot;: How We Unified iOS and Android With KMP</title>
@@ -2358,300 +2782,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed empirical study of multi-agent coding pipelines that exposes self-written test blind spots, reviewer rubber-stamping, and sandbox escapes, then distills concrete engineering controls like mutation gates and sealed egress.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Building an internal data science agent at Pinterest</title>
-      <link>https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Fri, 11 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">Pinterest details the six-layer architecture of its internal data science agent, covering tool execution loops, organizational context injection, personalization, and evaluation with concrete guardrails and design trade-offs.</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>Building an internal data science agent at Pinterest</title>
-      <link>https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Fri, 11 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">Pinterest&apos;s engineering team details the six-layer architecture of an internal data science agent, covering tool-execution loops, context injection, personalization, and evaluation with concrete design trade-offs.</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
-    </item>
-    <item>
-      <title>Practical steps to harden your cloud against machine-speed account takeover</title>
-      <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:20:00 GMT</pubDate>
-      <description xml:lang="en">A concrete cloud identity-hardening guide from Google Cloud&apos;s CISO that maps account-takeover risks to actionable credential and IAM controls.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
-      <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Fri, 11 Dec 2026 17:01:03 GMT</pubDate>
-      <description xml:lang="en">A detailed Netflix engineering account of moving model inference out of the JVM into a unified Triton-based serving path, with concrete architectural trade-offs and scaling lessons.</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>10 years: From a landmark paper to one million AI eye screenings</title>
-      <link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
-      <guid isPermaLink="true">https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:02 GMT</pubDate>
-      <description xml:lang="en">A ten-year retrospective on taking a diabetic retinopathy screening model from a JAMA paper to over a million real-world screenings, with concrete lessons on local partnerships, regulatory pathways, and validation for underserved populations.</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>Build production-grade voice and video agents with Gemini with this reference architecture</title>
-      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a decoupled reference architecture for real-time multimodal voice and video agents, with concrete engineering trade-offs around media transport, session orchestration, barge-in handling, and async telemetry.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>System Design</category>
-      <category>Realtime</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
-      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It details how Thales models security telemetry as a property graph in BigQuery, using GQL multi-hop traversal and graph algorithms to correlate isolated alerts into attack stories, with concrete design trade-offs worth reusing.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Databases</category>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Dispatches from O&apos;Reilly: The interfaces are arriving</title>
-      <link>https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:26:38 GMT</pubDate>
-      <description xml:lang="en">A substantive analysis of how standardizing agent interfaces like MCP and A2A reshapes integration reuse and security boundaries for engineering teams.</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Ahead of the deadline: How Cloudflare is upgrading your domain&apos;s cryptography</title>
-      <link>https://blog.cloudflare.com/pq-your-domain/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
-      <description xml:lang="en">It gives a detailed engineering account of migrating TLS encryption and certificates to post-quantum cryptography across Cloudflare&apos;s two-leg proxy architecture, including timelines, compatibility trade-offs, and concrete operator guidance.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Map a Large TypeScript Codebase with a Dependency Graph</title>
-      <link>https://www.sitepoint.com/map-dependencies-call-paths-typescript-codebase/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/map-dependencies-call-paths-typescript-codebase/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:41 GMT</pubDate>
-      <description xml:lang="en">A practical guide to mapping TypeScript dependency graphs with dependency-cruiser and tsc, covering cycles, barrel files, and build-vs-runtime caveats.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>TypeScript</category>
-      <category>Build &amp; Tooling</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>GitLab AI Context: Keep Issue Text from Steering Agents</title>
-      <link>https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:37 GMT</pubDate>
-      <description xml:lang="en">It examines a concrete GitLab change to argue that page content must never expand an agent&apos;s authority, with practical guidance on least-privilege credentials, tool policy, and boundary testing.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Keep Next.js Service Workers from Caching Auth Redirects</title>
-      <link>https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 15:45:33 GMT</pubDate>
-      <description xml:lang="en">It explains a subtle service worker caching pitfall that leaks authenticated redirects and offers a concrete allow-list and cache-retirement strategy with test guidance.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>Frontend</category>
-      <category>Caching</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>How can I hook the Paste operation in Windows Explorer?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains the Windows virtual-file clipboard mechanism in concrete detail, showing why hooking Explorer is unnecessary and how delayed rendering via IDataObject works.</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API Design</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
-      <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on engineering write-up of a coherent 8-channel SDR covering hardware design, phase calibration, and real-world direction-finding experiments.</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>Networking</category>
-      <category>Debugging</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>Easing power grid congestion</title>
-      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
-      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
-      <description xml:lang="en">DeepMind details physics-constrained graph neural network models for power grid congestion control, with concrete benchmarks against traditional optimizers and candid deployment caveats.</description>
-      <dc:creator>Google DeepMind</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
-      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
-      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">Cloudflare open-sources its Rust inference engine with concrete details on MoE/MLA model support, GPU kernel tuning, and prefill/decode disaggregation trade-offs.</description>
-      <dc:creator>Cloudflare Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Rust</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
-    </item>
-    <item>
-      <title>clickhousectl 1.0: rethinking how agents get cloud access</title>
-      <link>https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation</guid>
-      <pubDate>Fri, 11 Dec 2026 13:30:27 GMT</pubDate>
-      <description xml:lang="en">A detailed design write-up on permission negotiation for AI agents, covering least-privilege scoping, short-lived credentials, and human-in-the-loop approval with concrete implementation details.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>AI Agent</category>
-      <category>Auth &amp; Access</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring</title>
-      <link>https://realpython.com/podcasts/rpp/322/</link>
-      <guid isPermaLink="true">https://realpython.com/podcasts/rpp/322/</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical discussion of configuring Python projects with linting, typing, and tests to give AI coding agents fast feedback, plus a safe one-refactoring-at-a-time agent workflow.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Material Lighting Nodes: Taking Control of Light in EEVEE</title>
-      <link>https://code.blender.org/2026/12/material-lighting-nodes-eevee/</link>
-      <guid isPermaLink="true">https://code.blender.org/2026/12/material-lighting-nodes-eevee/</guid>
-      <pubDate>Fri, 11 Dec 2026 11:24:41 GMT</pubDate>
-      <description xml:lang="en">A Blender developer deep dive into how EEVEE&apos;s material lighting nodes compile per-light evaluation zones and restore artistic control for NPR shading.</description>
-      <dc:creator>Blender</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://code.blender.org/rss">Blender</source>
-    </item>
-    <item>
-      <title>How do AI agents behave when facing human and AI adversaries?</title>
-      <link>https://metr.org/notes/2026-12-11-agents-vs-adversaries/</link>
-      <guid isPermaLink="true">https://metr.org/notes/2026-12-11-agents-vs-adversaries/</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">METR presents preliminary case studies of AI agents in adversarial settings, with concrete experimental setups and transferable observations about agent behavior.</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://metr.org/feed.xml">METR</source>
     </item>
   </channel>
 </rss>

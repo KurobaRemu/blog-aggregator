@@ -1,203 +1,149 @@
-# 工程博客聚合 · 日报 · 2026-12-18
+# 工程博客聚合 · 日报 · 2026-12-19
 
-生成时间：2026-12-18T07:47:31Z（北京时间 2026-12-18 15:47）
-篇数：22
-snapshot_id：11dfc734c03e0d90
+生成时间：2026-12-18T18:40:16Z（北京时间 2026-12-19 02:40）
+篇数：16
+snapshot_id：488d53f6ed10637a
 
-## 通过搜索优化加速湖仓中的全文搜索
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-18T05:30:30Z（北京时间 2026-12-18 13:30）
-- 标签：搜索与索引, 性能优化, 数据工程
-- 领域：数据与存储, 可观测性与性能
-- 链接：https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization
-- 原题：Accelerating Full-Text Search in the Lakehouse with Search Optimization
-- 编辑理由：文章深入介绍了湖仓中全文搜索优化的设计取舍：选择性模式匹配、索引自动维护与正确性保证，并给出可迁移的查询加速实践。
+## 用更模块化的 Dynamo 在独立容器中运行任意推理引擎
+- 来源：NVIDIA Developer（公司团队）
+- 时间：2026-12-18T17:00:00Z（北京时间 2026-12-19 01:00）
+- 标签：AI工程, Kubernetes, Rust
+- 领域：基础设施与云原生, AI 与机器学习, 编程语言与底层
+- 链接：https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/
+- 原题：Run Any Inference Engine in Its Own Container with a More Modular Dynamo
+- 编辑理由：文章深入解释了 Dynamo 侧车架构的设计取舍：用版本化 gRPC 契约解耦推理引擎、以 Rust 侧车规避 Python GIL 瓶颈，并给出基准数据与故障隔离收益，属于可迁移的 AI 工程实践。
 
-## NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-18T05:00:13Z（北京时间 2026-12-18 13:00）
-- 标签：AI工程, 机器学习
+## 突破瓶颈：用 Model Specializer 快速进行 AI 原型开发
+- 来源：Google Research（公司团队）
+- 时间：2026-12-18T16:53:57Z（北京时间 2026-12-19 00:53）
+- 标签：AI Agent, AI工程, LLM
 - 领域：AI 与机器学习
-- 链接：https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
-- 原题：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
-- 编辑理由：文章通过控制变量的对照实验量化了指令语言与措辞对阿拉伯语 ASR 词错误率的影响，并给出可复现的评测细节与误差来源分析，属于有深入技术细节的 AI 工程实践。
+- 链接：https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/
+- 原题：Beyond the bottleneck: Rapid AI prototyping with Model Specializer
+- 编辑理由：介绍了一个自主 AI Agent 系统，能自动完成数据校验、指标选择、SFT 与提示优化路由，并给出多数据集上的量化对比与数据泄漏等工程陷阱的处理细节，具备可迁移的 AI 工程实践价值。
 
-## 为 coding agent 构建 CLI
+## 观察 RPKI 故障期间的 BGP
+- 来源：Cloudflare（公司团队）
+- 时间：2026-12-18T16:45:08Z（北京时间 2026-12-19 00:45）
+- 标签：网络与协议, 事故复盘, 安全
+- 领域：基础设施与云原生, 可观测性与性能, 工程效能与安全
+- 链接：https://blog.cloudflare.com/bgp-during-rpki-outage/
+- 原题：Observing BGP during an RPKI outage
+- 编辑理由：文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
+
+## 我们如何在 Google Cloud TPU 上协同设计并训练下一代完全开源的 Olmo
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-18T16:30:00Z（北京时间 2026-12-19 00:30）
+- 标签：AI工程, LLM, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
+- 原题：How we co-designed and trained the next fully open Olmo on Google Cloud TPUs
+- 编辑理由：文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
+
+## Agent 正在走向异步
 - 来源：LangChain（公司团队）
-- 时间：2026-12-18T01:36:49Z（北京时间 2026-12-18 09:36）
-- 标签：AI Agent, AI工程, API设计
+- 时间：2026-12-18T16:20:23Z（北京时间 2026-12-19 00:20）
+- 标签：AI Agent, AI工程, 系统设计
 - 领域：后端与架构, AI 与机器学习
-- 链接：https://www.langchain.com/blog/building-a-cli-for-coding-agents
-- 原题：Building a CLI for coding agents
-- 编辑理由：文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
+- 链接：https://www.langchain.com/blog/agents-are-going-async
+- 原题：Agents Are Going Async
+- 编辑理由：文章深入讲解了异步子代理的架构设计，包括编排器与后台工作者的拆分、任务管理工具和通知机制，属于有技术细节的 AI 工程设计说明。
 
-## 别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB
-- 来源：vLLM（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：AI工程, 性能优化, 分布式系统
-- 领域：后端与架构, 可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
-- 原题：Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB
-- 编辑理由：文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
-
-## 我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-17T22:04:44Z（北京时间 2026-12-18 06:04）
-- 标签：分布式系统, 数据库, PostgreSQL
-- 领域：后端与架构, 数据与存储
-- 链接：https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
-- 原题：How we swap the Paxos quorum behind every Lakebase Postgres commit
-- 编辑理由：深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
-
-## 为 Postgres 托管磁盘推出 Jolt
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-17T21:24:13Z（北京时间 2026-12-18 05:24）
-- 标签：数据库, 性能优化, Linux
-- 领域：数据与存储, 基础设施与云原生, 可观测性与性能
-- 链接：https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks
-- 原题：Introducing Jolt for Postgres Managed Disks
-- 编辑理由：文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
-
-## 你的第一个 AI 产品应该包含什么
-- 来源：8th Light（公司团队）
-- 时间：2026-12-17T20:00:00Z（北京时间 2026-12-18 04:00）
-- 标签：AI工程, 可观测性, 软件工程
-- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
-- 链接：https://8thlight.com/insights/first-ai-product
-- 原题：What your first AI product should include
-- 编辑理由：文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
-
-## 超越检索：用 Databricks 与 NVIDIA 提升文档推理能力
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-17T20:00:00Z（北京时间 2026-12-18 04:00）
-- 标签：AI工程, AI Agent, LLM
+## 构建持久化 Agent
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:19:37Z（北京时间 2026-12-19 00:19）
+- 标签：AI Agent, AI工程, LLM
 - 领域：AI 与机器学习
-- 链接：https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
-- 原题：Beyond retrieval: Improving document reasoning with Databricks and NVIDIA
-- 编辑理由：文章详细介绍了提升文档推理能力的三种工程方法（上下文索引、领域指令、持久化 Python 执行），并给出消融实验数据与量化收益，属于有技术深度的 AI 工程实践。
+- 链接：https://www.langchain.com/blog/building-persistent-agents
+- 原题：Building Persistent Agents
+- 编辑理由：LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
 
-## 为 Molmo 3 在 vLLM 中增加分割与无文本指向能力
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-17T19:24:18Z（北京时间 2026-12-18 03:24）
-- 标签：AI工程, LLM, 系统设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://huggingface.co/blog/allenai/molmo3-vllm
-- 原题：Adding segmentation and text-free pointing to vLLM for Molmo 3
-- 编辑理由：文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
+## 2026 年末上下文工程的新挑战
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:18:54Z（北京时间 2026-12-19 00:18）
+- 标签：AI Agent, LLM, AI工程
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/context-engineering-challenges-late-2026
+- 原题：New context engineering challenges in late 2026
+- 编辑理由：LangChain 创始人撰写的 AI Agent 上下文工程深度文章，系统梳理了主动式常驻 Agent 在记忆、异步、目标追踪、对齐与浏览器工具等方面的开放工程挑战，具有可迁移的设计思考。
 
-## 我们如何在 Merck & Co., Inc. 构建可组合的临床数据层
-- 来源：AWS Architecture Blog（公司团队）
-- 时间：2026-12-17T18:37:53Z（北京时间 2026-12-18 02:37）
-- 标签：系统设计, Serverless, 数据工程
-- 领域：后端与架构, 数据与存储, 基础设施与云原生
-- 链接：https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/
-- 原题：How we built a composable clinical data layer at Merck & Co., Inc.
-- 编辑理由：文章详细介绍了默克临床数据层的架构设计，包括能力解耦、元数据发现、规格驱动编排与可追溯性等工程取舍，具有可迁移的实践经验。
-
-## 我们如何在 Databricks 将数千个数据库升级到 MySQL 8.4
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-17T18:30:00Z（北京时间 2026-12-18 02:30）
-- 标签：数据库, MySQL, SRE
-- 领域：数据与存储, 基础设施与云原生
-- 链接：https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks
-- 原题：How we upgraded thousands of databases to MySQL 8.4 at Databricks
-- 编辑理由：文章详细复盘了在 70+ 区域、多云环境下将数千个 MySQL 实例升级到 8.4 的工程实践，涵盖基于 Temporal 的持久化升级控制面、写密集库切换优化、反向复制应急恢复验证，以及用编码代理压缩兼容性修复成本，具备可迁移的取舍与经验。
-
-## 数据资产中最被低估的数据集
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-17T18:00:00Z（北京时间 2026-12-18 02:00）
-- 标签：AI工程, AI Agent, 可观测性
+## 我们如何为 Deep Agents 优化浏览器使用
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:17:42Z（北京时间 2026-12-19 00:17）
+- 标签：AI Agent, AI工程, 性能优化
 - 领域：可观测性与性能, AI 与机器学习
-- 链接：https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate
-- 原题：The Most Underestimated Dataset In Your Data Estate
-- 编辑理由：文章深入讨论了 AI Agent trace 数据作为一等数据资产的工程价值，涵盖保留策略、治理、评估闭环与容量增长分析，具有可迁移的实践经验。
+- 链接：https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents
+- 原题：How We Optimized Browser Use for Deep Agents
+- 编辑理由：文章深入分析了浏览器 Agent 工具集的设计取舍，包含基准测试、trace 分析与 eval 迭代，属于可迁移的 AI 工程实践经验。
 
-## Granite Switch 4.1.2：用 Granite Switch 增强前沿模型
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-17T17:52:43Z（北京时间 2026-12-18 01:52）
-- 标签：AI工程, LLM, AI Agent
+## 我们如何构建 LangChain 的付费媒体 Agent
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:15:31Z（北京时间 2026-12-19 00:15）
+- 标签：AI Agent, AI工程, LLM
 - 领域：AI 与机器学习
-- 链接：https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
-- 原题：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
-- 编辑理由：文章详细介绍了 Granite Switch 4.1.2 的决策适配器训练目标改进、在 AskIBM 生产路由场景中的延迟与准确率对比，以及通过 MCP 为前沿模型提供澄清、幻觉检测等工具调用的工程实践，包含可迁移的架构与性能细节。
+- 链接：https://www.langchain.com/blog/paid-media-agent
+- 原题：How We Built LangChain’s Paid Media Agent
+- 编辑理由：LangChain 官方博客详细介绍了付费媒体 Agent 的架构设计、沙箱执行、模型与代码分工及性能优化，属于有深入取舍分析的 AI 工程实践。
 
-## CCCL 中灵活的浮点精度与分析
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-17T17:39:15Z（北京时间 2026-12-18 01:39）
-- 标签：C/C++, 性能优化, 编译器与运行时
-- 领域：可观测性与性能, 编程语言与底层
-- 链接：https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/
-- 原题：Flexible Floating Point Precision and Analysis in CCCL
-- 编辑理由：文章深入介绍了 CCCL 中 float-float、double-double 与整数模拟 FP64 的精度与性能取舍，并给出代码示例和精度分析工具，属于有技术细节的工程实践。
-
-## 把混沌实验排上日程：用 Cloud Workflows 自动化故障实验
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-17T17:00:00Z（北京时间 2026-12-18 01:00）
-- 标签：SRE, 可观测性, Serverless
-- 领域：基础设施与云原生, 可观测性与性能
-- 链接：https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/
-- 原题：Put chaos on a schedule: Automating fault experiments with Cloud Workflows
-- 编辑理由：文章详细说明了如何用 Cloud Workflows 编排定时混沌实验，包含五阶段生命周期、PromQL 熔断与自动回滚等可迁移的工程细节。
-
-## 28 秒内启动 100 万个沙箱：为强化学习扩展 GKE 上的 Agent Substrate
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-17T17:00:00Z（北京时间 2026-12-18 01:00）
-- 标签：Kubernetes, AI工程, 性能优化
-- 领域：基础设施与云原生, 可观测性与性能, AI 与机器学习
-- 链接：https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/
-- 原题：1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL
-- 编辑理由：文章深入介绍了在 GKE 上为强化学习扩展百万级沙箱的架构取舍，涵盖控制面设计、镜像流式加载、尾延迟与隔离可靠性等工程细节，具有可迁移的实践经验。
-
-## 从 24 小时到 6 秒：基于 ADK 与 Cloud SQL 的支持智能体
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-17T17:00:00Z（北京时间 2026-12-18 01:00）
-- 标签：AI工程, 数据库, 事件驱动
-- 领域：后端与架构, 数据与存储, AI 与机器学习
-- 链接：https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
-- 原题：From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL
-- 编辑理由：文章给出了从批量爬取到事件驱动 RAG 的完整架构演进，包含五个子任务的延迟预算、AST 分块与数据库内向量化等具体工程取舍，具备可迁移的实践价值。
-
-## 用 NVIDIA Auto-Ontology 将 Agent 锚定在业务语境中
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-17T17:00:00Z（北京时间 2026-12-18 01:00）
-- 标签：AI Agent, AI工程, SQL
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/
-- 原题：Ground Agents in Business Context with NVIDIA Auto-Ontology
-- 编辑理由：文章详细介绍了用本体为分析型 AI Agent 提供可复用业务语义的工程方案，涵盖从数据库元数据生成草稿、通过 MCP/REST 接入、评估准确率及跨平台交换定义，并给出基准测试与取舍分析。
-
-## AI Protected 如何通过不可见水印帮助创作者分享作品
-- 来源：Dropbox Tech（公司团队）
-- 时间：2026-12-17T17:00:00Z（北京时间 2026-12-18 01:00）
-- 标签：AI工程, 机器学习
+## 我们的 GTM Agent 如何构建一致、高质量的销售物料
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:15:22Z（北京时间 2026-12-19 00:15）
+- 标签：AI Agent, AI工程, LLM
 - 领域：AI 与机器学习
-- 链接：https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark
-- 原题：How AI Protected helps creators share their work with an invisible watermark
-- 编辑理由：文章深入讲解了不可见水印的对抗性扰动设计、像素改动上限与 LoRA 微调评估之间的取舍，属于有技术细节的 AI 工程实践。
+- 链接：https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts
+- 原题：How our GTM Agent builds consistent, high-quality sales artifacts
+- 编辑理由：文章深入介绍了 GTM Agent 如何通过上下文工程、沙箱、技能与记忆等工程手段生成高质量销售文档，包含架构取舍与可迁移的 AI Agent 实践经验。
 
-## Databricks 如何在 Omnigent 上运行 700+ 软件工厂
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-17T17:00:00Z（北京时间 2026-12-18 01:00）
-- 标签：AI工程, AI Agent, 平台工程
-- 领域：基础设施与云原生, AI 与机器学习
-- 链接：https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent
-- 原题：How Databricks runs 700+ software factories on Omnigent
-- 编辑理由：文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
+## 构建“公司级 Agent 框架”的五个组件
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:13:19Z（北京时间 2026-12-19 00:13）
+- 标签：AI Agent, AI工程, 权限与认证
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/components-building-company-harness
+- 原题：The five components of building a "company harness"
+- 编辑理由：LangChain 工程团队系统总结了构建企业内部 AI Agent 的五个核心组件（身份、记忆、沙箱执行、定时运行、交互界面），并给出真实取舍分析，属于可迁移的 AI 工程实践经验。
 
-## 使用 OpenShell 与 NVIDIA NeMo Relay 控制并追踪持久化仿真 Agent
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-17T16:00:00Z（北京时间 2026-12-18 00:00）
-- 标签：AI Agent, AI工程, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/
-- 原题：Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay
-- 编辑理由：文章详细介绍了长时运行仿真 Agent 的沙箱隔离、Temporal 持久化工作流、调用链追踪与物理仿真校验的架构取舍，具备可迁移的工程细节。
+## 我们如何构建设计 Agent
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:12:27Z（北京时间 2026-12-19 00:12）
+- 标签：AI Agent, AI工程, LLM
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/design-agent
+- 原题：How We Built Our Design Agent
+- 编辑理由：文章深入介绍了设计 Agent 的架构、沙箱环境、技能与护栏设计及长期运行的多用户协作 UX，属于有工程取舍细节的 AI Agent 实践。
 
-## 使用 Torch-TensorRT-RTX 降低 RTX GPU 上的扩散模型延迟
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-17T16:00:00Z（北京时间 2026-12-18 00:00）
-- 标签：性能优化, AI工程, Python
-- 领域：可观测性与性能, AI 与机器学习, 编程语言与底层
-- 链接：https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
-- 原题：Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX
-- 编辑理由：文章给出了将扩散模型去噪 transformer 通过 torch.export 与 Torch-TensorRT-RTX 编译为 TensorRT RTX 引擎并接回 Diffusers 管线的完整工程流程，包含 FP8 量化、激活校准与实测加速/显存数据，属于有细节的推理性能优化实践。
+## 如何为 AI Agent 构建知识工厂
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:10:16Z（北京时间 2026-12-19 00:10）
+- 标签：AI Agent, AI工程, LLM
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/knowledge-factory
+- 原题：How to build a knowledge factory for AI agents
+- 编辑理由：LangChain 创始人撰写的 AI Agent 知识工程架构文章，提出知识工厂的设计取舍与组件划分，具备可迁移的工程实践价值。
+
+## 能付款的 Agent：用 Stripe Link 与 Managed Deep Agents 构建 Restock
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:02:20Z（北京时间 2026-12-19 00:02）
+- 标签：AI Agent, API设计, 安全
+- 领域：后端与架构, AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link
+- 原题：Agents that can pay: building Restock with Stripe's Link and Managed Agents
+- 编辑理由：文章详细介绍了可支付 AI Agent 的架构设计，涵盖 MPP 支付协议、凭证隔离、人工审批与预算控制等工程取舍，具有可迁移的实践价值。
+
+## Managed Deep Agents v0.10：浏览器使用与异步子代理
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T16:02:20Z（北京时间 2026-12-19 00:02）
+- 标签：AI Agent, AI工程, LLM
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents
+- 原题：Managed Agents v0.10: Browser Use and Async Subagents
+- 编辑理由：LangChain 官方博客介绍 Managed Deep Agents 的浏览器工具与异步子代理设计，包含工具接口、作用域隔离、凭据交接和后台任务调度等具体工程细节，属于 AI 工程实践。
+
+## 为 Code Scanning 添加自定义 CodeQL 查询
+- 来源：GitHub Blog（公司团队）
+- 时间：2026-12-18T16:00:00Z（北京时间 2026-12-19 00:00）
+- 标签：安全, CI/CD, 软件工程
+- 领域：工程效能与安全
+- 链接：https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
+- 原题：Adding custom CodeQL queries to Code Scanning
+- 编辑理由：文章详细说明了 CodeQL 静态分析的工作机制、高级配置选项、构建模式选择与自定义查询套件，属于有可迁移实践价值的工程安全内容。

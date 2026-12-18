@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Neki 推出外部分片功能</title>
+      <link>https://planetscale.com/blog/announcing-external-shards-in-neki</link>
+      <guid isPermaLink="true">https://planetscale.com/blog/announcing-external-shards-in-neki</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 Neki 外部分片如何通过路由器和后台复制实现 Postgres 零停机迁移，包含拓扑配置、MoveTables 流程、序列同步与流量切换等可迁移的工程细节。
+原题：Announcing external shards in Neki</description>
+      <dc:creator>PlanetScale</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
+    </item>
     <item>
       <title>别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB</title>
       <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
@@ -207,21 +222,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Netflix 模型服务中的推理：从经典机器学习到 LLM</title>
-      <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Fri, 11 Dec 2026 17:01:03 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 工程博客详述模型推理从进程内 JVM 执行演进到基于 Triton 与 Open Inference Protocol 的统一推理服务，包含架构取舍与规模化经验，具备可迁移的工程价值。
-原题：Inference in Netflix’s Model Serving: From Classical ML to LLMs</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
     </item>
   </channel>
 </rss>
