@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>超越检索：用 Databricks 与 NVIDIA 提升文档推理能力</title>
+      <link>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了提升文档推理能力的三种工程方法（上下文索引、领域指令、持久化 Python 执行），并给出消融实验数据与量化收益，属于有技术深度的 AI 工程实践。
+原题：Beyond retrieval: Improving document reasoning with Databricks and NVIDIA</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
+原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>Granite Switch 4.1.2：用 Granite Switch 增强前沿模型</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
@@ -23,6 +52,20 @@
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
     <item>
+      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
+      <link>https://allenai.org/blog/molmo3-vllm</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的注意力式指向与分割头移植进 vLLM 推理管线的工程改造，包含模型结构、管线依赖与取舍分析，具有可迁移的实践经验。
+原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+    <item>
       <title>谎言、该死的谎言与 AI 基准测试</title>
       <link>https://hamel.dev/blog/posts/benchmarks/</link>
       <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
@@ -36,6 +79,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://hamel.dev/index.xml">Hamel Husain</source>
+    </item>
+    <item>
+      <title>通过专家共激活实现高效 Mixture-of-Experts 与投机解码</title>
+      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该论文深入分析了 MoE 与投机解码结合时专家激活与内存传输瓶颈的权衡，并给出可迁移的路由器训练设计，属于有技术细节的 AI 工程研究。
+原题：Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>SmolSwarm：通过自蒸馏学习协作</title>
@@ -387,79 +445,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>Circuits 更新 — 2026 年 12 月</title>
-      <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
-      <guid isPermaLink="true">https://transformer-circuits.pub/2026/december-update/index.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Anthropic 可解释性团队关于自然语言自编码器改进的技术更新，包含多层级激活读取、注意力池化等具体方法细节与评测设计，属于 AI 工程研究实践。
-原题：Circuits Updates — December 2026</description>
-      <dc:creator>Transformer Circuits</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
-    </item>
-    <item>
-      <title>别再盯着你的 AI Agent，也别直接放飞：构建 Claude Code 式自动模式</title>
-      <link>https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了为 AI Agent 构建三层命令安全防护（规则、分类器、LLM）的工程设计与取舍，包含具体阈值、性能数据和失败案例分析，具有可迁移的实践经验。
-原题：Stop Babysitting Your AI Agent Without Going YOLO</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>群体、单体、留言板与 Artifactory：让群体对话何时才有帮助？</title>
-      <link>https://huggingface.co/blog/training-swarms-part-2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入探讨多智能体通信在同等 token 预算下的收益与代价，包含评测阶梯、基线设计和实验分析，属于可迁移的 AI 工程实践。
-原题：Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>用 SNOMED CT 等行业本体增强 Genie Agent</title>
-      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
-      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过对照实验量化了将 SNOMED CT 本体集成到 Genie Agent 后队列准确率从 63% 提升到 86%，并深入讨论了本体层级、概念扩展与可审计性等工程细节，属于可迁移的 AI 工程实践。
-原题：Power Genie Agents with SNOMED CT and other industry ontologies</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Nemotron 模型背后的开放数据</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Nemotron 模型开放训练数据的构建方式，包括预训练与后训练数据、合成数据生成流程及质量校验，属于有工程细节的 AI 数据工程实践。
-原题：The Open Data Behind Nemotron Models</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

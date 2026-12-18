@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/go.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Go、256 位 ECC 与后量子密码学</title>
+      <link>https://go.dev/blog/go-256ecc-pqc</link>
+      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Go 官方博客讨论 256 位椭圆曲线与后量子密码的工程实现，涉及密码学算法与运行时层面的技术细节，具有可迁移的工程价值。
+原题：Go, 256-bit ECC, and Post-Quantum Cryptography</description>
+      <dc:creator>Go Programming Language</dc:creator>
+      <category>Go</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
+    </item>
     <item>
       <title>Go 与 Rust：底层究竟发生了什么</title>
       <link>https://planetscale.com/blog/go-vs-rust</link>
@@ -50,22 +64,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>使用 JWT 保护 Temporal 跨集群复制</title>
-      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
-      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Temporal 跨集群复制使用 JWT 认证的架构设计、TokenProvider 实现细节与令牌缓存刷新等工程取舍，具备可迁移的实践经验。
-原题：Securing Temporal cross-cluster replication with JWT</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>分布式系统</category>
-      <category>安全</category>
-      <category>Go</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
   </channel>
 </rss>

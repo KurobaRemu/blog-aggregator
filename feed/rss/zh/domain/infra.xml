@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为 Postgres 托管磁盘推出 Jolt</title>
+      <link>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</guid>
+      <pubDate>Thu, 17 Dec 2026 21:24:13 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
+原题：Introducing Jolt for Postgres Managed Disks</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>我们如何在 Merck &amp; Co., Inc. 构建可组合的临床数据层</title>
       <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
@@ -71,6 +87,21 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
+      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
+原题：How Databricks runs 700+ software factories on Omnigent</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
       <title>你的工作站，随笔记本而行：Rune 的 Tailscale 集成</title>
       <link>https://tailscale.com/blog/rune-remote-workspace-tsnet</link>
       <guid isPermaLink="true">https://tailscale.com/blog/rune-remote-workspace-tsnet</guid>
@@ -102,19 +133,20 @@
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
     </item>
     <item>
-      <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
-      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
-      <pubDate>Thu, 17 Dec 2026 06:25:14 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
-原题：How Databricks runs 700+ software factories on Omnigent</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>平台工程</category>
+      <title>削减负载：Discord 如何在故障时精准丢弃流量</title>
+      <link>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</link>
+      <guid isPermaLink="true">https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Discord 详细介绍了按功能分组与优先级分层进行流量削减和分级熔断的工程设计与实现，包含取舍分析和可迁移的实践经验。
+原题：Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</description>
+      <dc:creator>Discord Blog</dc:creator>
+      <category>容量与高可用</category>
+      <category>系统设计</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://discord.com/blog/rss.xml">Discord Blog</source>
     </item>
     <item>
       <title>使用 ADK、MCP 和 A2UI 将 Gemini 智能体连接到任意 Oracle 数据库</title>
@@ -544,22 +576,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>PB 级流式复制：从 Amazon S3 到 Hugging Face Buckets</title>
-      <link>https://huggingface.co/blog/hf-s3ream</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 PB 级 S3 到 Hugging Face Bucket 的分布式流式复制工具，涵盖并行任务切分、基于 Xet 的分块去重、成本与时间规划、校验机制及与 mount/rclone 方案的取舍，具备可迁移的工程细节。
-原题：Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>分布式系统</category>
-      <category>数据工程</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

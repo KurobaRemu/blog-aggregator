@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Accelerating Full-Text Search in the Lakehouse with Search Optimization</title>
+      <link>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:30 GMT</pubDate>
+      <description xml:lang="en">It explains the design trade-offs behind selective full-text search optimization in a lakehouse, including automatic index maintenance, correctness guarantees, and measurable query speedups.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Search &amp; Indexing</category>
+      <category>Performance</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>How we built a composable clinical data layer at Merck &amp; Co., Inc.</title>
       <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
@@ -222,49 +236,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
-      <link>https://huggingface.co/blog/hf-s3ream</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a distributed, chunk-deduplicating streaming copy system for petabyte-scale S3 migrations, including job partitioning, cost planning, verification, and trade-offs against mount and rclone approaches.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Data Engineering</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Power Genie Agents with SNOMED CT and other industry ontologies</title>
-      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
-      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="en">It quantifies how integrating SNOMED CT ontologies into Genie Agents raises cohort accuracy from 63% to 86%, with concrete engineering detail on concept hierarchies, term expansion, and auditability.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>The Open Data Behind Nemotron Models</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
-      <description xml:lang="en">It details how NVIDIA builds and releases Nemotron&apos;s pretraining and post-training datasets, including synthetic data generation and verification pipelines, offering transferable AI data engineering practice.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

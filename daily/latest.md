@@ -1,8 +1,89 @@
 # 工程博客聚合 · 日报 · 2026-12-18
 
-生成时间：2026-12-17T18:50:43Z（北京时间 2026-12-18 02:50）
-篇数：12
-snapshot_id：9b2a8a65d5842a0d
+生成时间：2026-12-18T07:47:31Z（北京时间 2026-12-18 15:47）
+篇数：22
+snapshot_id：11dfc734c03e0d90
+
+## 通过搜索优化加速湖仓中的全文搜索
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-18T05:30:30Z（北京时间 2026-12-18 13:30）
+- 标签：搜索与索引, 性能优化, 数据工程
+- 领域：数据与存储, 可观测性与性能
+- 链接：https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization
+- 原题：Accelerating Full-Text Search in the Lakehouse with Search Optimization
+- 编辑理由：文章深入介绍了湖仓中全文搜索优化的设计取舍：选择性模式匹配、索引自动维护与正确性保证，并给出可迁移的查询加速实践。
+
+## NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要
+- 来源：Hugging Face（公司团队）
+- 时间：2026-12-18T05:00:13Z（北京时间 2026-12-18 13:00）
+- 标签：AI工程, 机器学习
+- 领域：AI 与机器学习
+- 链接：https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
+- 原题：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
+- 编辑理由：文章通过控制变量的对照实验量化了指令语言与措辞对阿拉伯语 ASR 词错误率的影响，并给出可复现的评测细节与误差来源分析，属于有深入技术细节的 AI 工程实践。
+
+## 为 coding agent 构建 CLI
+- 来源：LangChain（公司团队）
+- 时间：2026-12-18T01:36:49Z（北京时间 2026-12-18 09:36）
+- 标签：AI Agent, AI工程, API设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://www.langchain.com/blog/building-a-cli-for-coding-agents
+- 原题：Building a CLI for coding agents
+- 编辑理由：文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
+
+## 别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB
+- 来源：vLLM（公司团队）
+- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
+- 标签：AI工程, 性能优化, 分布式系统
+- 领域：后端与架构, 可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
+- 原题：Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB
+- 编辑理由：文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
+
+## 我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-17T22:04:44Z（北京时间 2026-12-18 06:04）
+- 标签：分布式系统, 数据库, PostgreSQL
+- 领域：后端与架构, 数据与存储
+- 链接：https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
+- 原题：How we swap the Paxos quorum behind every Lakebase Postgres commit
+- 编辑理由：深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
+
+## 为 Postgres 托管磁盘推出 Jolt
+- 来源：ClickHouse（公司团队）
+- 时间：2026-12-17T21:24:13Z（北京时间 2026-12-18 05:24）
+- 标签：数据库, 性能优化, Linux
+- 领域：数据与存储, 基础设施与云原生, 可观测性与性能
+- 链接：https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks
+- 原题：Introducing Jolt for Postgres Managed Disks
+- 编辑理由：文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
+
+## 你的第一个 AI 产品应该包含什么
+- 来源：8th Light（公司团队）
+- 时间：2026-12-17T20:00:00Z（北京时间 2026-12-18 04:00）
+- 标签：AI工程, 可观测性, 软件工程
+- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
+- 链接：https://8thlight.com/insights/first-ai-product
+- 原题：What your first AI product should include
+- 编辑理由：文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
+
+## 超越检索：用 Databricks 与 NVIDIA 提升文档推理能力
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-17T20:00:00Z（北京时间 2026-12-18 04:00）
+- 标签：AI工程, AI Agent, LLM
+- 领域：AI 与机器学习
+- 链接：https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
+- 原题：Beyond retrieval: Improving document reasoning with Databricks and NVIDIA
+- 编辑理由：文章详细介绍了提升文档推理能力的三种工程方法（上下文索引、领域指令、持久化 Python 执行），并给出消融实验数据与量化收益，属于有技术深度的 AI 工程实践。
+
+## 为 Molmo 3 在 vLLM 中增加分割与无文本指向能力
+- 来源：Hugging Face（公司团队）
+- 时间：2026-12-17T19:24:18Z（北京时间 2026-12-18 03:24）
+- 标签：AI工程, LLM, 系统设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://huggingface.co/blog/allenai/molmo3-vllm
+- 原题：Adding segmentation and text-free pointing to vLLM for Molmo 3
+- 编辑理由：文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
 
 ## 我们如何在 Merck & Co., Inc. 构建可组合的临床数据层
 - 来源：AWS Architecture Blog（公司团队）
@@ -93,6 +174,15 @@ snapshot_id：9b2a8a65d5842a0d
 - 链接：https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark
 - 原题：How AI Protected helps creators share their work with an invisible watermark
 - 编辑理由：文章深入讲解了不可见水印的对抗性扰动设计、像素改动上限与 LoRA 微调评估之间的取舍，属于有技术细节的 AI 工程实践。
+
+## Databricks 如何在 Omnigent 上运行 700+ 软件工厂
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-17T17:00:00Z（北京时间 2026-12-18 01:00）
+- 标签：AI工程, AI Agent, 平台工程
+- 领域：基础设施与云原生, AI 与机器学习
+- 链接：https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent
+- 原题：How Databricks runs 700+ software factories on Omnigent
+- 编辑理由：文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
 
 ## 使用 OpenShell 与 NVIDIA NeMo Relay 控制并追踪持久化仿真 Agent
 - 来源：NVIDIA Developer（公司团队）

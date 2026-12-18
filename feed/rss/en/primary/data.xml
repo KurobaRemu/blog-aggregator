@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Accelerating Full-Text Search in the Lakehouse with Search Optimization</title>
+      <link>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:30 GMT</pubDate>
+      <description xml:lang="en">It explains the design trade-offs behind selective full-text search optimization in a lakehouse, including automatic index maintenance, correctness guarantees, and measurable query speedups.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Search &amp; Indexing</category>
+      <category>Performance</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Introducing Jolt for Postgres Managed Disks</title>
+      <link>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</guid>
+      <pubDate>Thu, 17 Dec 2026 21:24:13 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a device-mapper writeback cache that brings NVMe-class performance to network-attached managed disks, with consistency design trade-offs and pgbench comparisons against bare NVMe and RDS.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>How we upgraded thousands of databases to MySQL 8.4 at Databricks</title>
       <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
@@ -64,6 +93,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search</title>
+      <link>https://machinelearning.apple.com/research/relevance-gated-personalization</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/relevance-gated-personalization</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a relevance-gated personalization mechanism for Apple Music search, covering user embeddings, gated scoring, filter-bubble mitigation, and online A/B results with transferable engineering detail.</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>Recommendations</category>
+      <category>Search &amp; Indexing</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>Streaming Market Data at Scale with NVIDIA Holoscan Finance</title>
@@ -234,48 +277,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Power Genie Agents with SNOMED CT and other industry ontologies</title>
-      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
-      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="en">It quantifies how integrating SNOMED CT ontologies into Genie Agents raises cohort accuracy from 63% to 86%, with concrete engineering detail on concept hierarchies, term expansion, and auditability.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</title>
-      <link>https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</guid>
-      <pubDate>Thu, 10 Dec 2026 20:29:06 GMT</pubDate>
-      <description xml:lang="en">It details a concrete Postgres observability architecture with design tradeoffs around a Rust collector, Parquet archives, DuckDB querying, and continuous session-history sampling.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Observability</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>The Open Data Behind Nemotron Models</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
-      <description xml:lang="en">It details how NVIDIA builds and releases Nemotron&apos;s pretraining and post-training datasets, including synthetic data generation and verification pipelines, offering transferable AI data engineering practice.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

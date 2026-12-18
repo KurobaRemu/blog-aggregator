@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/postgresql.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁</title>
+      <link>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</guid>
+      <pubDate>Thu, 17 Dec 2026 22:04:44 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
+原题：How we swap the Paxos quorum behind every Lakebase Postgres commit</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>分布式系统</category>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>SpotOn 如何将餐厅报表从 Postgres 迁移到 ClickHouse Cloud，实现亚秒级加载</title>
       <link>https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</link>
@@ -19,21 +34,6 @@
       <category>数据库</category>
       <category>PostgreSQL</category>
       <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>在 ClickHouse Managed Postgres 上用 PostgresAI 提前发现 Postgres 悬崖</title>
-      <link>https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</guid>
-      <pubDate>Thu, 10 Dec 2026 20:29:06 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 PostgresAI 监控架构的设计取舍，包括 Rust 采集器、Parquet 存储、DuckDB 查询和 ASH 采样，属于有深度的数据库可观测性工程实践。
-原题：Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>PostgreSQL</category>
-      <category>可观测性</category>
-      <category>数据库</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>

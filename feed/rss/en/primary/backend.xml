@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building a CLI for coding agents</title>
+      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
+      <pubDate>Fri, 18 Dec 2026 01:36:49 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</title>
+      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep dive into vLLM Ascend&apos;s async EPLB for MoE clusters, covering placement policy, NPU-to-NPU weight migration, and graph-replay safety with concrete trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>How we swap the Paxos quorum behind every Lakebase Postgres commit</title>
+      <link>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</guid>
+      <pubDate>Thu, 17 Dec 2026 22:04:44 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of swapping Paxos quorum members under live writes using joint consensus, covering WAL durability, membership ordering, and controller-driven coordination.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of porting Molmo 3&apos;s attention-based pointing and segmentation heads into vLLM&apos;s inference pipeline, covering the pipeline extensions, metadata plumbing, and design trade-offs involved.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>How we built a composable clinical data layer at Merck &amp; Co., Inc.</title>
       <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
@@ -50,6 +107,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</title>
+      <link>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</link>
+      <guid isPermaLink="true">https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Discord details a tier-aware load-shedding and circuit-breaking design that separates traffic by feature importance, offering concrete architecture and trade-offs for incident response.</description>
+      <dc:creator>Discord Blog</dc:creator>
+      <category>Capacity &amp; HA</category>
+      <category>System Design</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://discord.com/blog/rss.xml">Discord Blog</source>
     </item>
     <item>
       <title>How we built durable, terabyte-scale data sync with Temporal</title>
@@ -396,6 +468,20 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>Build a software factory for your product experiments</title>
+      <link>https://neon.com/blog/build-a-software-factory-for-your-product-experiments</link>
+      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-product-experiments</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">It details an agent-orchestrated experiment factory with sandboxed execution, gated workflows, and Postgres-backed state, offering transferable design and trade-off lessons.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
       <title>Build a software factory for your growth experiments</title>
       <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
       <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
@@ -565,65 +651,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://code.blender.org/rss">Blender</source>
-    </item>
-    <item>
-      <title>Next.js 16.5: updateTag vs revalidateTag for Remote Caches</title>
-      <link>https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 02:01:50 GMT</pubDate>
-      <description xml:lang="en">A focused engineering comparison of updateTag versus revalidateTag semantics for remote caches in Next.js 16.5, including multi-instance verification and deployment trade-offs.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>Caching</category>
-      <category>Frontend</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Securing Temporal cross-cluster replication with JWT</title>
-      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
-      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of authenticating Temporal cross-cluster replication with JWTs, covering TokenProvider design, token caching and refresh trade-offs, and receiver-side validation.</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Security</category>
-      <category>Go</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>The Durable Execution behind always-on agents</title>
-      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
-      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture piece on using durable execution to coordinate scheduling, resource management, and crash recovery for always-on AI agents, with transferable design patterns.</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>AI Engineering</category>
-      <category>Distributed Systems</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
-      <link>https://huggingface.co/blog/hf-s3ream</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a distributed, chunk-deduplicating streaming copy system for petabyte-scale S3 migrations, including job partitioning, cost planning, verification, and trade-offs against mount and rclone approaches.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Data Engineering</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

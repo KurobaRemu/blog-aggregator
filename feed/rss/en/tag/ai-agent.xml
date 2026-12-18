@@ -5,9 +5,36 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building a CLI for coding agents</title>
+      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
+      <pubDate>Fri, 18 Dec 2026 01:36:49 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Beyond retrieval: Improving document reasoning with Databricks and NVIDIA</title>
+      <link>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents three concrete engineering techniques for improving document reasoning agents, backed by ablation results and quantified accuracy gains.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
     <item>
       <title>The Most Underestimated Dataset In Your Data Estate</title>
       <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
@@ -48,6 +75,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
+    </item>
+    <item>
+      <title>How Databricks runs 700+ software factories on Omnigent</title>
+      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
       <title>Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</title>
@@ -105,20 +146,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>How Databricks runs 700+ software factories on Omnigent</title>
-      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
-      <pubDate>Thu, 17 Dec 2026 06:25:14 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
       <title>SmolSwarm: learning to collaborate through self-distillation</title>
@@ -469,6 +496,20 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>Build a software factory for your product experiments</title>
+      <link>https://neon.com/blog/build-a-software-factory-for-your-product-experiments</link>
+      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-product-experiments</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">It details an agent-orchestrated experiment factory with sandboxed execution, gated workflows, and Postgres-backed state, offering transferable design and trade-off lessons.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
       <title>Build a software factory for your growth experiments</title>
       <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
       <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
@@ -664,61 +705,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>Stop Babysitting Your AI Agent Without Going YOLO</title>
-      <link>https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering design of a three-stage command guard for AI agents, with concrete thresholds, latency numbers, and failure-mode analysis that transfers to other agent systems.</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
-      <link>https://huggingface.co/blog/training-swarms-part-2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering analysis of when inter-agent communication pays off under equal token budgets, with evaluation ladders, baselines, and experimental design.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Power Genie Agents with SNOMED CT and other industry ontologies</title>
-      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
-      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="en">It quantifies how integrating SNOMED CT ontologies into Genie Agents raises cohort accuracy from 63% to 86%, with concrete engineering detail on concept hierarchies, term expansion, and auditability.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Shoring up the AutomationBench benchmark</title>
-      <link>https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</guid>
-      <pubDate>Thu, 10 Dec 2026 19:34:56 GMT</pubDate>
-      <description xml:lang="en">A detailed audit of an agentic benchmark that quantifies verifier and instruction defects and shows how scaffold choice materially changes reported scores, offering transferable lessons for AI evaluation engineering.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,98 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过控制变量的对照实验量化了指令语言与措辞对阿拉伯语 ASR 词错误率的影响，并给出可复现的评测细节与误差来源分析，属于有深入技术细节的 AI 工程实践。
+原题：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>为 coding agent 构建 CLI</title>
+      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
+      <pubDate>Fri, 18 Dec 2026 01:36:49 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
+原题：Building a CLI for coding agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB</title>
+      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
+原题：Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>你的第一个 AI 产品应该包含什么</title>
+      <link>https://8thlight.com/insights/first-ai-product</link>
+      <guid isPermaLink="true">https://8thlight.com/insights/first-ai-product</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
+原题：What your first AI product should include</description>
+      <dc:creator>8th Light</dc:creator>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
+    </item>
+    <item>
+      <title>超越检索：用 Databricks 与 NVIDIA 提升文档推理能力</title>
+      <link>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了提升文档推理能力的三种工程方法（上下文索引、领域指令、持久化 Python 执行），并给出消融实验数据与量化收益，属于有技术深度的 AI 工程实践。
+原题：Beyond retrieval: Improving document reasoning with Databricks and NVIDIA</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
+原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>数据资产中最被低估的数据集</title>
       <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
@@ -98,6 +187,21 @@
       <source url="https://dropbox.tech/feed">Dropbox Tech</source>
     </item>
     <item>
+      <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
+      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
+原题：How Databricks runs 700+ software factories on Omnigent</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
       <title>使用 OpenShell 与 NVIDIA NeMo Relay 控制并追踪持久化仿真 Agent</title>
       <link>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</link>
       <guid isPermaLink="true">https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</guid>
@@ -129,6 +233,20 @@
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
     <item>
+      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
+      <link>https://allenai.org/blog/molmo3-vllm</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的注意力式指向与分割头移植进 vLLM 推理管线的工程改造，包含模型结构、管线依赖与取舍分析，具有可迁移的实践经验。
+原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+    <item>
       <title>谎言、该死的谎言与 AI 基准测试</title>
       <link>https://hamel.dev/blog/posts/benchmarks/</link>
       <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
@@ -142,21 +260,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://hamel.dev/index.xml">Hamel Husain</source>
-    </item>
-    <item>
-      <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
-      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
-      <pubDate>Thu, 17 Dec 2026 06:25:14 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
-原题：How Databricks runs 700+ software factories on Omnigent</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
       <title>非结构化数据匿名化框架</title>
@@ -173,6 +276,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>通过专家共激活实现高效 Mixture-of-Experts 与投机解码</title>
+      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该论文深入分析了 MoE 与投机解码结合时专家激活与内存传输瓶颈的权衡，并给出可迁移的路由器训练设计，属于有技术细节的 AI 工程研究。
+原题：Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>SmolSwarm：通过自蒸馏学习协作</title>
@@ -926,6 +1044,21 @@
       <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
     <item>
+      <title>为产品实验构建软件工厂</title>
+      <link>https://neon.com/blog/build-a-software-factory-for-your-product-experiments</link>
+      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-product-experiments</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了基于多智能体编排、沙箱隔离、门禁与状态持久化的实验工厂架构，包含工作流设计、权限边界和取舍分析，具备可迁移的工程实践价值。
+原题：Build a software factory for your product experiments</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
       <title>为增长实验搭建软件工厂</title>
       <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
       <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
@@ -1287,94 +1420,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>vLLM-GR 生产实践：在 TikTok 服务 OneTrans</title>
-      <link>https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构设计，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护等具体工程取舍，具有可迁移的实践经验。
-原题：vLLM-GR in Production: Serving OneTrans at TikTok</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>推荐系统</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>常驻 Agent 背后的持久化执行</title>
-      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
-      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解 Temporal Durable Execution 如何支撑常驻 AI Agent 的调度、资源管理与故障恢复，包含架构取舍与可迁移的工程模式。
-原题：The Durable Execution behind always-on agents</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>AI工程</category>
-      <category>分布式系统</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>Circuits 更新 — 2026 年 12 月</title>
-      <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
-      <guid isPermaLink="true">https://transformer-circuits.pub/2026/december-update/index.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Anthropic 可解释性团队关于自然语言自编码器改进的技术更新，包含多层级激活读取、注意力池化等具体方法细节与评测设计，属于 AI 工程研究实践。
-原题：Circuits Updates — December 2026</description>
-      <dc:creator>Transformer Circuits</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
-    </item>
-    <item>
-      <title>群体、单体、留言板与 Artifactory：让群体对话何时才有帮助？</title>
-      <link>https://huggingface.co/blog/training-swarms-part-2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入探讨多智能体通信在同等 token 预算下的收益与代价，包含评测阶梯、基线设计和实验分析，属于可迁移的 AI 工程实践。
-原题：Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>加固 AutomationBench 基准测试</title>
-      <link>https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</guid>
-      <pubDate>Thu, 10 Dec 2026 19:34:56 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 agentic benchmark 的缺陷审计方法，涵盖 3.2 万次执行、验证器与指令缺陷分类以及 scaffold 对评测分数的影响，属于可迁移的 AI 工程评测实践。
-原题：Shoring up the AutomationBench benchmark</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>Nemotron 模型背后的开放数据</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Nemotron 模型开放训练数据的构建方式，包括预训练与后训练数据、合成数据生成流程及质量校验，属于有工程细节的 AI 数据工程实践。
-原题：The Open Data Behind Nemotron Models</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

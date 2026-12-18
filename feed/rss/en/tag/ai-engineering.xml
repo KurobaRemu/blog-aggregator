@@ -5,9 +5,92 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
+      <description xml:lang="en">A controlled experiment quantifying how prompt language and wording affect Arabic ASR word error rates, with reproducible evaluation details and error-source analysis.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Building a CLI for coding agents</title>
+      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
+      <pubDate>Fri, 18 Dec 2026 01:36:49 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</title>
+      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep dive into vLLM Ascend&apos;s async EPLB for MoE clusters, covering placement policy, NPU-to-NPU weight migration, and graph-replay safety with concrete trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>What your first AI product should include</title>
+      <link>https://8thlight.com/insights/first-ai-product</link>
+      <guid isPermaLink="true">https://8thlight.com/insights/first-ai-product</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering account of building a first AI product, covering baseline metrics, data freshness, tracing, and per-interaction cost trade-offs drawn from real project experience.</description>
+      <dc:creator>8th Light</dc:creator>
+      <category>AI Engineering</category>
+      <category>Observability</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
+    </item>
+    <item>
+      <title>Beyond retrieval: Improving document reasoning with Databricks and NVIDIA</title>
+      <link>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents three concrete engineering techniques for improving document reasoning agents, backed by ablation results and quantified accuracy gains.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of porting Molmo 3&apos;s attention-based pointing and segmentation heads into vLLM&apos;s inference pipeline, covering the pipeline extensions, metadata plumbing, and design trade-offs involved.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>The Most Underestimated Dataset In Your Data Estate</title>
       <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
@@ -92,6 +175,20 @@
       <source url="https://dropbox.tech/feed">Dropbox Tech</source>
     </item>
     <item>
+      <title>How Databricks runs 700+ software factories on Omnigent</title>
+      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
       <title>Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</title>
       <link>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</link>
       <guid isPermaLink="true">https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</guid>
@@ -121,6 +218,19 @@
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
     <item>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://allenai.org/blog/molmo3-vllm</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of porting Molmo 3&apos;s attention-based pointing and segmentation heads into vLLM&apos;s inference pipeline, covering model architecture, pipeline dependencies, and the trade-offs involved.</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+    <item>
       <title>Lies, Damned Lies, and AI Benchmarks</title>
       <link>https://hamel.dev/blog/posts/benchmarks/</link>
       <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
@@ -133,20 +243,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://hamel.dev/index.xml">Hamel Husain</source>
-    </item>
-    <item>
-      <title>How Databricks runs 700+ software factories on Omnigent</title>
-      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
-      <pubDate>Thu, 17 Dec 2026 06:25:14 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
       <title>A Framework for Anonymizing Unstructured Data</title>
@@ -162,6 +258,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</title>
+      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">This paper analyzes the memory-transfer bottleneck when combining Mixture-of-Experts with speculative decoding and shows how router training choices improve expert coactivation and throughput, offering transferable AI engineering insight.</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>SmolSwarm: learning to collaborate through self-distillation</title>
@@ -865,6 +975,20 @@
       <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
     <item>
+      <title>Build a software factory for your product experiments</title>
+      <link>https://neon.com/blog/build-a-software-factory-for-your-product-experiments</link>
+      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-product-experiments</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">It details an agent-orchestrated experiment factory with sandboxed execution, gated workflows, and Postgres-backed state, offering transferable design and trade-off lessons.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
       <title>Build a software factory for your growth experiments</title>
       <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
       <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
@@ -1202,88 +1326,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>vLLM-GR in Production: Serving OneTrans at TikTok</title>
-      <link>https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed production engineering account of serving OneTrans with vLLM-GR at TikTok, covering low-overhead request paths, prefix-cache-aware routing, batching, and overload protection with concrete design trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Recommendations</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>The Durable Execution behind always-on agents</title>
-      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
-      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture piece on using durable execution to coordinate scheduling, resource management, and crash recovery for always-on AI agents, with transferable design patterns.</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>AI Engineering</category>
-      <category>Distributed Systems</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>Circuits Updates — December 2026</title>
-      <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
-      <guid isPermaLink="true">https://transformer-circuits.pub/2026/december-update/index.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A technical research update from Anthropic&apos;s interpretability team detailing concrete improvements to natural language autoencoders, including multi-layer activation reading, attention-based pooling, and new auditing-based evaluations.</description>
-      <dc:creator>Transformer Circuits</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
-    </item>
-    <item>
-      <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
-      <link>https://huggingface.co/blog/training-swarms-part-2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering analysis of when inter-agent communication pays off under equal token budgets, with evaluation ladders, baselines, and experimental design.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Shoring up the AutomationBench benchmark</title>
-      <link>https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</guid>
-      <pubDate>Thu, 10 Dec 2026 19:34:56 GMT</pubDate>
-      <description xml:lang="en">A detailed audit of an agentic benchmark that quantifies verifier and instruction defects and shows how scaffold choice materially changes reported scores, offering transferable lessons for AI evaluation engineering.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>The Open Data Behind Nemotron Models</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
-      <description xml:lang="en">It details how NVIDIA builds and releases Nemotron&apos;s pretraining and post-training datasets, including synthetic data generation and verification pipelines, offering transferable AI data engineering practice.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>你的第一个 AI 产品应该包含什么</title>
+      <link>https://8thlight.com/insights/first-ai-product</link>
+      <guid isPermaLink="true">https://8thlight.com/insights/first-ai-product</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
+原题：What your first AI product should include</description>
+      <dc:creator>8th Light</dc:creator>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
+    </item>
     <item>
       <title>数据资产中最被低估的数据集</title>
       <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
@@ -84,6 +100,37 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>工作原理：基于时间的垃圾回收触发机制</title>
+      <link>https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入解析 Android ART 垃圾回收触发机制从利用率驱动转向时间驱动的设计动机、实现原理与开发者实践建议，属于有技术细节的运行时工程文章。
+原题：How it works: time-based garbage collection triggering</description>
+      <dc:creator>Android</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Android</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>通过专家共激活实现高效 Mixture-of-Experts 与投机解码</title>
+      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该论文深入分析了 MoE 与投机解码结合时专家激活与内存传输瓶颈的权衡，并给出可迁移的路由器训练设计，属于有技术细节的 AI 工程研究。
+原题：Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>使用 Deep Agents 与开放权重模型进行蛋白质结合体设计</title>
@@ -371,51 +418,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
-    </item>
-    <item>
-      <title>vLLM-GR 生产实践：在 TikTok 服务 OneTrans</title>
-      <link>https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构设计，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护等具体工程取舍，具有可迁移的实践经验。
-原题：vLLM-GR in Production: Serving OneTrans at TikTok</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>推荐系统</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>看 IR 其实很有用</title>
-      <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
-      <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">通过基准测试和字节码分析深入解释 Ruby 解释器与 JIT 中 == 和 equal? 的性能差异，属于可迁移的运行时与性能工程实践。
-原题：Looking at IR is good, actually</description>
-      <dc:creator>Max Bernstein</dc:creator>
-      <category>编译器与运行时</category>
-      <category>性能优化</category>
-      <category>Ruby</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://bernsteinbear.com/feed.xml">Max Bernstein</source>
-    </item>
-    <item>
-      <title>2026 年 5 月 GitHub 安全事件更新</title>
-      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
-      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
-      <description xml:lang="zh-CN">GitHub 官方对供应链攻击事件的完整复盘，涵盖攻击链、检测时间线、凭据轮换与影响范围，具备可迁移的事故响应经验。
-原题：Update on the May 2026 GitHub security incident</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>事故复盘</category>
-      <category>安全</category>
-      <category>CI/CD</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
     </item>
   </channel>
 </rss>

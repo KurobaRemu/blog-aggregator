@@ -5,9 +5,70 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为 coding agent 构建 CLI</title>
+      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
+      <pubDate>Fri, 18 Dec 2026 01:36:49 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
+原题：Building a CLI for coding agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB</title>
+      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
+原题：Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁</title>
+      <link>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</guid>
+      <pubDate>Thu, 17 Dec 2026 22:04:44 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
+原题：How we swap the Paxos quorum behind every Lakebase Postgres commit</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>分布式系统</category>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
+原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>我们如何在 Merck &amp; Co., Inc. 构建可组合的临床数据层</title>
       <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
@@ -53,6 +114,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://code.blender.org/rss">Blender</source>
+    </item>
+    <item>
+      <title>削减负载：Discord 如何在故障时精准丢弃流量</title>
+      <link>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</link>
+      <guid isPermaLink="true">https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Discord 详细介绍了按功能分组与优先级分层进行流量削减和分级熔断的工程设计与实现，包含取舍分析和可迁移的实践经验。
+原题：Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</description>
+      <dc:creator>Discord Blog</dc:creator>
+      <category>容量与高可用</category>
+      <category>系统设计</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://discord.com/blog/rss.xml">Discord Blog</source>
     </item>
     <item>
       <title>我们如何用 Temporal 构建持久化的 TB 级数据同步</title>
@@ -423,6 +500,21 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>为产品实验构建软件工厂</title>
+      <link>https://neon.com/blog/build-a-software-factory-for-your-product-experiments</link>
+      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-product-experiments</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了基于多智能体编排、沙箱隔离、门禁与状态持久化的实验工厂架构，包含工作流设计、权限边界和取舍分析，具备可迁移的工程实践价值。
+原题：Build a software factory for your product experiments</description>
+      <dc:creator>Neon</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
       <title>为增长实验搭建软件工厂</title>
       <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
       <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
@@ -604,69 +696,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://code.blender.org/rss">Blender</source>
-    </item>
-    <item>
-      <title>Next.js 16.5：远程缓存下 updateTag 与 revalidateTag 的取舍</title>
-      <link>https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 02:01:50 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入对比了 Next.js 16.5 中 updateTag 与 revalidateTag 在远程缓存失效语义上的差异，并给出多实例部署下的验证方法与取舍建议，属于有工程细节的缓存设计说明。
-原题：Next.js 16.5: updateTag vs revalidateTag for Remote Caches</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>缓存</category>
-      <category>前端工程</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>使用 JWT 保护 Temporal 跨集群复制</title>
-      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
-      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Temporal 跨集群复制使用 JWT 认证的架构设计、TokenProvider 实现细节与令牌缓存刷新等工程取舍，具备可迁移的实践经验。
-原题：Securing Temporal cross-cluster replication with JWT</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>分布式系统</category>
-      <category>安全</category>
-      <category>Go</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>常驻 Agent 背后的持久化执行</title>
-      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
-      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解 Temporal Durable Execution 如何支撑常驻 AI Agent 的调度、资源管理与故障恢复，包含架构取舍与可迁移的工程模式。
-原题：The Durable Execution behind always-on agents</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>AI工程</category>
-      <category>分布式系统</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>PB 级流式复制：从 Amazon S3 到 Hugging Face Buckets</title>
-      <link>https://huggingface.co/blog/hf-s3ream</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 PB 级 S3 到 Hugging Face Bucket 的分布式流式复制工具，涵盖并行任务切分、基于 Xet 的分块去重、成本与时间规划、校验机制及与 mount/rclone 方案的取舍，具备可迁移的工程细节。
-原题：Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>分布式系统</category>
-      <category>数据工程</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

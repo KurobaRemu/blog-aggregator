@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -67,6 +67,36 @@
       <category>函数式编程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://eli.thegreenplace.net/feeds/all.atom.xml">Eli Bendersky</source>
+    </item>
+    <item>
+      <title>工作原理：基于时间的垃圾回收触发机制</title>
+      <link>https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入解析 Android ART 垃圾回收触发机制从利用率驱动转向时间驱动的设计动机、实现原理与开发者实践建议，属于有技术细节的运行时工程文章。
+原题：How it works: time-based garbage collection triggering</description>
+      <dc:creator>Android</dc:creator>
+      <category>编译器与运行时</category>
+      <category>Android</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>Go、256 位 ECC 与后量子密码学</title>
+      <link>https://go.dev/blog/go-256ecc-pqc</link>
+      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Go 官方博客讨论 256 位椭圆曲线与后量子密码的工程实现，涉及密码学算法与运行时层面的技术细节，具有可迁移的工程价值。
+原题：Go, 256-bit ECC, and Post-Quantum Cryptography</description>
+      <dc:creator>Go Programming Language</dc:creator>
+      <category>Go</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
     </item>
     <item>
       <title>信任字节：机器码级别的自动化形式化验证</title>
@@ -398,68 +428,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://code.blender.org/rss">Blender</source>
-    </item>
-    <item>
-      <title>Next.js 16.5：远程缓存下 updateTag 与 revalidateTag 的取舍</title>
-      <link>https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 02:01:50 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入对比了 Next.js 16.5 中 updateTag 与 revalidateTag 在远程缓存失效语义上的差异，并给出多实例部署下的验证方法与取舍建议，属于有工程细节的缓存设计说明。
-原题：Next.js 16.5: updateTag vs revalidateTag for Remote Caches</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>缓存</category>
-      <category>前端工程</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>看 IR 其实很有用</title>
-      <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
-      <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">通过基准测试和字节码分析深入解释 Ruby 解释器与 JIT 中 == 和 equal? 的性能差异，属于可迁移的运行时与性能工程实践。
-原题：Looking at IR is good, actually</description>
-      <dc:creator>Max Bernstein</dc:creator>
-      <category>编译器与运行时</category>
-      <category>性能优化</category>
-      <category>Ruby</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://bernsteinbear.com/feed.xml">Max Bernstein</source>
-    </item>
-    <item>
-      <title>使用 JWT 保护 Temporal 跨集群复制</title>
-      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
-      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Temporal 跨集群复制使用 JWT 认证的架构设计、TokenProvider 实现细节与令牌缓存刷新等工程取舍，具备可迁移的实践经验。
-原题：Securing Temporal cross-cluster replication with JWT</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>分布式系统</category>
-      <category>安全</category>
-      <category>Go</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>用 Verus 形式化验证授权决策</title>
-      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
-      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 AWS 用 Verus 对生产环境 IAM 授权引擎做形式化验证的工程实践，包含规格设计、Rust 重写带来的性能收益以及万亿级请求零差异的验证结果，属于可迁移的工程经验。
-原题：Formally verifying authorization decisions with Verus</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>安全</category>
-      <category>Rust</category>
-      <category>权限与认证</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
     </item>
   </channel>
 </rss>

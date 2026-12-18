@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/lang.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -19,6 +19,19 @@
       <category>Functional Programming</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://eli.thegreenplace.net/feeds/all.atom.xml">Eli Bendersky</source>
+    </item>
+    <item>
+      <title>Go, 256-bit ECC, and Post-Quantum Cryptography</title>
+      <link>https://go.dev/blog/go-256ecc-pqc</link>
+      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A Go team post on implementing 256-bit ECC and post-quantum cryptography, offering concrete engineering detail on cryptographic algorithms and runtime support.</description>
+      <dc:creator>Go Programming Language</dc:creator>
+      <category>Go</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
     </item>
     <item>
       <title>Python Metaclasses</title>
@@ -128,20 +141,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Formally verifying authorization decisions with Verus</title>
-      <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
-      <pubDate>Thu, 10 Dec 2026 19:36:37 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of formally verifying AWS&apos;s production IAM authorization engine with Verus, covering specification design, a Rust rewrite that tripled performance, and zero discrepancies across trillions of production requests.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>Security</category>
-      <category>Rust</category>
-      <category>Auth &amp; Access</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
     </item>
   </channel>
 </rss>

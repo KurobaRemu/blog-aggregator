@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过控制变量的对照实验量化了指令语言与措辞对阿拉伯语 ASR 词错误率的影响，并给出可复现的评测细节与误差来源分析，属于有深入技术细节的 AI 工程实践。
+原题：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
     <item>
       <title>AI Protected 如何通过不可见水印帮助创作者分享作品</title>
       <link>https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark</link>
@@ -20,6 +33,35 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://dropbox.tech/feed">Dropbox Tech</source>
+    </item>
+    <item>
+      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
+      <link>https://allenai.org/blog/molmo3-vllm</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的注意力式指向与分割头移植进 vLLM 推理管线的工程改造，包含模型结构、管线依赖与取舍分析，具有可迁移的实践经验。
+原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
+      <dc:creator>Allen Institute for AI</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
+    </item>
+    <item>
+      <title>当品味遇上意图：Apple Music 搜索中的相关性门控个性化</title>
+      <link>https://machinelearning.apple.com/research/relevance-gated-personalization</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/relevance-gated-personalization</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Apple Music 搜索中基于相关性门控的个性化排序机制，包含用户嵌入、门控打分、防过滤气泡设计及线上 A/B 结果，具备可迁移的工程细节。
+原题：Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>推荐系统</category>
+      <category>搜索与索引</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>Agent harness 如何减少开放权重模型中的政治审查</title>
@@ -178,20 +220,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Circuits 更新 — 2026 年 12 月</title>
-      <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
-      <guid isPermaLink="true">https://transformer-circuits.pub/2026/december-update/index.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Anthropic 可解释性团队关于自然语言自编码器改进的技术更新，包含多层级激活读取、注意力池化等具体方法细节与评测设计，属于 AI 工程研究实践。
-原题：Circuits Updates — December 2026</description>
-      <dc:creator>Transformer Circuits</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
     </item>
   </channel>
 </rss>

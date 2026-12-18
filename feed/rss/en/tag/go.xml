@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/go.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Go, 256-bit ECC, and Post-Quantum Cryptography</title>
+      <link>https://go.dev/blog/go-256ecc-pqc</link>
+      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A Go team post on implementing 256-bit ECC and post-quantum cryptography, offering concrete engineering detail on cryptographic algorithms and runtime support.</description>
+      <dc:creator>Go Programming Language</dc:creator>
+      <category>Go</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
+    </item>
     <item>
       <title>Go vs Rust: What happens under the hood</title>
       <link>https://planetscale.com/blog/go-vs-rust</link>
@@ -47,21 +60,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>Securing Temporal cross-cluster replication with JWT</title>
-      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
-      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of authenticating Temporal cross-cluster replication with JWTs, covering TokenProvider design, token caching and refresh trade-offs, and receiver-side validation.</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Security</category>
-      <category>Go</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
   </channel>
 </rss>

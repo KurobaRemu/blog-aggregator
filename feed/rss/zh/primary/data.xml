@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>通过搜索优化加速湖仓中的全文搜索</title>
+      <link>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:30 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了湖仓中全文搜索优化的设计取舍：选择性模式匹配、索引自动维护与正确性保证，并给出可迁移的查询加速实践。
+原题：Accelerating Full-Text Search in the Lakehouse with Search Optimization</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>搜索与索引</category>
+      <category>性能优化</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>为 Postgres 托管磁盘推出 Jolt</title>
+      <link>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</guid>
+      <pubDate>Thu, 17 Dec 2026 21:24:13 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
+原题：Introducing Jolt for Postgres Managed Disks</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>我们如何在 Databricks 将数千个数据库升级到 MySQL 8.4</title>
       <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
@@ -68,6 +99,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>当品味遇上意图：Apple Music 搜索中的相关性门控个性化</title>
+      <link>https://machinelearning.apple.com/research/relevance-gated-personalization</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/relevance-gated-personalization</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Apple Music 搜索中基于相关性门控的个性化排序机制，包含用户嵌入、门控打分、防过滤气泡设计及线上 A/B 结果，具备可迁移的工程细节。
+原题：Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>推荐系统</category>
+      <category>搜索与索引</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
     <item>
       <title>使用 NVIDIA Holoscan Finance 大规模流式处理市场数据</title>
@@ -250,51 +296,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>用 SNOMED CT 等行业本体增强 Genie Agent</title>
-      <link>https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies</guid>
-      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过对照实验量化了将 SNOMED CT 本体集成到 Genie Agent 后队列准确率从 63% 提升到 86%，并深入讨论了本体层级、概念扩展与可审计性等工程细节，属于可迁移的 AI 工程实践。
-原题：Power Genie Agents with SNOMED CT and other industry ontologies</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>在 ClickHouse Managed Postgres 上用 PostgresAI 提前发现 Postgres 悬崖</title>
-      <link>https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres</guid>
-      <pubDate>Thu, 10 Dec 2026 20:29:06 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 PostgresAI 监控架构的设计取舍，包括 Rust 采集器、Parquet 存储、DuckDB 查询和 ASH 采样，属于有深度的数据库可观测性工程实践。
-原题：Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>PostgreSQL</category>
-      <category>可观测性</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Nemotron 模型背后的开放数据</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Nemotron 模型开放训练数据的构建方式，包括预训练与后训练数据、合成数据生成流程及质量校验，属于有工程细节的 AI 数据工程实践。
-原题：The Open Data Behind Nemotron Models</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>
