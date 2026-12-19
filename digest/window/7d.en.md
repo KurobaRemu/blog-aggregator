@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-18T18:40:16Z (Asia/Shanghai 2026-12-19 02:40)
+Generated: 2026-12-19T07:29:40Z (Asia/Shanghai 2026-12-19 15:29)
 Count: 200
-snapshot_id: 18579d0cae3678b5
+snapshot_id: 31c6209d38bec4d3
 Editor notes are in English.
+
+## Why Europe’s search data sharing mandate puts users’ privacy at risk
+- Source: Google Research (Teams)
+- Time: 2026-12-18T22:05:00Z (Asia/Shanghai 2026-12-19 06:05)
+- Tags: Security, AI Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
+- Editor note: A detailed technical evaluation of a search-log anonymization scheme, showing how its specific rules leave four compounding re-identification attack surfaces.
+
+## How our field engineers fixed production issues faster with real-time agent evaluation
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-18T20:00:00Z (Asia/Shanghai 2026-12-19 04:00)
+- Tags: AI Engineering, LLM, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
+- Editor note: A concrete postmortem of a real-time LLM-as-a-judge evaluation pipeline, covering timeout loops, retry amplification, and duplicate writes under load plus the compute, concurrency, traffic-shaping, and idempotency fixes that resolved them.
+
+## Mathematical proof discovery with Gemini
+- Source: Google Research (Teams)
+- Time: 2026-12-18T19:40:00Z (Asia/Shanghai 2026-12-19 03:40)
+- Tags: AI Engineering, AI Agent, Machine Learning
+- Domains: AI & Machine Learning
+- Link: https://research.google/blog/mathematical-proof-discovery-with-gemini/
+- Editor note: The post details concrete proof-discovery results across number theory, game theory, combinatorics, and complexity theory, including algorithmic complexity improvements and long-standing theoretical barriers, making it substantive engineering and research reading.
+
+## Finding communities in a token graph speeds up long-context LLM inference
+- Source: Amazon Science (Teams)
+- Time: 2026-12-18T18:31:31Z (Asia/Shanghai 2026-12-19 02:31)
+- Tags: LLM, AI Engineering, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference
+- Editor note: It presents CommunityKV, a training-free sparse-attention method that clusters tokens into communities to cut KV-cache reads, with benchmark accuracy and throughput results for long-context LLM inference.
 
 ## Run Any Inference Engine in Its Own Container with a More Modular Dynamo
 - Source: NVIDIA Developer (Teams)
@@ -29,13 +61,21 @@ Editor notes are in English.
 - Link: https://blog.cloudflare.com/bgp-during-rpki-outage/
 - Editor note: A detailed incident analysis of how an RPKI trust anchor failure affected BGP route validation, relying party behavior, and real-world routing data.
 
-## How we co-designed and trained the next fully open Olmo on Google Cloud TPUs
+## Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)
 - Source: Google Cloud Blog (Teams)
 - Time: 2026-12-18T16:30:00Z (Asia/Shanghai 2026-12-19 00:30)
 - Tags: AI Engineering, LLM, Performance
 - Domains: Observability & Perf, AI & Machine Learning
 - Link: https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
 - Editor note: A detailed engineering account of co-designing a 72.6B-parameter MoE model on TPU v4, covering architecture ablations, custom Pallas kernels, sharding and XLA tuning that tripled MFU, plus measured goodput and resilience during a 14-trillion-token pretraining run.
+
+## Prompts aren't guardrails: securing AI agents at the API layer
+- Source: Stack Overflow (Teams)
+- Time: 2026-12-18T16:25:42Z (Asia/Shanghai 2026-12-19 00:25)
+- Tags: AI Agent, Security, API Design
+- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
+- Link: https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/
+- Editor note: It argues that prompt instructions are not security controls and lays out concrete API-layer enforcement patterns—least privilege, allow-lists, rate and spending limits, human approval, and auditing—for securing autonomous AI agents.
 
 ## Agents Are Going Async
 - Source: LangChain (Teams)
@@ -220,6 +260,22 @@ Editor notes are in English.
 - Domains: Backend & Architecture, AI & Machine Learning
 - Link: https://www.langchain.com/blog/building-a-cli-for-coding-agents
 - Editor note: A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.
+
+## Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs
+- Source: vLLM (Teams)
+- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
+- Tags: AI Engineering, Performance, Distributed Systems
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
+- Editor note: A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.
+
+## Scaling Service-to-Service Authorization at Uber
+- Source: Uber Engineering (Teams)
+- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
+- Tags: Security, Auth & Access, System Design
+- Domains: Backend & Architecture, Eng & Security
+- Link: https://www.uber.com/us/en/blog/service-to-service-authorization/
+- Editor note: A detailed engineering account of building service-to-service authorization at Uber's scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.
 
 ## The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
 - Source: Hugging Face (Teams)
@@ -1548,59 +1604,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://www.langchain.com/blog/second-frontier-of-intelligence
 - Editor note: A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.
-
-## Build a Recommendation Engine With Collaborative Filtering
-- Source: Real Python (Teams)
-- Time: 2026-12-12T14:00:00Z (Asia/Shanghai 2026-12-12 22:00)
-- Tags: Recommendations, Machine Learning, Python
-- Domains: AI & Machine Learning, Languages & Systems
-- Link: https://realpython.com/build-recommendation-engine-collaborative-filtering/
-- Editor note: A thorough hands-on walkthrough of collaborative filtering that covers similarity metrics, matrix factorization, k-NN tuning, and cold-start trade-offs with practical Python code.
-
-## Pointers in Python: What's the Point?
-- Source: Real Python (Teams)
-- Time: 2026-12-12T14:00:00Z (Asia/Shanghai 2026-12-12 22:00)
-- Tags: Python, C/C++
-- Domains: Languages & Systems
-- Link: https://realpython.com/pointers-in-python/
-- Editor note: A detailed walkthrough of Python's object model, mutability, name binding, and simulating real pointers with ctypes, offering transferable insight into language internals.
-
-## How US and Chinese LLMs Build on Each Other
-- Source: Sebastian Raschka (Indie)
-- Time: 2026-12-12T12:21:28Z (Asia/Shanghai 2026-12-12 20:21)
-- Tags: LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
-- Editor note: A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.
-
-## Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM
-- Source: vLLM (Teams)
-- Time: 2026-12-12T00:00:00Z (date only, Asia/Shanghai 2026-12-12)
-- Tags: AI Engineering, Performance, Distributed Systems
-- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing
-- Editor note: A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.
-
-## NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore
-- Source: Eugene Yan (Indie)
-- Time: 2026-12-12T00:00:00Z (date only, Asia/Shanghai 2026-12-12)
-- Tags: AI Engineering, LLM, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://eugeneyan.com/speaking/neurips-2026
-- Editor note: A detailed engineering talk on LLM evaluation that dissects grader false positives and negatives, judge drift, and reliability, with concrete practices for auditing evals.
-
-## Debugging Routers
-- Source: Armin Ronacher (Indie)
-- Time: 2026-12-12T00:00:00Z (date only, Asia/Shanghai 2026-12-12)
-- Tags: Debugging, Networking, AI Agent
-- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
-- Link: https://lucumr.pocoo.org/2026/12/12/debugging-routers/
-- Editor note: A hands-on debugging account of using an AI agent to troubleshoot a home router and IPv6 setup, with transferable details like USB tethering network priority and hidden form fields causing 500 errors.
-
-## Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-11T22:35:56Z (Asia/Shanghai 2026-12-12 06:35)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
-- Editor note: It quantifies how prefix caching and KV-aware routing affect TTFT and throughput using traced, replayed workloads, and turns the measurements into a practical GPU capacity model for serving LLM agents.

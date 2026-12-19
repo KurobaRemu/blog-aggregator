@@ -5,9 +5,63 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:29:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:05:00 GMT</pubDate>
+      <description xml:lang="en">A detailed technical evaluation of a search-log anonymization scheme, showing how its specific rules leave four compounding re-identification attack surfaces.</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>How our field engineers fixed production issues faster with real-time agent evaluation</title>
+      <link>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="en">A concrete postmortem of a real-time LLM-as-a-judge evaluation pipeline, covering timeout loops, retry amplification, and duplicate writes under load plus the compute, concurrency, traffic-shaping, and idempotency fixes that resolved them.</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>Mathematical proof discovery with Gemini</title>
+      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
+      <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:40:00 GMT</pubDate>
+      <description xml:lang="en">The post details concrete proof-discovery results across number theory, game theory, combinatorics, and complexity theory, including algorithmic complexity improvements and long-standing theoretical barriers, making it substantive engineering and research reading.</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>Finding communities in a token graph speeds up long-context LLM inference</title>
+      <link>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</guid>
+      <pubDate>Fri, 18 Dec 2026 18:31:31 GMT</pubDate>
+      <description xml:lang="en">It presents CommunityKV, a training-free sparse-attention method that clusters tokens into communities to cut KV-cache reads, with benchmark accuracy and throughput results for long-context LLM inference.</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
     <item>
       <title>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</title>
       <link>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</link>
@@ -37,7 +91,7 @@
       <source url="https://research.google/blog/rss/">Google Research</source>
     </item>
     <item>
-      <title>How we co-designed and trained the next fully open Olmo on Google Cloud TPUs</title>
+      <title>Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</title>
       <link>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</guid>
       <pubDate>Fri, 18 Dec 2026 16:30:00 GMT</pubDate>
@@ -235,6 +289,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</title>
+      <link>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
@@ -1410,90 +1479,6 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://magazine.sebastianraschka.com/feed">Sebastian Raschka</source>
-    </item>
-    <item>
-      <title>Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM</title>
-      <link>https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</title>
-      <link>https://eugeneyan.com/speaking/neurips-2026</link>
-      <guid isPermaLink="true">https://eugeneyan.com/speaking/neurips-2026</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering talk on LLM evaluation that dissects grader false positives and negatives, judge drift, and reliability, with concrete practices for auditing evals.</description>
-      <dc:creator>Eugene Yan</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://eugeneyan.com/rss/">Eugene Yan</source>
-    </item>
-    <item>
-      <title>Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
-      <link>https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</guid>
-      <pubDate>Fri, 11 Dec 2026 22:35:56 GMT</pubDate>
-      <description xml:lang="en">It quantifies how prefix caching and KV-aware routing affect TTFT and throughput using traced, replayed workloads, and turns the measurements into a practical GPU capacity model for serving LLM agents.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed empirical study of multi-agent coding pipelines that exposes self-written test blind spots, reviewer rubber-stamping, and sandbox escapes, then distills concrete engineering controls like mutation gates and sealed egress.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Building an internal data science agent at Pinterest</title>
-      <link>https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Fri, 11 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">Pinterest details the six-layer architecture of its internal data science agent, covering tool execution loops, organizational context injection, personalization, and evaluation with concrete guardrails and design trade-offs.</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>Building an internal data science agent at Pinterest</title>
-      <link>https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4</link>
-      <guid isPermaLink="true">https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4</guid>
-      <pubDate>Fri, 11 Dec 2026 20:01:01 GMT</pubDate>
-      <description xml:lang="en">Pinterest&apos;s engineering team details the six-layer architecture of an internal data science agent, covering tool-execution loops, context injection, personalization, and evaluation with concrete design trade-offs.</description>
-      <dc:creator>Pinterest Engineering</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/pinterest-engineering">Pinterest Engineering</source>
     </item>
   </channel>
 </rss>

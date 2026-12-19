@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:29:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/system-design.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -38,6 +38,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://openai.com/news/engineering/rss.xml">OpenAI Engineering</source>
+    </item>
+    <item>
+      <title>Uber 服务间授权的规模化实践</title>
+      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
+原题：Scaling Service-to-Service Authorization at Uber</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
     </item>
     <item>
       <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>

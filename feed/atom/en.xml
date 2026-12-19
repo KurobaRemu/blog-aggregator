@@ -4,9 +4,67 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-18T18:40:16Z</updated>
+  <updated>2026-12-19T07:29:40Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai. This file is truncated to the newest 200 items.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+    <link href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/" rel="alternate" type="text/html"/>
+    <id>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</id>
+    <published>2026-12-18T22:05:00Z</published>
+    <updated>2026-12-18T22:05:00Z</updated>
+    <summary xml:lang="en">A detailed technical evaluation of a search-log anonymization scheme, showing how its specific rules leave four compounding re-identification attack surfaces.</summary>
+    <content type="text" xml:lang="en">A detailed technical evaluation of a search-log anonymization scheme, showing how its specific rules leave four compounding re-identification attack surfaces.</content>
+    <author><name>Google Research</name><uri>https://research.google/</uri></author>
+    <category term="Security"/>
+    <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How our field engineers fixed production issues faster with real-time agent evaluation</title>
+    <link href="https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/" rel="alternate" type="text/html"/>
+    <id>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</id>
+    <published>2026-12-18T20:00:00Z</published>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <summary xml:lang="en">A concrete postmortem of a real-time LLM-as-a-judge evaluation pipeline, covering timeout loops, retry amplification, and duplicate writes under load plus the compute, concurrency, traffic-shaping, and idempotency fixes that resolved them.</summary>
+    <content type="text" xml:lang="en">A concrete postmortem of a real-time LLM-as-a-judge evaluation pipeline, covering timeout loops, retry amplification, and duplicate writes under load plus the compute, concurrency, traffic-shaping, and idempotency fixes that resolved them.</content>
+    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="Observability"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Mathematical proof discovery with Gemini</title>
+    <link href="https://research.google/blog/mathematical-proof-discovery-with-gemini/" rel="alternate" type="text/html"/>
+    <id>https://research.google/blog/mathematical-proof-discovery-with-gemini/</id>
+    <published>2026-12-18T19:40:00Z</published>
+    <updated>2026-12-18T19:40:00Z</updated>
+    <summary xml:lang="en">The post details concrete proof-discovery results across number theory, game theory, combinatorics, and complexity theory, including algorithmic complexity improvements and long-standing theoretical barriers, making it substantive engineering and research reading.</summary>
+    <content type="text" xml:lang="en">The post details concrete proof-discovery results across number theory, game theory, combinatorics, and complexity theory, including algorithmic complexity improvements and long-standing theoretical barriers, making it substantive engineering and research reading.</content>
+    <author><name>Google Research</name><uri>https://research.google/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="AI Agent"/>
+    <category term="Machine Learning"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Finding communities in a token graph speeds up long-context LLM inference</title>
+    <link href="https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference" rel="alternate" type="text/html"/>
+    <id>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</id>
+    <published>2026-12-18T18:31:31Z</published>
+    <updated>2026-12-18T18:31:31Z</updated>
+    <summary xml:lang="en">It presents CommunityKV, a training-free sparse-attention method that clusters tokens into communities to cut KV-cache reads, with benchmark accuracy and throughput results for long-context LLM inference.</summary>
+    <content type="text" xml:lang="en">It presents CommunityKV, a training-free sparse-attention method that clusters tokens into communities to cut KV-cache reads, with benchmark accuracy and throughput results for long-context LLM inference.</content>
+    <author><name>Amazon Science</name><uri>https://www.amazon.science/</uri></author>
+    <category term="LLM"/>
+    <category term="AI Engineering"/>
+    <category term="Performance"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</title>
     <link href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/" rel="alternate" type="text/html"/>
@@ -54,7 +112,7 @@
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
-    <title>How we co-designed and trained the next fully open Olmo on Google Cloud TPUs</title>
+    <title>Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</title>
     <link href="https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/" rel="alternate" type="text/html"/>
     <id>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</id>
     <published>2026-12-18T16:30:00Z</published>
@@ -67,6 +125,22 @@
     <category term="Performance"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Prompts aren&apos;t guardrails: securing AI agents at the API layer</title>
+    <link href="https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/" rel="alternate" type="text/html"/>
+    <id>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</id>
+    <published>2026-12-18T16:25:42Z</published>
+    <updated>2026-12-18T16:25:42Z</updated>
+    <summary xml:lang="en">It argues that prompt instructions are not security controls and lays out concrete API-layer enforcement patterns—least privilege, allow-lists, rate and spending limits, human approval, and auditing—for securing autonomous AI agents.</summary>
+    <content type="text" xml:lang="en">It argues that prompt instructions are not security controls and lays out concrete API-layer enforcement patterns—least privilege, allow-lists, rate and spending limits, human approval, and auditing—for securing autonomous AI agents.</content>
+    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
+    <category term="AI Agent"/>
+    <category term="Security"/>
+    <category term="API Design"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Agents Are Going Async</title>
@@ -403,6 +477,37 @@
     <category term="API Design"/>
     <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</title>
+    <link href="https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41" rel="alternate" type="text/html"/>
+    <id>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.</summary>
+    <content type="text" xml:lang="en">A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.</content>
+    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Performance"/>
+    <category term="Distributed Systems"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Scaling Service-to-Service Authorization at Uber</title>
+    <link href="https://www.uber.com/us/en/blog/service-to-service-authorization/" rel="alternate" type="text/html"/>
+    <id>https://www.uber.com/us/en/blog/service-to-service-authorization/</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of building service-to-service authorization at Uber&apos;s scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of building service-to-service authorization at Uber&apos;s scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.</content>
+    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
+    <category term="Security"/>
+    <category term="Auth &amp; Access"/>
+    <category term="System Design"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
@@ -2881,109 +2986,6 @@
     <category term="AI Agent"/>
     <category term="LLM"/>
     <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Build a Recommendation Engine With Collaborative Filtering</title>
-    <link href="https://realpython.com/build-recommendation-engine-collaborative-filtering/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/build-recommendation-engine-collaborative-filtering/</id>
-    <published>2026-12-12T14:00:00Z</published>
-    <updated>2026-12-12T14:00:00Z</updated>
-    <summary xml:lang="en">A thorough hands-on walkthrough of collaborative filtering that covers similarity metrics, matrix factorization, k-NN tuning, and cold-start trade-offs with practical Python code.</summary>
-    <content type="text" xml:lang="en">A thorough hands-on walkthrough of collaborative filtering that covers similarity metrics, matrix factorization, k-NN tuning, and cold-start trade-offs with practical Python code.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Recommendations"/>
-    <category term="Machine Learning"/>
-    <category term="Python"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Pointers in Python: What&apos;s the Point?</title>
-    <link href="https://realpython.com/pointers-in-python/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/pointers-in-python/</id>
-    <published>2026-12-12T14:00:00Z</published>
-    <updated>2026-12-12T14:00:00Z</updated>
-    <summary xml:lang="en">A detailed walkthrough of Python&apos;s object model, mutability, name binding, and simulating real pointers with ctypes, offering transferable insight into language internals.</summary>
-    <content type="text" xml:lang="en">A detailed walkthrough of Python&apos;s object model, mutability, name binding, and simulating real pointers with ctypes, offering transferable insight into language internals.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="C/C++"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How US and Chinese LLMs Build on Each Other</title>
-    <link href="https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on" rel="alternate" type="text/html"/>
-    <id>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</id>
-    <published>2026-12-12T12:21:28Z</published>
-    <updated>2026-12-12T12:21:28Z</updated>
-    <summary xml:lang="en">A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.</summary>
-    <content type="text" xml:lang="en">A detailed technical analysis tracing how architectural components in modern LLMs originated and traveled between US and Chinese research labs.</content>
-    <author><name>Sebastian Raschka</name><uri>https://magazine.sebastianraschka.com/</uri></author>
-    <category term="LLM"/>
-    <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM</title>
-    <link href="https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.</summary>
-    <content type="text" xml:lang="en">A detailed engineering analysis of second-order load variance in MoE expert parallelism, with a covariance-aware load-balancing design and measured throughput gains.</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Performance"/>
-    <category term="Distributed Systems"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</title>
-    <link href="https://eugeneyan.com/speaking/neurips-2026" rel="alternate" type="text/html"/>
-    <id>https://eugeneyan.com/speaking/neurips-2026</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering talk on LLM evaluation that dissects grader false positives and negatives, judge drift, and reliability, with concrete practices for auditing evals.</summary>
-    <content type="text" xml:lang="en">A detailed engineering talk on LLM evaluation that dissects grader false positives and negatives, judge drift, and reliability, with concrete practices for auditing evals.</content>
-    <author><name>Eugene Yan</name><uri>https://eugeneyan.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Testing"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Debugging Routers</title>
-    <link href="https://lucumr.pocoo.org/2026/12/12/debugging-routers/" rel="alternate" type="text/html"/>
-    <id>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary xml:lang="en">A hands-on debugging account of using an AI agent to troubleshoot a home router and IPv6 setup, with transferable details like USB tethering network priority and hidden form fields causing 500 errors.</summary>
-    <content type="text" xml:lang="en">A hands-on debugging account of using an AI agent to troubleshoot a home router and IPv6 setup, with transferable details like USB tethering network priority and hidden form fields causing 500 errors.</content>
-    <author><name>Armin Ronacher</name><uri>https://lucumr.pocoo.org/</uri></author>
-    <category term="Debugging"/>
-    <category term="Networking"/>
-    <category term="AI Agent"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
-    <link href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</id>
-    <published>2026-12-11T22:35:56Z</published>
-    <updated>2026-12-11T22:35:56Z</updated>
-    <summary xml:lang="en">It quantifies how prefix caching and KV-aware routing affect TTFT and throughput using traced, replayed workloads, and turns the measurements into a practical GPU capacity model for serving LLM agents.</summary>
-    <content type="text" xml:lang="en">It quantifies how prefix caching and KV-aware routing affect TTFT and throughput using traced, replayed workloads, and turns the measurements into a practical GPU capacity model for serving LLM agents.</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

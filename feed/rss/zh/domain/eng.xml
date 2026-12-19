@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:29:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么欧洲的搜索数据共享强制令会危及用户隐私</title>
+      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:05:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于研究论文，深入分析了搜索日志匿名化方案的具体技术措施及其四类可组合攻击面，属于有实质技术细节的隐私与安全工程分析。
+原题：Why Europe’s search data sharing mandate puts users’ privacy at risk</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
     <item>
       <title>观察 RPKI 故障期间的 BGP</title>
       <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
@@ -23,6 +37,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>提示词不是护栏：在 API 层保障 AI Agent 安全</title>
+      <link>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:25:42 GMT</pubDate>
+      <description xml:lang="zh-CN">文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
+原题：Prompts aren&apos;t guardrails: securing AI agents at the API layer</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
     <item>
       <title>构建“公司级 Agent 框架”的五个组件</title>
@@ -113,6 +143,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>Uber 服务间授权的规模化实践</title>
+      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
+原题：Scaling Service-to-Service Authorization at Uber</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
     </item>
     <item>
       <title>你的第一个 AI 产品应该包含什么</title>
@@ -879,36 +923,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://joshtronic.com/feed/">Josh Sherman</source>
-    </item>
-    <item>
-      <title>NeurIPS 2026 主题演讲：评测——冰山之下与待探索的地平线</title>
-      <link>https://eugeneyan.com/speaking/neurips-2026</link>
-      <guid isPermaLink="true">https://eugeneyan.com/speaking/neurips-2026</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇关于 LLM 评测体系的深度工程演讲整理，系统讨论了评测的构念效度、评分器误判、LLM judge 漂移与可靠性等具体问题，并给出可操作的排查建议，具有可迁移的实践经验。
-原题：NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</description>
-      <dc:creator>Eugene Yan</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://eugeneyan.com/rss/">Eugene Yan</source>
-    </item>
-    <item>
-      <title>设计更好的循环：为多智能体编码构建可靠的护栏</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">基于1300余次评分运行与90次安全模拟，深入剖析多智能体编码中自测失效、评审橡皮图章与沙箱逃逸等真实故障，并给出变异测试门禁、网络出口封禁等可迁移的工程控制手段。
-原题：Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

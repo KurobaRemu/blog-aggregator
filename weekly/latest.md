@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-18T18:40:16Z（北京时间 2026-12-19 02:40）
+生成时间：2026-12-19T07:29:40Z（北京时间 2026-12-19 15:29）
 篇数：200
-snapshot_id：18579d0cae3678b5
+snapshot_id：31c6209d38bec4d3
+
+## 为什么欧洲的搜索数据共享强制令会危及用户隐私
+- 来源：Google Research（公司团队）
+- 时间：2026-12-18T22:05:00Z（北京时间 2026-12-19 06:05）
+- 标签：安全, AI工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
+- 原题：Why Europe’s search data sharing mandate puts users’ privacy at risk
+- 编辑理由：文章基于研究论文，深入分析了搜索日志匿名化方案的具体技术措施及其四类可组合攻击面，属于有实质技术细节的隐私与安全工程分析。
+
+## 我们的现场工程师如何通过实时 Agent 评估更快修复生产问题
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-18T20:00:00Z（北京时间 2026-12-19 04:00）
+- 标签：AI工程, LLM, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
+- 原题：How our field engineers fixed production issues faster with real-time agent evaluation
+- 编辑理由：文章详细复盘了实时 LLM 评估流水线在百万级日交互压测下暴露的超时、重试风暴与重复写入问题，并给出计算规格、并发、流量整形和幂等写入的具体修复方案，属于可迁移的工程实践经验。
+
+## 用 Gemini 发现数学证明
+- 来源：Google Research（公司团队）
+- 时间：2026-12-18T19:40:00Z（北京时间 2026-12-19 03:40）
+- 标签：AI工程, AI Agent, 机器学习
+- 领域：AI 与机器学习
+- 链接：https://research.google/blog/mathematical-proof-discovery-with-gemini/
+- 原题：Mathematical proof discovery with Gemini
+- 编辑理由：文章详细介绍了多智能体系统在数论、博弈论、组合数学与复杂度理论中取得的具体证明进展，包含算法复杂度改进与理论障碍突破，具有实质技术深度。
+
+## 在 token 图中发现社区可加速长上下文 LLM 推理
+- 来源：Amazon Science（公司团队）
+- 时间：2026-12-18T18:31:31Z（北京时间 2026-12-19 02:31）
+- 标签：LLM, AI工程, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference
+- 原题：Finding communities in a token graph speeds up long-context LLM inference
+- 编辑理由：文章介绍了一种无需重训练的稀疏注意力方法 CommunityKV，通过 Leiden 算法对 token 图做社区划分来加速长上下文 LLM 推理，并给出 LongBench v2 精度与吞吐量对比数据，属于有技术细节的 AI 工程实践。
 
 ## 用更模块化的 Dynamo 在独立容器中运行任意推理引擎
 - 来源：NVIDIA Developer（公司团队）
@@ -37,8 +73,17 @@ snapshot_id：18579d0cae3678b5
 - 标签：AI工程, LLM, 性能优化
 - 领域：可观测性与性能, AI 与机器学习
 - 链接：https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
-- 原题：How we co-designed and trained the next fully open Olmo on Google Cloud TPUs
+- 原题：Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)
 - 编辑理由：文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
+
+## 提示词不是护栏：在 API 层保障 AI Agent 安全
+- 来源：Stack Overflow（公司团队）
+- 时间：2026-12-18T16:25:42Z（北京时间 2026-12-19 00:25）
+- 标签：AI Agent, 安全, API设计
+- 领域：后端与架构, AI 与机器学习, 工程效能与安全
+- 链接：https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/
+- 原题：Prompts aren't guardrails: securing AI agents at the API layer
+- 编辑理由：文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
 
 ## Agent 正在走向异步
 - 来源：LangChain（公司团队）
@@ -246,6 +291,24 @@ snapshot_id：18579d0cae3678b5
 - 链接：https://www.langchain.com/blog/building-a-cli-for-coding-agents
 - 原题：Building a CLI for coding agents
 - 编辑理由：文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
+
+## 迈向任意 NVIDIA GPU 混合集群上的零失配 RL
+- 来源：vLLM（公司团队）
+- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
+- 标签：AI工程, 性能优化, 分布式系统
+- 领域：后端与架构, 可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
+- 原题：Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs
+- 编辑理由：文章基于 552B 模型实测，深入分析了跨代 GPU 的 Tensor Core 精度差异、SFU 位级一致性与跨集群权重同步方案，属于有可迁移价值的 AI 工程实践。
+
+## Uber 服务间授权的规模化实践
+- 来源：Uber Engineering（公司团队）
+- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
+- 标签：安全, 权限与认证, 系统设计
+- 领域：后端与架构, 工程效能与安全
+- 链接：https://www.uber.com/us/en/blog/service-to-service-authorization/
+- 原题：Scaling Service-to-Service Authorization at Uber
+- 编辑理由：文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
 
 ## 最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理档位高效完成 agentic coding
 - 来源：Hugging Face（公司团队）
@@ -1740,66 +1803,3 @@ snapshot_id：18579d0cae3678b5
 - 链接：https://www.langchain.com/blog/second-frontier-of-intelligence
 - 原题：What It Actually Takes to Build on the Second Frontier of Intelligence
 - 编辑理由：LangChain 团队以内部通用 Agent Robin 为例，详细说明了如何基于生产 trace 构建在线评估、按任务难度做模型路由，并将单线程平均成本降低 42% 的工程实践。
-
-## 用协同过滤构建推荐引擎
-- 来源：Real Python（公司团队）
-- 时间：2026-12-12T14:00:00Z（北京时间 2026-12-12 22:00）
-- 标签：推荐系统, 机器学习, Python
-- 领域：AI 与机器学习, 编程语言与底层
-- 链接：https://realpython.com/build-recommendation-engine-collaborative-filtering/
-- 原题：Build a Recommendation Engine With Collaborative Filtering
-- 编辑理由：系统讲解协同过滤推荐系统的原理与实现，涵盖相似度计算、矩阵分解、k-NN 调参及冷启动等工程取舍，具备可迁移的实践价值。
-
-## Python 中的指针：意义何在？
-- 来源：Real Python（公司团队）
-- 时间：2026-12-12T14:00:00Z（北京时间 2026-12-12 22:00）
-- 标签：Python, C/C++
-- 领域：编程语言与底层
-- 链接：https://realpython.com/pointers-in-python/
-- 原题：Pointers in Python: What's the Point?
-- 编辑理由：深入讲解 Python 对象模型、可变性与不可变性、名称绑定，以及用 ctypes 模拟指针，属于有深度的语言底层机制文章。
-
-## 中美 LLM 如何相互借鉴
-- 来源：Sebastian Raschka（个人博客）
-- 时间：2026-12-12T12:21:28Z（北京时间 2026-12-12 20:21）
-- 标签：LLM, AI工程
-- 领域：AI 与机器学习
-- 链接：https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
-- 原题：How US and Chinese LLMs Build on Each Other
-- 编辑理由：系统梳理中美实验室在现代 LLM 架构组件上的相互借鉴与传播路径，属于有技术深度的 AI 工程分析。
-
-## Cov-EPLB：vLLM 中面向 MoE 服务的协方差感知专家负载均衡
-- 来源：vLLM（公司团队）
-- 时间：2026-12-12T00:00:00Z（仅日期，北京时间 2026-12-12）
-- 标签：AI工程, 性能优化, 分布式系统
-- 领域：后端与架构, 可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing
-- 原题：Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM
-- 编辑理由：文章深入分析了 MoE 专家并行中二阶负载波动的成因，并给出无需额外副本的协方差感知负载均衡方案及实测数据，属于有取舍分析和可迁移经验的工程文章。
-
-## NeurIPS 2026 主题演讲：评测——冰山之下与待探索的地平线
-- 来源：Eugene Yan（个人博客）
-- 时间：2026-12-12T00:00:00Z（仅日期，北京时间 2026-12-12）
-- 标签：AI工程, LLM, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://eugeneyan.com/speaking/neurips-2026
-- 原题：NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore
-- 编辑理由：这是一篇关于 LLM 评测体系的深度工程演讲整理，系统讨论了评测的构念效度、评分器误判、LLM judge 漂移与可靠性等具体问题，并给出可操作的排查建议，具有可迁移的实践经验。
-
-## 调试路由器
-- 来源：Armin Ronacher（个人博客）
-- 时间：2026-12-12T00:00:00Z（仅日期，北京时间 2026-12-12）
-- 标签：调试, 网络与协议, AI Agent
-- 领域：基础设施与云原生, 可观测性与性能, AI 与机器学习
-- 链接：https://lucumr.pocoo.org/2026/12/12/debugging-routers/
-- 原题：Debugging Routers
-- 编辑理由：作者用 AI Agent 排查家用路由器与 IPv6 配置的真实调试记录，包含 USB 网络优先级、隐藏表单字段导致 500 等可迁移的排障细节。
-
-## 同时服务更多顾客：用 NVIDIA Nemotron 扩展零售 AI 助手
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-11T22:35:56Z（北京时间 2026-12-12 06:35）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
-- 原题：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
-- 编辑理由：文章基于真实追踪与回放数据，量化分析了前缀缓存、KV-aware 路由等推理优化对吞吐和首 token 延迟的影响，并给出 GPU 容量估算方法，属于有深入取舍分析的 AI 工程实践。

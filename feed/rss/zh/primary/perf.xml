@@ -5,16 +5,46 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:29:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们的现场工程师如何通过实时 Agent 评估更快修复生产问题</title>
+      <link>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</link>
+      <guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了实时 LLM 评估流水线在百万级日交互压测下暴露的超时、重试风暴与重复写入问题，并给出计算规格、并发、流量整形和幂等写入的具体修复方案，属于可迁移的工程实践经验。
+原题：How our field engineers fixed production issues faster with real-time agent evaluation</description>
+      <dc:creator>Google Cloud Blog</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+    </item>
+    <item>
+      <title>在 token 图中发现社区可加速长上下文 LLM 推理</title>
+      <link>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</guid>
+      <pubDate>Fri, 18 Dec 2026 18:31:31 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了一种无需重训练的稀疏注意力方法 CommunityKV，通过 Leiden 算法对 token 图做社区划分来加速长上下文 LLM 推理，并给出 LongBench v2 精度与吞吐量对比数据，属于有技术细节的 AI 工程实践。
+原题：Finding communities in a token graph speeds up long-context LLM inference</description>
+      <dc:creator>Amazon Science</dc:creator>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
+    </item>
     <item>
       <title>我们如何在 Google Cloud TPU 上协同设计并训练下一代完全开源的 Olmo</title>
       <link>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</link>
       <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</guid>
       <pubDate>Fri, 18 Dec 2026 16:30:00 GMT</pubDate>
       <description xml:lang="zh-CN">文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
-原题：How we co-designed and trained the next fully open Olmo on Google Cloud TPUs</description>
+原题：Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</description>
       <dc:creator>Google Cloud Blog</dc:creator>
       <category>AI工程</category>
       <category>LLM</category>
@@ -402,21 +432,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>同时服务更多顾客：用 NVIDIA Nemotron 扩展零售 AI 助手</title>
-      <link>https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/</guid>
-      <pubDate>Fri, 11 Dec 2026 22:35:56 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于真实追踪与回放数据，量化分析了前缀缓存、KV-aware 路由等推理优化对吞吐和首 token 延迟的影响，并给出 GPU 容量估算方法，属于有深入取舍分析的 AI 工程实践。
-原题：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

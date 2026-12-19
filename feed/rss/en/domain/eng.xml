@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:40:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:29:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:05:00 GMT</pubDate>
+      <description xml:lang="en">A detailed technical evaluation of a search-log anonymization scheme, showing how its specific rules leave four compounding re-identification attack surfaces.</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
     <item>
       <title>Observing BGP during an RPKI outage</title>
       <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
@@ -22,6 +35,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Prompts aren&apos;t guardrails: securing AI agents at the API layer</title>
+      <link>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:25:42 GMT</pubDate>
+      <description xml:lang="en">It argues that prompt instructions are not security controls and lays out concrete API-layer enforcement patterns—least privilege, allow-lists, rate and spending limits, human approval, and auditing—for securing autonomous AI agents.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
     <item>
       <title>The five components of building a &quot;company harness&quot;</title>
@@ -106,6 +134,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>Scaling Service-to-Service Authorization at Uber</title>
+      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building service-to-service authorization at Uber&apos;s scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
     </item>
     <item>
       <title>What your first AI product should include</title>
@@ -821,34 +862,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://joshtronic.com/feed/">Josh Sherman</source>
-    </item>
-    <item>
-      <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</title>
-      <link>https://eugeneyan.com/speaking/neurips-2026</link>
-      <guid isPermaLink="true">https://eugeneyan.com/speaking/neurips-2026</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering talk on LLM evaluation that dissects grader false positives and negatives, judge drift, and reliability, with concrete practices for auditing evals.</description>
-      <dc:creator>Eugene Yan</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://eugeneyan.com/rss/">Eugene Yan</source>
-    </item>
-    <item>
-      <title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed empirical study of multi-agent coding pipelines that exposes self-written test blind spots, reviewer rubber-stamping, and sandbox escapes, then distills concrete engineering controls like mutation gates and sealed egress.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

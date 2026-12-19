@@ -1,8 +1,44 @@
 # 工程博客聚合 · 日报 · 2026-12-19
 
-生成时间：2026-12-18T18:40:16Z（北京时间 2026-12-19 02:40）
-篇数：16
-snapshot_id：488d53f6ed10637a
+生成时间：2026-12-19T07:29:40Z（北京时间 2026-12-19 15:29）
+篇数：21
+snapshot_id：a2a6f45dbc0ec717
+
+## 为什么欧洲的搜索数据共享强制令会危及用户隐私
+- 来源：Google Research（公司团队）
+- 时间：2026-12-18T22:05:00Z（北京时间 2026-12-19 06:05）
+- 标签：安全, AI工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
+- 原题：Why Europe’s search data sharing mandate puts users’ privacy at risk
+- 编辑理由：文章基于研究论文，深入分析了搜索日志匿名化方案的具体技术措施及其四类可组合攻击面，属于有实质技术细节的隐私与安全工程分析。
+
+## 我们的现场工程师如何通过实时 Agent 评估更快修复生产问题
+- 来源：Google Cloud Blog（公司团队）
+- 时间：2026-12-18T20:00:00Z（北京时间 2026-12-19 04:00）
+- 标签：AI工程, LLM, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
+- 原题：How our field engineers fixed production issues faster with real-time agent evaluation
+- 编辑理由：文章详细复盘了实时 LLM 评估流水线在百万级日交互压测下暴露的超时、重试风暴与重复写入问题，并给出计算规格、并发、流量整形和幂等写入的具体修复方案，属于可迁移的工程实践经验。
+
+## 用 Gemini 发现数学证明
+- 来源：Google Research（公司团队）
+- 时间：2026-12-18T19:40:00Z（北京时间 2026-12-19 03:40）
+- 标签：AI工程, AI Agent, 机器学习
+- 领域：AI 与机器学习
+- 链接：https://research.google/blog/mathematical-proof-discovery-with-gemini/
+- 原题：Mathematical proof discovery with Gemini
+- 编辑理由：文章详细介绍了多智能体系统在数论、博弈论、组合数学与复杂度理论中取得的具体证明进展，包含算法复杂度改进与理论障碍突破，具有实质技术深度。
+
+## 在 token 图中发现社区可加速长上下文 LLM 推理
+- 来源：Amazon Science（公司团队）
+- 时间：2026-12-18T18:31:31Z（北京时间 2026-12-19 02:31）
+- 标签：LLM, AI工程, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference
+- 原题：Finding communities in a token graph speeds up long-context LLM inference
+- 编辑理由：文章介绍了一种无需重训练的稀疏注意力方法 CommunityKV，通过 Leiden 算法对 token 图做社区划分来加速长上下文 LLM 推理，并给出 LongBench v2 精度与吞吐量对比数据，属于有技术细节的 AI 工程实践。
 
 ## 用更模块化的 Dynamo 在独立容器中运行任意推理引擎
 - 来源：NVIDIA Developer（公司团队）
@@ -37,8 +73,17 @@ snapshot_id：488d53f6ed10637a
 - 标签：AI工程, LLM, 性能优化
 - 领域：可观测性与性能, AI 与机器学习
 - 链接：https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
-- 原题：How we co-designed and trained the next fully open Olmo on Google Cloud TPUs
+- 原题：Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)
 - 编辑理由：文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
+
+## 提示词不是护栏：在 API 层保障 AI Agent 安全
+- 来源：Stack Overflow（公司团队）
+- 时间：2026-12-18T16:25:42Z（北京时间 2026-12-19 00:25）
+- 标签：AI Agent, 安全, API设计
+- 领域：后端与架构, AI 与机器学习, 工程效能与安全
+- 链接：https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/
+- 原题：Prompts aren't guardrails: securing AI agents at the API layer
+- 编辑理由：文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
 
 ## Agent 正在走向异步
 - 来源：LangChain（公司团队）

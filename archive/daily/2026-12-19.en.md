@@ -1,9 +1,41 @@
 # Engineering Blogs · Daily · 2026-12-19
 
-Generated: 2026-12-18T18:40:16Z (Asia/Shanghai 2026-12-19 02:40)
-Count: 16
-snapshot_id: 488d53f6ed10637a
+Generated: 2026-12-19T07:29:40Z (Asia/Shanghai 2026-12-19 15:29)
+Count: 21
+snapshot_id: a2a6f45dbc0ec717
 Editor notes are in English.
+
+## Why Europe’s search data sharing mandate puts users’ privacy at risk
+- Source: Google Research (Teams)
+- Time: 2026-12-18T22:05:00Z (Asia/Shanghai 2026-12-19 06:05)
+- Tags: Security, AI Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
+- Editor note: A detailed technical evaluation of a search-log anonymization scheme, showing how its specific rules leave four compounding re-identification attack surfaces.
+
+## How our field engineers fixed production issues faster with real-time agent evaluation
+- Source: Google Cloud Blog (Teams)
+- Time: 2026-12-18T20:00:00Z (Asia/Shanghai 2026-12-19 04:00)
+- Tags: AI Engineering, LLM, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
+- Editor note: A concrete postmortem of a real-time LLM-as-a-judge evaluation pipeline, covering timeout loops, retry amplification, and duplicate writes under load plus the compute, concurrency, traffic-shaping, and idempotency fixes that resolved them.
+
+## Mathematical proof discovery with Gemini
+- Source: Google Research (Teams)
+- Time: 2026-12-18T19:40:00Z (Asia/Shanghai 2026-12-19 03:40)
+- Tags: AI Engineering, AI Agent, Machine Learning
+- Domains: AI & Machine Learning
+- Link: https://research.google/blog/mathematical-proof-discovery-with-gemini/
+- Editor note: The post details concrete proof-discovery results across number theory, game theory, combinatorics, and complexity theory, including algorithmic complexity improvements and long-standing theoretical barriers, making it substantive engineering and research reading.
+
+## Finding communities in a token graph speeds up long-context LLM inference
+- Source: Amazon Science (Teams)
+- Time: 2026-12-18T18:31:31Z (Asia/Shanghai 2026-12-19 02:31)
+- Tags: LLM, AI Engineering, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference
+- Editor note: It presents CommunityKV, a training-free sparse-attention method that clusters tokens into communities to cut KV-cache reads, with benchmark accuracy and throughput results for long-context LLM inference.
 
 ## Run Any Inference Engine in Its Own Container with a More Modular Dynamo
 - Source: NVIDIA Developer (Teams)
@@ -29,13 +61,21 @@ Editor notes are in English.
 - Link: https://blog.cloudflare.com/bgp-during-rpki-outage/
 - Editor note: A detailed incident analysis of how an RPKI trust anchor failure affected BGP route validation, relying party behavior, and real-world routing data.
 
-## How we co-designed and trained the next fully open Olmo on Google Cloud TPUs
+## Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)
 - Source: Google Cloud Blog (Teams)
 - Time: 2026-12-18T16:30:00Z (Asia/Shanghai 2026-12-19 00:30)
 - Tags: AI Engineering, LLM, Performance
 - Domains: Observability & Perf, AI & Machine Learning
 - Link: https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
 - Editor note: A detailed engineering account of co-designing a 72.6B-parameter MoE model on TPU v4, covering architecture ablations, custom Pallas kernels, sharding and XLA tuning that tripled MFU, plus measured goodput and resilience during a 14-trillion-token pretraining run.
+
+## Prompts aren't guardrails: securing AI agents at the API layer
+- Source: Stack Overflow (Teams)
+- Time: 2026-12-18T16:25:42Z (Asia/Shanghai 2026-12-19 00:25)
+- Tags: AI Agent, Security, API Design
+- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
+- Link: https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/
+- Editor note: It argues that prompt instructions are not security controls and lays out concrete API-layer enforcement patterns—least privilege, allow-lists, rate and spending limits, human approval, and auditing—for securing autonomous AI agents.
 
 ## Agents Are Going Async
 - Source: LangChain (Teams)
