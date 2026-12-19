@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。 本文件只保留最新 200 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:29:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>精妙的计算机芯片纳瓦霍织毯</title>
+      <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
+      <guid isPermaLink="true">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</guid>
+      <pubDate>Sat, 19 Dec 2026 17:56:10 GMT</pubDate>
+      <description xml:lang="zh-CN">文章将芯片逆向工程与纳瓦霍织毯工艺结合，详细拆解了 LM100 稳压器芯片的裸片结构、封装与键合线，并关联早期半导体装配史，具有扎实的技术细节与跨领域视角。
+原题：Brilliant Computer Chip Diné Weaving</description>
+      <dc:creator>Ken Shirriff</dc:creator>
+      <category>C/C++</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.righto.com/feeds/posts/default">Ken Shirriff</source>
+    </item>
+    <item>
+      <title>Netflix 基于 Semantic IDs 的生成式推荐</title>
+      <link>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Sat, 19 Dec 2026 11:16:31 GMT</pubDate>
+      <description xml:lang="zh-CN">Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
+原题：Generative Recommendation at Netflix with Semantic IDs</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>推荐系统</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
     <item>
       <title>为什么欧洲的搜索数据共享强制令会危及用户隐私</title>
       <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
@@ -2954,35 +2982,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
-    </item>
-    <item>
-      <title>形式化方法的实践：用 P 语言捕获并发缺陷</title>
-      <link>https://goteleport.com/blog/verifying-program-correctness/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/verifying-program-correctness/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章用 P 语言对 Teleport 事件处理器建模，复现并定位了一个并发许可泄漏缺陷，包含完整的安全性与活性属性定义和模型检查过程，属于可迁移的形式化方法与并发调试实践。
-原题：Formal Methods in Practice: Catching a Concurrency Bug with P</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>并发编程</category>
-      <category>调试</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>构建第二智能前沿究竟需要什么</title>
-      <link>https://www.langchain.com/blog/second-frontier-of-intelligence</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/second-frontier-of-intelligence</guid>
-      <pubDate>Sat, 12 Dec 2026 18:37:13 GMT</pubDate>
-      <description xml:lang="zh-CN">LangChain 团队以内部通用 Agent Robin 为例，详细说明了如何基于生产 trace 构建在线评估、按任务难度做模型路由，并将单线程平均成本降低 42% 的工程实践。
-原题：What It Actually Takes to Build on the Second Frontier of Intelligence</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

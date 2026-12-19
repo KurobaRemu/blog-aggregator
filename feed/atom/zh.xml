@@ -4,9 +4,41 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-19T07:29:40Z</updated>
+  <updated>2026-12-19T18:08:10Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。 本文件只保留最新 200 篇。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>精妙的计算机芯片纳瓦霍织毯</title>
+    <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html" rel="alternate" type="text/html"/>
+    <id>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</id>
+    <published>2026-12-19T17:56:10Z</published>
+    <updated>2026-12-19T17:56:10Z</updated>
+    <summary xml:lang="zh-CN">文章将芯片逆向工程与纳瓦霍织毯工艺结合，详细拆解了 LM100 稳压器芯片的裸片结构、封装与键合线，并关联早期半导体装配史，具有扎实的技术细节与跨领域视角。
+原题：Brilliant Computer Chip Diné Weaving</summary>
+    <content type="text" xml:lang="zh-CN">文章将芯片逆向工程与纳瓦霍织毯工艺结合，详细拆解了 LM100 稳压器芯片的裸片结构、封装与键合线，并关联早期半导体装配史，具有扎实的技术细节与跨领域视角。
+原题：Brilliant Computer Chip Diné Weaving</content>
+    <author><name>Ken Shirriff</name><uri>https://www.righto.com/</uri></author>
+    <category term="C/C++"/>
+    <category term="软件工程"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Netflix 基于 Semantic IDs 的生成式推荐</title>
+    <link href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4" rel="alternate" type="text/html"/>
+    <id>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</id>
+    <published>2026-12-19T11:16:31Z</published>
+    <updated>2026-12-19T11:16:31Z</updated>
+    <summary xml:lang="zh-CN">Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
+原题：Generative Recommendation at Netflix with Semantic IDs</summary>
+    <content type="text" xml:lang="zh-CN">Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
+原题：Generative Recommendation at Netflix with Semantic IDs</content>
+    <author><name>Netflix TechBlog</name><uri>https://netflixtechblog.com/</uri></author>
+    <category term="推荐系统"/>
+    <category term="LLM"/>
+    <category term="AI工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>为什么欧洲的搜索数据共享强制令会危及用户隐私</title>
     <link href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/" rel="alternate" type="text/html"/>
@@ -3354,38 +3386,5 @@
     <category term="Rust"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>形式化方法的实践：用 P 语言捕获并发缺陷</title>
-    <link href="https://goteleport.com/blog/verifying-program-correctness/" rel="alternate" type="text/html"/>
-    <id>https://goteleport.com/blog/verifying-program-correctness/</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章用 P 语言对 Teleport 事件处理器建模，复现并定位了一个并发许可泄漏缺陷，包含完整的安全性与活性属性定义和模型检查过程，属于可迁移的形式化方法与并发调试实践。
-原题：Formal Methods in Practice: Catching a Concurrency Bug with P</summary>
-    <content type="text" xml:lang="zh-CN">文章用 P 语言对 Teleport 事件处理器建模，复现并定位了一个并发许可泄漏缺陷，包含完整的安全性与活性属性定义和模型检查过程，属于可迁移的形式化方法与并发调试实践。
-原题：Formal Methods in Practice: Catching a Concurrency Bug with P</content>
-    <author><name>Teleport</name><uri>https://goteleport.com/blog/</uri></author>
-    <category term="并发编程"/>
-    <category term="调试"/>
-    <category term="分布式系统"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>构建第二智能前沿究竟需要什么</title>
-    <link href="https://www.langchain.com/blog/second-frontier-of-intelligence" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/second-frontier-of-intelligence</id>
-    <published>2026-12-12T18:37:13Z</published>
-    <updated>2026-12-12T18:37:13Z</updated>
-    <summary xml:lang="zh-CN">LangChain 团队以内部通用 Agent Robin 为例，详细说明了如何基于生产 trace 构建在线评估、按任务难度做模型路由，并将单线程平均成本降低 42% 的工程实践。
-原题：What It Actually Takes to Build on the Second Frontier of Intelligence</summary>
-    <content type="text" xml:lang="zh-CN">LangChain 团队以内部通用 Agent Robin 为例，详细说明了如何基于生产 trace 构建在线评估、按任务难度做模型路由，并将单线程平均成本降低 42% 的工程实践。
-原题：What It Actually Takes to Build on the Second Frontier of Intelligence</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

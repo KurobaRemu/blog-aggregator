@@ -4,9 +4,37 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-19T07:29:40Z</updated>
+  <updated>2026-12-19T18:08:10Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai. This file is truncated to the newest 200 items.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>Brilliant Computer Chip Diné Weaving</title>
+    <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html" rel="alternate" type="text/html"/>
+    <id>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</id>
+    <published>2026-12-19T17:56:10Z</published>
+    <updated>2026-12-19T17:56:10Z</updated>
+    <summary xml:lang="en">A detailed reverse-engineering walkthrough of the LM100 voltage regulator die, linking its physical layout and packaging to a Navajo weaving and the history of early semiconductor assembly.</summary>
+    <content type="text" xml:lang="en">A detailed reverse-engineering walkthrough of the LM100 voltage regulator die, linking its physical layout and packaging to a Navajo weaving and the history of early semiconductor assembly.</content>
+    <author><name>Ken Shirriff</name><uri>https://www.righto.com/</uri></author>
+    <category term="C/C++"/>
+    <category term="Software Engineering"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Generative Recommendation at Netflix with Semantic IDs</title>
+    <link href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4" rel="alternate" type="text/html"/>
+    <id>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</id>
+    <published>2026-12-19T11:16:31Z</published>
+    <updated>2026-12-19T11:16:31Z</updated>
+    <summary xml:lang="en">Netflix engineers compare autoregressive and multi-token Semantic ID prediction for LLM-based recommendation, with concrete trade-offs in cold-start handling, constrained decoding, offline metrics, and training versus serving cost.</summary>
+    <content type="text" xml:lang="en">Netflix engineers compare autoregressive and multi-token Semantic ID prediction for LLM-based recommendation, with concrete trade-offs in cold-start handling, constrained decoding, offline metrics, and training versus serving cost.</content>
+    <author><name>Netflix TechBlog</name><uri>https://netflixtechblog.com/</uri></author>
+    <category term="Recommendations"/>
+    <category term="LLM"/>
+    <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
     <link href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/" rel="alternate" type="text/html"/>
@@ -2958,34 +2986,5 @@
     <category term="Rust"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Formal Methods in Practice: Catching a Concurrency Bug with P</title>
-    <link href="https://goteleport.com/blog/verifying-program-correctness/" rel="alternate" type="text/html"/>
-    <id>https://goteleport.com/blog/verifying-program-correctness/</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of modeling Teleport&apos;s event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of modeling Teleport&apos;s event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.</content>
-    <author><name>Teleport</name><uri>https://goteleport.com/blog/</uri></author>
-    <category term="Concurrency"/>
-    <category term="Debugging"/>
-    <category term="Distributed Systems"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
-    <link href="https://www.langchain.com/blog/second-frontier-of-intelligence" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/second-frontier-of-intelligence</id>
-    <published>2026-12-12T18:37:13Z</published>
-    <updated>2026-12-12T18:37:13Z</updated>
-    <summary xml:lang="en">A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

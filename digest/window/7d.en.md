@@ -1,9 +1,25 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-19T07:29:40Z (Asia/Shanghai 2026-12-19 15:29)
+Generated: 2026-12-19T18:08:10Z (Asia/Shanghai 2026-12-20 02:08)
 Count: 200
-snapshot_id: 31c6209d38bec4d3
+snapshot_id: 9236ebfe7fcc9ae8
 Editor notes are in English.
+
+## Brilliant Computer Chip Diné Weaving
+- Source: Ken Shirriff (Indie)
+- Time: 2026-12-19T17:56:10Z (Asia/Shanghai 2026-12-20 01:56)
+- Tags: C/C++, Software Engineering
+- Domains: Languages & Systems, Eng & Security
+- Link: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
+- Editor note: A detailed reverse-engineering walkthrough of the LM100 voltage regulator die, linking its physical layout and packaging to a Navajo weaving and the history of early semiconductor assembly.
+
+## Generative Recommendation at Netflix with Semantic IDs
+- Source: Netflix TechBlog (Teams)
+- Time: 2026-12-19T11:16:31Z (Asia/Shanghai 2026-12-19 19:16)
+- Tags: Recommendations, LLM, AI Engineering
+- Domains: AI & Machine Learning
+- Link: https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
+- Editor note: Netflix engineers compare autoregressive and multi-token Semantic ID prediction for LLM-based recommendation, with concrete trade-offs in cold-start handling, constrained decoding, offline metrics, and training versus serving cost.
 
 ## Why Europe’s search data sharing mandate puts users’ privacy at risk
 - Source: Google Research (Teams)
@@ -1588,19 +1604,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning, Languages & Systems
 - Link: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
 - Editor note: A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.
-
-## Formal Methods in Practice: Catching a Concurrency Bug with P
-- Source: Teleport (Teams)
-- Time: 2026-12-13T00:00:00Z (date only, Asia/Shanghai 2026-12-13)
-- Tags: Concurrency, Debugging, Distributed Systems
-- Domains: Backend & Architecture, Observability & Perf
-- Link: https://goteleport.com/blog/verifying-program-correctness/
-- Editor note: A detailed engineering account of modeling Teleport's event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.
-
-## What It Actually Takes to Build on the Second Frontier of Intelligence
-- Source: LangChain (Teams)
-- Time: 2026-12-12T18:37:13Z (Asia/Shanghai 2026-12-13 02:37)
-- Tags: AI Agent, LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/second-frontier-of-intelligence
-- Editor note: A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.
