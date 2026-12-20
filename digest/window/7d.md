@@ -1,8 +1,35 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-20T07:38:43Z（北京时间 2026-12-20 15:38）
-篇数：199
-snapshot_id：5faf6796fec500f6
+生成时间：2026-12-20T18:10:18Z（北京时间 2026-12-21 02:10）
+篇数：200
+snapshot_id：7599641ac744b0e1
+
+## 用 LangChain 构建 LLM RAG 聊天机器人
+- 来源：Real Python（公司团队）
+- 时间：2026-12-20T14:00:00Z（北京时间 2026-12-20 22:00）
+- 标签：AI工程, LLM, 数据库
+- 领域：数据与存储, AI 与机器学习
+- 链接：https://realpython.com/build-llm-rag-chatbot-with-langchain/
+- 原题：Build an LLM RAG Chatbot With LangChain
+- 编辑理由：这是一篇完整的工程教程，涵盖 LangChain RAG 智能体的架构设计、Neo4j 图数据库建模、结构化与非结构化数据检索、自定义工具调用以及 FastAPI/Streamlit 服务化部署，具备可迁移的实践细节。
+
+## Merkle 树：一把密钥签多个签名
+- 来源：Thomas Young（个人博客）
+- 时间：2026-12-20T11:10:03Z（北京时间 2026-12-20 19:10）
+- 标签：安全, 权限与认证, 系统设计
+- 领域：后端与架构, 工程效能与安全
+- 链接：https://upcoder.com/24/merkle-trees-one-key-for-many-signatures
+- 原题：Merkle Trees: One Key for Many Signatures
+- 编辑理由：文章深入讲解了基于哈希的 Merkle 树签名方案，涵盖认证路径、签名体积与构建成本，并重点分析了有状态签名中计数器回退、备份恢复和虚拟机快照等真实工程风险，具有可迁移的实践经验。
+
+## 我们如何在一天内让数百万 Wix 商家可被 AI Agent 发现
+- 来源：Wix Engineering（公司团队）
+- 时间：2026-12-20T08:29:22Z（北京时间 2026-12-20 16:29）
+- 标签：AI Agent, 平台工程, 缓存
+- 领域：后端与架构, 基础设施与云原生, AI 与机器学习
+- 链接：https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day
+- 原题：How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day
+- 编辑理由：文章详细介绍了 Wix 在百万级站点上落地 AI Agent 发现协议（Poppy）的工程实践，涵盖 /.well-known 路由、协议版本配置化、缓存与批量失效、MCP 集成及上线后的真实流量数据，具备可迁移的平台工程经验。
 
 ## Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）
 - 来源：Cameron Kaiser（个人博客）
@@ -1606,15 +1633,6 @@ snapshot_id：5faf6796fec500f6
 - 原题：Build a GitHub Release Watchlist with Laravel Rust
 - 编辑理由：文章以 Laravel Rust 框架构建 GitHub Release 监控页为例，深入讲解了 Rust 的 Option/Result 错误处理、异步 HTTP 客户端、Serde 反序列化与路由/模板机制，并对比了 PHP 与 Rust 的工程差异，具有可迁移的实践价值。
 
-## 用 LangChain 构建 LLM RAG 聊天机器人
-- 来源：Real Python（公司团队）
-- 时间：2026-12-14T14:00:00Z（北京时间 2026-12-14 22:00）
-- 标签：AI工程, LLM, 数据库
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://realpython.com/build-llm-rag-chatbot-with-langchain/
-- 原题：Build an LLM RAG Chatbot With LangChain
-- 编辑理由：这是一篇完整的工程教程，涵盖 LangChain RAG 智能体的架构设计、Neo4j 图数据库建模、结构化与非结构化数据检索、自定义工具调用以及 FastAPI/Streamlit 服务化部署，具备可迁移的实践细节。
-
 ## 为什么“快速但错误的答案”会破坏自主 AI——以及正确的修复方法
 - 来源：Google Cloud Blog（公司团队）
 - 时间：2026-12-14T13:00:00Z（北京时间 2026-12-14 21:00）
@@ -1785,12 +1803,3 @@ snapshot_id：5faf6796fec500f6
 - 链接：https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/
 - 原题：Scaling API security findings with streaming and bounded memory
 - 编辑理由：文章详细介绍了 API 安全检测流水线如何通过流式处理和有界内存设计，将峰值内存从近 1 GB 降至约 150 MB，并讨论了 gRPC 响应上限、组织活跃度检查等架构取舍，具有可迁移的工程经验。
-
-## 快速、灵活、简单、直观：如何加速你的 pandas 项目
-- 来源：Real Python（公司团队）
-- 时间：2026-12-13T14:00:00Z（北京时间 2026-12-13 22:00）
-- 标签：性能优化, Python, 数据工程
-- 领域：数据与存储, 可观测性与性能, 编程语言与底层
-- 链接：https://realpython.com/fast-flexible-pandas/
-- 原题：Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects
-- 编辑理由：文章通过同一数据集实测对比 pandas 多种写法（向量化、itertuples、apply、isin、NumPy、HDFStore）的性能差异，并解释底层 C/NumPy 原理，属于可迁移的性能优化实践。

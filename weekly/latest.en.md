@@ -1,9 +1,33 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-20T07:38:43Z (Asia/Shanghai 2026-12-20 15:38)
-Count: 199
-snapshot_id: 5faf6796fec500f6
+Generated: 2026-12-20T18:10:18Z (Asia/Shanghai 2026-12-21 02:10)
+Count: 200
+snapshot_id: 7599641ac744b0e1
 Editor notes are in English.
+
+## Build an LLM RAG Chatbot With LangChain
+- Source: Real Python (Teams)
+- Time: 2026-12-20T14:00:00Z (Asia/Shanghai 2026-12-20 22:00)
+- Tags: AI Engineering, LLM, Databases
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://realpython.com/build-llm-rag-chatbot-with-langchain/
+- Editor note: A hands-on engineering tutorial that walks through designing a LangChain RAG agent over Neo4j, combining graph queries, vector retrieval, and custom tools, then serving it with FastAPI and Streamlit.
+
+## Merkle Trees: One Key for Many Signatures
+- Source: Thomas Young (Indie)
+- Time: 2026-12-20T11:10:03Z (Asia/Shanghai 2026-12-20 19:10)
+- Tags: Security, Auth & Access, System Design
+- Domains: Backend & Architecture, Eng & Security
+- Link: https://upcoder.com/24/merkle-trees-one-key-for-many-signatures
+- Editor note: A detailed engineering walkthrough of Merkle-tree hash-based signatures that explains authentication paths, signature size and tree-building costs, and the practical state-management hazards of counter rollback, backup restore, and VM snapshots.
+
+## How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day
+- Source: Wix Engineering (Teams)
+- Time: 2026-12-20T08:29:22Z (Asia/Shanghai 2026-12-20 16:29)
+- Tags: AI Agent, Platform Engineering, Caching
+- Domains: Backend & Architecture, Infra & Cloud Native, AI & Machine Learning
+- Link: https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day
+- Editor note: A concrete account of rolling out an AI agent discovery protocol across millions of sites, covering routing, versioned config, cache invalidation, MCP integration, and measured adoption traffic.
 
 ## Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)
 - Source: Cameron Kaiser (Indie)
@@ -1429,14 +1453,6 @@ Editor notes are in English.
 - Link: https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
 - Editor note: A hands-on walkthrough of building a GitHub release watchlist in Laravel's Rust framework, with concrete detail on Option/Result error handling, async HTTP calls, Serde decoding, and how the Rust idioms differ from PHP.
 
-## Build an LLM RAG Chatbot With LangChain
-- Source: Real Python (Teams)
-- Time: 2026-12-14T14:00:00Z (Asia/Shanghai 2026-12-14 22:00)
-- Tags: AI Engineering, LLM, Databases
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://realpython.com/build-llm-rag-chatbot-with-langchain/
-- Editor note: A hands-on engineering tutorial that walks through designing a LangChain RAG agent over Neo4j, combining graph queries, vector retrieval, and custom tools, then serving it with FastAPI and Streamlit.
-
 ## Why “fast wrong answers” break autonomous AI — and the right approach to fix it
 - Source: Google Cloud Blog (Teams)
 - Time: 2026-12-14T13:00:00Z (Asia/Shanghai 2026-12-14 21:00)
@@ -1588,11 +1604,3 @@ Editor notes are in English.
 - Domains: Backend & Architecture, Observability & Perf, Eng & Security
 - Link: https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/
 - Editor note: A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.
-
-## Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects
-- Source: Real Python (Teams)
-- Time: 2026-12-13T14:00:00Z (Asia/Shanghai 2026-12-13 22:00)
-- Tags: Performance, Python, Data Engineering
-- Domains: Data & Storage, Observability & Perf, Languages & Systems
-- Link: https://realpython.com/fast-flexible-pandas/
-- Editor note: A hands-on benchmark comparing pandas idioms for row-wise versus vectorized processing, with clear explanations of why each approach performs differently.

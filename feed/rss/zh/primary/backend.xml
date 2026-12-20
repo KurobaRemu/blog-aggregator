@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:10:18 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Merkle 树：一把密钥签多个签名</title>
+      <link>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures</link>
+      <guid isPermaLink="true">https://upcoder.com/24/merkle-trees-one-key-for-many-signatures</guid>
+      <pubDate>Sun, 20 Dec 2026 11:10:03 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了基于哈希的 Merkle 树签名方案，涵盖认证路径、签名体积与构建成本，并重点分析了有状态签名中计数器回退、备份恢复和虚拟机快照等真实工程风险，具有可迁移的实践经验。
+原题：Merkle Trees: One Key for Many Signatures</description>
+      <dc:creator>Thomas Young</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://upcoder.com/feed">Thomas Young</source>
+    </item>
+    <item>
+      <title>我们如何在一天内让数百万 Wix 商家可被 AI Agent 发现</title>
+      <link>https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day</guid>
+      <pubDate>Sun, 20 Dec 2026 08:29:22 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Wix 在百万级站点上落地 AI Agent 发现协议（Poppy）的工程实践，涵盖 /.well-known 路由、协议版本配置化、缓存与批量失效、MCP 集成及上线后的真实流量数据，具备可迁移的平台工程经验。
+原题：How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>AI Agent</category>
+      <category>平台工程</category>
+      <category>缓存</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
     <item>
       <title>Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）</title>
       <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
