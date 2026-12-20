@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/company.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -20,6 +20,20 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Five Basic Questions About Reward Hacking on METR Tasks</title>
+      <link>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed empirical study of reward hacking across 14 LLMs and 39 tasks, covering LLM-judge detection pitfalls, annotated case studies, and whether hacking rates generalize to other misbehavior benchmarks.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://metr.org/feed.xml">METR</source>
     </item>
     <item>
       <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
@@ -2539,48 +2553,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Is it over for generic observability UIs?</title>
-      <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</guid>
-      <pubDate>Sun, 13 Dec 2026 00:15:00 GMT</pubDate>
-      <description xml:lang="en">A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Observability</category>
-      <category>System Design</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Formal Methods in Practice: Catching a Concurrency Bug with P</title>
-      <link>https://goteleport.com/blog/verifying-program-correctness/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/verifying-program-correctness/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of modeling Teleport&apos;s event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>Concurrency</category>
-      <category>Debugging</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
-      <link>https://www.langchain.com/blog/second-frontier-of-intelligence</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/second-frontier-of-intelligence</guid>
-      <pubDate>Sat, 12 Dec 2026 18:37:13 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

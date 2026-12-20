@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/lang.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -118,6 +118,20 @@
       <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
     <item>
+      <title>Laravel for Rust 保留了命名，但这 10 处行为发生了变化</title>
+      <link>https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</link>
+      <guid isPermaLink="true">https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</guid>
+      <pubDate>Tue, 15 Dec 2026 12:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章具体对比了 Laravel for Rust 与 PHP Laravel 在关系加载、事务副作用、调度和验证等十处行为差异，并给出修复方法，属于可迁移的实践经验。
+原题：Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://freek.dev/feed">Freek Van der Herten</source>
+    </item>
+    <item>
       <title>比较 Python 中的时区感知与朴素 datetime</title>
       <link>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</link>
       <guid isPermaLink="true">https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</guid>
@@ -141,18 +155,6 @@
       <category>Go</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://dave.cheney.net/feed">Dave Cheney</source>
-    </item>
-    <item>
-      <title>Python datetime fold：解决夏令时回拨时的歧义时间</title>
-      <link>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</link>
-      <guid isPermaLink="true">https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</guid>
-      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Python datetime 在夏令时回拨时处理歧义时间的 fold 机制，属于有实际工程价值的语言细节分析。
-原题：Python datetime fold: Resolving ambiguous times at DST fall back</description>
-      <dc:creator>Lerner Consulting Blog</dc:creator>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
     </item>
   </channel>
 </rss>

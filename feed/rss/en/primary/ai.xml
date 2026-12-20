@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/ai.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -20,6 +20,20 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Five Basic Questions About Reward Hacking on METR Tasks</title>
+      <link>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed empirical study of reward hacking across 14 LLMs and 39 tasks, covering LLM-judge detection pitfalls, annotated case studies, and whether hacking rates generalize to other misbehavior benchmarks.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://metr.org/feed.xml">METR</source>
     </item>
     <item>
       <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
@@ -733,47 +747,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots">Thoughtbot</source>
-    </item>
-    <item>
-      <title>Pedantic on Purpose</title>
-      <link>https://joshtronic.com/2026/12/13/pedantic-on-purpose/</link>
-      <guid isPermaLink="true">https://joshtronic.com/2026/12/13/pedantic-on-purpose/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical account of encoding code-review nits into deterministic linter and static-analysis checks to keep LLM-generated code consistent without burning tokens.</description>
-      <dc:creator>Josh Sherman</dc:creator>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category>Build &amp; Tooling</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://joshtronic.com/feed/">Josh Sherman</source>
-    </item>
-    <item>
-      <title>A Language For Nobody</title>
-      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.</description>
-      <dc:creator>Armin Ronacher</dc:creator>
-      <category>AI Engineering</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
-    </item>
-    <item>
-      <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
-      <link>https://www.langchain.com/blog/second-frontier-of-intelligence</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/second-frontier-of-intelligence</guid>
-      <pubDate>Sat, 12 Dec 2026 18:37:13 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of using production traces and online evals to build model routing for an internal agent, cutting cost per thread by 42% without quality loss.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

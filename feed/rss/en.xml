@@ -3,11 +3,26 @@
   <channel>
     <title>Engineering Blogs</title>
     <link>https://blog-aggregator.pages.dev/en/</link>
-    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai. This file is truncated to the newest 200 items.</description>
+    <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
+      <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</guid>
+      <pubDate>Sun, 20 Dec 2026 03:36:54 GMT</pubDate>
+      <description xml:lang="en">A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.</description>
+      <dc:creator>Cameron Kaiser</dc:creator>
+      <category>Concurrency</category>
+      <category>C/C++</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
+    </item>
     <item>
       <title>Brilliant Computer Chip Diné Weaving</title>
       <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
@@ -33,6 +48,20 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Five Basic Questions About Reward Hacking on METR Tasks</title>
+      <link>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed empirical study of reward hacking across 14 LLMs and 39 tasks, covering LLM-judge detection pitfalls, annotated case studies, and whether hacking rates generalize to other misbehavior benchmarks.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://metr.org/feed.xml">METR</source>
     </item>
     <item>
       <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
@@ -1943,6 +1972,19 @@
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
     <item>
+      <title>Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</title>
+      <link>https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</link>
+      <guid isPermaLink="true">https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</guid>
+      <pubDate>Tue, 15 Dec 2026 12:30:00 GMT</pubDate>
+      <description xml:lang="en">A concrete comparison of ten behavioral differences between Laravel for Rust and PHP Laravel, covering relationship loading, transaction side effects, scheduling, and validation, with fixes for each surprise.</description>
+      <dc:creator>Freek Van der Herten</dc:creator>
+      <category>Rust</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://freek.dev/feed">Freek Van der Herten</source>
+    </item>
+    <item>
       <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
       <link>https://metr.org/blog/2026-12-15-monitorability/</link>
       <guid isPermaLink="true">https://metr.org/blog/2026-12-15-monitorability/</guid>
@@ -2728,60 +2770,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python datetime fold: Resolving ambiguous times at DST fall back</title>
-      <link>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</link>
-      <guid isPermaLink="true">https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</guid>
-      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="en">A focused, practical explanation of how Python&apos;s datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.</description>
-      <dc:creator>Lerner Consulting Blog</dc:creator>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
-    </item>
-    <item>
-      <title>Is it over for generic observability UIs?</title>
-      <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</guid>
-      <pubDate>Sun, 13 Dec 2026 00:15:00 GMT</pubDate>
-      <description xml:lang="en">A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Observability</category>
-      <category>System Design</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Pedantic on Purpose</title>
-      <link>https://joshtronic.com/2026/12/13/pedantic-on-purpose/</link>
-      <guid isPermaLink="true">https://joshtronic.com/2026/12/13/pedantic-on-purpose/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical account of encoding code-review nits into deterministic linter and static-analysis checks to keep LLM-generated code consistent without burning tokens.</description>
-      <dc:creator>Josh Sherman</dc:creator>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category>Build &amp; Tooling</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://joshtronic.com/feed/">Josh Sherman</source>
-    </item>
-    <item>
-      <title>A Language For Nobody</title>
-      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.</description>
-      <dc:creator>Armin Ronacher</dc:creator>
-      <category>AI Engineering</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
     </item>
   </channel>
 </rss>

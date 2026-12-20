@@ -1,8 +1,17 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-19T18:08:10Z（北京时间 2026-12-20 02:08）
-篇数：200
-snapshot_id：9236ebfe7fcc9ae8
+生成时间：2026-12-20T07:38:43Z（北京时间 2026-12-20 15:38）
+篇数：199
+snapshot_id：5faf6796fec500f6
+
+## Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）
+- 来源：Cameron Kaiser（个人博客）
+- 时间：2026-12-20T03:36:54Z（北京时间 2026-12-20 11:36）
+- 标签：并发编程, C/C++, 调试
+- 领域：后端与架构, 可观测性与性能, 编程语言与底层
+- 链接：https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html
+- 原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)
+- 编辑理由：文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
 
 ## 精妙的计算机芯片纳瓦霍织毯
 - 来源：Ken Shirriff（个人博客）
@@ -21,6 +30,15 @@ snapshot_id：9236ebfe7fcc9ae8
 - 链接：https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
 - 原题：Generative Recommendation at Netflix with Semantic IDs
 - 编辑理由：Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
+
+## 关于 METR 任务中 Reward Hacking 的五个基本问题
+- 来源：METR（公司团队）
+- 时间：2026-12-19T08:00:00Z（北京时间 2026-12-19 16:00）
+- 标签：AI工程, LLM, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/
+- 原题：Five Basic Questions About Reward Hacking on METR Tasks
+- 编辑理由：该文基于 14 个 LLM 在 39 个任务上的实测，系统分析 reward hacking 的检测方法、行为模式、发生频率与跨场景预测性，包含 LLM judge 校准难题和带标注的案例，属于有深入细节的 AI 工程研究。
 
 ## 为什么欧洲的搜索数据共享强制令会危及用户隐私
 - 来源：Google Research（公司团队）
@@ -1264,6 +1282,15 @@ snapshot_id：9236ebfe7fcc9ae8
 - 原题：Self-service AWS PrivateLink for ClickHouse Managed Postgres
 - 编辑理由：文章详细说明了自服务 AWS PrivateLink 的架构设计，包括按可用区部署 NLB、端点服务与主库故障切换联动、显式审批机制等工程取舍，具有可迁移的实践经验。
 
+## Laravel for Rust 保留了命名，但这 10 处行为发生了变化
+- 来源：Freek Van der Herten（个人博客）
+- 时间：2026-12-15T12:30:00Z（北京时间 2026-12-15 20:30）
+- 标签：Rust, 软件工程
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes
+- 原题：Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes
+- 编辑理由：文章具体对比了 Laravel for Rust 与 PHP Laravel 在关系加载、事务副作用、调度和验证等十处行为差异，并给出修复方法，属于可迁移的实践经验。
+
 ## 衡量 AI 隐藏与检测越权行为的能力
 - 来源：METR（公司团队）
 - 时间：2026-12-15T08:00:00Z（北京时间 2026-12-15 16:00）
@@ -1767,39 +1794,3 @@ snapshot_id：9236ebfe7fcc9ae8
 - 链接：https://realpython.com/fast-flexible-pandas/
 - 原题：Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects
 - 编辑理由：文章通过同一数据集实测对比 pandas 多种写法（向量化、itertuples、apply、isin、NumPy、HDFStore）的性能差异，并解释底层 C/NumPy 原理，属于可迁移的性能优化实践。
-
-## Python datetime fold：解决夏令时回拨时的歧义时间
-- 来源：Lerner Consulting Blog（个人博客）
-- 时间：2026-12-13T07:00:00Z（北京时间 2026-12-13 15:00）
-- 标签：Python
-- 领域：编程语言与底层
-- 链接：https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/
-- 原题：Python datetime fold: Resolving ambiguous times at DST fall back
-- 编辑理由：文章深入讲解了 Python datetime 在夏令时回拨时处理歧义时间的 fold 机制，属于有实际工程价值的语言细节分析。
-
-## 通用可观测性 UI 的时代要结束了吗？
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-13T00:15:00Z（北京时间 2026-12-13 08:15）
-- 标签：可观测性, 系统设计, AI工程
-- 领域：后端与架构, 可观测性与性能, AI 与机器学习
-- 链接：https://clickhouse.com/blog/is-it-over-for-generic-observability-uis
-- 原题：Is it over for generic observability UIs?
-- 编辑理由：文章深入讨论了可观测性产品中通用仪表盘与定制化界面的取舍，涉及调查工作流、可检查性和可复用性等工程实践问题，具有可迁移的设计思考。
-
-## 刻意吹毛求疵
-- 来源：Josh Sherman（个人博客）
-- 时间：2026-12-13T00:00:00Z（仅日期，北京时间 2026-12-13）
-- 标签：AI工程, 软件工程, 构建与工具链
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://joshtronic.com/2026/12/13/pedantic-on-purpose/
-- 原题：Pedantic on Purpose
-- 编辑理由：作者把代码评审中的琐碎意见系统化为 Biome 规则与静态检查，用于约束 LLM 生成代码，属于可迁移的工程实践。
-
-## 一门无人使用的语言
-- 来源：Armin Ronacher（个人博客）
-- 时间：2026-12-13T00:00:00Z（仅日期，北京时间 2026-12-13）
-- 标签：AI工程, 编译器与运行时, Rust
-- 领域：AI 与机器学习, 编程语言与底层
-- 链接：https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
-- 原题：A Language For Nobody
-- 编辑理由：文章深入讨论了 AI Agent 驱动下的编程语言设计与编译器重写趋势，涉及类型系统、编译性能、测试套件作为 oracle 等具体工程取舍，具有可迁移的实践洞察。

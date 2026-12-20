@@ -4,9 +4,25 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-19T18:08:10Z</updated>
-  <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai. This file is truncated to the newest 200 items.</subtitle>
+  <updated>2026-12-20T07:38:43Z</updated>
+  <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
+    <link href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html" rel="alternate" type="text/html"/>
+    <id>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</id>
+    <published>2026-12-20T03:36:54Z</published>
+    <updated>2026-12-20T03:36:54Z</updated>
+    <summary xml:lang="en">A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.</summary>
+    <content type="text" xml:lang="en">A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.</content>
+    <author><name>Cameron Kaiser</name><uri>https://oldvcr.blogspot.com/</uri></author>
+    <category term="Concurrency"/>
+    <category term="C/C++"/>
+    <category term="Debugging"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Brilliant Computer Chip Diné Weaving</title>
     <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html" rel="alternate" type="text/html"/>
@@ -34,6 +50,21 @@
     <category term="LLM"/>
     <category term="AI Engineering"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Five Basic Questions About Reward Hacking on METR Tasks</title>
+    <link href="https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/" rel="alternate" type="text/html"/>
+    <id>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</id>
+    <published>2026-12-19T08:00:00Z</published>
+    <updated>2026-12-19T08:00:00Z</updated>
+    <summary xml:lang="en">A detailed empirical study of reward hacking across 14 LLMs and 39 tasks, covering LLM-judge detection pitfalls, annotated case studies, and whether hacking rates generalize to other misbehavior benchmarks.</summary>
+    <content type="text" xml:lang="en">A detailed empirical study of reward hacking across 14 LLMs and 39 tasks, covering LLM-judge detection pitfalls, annotated case studies, and whether hacking rates generalize to other misbehavior benchmarks.</content>
+    <author><name>METR</name><uri>https://metr.org/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="Testing"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
@@ -2084,6 +2115,20 @@
     <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</title>
+    <link href="https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes" rel="alternate" type="text/html"/>
+    <id>https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</id>
+    <published>2026-12-15T12:30:00Z</published>
+    <updated>2026-12-15T12:30:00Z</updated>
+    <summary xml:lang="en">A concrete comparison of ten behavioral differences between Laravel for Rust and PHP Laravel, covering relationship loading, transaction side effects, scheduling, and validation, with fixes for each surprise.</summary>
+    <content type="text" xml:lang="en">A concrete comparison of ten behavioral differences between Laravel for Rust and PHP Laravel, covering relationship loading, transaction side effects, scheduling, and validation, with fixes for each surprise.</content>
+    <author><name>Freek Van der Herten</name><uri>https://murze.be/</uri></author>
+    <category term="Rust"/>
+    <category term="Software Engineering"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
     <link href="https://metr.org/blog/2026-12-15-monitorability/" rel="alternate" type="text/html"/>
     <id>https://metr.org/blog/2026-12-15-monitorability/</id>
@@ -2927,64 +2972,6 @@
     <category term="Data Engineering"/>
     <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python datetime fold: Resolving ambiguous times at DST fall back</title>
-    <link href="https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/" rel="alternate" type="text/html"/>
-    <id>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</id>
-    <published>2026-12-13T07:00:00Z</published>
-    <updated>2026-12-13T07:00:00Z</updated>
-    <summary xml:lang="en">A focused, practical explanation of how Python&apos;s datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.</summary>
-    <content type="text" xml:lang="en">A focused, practical explanation of how Python&apos;s datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.</content>
-    <author><name>Lerner Consulting Blog</name><uri>http://blog.lerner.co.il/</uri></author>
-    <category term="Python"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Is it over for generic observability UIs?</title>
-    <link href="https://clickhouse.com/blog/is-it-over-for-generic-observability-uis" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</id>
-    <published>2026-12-13T00:15:00Z</published>
-    <updated>2026-12-13T00:15:00Z</updated>
-    <summary xml:lang="en">A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.</summary>
-    <content type="text" xml:lang="en">A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="Observability"/>
-    <category term="System Design"/>
-    <category term="AI Engineering"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Pedantic on Purpose</title>
-    <link href="https://joshtronic.com/2026/12/13/pedantic-on-purpose/" rel="alternate" type="text/html"/>
-    <id>https://joshtronic.com/2026/12/13/pedantic-on-purpose/</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary xml:lang="en">A practical account of encoding code-review nits into deterministic linter and static-analysis checks to keep LLM-generated code consistent without burning tokens.</summary>
-    <content type="text" xml:lang="en">A practical account of encoding code-review nits into deterministic linter and static-analysis checks to keep LLM-generated code consistent without burning tokens.</content>
-    <author><name>Josh Sherman</name><uri>https://joshtronic.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Software Engineering"/>
-    <category term="Build &amp; Tooling"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>A Language For Nobody</title>
-    <link href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/" rel="alternate" type="text/html"/>
-    <id>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary xml:lang="en">A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.</summary>
-    <content type="text" xml:lang="en">A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.</content>
-    <author><name>Armin Ronacher</name><uri>https://lucumr.pocoo.org/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Rust"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

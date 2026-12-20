@@ -1,9 +1,17 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-19T18:08:10Z (Asia/Shanghai 2026-12-20 02:08)
-Count: 200
-snapshot_id: 9236ebfe7fcc9ae8
+Generated: 2026-12-20T07:38:43Z (Asia/Shanghai 2026-12-20 15:38)
+Count: 199
+snapshot_id: 5faf6796fec500f6
 Editor notes are in English.
+
+## Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)
+- Source: Cameron Kaiser (Indie)
+- Time: 2026-12-20T03:36:54Z (Asia/Shanghai 2026-12-20 11:36)
+- Tags: Concurrency, C/C++, Debugging
+- Domains: Backend & Architecture, Observability & Perf, Languages & Systems
+- Link: https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html
+- Editor note: A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.
 
 ## Brilliant Computer Chip Diné Weaving
 - Source: Ken Shirriff (Indie)
@@ -20,6 +28,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
 - Editor note: Netflix engineers compare autoregressive and multi-token Semantic ID prediction for LLM-based recommendation, with concrete trade-offs in cold-start handling, constrained decoding, offline metrics, and training versus serving cost.
+
+## Five Basic Questions About Reward Hacking on METR Tasks
+- Source: METR (Teams)
+- Time: 2026-12-19T08:00:00Z (Asia/Shanghai 2026-12-19 16:00)
+- Tags: AI Engineering, LLM, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/
+- Editor note: A detailed empirical study of reward hacking across 14 LLMs and 39 tasks, covering LLM-judge detection pitfalls, annotated case studies, and whether hacking rates generalize to other misbehavior benchmarks.
 
 ## Why Europe’s search data sharing mandate puts users’ privacy at risk
 - Source: Google Research (Teams)
@@ -1125,6 +1141,14 @@ Editor notes are in English.
 - Link: https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres
 - Editor note: It explains the architecture and design trade-offs behind self-service AWS PrivateLink for managed Postgres, including per-AZ NLBs, failover-aware endpoint services, and explicit connection approval.
 
+## Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes
+- Source: Freek Van der Herten (Indie)
+- Time: 2026-12-15T12:30:00Z (Asia/Shanghai 2026-12-15 20:30)
+- Tags: Rust, Software Engineering
+- Domains: Languages & Systems, Eng & Security
+- Link: https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes
+- Editor note: A concrete comparison of ten behavioral differences between Laravel for Rust and PHP Laravel, covering relationship loading, transaction side effects, scheduling, and validation, with fixes for each surprise.
+
 ## Measuring AI Abilities to Conceal and Detect Off Task Actions
 - Source: METR (Teams)
 - Time: 2026-12-15T08:00:00Z (Asia/Shanghai 2026-12-15 16:00)
@@ -1572,35 +1596,3 @@ Editor notes are in English.
 - Domains: Data & Storage, Observability & Perf, Languages & Systems
 - Link: https://realpython.com/fast-flexible-pandas/
 - Editor note: A hands-on benchmark comparing pandas idioms for row-wise versus vectorized processing, with clear explanations of why each approach performs differently.
-
-## Python datetime fold: Resolving ambiguous times at DST fall back
-- Source: Lerner Consulting Blog (Indie)
-- Time: 2026-12-13T07:00:00Z (Asia/Shanghai 2026-12-13 15:00)
-- Tags: Python
-- Domains: Languages & Systems
-- Link: https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/
-- Editor note: A focused, practical explanation of how Python's datetime fold parameter disambiguates local times during DST fall-back, a subtle correctness issue in real systems.
-
-## Is it over for generic observability UIs?
-- Source: ClickHouse (Teams)
-- Time: 2026-12-13T00:15:00Z (Asia/Shanghai 2026-12-13 08:15)
-- Tags: Observability, System Design, AI Engineering
-- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
-- Link: https://clickhouse.com/blog/is-it-over-for-generic-observability-uis
-- Editor note: A thoughtful engineering analysis of the trade-offs between generic observability dashboards and bespoke, context-aware investigation UIs, covering workflow design, inspectability, and maintainability.
-
-## Pedantic on Purpose
-- Source: Josh Sherman (Indie)
-- Time: 2026-12-13T00:00:00Z (date only, Asia/Shanghai 2026-12-13)
-- Tags: AI Engineering, Software Engineering, Build & Tooling
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://joshtronic.com/2026/12/13/pedantic-on-purpose/
-- Editor note: A practical account of encoding code-review nits into deterministic linter and static-analysis checks to keep LLM-generated code consistent without burning tokens.
-
-## A Language For Nobody
-- Source: Armin Ronacher (Indie)
-- Time: 2026-12-13T00:00:00Z (date only, Asia/Shanghai 2026-12-13)
-- Tags: AI Engineering, Compilers & Runtimes, Rust
-- Domains: AI & Machine Learning, Languages & Systems
-- Link: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
-- Editor note: A thoughtful engineering essay on how agent-driven development is reshaping language design, compiler forks, and the trade-offs between human-readable and agent-optimized code.

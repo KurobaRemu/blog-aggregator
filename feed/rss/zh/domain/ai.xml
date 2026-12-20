@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/ai.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -21,6 +21,21 @@
       <category>AI工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>关于 METR 任务中 Reward Hacking 的五个基本问题</title>
+      <link>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该文基于 14 个 LLM 在 39 个任务上的实测，系统分析 reward hacking 的检测方法、行为模式、发生频率与跨场景预测性，包含 LLM judge 校准难题和带标注的案例，属于有深入细节的 AI 工程研究。
+原题：Five Basic Questions About Reward Hacking on METR Tasks</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://metr.org/feed.xml">METR</source>
     </item>
     <item>
       <title>为什么欧洲的搜索数据共享强制令会危及用户隐私</title>
@@ -1838,66 +1853,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>通用可观测性 UI 的时代要结束了吗？</title>
-      <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</guid>
-      <pubDate>Sun, 13 Dec 2026 00:15:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了可观测性产品中通用仪表盘与定制化界面的取舍，涉及调查工作流、可检查性和可复用性等工程实践问题，具有可迁移的设计思考。
-原题：Is it over for generic observability UIs?</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>可观测性</category>
-      <category>系统设计</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>刻意吹毛求疵</title>
-      <link>https://joshtronic.com/2026/12/13/pedantic-on-purpose/</link>
-      <guid isPermaLink="true">https://joshtronic.com/2026/12/13/pedantic-on-purpose/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者把代码评审中的琐碎意见系统化为 Biome 规则与静态检查，用于约束 LLM 生成代码，属于可迁移的工程实践。
-原题：Pedantic on Purpose</description>
-      <dc:creator>Josh Sherman</dc:creator>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category>构建与工具链</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://joshtronic.com/feed/">Josh Sherman</source>
-    </item>
-    <item>
-      <title>一门无人使用的语言</title>
-      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了 AI Agent 驱动下的编程语言设计与编译器重写趋势，涉及类型系统、编译性能、测试套件作为 oracle 等具体工程取舍，具有可迁移的实践洞察。
-原题：A Language For Nobody</description>
-      <dc:creator>Armin Ronacher</dc:creator>
-      <category>AI工程</category>
-      <category>编译器与运行时</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
-    </item>
-    <item>
-      <title>构建第二智能前沿究竟需要什么</title>
-      <link>https://www.langchain.com/blog/second-frontier-of-intelligence</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/second-frontier-of-intelligence</guid>
-      <pubDate>Sat, 12 Dec 2026 18:37:13 GMT</pubDate>
-      <description xml:lang="zh-CN">LangChain 团队以内部通用 Agent Robin 为例，详细说明了如何基于生产 trace 构建在线评估、按任务难度做模型路由，并将单线程平均成本降低 42% 的工程实践。
-原题：What It Actually Takes to Build on the Second Frontier of Intelligence</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,17 @@
 # 工程博客聚合 · 日报 · 2026-12-20
 
-生成时间：2026-12-19T18:08:10Z（北京时间 2026-12-20 02:08）
-篇数：1
-snapshot_id：0b5dd33f9d71641c
+生成时间：2026-12-20T07:38:43Z（北京时间 2026-12-20 15:38）
+篇数：2
+snapshot_id：2a37a2477aac0f4a
+
+## Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）
+- 来源：Cameron Kaiser（个人博客）
+- 时间：2026-12-20T03:36:54Z（北京时间 2026-12-20 11:36）
+- 标签：并发编程, C/C++, 调试
+- 领域：后端与架构, 可观测性与性能, 编程语言与底层
+- 链接：https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html
+- 原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)
+- 编辑理由：文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
 
 ## 精妙的计算机芯片纳瓦霍织毯
 - 来源：Ken Shirriff（个人博客）

@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）</title>
+      <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</guid>
+      <pubDate>Sun, 20 Dec 2026 03:36:54 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
+原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</description>
+      <dc:creator>Cameron Kaiser</dc:creator>
+      <category>并发编程</category>
+      <category>C/C++</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
+    </item>
     <item>
       <title>我们的现场工程师如何通过实时 Agent 评估更快修复生产问题</title>
       <link>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</link>
@@ -949,37 +965,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>通用可观测性 UI 的时代要结束了吗？</title>
-      <link>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</guid>
-      <pubDate>Sun, 13 Dec 2026 00:15:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了可观测性产品中通用仪表盘与定制化界面的取舍，涉及调查工作流、可检查性和可复用性等工程实践问题，具有可迁移的设计思考。
-原题：Is it over for generic observability UIs?</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>可观测性</category>
-      <category>系统设计</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>形式化方法的实践：用 P 语言捕获并发缺陷</title>
-      <link>https://goteleport.com/blog/verifying-program-correctness/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/verifying-program-correctness/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章用 P 语言对 Teleport 事件处理器建模，复现并定位了一个并发许可泄漏缺陷，包含完整的安全性与活性属性定义和模型检查过程，属于可迁移的形式化方法与并发调试实践。
-原题：Formal Methods in Practice: Catching a Concurrency Bug with P</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>并发编程</category>
-      <category>调试</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
     </item>
   </channel>
 </rss>

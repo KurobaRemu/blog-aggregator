@@ -4,9 +4,27 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-19T18:08:10Z</updated>
-  <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。 本文件只保留最新 200 篇。</subtitle>
+  <updated>2026-12-20T07:38:43Z</updated>
+  <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）</title>
+    <link href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html" rel="alternate" type="text/html"/>
+    <id>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</id>
+    <published>2026-12-20T03:36:54Z</published>
+    <updated>2026-12-20T03:36:54Z</updated>
+    <summary xml:lang="zh-CN">文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
+原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</summary>
+    <content type="text" xml:lang="zh-CN">文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
+原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</content>
+    <author><name>Cameron Kaiser</name><uri>https://oldvcr.blogspot.com/</uri></author>
+    <category term="并发编程"/>
+    <category term="C/C++"/>
+    <category term="调试"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>精妙的计算机芯片纳瓦霍织毯</title>
     <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html" rel="alternate" type="text/html"/>
@@ -38,6 +56,23 @@
     <category term="LLM"/>
     <category term="AI工程"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>关于 METR 任务中 Reward Hacking 的五个基本问题</title>
+    <link href="https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/" rel="alternate" type="text/html"/>
+    <id>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</id>
+    <published>2026-12-19T08:00:00Z</published>
+    <updated>2026-12-19T08:00:00Z</updated>
+    <summary xml:lang="zh-CN">该文基于 14 个 LLM 在 39 个任务上的实测，系统分析 reward hacking 的检测方法、行为模式、发生频率与跨场景预测性，包含 LLM judge 校准难题和带标注的案例，属于有深入细节的 AI 工程研究。
+原题：Five Basic Questions About Reward Hacking on METR Tasks</summary>
+    <content type="text" xml:lang="zh-CN">该文基于 14 个 LLM 在 39 个任务上的实测，系统分析 reward hacking 的检测方法、行为模式、发生频率与跨场景预测性，包含 LLM judge 校准难题和带标注的案例，属于有深入细节的 AI 工程研究。
+原题：Five Basic Questions About Reward Hacking on METR Tasks</content>
+    <author><name>METR</name><uri>https://metr.org/</uri></author>
+    <category term="AI工程"/>
+    <category term="LLM"/>
+    <category term="测试工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>为什么欧洲的搜索数据共享强制令会危及用户隐私</title>
@@ -2364,6 +2399,22 @@
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>Laravel for Rust 保留了命名，但这 10 处行为发生了变化</title>
+    <link href="https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes" rel="alternate" type="text/html"/>
+    <id>https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</id>
+    <published>2026-12-15T12:30:00Z</published>
+    <updated>2026-12-15T12:30:00Z</updated>
+    <summary xml:lang="zh-CN">文章具体对比了 Laravel for Rust 与 PHP Laravel 在关系加载、事务副作用、调度和验证等十处行为差异，并给出修复方法，属于可迁移的实践经验。
+原题：Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</summary>
+    <content type="text" xml:lang="zh-CN">文章具体对比了 Laravel for Rust 与 PHP Laravel 在关系加载、事务副作用、调度和验证等十处行为差异，并给出修复方法，属于可迁移的实践经验。
+原题：Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</content>
+    <author><name>Freek Van der Herten</name><uri>https://murze.be/</uri></author>
+    <category term="Rust"/>
+    <category term="软件工程"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>衡量 AI 隐藏与检测越权行为的能力</title>
     <link href="https://metr.org/blog/2026-12-15-monitorability/" rel="alternate" type="text/html"/>
     <id>https://metr.org/blog/2026-12-15-monitorability/</id>
@@ -3319,72 +3370,6 @@
     <category term="数据工程"/>
     <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python datetime fold：解决夏令时回拨时的歧义时间</title>
-    <link href="https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/" rel="alternate" type="text/html"/>
-    <id>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</id>
-    <published>2026-12-13T07:00:00Z</published>
-    <updated>2026-12-13T07:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了 Python datetime 在夏令时回拨时处理歧义时间的 fold 机制，属于有实际工程价值的语言细节分析。
-原题：Python datetime fold: Resolving ambiguous times at DST fall back</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了 Python datetime 在夏令时回拨时处理歧义时间的 fold 机制，属于有实际工程价值的语言细节分析。
-原题：Python datetime fold: Resolving ambiguous times at DST fall back</content>
-    <author><name>Lerner Consulting Blog</name><uri>http://blog.lerner.co.il/</uri></author>
-    <category term="Python"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>通用可观测性 UI 的时代要结束了吗？</title>
-    <link href="https://clickhouse.com/blog/is-it-over-for-generic-observability-uis" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/is-it-over-for-generic-observability-uis</id>
-    <published>2026-12-13T00:15:00Z</published>
-    <updated>2026-12-13T00:15:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讨论了可观测性产品中通用仪表盘与定制化界面的取舍，涉及调查工作流、可检查性和可复用性等工程实践问题，具有可迁移的设计思考。
-原题：Is it over for generic observability UIs?</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讨论了可观测性产品中通用仪表盘与定制化界面的取舍，涉及调查工作流、可检查性和可复用性等工程实践问题，具有可迁移的设计思考。
-原题：Is it over for generic observability UIs?</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="可观测性"/>
-    <category term="系统设计"/>
-    <category term="AI工程"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>刻意吹毛求疵</title>
-    <link href="https://joshtronic.com/2026/12/13/pedantic-on-purpose/" rel="alternate" type="text/html"/>
-    <id>https://joshtronic.com/2026/12/13/pedantic-on-purpose/</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">作者把代码评审中的琐碎意见系统化为 Biome 规则与静态检查，用于约束 LLM 生成代码，属于可迁移的工程实践。
-原题：Pedantic on Purpose</summary>
-    <content type="text" xml:lang="zh-CN">作者把代码评审中的琐碎意见系统化为 Biome 规则与静态检查，用于约束 LLM 生成代码，属于可迁移的工程实践。
-原题：Pedantic on Purpose</content>
-    <author><name>Josh Sherman</name><uri>https://joshtronic.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="软件工程"/>
-    <category term="构建与工具链"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>一门无人使用的语言</title>
-    <link href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/" rel="alternate" type="text/html"/>
-    <id>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讨论了 AI Agent 驱动下的编程语言设计与编译器重写趋势，涉及类型系统、编译性能、测试套件作为 oracle 等具体工程取舍，具有可迁移的实践洞察。
-原题：A Language For Nobody</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讨论了 AI Agent 驱动下的编程语言设计与编译器重写趋势，涉及类型系统、编译性能、测试套件作为 oracle 等具体工程取舍，具有可迁移的实践洞察。
-原题：A Language For Nobody</content>
-    <author><name>Armin Ronacher</name><uri>https://lucumr.pocoo.org/</uri></author>
-    <category term="AI工程"/>
-    <category term="编译器与运行时"/>
-    <category term="Rust"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

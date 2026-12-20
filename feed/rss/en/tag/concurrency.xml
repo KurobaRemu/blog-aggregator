@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/concurrency.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
+      <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</guid>
+      <pubDate>Sun, 20 Dec 2026 03:36:54 GMT</pubDate>
+      <description xml:lang="en">A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.</description>
+      <dc:creator>Cameron Kaiser</dc:creator>
+      <category>Concurrency</category>
+      <category>C/C++</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
+    </item>
     <item>
       <title>Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
       <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
@@ -34,20 +49,6 @@
       <category>API Design</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>Formal Methods in Practice: Catching a Concurrency Bug with P</title>
-      <link>https://goteleport.com/blog/verifying-program-correctness/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/verifying-program-correctness/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of modeling Teleport&apos;s event handler in P to reproduce and diagnose a concurrency permit-leak bug, with concrete safety and liveness properties and model-checking workflow.</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>Concurrency</category>
-      <category>Debugging</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
     </item>
   </channel>
 </rss>
