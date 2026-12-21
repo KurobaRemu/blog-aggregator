@@ -5,9 +5,69 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>碎片笔记：12月21日</title>
+      <link>https://martinfowler.com/fragments/2026-12-21.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:38:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章记录了 Thoughtworks 软件开发生命周期研讨会的多场讨论，涉及 AI Agent 进入生产环境、分布式系统测试、初级工程师培养与代码审查瓶颈等具体工程取舍，具有可迁移的实践经验。
+原题：Fragments: December 21</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>Specular：面向真实系统的按钮式模型检查</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:17 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用 AI Agent 自动生成 TLA+ 模型并结合轨迹验证与模型检查交叉校验的工程方法，包含抽象层级取舍、误报率数据与真实项目发现，属于有技术细节的 AI 工程与形式化方法实践。
+原题：Specular: Push-Button Model Checking of Real-World Systems</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
+    <item>
+      <title>在提出解决方案之前，先确认这是正确的问题：点聚合</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过地图点聚合案例说明先确认问题定义再选方案，指出应按平面投影坐标而非球面大圆距离聚类，具有可迁移的工程判断价值。
+原题：Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>系统设计</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>NetBSD 底层：Xen、NVMM 与 ZFS</title>
+      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:35:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于作者多年生产实践，详细对比了 NetBSD 上 NVMM+QEMU 与 Xen dom0 两种虚拟化方案的配置细节、运维取舍与 ZFS 结合方式，具有可迁移的工程经验。
+原题：The NetBSD Underneath: Xen, NVMM and ZFS</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>系统设计</category>
+      <category>Linux</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
     <item>
       <title>yubikey-agent 现已支持后量子 SSH 密钥</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
@@ -68,6 +128,34 @@
       <source url="https://www.righto.com/feeds/posts/default">Ken Shirriff</source>
     </item>
     <item>
+      <title>如何从 MMC 管理单元的 XML 中解析出图标？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章解释了 MMC 管理单元图标并非通过解析 XML 获取，而应使用 Shell 命名空间 API，并给出可迁移的 Windows 工程实践。
+原题：How do I parse the XML from an MMC snap-in to get the icon?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API设计</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>公共控件库中的原生字体控件是什么？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了 Windows 公共控件库中“原生字体控件”的设计动机、工作机制及其被字体链接取代的历史，属于有技术细节的 Windows 平台工程史。
+原题：What was the native font control in the common controls library?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>软件工程</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
       <title>谎言、该死的谎言与 AI 基准测试</title>
       <link>https://hamel.dev/blog/posts/benchmarks/</link>
       <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
@@ -94,6 +182,20 @@
       <category>函数式编程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://eli.thegreenplace.net/feeds/all.atom.xml">Eli Bendersky</source>
+    </item>
+    <item>
+      <title>顶层窗口如何拦截发往子窗口的所有键盘消息？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章解释了 Windows 消息循环中键盘消息分发与快捷键处理的机制，并给出用 IsDialogMessage 和加速键表拦截子窗口键盘消息的实用方案，具有可迁移的工程细节。
+原题：How can my top-level window intercept all keyboard messages destinated for child windows?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>系统设计</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）</title>
@@ -171,63 +273,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
-    </item>
-    <item>
-      <title>为什么 Explorer 不自动清理失效的通知图标？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Windows 通知区域图标清理机制背后的历史工程取舍，涉及线程池、进程监控与 API 设计权衡，具有可迁移的系统设计经验。
-原题：Why didn’t Explorer automatically clean up broken notification icons?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>系统设计</category>
-      <category>并发编程</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>最古老的数字签名</title>
-      <link>https://upcoder.com/23/the-oldest-digital-signature</link>
-      <guid isPermaLink="true">https://upcoder.com/23/the-oldest-digital-signature</guid>
-      <pubDate>Mon, 14 Dec 2026 12:22:31 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了基于哈希的 Lamport 一次性签名方案，包含可运行的 Python 实现、密钥与签名尺寸对比、伪造安全性分析以及密钥复用导致安全逐步退化的定量说明，属于有技术细节的密码学工程文章。
-原题：The Oldest Digital Signature</description>
-      <dc:creator>Thomas Young</dc:creator>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="http://upcoder.com/feed">Thomas Young</source>
-    </item>
-    <item>
-      <title>那张空白的 SD 卡……其实并不空</title>
-      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
-      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细复盘了从 macOS 无法识别的 SD 卡中恢复录音的过程，深入讲解 FAT32 文件系统、磁盘镜像与底层排查方法，具有可迁移的调试价值。
-原题：The SD card that was empty... except it wasn&apos;t</description>
-      <dc:creator>Luciano Mammino</dc:creator>
-      <category>调试</category>
-      <category>Linux</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
-    </item>
-    <item>
-      <title>我早就有了 OpenSSH</title>
-      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
-原题：I Already Had OpenSSH</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
   </channel>
 </rss>

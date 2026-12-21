@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building a Real-Time Ads Entity Graph</title>
+      <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 21 Dec 2026 18:20:37 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a real-time entity graph with an event-driven CDC pipeline, Neptune storage trade-offs, eventual consistency, and capacity modeling.</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Data Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Specular: Push-Button Model Checking of Real-World Systems</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:17 GMT</pubDate>
+      <description xml:lang="en">It presents a concrete agentic model-checking workflow with cross-validation between code traces and TLA+ models, including abstraction trade-offs, false-positive measurements, and results across real open-source systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
+    <item>
+      <title>Introducing global rate limiting</title>
+      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the distributed counting design behind global rate limiting, including asynchronous aggregation, local fallback enforcement, and graceful degradation, making it a substantive engineering trade-off discussion.</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Security</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
     <item>
       <title>Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</title>
       <link>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</link>
@@ -135,50 +179,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4</title>
-      <link>https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</guid>
-      <pubDate>Mon, 14 Dec 2026 18:11:39 GMT</pubDate>
-      <description xml:lang="en">A detailed account of formally verifying AWS Aurora&apos;s Grover data-distribution protocol in Lean 4, including the repair-and-migration invariants and an LLM-assisted specification-and-proof workflow.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Databases</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of rebuilding Dataflow&apos;s streaming shuffle with long-lived bidirectional RPC streams and sub-sharded state commits, covering the bottlenecks, design trade-offs, and production impact.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Stream Processing</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</title>
-      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of migrating stateful streaming pipelines from remote ZippyDB to local RocksDB at Meta scale, covering shadow/reverse-shadow/cleanup lifecycles and the data-level validation challenges unique to streaming.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>Stream Processing</category>
-      <category>Data Engineering</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>So Your Agent Is Testing Its Own Assumptions</title>
+      <link>https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:17:53 GMT</pubDate>
+      <description xml:lang="en">A substantive engineering piece on why AI-generated tests inherit the same blind spots as the code they test, with concrete failure cases and a critic-agent mitigation pattern.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>Specular: Push-Button Model Checking of Real-World Systems</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:17 GMT</pubDate>
+      <description xml:lang="en">It presents a concrete agentic model-checking workflow with cross-validation between code traces and TLA+ models, including abstraction trade-offs, false-positive measurements, and results across real open-source systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
     <item>
       <title>yubikey-agent, Now with Post-Quantum SSH Keys</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
@@ -20,6 +49,20 @@
       <category>Auth &amp; Access</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>Modal-Bench: measuring coding agent performance on production cloud workloads</title>
+      <link>https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</link>
+      <guid isPermaLink="true">https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a detailed benchmark design for coding agents on production cloud workloads, covering task taxonomy, verifier scoring, statistical tiering, and multi-axis results across latency, reliability, and cost.</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
     <item>
       <title>Five Basic Questions About Reward Hacking on METR Tasks</title>
@@ -180,49 +223,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How we rebuilt LangSmith Chat into a persistent agent</title>
-      <link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>
-      <pubDate>Mon, 14 Dec 2026 18:19:22 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of rebuilding a chatbot into a persistent agent, covering eval-driven change safety, per-conversation sandboxes, and deferred MCP tool loading.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Decide with Jev: Test AI Rules with Fakes and Real Examples</title>
-      <link>https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains a practical two-part approach to testing AI rules with faked model responses and human-labeled real examples, including request validation, timeouts, and handling ambiguous review cases.</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Testing</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>How to Turn Agents into UI Experts with Chromatic</title>
-      <link>https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:31:46 GMT</pubDate>
-      <description xml:lang="en">A concrete walkthrough of giving coding agents a self-verifying UI loop with Storybook and the Chromatic MCP, covering visual, accessibility, and interaction checks across themes, viewports, and states.</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
   </channel>
 </rss>

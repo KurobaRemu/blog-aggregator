@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/databases.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>chmig：迁移那些无法迁移的数据库</title>
+      <link>https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</guid>
+      <pubDate>Mon, 21 Dec 2026 16:10:56 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在缺乏逻辑复制权限的托管 Postgres 环境下，如何用触发器式 CDC 工具完成数据库迁移，包含前置检查、权限与 DDL 约束等可迁移的工程细节。
+原题：chmig: Migrating the unmigrateable</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Postgres 中的地理空间数据</title>
+      <link>https://neon.com/blog/geospatial-data-in-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/geospatial-data-in-postgres</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解 PostGIS 的空间数据建模、SRID 与 geometry/geography 取舍、GiST 索引、TOAST 存储及 Postgres 19 的改进，具备可迁移的工程细节。
+原题：Geospatial Data in Postgres</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
     <item>
       <title>用 LangChain 构建 LLM RAG 聊天机器人</title>
       <link>https://realpython.com/build-llm-rag-chatbot-with-langchain/</link>
@@ -188,53 +217,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://stripe.dev/blog/feed">Stripe</source>
-    </item>
-    <item>
-      <title>如何使用 Auto-TTL 实现数据保留策略</title>
-      <link>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</guid>
-      <pubDate>Mon, 14 Dec 2026 21:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Auto-TTL 的声明式数据保留机制、DELETE/PURGE/VACUUM 的异步时序与延迟、硬删除截止时间的推算方法以及基于系统表的监控查询，具备可迁移的工程细节。
-原题：How to implement data retention policies with Auto-TTL</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据工程</category>
-      <category>数据库</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>用 Lean 4 证明 AWS Aurora 数据分发协议的健壮性</title>
-      <link>https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</guid>
-      <pubDate>Mon, 14 Dec 2026 18:11:39 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了用 Lean 4 对 AWS Aurora 分布式存储协议 Grover 进行形式化验证的工程实践，涵盖冗余修复协议、LLM 辅助生成规格与证明的迭代流程，具有可迁移的技术细节。
-原题：Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>分布式系统</category>
-      <category>数据库</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>为什么“快速但错误的答案”会破坏自主 AI——以及正确的修复方法</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</guid>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了自主 AI Agent 在实时数据场景下“快速但错误答案”的架构问题，结合 Formula E 案例分析了缓存新鲜度、多步推理与数据一致性之间的工程取舍，具有可迁移的设计经验。
-原题：Why “fast wrong answers” break autonomous AI — and the right approach to fix it</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>数据库</category>
-      <category>缓存</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

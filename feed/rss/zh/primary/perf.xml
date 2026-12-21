@@ -5,9 +5,69 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>借助 DFlash2 草稿模型，笔记本和手机上的 LFM3 最高提速 4.5 倍</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了面向边缘设备的投机解码草稿树设计、训练与验证方法，并给出笔记本和手机上的实测吞吐与取舍分析，具备可迁移的工程细节。
+原题：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>CameraView v9 中的二维码扫描、照片效果与实时滤镜</title>
+      <link>https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:05:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 CameraView v9 的相机场景扩展机制，包括帧分析回调、线程与帧生命周期约束、跨平台原生管线接入，以及二维码扫描与图像效果的工程实现细节，具有可迁移的实践经验。
+原题：QR scanning, photo effects, and live filters in CameraView v9</description>
+      <dc:creator>.NET</dc:creator>
+      <category>Android</category>
+      <category>iOS</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+    </item>
+    <item>
+      <title>trivago 的 Web 性能之旅，第 4 部分：守住性能收益</title>
+      <link>https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了三年 Web 性能治理的收尾阶段，包含数据层重写、A/B 测试、真实用户指标与布局决策迁移到 CSS 的取舍，具备可迁移的工程经验。
+原题：The Web Performance Journey at trivago, Part 4: Defending the Gains</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>Web性能</category>
+      <category>前端工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
+    </item>
+    <item>
+      <title>我们如何为 Deep Agents 优化浏览器使用</title>
+      <link>https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了浏览器 Agent 工具集的设计取舍，包含基准测试、trace 分析与 eval 迭代，属于可迁移的 AI 工程实践经验。
+原题：How We Optimized Browser Use for Deep Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>我们的现场工程师如何通过实时 Agent 评估更快修复生产问题</title>
       <link>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</link>
@@ -52,21 +112,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>我们如何为 Deep Agents 优化浏览器使用</title>
-      <link>https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</guid>
-      <pubDate>Fri, 18 Dec 2026 16:17:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了浏览器 Agent 工具集的设计取舍，包含基准测试、trace 分析与 eval 迭代，属于可迁移的 AI 工程实践经验。
-原题：How We Optimized Browser Use for Deep Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>你的第一个 AI 产品应该包含什么</title>
@@ -357,36 +402,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>用编码 Agent 和 NVIDIA cuOpt 发现可复用的 MIP 算法</title>
-      <link>https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用编码 Agent 自动探索 MIP 求解算法的工作流，包含实验设计、留出集评估和具体性能数据，属于有工程细节的 AI 工程实践。
-原题：Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上实现最快的 MLPerf v6.1 RL 训练</title>
-      <link>https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 RL 训练中 rollout 推理与在线服务的优化目标差异，并给出多 GPU 规模下的吞吐与延迟权衡设计，具备可迁移的工程细节。
-原题：NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

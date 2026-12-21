@@ -5,9 +5,99 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>逆向工程我们自己的算法，以提供更好的推荐解释</title>
+      <link>https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4</link>
+      <guid isPermaLink="true">https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4</guid>
+      <pubDate>Mon, 21 Dec 2026 19:31:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了推荐系统解释功能的工程实现：如何从关注实体、阅读历史等信号生成候选解释并按显式优先规则排序，同时坦诚讨论黑盒模型解释的局限与取舍，具有可迁移的实践经验。
+原题：Reverse Engineering our own algorithm for Better Recommendation Explanations</description>
+      <dc:creator>Medium</dc:creator>
+      <category>推荐系统</category>
+      <category>机器学习</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.engineering/feed">Medium</source>
+    </item>
+    <item>
+      <title>构建实时广告实体图</title>
+      <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 21 Dec 2026 18:20:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Netflix 广告实体图的实时构建方案，涵盖事件驱动 CDC 管道、Neptune 图存储选型、最终一致性取舍与容量建模，具有可迁移的工程细节。
+原题：Building a Real-Time Ads Entity Graph</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>分布式系统</category>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>在提出解决方案之前，先确认这是正确的问题：点聚合</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过地图点聚合案例说明先确认问题定义再选方案，指出应按平面投影坐标而非球面大圆距离聚类，具有可迁移的工程判断价值。
+原题：Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>系统设计</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>NetBSD 底层：Xen、NVMM 与 ZFS</title>
+      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:35:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章基于作者多年生产实践，详细对比了 NetBSD 上 NVMM+QEMU 与 Xen dom0 两种虚拟化方案的配置细节、运维取舍与 ZFS 结合方式，具有可迁移的工程经验。
+原题：The NetBSD Underneath: Xen, NVMM and ZFS</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>系统设计</category>
+      <category>Linux</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>2027 年如何选技术栈？YC Top 100 公司的实际选择</title>
+      <link>https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">基于对 101 家 YC 头部公司招聘信息与代码仓库的实证统计，分析了技术栈选择、单体与微服务架构取舍、语言迁移收益及 AI 编码工具采用情况，具有可迁移的工程参考价值。
+原题：Choosing a tech stack in 2027? Here&apos;s what YC&apos;s Top 100 use</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>系统设计</category>
+      <category>软件工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
+      <title>Agent 正在走向异步</title>
+      <link>https://www.langchain.com/blog/agents-are-going-async</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-are-going-async</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了异步子代理的架构设计，包括编排器与后台工作者的拆分、任务管理工具和通知机制，属于有技术细节的 AI 工程设计说明。
+原题：Agents Are Going Async</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>Merkle 树：一把密钥签多个签名</title>
       <link>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures</link>
@@ -22,21 +112,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="http://upcoder.com/feed">Thomas Young</source>
-    </item>
-    <item>
-      <title>Agent 正在走向异步</title>
-      <link>https://www.langchain.com/blog/agents-are-going-async</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agents-are-going-async</guid>
-      <pubDate>Fri, 18 Dec 2026 16:20:23 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了异步子代理的架构设计，包括编排器与后台工作者的拆分、任务管理工具和通知机制，属于有技术细节的 AI 工程设计说明。
-原题：Agents Are Going Async</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>我们如何构建 ChatGPT 中的 Intelligent UI</title>
@@ -191,6 +266,20 @@
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
     <item>
+      <title>顶层窗口如何拦截发往子窗口的所有键盘消息？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章解释了 Windows 消息循环中键盘消息分发与快捷键处理的机制，并给出用 IsDialogMessage 和加速键表拦截子窗口键盘消息的实用方案，具有可迁移的工程细节。
+原题：How can my top-level window intercept all keyboard messages destinated for child windows?</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>系统设计</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
       <title>构建 Databricks 的跨云计费与定价引擎</title>
       <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</guid>
@@ -313,50 +402,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>为什么 Explorer 不自动清理失效的通知图标？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Windows 通知区域图标清理机制背后的历史工程取舍，涉及线程池、进程监控与 API 设计权衡，具有可迁移的系统设计经验。
-原题：Why didn’t Explorer automatically clean up broken notification icons?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>系统设计</category>
-      <category>并发编程</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>为产品实验构建软件工厂</title>
-      <link>https://neon.com/blog/build-a-software-factory-for-your-product-experiments</link>
-      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-product-experiments</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了基于多智能体编排、沙箱隔离、门禁与状态持久化的实验工厂架构，包含工作流设计、权限边界和取舍分析，具备可迁移的工程实践价值。
-原题：Build a software factory for your product experiments</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>为增长实验搭建软件工厂</title>
-      <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
-      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了基于多 Agent 编排、沙箱隔离、门禁式工作流和 Postgres 状态持久化的增长实验工厂架构，包含具体的漏斗异常检测规则与权限边界设计，属于可迁移的 AI 工程实践。
-原题：Build a software factory for your growth experiments</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

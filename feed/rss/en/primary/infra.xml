@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Accelerating Meta’s Migration to Post-Quantum Cryptography</title>
+      <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
+      <description xml:lang="en">Meta&apos;s post-quantum cryptography migration plan offers concrete engineering detail on hybrid encryption and signatures, crypto agility, long-lived hardware trust anchors, and tooling that turns codebase scans into migration tasks.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
     <item>
       <title>Why Lyft lets domain experts, not just engineers, build its AI agents</title>
       <link>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</link>
@@ -353,76 +367,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
-    </item>
-    <item>
-      <title>GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets</title>
-      <link>https://cloud.google.com/blog/products/networking/gke-granular-nat/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/gke-granular-nat/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains the design and resource model behind namespace-level egress IP isolation in GKE, built on Cloud NAT source-based rules, with concrete deployment patterns and trade-offs.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Kubernetes</category>
-      <category>Networking</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>The AI that logged in as me</title>
-      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on security analysis showing how AI agents inherit a user&apos;s Tailscale identity by default, with a concrete probe setup and policy-based isolation approach.</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
-    </item>
-    <item>
-      <title>Programmable Flow Protection is now generally available</title>
-      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It details the architecture, static verification, and runtime isolation behind running customer-written eBPF programs on edge infrastructure for UDP DDoS mitigation.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>The SD card that was empty... except it wasn&apos;t</title>
-      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
-      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
-      <description xml:lang="en">A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.</description>
-      <dc:creator>Luciano Mammino</dc:creator>
-      <category>Debugging</category>
-      <category>Linux</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
-    </item>
-    <item>
-      <title>I Already Had OpenSSH</title>
-      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
   </channel>
 </rss>

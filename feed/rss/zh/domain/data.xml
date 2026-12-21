@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>构建实时广告实体图</title>
+      <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 21 Dec 2026 18:20:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Netflix 广告实体图的实时构建方案，涵盖事件驱动 CDC 管道、Neptune 图存储选型、最终一致性取舍与容量建模，具有可迁移的工程细节。
+原题：Building a Real-Time Ads Entity Graph</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>分布式系统</category>
+      <category>数据工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>chmig：迁移那些无法迁移的数据库</title>
+      <link>https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</guid>
+      <pubDate>Mon, 21 Dec 2026 16:10:56 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在缺乏逻辑复制权限的托管 Postgres 环境下，如何用触发器式 CDC 工具完成数据库迁移，包含前置检查、权限与 DDL 约束等可迁移的工程细节。
+原题：chmig: Migrating the unmigrateable</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Postgres 中的地理空间数据</title>
+      <link>https://neon.com/blog/geospatial-data-in-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/geospatial-data-in-postgres</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解 PostGIS 的空间数据建模、SRID 与 geometry/geography 取舍、GiST 索引、TOAST 存储及 Postgres 19 的改进，具备可迁移的工程细节。
+原题：Geospatial Data in Postgres</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
     <item>
       <title>用 LangChain 构建 LLM RAG 聊天机器人</title>
       <link>https://realpython.com/build-llm-rag-chatbot-with-langchain/</link>
@@ -434,84 +478,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://turbopuffer.com/blog/rss.xml">turbopuffer</source>
-    </item>
-    <item>
-      <title>如何使用 Auto-TTL 实现数据保留策略</title>
-      <link>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</guid>
-      <pubDate>Mon, 14 Dec 2026 21:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Auto-TTL 的声明式数据保留机制、DELETE/PURGE/VACUUM 的异步时序与延迟、硬删除截止时间的推算方法以及基于系统表的监控查询，具备可迁移的工程细节。
-原题：How to implement data retention policies with Auto-TTL</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据工程</category>
-      <category>数据库</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>用 Lean 4 证明 AWS Aurora 数据分发协议的健壮性</title>
-      <link>https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4</guid>
-      <pubDate>Mon, 14 Dec 2026 18:11:39 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了用 Lean 4 对 AWS Aurora 分布式存储协议 Grover 进行形式化验证的工程实践，涵盖冗余修复协议、LLM 辅助生成规格与证明的迭代流程，具有可迁移的技术细节。
-原题：Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>分布式系统</category>
-      <category>数据库</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>深入 Dataflow Streaming 内部：重构 shuffle 投递与状态提交</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Dataflow 流式 shuffle 的两项核心重构：用长连接双向流替代逐 bundle RPC，以及用子分片状态提交隔离慢 key，包含问题背景、设计取舍与生产影响，属于可迁移的分布式系统工程实践。
-原题：Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>流处理</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>从批处理到流处理：在 Meta 规模下复用迁移方法论</title>
-      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 工程团队详细复盘了将广告排序实时流处理管道的状态从远程 ZippyDB 迁移到本地 RocksDB 的工程方法，包含影子/反向影子/清理三阶段生命周期、流式场景下数据一致性校验与预热等取舍细节，具备可迁移的实践经验。
-原题：From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>流处理</category>
-      <category>数据工程</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>为什么“快速但错误的答案”会破坏自主 AI——以及正确的修复方法</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</guid>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了自主 AI Agent 在实时数据场景下“快速但错误答案”的架构问题，结合 Formula E 案例分析了缓存新鲜度、多步推理与数据一致性之间的工程取舍，具有可迁移的设计经验。
-原题：Why “fast wrong answers” break autonomous AI — and the right approach to fix it</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>数据库</category>
-      <category>缓存</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,65 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fragments: December 21</title>
+      <link>https://martinfowler.com/fragments/2026-12-21.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:38:00 GMT</pubDate>
+      <description xml:lang="en">Field notes from a Thoughtworks retreat capture concrete engineering trade-offs around agent-built software in production, deterministic test environments for distributed systems, and how AI agents reshape hiring and code review.</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>So Your Agent Is Testing Its Own Assumptions</title>
+      <link>https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:17:53 GMT</pubDate>
+      <description xml:lang="en">A substantive engineering piece on why AI-generated tests inherit the same blind spots as the code they test, with concrete failure cases and a critic-agent mitigation pattern.</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 GMT</pubDate>
+      <description xml:lang="en">It walks through a hardware-in-the-loop robotics agent setup with Isaac Sim, Jetson Orin Nano, and local VLM/LLM inference, offering concrete integration and control-loop details.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>Specular: Push-Button Model Checking of Real-World Systems</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:17 GMT</pubDate>
+      <description xml:lang="en">It presents a concrete agentic model-checking workflow with cross-validation between code traces and TLA+ models, including abstraction trade-offs, false-positive measurements, and results across real open-source systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
     <item>
       <title>Why Lyft lets domain experts, not just engineers, build its AI agents</title>
       <link>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</link>
@@ -21,6 +77,195 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://eng.lyft.com/feed">Lyft Engineering</source>
+    </item>
+    <item>
+      <title>Modal-Bench: measuring coding agent performance on production cloud workloads</title>
+      <link>https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</link>
+      <guid isPermaLink="true">https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a detailed benchmark design for coding agents on production cloud workloads, covering task taxonomy, verifier scoring, statistical tiering, and multi-axis results across latency, reliability, and cost.</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
+    <item>
+      <title>Building a CLI for coding agents</title>
+      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Building Persistent Agents</title>
+      <link>https://www.langchain.com/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Agents Are Going Async</title>
+      <link>https://www.langchain.com/blog/agents-are-going-async</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-are-going-async</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe&apos;s Link over the Machine Payments Protocol.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API Design</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>The five components of building a &quot;company harness&quot;</title>
+      <link>https://www.langchain.com/blog/components-building-company-harness</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/components-building-company-harness</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>New context engineering challenges in late 2026</title>
+      <link>https://www.langchain.com/blog/context-engineering-challenges-late-2026</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/context-engineering-challenges-late-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How We Built Our Design Agent</title>
+      <link>https://www.langchain.com/blog/design-agent</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/design-agent</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How our GTM Agent builds consistent, high-quality sales artifacts</title>
+      <link>https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How We Optimized Browser Use for Deep Agents</title>
+      <link>https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here&apos;s what we learned.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How to build a knowledge factory for AI agents</title>
+      <link>https://www.langchain.com/blog/knowledge-factory</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/knowledge-factory</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">The knowledge factory is how LangChain keeps its agents&apos; company knowledge current: agents flag what&apos;s missing, and a curator agent fixes it in the background.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Managed Agents v0.10: Browser Use and Async Subagents</title>
+      <link>https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How We Built LangChain’s Paid Media Agent</title>
+      <link>https://www.langchain.com/blog/paid-media-agent</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/paid-media-agent</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day</title>
@@ -79,154 +324,6 @@
       <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
     <item>
-      <title>Agents Are Going Async</title>
-      <link>https://www.langchain.com/blog/agents-are-going-async</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agents-are-going-async</guid>
-      <pubDate>Fri, 18 Dec 2026 16:20:23 GMT</pubDate>
-      <description xml:lang="en">Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Building Persistent Agents</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-      <pubDate>Fri, 18 Dec 2026 16:19:37 GMT</pubDate>
-      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>New context engineering challenges in late 2026</title>
-      <link>https://www.langchain.com/blog/context-engineering-challenges-late-2026</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/context-engineering-challenges-late-2026</guid>
-      <pubDate>Fri, 18 Dec 2026 16:18:54 GMT</pubDate>
-      <description xml:lang="en">LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How We Optimized Browser Use for Deep Agents</title>
-      <link>https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</guid>
-      <pubDate>Fri, 18 Dec 2026 16:17:42 GMT</pubDate>
-      <description xml:lang="en">We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here&apos;s what we learned.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How We Built LangChain’s Paid Media Agent</title>
-      <link>https://www.langchain.com/blog/paid-media-agent</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/paid-media-agent</guid>
-      <pubDate>Fri, 18 Dec 2026 16:15:31 GMT</pubDate>
-      <description xml:lang="en">How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How our GTM Agent builds consistent, high-quality sales artifacts</title>
-      <link>https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts</guid>
-      <pubDate>Fri, 18 Dec 2026 16:15:22 GMT</pubDate>
-      <description xml:lang="en">Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>The five components of building a &quot;company harness&quot;</title>
-      <link>https://www.langchain.com/blog/components-building-company-harness</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/components-building-company-harness</guid>
-      <pubDate>Fri, 18 Dec 2026 16:13:19 GMT</pubDate>
-      <description xml:lang="en">Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Auth &amp; Access</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How We Built Our Design Agent</title>
-      <link>https://www.langchain.com/blog/design-agent</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/design-agent</guid>
-      <pubDate>Fri, 18 Dec 2026 16:12:27 GMT</pubDate>
-      <description xml:lang="en">How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How to build a knowledge factory for AI agents</title>
-      <link>https://www.langchain.com/blog/knowledge-factory</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/knowledge-factory</guid>
-      <pubDate>Fri, 18 Dec 2026 16:10:16 GMT</pubDate>
-      <description xml:lang="en">The knowledge factory is how LangChain keeps its agents&apos; company knowledge current: agents flag what&apos;s missing, and a curator agent fixes it in the background.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</title>
-      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
-      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
-      <description xml:lang="en">Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe&apos;s Link over the Machine Payments Protocol.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>API Design</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Managed Agents v0.10: Browser Use and Async Subagents</title>
-      <link>https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents</guid>
-      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
-      <description xml:lang="en">Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
       <title>Using Lakebase to make Lakebase more reliable</title>
       <link>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</link>
       <guid isPermaLink="true">https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</guid>
@@ -270,20 +367,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>Building a CLI for coding agents</title>
-      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
-      <pubDate>Fri, 18 Dec 2026 01:36:49 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>API Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
@@ -462,19 +545,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
-    </item>
-    <item>
-      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
-      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
-      <pubDate>Wed, 16 Dec 2026 20:03:54 GMT</pubDate>
-      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Closing the loop from AI insights to action with one semantic model</title>
@@ -740,107 +810,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How we rebuilt LangSmith Chat into a persistent agent</title>
-      <link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>
-      <pubDate>Mon, 14 Dec 2026 18:19:22 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of rebuilding a chatbot into a persistent agent, covering eval-driven change safety, per-conversation sandboxes, and deferred MCP tool loading.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt</title>
-      <link>https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a concrete agent-driven research workflow for discovering reusable MIP algorithms, with experiment design, held-out evaluation, and measured optimality-gap improvements.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Why “fast wrong answers” break autonomous AI — and the right approach to fix it</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/</guid>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
-      <description xml:lang="en">It examines why stale cached data breaks multi-step autonomous agents and lays out concrete architectural trade-offs for balancing sub-second latency with provable data freshness, grounded in a real Formula E deployment.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Databases</category>
-      <category>Caching</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Build a software factory for your product experiments</title>
-      <link>https://neon.com/blog/build-a-software-factory-for-your-product-experiments</link>
-      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-product-experiments</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">It details an agent-orchestrated experiment factory with sandboxed execution, gated workflows, and Postgres-backed state, offering transferable design and trade-off lessons.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>Build a software factory for your growth experiments</title>
-      <link>https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</link>
-      <guid isPermaLink="true">https://neon.com/blog/build-a-software-factory-for-your-growth-experiments</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a multi-agent orchestration architecture with sandboxed execution, gated YAML workflows, and Postgres-backed state, plus concrete statistical rules for funnel anomaly detection, making it a transferable AI engineering practice.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
-    </item>
-    <item>
-      <title>The SD card that was empty... except it wasn&apos;t</title>
-      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
-      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
-      <description xml:lang="en">A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.</description>
-      <dc:creator>Luciano Mammino</dc:creator>
-      <category>Debugging</category>
-      <category>Linux</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
-    </item>
-    <item>
-      <title>How to Turn Agents into UI Experts with Chromatic</title>
-      <link>https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:31:46 GMT</pubDate>
-      <description xml:lang="en">A concrete walkthrough of giving coding agents a self-verifying UI loop with Storybook and the Chromatic MCP, covering visual, accessibility, and interaction checks across themes, viewports, and states.</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
   </channel>
 </rss>

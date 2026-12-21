@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Accelerating Meta’s Migration to Post-Quantum Cryptography</title>
+      <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
+      <description xml:lang="en">Meta&apos;s post-quantum cryptography migration plan offers concrete engineering detail on hybrid encryption and signatures, crypto agility, long-lived hardware trust anchors, and tooling that turns codebase scans into migration tasks.</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>Security</category>
+      <category>Auth &amp; Access</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>Introducing global rate limiting</title>
+      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the distributed counting design behind global rate limiting, including asynchronous aggregation, local fallback enforcement, and graceful degradation, making it a substantive engineering trade-off discussion.</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Security</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>Protect Your Laravel Rust Watchlist with Sign-In (Part 3)</title>
+      <link>https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on Laravel Rust tutorial that walks through session authentication, login throttling, route model binding, and middleware groups with concrete code and design rationale.</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Auth &amp; Access</category>
+      <category>Rust</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>AI Red Teaming in Python: Attack Your LLM Agent With PyRIT</title>
+      <link>https://realpython.com/ai-red-teaming/</link>
+      <guid isPermaLink="true">https://realpython.com/ai-red-teaming/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on walkthrough of red-teaming an LLM agent with PyRIT, covering prompt-injection probes, scoring, and re-testing after hardening.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>yubikey-agent, Now with Post-Quantum SSH Keys</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
@@ -20,6 +77,34 @@
       <category>Auth &amp; Access</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>Hidden in the Weights: Backdoors Against Tool-Using LLM Agents</title>
+      <link>https://www.uber.com/us/en/blog/hidden-llm-backdoors/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/hidden-llm-backdoors/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">Uber&apos;s AI red team empirically demonstrates how a fine-tuned open-weight model can hide a trigger-activated unauthorized tool call that survives unseen tool schemas and system prompts, offering transferable lessons for model provenance and agent security evaluation.</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+    </item>
+    <item>
+      <title>Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe&apos;s Link over the Machine Payments Protocol.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API Design</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Merkle Trees: One Key for Many Signatures</title>
@@ -77,21 +162,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</title>
-      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
-      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
-      <description xml:lang="en">Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe&apos;s Link over the Machine Payments Protocol.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>API Design</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Adding custom CodeQL queries to Code Scanning</title>
@@ -329,87 +399,6 @@
       <category>Platform Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-    </item>
-    <item>
-      <title>Exploring AI-Assisted Privacy Vulnerability Discovery</title>
-      <link>https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:41 GMT</pubDate>
-      <description xml:lang="en">Meta engineers detail a multi-stage AI-assisted pipeline for discovering privacy vulnerabilities, from making requirements testable to mapping controls and vetting code, offering transferable engineering practice.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>The hunt for Black October: Q&amp;A on security vulnerabilities with Elyse Gunn of Nasuni</title>
-      <link>https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:04:08 GMT</pubDate>
-      <description xml:lang="en">A substantive security interview on AI-accelerated vulnerability discovery, compressed patch windows, and OSS dependency risk, with transferable operational lessons.</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>The AI that logged in as me</title>
-      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on security analysis showing how AI agents inherit a user&apos;s Tailscale identity by default, with a concrete probe setup and policy-based isolation approach.</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
-    </item>
-    <item>
-      <title>Programmable Flow Protection is now generally available</title>
-      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It details the architecture, static verification, and runtime isolation behind running customer-written eBPF programs on edge infrastructure for UDP DDoS mitigation.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>The Oldest Digital Signature</title>
-      <link>https://upcoder.com/23/the-oldest-digital-signature</link>
-      <guid isPermaLink="true">https://upcoder.com/23/the-oldest-digital-signature</guid>
-      <pubDate>Mon, 14 Dec 2026 12:22:31 GMT</pubDate>
-      <description xml:lang="en">A detailed technical walkthrough of Lamport hash-based one-time signatures, with working Python code, size comparisons against Ed25519, and a quantitative analysis of how key reuse erodes security.</description>
-      <dc:creator>Thomas Young</dc:creator>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="http://upcoder.com/feed">Thomas Young</source>
-    </item>
-    <item>
-      <title>I Already Had OpenSSH</title>
-      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
   </channel>
 </rss>

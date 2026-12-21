@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>当你的 AI Agent 在验证自己的假设</title>
+      <link>https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:17:53 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 AI 生成测试与实现同源导致的盲区问题，并给出独立评审代理与需求上下文工程等可迁移的工程实践。
+原题：So Your Agent Is Testing Its Own Assumptions</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>Specular：面向真实系统的按钮式模型检查</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:17 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用 AI Agent 自动生成 TLA+ 模型并结合轨迹验证与模型检查交叉校验的工程方法，包含抽象层级取舍、误报率数据与真实项目发现，属于有技术细节的 AI 工程与形式化方法实践。
+原题：Specular: Push-Button Model Checking of Real-World Systems</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
     <item>
       <title>yubikey-agent 现已支持后量子 SSH 密钥</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
@@ -21,6 +52,21 @@
       <category>权限与认证</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>Modal-Bench：衡量编码 Agent 在生产云工作负载上的表现</title>
+      <link>https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</link>
+      <guid isPermaLink="true">https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了面向生产云工作负载的编码 Agent 基准测试设计，包括任务分类、验证器评分机制、统计分层方法以及延迟、吞吐、可靠性与成本等多维度的实测结果，具有可迁移的工程评估价值。
+原题：Modal-Bench: measuring coding agent performance on production cloud workloads</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
     <item>
       <title>关于 METR 任务中 Reward Hacking 的五个基本问题</title>
@@ -193,52 +239,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>我们如何将 LangSmith Chat 重构为持久化 Agent</title>
-      <link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>
-      <pubDate>Mon, 14 Dec 2026 18:19:22 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了将聊天机器人重构为持久化 Agent 的工程实践，涵盖评测体系、沙箱隔离、MCP 工具按需加载等可迁移的设计取舍。
-原题：How we rebuilt LangSmith Chat into a persistent agent</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>用 Jev 做决策：用 Fake 和真实样例测试 AI 规则</title>
-      <link>https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体讲解了如何用 fake 模型测试 AI 规则，并结合真实样例做人工标注对比，涉及测试设计、超时与请求校验等可迁移的工程实践。
-原题：Decide with Jev: Test AI Rules with Fakes and Real Examples</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>测试工程</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>如何用 Chromatic 把 Agent 变成 UI 专家</title>
-      <link>https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:31:46 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体展示了如何用 Storybook 与 Chromatic MCP 为编码 Agent 建立视觉、可访问性与交互检查的自验证闭环，包含多主题、多视口、多状态组合的实践细节，属于可迁移的 AI 工程经验。
-原题：How to Turn Agents into UI Experts with Chromatic</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
   </channel>
 </rss>

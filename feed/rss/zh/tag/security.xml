@@ -5,9 +5,70 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>加速 Meta 向后量子密码学的迁移</title>
+      <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
+      <description xml:lang="zh-CN">Meta 详细阐述了后量子密码迁移的工程策略，涵盖混合加密与签名、密码敏捷性、硬件信任锚等长期依赖，以及代码库扫描与迁移任务化工具，具备可迁移的实践经验。
+原题：Accelerating Meta’s Migration to Post-Quantum Cryptography</description>
+      <dc:creator>Engineering at Meta</dc:creator>
+      <category>安全</category>
+      <category>权限与认证</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
+    </item>
+    <item>
+      <title>推出全球速率限制</title>
+      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解释了全球速率限制的分布式计数设计，包括异步聚合、本地兜底与降级策略，属于有取舍分析的工程实践。
+原题：Introducing global rate limiting</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>分布式系统</category>
+      <category>安全</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>为你的 Laravel Rust 关注列表加上登录保护（第三部分）</title>
+      <link>https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇 Laravel Rust 框架的实战教程，详细讲解了会话认证、登录限流、路由模型绑定与中间件分组等工程实现细节，具有可迁移的参考价值。
+原题：Protect Your Laravel Rust Watchlist with Sign-In (Part 3)</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>权限与认证</category>
+      <category>Rust</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>用 Python 做 AI 红队测试：用 PyRIT 攻击你的 LLM Agent</title>
+      <link>https://realpython.com/ai-red-teaming/</link>
+      <guid isPermaLink="true">https://realpython.com/ai-red-teaming/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以可运行代码演示用 PyRIT 对 LLM Agent 做红队测试，涵盖提示注入探针、结果评分与加固后复测，具备可迁移的 AI 安全工程实践细节。
+原题：AI Red Teaming in Python: Attack Your LLM Agent With PyRIT</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>yubikey-agent 现已支持后量子 SSH 密钥</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
@@ -21,6 +82,36 @@
       <category>权限与认证</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>藏在权重之中：针对工具调用型 LLM Agent 的后门</title>
+      <link>https://www.uber.com/us/en/blog/hidden-llm-backdoors/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/hidden-llm-backdoors/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">Uber AI 红队对工具调用型 LLM Agent 后门植入的实证研究，包含威胁模型、跨未见工具与系统提示的泛化测试及评估盲区分析，具有可迁移的安全工程价值。
+原题：Hidden in the Weights: Backdoors Against Tool-Using LLM Agents</description>
+      <dc:creator>Uber Engineering</dc:creator>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+    </item>
+    <item>
+      <title>能付款的 Agent：用 Stripe Link 与 Managed Deep Agents 构建 Restock</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了可支付 AI Agent 的架构设计，涵盖 MPP 支付协议、凭证隔离、人工审批与预算控制等工程取舍，具有可迁移的实践价值。
+原题：Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API设计</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Merkle 树：一把密钥签多个签名</title>
@@ -82,22 +173,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>能付款的 Agent：用 Stripe Link 与 Managed Deep Agents 构建 Restock</title>
-      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
-      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了可支付 AI Agent 的架构设计，涵盖 MPP 支付协议、凭证隔离、人工审批与预算控制等工程取舍，具有可迁移的实践价值。
-原题：Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>API设计</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>为 Code Scanning 添加自定义 CodeQL 查询</title>
@@ -352,93 +427,6 @@
       <category>平台工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-    </item>
-    <item>
-      <title>探索 AI 辅助的隐私漏洞发现</title>
-      <link>https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:41 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 工程团队详细介绍了用 AI 辅助发现隐私漏洞的多阶段流水线，涵盖需求可测试化、控制点映射与代码验证，具有可迁移的工程实践价值。
-原题：Exploring AI-Assisted Privacy Vulnerability Discovery</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>AI工程</category>
-      <category>安全</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>追猎“黑色十月”：与 Nasuni 的 Elyse Gunn 谈安全漏洞</title>
-      <link>https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:04:08 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇关于漏洞响应速度、AI 辅助漏洞发现与 OSS 依赖链风险的深度安全访谈，包含可迁移的工程实践与取舍分析。
-原题：The hunt for Black October: Q&amp;A on security vulnerabilities with Elyse Gunn of Nasuni</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>以我的身份登录的 AI</title>
-      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过实际搭建 tsnet 探针验证 AI Agent 接入 tailnet 时的身份与权限暴露问题，并给出基于标签和策略的隔离方案，属于有细节、可迁移的安全工程实践。
-原题：The AI that logged in as me</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
-    </item>
-    <item>
-      <title>可编程流保护现已正式可用</title>
-      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了在边缘网络运行客户自定义 eBPF 程序进行 UDP DDoS 防护的架构、静态验证器与运行时隔离设计，属于有技术细节的工程实践。
-原题：Programmable Flow Protection is now generally available</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>最古老的数字签名</title>
-      <link>https://upcoder.com/23/the-oldest-digital-signature</link>
-      <guid isPermaLink="true">https://upcoder.com/23/the-oldest-digital-signature</guid>
-      <pubDate>Mon, 14 Dec 2026 12:22:31 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了基于哈希的 Lamport 一次性签名方案，包含可运行的 Python 实现、密钥与签名尺寸对比、伪造安全性分析以及密钥复用导致安全逐步退化的定量说明，属于有技术细节的密码学工程文章。
-原题：The Oldest Digital Signature</description>
-      <dc:creator>Thomas Young</dc:creator>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="http://upcoder.com/feed">Thomas Young</source>
-    </item>
-    <item>
-      <title>我早就有了 OpenSSH</title>
-      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
-原题：I Already Had OpenSSH</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
   </channel>
 </rss>

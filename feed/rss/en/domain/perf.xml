@@ -5,9 +5,94 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
+      <description xml:lang="en">It explains the design, training, and verification of hardware-aware speculative-decoding draft trees for edge devices, with concrete throughput measurements and trade-offs on laptops and phones.</description>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+    </item>
+    <item>
+      <title>QR scanning, photo effects, and live filters in CameraView v9</title>
+      <link>https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:05:00 GMT</pubDate>
+      <description xml:lang="en">It explains CameraView v9&apos;s camera scenario extension points in depth, covering frame-analysis callbacks, threading and frame-lifetime constraints, native pipeline hooks, and practical QR scanning and image-effect implementation details.</description>
+      <dc:creator>.NET</dc:creator>
+      <category>Android</category>
+      <category>iOS</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+    </item>
+    <item>
+      <title>Introducing global rate limiting</title>
+      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains the distributed counting design behind global rate limiting, including asynchronous aggregation, local fallback enforcement, and graceful degradation, making it a substantive engineering trade-off discussion.</description>
+      <dc:creator>Cloudflare Blog</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Security</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
+    </item>
+    <item>
+      <title>Geospatial Data in Postgres</title>
+      <link>https://neon.com/blog/geospatial-data-in-postgres</link>
+      <guid isPermaLink="true">https://neon.com/blog/geospatial-data-in-postgres</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of PostGIS spatial modeling, GiST indexing, TOAST storage behavior, and the operational improvements in Postgres 19.</description>
+      <dc:creator>Neon</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://neon.com/blog/rss.xml">Neon</source>
+    </item>
+    <item>
+      <title>The Web Performance Journey at trivago, Part 4: Defending the Gains</title>
+      <link>https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/</link>
+      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of defending Core Web Vitals gains through a data-layer rewrite and redesign, with A/B test evidence, real-user metrics, and layout decisions moved to CSS.</description>
+      <dc:creator>Trivago</dc:creator>
+      <category>Web Performance</category>
+      <category>Frontend</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
+    </item>
+    <item>
+      <title>How We Optimized Browser Use for Deep Agents</title>
+      <link>https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="en">We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here&apos;s what we learned.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
       <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
@@ -79,20 +164,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>How We Optimized Browser Use for Deep Agents</title>
-      <link>https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents</guid>
-      <pubDate>Fri, 18 Dec 2026 16:17:42 GMT</pubDate>
-      <description xml:lang="en">We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here&apos;s what we learned.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Accelerating Full-Text Search in the Lakehouse with Search Optimization</title>
@@ -385,6 +456,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>How can my top-level window intercept all keyboard messages destinated for child windows?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains Windows keyboard message dispatch and shows how to intercept child-window shortcuts via IsDialogMessage and accelerator tables, offering practical, transferable engineering guidance.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>System Design</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>So much crawling goes to waste. We looked at how to make it smarter.</title>
@@ -745,78 +829,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How to implement data retention policies with Auto-TTL</title>
-      <link>https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl</guid>
-      <pubDate>Mon, 14 Dec 2026 21:45:00 GMT</pubDate>
-      <description xml:lang="en">It explains the declarative retention mechanism, the asynchronous DELETE/PURGE/VACUUM timing and lag, how to back-calculate a hard deletion deadline, and how to monitor operations via system tables.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category>Databases</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of rebuilding Dataflow&apos;s streaming shuffle with long-lived bidirectional RPC streams and sub-sharded state commits, covering the bottlenecks, design trade-offs, and production impact.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Stream Processing</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt</title>
-      <link>https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a concrete agent-driven research workflow for discovering reusable MIP algorithms, with experiment design, held-out evaluation, and measured optimality-gap improvements.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</title>
-      <link>https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains how RL rollout optimization differs from online serving and details the throughput-versus-latency tradeoffs behind the multi-GPU rollout design.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>The SD card that was empty... except it wasn&apos;t</title>
-      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
-      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
-      <description xml:lang="en">A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.</description>
-      <dc:creator>Luciano Mammino</dc:creator>
-      <category>Debugging</category>
-      <category>Linux</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
     </item>
   </channel>
 </rss>

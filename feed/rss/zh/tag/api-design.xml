@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/api-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为 coding agent 构建 CLI</title>
+      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
+原题：Building a CLI for coding agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>能付款的 Agent：用 Stripe Link 与 Managed Deep Agents 构建 Restock</title>
+      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了可支付 AI Agent 的架构设计，涵盖 MPP 支付协议、凭证隔离、人工审批与预算控制等工程取舍，具有可迁移的实践价值。
+原题：Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>API设计</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>提示词不是护栏：在 API 层保障 AI Agent 安全</title>
       <link>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</link>
@@ -25,20 +56,18 @@
       <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
     <item>
-      <title>能付款的 Agent：用 Stripe Link 与 Managed Deep Agents 构建 Restock</title>
-      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
-      <pubDate>Fri, 18 Dec 2026 16:02:20 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了可支付 AI Agent 的架构设计，涵盖 MPP 支付协议、凭证隔离、人工审批与预算控制等工程取舍，具有可迁移的实践价值。
-原题：Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
+      <title>如何从 MMC 管理单元的 XML 中解析出图标？</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章解释了 MMC 管理单元图标并非通过解析 XML 获取，而应使用 Shell 命名空间 API，并给出可迁移的 Windows 工程实践。
+原题：How do I parse the XML from an MMC snap-in to get the icon?</description>
+      <dc:creator>Raymond Chen</dc:creator>
       <category>API设计</category>
-      <category>安全</category>
+      <category>软件工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>个人 Agent 如何通过 Poppy 登录</title>
@@ -73,21 +102,6 @@
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
     </item>
     <item>
-      <title>为 coding agent 构建 CLI</title>
-      <link>https://www.langchain.com/blog/building-a-cli-for-coding-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-a-cli-for-coding-agents</guid>
-      <pubDate>Fri, 18 Dec 2026 01:36:49 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
-原题：Building a CLI for coding agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
       <title>推出 IDecisionClient（实验性）：在 .NET 中让 AI 模型做决策</title>
       <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
       <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
@@ -116,34 +130,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>为什么 Explorer 不自动清理失效的通知图标？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Windows 通知区域图标清理机制背后的历史工程取舍，涉及线程池、进程监控与 API 设计权衡，具有可迁移的系统设计经验。
-原题：Why didn’t Explorer automatically clean up broken notification icons?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>系统设计</category>
-      <category>并发编程</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>用 Laravel Rust 构建 GitHub Release 监控列表</title>
-      <link>https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 Laravel Rust 框架构建 GitHub Release 监控页为例，深入讲解了 Rust 的 Option/Result 错误处理、异步 HTTP 客户端、Serde 反序列化与路由/模板机制，并对比了 PHP 与 Rust 的工程差异，具有可迁移的实践价值。
-原题：Build a GitHub Release Watchlist with Laravel Rust</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Rust</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
     </item>
   </channel>
 </rss>

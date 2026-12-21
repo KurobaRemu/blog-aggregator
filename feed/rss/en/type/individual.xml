@@ -5,9 +5,65 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fragments: December 21</title>
+      <link>https://martinfowler.com/fragments/2026-12-21.html</link>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:38:00 GMT</pubDate>
+      <description xml:lang="en">Field notes from a Thoughtworks retreat capture concrete engineering trade-offs around agent-built software in production, deterministic test environments for distributed systems, and how AI agents reshape hiring and code review.</description>
+      <dc:creator>Martin Fowler</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
+    </item>
+    <item>
+      <title>Specular: Push-Button Model Checking of Real-World Systems</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:17 GMT</pubDate>
+      <description xml:lang="en">It presents a concrete agentic model-checking workflow with cross-validation between code traces and TLA+ models, including abstraction trade-offs, false-positive measurements, and results across real open-source systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
+    <item>
+      <title>Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A concise engineering lesson on validating the problem definition first, showing why map clustering should use projected flat coordinates rather than spherical great-circle distances.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>System Design</category>
+      <category>Frontend</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>The NetBSD Underneath: Xen, NVMM and ZFS</title>
+      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:35:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on engineering account comparing NVMM/QEMU and Xen dom0 virtualization on NetBSD, with concrete configuration details, operational trade-offs, and ZFS integration drawn from years of production use.</description>
+      <dc:creator>Stefano Marinelli</dc:creator>
+      <category>System Design</category>
+      <category>Linux</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
     <item>
       <title>yubikey-agent, Now with Post-Quantum SSH Keys</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
@@ -64,6 +120,32 @@
       <source url="https://www.righto.com/feeds/posts/default">Ken Shirriff</source>
     </item>
     <item>
+      <title>How do I parse the XML from an MMC snap-in to get the icon?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains why parsing an MMC snap-in&apos;s XML for icons is the wrong approach and shows the correct shell namespace API, offering a transferable Windows engineering lesson.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>API Design</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
+      <title>What was the native font control in the common controls library?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of why the native font control existed, how it rewrote dialog fonts for multilingual UI, and how font linking made it obsolete.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>Software Engineering</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
+    </item>
+    <item>
       <title>Lies, Damned Lies, and AI Benchmarks</title>
       <link>https://hamel.dev/blog/posts/benchmarks/</link>
       <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
@@ -88,6 +170,19 @@
       <category>Functional Programming</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://eli.thegreenplace.net/feeds/all.atom.xml">Eli Bendersky</source>
+    </item>
+    <item>
+      <title>How can my top-level window intercept all keyboard messages destinated for child windows?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains Windows keyboard message dispatch and shows how to intercept child-window shortcuts via IsDialogMessage and accelerator tables, offering practical, transferable engineering guidance.</description>
+      <dc:creator>Raymond Chen</dc:creator>
+      <category>System Design</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
     <item>
       <title>macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</title>
@@ -160,59 +255,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
-    </item>
-    <item>
-      <title>Why didn’t Explorer automatically clean up broken notification icons?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed historical account of the engineering trade-offs behind Windows notification icon cleanup, covering thread pools, process monitoring, and API design decisions that generalize to other systems.</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>System Design</category>
-      <category>Concurrency</category>
-      <category>API Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>The Oldest Digital Signature</title>
-      <link>https://upcoder.com/23/the-oldest-digital-signature</link>
-      <guid isPermaLink="true">https://upcoder.com/23/the-oldest-digital-signature</guid>
-      <pubDate>Mon, 14 Dec 2026 12:22:31 GMT</pubDate>
-      <description xml:lang="en">A detailed technical walkthrough of Lamport hash-based one-time signatures, with working Python code, size comparisons against Ed25519, and a quantitative analysis of how key reuse erodes security.</description>
-      <dc:creator>Thomas Young</dc:creator>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="http://upcoder.com/feed">Thomas Young</source>
-    </item>
-    <item>
-      <title>The SD card that was empty... except it wasn&apos;t</title>
-      <link>https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</link>
-      <guid isPermaLink="true">https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:44:04 GMT</pubDate>
-      <description xml:lang="en">A detailed debugging and recovery write-up that explains FAT32 internals, disk imaging, and macOS storage troubleshooting in depth.</description>
-      <dc:creator>Luciano Mammino</dc:creator>
-      <category>Debugging</category>
-      <category>Linux</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://loige.co/rss.xml">Luciano Mammino</source>
-    </item>
-    <item>
-      <title>I Already Had OpenSSH</title>
-      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.</description>
-      <dc:creator>Stefano Marinelli</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/stream-processing.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -52,37 +52,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>深入 Dataflow Streaming 内部：重构 shuffle 投递与状态提交</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Dataflow 流式 shuffle 的两项核心重构：用长连接双向流替代逐 bundle RPC，以及用子分片状态提交隔离慢 key，包含问题背景、设计取舍与生产影响，属于可迁移的分布式系统工程实践。
-原题：Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>流处理</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>从批处理到流处理：在 Meta 规模下复用迁移方法论</title>
-      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 工程团队详细复盘了将广告排序实时流处理管道的状态从远程 ZippyDB 迁移到本地 RocksDB 的工程方法，包含影子/反向影子/清理三阶段生命周期、流式场景下数据一致性校验与预热等取舍细节，具备可迁移的实践经验。
-原题：From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>流处理</category>
-      <category>数据工程</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
     </item>
   </channel>
 </rss>
