@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:10:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么 Lyft 让领域专家而不只是工程师来构建 AI Agent</title>
+      <link>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</link>
+      <guid isPermaLink="true">https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</guid>
+      <pubDate>Mon, 21 Dec 2026 01:18:59 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
+原题：Why Lyft lets domain experts, not just engineers, build its AI agents</description>
+      <dc:creator>Lyft Engineering</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://eng.lyft.com/feed">Lyft Engineering</source>
+    </item>
     <item>
       <title>我们如何在一天内让数百万 Wix 商家可被 AI Agent 发现</title>
       <link>https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day</link>
@@ -563,52 +578,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
-    </item>
-    <item>
-      <title>Apple 平台上的后量子密码学</title>
-      <link>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</link>
-      <guid isPermaLink="true">https://nshipster.com/post-quantum-cryptography-on-apple-platforms</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
-原题：Post-Quantum Cryptography on Apple Platforms</description>
-      <dc:creator>NSHipster</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>iOS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="http://nshipster.com/feed.xml">NSHipster</source>
-    </item>
-    <item>
-      <title>rm -rf 职业生涯</title>
-      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
-      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
-      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
-原题：rm -rf employment</description>
-      <dc:creator>The Daily WTF</dc:creator>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
-    </item>
-    <item>
-      <title>Uber 如何将 150 万核与 750PB 数据湖迁移到云端</title>
-      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
-原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
     </item>
   </channel>
 </rss>

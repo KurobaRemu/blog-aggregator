@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:10:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>yubikey-agent 现已支持后量子 SSH 密钥</title>
+      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
+      <guid isPermaLink="true">https://words.filippo.io/yubikey-agent-pqc/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:06:38 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了后量子 SSH 密钥在硬件令牌上的工程取舍，包括混合密钥的 PIV 存储方案与基于 APDU 层模拟器的硬件测试方法，具有可迁移的实践经验。
+原题：yubikey-agent, Now with Post-Quantum SSH Keys</description>
+      <dc:creator>Filippo Valsorda</dc:creator>
+      <category>安全</category>
+      <category>测试工程</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
     <item>
       <title>关于 METR 任务中 Reward Hacking 的五个基本问题</title>
       <link>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</link>
@@ -225,22 +239,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>通过痛苦循环自动验证软件</title>
-      <link>https://ghuntley.com/agony/</link>
-      <guid isPermaLink="true">https://ghuntley.com/agony/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:35:37 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了用属性测试与确定性模拟测试自动验证 AI 生成软件的方法，并分析了形式化验证与测试的取舍，具有可迁移的工程实践价值。
-原题：automatically verifying software via loops of agony</description>
-      <dc:creator>Geoffrey Huntley</dc:creator>
-      <category>测试工程</category>
-      <category>AI工程</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
     </item>
   </channel>
 </rss>

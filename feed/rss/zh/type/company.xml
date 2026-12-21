@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:10:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/company.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么 Lyft 让领域专家而不只是工程师来构建 AI Agent</title>
+      <link>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</link>
+      <guid isPermaLink="true">https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</guid>
+      <pubDate>Mon, 21 Dec 2026 01:18:59 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
+原题：Why Lyft lets domain experts, not just engineers, build its AI agents</description>
+      <dc:creator>Lyft Engineering</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://eng.lyft.com/feed">Lyft Engineering</source>
+    </item>
     <item>
       <title>用 LangChain 构建 LLM RAG 聊天机器人</title>
       <link>https://realpython.com/build-llm-rag-chatbot-with-langchain/</link>
@@ -538,6 +553,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
+      <link>https://www.oceanbase.com/blog/datapilot-trace2skill</link>
+      <guid isPermaLink="true">https://www.oceanbase.com/blog/datapilot-trace2skill</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。</description>
+      <dc:creator>OceanBase</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>数据库</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
     </item>
     <item>
       <title>迈向任意 NVIDIA GPU 混合集群上的零失配 RL</title>
@@ -2597,145 +2625,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Apple 平台上的后量子密码学</title>
-      <link>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</link>
-      <guid isPermaLink="true">https://nshipster.com/post-quantum-cryptography-on-apple-platforms</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
-原题：Post-Quantum Cryptography on Apple Platforms</description>
-      <dc:creator>NSHipster</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>iOS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="http://nshipster.com/feed.xml">NSHipster</source>
-    </item>
-    <item>
-      <title>rm -rf 职业生涯</title>
-      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
-      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
-      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
-原题：rm -rf employment</description>
-      <dc:creator>The Daily WTF</dc:creator>
-      <category>事故复盘</category>
-      <category>SRE</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
-    </item>
-    <item>
-      <title>LLM 时代的 Go 贡献</title>
-      <link>https://go.dev/blog/llm-era</link>
-      <guid isPermaLink="true">https://go.dev/blog/llm-era</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Go 官方博客讨论 LLM 时代对 Go 语言贡献流程的影响，属于语言生态与 AI 工程交叉的实践性内容。
-原题：Go Contributions in the LLM Era</description>
-      <dc:creator>Go Programming Language</dc:creator>
-      <category>Go</category>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>拆分、共享、压缩：vLLM 注意力后端如何在 AMD Radeon 上读取 KV Cache</title>
-      <link>https://vllm.ai/blog/2026-12-14-radeon-attention</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-radeon-attention</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 vLLM 在 AMD Radeon 上六种注意力后端的 KV Cache 读取策略，包含并行度分析、实测数据与压缩取舍，属于有迁移价值的性能工程内容。
-原题：Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>性能优化</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Uber 如何将 150 万核与 750PB 数据湖迁移到云端</title>
-      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
-原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-    </item>
-    <item>
-      <title>AI Agent 正在改变软件抽象的经济学吗？</title>
-      <link>https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</link>
-      <guid isPermaLink="true">https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从 Shopify 弃用 React Native 与 DHH 演讲切入，系统分析抽象层在开发效率与运行时成本之间的经济权衡，并引用 Airbnb 案例，属于有深度的架构取舍讨论。
-原题：Are AI agents changing the economics of software abstraction?</description>
-      <dc:creator>Thoughtbot</dc:creator>
-      <category>软件工程</category>
-      <category>AI工程</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots">Thoughtbot</source>
-    </item>
-    <item>
-      <title>trivago 的 Web 性能之旅，第三部分：在正确的地方渲染</title>
-      <link>https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</link>
-      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细复盘了 trivago 三年 Web 性能优化实践，包含 Fresnel 移除、CSS 容器查询迁移、SEO 页面服务端渲染等具体取舍与真实用户指标数据，具备可迁移的工程经验。
-原题：The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</description>
-      <dc:creator>Trivago</dc:creator>
-      <category>Web性能</category>
-      <category>前端工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
-    </item>
-    <item>
-      <title>在 Atlas 950 SuperPoD 上使用 vLLM Ascend 部署 DeepSeek-V4.1-Flash</title>
-      <link>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了在 64 卡 Atlas 950 SuperPoD 上部署 DeepSeek-V4.1-Flash 的实测数据，并深入分析了宽专家并行、MoE 通信与注意力元数据优化、CPU 线程绑核等工程取舍，具备可迁移的性能调优细节。
-原题：Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>用流式处理和有界内存扩展 API 安全检测结果</title>
-      <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
-      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 API 安全检测流水线如何通过流式处理和有界内存设计，将峰值内存从近 1 GB 降至约 150 MB，并讨论了 gRPC 响应上限、组织活跃度检查等架构取舍，具有可迁移的工程经验。
-原题：Scaling API security findings with streaming and bounded memory</description>
-      <dc:creator>Datadog Engineering</dc:creator>
-      <category>系统设计</category>
-      <category>性能优化</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
     </item>
   </channel>
 </rss>

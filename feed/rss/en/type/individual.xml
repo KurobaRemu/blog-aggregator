@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:10:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>yubikey-agent, Now with Post-Quantum SSH Keys</title>
+      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
+      <guid isPermaLink="true">https://words.filippo.io/yubikey-agent-pqc/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:06:38 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.</description>
+      <dc:creator>Filippo Valsorda</dc:creator>
+      <category>Security</category>
+      <category>Testing</category>
+      <category>Auth &amp; Access</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
     <item>
       <title>Merkle Trees: One Key for Many Signatures</title>
       <link>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures</link>
@@ -200,44 +213,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
-    </item>
-    <item>
-      <title>Comparing timezone-aware and naive datetimes in Python</title>
-      <link>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</link>
-      <guid isPermaLink="true">https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</guid>
-      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
-      <description xml:lang="en">A focused technical explanation of Python&apos;s datetime comparison semantics between naive and timezone-aware values, including DST fold handling.</description>
-      <dc:creator>Lerner Consulting Blog</dc:creator>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="http://blog.lerner.co.il/feed">Lerner Consulting Blog</source>
-    </item>
-    <item>
-      <title>Avent of TinyGo: compiler, build thyself</title>
-      <link>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</guid>
-      <pubDate>Mon, 14 Dec 2026 05:25:30 GMT</pubDate>
-      <description xml:lang="en">A concrete account of making the TinyGo compiler self-host, covering the cgo fixes and three-stage bootstrap verification that made it work.</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Go</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
-    </item>
-    <item>
-      <title>automatically verifying software via loops of agony</title>
-      <link>https://ghuntley.com/agony/</link>
-      <guid isPermaLink="true">https://ghuntley.com/agony/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:35:37 GMT</pubDate>
-      <description xml:lang="en">A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.</description>
-      <dc:creator>Geoffrey Huntley</dc:creator>
-      <category>Testing</category>
-      <category>AI Engineering</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
     </item>
   </channel>
 </rss>

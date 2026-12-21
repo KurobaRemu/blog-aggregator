@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:10:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/company.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Lyft lets domain experts, not just engineers, build its AI agents</title>
+      <link>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</link>
+      <guid isPermaLink="true">https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</guid>
+      <pubDate>Mon, 21 Dec 2026 01:18:59 GMT</pubDate>
+      <description xml:lang="en">Lyft engineers explain the platform design that lets domain experts safely build customer-facing AI agents, covering prompt review, a prompt linter, built-in guardrails, and scoring an agent&apos;s full sequence of steps rather than just its final answer.</description>
+      <dc:creator>Lyft Engineering</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://eng.lyft.com/feed">Lyft Engineering</source>
+    </item>
     <item>
       <title>Build an LLM RAG Chatbot With LangChain</title>
       <link>https://realpython.com/build-llm-rag-chatbot-with-langchain/</link>
@@ -502,6 +516,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
+      <link>https://www.oceanbase.com/blog/datapilot-trace2skill</link>
+      <guid isPermaLink="true">https://www.oceanbase.com/blog/datapilot-trace2skill</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It presents a detailed engineering design for distilling reusable query skills from execution traces, evidence-based rule repair, and controlled experiments comparing reuse versus re-query strategies, with concrete metrics and failure analyses.</description>
+      <dc:creator>OceanBase</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Databases</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
     </item>
     <item>
       <title>Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</title>
@@ -2423,136 +2450,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Post-Quantum Cryptography on Apple Platforms</title>
-      <link>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</link>
-      <guid isPermaLink="true">https://nshipster.com/post-quantum-cryptography-on-apple-platforms</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed, hands-on look at how Apple&apos;s networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.</description>
-      <dc:creator>NSHipster</dc:creator>
-      <category>Security</category>
-      <category>Networking</category>
-      <category>iOS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="http://nshipster.com/feed.xml">NSHipster</source>
-    </item>
-    <item>
-      <title>rm -rf employment</title>
-      <link>https://thedailywtf.com/articles/rm-rf-employment</link>
-      <guid isPermaLink="true">https://thedailywtf.com/articles/rm-rf-employment</guid>
-      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
-      <description xml:lang="en">A candid incident postmortem covering an accidental rm -rf of a codebase, botched backup restoration, and the permission and process failures behind it.</description>
-      <dc:creator>The Daily WTF</dc:creator>
-      <category>Incident Review</category>
-      <category>SRE</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://syndication.thedailywtf.com/TheDailyWtf">The Daily WTF</source>
-    </item>
-    <item>
-      <title>Go Contributions in the LLM Era</title>
-      <link>https://go.dev/blog/llm-era</link>
-      <guid isPermaLink="true">https://go.dev/blog/llm-era</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">An official Go blog post on how the LLM era is reshaping contribution workflows in the Go ecosystem, offering practical insight at the intersection of language tooling and AI engineering.</description>
-      <dc:creator>Go Programming Language</dc:creator>
-      <category>Go</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon</title>
-      <link>https://vllm.ai/blog/2026-12-14-radeon-attention</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-radeon-attention</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed performance engineering analysis of how vLLM&apos;s six Radeon attention backends split, share, and compress KV cache reads, backed by measured latency and memory trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</title>
-      <link>https://www.uber.com/us/en/blog/uber-data-lake/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-data-lake/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Uber&apos;s detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-    </item>
-    <item>
-      <title>Are AI agents changing the economics of software abstraction?</title>
-      <link>https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</link>
-      <guid isPermaLink="true">https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A substantive analysis of how AI coding agents shift the trade-off between abstraction-driven developer productivity and runtime cost, grounded in Shopify&apos;s React Native move and Airbnb&apos;s experience.</description>
-      <dc:creator>Thoughtbot</dc:creator>
-      <category>Software Engineering</category>
-      <category>AI Engineering</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots">Thoughtbot</source>
-    </item>
-    <item>
-      <title>The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</title>
-      <link>https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</link>
-      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed, data-backed account of trivago&apos;s multi-year web performance work, covering the Fresnel-to-CSS-container-query migration and server-rendering SEO pages with real-user Core Web Vitals results.</description>
-      <dc:creator>Trivago</dc:creator>
-      <category>Web Performance</category>
-      <category>Frontend</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
-    </item>
-    <item>
-      <title>Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</title>
-      <link>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed performance study of serving DeepSeek-V4.1-Flash with vLLM Ascend on a 64-NPU SuperPoD, covering wide expert parallelism scaling, MoE and attention metadata optimizations, and CPU thread pinning with concrete measurements.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Scaling API security findings with streaming and bounded memory</title>
-      <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
-      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.</description>
-      <dc:creator>Datadog Engineering</dc:creator>
-      <category>System Design</category>
-      <category>Performance</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
     </item>
   </channel>
 </rss>

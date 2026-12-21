@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:10:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:27:19 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>yubikey-agent 现已支持后量子 SSH 密钥</title>
+      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
+      <guid isPermaLink="true">https://words.filippo.io/yubikey-agent-pqc/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:06:38 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了后量子 SSH 密钥在硬件令牌上的工程取舍，包括混合密钥的 PIV 存储方案与基于 APDU 层模拟器的硬件测试方法，具有可迁移的实践经验。
+原题：yubikey-agent, Now with Post-Quantum SSH Keys</description>
+      <dc:creator>Filippo Valsorda</dc:creator>
+      <category>安全</category>
+      <category>测试工程</category>
+      <category>权限与认证</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
     <item>
       <title>Merkle 树：一把密钥签多个签名</title>
       <link>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures</link>
@@ -886,86 +900,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
-    </item>
-    <item>
-      <title>Apple 平台上的后量子密码学</title>
-      <link>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</link>
-      <guid isPermaLink="true">https://nshipster.com/post-quantum-cryptography-on-apple-platforms</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
-原题：Post-Quantum Cryptography on Apple Platforms</description>
-      <dc:creator>NSHipster</dc:creator>
-      <category>安全</category>
-      <category>网络与协议</category>
-      <category>iOS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="http://nshipster.com/feed.xml">NSHipster</source>
-    </item>
-    <item>
-      <title>通过痛苦循环自动验证软件</title>
-      <link>https://ghuntley.com/agony/</link>
-      <guid isPermaLink="true">https://ghuntley.com/agony/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:35:37 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了用属性测试与确定性模拟测试自动验证 AI 生成软件的方法，并分析了形式化验证与测试的取舍，具有可迁移的工程实践价值。
-原题：automatically verifying software via loops of agony</description>
-      <dc:creator>Geoffrey Huntley</dc:creator>
-      <category>测试工程</category>
-      <category>AI工程</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://ghuntley.com/rss/">Geoffrey Huntley</source>
-    </item>
-    <item>
-      <title>LLM 时代的 Go 贡献</title>
-      <link>https://go.dev/blog/llm-era</link>
-      <guid isPermaLink="true">https://go.dev/blog/llm-era</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Go 官方博客讨论 LLM 时代对 Go 语言贡献流程的影响，属于语言生态与 AI 工程交叉的实践性内容。
-原题：Go Contributions in the LLM Era</description>
-      <dc:creator>Go Programming Language</dc:creator>
-      <category>Go</category>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>AI Agent 正在改变软件抽象的经济学吗？</title>
-      <link>https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</link>
-      <guid isPermaLink="true">https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从 Shopify 弃用 React Native 与 DHH 演讲切入，系统分析抽象层在开发效率与运行时成本之间的经济权衡，并引用 Airbnb 案例，属于有深度的架构取舍讨论。
-原题：Are AI agents changing the economics of software abstraction?</description>
-      <dc:creator>Thoughtbot</dc:creator>
-      <category>软件工程</category>
-      <category>AI工程</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots">Thoughtbot</source>
-    </item>
-    <item>
-      <title>用流式处理和有界内存扩展 API 安全检测结果</title>
-      <link>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</link>
-      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 API 安全检测流水线如何通过流式处理和有界内存设计，将峰值内存从近 1 GB 降至约 150 MB，并讨论了 gRPC 响应上限、组织活跃度检查等架构取舍，具有可迁移的工程经验。
-原题：Scaling API security findings with streaming and bounded memory</description>
-      <dc:creator>Datadog Engineering</dc:creator>
-      <category>系统设计</category>
-      <category>性能优化</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,26 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-20T18:10:18Z（北京时间 2026-12-21 02:10）
-篇数：200
-snapshot_id：7599641ac744b0e1
+生成时间：2026-12-21T08:27:19Z（北京时间 2026-12-21 16:27）
+篇数：191
+snapshot_id：1c791497e73b19cf
+
+## 为什么 Lyft 让领域专家而不只是工程师来构建 AI Agent
+- 来源：Lyft Engineering（公司团队）
+- 时间：2026-12-21T01:18:59Z（北京时间 2026-12-21 09:18）
+- 标签：AI Agent, AI工程, 平台工程
+- 领域：基础设施与云原生, AI 与机器学习
+- 链接：https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4
+- 原题：Why Lyft lets domain experts, not just engineers, build its AI agents
+- 编辑理由：文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
+
+## yubikey-agent 现已支持后量子 SSH 密钥
+- 来源：Filippo Valsorda（个人博客）
+- 时间：2026-12-21T01:06:38Z（北京时间 2026-12-21 09:06）
+- 标签：安全, 测试工程, 权限与认证
+- 领域：工程效能与安全
+- 链接：https://words.filippo.io/yubikey-agent-pqc/
+- 原题：yubikey-agent, Now with Post-Quantum SSH Keys
+- 编辑理由：文章深入讨论了后量子 SSH 密钥在硬件令牌上的工程取舍，包括混合密钥的 PIV 存储方案与基于 APDU 层模拟器的硬件测试方法，具有可迁移的实践经验。
 
 ## 用 LangChain 构建 LLM RAG 聊天机器人
 - 来源：Real Python（公司团队）
@@ -354,6 +372,14 @@ snapshot_id：7599641ac744b0e1
 - 链接：https://www.langchain.com/blog/building-a-cli-for-coding-agents
 - 原题：Building a CLI for coding agents
 - 编辑理由：文章详细阐述了为 coding agent 重新设计 CLI 的工程取舍，包括结构化退出码、幂等重试、可预测接口与多步调试命令，并给出 token 消耗对比数据，具有可迁移的实践经验。
+
+## DataPilot Trace2Skill：让企业数据智能在使用中持续演进
+- 来源：OceanBase（公司团队）
+- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
+- 标签：AI工程, AI Agent, 数据库
+- 领域：数据与存储, AI 与机器学习
+- 链接：https://www.oceanbase.com/blog/datapilot-trace2skill
+- 编辑理由：文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。
 
 ## 迈向任意 NVIDIA GPU 混合集群上的零失配 RL
 - 来源：vLLM（公司团队）
@@ -1695,111 +1721,3 @@ snapshot_id：7599641ac744b0e1
 - 链接：https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/
 - 原题：I Already Had OpenSSH
 - 编辑理由：文章以 OpenSSH 的端口转发、Unix socket 转发等非交互用法为主线，结合 OpenBSD 安全实践与 regreSSHion 案例，给出可迁移的运维与安全工程细节。
-
-## Apple 平台上的后量子密码学
-- 来源：NSHipster（公司团队）
-- 时间：2026-12-14T08:00:00Z（北京时间 2026-12-14 16:00）
-- 标签：安全, 网络与协议, iOS
-- 领域：基础设施与云原生, 前端与客户端, 工程效能与安全
-- 链接：https://nshipster.com/post-quantum-cryptography-on-apple-platforms
-- 原题：Post-Quantum Cryptography on Apple Platforms
-- 编辑理由：文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
-
-## 比较 Python 中的时区感知与朴素 datetime
-- 来源：Lerner Consulting Blog（个人博客）
-- 时间：2026-12-14T07:00:00Z（北京时间 2026-12-14 15:00）
-- 标签：Python
-- 领域：编程语言与底层
-- 链接：https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/
-- 原题：Comparing timezone-aware and naive datetimes in Python
-- 编辑理由：文章深入剖析 Python 中时区感知与朴素 datetime 比较的语义差异，涉及 DST 回退时的 fold 处理，属于有细节的语言特性分析。
-
-## rm -rf 职业生涯
-- 来源：The Daily WTF（公司团队）
-- 时间：2026-12-14T06:30:00Z（北京时间 2026-12-14 14:30）
-- 标签：事故复盘, SRE, Linux
-- 领域：基础设施与云原生, 可观测性与性能
-- 链接：https://thedailywtf.com/articles/rm-rf-employment
-- 原题：rm -rf employment
-- 编辑理由：这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
-
-## TinyGo 的冒险：编译器，编译你自己
-- 来源：Dave Cheney（个人博客）
-- 时间：2026-12-14T05:25:30Z（北京时间 2026-12-14 13:25）
-- 标签：编译器与运行时, Go
-- 领域：编程语言与底层
-- 链接：https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting
-- 原题：Avent of TinyGo: compiler, build thyself
-- 编辑理由：文章记录了 TinyGo 编译器实现自举（self-hosting）的工程实践，涉及 cgo 问题修复与三阶段构建验证，属于有技术深度的编译器工程内容。
-
-## 通过痛苦循环自动验证软件
-- 来源：Geoffrey Huntley（个人博客）
-- 时间：2026-12-14T00:35:37Z（北京时间 2026-12-14 08:35）
-- 标签：测试工程, AI工程, 分布式系统
-- 领域：后端与架构, AI 与机器学习, 工程效能与安全
-- 链接：https://ghuntley.com/agony/
-- 原题：automatically verifying software via loops of agony
-- 编辑理由：文章深入讨论了用属性测试与确定性模拟测试自动验证 AI 生成软件的方法，并分析了形式化验证与测试的取舍，具有可迁移的工程实践价值。
-
-## LLM 时代的 Go 贡献
-- 来源：Go Programming Language（公司团队）
-- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
-- 标签：Go, AI工程, 软件工程
-- 领域：AI 与机器学习, 编程语言与底层, 工程效能与安全
-- 链接：https://go.dev/blog/llm-era
-- 原题：Go Contributions in the LLM Era
-- 编辑理由：Go 官方博客讨论 LLM 时代对 Go 语言贡献流程的影响，属于语言生态与 AI 工程交叉的实践性内容。
-
-## 拆分、共享、压缩：vLLM 注意力后端如何在 AMD Radeon 上读取 KV Cache
-- 来源：vLLM（公司团队）
-- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
-- 标签：性能优化, LLM, AI工程
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-14-radeon-attention
-- 原题：Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon
-- 编辑理由：文章深入剖析了 vLLM 在 AMD Radeon 上六种注意力后端的 KV Cache 读取策略，包含并行度分析、实测数据与压缩取舍，属于有迁移价值的性能工程内容。
-
-## Uber 如何将 150 万核与 750PB 数据湖迁移到云端
-- 来源：Uber Engineering（公司团队）
-- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
-- 标签：数据工程, 系统设计, AWS
-- 领域：后端与架构, 数据与存储, 基础设施与云原生
-- 链接：https://www.uber.com/us/en/blog/uber-data-lake/
-- 原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud
-- 编辑理由：Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
-
-## AI Agent 正在改变软件抽象的经济学吗？
-- 来源：Thoughtbot（公司团队）
-- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
-- 标签：软件工程, AI工程, 前端工程
-- 领域：AI 与机器学习, 前端与客户端, 工程效能与安全
-- 链接：https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction
-- 原题：Are AI agents changing the economics of software abstraction?
-- 编辑理由：文章从 Shopify 弃用 React Native 与 DHH 演讲切入，系统分析抽象层在开发效率与运行时成本之间的经济权衡，并引用 Airbnb 案例，属于有深度的架构取舍讨论。
-
-## trivago 的 Web 性能之旅，第三部分：在正确的地方渲染
-- 来源：Trivago（公司团队）
-- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
-- 标签：Web性能, 前端工程, 性能优化
-- 领域：可观测性与性能, 前端与客户端
-- 链接：https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/
-- 原题：The Web Performance Journey at trivago, Part 3: Rendering in the Right Place
-- 编辑理由：文章详细复盘了 trivago 三年 Web 性能优化实践，包含 Fresnel 移除、CSS 容器查询迁移、SEO 页面服务端渲染等具体取舍与真实用户指标数据，具备可迁移的工程经验。
-
-## 在 Atlas 950 SuperPoD 上使用 vLLM Ascend 部署 DeepSeek-V4.1-Flash
-- 来源：vLLM（公司团队）
-- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
-- 标签：性能优化, AI工程, LLM
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash
-- 原题：Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend
-- 编辑理由：文章给出了在 64 卡 Atlas 950 SuperPoD 上部署 DeepSeek-V4.1-Flash 的实测数据，并深入分析了宽专家并行、MoE 通信与注意力元数据优化、CPU 线程绑核等工程取舍，具备可迁移的性能调优细节。
-
-## 用流式处理和有界内存扩展 API 安全检测结果
-- 来源：Datadog Engineering（公司团队）
-- 时间：2026-12-14T00:00:00Z（仅日期，北京时间 2026-12-14）
-- 标签：系统设计, 性能优化, 安全
-- 领域：后端与架构, 可观测性与性能, 工程效能与安全
-- 链接：https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/
-- 原题：Scaling API security findings with streaming and bounded memory
-- 编辑理由：文章详细介绍了 API 安全检测流水线如何通过流式处理和有界内存设计，将峰值内存从近 1 GB 降至约 150 MB，并讨论了 gRPC 响应上限、组织活跃度检查等架构取舍，具有可迁移的工程经验。

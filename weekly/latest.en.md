@@ -1,9 +1,25 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-20T18:10:18Z (Asia/Shanghai 2026-12-21 02:10)
-Count: 200
-snapshot_id: 7599641ac744b0e1
+Generated: 2026-12-21T08:27:19Z (Asia/Shanghai 2026-12-21 16:27)
+Count: 191
+snapshot_id: 1c791497e73b19cf
 Editor notes are in English.
+
+## Why Lyft lets domain experts, not just engineers, build its AI agents
+- Source: Lyft Engineering (Teams)
+- Time: 2026-12-21T01:18:59Z (Asia/Shanghai 2026-12-21 09:18)
+- Tags: AI Agent, AI Engineering, Platform Engineering
+- Domains: Infra & Cloud Native, AI & Machine Learning
+- Link: https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4
+- Editor note: Lyft engineers explain the platform design that lets domain experts safely build customer-facing AI agents, covering prompt review, a prompt linter, built-in guardrails, and scoring an agent's full sequence of steps rather than just its final answer.
+
+## yubikey-agent, Now with Post-Quantum SSH Keys
+- Source: Filippo Valsorda (Indie)
+- Time: 2026-12-21T01:06:38Z (Asia/Shanghai 2026-12-21 09:06)
+- Tags: Security, Testing, Auth & Access
+- Domains: Eng & Security
+- Link: https://words.filippo.io/yubikey-agent-pqc/
+- Editor note: A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.
 
 ## Build an LLM RAG Chatbot With LangChain
 - Source: Real Python (Teams)
@@ -316,6 +332,14 @@ Editor notes are in English.
 - Domains: Backend & Architecture, AI & Machine Learning
 - Link: https://www.langchain.com/blog/building-a-cli-for-coding-agents
 - Editor note: A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.
+
+## DataPilot Trace2Skill：让企业数据智能在使用中持续演进
+- Source: OceanBase (Teams)
+- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
+- Tags: AI Engineering, AI Agent, Databases
+- Domains: Data & Storage, AI & Machine Learning
+- Link: https://www.oceanbase.com/blog/datapilot-trace2skill
+- Editor note: It presents a detailed engineering design for distilling reusable query skills from execution traces, evidence-based rule repair, and controlled experiments comparing reuse versus re-query strategies, with concrete metrics and failure analyses.
 
 ## Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs
 - Source: vLLM (Teams)
@@ -1508,99 +1532,3 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, Eng & Security
 - Link: https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/
 - Editor note: A practical engineering piece on using OpenSSH beyond interactive shells, with concrete forwarding techniques and a grounded discussion of OpenBSD security practices and the regreSSHion case.
-
-## Post-Quantum Cryptography on Apple Platforms
-- Source: NSHipster (Teams)
-- Time: 2026-12-14T08:00:00Z (Asia/Shanghai 2026-12-14 16:00)
-- Tags: Security, Networking, iOS
-- Domains: Infra & Cloud Native, Frontend & Mobile, Eng & Security
-- Link: https://nshipster.com/post-quantum-cryptography-on-apple-platforms
-- Editor note: A detailed, hands-on look at how Apple's networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.
-
-## Comparing timezone-aware and naive datetimes in Python
-- Source: Lerner Consulting Blog (Indie)
-- Time: 2026-12-14T07:00:00Z (Asia/Shanghai 2026-12-14 15:00)
-- Tags: Python
-- Domains: Languages & Systems
-- Link: https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/
-- Editor note: A focused technical explanation of Python's datetime comparison semantics between naive and timezone-aware values, including DST fold handling.
-
-## rm -rf employment
-- Source: The Daily WTF (Teams)
-- Time: 2026-12-14T06:30:00Z (Asia/Shanghai 2026-12-14 14:30)
-- Tags: Incident Review, SRE, Linux
-- Domains: Infra & Cloud Native, Observability & Perf
-- Link: https://thedailywtf.com/articles/rm-rf-employment
-- Editor note: A candid incident postmortem covering an accidental rm -rf of a codebase, botched backup restoration, and the permission and process failures behind it.
-
-## Avent of TinyGo: compiler, build thyself
-- Source: Dave Cheney (Indie)
-- Time: 2026-12-14T05:25:30Z (Asia/Shanghai 2026-12-14 13:25)
-- Tags: Compilers & Runtimes, Go
-- Domains: Languages & Systems
-- Link: https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting
-- Editor note: A concrete account of making the TinyGo compiler self-host, covering the cgo fixes and three-stage bootstrap verification that made it work.
-
-## automatically verifying software via loops of agony
-- Source: Geoffrey Huntley (Indie)
-- Time: 2026-12-14T00:35:37Z (Asia/Shanghai 2026-12-14 08:35)
-- Tags: Testing, AI Engineering, Distributed Systems
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://ghuntley.com/agony/
-- Editor note: A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.
-
-## Go Contributions in the LLM Era
-- Source: Go Programming Language (Teams)
-- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
-- Tags: Go, AI Engineering, Software Engineering
-- Domains: AI & Machine Learning, Languages & Systems, Eng & Security
-- Link: https://go.dev/blog/llm-era
-- Editor note: An official Go blog post on how the LLM era is reshaping contribution workflows in the Go ecosystem, offering practical insight at the intersection of language tooling and AI engineering.
-
-## Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon
-- Source: vLLM (Teams)
-- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
-- Tags: Performance, LLM, AI Engineering
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-14-radeon-attention
-- Editor note: A detailed performance engineering analysis of how vLLM's six Radeon attention backends split, share, and compress KV cache reads, backed by measured latency and memory trade-offs.
-
-## How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud
-- Source: Uber Engineering (Teams)
-- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
-- Tags: Data Engineering, System Design, AWS
-- Domains: Backend & Architecture, Data & Storage, Infra & Cloud Native
-- Link: https://www.uber.com/us/en/blog/uber-data-lake/
-- Editor note: Uber's detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.
-
-## Are AI agents changing the economics of software abstraction?
-- Source: Thoughtbot (Teams)
-- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
-- Tags: Software Engineering, AI Engineering, Frontend
-- Domains: AI & Machine Learning, Frontend & Mobile, Eng & Security
-- Link: https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction
-- Editor note: A substantive analysis of how AI coding agents shift the trade-off between abstraction-driven developer productivity and runtime cost, grounded in Shopify's React Native move and Airbnb's experience.
-
-## The Web Performance Journey at trivago, Part 3: Rendering in the Right Place
-- Source: Trivago (Teams)
-- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
-- Tags: Web Performance, Frontend, Performance
-- Domains: Observability & Perf, Frontend & Mobile
-- Link: https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/
-- Editor note: A detailed, data-backed account of trivago's multi-year web performance work, covering the Fresnel-to-CSS-container-query migration and server-rendering SEO pages with real-user Core Web Vitals results.
-
-## Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend
-- Source: vLLM (Teams)
-- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
-- Tags: Performance, AI Engineering, LLM
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash
-- Editor note: A detailed performance study of serving DeepSeek-V4.1-Flash with vLLM Ascend on a 64-NPU SuperPoD, covering wide expert parallelism scaling, MoE and attention metadata optimizations, and CPU thread pinning with concrete measurements.
-
-## Scaling API security findings with streaming and bounded memory
-- Source: Datadog Engineering (Teams)
-- Time: 2026-12-14T00:00:00Z (date only, Asia/Shanghai 2026-12-14)
-- Tags: System Design, Performance, Security
-- Domains: Backend & Architecture, Observability & Perf, Eng & Security
-- Link: https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/
-- Editor note: A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.

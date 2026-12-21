@@ -4,9 +4,42 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-20T18:10:18Z</updated>
+  <updated>2026-12-21T08:27:19Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>为什么 Lyft 让领域专家而不只是工程师来构建 AI Agent</title>
+    <link href="https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4" rel="alternate" type="text/html"/>
+    <id>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</id>
+    <published>2026-12-21T01:18:59Z</published>
+    <updated>2026-12-21T01:18:59Z</updated>
+    <summary xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
+原题：Why Lyft lets domain experts, not just engineers, build its AI agents</summary>
+    <content type="text" xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
+原题：Why Lyft lets domain experts, not just engineers, build its AI agents</content>
+    <author><name>Lyft Engineering</name><uri>https://eng.lyft.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI工程"/>
+    <category term="平台工程"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>yubikey-agent 现已支持后量子 SSH 密钥</title>
+    <link href="https://words.filippo.io/yubikey-agent-pqc/" rel="alternate" type="text/html"/>
+    <id>https://words.filippo.io/yubikey-agent-pqc/</id>
+    <published>2026-12-21T01:06:38Z</published>
+    <updated>2026-12-21T01:06:38Z</updated>
+    <summary xml:lang="zh-CN">文章深入讨论了后量子 SSH 密钥在硬件令牌上的工程取舍，包括混合密钥的 PIV 存储方案与基于 APDU 层模拟器的硬件测试方法，具有可迁移的实践经验。
+原题：yubikey-agent, Now with Post-Quantum SSH Keys</summary>
+    <content type="text" xml:lang="zh-CN">文章深入讨论了后量子 SSH 密钥在硬件令牌上的工程取舍，包括混合密钥的 PIV 存储方案与基于 APDU 层模拟器的硬件测试方法，具有可迁移的实践经验。
+原题：yubikey-agent, Now with Post-Quantum SSH Keys</content>
+    <author><name>Filippo Valsorda</name><uri>https://blog.filippo.io/</uri></author>
+    <category term="安全"/>
+    <category term="测试工程"/>
+    <category term="权限与认证"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>用 LangChain 构建 LLM RAG 聊天机器人</title>
     <link href="https://realpython.com/build-llm-rag-chatbot-with-langchain/" rel="alternate" type="text/html"/>
@@ -659,6 +692,21 @@
     <category term="AI工程"/>
     <category term="API设计"/>
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
+    <link href="https://www.oceanbase.com/blog/datapilot-trace2skill" rel="alternate" type="text/html"/>
+    <id>https://www.oceanbase.com/blog/datapilot-trace2skill</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。</summary>
+    <content type="text" xml:lang="zh-CN">文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。</content>
+    <author><name>OceanBase</name><uri>https://www.oceanbase.com/blog</uri></author>
+    <category term="AI工程"/>
+    <category term="AI Agent"/>
+    <category term="数据库"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -3182,211 +3230,6 @@
     <category term="网络与协议"/>
     <category term="Linux"/>
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Apple 平台上的后量子密码学</title>
-    <link href="https://nshipster.com/post-quantum-cryptography-on-apple-platforms" rel="alternate" type="text/html"/>
-    <id>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</id>
-    <published>2026-12-14T08:00:00Z</published>
-    <updated>2026-12-14T08:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
-原题：Post-Quantum Cryptography on Apple Platforms</summary>
-    <content type="text" xml:lang="zh-CN">文章深入剖析了 Apple 平台上后量子密钥交换的实际协商情况，包括如何通过 URLSession 与 nscurl 观测协商组、X25519MLKEM768 与 XWing 的差异，以及“先收集后解密”威胁下的迁移优先级，具备可迁移的工程细节。
-原题：Post-Quantum Cryptography on Apple Platforms</content>
-    <author><name>NSHipster</name><uri>http://nshipster.com/</uri></author>
-    <category term="安全"/>
-    <category term="网络与协议"/>
-    <category term="iOS"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>比较 Python 中的时区感知与朴素 datetime</title>
-    <link href="https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/" rel="alternate" type="text/html"/>
-    <id>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</id>
-    <published>2026-12-14T07:00:00Z</published>
-    <updated>2026-12-14T07:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入剖析 Python 中时区感知与朴素 datetime 比较的语义差异，涉及 DST 回退时的 fold 处理，属于有细节的语言特性分析。
-原题：Comparing timezone-aware and naive datetimes in Python</summary>
-    <content type="text" xml:lang="zh-CN">文章深入剖析 Python 中时区感知与朴素 datetime 比较的语义差异，涉及 DST 回退时的 fold 处理，属于有细节的语言特性分析。
-原题：Comparing timezone-aware and naive datetimes in Python</content>
-    <author><name>Lerner Consulting Blog</name><uri>http://blog.lerner.co.il/</uri></author>
-    <category term="Python"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>rm -rf 职业生涯</title>
-    <link href="https://thedailywtf.com/articles/rm-rf-employment" rel="alternate" type="text/html"/>
-    <id>https://thedailywtf.com/articles/rm-rf-employment</id>
-    <published>2026-12-14T06:30:00Z</published>
-    <updated>2026-12-14T06:30:00Z</updated>
-    <summary xml:lang="zh-CN">这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
-原题：rm -rf employment</summary>
-    <content type="text" xml:lang="zh-CN">这是一篇真实的工程事故复盘，涉及误删代码库、备份恢复失败与权限管理缺失，具有可迁移的运维教训。
-原题：rm -rf employment</content>
-    <author><name>The Daily WTF</name><uri>http://thedailywtf.com/</uri></author>
-    <category term="事故复盘"/>
-    <category term="SRE"/>
-    <category term="Linux"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>TinyGo 的冒险：编译器，编译你自己</title>
-    <link href="https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting" rel="alternate" type="text/html"/>
-    <id>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</id>
-    <published>2026-12-14T05:25:30Z</published>
-    <updated>2026-12-14T05:25:30Z</updated>
-    <summary xml:lang="zh-CN">文章记录了 TinyGo 编译器实现自举（self-hosting）的工程实践，涉及 cgo 问题修复与三阶段构建验证，属于有技术深度的编译器工程内容。
-原题：Avent of TinyGo: compiler, build thyself</summary>
-    <content type="text" xml:lang="zh-CN">文章记录了 TinyGo 编译器实现自举（self-hosting）的工程实践，涉及 cgo 问题修复与三阶段构建验证，属于有技术深度的编译器工程内容。
-原题：Avent of TinyGo: compiler, build thyself</content>
-    <author><name>Dave Cheney</name><uri>https://dave.cheney.net/</uri></author>
-    <category term="编译器与运行时"/>
-    <category term="Go"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>通过痛苦循环自动验证软件</title>
-    <link href="https://ghuntley.com/agony/" rel="alternate" type="text/html"/>
-    <id>https://ghuntley.com/agony/</id>
-    <published>2026-12-14T00:35:37Z</published>
-    <updated>2026-12-14T00:35:37Z</updated>
-    <summary xml:lang="zh-CN">文章深入讨论了用属性测试与确定性模拟测试自动验证 AI 生成软件的方法，并分析了形式化验证与测试的取舍，具有可迁移的工程实践价值。
-原题：automatically verifying software via loops of agony</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讨论了用属性测试与确定性模拟测试自动验证 AI 生成软件的方法，并分析了形式化验证与测试的取舍，具有可迁移的工程实践价值。
-原题：automatically verifying software via loops of agony</content>
-    <author><name>Geoffrey Huntley</name><uri>https://ghuntley.com/</uri></author>
-    <category term="测试工程"/>
-    <category term="AI工程"/>
-    <category term="分布式系统"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>LLM 时代的 Go 贡献</title>
-    <link href="https://go.dev/blog/llm-era" rel="alternate" type="text/html"/>
-    <id>https://go.dev/blog/llm-era</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">Go 官方博客讨论 LLM 时代对 Go 语言贡献流程的影响，属于语言生态与 AI 工程交叉的实践性内容。
-原题：Go Contributions in the LLM Era</summary>
-    <content type="text" xml:lang="zh-CN">Go 官方博客讨论 LLM 时代对 Go 语言贡献流程的影响，属于语言生态与 AI 工程交叉的实践性内容。
-原题：Go Contributions in the LLM Era</content>
-    <author><name>Go Programming Language</name><uri>https://go.dev/blog/</uri></author>
-    <category term="Go"/>
-    <category term="AI工程"/>
-    <category term="软件工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>拆分、共享、压缩：vLLM 注意力后端如何在 AMD Radeon 上读取 KV Cache</title>
-    <link href="https://vllm.ai/blog/2026-12-14-radeon-attention" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-14-radeon-attention</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入剖析了 vLLM 在 AMD Radeon 上六种注意力后端的 KV Cache 读取策略，包含并行度分析、实测数据与压缩取舍，属于有迁移价值的性能工程内容。
-原题：Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon</summary>
-    <content type="text" xml:lang="zh-CN">文章深入剖析了 vLLM 在 AMD Radeon 上六种注意力后端的 KV Cache 读取策略，包含并行度分析、实测数据与压缩取舍，属于有迁移价值的性能工程内容。
-原题：Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="性能优化"/>
-    <category term="LLM"/>
-    <category term="AI工程"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Uber 如何将 150 万核与 750PB 数据湖迁移到云端</title>
-    <link href="https://www.uber.com/us/en/blog/uber-data-lake/" rel="alternate" type="text/html"/>
-    <id>https://www.uber.com/us/en/blog/uber-data-lake/</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
-原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</summary>
-    <content type="text" xml:lang="zh-CN">Uber 详细复盘了 750PB 数据湖与 150 万核计算从本地 Hadoop 迁移到 GCP 的混合架构设计，涵盖统一命名空间、选择性复制、元数据联邦与一致性机制等可迁移的工程取舍。
-原题：How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</content>
-    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
-    <category term="数据工程"/>
-    <category term="系统设计"/>
-    <category term="AWS"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>AI Agent 正在改变软件抽象的经济学吗？</title>
-    <link href="https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction" rel="alternate" type="text/html"/>
-    <id>https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章从 Shopify 弃用 React Native 与 DHH 演讲切入，系统分析抽象层在开发效率与运行时成本之间的经济权衡，并引用 Airbnb 案例，属于有深度的架构取舍讨论。
-原题：Are AI agents changing the economics of software abstraction?</summary>
-    <content type="text" xml:lang="zh-CN">文章从 Shopify 弃用 React Native 与 DHH 演讲切入，系统分析抽象层在开发效率与运行时成本之间的经济权衡，并引用 Airbnb 案例，属于有深度的架构取舍讨论。
-原题：Are AI agents changing the economics of software abstraction?</content>
-    <author><name>Thoughtbot</name><uri>https://robots.thoughtbot.com/</uri></author>
-    <category term="软件工程"/>
-    <category term="AI工程"/>
-    <category term="前端工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>trivago 的 Web 性能之旅，第三部分：在正确的地方渲染</title>
-    <link href="https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/" rel="alternate" type="text/html"/>
-    <id>https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细复盘了 trivago 三年 Web 性能优化实践，包含 Fresnel 移除、CSS 容器查询迁移、SEO 页面服务端渲染等具体取舍与真实用户指标数据，具备可迁移的工程经验。
-原题：The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</summary>
-    <content type="text" xml:lang="zh-CN">文章详细复盘了 trivago 三年 Web 性能优化实践，包含 Fresnel 移除、CSS 容器查询迁移、SEO 页面服务端渲染等具体取舍与真实用户指标数据，具备可迁移的工程经验。
-原题：The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</content>
-    <author><name>Trivago</name><uri>http://tech.trivago.com/</uri></author>
-    <category term="Web性能"/>
-    <category term="前端工程"/>
-    <category term="性能优化"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>在 Atlas 950 SuperPoD 上使用 vLLM Ascend 部署 DeepSeek-V4.1-Flash</title>
-    <link href="https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章给出了在 64 卡 Atlas 950 SuperPoD 上部署 DeepSeek-V4.1-Flash 的实测数据，并深入分析了宽专家并行、MoE 通信与注意力元数据优化、CPU 线程绑核等工程取舍，具备可迁移的性能调优细节。
-原题：Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</summary>
-    <content type="text" xml:lang="zh-CN">文章给出了在 64 卡 Atlas 950 SuperPoD 上部署 DeepSeek-V4.1-Flash 的实测数据，并深入分析了宽专家并行、MoE 通信与注意力元数据优化、CPU 线程绑核等工程取舍，具备可迁移的性能调优细节。
-原题：Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="性能优化"/>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>用流式处理和有界内存扩展 API 安全检测结果</title>
-    <link href="https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/" rel="alternate" type="text/html"/>
-    <id>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 API 安全检测流水线如何通过流式处理和有界内存设计，将峰值内存从近 1 GB 降至约 150 MB，并讨论了 gRPC 响应上限、组织活跃度检查等架构取舍，具有可迁移的工程经验。
-原题：Scaling API security findings with streaming and bounded memory</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 API 安全检测流水线如何通过流式处理和有界内存设计，将峰值内存从近 1 GB 降至约 150 MB，并讨论了 gRPC 响应上限、组织活跃度检查等架构取舍，具有可迁移的工程经验。
-原题：Scaling API security findings with streaming and bounded memory</content>
-    <author><name>Datadog Engineering</name><uri>https://www.datadoghq.com/blog/engineering/</uri></author>
-    <category term="系统设计"/>
-    <category term="性能优化"/>
-    <category term="安全"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

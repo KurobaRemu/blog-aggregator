@@ -4,9 +4,38 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-20T18:10:18Z</updated>
+  <updated>2026-12-21T08:27:19Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>Why Lyft lets domain experts, not just engineers, build its AI agents</title>
+    <link href="https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4" rel="alternate" type="text/html"/>
+    <id>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</id>
+    <published>2026-12-21T01:18:59Z</published>
+    <updated>2026-12-21T01:18:59Z</updated>
+    <summary xml:lang="en">Lyft engineers explain the platform design that lets domain experts safely build customer-facing AI agents, covering prompt review, a prompt linter, built-in guardrails, and scoring an agent&apos;s full sequence of steps rather than just its final answer.</summary>
+    <content type="text" xml:lang="en">Lyft engineers explain the platform design that lets domain experts safely build customer-facing AI agents, covering prompt review, a prompt linter, built-in guardrails, and scoring an agent&apos;s full sequence of steps rather than just its final answer.</content>
+    <author><name>Lyft Engineering</name><uri>https://eng.lyft.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Platform Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>yubikey-agent, Now with Post-Quantum SSH Keys</title>
+    <link href="https://words.filippo.io/yubikey-agent-pqc/" rel="alternate" type="text/html"/>
+    <id>https://words.filippo.io/yubikey-agent-pqc/</id>
+    <published>2026-12-21T01:06:38Z</published>
+    <updated>2026-12-21T01:06:38Z</updated>
+    <summary xml:lang="en">A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.</content>
+    <author><name>Filippo Valsorda</name><uri>https://blog.filippo.io/</uri></author>
+    <category term="Security"/>
+    <category term="Testing"/>
+    <category term="Auth &amp; Access"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Build an LLM RAG Chatbot With LangChain</title>
     <link href="https://realpython.com/build-llm-rag-chatbot-with-langchain/" rel="alternate" type="text/html"/>
@@ -581,6 +610,21 @@
     <category term="AI Engineering"/>
     <category term="API Design"/>
     <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
+    <link href="https://www.oceanbase.com/blog/datapilot-trace2skill" rel="alternate" type="text/html"/>
+    <id>https://www.oceanbase.com/blog/datapilot-trace2skill</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary xml:lang="en">It presents a detailed engineering design for distilling reusable query skills from execution traces, evidence-based rule repair, and controlled experiments comparing reuse versus re-query strategies, with concrete metrics and failure analyses.</summary>
+    <content type="text" xml:lang="en">It presents a detailed engineering design for distilling reusable query skills from execution traces, evidence-based rule repair, and controlled experiments comparing reuse versus re-query strategies, with concrete metrics and failure analyses.</content>
+    <author><name>OceanBase</name><uri>https://www.oceanbase.com/blog</uri></author>
+    <category term="AI Engineering"/>
+    <category term="AI Agent"/>
+    <category term="Databases"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -2806,187 +2850,6 @@
     <category term="Networking"/>
     <category term="Linux"/>
     <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Post-Quantum Cryptography on Apple Platforms</title>
-    <link href="https://nshipster.com/post-quantum-cryptography-on-apple-platforms" rel="alternate" type="text/html"/>
-    <id>https://nshipster.com/post-quantum-cryptography-on-apple-platforms</id>
-    <published>2026-12-14T08:00:00Z</published>
-    <updated>2026-12-14T08:00:00Z</updated>
-    <summary xml:lang="en">A detailed, hands-on look at how Apple&apos;s networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.</summary>
-    <content type="text" xml:lang="en">A detailed, hands-on look at how Apple&apos;s networking stack negotiates post-quantum key exchange, how to inspect it with URLSession and nscurl, and why key exchange migration comes first under harvest-now-decrypt-later threats.</content>
-    <author><name>NSHipster</name><uri>http://nshipster.com/</uri></author>
-    <category term="Security"/>
-    <category term="Networking"/>
-    <category term="iOS"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Comparing timezone-aware and naive datetimes in Python</title>
-    <link href="https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/" rel="alternate" type="text/html"/>
-    <id>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</id>
-    <published>2026-12-14T07:00:00Z</published>
-    <updated>2026-12-14T07:00:00Z</updated>
-    <summary xml:lang="en">A focused technical explanation of Python&apos;s datetime comparison semantics between naive and timezone-aware values, including DST fold handling.</summary>
-    <content type="text" xml:lang="en">A focused technical explanation of Python&apos;s datetime comparison semantics between naive and timezone-aware values, including DST fold handling.</content>
-    <author><name>Lerner Consulting Blog</name><uri>http://blog.lerner.co.il/</uri></author>
-    <category term="Python"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>rm -rf employment</title>
-    <link href="https://thedailywtf.com/articles/rm-rf-employment" rel="alternate" type="text/html"/>
-    <id>https://thedailywtf.com/articles/rm-rf-employment</id>
-    <published>2026-12-14T06:30:00Z</published>
-    <updated>2026-12-14T06:30:00Z</updated>
-    <summary xml:lang="en">A candid incident postmortem covering an accidental rm -rf of a codebase, botched backup restoration, and the permission and process failures behind it.</summary>
-    <content type="text" xml:lang="en">A candid incident postmortem covering an accidental rm -rf of a codebase, botched backup restoration, and the permission and process failures behind it.</content>
-    <author><name>The Daily WTF</name><uri>http://thedailywtf.com/</uri></author>
-    <category term="Incident Review"/>
-    <category term="SRE"/>
-    <category term="Linux"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Avent of TinyGo: compiler, build thyself</title>
-    <link href="https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting" rel="alternate" type="text/html"/>
-    <id>https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting</id>
-    <published>2026-12-14T05:25:30Z</published>
-    <updated>2026-12-14T05:25:30Z</updated>
-    <summary xml:lang="en">A concrete account of making the TinyGo compiler self-host, covering the cgo fixes and three-stage bootstrap verification that made it work.</summary>
-    <content type="text" xml:lang="en">A concrete account of making the TinyGo compiler self-host, covering the cgo fixes and three-stage bootstrap verification that made it work.</content>
-    <author><name>Dave Cheney</name><uri>https://dave.cheney.net/</uri></author>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Go"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>automatically verifying software via loops of agony</title>
-    <link href="https://ghuntley.com/agony/" rel="alternate" type="text/html"/>
-    <id>https://ghuntley.com/agony/</id>
-    <published>2026-12-14T00:35:37Z</published>
-    <updated>2026-12-14T00:35:37Z</updated>
-    <summary xml:lang="en">A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.</summary>
-    <content type="text" xml:lang="en">A substantive engineering discussion of property-based and deterministic simulation testing for automatically verifying AI-generated software, including the trade-offs between formal verification and falsification.</content>
-    <author><name>Geoffrey Huntley</name><uri>https://ghuntley.com/</uri></author>
-    <category term="Testing"/>
-    <category term="AI Engineering"/>
-    <category term="Distributed Systems"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Go Contributions in the LLM Era</title>
-    <link href="https://go.dev/blog/llm-era" rel="alternate" type="text/html"/>
-    <id>https://go.dev/blog/llm-era</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="en">An official Go blog post on how the LLM era is reshaping contribution workflows in the Go ecosystem, offering practical insight at the intersection of language tooling and AI engineering.</summary>
-    <content type="text" xml:lang="en">An official Go blog post on how the LLM era is reshaping contribution workflows in the Go ecosystem, offering practical insight at the intersection of language tooling and AI engineering.</content>
-    <author><name>Go Programming Language</name><uri>https://go.dev/blog/</uri></author>
-    <category term="Go"/>
-    <category term="AI Engineering"/>
-    <category term="Software Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon</title>
-    <link href="https://vllm.ai/blog/2026-12-14-radeon-attention" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-14-radeon-attention</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed performance engineering analysis of how vLLM&apos;s six Radeon attention backends split, share, and compress KV cache reads, backed by measured latency and memory trade-offs.</summary>
-    <content type="text" xml:lang="en">A detailed performance engineering analysis of how vLLM&apos;s six Radeon attention backends split, share, and compress KV cache reads, backed by measured latency and memory trade-offs.</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="Performance"/>
-    <category term="LLM"/>
-    <category term="AI Engineering"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</title>
-    <link href="https://www.uber.com/us/en/blog/uber-data-lake/" rel="alternate" type="text/html"/>
-    <id>https://www.uber.com/us/en/blog/uber-data-lake/</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="en">Uber&apos;s detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.</summary>
-    <content type="text" xml:lang="en">Uber&apos;s detailed account of migrating a 750 PB data lake and 1.5 million cores to GCP covers hybrid architecture, selective replication, federated metadata, and consistency tradeoffs that generalize to other large-scale migrations.</content>
-    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
-    <category term="Data Engineering"/>
-    <category term="System Design"/>
-    <category term="AWS"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Are AI agents changing the economics of software abstraction?</title>
-    <link href="https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction" rel="alternate" type="text/html"/>
-    <id>https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="en">A substantive analysis of how AI coding agents shift the trade-off between abstraction-driven developer productivity and runtime cost, grounded in Shopify&apos;s React Native move and Airbnb&apos;s experience.</summary>
-    <content type="text" xml:lang="en">A substantive analysis of how AI coding agents shift the trade-off between abstraction-driven developer productivity and runtime cost, grounded in Shopify&apos;s React Native move and Airbnb&apos;s experience.</content>
-    <author><name>Thoughtbot</name><uri>https://robots.thoughtbot.com/</uri></author>
-    <category term="Software Engineering"/>
-    <category term="AI Engineering"/>
-    <category term="Frontend"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</title>
-    <link href="https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/" rel="alternate" type="text/html"/>
-    <id>https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed, data-backed account of trivago&apos;s multi-year web performance work, covering the Fresnel-to-CSS-container-query migration and server-rendering SEO pages with real-user Core Web Vitals results.</summary>
-    <content type="text" xml:lang="en">A detailed, data-backed account of trivago&apos;s multi-year web performance work, covering the Fresnel-to-CSS-container-query migration and server-rendering SEO pages with real-user Core Web Vitals results.</content>
-    <author><name>Trivago</name><uri>http://tech.trivago.com/</uri></author>
-    <category term="Web Performance"/>
-    <category term="Frontend"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</title>
-    <link href="https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed performance study of serving DeepSeek-V4.1-Flash with vLLM Ascend on a 64-NPU SuperPoD, covering wide expert parallelism scaling, MoE and attention metadata optimizations, and CPU thread pinning with concrete measurements.</summary>
-    <content type="text" xml:lang="en">A detailed performance study of serving DeepSeek-V4.1-Flash with vLLM Ascend on a 64-NPU SuperPoD, covering wide expert parallelism scaling, MoE and attention metadata optimizations, and CPU thread pinning with concrete measurements.</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="Performance"/>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Scaling API security findings with streaming and bounded memory</title>
-    <link href="https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/" rel="alternate" type="text/html"/>
-    <id>https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of redesigning an API security findings pipeline around streaming and bounded state, cutting peak memory from nearly 1 GB to about 150 MB and explaining the trade-offs behind gRPC response limits and incremental processing.</content>
-    <author><name>Datadog Engineering</name><uri>https://www.datadoghq.com/blog/engineering/</uri></author>
-    <category term="System Design"/>
-    <category term="Performance"/>
-    <category term="Security"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>
