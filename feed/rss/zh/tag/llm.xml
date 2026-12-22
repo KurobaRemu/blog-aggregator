@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -65,6 +65,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>vLLM 上的 Muse Glimmer 1.5：从 DGX Spark 到数据中心</title>
+      <link>https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 vLLM 对 Muse Glimmer 1.5 的架构支持、DFlash2 投机解码的批大小自适应调度、NVFP4 到 MXFP4 的加载时转换以及多硬件部署配置，包含具体性能数据与工程取舍，属于有技术细节的 AI 工程实践。
+原题：Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>藏在权重之中：针对工具调用型 LLM Agent 的后门</title>
@@ -583,22 +598,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>LLM 设定告警阈值</title>
-      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
-      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过实测多个 LLM 为告警阈值做统计推断的过程，深入分析了重尾分布、样本量不足与推理偏差，对 SRE 告警设计和 AI 工程都有可迁移的洞见。
-原题：LLMs set alert thresholds</description>
-      <dc:creator>Chris (kqr)</dc:creator>
-      <category>SRE</category>
-      <category>LLM</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
     </item>
   </channel>
 </rss>

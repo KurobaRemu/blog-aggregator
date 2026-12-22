@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -37,6 +37,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+    </item>
+    <item>
+      <title>vLLM 上的 Muse Glimmer 1.5：从 DGX Spark 到数据中心</title>
+      <link>https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 vLLM 对 Muse Glimmer 1.5 的架构支持、DFlash2 投机解码的批大小自适应调度、NVFP4 到 MXFP4 的加载时转换以及多硬件部署配置，包含具体性能数据与工程取舍，属于有技术细节的 AI 工程实践。
+原题：Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>trivago 的 Web 性能之旅，第 4 部分：守住性能收益</title>
@@ -312,96 +327,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>在 DeepSeek-V4.1-Flash 上实现 NVIDIA GPU 与 Atlas 950 的零失配</title>
-      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了跨 NVIDIA GPU 与 Atlas 950 NPU 的 RL rollout/训练数值对齐问题，给出五类跨 ISA 漂移机制、逐层位级一致性验证与内存受限下的反向重算方案，属于有实质技术细节的工程实践。
-原题：Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>用 AI 编程 Agent 捕捉 Jetpack Compose 性能陷阱</title>
-      <link>https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 Jetpack Compose 中反向写入、组合期读取动画值等真实性能陷阱，并给出可迁移的修复思路与 AI Agent 辅助审查实践。
-原题：Catching Jetpack Compose performance gotchas with your AI coding agent</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>Phonon 更小了：开源三个 12 MB 到 22 MB 的文本转语音模型</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了三个超小规模 TTS 模型的参数规模、编解码器压缩、盲听评测与多设备推理性能，属于有具体技术细节的 AI 工程实践。
-原题：Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>自演化 Agent 能从 Langfuse trace 中学到什么？</title>
-      <link>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</link>
-      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了一个自演化 AI Agent 通过 Langfuse trace 定位浏览器 Agent 坐标错误、迭代修改指令与求解器并在多布局上验证的完整调试过程，具有可迁移的工程实践价值。
-原题：What can a self-evolving agent learn from Langfuse traces?</description>
-      <dc:creator>Langfuse</dc:creator>
-      <category>AI Agent</category>
-      <category>调试</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-    </item>
-    <item>
-      <title>当 Trace 把锅甩给 All-Reduce：在 vLLM 中用物理上界校验 Profiler</title>
-      <link>https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过 roofline 分析与控制实验，纠正了 profiler 将 all-reduce 误判为瓶颈的结论，定位到 HIP graph 捕获不完整与 CPU 争用导致的 host 侧停顿，并给出可迁移的性能诊断方法。
-原题：When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>性能优化</category>
-      <category>调试</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>生产级深度 Agent 背后的运行时</title>
-      <link>https://www.langchain.com/blog/runtime-behind-production-deep-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/runtime-behind-production-deep-agents</guid>
-      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
-      <description xml:lang="zh-CN">LangChain 官方博客深入讲解生产级 AI Agent 运行时架构，涵盖持久化执行、检查点、记忆分层、多租户与可观测性等工程取舍，技术细节充分。
-原题：The Runtime Behind Production Deep Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

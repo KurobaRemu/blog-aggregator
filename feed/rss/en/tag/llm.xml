@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/llm.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -61,6 +61,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter</title>
+      <link>https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It details vLLM&apos;s serving support for Muse Glimmer 1.5, including batch-size-adaptive DFlash2 speculative decoding, load-time NVFP4-to-MXFP4 conversion on AMD, and concrete throughput numbers across local and datacenter GPUs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>Hidden in the Weights: Backdoors Against Tool-Using LLM Agents</title>
@@ -543,21 +557,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>LLMs set alert thresholds</title>
-      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
-      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on study of how LLMs reason about alert thresholds, exposing heavy-tail statistics, small-sample uncertainty, and recurring reasoning failure modes relevant to both SRE and AI engineering.</description>
-      <dc:creator>Chris (kqr)</dc:creator>
-      <category>SRE</category>
-      <category>LLM</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
     </item>
   </channel>
 </rss>

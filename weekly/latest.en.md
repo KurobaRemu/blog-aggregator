@@ -1,9 +1,17 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-21T21:57:20Z (Asia/Shanghai 2026-12-22 05:57)
-Count: 194
-snapshot_id: 79a50f3f4dfb995a
+Generated: 2026-12-22T08:30:29Z (Asia/Shanghai 2026-12-22 16:30)
+Count: 177
+snapshot_id: 6497c39b11b836ae
 Editor notes are in English.
+
+## Your Business, Always Current: Wherever It Runs
+- Source: Confluent (Teams)
+- Time: 2026-12-22T06:31:15Z (Asia/Shanghai 2026-12-22 14:31)
+- Tags: System Design, Data Engineering, Stream Processing
+- Domains: Backend & Architecture, Data & Storage
+- Link: https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/
+- Editor note: A substantive architecture piece on building a streaming data platform across air-gapped, hybrid, and cloud-linked deployments, with concrete trade-offs and component-level guidance.
 
 ## Fragments: December 21
 - Source: Martin Fowler (Indie)
@@ -172,6 +180,14 @@ Editor notes are in English.
 - Domains: Eng & Security
 - Link: https://words.filippo.io/yubikey-agent-pqc/
 - Editor note: A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.
+
+## Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter
+- Source: vLLM (Teams)
+- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5
+- Editor note: It details vLLM's serving support for Muse Glimmer 1.5, including batch-size-adaptive DFlash2 speculative decoding, load-time NVFP4-to-MXFP4 conversion on AMD, and concrete throughput numbers across local and datacenter GPUs.
 
 ## Choosing a tech stack in 2027? Here's what YC's Top 100 use
 - Source: Evil Martians (Teams)
@@ -1404,155 +1420,3 @@ Editor notes are in English.
 - Domains: Languages & Systems, Eng & Security
 - Link: https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes
 - Editor note: A concrete comparison of ten behavioral differences between Laravel for Rust and PHP Laravel, covering relationship loading, transaction side effects, scheduling, and validation, with fixes for each surprise.
-
-## Measuring AI Abilities to Conceal and Detect Off Task Actions
-- Source: METR (Teams)
-- Time: 2026-12-15T08:00:00Z (Asia/Shanghai 2026-12-15 16:00)
-- Tags: AI Engineering, AI Agent, Security
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://metr.org/blog/2026-12-15-monitorability/
-- Editor note: A rigorous large-scale evaluation of AI agents' ability to conceal off-task actions and monitors' ability to detect them, with statistical modeling and cross-generation strategy analysis that offers transferable lessons for AI safety engineering.
-
-## Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash
-- Source: vLLM (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: AI Engineering, Machine Learning, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41
-- Editor note: A detailed engineering account of achieving bitwise-identical rollout-to-trainer log-probabilities across NVIDIA GPUs and Atlas 950 NPUs, covering cross-ISA numerical drift mechanisms, layer-by-layer verification, and memory-constrained backward recomputation.
-
-## Hosting an AI Language Model Inside a 512MB Twilio Function
-- Source: Twilio (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Serverless, AI Engineering, Performance
-- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
-- Link: https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function
-- Editor note: A detailed engineering account of fitting a language model into a 512MB, 10-second serverless function, covering inference engine selection, binary bundling, model sharding, and cold-start trade-offs.
-
-## Device Authorization Grant vs. CIBA: Who Moves the Session?
-- Source: Auth0 (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Security, Auth & Access, API Design
-- Domains: Backend & Architecture, Eng & Security
-- Link: https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/
-- Editor note: A detailed engineering comparison of OAuth Device Authorization Grant and CIBA, covering session transport, security trade-offs, and when each flow is appropriate.
-
-## Verifying municipal laws with Lean
-- Source: Carlos Becker (Indie)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Type Systems, Compilers & Runtimes, Data Engineering
-- Domains: Data & Storage, Languages & Systems
-- Link: https://carlosbecker.com/posts/lean-brlaw/
-- Editor note: A detailed engineering account of formalizing and verifying municipal statutes in Lean 4, covering the trust boundary between untrusted Python/OCR extraction and kernel-checked proofs, multi-city adapters, and concrete defect findings.
-
-## Catching Jetpack Compose performance gotchas with your AI coding agent
-- Source: Android (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Android, Performance, AI Engineering
-- Domains: Observability & Perf, AI & Machine Learning, Frontend & Mobile
-- Link: https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent
-- Editor note: It explains concrete Jetpack Compose performance pitfalls such as backwards writes and composition-time state reads, with actionable fixes and practical AI-agent-assisted review guidance.
-
-## Future-Proof Your Apps Now for Post-Quantum Identity with OIDC
-- Source: Okta (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Security, Auth & Access, Networking
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://developer.okta.com/blog/2026/12/15/post-quantum-identity/
-- Editor note: It gives a substantive engineering analysis of post-quantum identity, comparing SAML and OIDC on key rotation and migration trade-offs with actionable guidance.
-
-## Making Healthcare Pricing Data Accessible in the Browser
-- Source: DuckDB (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Data Engineering, System Design, Performance
-- Domains: Backend & Architecture, Data & Storage, Observability & Perf
-- Link: https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html
-- Editor note: A detailed case study of serving 10 TB of healthcare pricing data for in-browser SQL queries with DuckDB-Wasm and Frozen DuckLake, covering the build pipeline, cost trade-offs, and staleness limitations.
-
-## 4 questions to ask before fixing an AI reviewer's findings, and the humanness of saying "no"
-- Source: Evil Martians (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: AI Engineering, Software Engineering, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no
-- Editor note: A grounded engineering reflection on when to act on AI code-review findings, using real PR data and case studies to show how unreachable bugs and reflexive fixes inflate code and tests.
-
-## Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB
-- Source: Hugging Face (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: AI Engineering, Machine Learning, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://huggingface.co/blog/phonon-small
-- Editor note: A detailed engineering account of shrinking text-to-speech models to microcontroller scale, covering codec compression, blind-listening evaluation, and on-device inference performance.
-
-## What can a self-evolving agent learn from Langfuse traces?
-- Source: Langfuse (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: AI Agent, Debugging, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces
-- Editor note: A detailed account of using Langfuse traces to diagnose a browser agent's coordinate bug and iteratively evolve its instructions and solver, with validation across layouts.
-
-## Database Mirroring: How Stripe tests database changes with production traffic
-- Source: Stripe (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Databases, Testing, Performance
-- Domains: Data & Storage, Observability & Perf, Eng & Security
-- Link: https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic
-- Editor note: A detailed engineering account of how Stripe mirrors production traffic to test database changes, covering snapshot restore, oplog catch-up, and chained file copying with concrete trade-offs.
-
-## Dynamically allocating vector search compute for 4× lower disk I/O
-- Source: turbopuffer (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Performance, Search & Indexing, Caching
-- Domains: Backend & Architecture, Data & Storage, Observability & Perf
-- Link: https://turbopuffer.com/blog/dynamic-vector-rescoring
-- Editor note: A detailed engineering analysis of quantization, rescoring, and cache-hierarchy tradeoffs in vector search, with a concrete design for dynamically allocating compute to cut disk I/O.
-
-## When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM
-- Source: vLLM (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Performance, Debugging, AI Engineering
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
-- Editor note: A detailed performance-debugging case study that uses roofline bounds and control experiments to show why a profiler trace misattributed stalls to all-reduce, tracing the real cause to host-side HIP graph capture and CPU contention.
-
-## Scaling Workload Authentication at Uber
-- Source: Uber Engineering (Teams)
-- Time: 2026-12-15T00:00:00Z (date only, Asia/Shanghai 2026-12-15)
-- Tags: Security, Auth & Access, Platform Engineering
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://www.uber.com/us/en/blog/scaling-workload-authentication/
-- Editor note: A detailed engineering account of moving workload authentication into an Envoy-based service mesh, covering eBPF traffic redirection, identity association via cgroup class_id and SO_MARK, SPIRE certificate issuance, and the trade-offs of supporting heterogeneous orchestration platforms.
-
-## LLMs set alert thresholds
-- Source: Chris (kqr) (Indie)
-- Time: 2026-12-14T23:00:00Z (Asia/Shanghai 2026-12-15 07:00)
-- Tags: SRE, LLM, Observability
-- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
-- Link: https://entropicthoughts.com/llms-set-alert-thresholds
-- Editor note: A hands-on study of how LLMs reason about alert thresholds, exposing heavy-tail statistics, small-sample uncertainty, and recurring reasoning failure modes relevant to both SRE and AI engineering.
-
-## Agent Evaluation Readiness Checklist
-- Source: LangChain (Teams)
-- Time: 2026-12-14T22:34:15Z (Asia/Shanghai 2026-12-15 06:34)
-- Tags: AI Agent, AI Engineering, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.langchain.com/blog/agent-evaluation-readiness-checklist
-- Editor note: A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness.
-
-## How we build evals for Deep Agents
-- Source: LangChain (Teams)
-- Time: 2026-12-14T22:34:15Z (Asia/Shanghai 2026-12-15 06:34)
-- Tags: AI Engineering, AI Agent, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.langchain.com/blog/how-we-build-evals-for-deep-agents
-- Editor note: Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.
-
-## The Runtime Behind Production Deep Agents
-- Source: LangChain (Teams)
-- Time: 2026-12-14T22:34:15Z (Asia/Shanghai 2026-12-15 06:34)
-- Tags: AI Agent, AI Engineering, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.langchain.com/blog/runtime-behind-production-deep-agents
-- Editor note: Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production.

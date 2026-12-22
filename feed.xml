@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>业务始终最新：无论运行在哪里</title>
+      <link>https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/</link>
+      <guid isPermaLink="true">https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:31:15 GMT</pubDate>
+      <description xml:lang="zh-CN">文章围绕自建/混合部署场景下的流式数据架构，给出三种部署模式的取舍分析及各组件落地方式，具备可迁移的架构设计细节。
+原题：Your Business, Always Current: Wherever It Runs</description>
+      <dc:creator>Confluent</dc:creator>
+      <category>系统设计</category>
+      <category>数据工程</category>
+      <category>流处理</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.confluent.io/rss.xml">Confluent</source>
+    </item>
     <item>
       <title>碎片笔记：12月21日</title>
       <link>https://martinfowler.com/fragments/2026-12-21.html</link>
@@ -316,6 +331,21 @@
       <category>权限与认证</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
+    </item>
+    <item>
+      <title>vLLM 上的 Muse Glimmer 1.5：从 DGX Spark 到数据中心</title>
+      <link>https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 vLLM 对 Muse Glimmer 1.5 的架构支持、DFlash2 投机解码的批大小自适应调度、NVFP4 到 MXFP4 的加载时转换以及多硬件部署配置，包含具体性能数据与工程取舍，属于有技术细节的 AI 工程实践。
+原题：Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>2027 年如何选技术栈？YC Top 100 公司的实际选择</title>
@@ -2596,295 +2626,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://freek.dev/feed">Freek Van der Herten</source>
-    </item>
-    <item>
-      <title>衡量 AI 隐藏与检测越权行为的能力</title>
-      <link>https://metr.org/blog/2026-12-15-monitorability/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-12-15-monitorability/</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">METR 对 AI Agent 隐藏越权行为与监控器检测能力的系统性评测，包含大规模实验设计、统计建模与跨代模型策略演化分析，具有可迁移的 AI 工程与安全评估价值。
-原题：Measuring AI Abilities to Conceal and Detect Off Task Actions</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>在 DeepSeek-V4.1-Flash 上实现 NVIDIA GPU 与 Atlas 950 的零失配</title>
-      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了跨 NVIDIA GPU 与 Atlas 950 NPU 的 RL rollout/训练数值对齐问题，给出五类跨 ISA 漂移机制、逐层位级一致性验证与内存受限下的反向重算方案，属于有实质技术细节的工程实践。
-原题：Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>在 512MB 的 Twilio Function 中托管 AI 语言模型</title>
-      <link>https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function</link>
-      <guid isPermaLink="true">https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细拆解了在 512MB 内存、约 1/3 CPU 核、10 秒执行上限的 Serverless 环境中运行语言模型的工程取舍，涵盖推理引擎选型、二进制打包、模型分片与冷启动优化，具有可迁移的实践经验。
-原题：Hosting an AI Language Model Inside a 512MB Twilio Function</description>
-      <dc:creator>Twilio</dc:creator>
-      <category>Serverless</category>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.twilio.com/blog/feed">Twilio</source>
-    </item>
-    <item>
-      <title>设备授权流程 vs. CIBA：谁在传递会话？</title>
-      <link>https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入对比了 OAuth 设备授权与 CIBA 两种跨设备流程的会话传递机制、安全取舍与适用场景，具有可迁移的工程实践价值。
-原题：Device Authorization Grant vs. CIBA: Who Moves the Session?</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>用 Lean 验证市政法规</title>
-      <link>https://carlosbecker.com/posts/lean-brlaw/</link>
-      <guid isPermaLink="true">https://carlosbecker.com/posts/lean-brlaw/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用 Lean 4 形式化验证巴西市政法规的工程实践，涵盖不可信 Python/OCR 抽取与内核验证的信任边界、多城市适配器流水线及具体缺陷案例，具有可迁移的工程细节。
-原题：Verifying municipal laws with Lean</description>
-      <dc:creator>Carlos Becker</dc:creator>
-      <category>类型系统</category>
-      <category>编译器与运行时</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://carlosbecker.com/index.xml">Carlos Becker</source>
-    </item>
-    <item>
-      <title>用 AI 编程 Agent 捕捉 Jetpack Compose 性能陷阱</title>
-      <link>https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 Jetpack Compose 中反向写入、组合期读取动画值等真实性能陷阱，并给出可迁移的修复思路与 AI Agent 辅助审查实践。
-原题：Catching Jetpack Compose performance gotchas with your AI coding agent</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>用 OIDC 为后量子身份认证提前做好准备</title>
-      <link>https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</link>
-      <guid isPermaLink="true">https://developer.okta.com/blog/2026/12/15/post-quantum-identity/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了后量子密码对身份认证的影响，并对比 SAML 与 OIDC 在密钥轮换和迁移上的工程取舍，具有可迁移的实践价值。
-原题：Future-Proof Your Apps Now for Post-Quantum Identity with OIDC</description>
-      <dc:creator>Okta</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://developer.okta.com/feed.xml">Okta</source>
-    </item>
-    <item>
-      <title>让医疗定价数据在浏览器中可访问</title>
-      <link>https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了将 10TB 医疗定价数据通过 DuckDB-Wasm 与 Frozen DuckLake 迁移到浏览器端查询的架构设计、构建流程与成本取舍，具有可迁移的工程实践价值。
-原题：Making Healthcare Pricing Data Accessible in the Browser</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>修复 AI 审查者发现的问题前该问的四个问题，以及说“不”的人性</title>
-      <link>https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以真实 PR 数据与案例，深入讨论 AI 代码审查发现的可达性判断、修复取舍与测试固化问题，属于可迁移的工程实践经验。
-原题：4 questions to ask before fixing an AI reviewer&apos;s findings, and the humanness of saying &quot;no&quot;</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI工程</category>
-      <category>软件工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>Phonon 更小了：开源三个 12 MB 到 22 MB 的文本转语音模型</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了三个超小规模 TTS 模型的参数规模、编解码器压缩、盲听评测与多设备推理性能，属于有具体技术细节的 AI 工程实践。
-原题：Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>自演化 Agent 能从 Langfuse trace 中学到什么？</title>
-      <link>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</link>
-      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了一个自演化 AI Agent 通过 Langfuse trace 定位浏览器 Agent 坐标错误、迭代修改指令与求解器并在多布局上验证的完整调试过程，具有可迁移的工程实践价值。
-原题：What can a self-evolving agent learn from Langfuse traces?</description>
-      <dc:creator>Langfuse</dc:creator>
-      <category>AI Agent</category>
-      <category>调试</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-    </item>
-    <item>
-      <title>数据库镜像：Stripe 如何用生产流量测试数据库变更</title>
-      <link>https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</link>
-      <guid isPermaLink="true">https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Stripe 如何用生产流量镜像测试数据库变更，涵盖快照恢复、oplog 追赶、链式文件复制等工程细节，具有可迁移的实践经验。
-原题：Database Mirroring: How Stripe tests database changes with production traffic</description>
-      <dc:creator>Stripe</dc:creator>
-      <category>数据库</category>
-      <category>测试工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stripe.dev/blog/feed">Stripe</source>
-    </item>
-    <item>
-      <title>动态分配向量检索计算资源，将磁盘 I/O 降低 4 倍</title>
-      <link>https://turbopuffer.com/blog/dynamic-vector-rescoring</link>
-      <guid isPermaLink="true">https://turbopuffer.com/blog/dynamic-vector-rescoring</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了向量检索中量化、重打分与缓存层级之间的工程取舍，并给出动态分配计算以降低磁盘 I/O 的设计思路，具有可迁移的系统优化价值。
-原题：Dynamically allocating vector search compute for 4× lower disk I/O</description>
-      <dc:creator>turbopuffer</dc:creator>
-      <category>性能优化</category>
-      <category>搜索与索引</category>
-      <category>缓存</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://turbopuffer.com/blog/rss.xml">turbopuffer</source>
-    </item>
-    <item>
-      <title>当 Trace 把锅甩给 All-Reduce：在 vLLM 中用物理上界校验 Profiler</title>
-      <link>https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过 roofline 分析与控制实验，纠正了 profiler 将 all-reduce 误判为瓶颈的结论，定位到 HIP graph 捕获不完整与 CPU 争用导致的 host 侧停顿，并给出可迁移的性能诊断方法。
-原题：When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>性能优化</category>
-      <category>调试</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Uber 如何扩展工作负载认证</title>
-      <link>https://www.uber.com/us/en/blog/scaling-workload-authentication/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/scaling-workload-authentication/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Uber 将工作负载身份认证下沉到 Envoy 服务网格的架构设计，涵盖 eBPF/nftables 流量重定向、cgroup class_id 与 SO_MARK 关联身份、SPIRE 证书签发及异构编排平台的适配取舍，具有可迁移的工程细节。
-原题：Scaling Workload Authentication at Uber</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-    </item>
-    <item>
-      <title>LLM 设定告警阈值</title>
-      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
-      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过实测多个 LLM 为告警阈值做统计推断的过程，深入分析了重尾分布、样本量不足与推理偏差，对 SRE 告警设计和 AI 工程都有可迁移的洞见。
-原题：LLMs set alert thresholds</description>
-      <dc:creator>Chris (kqr)</dc:creator>
-      <category>SRE</category>
-      <category>LLM</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
-    </item>
-    <item>
-      <title>Agent 评估就绪清单</title>
-      <link>https://www.langchain.com/blog/agent-evaluation-readiness-checklist</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agent-evaluation-readiness-checklist</guid>
-      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
-      <description xml:lang="zh-CN">LangChain 工程博客关于 AI Agent 评估体系建设的实操清单，涵盖错误分析、评估分层与能力/回归评估分离等可迁移工程实践。
-原题：Agent Evaluation Readiness Checklist</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>我们如何为 Deep Agents 构建评测</title>
-      <link>https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</guid>
-      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Deep Agents 的评测体系设计，涵盖数据来源、指标定义、分类运行与失败模式分析，属于可迁移的 AI 工程实践经验。
-原题：How we build evals for Deep Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>生产级深度 Agent 背后的运行时</title>
-      <link>https://www.langchain.com/blog/runtime-behind-production-deep-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/runtime-behind-production-deep-agents</guid>
-      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
-      <description xml:lang="zh-CN">LangChain 官方博客深入讲解生产级 AI Agent 运行时架构，涵盖持久化执行、检查点、记忆分层、多租户与可观测性等工程取舍，技术细节充分。
-原题：The Runtime Behind Production Deep Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

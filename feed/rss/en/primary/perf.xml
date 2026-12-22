@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:57:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/perf.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -35,6 +35,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter</title>
+      <link>https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It details vLLM&apos;s serving support for Muse Glimmer 1.5, including batch-size-adaptive DFlash2 speculative decoding, load-time NVFP4-to-MXFP4 conversion on AMD, and concrete throughput numbers across local and datacenter GPUs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>The Web Performance Journey at trivago, Part 4: Defending the Gains</title>
@@ -292,90 +306,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash</title>
-      <link>https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of achieving bitwise-identical rollout-to-trainer log-probabilities across NVIDIA GPUs and Atlas 950 NPUs, covering cross-ISA numerical drift mechanisms, layer-by-layer verification, and memory-constrained backward recomputation.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Catching Jetpack Compose performance gotchas with your AI coding agent</title>
-      <link>https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains concrete Jetpack Compose performance pitfalls such as backwards writes and composition-time state reads, with actionable fixes and practical AI-agent-assisted review guidance.</description>
-      <dc:creator>Android</dc:creator>
-      <category>Android</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of shrinking text-to-speech models to microcontroller scale, covering codec compression, blind-listening evaluation, and on-device inference performance.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>What can a self-evolving agent learn from Langfuse traces?</title>
-      <link>https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</link>
-      <guid isPermaLink="true">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed account of using Langfuse traces to diagnose a browser agent&apos;s coordinate bug and iteratively evolve its instructions and solver, with validation across layouts.</description>
-      <dc:creator>Langfuse</dc:creator>
-      <category>AI Agent</category>
-      <category>Debugging</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-    </item>
-    <item>
-      <title>When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM</title>
-      <link>https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed performance-debugging case study that uses roofline bounds and control experiments to show why a profiler trace misattributed stalls to all-reduce, tracing the real cause to host-side HIP graph capture and CPU contention.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>Performance</category>
-      <category>Debugging</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>The Runtime Behind Production Deep Agents</title>
-      <link>https://www.langchain.com/blog/runtime-behind-production-deep-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/runtime-behind-production-deep-agents</guid>
-      <pubDate>Mon, 14 Dec 2026 22:34:15 GMT</pubDate>
-      <description xml:lang="en">Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

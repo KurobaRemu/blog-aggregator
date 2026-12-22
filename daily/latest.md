@@ -1,8 +1,17 @@
 # 工程博客聚合 · 日报 · 2026-12-22
 
-生成时间：2026-12-21T21:57:20Z（北京时间 2026-12-22 05:57）
-篇数：10
-snapshot_id：fa342aef9a1cb4bb
+生成时间：2026-12-22T08:30:29Z（北京时间 2026-12-22 16:30）
+篇数：11
+snapshot_id：5b138d03e831d1f3
+
+## 业务始终最新：无论运行在哪里
+- 来源：Confluent（公司团队）
+- 时间：2026-12-22T06:31:15Z（北京时间 2026-12-22 14:31）
+- 标签：系统设计, 数据工程, 流处理
+- 领域：后端与架构, 数据与存储
+- 链接：https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/
+- 原题：Your Business, Always Current: Wherever It Runs
+- 编辑理由：文章围绕自建/混合部署场景下的流式数据架构，给出三种部署模式的取舍分析及各组件落地方式，具备可迁移的架构设计细节。
 
 ## 碎片笔记：12月21日
 - 来源：Martin Fowler（个人博客）

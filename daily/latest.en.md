@@ -1,9 +1,17 @@
 # Engineering Blogs · Daily · 2026-12-22
 
-Generated: 2026-12-21T21:57:20Z (Asia/Shanghai 2026-12-22 05:57)
-Count: 10
-snapshot_id: fa342aef9a1cb4bb
+Generated: 2026-12-22T08:30:29Z (Asia/Shanghai 2026-12-22 16:30)
+Count: 11
+snapshot_id: 5b138d03e831d1f3
 Editor notes are in English.
+
+## Your Business, Always Current: Wherever It Runs
+- Source: Confluent (Teams)
+- Time: 2026-12-22T06:31:15Z (Asia/Shanghai 2026-12-22 14:31)
+- Tags: System Design, Data Engineering, Stream Processing
+- Domains: Backend & Architecture, Data & Storage
+- Link: https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/
+- Editor note: A substantive architecture piece on building a streaming data platform across air-gapped, hybrid, and cloud-linked deployments, with concrete trade-offs and component-level guidance.
 
 ## Fragments: December 21
 - Source: Martin Fowler (Indie)
