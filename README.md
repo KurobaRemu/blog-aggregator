@@ -4,7 +4,7 @@
 
 **在线站点**：[https://blog-aggregator.pages.dev/](https://blog-aggregator.pages.dev/)（[English](https://blog-aggregator.pages.dev/en/) · [订阅与 AI 接入](https://blog-aggregator.pages.dev/subscribe/) · [llms.txt](https://blog-aggregator.pages.dev/llms.txt)）
 
-面向人类读者与 AI Agent 的高信噪比工程博客聚合站。从 369 个公司工程团队与独立工程师/研究者博客持续抓取文章，经客观 LLM 降噪与标准化标签归类后，输出双语静态阅读站、多维度 RSS/Atom/JSON Feed，以及专为 AI Agent 设计的轻量摘要与增量游标接口。
+面向人类读者与 AI Agent 的高信噪比工程博客聚合站。从 370 个公司工程团队与独立工程师/研究者博客持续抓取文章，经客观 LLM 降噪与标准化标签归类后，输出双语静态阅读站、多维度 RSS/Atom/JSON Feed，以及专为 AI Agent 设计的轻量摘要与增量游标接口。
 
 ## 定位与解决的问题
 
@@ -19,9 +19,9 @@
 
 ## 当前覆盖
 
-- **369 个工程博客源**（配置于 `sources.toml`）：
-  - 按来源类型：**201 个公司工程团队**（`company`）+ **168 个独立工程师与研究者**（`individual`）。
-  - 按抓取方式：**356 个标准 RSS/Atom 源** + **13 个自定义解析器源**（覆盖 Uber、LinkedIn、Anthropic Engineering、Cursor、Thinking Machines Lab、Prime Intellect、Langfuse、METR、字节跳动技术团队、OceanBase、京东技术、百度智能云、小米 MiMo；其中 357 个源提供上游 RSS/Atom，12 个无上游 feed）。
+- **370 个工程博客源**（配置于 `sources.toml`）：
+  - 按来源类型：**202 个公司工程团队**（`company`）+ **168 个独立工程师与研究者**（`individual`）。
+  - 按抓取方式：**357 个标准 RSS/Atom 源** + **13 个自定义解析器源**（覆盖 Uber、LinkedIn、Anthropic Engineering、Cursor、Thinking Machines Lab、Prime Intellect、Langfuse、METR、字节跳动技术团队、OceanBase、京东技术、百度智能云、小米 MiMo；其中 358 个源提供上游 RSS/Atom，12 个无上游 feed）。
 - **每日两次自动更新**：每天北京时间 **10:00** 与 **22:00**（`02:00 / 14:00 UTC`）自动增量抓取、客观判定并重建站点。
 - **8 大领域 · 58 个标准标签**：
 
@@ -69,7 +69,7 @@
 | `/archive/daily/{YYYY-MM-DD}.{md,en.md,json}` | 北京时间日报历史归档，保留最近 90 天 |
 | `/archive/weekly/{YYYY-Www}.{md,en.md,json}` | 北京时间 ISO 周报历史归档，保留最近 26 周 |
 | `/digest/feeds.json` | 机器可读的完整订阅与归档清单 |
-| `/digest/sources.json` | 全部 369 个源的元数据（`kind`、`source_type`、主页、上游 RSS、来源页） |
+| `/digest/sources.json` | 全部 370 个源的元数据（`kind`、`source_type`、主页、上游 RSS、来源页） |
 | `/digest/taxonomy.json` | 8 大领域与 58 个标准标签的中英文词表与 slug |
 
 > **调用注意事项**
@@ -106,7 +106,7 @@
 项目采用**Python 数据管线 + Astro SSG / React Islands 静态前端**的两段式架构，无运行期后端服务：
 
 ```text
-sources.toml (369 源)
+sources.toml (370 源)
   │
   ▼  collect (src/blog_aggregator/collect.py, store.py)
 SQLite entries.db (entries + source_runs, 源级 excluded_categories 过滤)

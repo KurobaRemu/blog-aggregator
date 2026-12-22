@@ -280,6 +280,11 @@ HISTORY_SPECS: tuple[HistorySpec, ...] = (
         allow=r"^https://langfuse\.com/blog/[^/]+/?$",
         use_catalog_feed=False,
     ),
+    HistorySpec(
+        source_id="anriku",
+        sitemaps=("https://anriku.com/sitemap-index.xml",),
+        allow=r"^https://anriku\.com/en/patterns/[^/]+/?$",
+    ),
 )
 
 

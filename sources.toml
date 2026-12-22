@@ -3731,3 +3731,13 @@ link_date = false
 parser = "parse_langfuse"
 judge_backfill = true
 source_type = "company"
+
+[[sources]]
+id = "anriku"
+name = "Patterns - Anriku"
+kind = "feed"
+url = "https://anriku.com/en/patterns/feed.xml"
+link_base = "https://anriku.com/"
+link_date = false
+judge_backfill = true
+source_type = "company"

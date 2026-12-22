@@ -4,7 +4,7 @@
 
 **Live Site**: [https://blog-aggregator.pages.dev/en/](https://blog-aggregator.pages.dev/en/) ([中文](https://blog-aggregator.pages.dev/) · [Subscribe & AI](https://blog-aggregator.pages.dev/en/subscribe/) · [llms.txt](https://blog-aggregator.pages.dev/llms.txt))
 
-A high-signal engineering blog aggregator built for both human readers and AI Agents. It continuously collects articles from 369 company engineering blogs and independent engineers/researchers, applies objective LLM-based noise reduction and canonical tagging, and publishes a bilingual static reading site, multi-dimensional RSS/Atom/JSON feeds, and lightweight digests with incremental cursors tailored for AI Agents.
+A high-signal engineering blog aggregator built for both human readers and AI Agents. It continuously collects articles from 370 company engineering blogs and independent engineers/researchers, applies objective LLM-based noise reduction and canonical tagging, and publishes a bilingual static reading site, multi-dimensional RSS/Atom/JSON feeds, and lightweight digests with incremental cursors tailored for AI Agents.
 
 ## Positioning & Problem Solved
 
@@ -19,9 +19,9 @@ This project focuses strictly on **aggregation, objective noise reduction, and s
 
 ## Current Coverage
 
-- **369 engineering blog sources** (configured in `sources.toml`):
-  - By source type: **201 company engineering teams** (`company`) + **168 independent engineers & researchers** (`individual`).
-  - By ingestion method: **356 standard RSS/Atom feeds** + **13 custom-parser sources** (Uber, LinkedIn, Anthropic Engineering, Cursor, Thinking Machines Lab, Prime Intellect, Langfuse, METR, ByteDance Tech, OceanBase, JD Cloud Tech, Baidu AI Cloud, and Xiaomi MiMo; 357 sources expose an upstream RSS/Atom feed and 12 have no upstream feed).
+- **370 engineering blog sources** (configured in `sources.toml`):
+  - By source type: **202 company engineering teams** (`company`) + **168 independent engineers & researchers** (`individual`).
+  - By ingestion method: **357 standard RSS/Atom feeds** + **13 custom-parser sources** (Uber, LinkedIn, Anthropic Engineering, Cursor, Thinking Machines Lab, Prime Intellect, Langfuse, METR, ByteDance Tech, OceanBase, JD Cloud Tech, Baidu AI Cloud, and Xiaomi MiMo; 358 sources expose an upstream RSS/Atom feed and 12 have no upstream feed).
 - **Twice-daily automated updates**: Incrementally collects, judges, and rebuilds the site every day at **10:00 and 22:00 UTC+8** (`02:00 / 14:00 UTC`, `Asia/Shanghai`).
 - **8 domains · 58 canonical tags**:
 
@@ -69,7 +69,7 @@ All feeds and digests include **`keep` posts only**.
 | `/archive/daily/{YYYY-MM-DD}.{en.md,md,json}` | Daily archive partitioned by `Asia/Shanghai` date, retained for 90 days |
 | `/archive/weekly/{YYYY-Www}.{en.md,md,json}` | Weekly archive partitioned by `Asia/Shanghai` ISO week, retained for 26 weeks |
 | `/digest/feeds.json` | Machine-readable manifest of all feed, digest, and archive URLs |
-| `/digest/sources.json` | Metadata for all 369 sources (`kind`, `source_type`, homepage, upstream RSS, source page) |
+| `/digest/sources.json` | Metadata for all 370 sources (`kind`, `source_type`, homepage, upstream RSS, source page) |
 | `/digest/taxonomy.json` | Bilingual glossary and slugs for all 8 domains and 58 canonical tags |
 
 > **Integration Notes**
@@ -106,7 +106,7 @@ Visit [`/en/subscribe/`](https://blog-aggregator.pages.dev/en/subscribe/) (Chine
 The project uses a two-stage **Python data pipeline + Astro SSG / React Islands static frontend** architecture with no runtime backend:
 
 ```text
-sources.toml (369 sources)
+sources.toml (370 sources)
   │
   ▼  collect (src/blog_aggregator/collect.py, store.py)
 SQLite entries.db (entries + source_runs, source-level excluded_categories filtering)
