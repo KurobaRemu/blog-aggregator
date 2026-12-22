@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/sre.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Postgres 严格 overcommit 的经验教训</title>
+      <link>https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</guid>
+      <pubDate>Tue, 22 Dec 2026 16:34:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了在 Postgres 上启用严格内存 overcommit 后遇到的真实故障、排查过程与取舍，包含 Ruby 启动内存映射、pg_tokenizer 预加载导致 fork 失败等可迁移的工程经验。
+原题：Lessons From Strict Overcommit on Postgres</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Linux</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>用 Lakebase 让 Lakebase 更可靠</title>
       <link>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</link>

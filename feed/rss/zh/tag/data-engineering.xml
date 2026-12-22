@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -22,6 +22,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://www.confluent.io/rss.xml">Confluent</source>
+    </item>
+    <item>
+      <title>从电子表格到决策智能：用 DuckDB 构建 Ziran ADI</title>
+      <link>https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了以 DuckDB 为分析引擎、Python 处理机器学习、本地小模型负责解释的桌面分析应用架构，并给出因果发现统计预处理从数分钟降到数秒的性能对比，属于有取舍分析的可迁移工程实践。
+原题：From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>数据工程</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
     </item>
     <item>
       <title>构建实时广告实体图</title>
@@ -174,21 +190,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>使用 AI Agent 与技能在 BigQuery 中查询 Google Maps Platform 地理空间分析数据</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了基于 ADK 构建地理空间 AI Agent 的工程实现，涵盖技能封装、领域隔离 RAG、SQL 与多模态模型串联及空间可视化工具设计，具有可迁移的架构细节。
-原题：Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

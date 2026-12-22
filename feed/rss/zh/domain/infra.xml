@@ -5,9 +5,56 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
+      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
+      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在边缘节点用 eBPF 构建低延迟 UDP 洪水防护的工程实现与取舍，属于有技术细节的系统设计实践。
+原题：How we built UDP flood protection for Cloudflare Realtime</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>Postgres 严格 overcommit 的经验教训</title>
+      <link>https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</guid>
+      <pubDate>Tue, 22 Dec 2026 16:34:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了在 Postgres 上启用严格内存 overcommit 后遇到的真实故障、排查过程与取舍，包含 Ruby 启动内存映射、pg_tokenizer 预加载导致 fork 失败等可迁移的工程经验。
+原题：Lessons From Strict Overcommit on Postgres</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Linux</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>逃出 Lean 网页编辑器的沙箱</title>
+      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇真实的沙箱逃逸漏洞分析，详细说明了 Bubblewrap 缺少 --unshare-ipc 导致会话间 IPC 隔离失效的复现过程，并附带 Lean 运行时与工具链的多个缺陷，具有可迁移的安全审查价值。
+原题：Escaping the Lean web editor&apos;s sandbox</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>安全</category>
+      <category>Linux</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
     <item>
       <title>加速 Meta 向后量子密码学的迁移</title>
       <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>
@@ -426,52 +473,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>隔离、观测与控制 AI Agent</title>
-      <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Tue, 15 Dec 2026 18:05:53 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 详细介绍了在现有运行时中用 bubblewrap/seatbelt 隔离 AI Agent、通过 MITM 代理实施网络策略与身份管理的工程方案，并讨论了安全与开发者生产力的取舍及推广落地经验。
-原题：Isolating, observing and controlling AI agents</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>Snap 如何在 GKE 上用同样的 GPU 将强化学习训练提速 2.7 倍</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细剖析了推荐系统强化学习训练中的两个真实瓶颈（重复计算共享输入、Ray 调度 CPU 限流），并给出同节点 A/B 对照的量化收益，属于可迁移的性能优化实践。
-原题：How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>性能优化</category>
-      <category>Kubernetes</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>ClickHouse Managed Postgres 的自助式 AWS PrivateLink</title>
-      <link>https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres</guid>
-      <pubDate>Tue, 15 Dec 2026 12:46:21 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了自服务 AWS PrivateLink 的架构设计，包括按可用区部署 NLB、端点服务与主库故障切换联动、显式审批机制等工程取舍，具有可迁移的实践经验。
-原题：Self-service AWS PrivateLink for ClickHouse Managed Postgres</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>AWS</category>
-      <category>网络与协议</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,21 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>后量子数字签名</title>
+      <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:42:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章具体分析了后量子数字签名的工程取舍，包括签名体积膨胀、Zcash 采用哈希签名方案的动机及其长期局限，具有可迁移的密码工程参考价值。
+原题：Post-quantum digital signatures</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
     <item>
       <title>yubikey-agent 现已支持后量子 SSH 密钥</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
@@ -87,18 +99,6 @@
       <category>软件工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>控制 Laravel PHP 队列任务异常的上报方式</title>
-      <link>https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Tue, 15 Dec 2026 13:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Laravel 队列任务异常上报机制，包括回调执行时机、重试与失败判定、无限重试任务的陷阱及测试清理，具有可迁移的工程实践价值。
-原题：Control How Laravel PHP Reports Queue Job Exceptions</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
     </item>
   </channel>
 </rss>

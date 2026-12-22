@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我对所有 TLA+ 模型检查器开发者的挑战</title>
+      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
+      <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
+      <pubDate>Tue, 22 Dec 2026 17:07:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 TLA+ 模型检查器在正确性验证之外可扩展的语义特性，如细化映射、时序算子、实数与实时约束，属于有技术深度的形式化验证工程分析。
+原题：My challenge to everyone making TLA+ model checkers</description>
+      <dc:creator>Hillel Wayne</dc:creator>
+      <category>测试工程</category>
+      <category>编译器与运行时</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
+    </item>
+    <item>
+      <title>构建 The Spark：为 WebGPU 重建的可组合粒子系统</title>
+      <link>https://tympanus.net/codrops/2026/12/22/the-spark/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/22/the-spark/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:20:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于 WebGPU 与 TSL 重建粒子系统的工程实践，涵盖计算着色器模块化、共享粒子池与多发射器设计等可迁移的架构取舍。
+原题：Building The Spark: A Composable Particle System, Rebuilt for WebGPU</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>性能优化</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
     <item>
       <title>为你的 Laravel Rust 关注列表加上登录保护（第三部分）</title>
       <link>https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
@@ -291,60 +322,6 @@
       <category>编译器与运行时</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>将 GitHub 仓库保存到 Laravel Rust 关注列表（第二部分）</title>
-      <link>https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 Laravel Rust 为例，详细展示了从内存数组迁移到 SQLite 持久化、迁移与模型定义、表单校验、并发去重及所有权处理等具体工程细节，具有可迁移的实践价值。
-原题：Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Rust</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>理解 Python 命名空间包</title>
-      <link>https://realpython.com/courses/understanding-python-namespace-packages/</link>
-      <guid isPermaLink="true">https://realpython.com/courses/understanding-python-namespace-packages/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">该课程深入讲解 Python 命名空间包的导入机制、包组织与发布实践，包含可迁移的工程细节，适合管理相关包集合的开发者。
-原题：Understanding Python Namespace Packages</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python 中的 OrderedDict 与 dict：选对工具</title>
-      <link>https://realpython.com/python-ordereddict/</link>
-      <guid isPermaLink="true">https://realpython.com/python-ordereddict/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入对比了 OrderedDict 与 dict 的设计取舍、内存与性能差异及适用场景，并给出基于字典的队列实现，属于有技术细节的编程语言实践分析。
-原题：OrderedDict vs dict in Python: The Right Tool for the Job</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Laravel for Rust 保留了命名，但这 10 处行为发生了变化</title>
-      <link>https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</link>
-      <guid isPermaLink="true">https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</guid>
-      <pubDate>Tue, 15 Dec 2026 12:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体对比了 Laravel for Rust 与 PHP Laravel 在关系加载、事务副作用、调度和验证等十处行为差异，并给出修复方法，属于可迁移的实践经验。
-原题：Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

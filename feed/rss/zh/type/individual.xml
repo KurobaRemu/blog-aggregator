@@ -5,9 +5,51 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我对所有 TLA+ 模型检查器开发者的挑战</title>
+      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
+      <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
+      <pubDate>Tue, 22 Dec 2026 17:07:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 TLA+ 模型检查器在正确性验证之外可扩展的语义特性，如细化映射、时序算子、实数与实时约束，属于有技术深度的形式化验证工程分析。
+原题：My challenge to everyone making TLA+ model checkers</description>
+      <dc:creator>Hillel Wayne</dc:creator>
+      <category>测试工程</category>
+      <category>编译器与运行时</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
+    </item>
+    <item>
+      <title>后量子数字签名</title>
+      <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:42:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章具体分析了后量子数字签名的工程取舍，包括签名体积膨胀、Zcash 采用哈希签名方案的动机及其长期局限，具有可迁移的密码工程参考价值。
+原题：Post-quantum digital signatures</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>在 Emacs 中用 VC 进行时间旅行</title>
+      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
+      <pubDate>Mon, 21 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲解了如何用 Emacs 内置 VC 命令进行代码考古，包括跨文件追踪历史、处理版本边界错误等可迁移的调试技巧。
+原题：VC time travelling in Emacs</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>调试</category>
+      <category>Git</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
     <item>
       <title>碎片笔记：12月21日</title>
       <link>https://martinfowler.com/fragments/2026-12-21.html</link>
@@ -212,36 +254,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>碎片：12月15日</title>
-      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
-      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇关于 agentic engineering 的工程实践观察，涵盖 AI 集成的数据溯源、数据契约、系统组合与 build/buy 取舍，具有可迁移的架构讨论价值。
-原题：Fragments: December 15</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
-    </item>
-    <item>
-      <title>Laravel for Rust 保留了命名，但这 10 处行为发生了变化</title>
-      <link>https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</link>
-      <guid isPermaLink="true">https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</guid>
-      <pubDate>Tue, 15 Dec 2026 12:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体对比了 Laravel for Rust 与 PHP Laravel 在关系加载、事务副作用、调度和验证等十处行为差异，并给出修复方法，属于可迁移的实践经验。
-原题：Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

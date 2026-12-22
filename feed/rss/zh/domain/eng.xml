@@ -5,9 +5,143 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
+      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
+      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在边缘节点用 eBPF 构建低延迟 UDP 洪水防护的工程实现与取舍，属于有技术细节的系统设计实践。
+原题：How we built UDP flood protection for Cloudflare Realtime</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>一线经验：防御 AI 驱动的网络攻击</title>
+      <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</guid>
+      <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
+      <description xml:lang="zh-CN">基于真实入侵事件的攻击链复盘，详细展示了 AI Agent 如何利用错误信息迭代绕过防护，并给出非生产环境与业务逻辑漏洞的防御要点，具备可迁移的工程价值。
+原题：Lessons from the front lines: Defending against AI-powered cyber attacks</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>AI Agent</category>
+      <category>事故复盘</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>我对所有 TLA+ 模型检查器开发者的挑战</title>
+      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
+      <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
+      <pubDate>Tue, 22 Dec 2026 17:07:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 TLA+ 模型检查器在正确性验证之外可扩展的语义特性，如细化映射、时序算子、实数与实时约束，属于有技术深度的形式化验证工程分析。
+原题：My challenge to everyone making TLA+ model checkers</description>
+      <dc:creator>Hillel Wayne</dc:creator>
+      <category>测试工程</category>
+      <category>编译器与运行时</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
+    </item>
+    <item>
+      <title>为 AI Agent 带来实时安全监督</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Google DeepMind 面向自主 AI Agent 的执行时安全监督机制，说明了规则与选择性 AI 推理混合的架构取舍、提示注入攻击的防护思路以及线上部署与第三方评测数据，属于有技术细节的 AI 工程安全实践。
+原题：Bringing real-time security oversight to AI agents</description>
+      <dc:creator>Google DeepMind</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>使用 Laravel Rust 发送 GitHub 发布提醒（第 4 部分）</title>
+      <link>https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇有具体实现细节的工程教程，展示了在 Laravel Rust 中通过迁移记录已见版本、复用 GitHub 查询、发送通知并用命令定时检查发布更新的完整设计。
+原题：Send GitHub Release Alerts with Laravel Rust (Part 4)</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>数据库</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>后量子数字签名</title>
+      <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:42:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章具体分析了后量子数字签名的工程取舍，包括签名体积膨胀、Zcash 采用哈希签名方案的动机及其长期局限，具有可迁移的密码工程参考价值。
+原题：Post-quantum digital signatures</description>
+      <dc:creator>John D. Cook</dc:creator>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
+    </item>
+    <item>
+      <title>逃出 Lean 网页编辑器的沙箱</title>
+      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇真实的沙箱逃逸漏洞分析，详细说明了 Bubblewrap 缺少 --unshare-ipc 导致会话间 IPC 隔离失效的复现过程，并附带 Lean 运行时与工具链的多个缺陷，具有可迁移的安全审查价值。
+原题：Escaping the Lean web editor&apos;s sandbox</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>安全</category>
+      <category>Linux</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>对 Anthropic Agent 控制与监控系统的独立评估</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一份针对 AI Agent 控制与监控系统的独立安全评估，包含威胁模型、攻击路径与监控失效分析，具有可迁移的 AI 工程安全细节。
+原题：Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>在 Emacs 中用 VC 进行时间旅行</title>
+      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
+      <pubDate>Mon, 21 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲解了如何用 Emacs 内置 VC 命令进行代码考古，包括跨文件追踪历史、处理版本边界错误等可迁移的调试技巧。
+原题：VC time travelling in Emacs</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>调试</category>
+      <category>Git</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
     <item>
       <title>碎片笔记：12月21日</title>
       <link>https://martinfowler.com/fragments/2026-12-21.html</link>
@@ -724,109 +858,6 @@
       <category>测试工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-    </item>
-    <item>
-      <title>隔离、观测与控制 AI Agent</title>
-      <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Tue, 15 Dec 2026 18:05:53 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 详细介绍了在现有运行时中用 bubblewrap/seatbelt 隔离 AI Agent、通过 MITM 代理实施网络策略与身份管理的工程方案，并讨论了安全与开发者生产力的取舍及推广落地经验。
-原题：Isolating, observing and controlling AI agents</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>一个合成器、一个时间轴编辑器和一个单人 CMS：Orchestrated 背后的定制工具</title>
-      <link>https://tympanus.net/codrops/2026/12/15/orchestrated/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/15/orchestrated/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:20:58 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细讲述了一位动效设计师如何用 AI 辅助自建合成器、时间轴编辑器和无数据库 CMS 等定制工具，并分享了 WebGL 光照烘焙、参数导出回写等具体工程取舍，具有可迁移的实践经验。
-原题：A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI工程</category>
-      <category>前端工程</category>
-      <category>构建与工具链</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>碎片：12月15日</title>
-      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
-      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇关于 agentic engineering 的工程实践观察，涵盖 AI 集成的数据溯源、数据契约、系统组合与 build/buy 取舍，具有可迁移的架构讨论价值。
-原题：Fragments: December 15</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
-    </item>
-    <item>
-      <title>从 Lean 到日常 QA：面向技术文档的形式化方法</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了如何用 Z3 约束求解器与 LLM 结合自动检查技术文档中的逻辑矛盾，包含 SMT 求解原理、CDCL 冲突学习机制和可运行的 Python 示例，属于可迁移的工程实践。
-原题：From Lean to everyday QA: Formal methods for technical docs</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>测试工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>理解 Python 命名空间包</title>
-      <link>https://realpython.com/courses/understanding-python-namespace-packages/</link>
-      <guid isPermaLink="true">https://realpython.com/courses/understanding-python-namespace-packages/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">该课程深入讲解 Python 命名空间包的导入机制、包组织与发布实践，包含可迁移的工程细节，适合管理相关包集合的开发者。
-原题：Understanding Python Namespace Packages</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>控制 Laravel PHP 队列任务异常的上报方式</title>
-      <link>https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Tue, 15 Dec 2026 13:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Laravel 队列任务异常上报机制，包括回调执行时机、重试与失败判定、无限重试任务的陷阱及测试清理，具有可迁移的工程实践价值。
-原题：Control How Laravel PHP Reports Queue Job Exceptions</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>Laravel for Rust 保留了命名，但这 10 处行为发生了变化</title>
-      <link>https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</link>
-      <guid isPermaLink="true">https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes</guid>
-      <pubDate>Tue, 15 Dec 2026 12:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体对比了 Laravel for Rust 与 PHP Laravel 在关系加载、事务副作用、调度和验证等十处行为差异，并给出修复方法，属于可迁移的实践经验。
-原题：Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes</description>
-      <dc:creator>Freek Van der Herten</dc:creator>
-      <category>Rust</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://freek.dev/feed">Freek Van der Herten</source>
     </item>
   </channel>
 </rss>

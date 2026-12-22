@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -21,6 +21,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://www.confluent.io/rss.xml">Confluent</source>
+    </item>
+    <item>
+      <title>From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</title>
+      <link>https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A concrete architecture case study showing how DuckDB, Python, and local small language models are split by responsibility, with a reported minutes-to-seconds speedup in causal-discovery preprocessing.</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>Data Engineering</category>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
     </item>
     <item>
       <title>Building a Real-Time Ads Entity Graph</title>
@@ -163,20 +178,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of building geospatial AI agents with ADK, covering skill packaging, domain-isolated RAG, SQL-to-multimodal chaining, and spatial visualization tooling.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,69 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Postgres 严格 overcommit 的经验教训</title>
+      <link>https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</guid>
+      <pubDate>Tue, 22 Dec 2026 16:34:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了在 Postgres 上启用严格内存 overcommit 后遇到的真实故障、排查过程与取舍，包含 Ruby 启动内存映射、pg_tokenizer 预加载导致 fork 失败等可迁移的工程经验。
+原题：Lessons From Strict Overcommit on Postgres</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Linux</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>使用 Laravel Rust 发送 GitHub 发布提醒（第 4 部分）</title>
+      <link>https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一篇有具体实现细节的工程教程，展示了在 Laravel Rust 中通过迁移记录已见版本、复用 GitHub 查询、发送通知并用命令定时检查发布更新的完整设计。
+原题：Send GitHub Release Alerts with Laravel Rust (Part 4)</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>数据库</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>从电子表格到决策智能：用 DuckDB 构建 Ziran ADI</title>
+      <link>https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了以 DuckDB 为分析引擎、Python 处理机器学习、本地小模型负责解释的桌面分析应用架构，并给出因果发现统计预处理从数分钟降到数秒的性能对比，属于有取舍分析的可迁移工程实践。
+原题：From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>数据工程</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>双向匹配：用强化学习协同演化生成式检索器</title>
+      <link>https://machinelearning.apple.com/research/co-evolving-generative-retriever</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/co-evolving-generative-retriever</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该论文提出用强化学习协同训练查询侧与物品侧的生成式检索器，并给出两阶段训练流程、反事实边际奖励设计与多基线对比结果，属于有深入技术细节的 AI 工程研究。
+原题：It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>搜索与索引</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
     <item>
       <title>chmig：迁移那些无法迁移的数据库</title>
       <link>https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</link>
@@ -217,50 +277,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>EOS 如何为现场服务构建 AI Agent</title>
-      <link>https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-eos-built-ai-agent-field-service</guid>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 EOS 如何构建面向现场服务的 AI Agent，涵盖多源数据治理、混合检索与重排序、零件号校验及引用溯源等工程细节，并给出可迁移的实践经验。
-原题：How EOS built an AI agent for field service</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>搜索与索引</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>使用 AI Agent 与技能在 BigQuery 中查询 Google Maps Platform 地理空间分析数据</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了基于 ADK 构建地理空间 AI Agent 的工程实现，涵盖技能封装、领域隔离 RAG、SQL 与多模态模型串联及空间可视化工具设计，具有可迁移的架构细节。
-原题：Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>将 GitHub 仓库保存到 Laravel Rust 关注列表（第二部分）</title>
-      <link>https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 Laravel Rust 为例，详细展示了从内存数组迁移到 SQLite 持久化、迁移与模型定义、表单校验、并发去重及所有权处理等具体工程细节，具有可迁移的实践价值。
-原题：Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Rust</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
     </item>
   </channel>
 </rss>

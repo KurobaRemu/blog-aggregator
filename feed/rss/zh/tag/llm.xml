@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>如果你的数据分析 Agent 能在请求之间学习会怎样？</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 GitHub 内部数据分析 Agent 的两条自动学习闭环：从查询历史构建可检索查询库、从会话日志中提炼失败模式并自动提 PR，包含过滤、指纹归一化、质量评分与离线评测等工程细节，属于有取舍分析的 AI 工程实践。
+原题：What if your data analytics agent can learn in between requests?</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>Google Shopping 中无需嵌入的主题发现</title>
+      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+      <guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:57:40 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Google Shopping 用 LLM 在离散文本域做主题发现、替代向量嵌入聚类的架构设计，并讨论了差分隐私下的效用取舍，具备可迁移的工程细节。
+原题：Embedding-free topic discovery in Google Shopping</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>Tokenomics：你正在运行的模型很可能是错的</title>
+      <link>https://auth0.com/blog/tokenomics/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/tokenomics/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合 Auth0 的实际实践，深入讨论了 AI 编码代理的模型路由与上下文成本控制，并给出可落地的 hook 机制与取舍分析。
+原题：Tokenomics: The Model You Are Running Is Probably the Wrong One</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
+    <item>
+      <title>双向匹配：用强化学习协同演化生成式检索器</title>
+      <link>https://machinelearning.apple.com/research/co-evolving-generative-retriever</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/co-evolving-generative-retriever</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">该论文提出用强化学习协同训练查询侧与物品侧的生成式检索器，并给出两阶段训练流程、反事实边际奖励设计与多基线对比结果，属于有深入技术细节的 AI 工程研究。
+原题：It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</description>
+      <dc:creator>Apple Machine Learning Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>搜索与索引</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
+    </item>
     <item>
       <title>LLM 后训练中的极端稀疏监督</title>
       <link>https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training</link>
@@ -540,64 +597,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>推出 IDecisionClient（实验性）：在 .NET 中让 AI 模型做决策</title>
-      <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="zh-CN">介绍 .NET 中决策模型抽象 IDecisionClient 的设计与用法，包含概率化决策、本地模型运行、拒答处理及工具调用等工程细节，具有可迁移的 AI 工程实践价值。
-原题：Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
-    </item>
-    <item>
-      <title>NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力</title>
-      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了将表格基础模型编码器与 LLM 结合的多模态架构、投影器与 LoRA 训练方式、合成对齐语料构建及上下文窗口压缩等工程细节，具有可迁移的设计取舍价值。
-原题：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>使用语义缓存优化 token 用量</title>
-      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章解释了语义缓存的原理、参考架构与基准测试结果，包含向量相似度匹配、缓存命中率与 token 节省等可迁移的工程细节，而非单纯的产品部署教程。
-原题：Optimizing token usage with semantic caching</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>缓存</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusion 如何在编码 Agent 任务中节省能耗</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于 Terminal-Bench 4.1 的 330 次尝试，拆解了多模型编排（cascade）在 token 用量、缓存输入与输出分布上的差异，并给出能耗估算方法与误差范围，属于有可迁移细节的 AI 工程效率分析。
-原题：How GitHub Copilot Fusion can save energy on coding agent tasks</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
     </item>
   </channel>
 </rss>

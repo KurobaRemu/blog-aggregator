@@ -5,9 +5,57 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
+      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
+      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了在边缘节点用 eBPF 构建低延迟 UDP 洪水防护的工程实现与取舍，属于有技术细节的系统设计实践。
+原题：How we built UDP flood protection for Cloudflare Realtime</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>网络与协议</category>
+      <category>安全</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
+    <item>
+      <title>构建 The Spark：为 WebGPU 重建的可组合粒子系统</title>
+      <link>https://tympanus.net/codrops/2026/12/22/the-spark/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/22/the-spark/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:20:18 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于 WebGPU 与 TSL 重建粒子系统的工程实践，涵盖计算着色器模块化、共享粒子池与多发射器设计等可迁移的架构取舍。
+原题：Building The Spark: A Composable Particle System, Rebuilt for WebGPU</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>性能优化</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>从电子表格到决策智能：用 DuckDB 构建 Ziran ADI</title>
+      <link>https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了以 DuckDB 为分析引擎、Python 处理机器学习、本地小模型负责解释的桌面分析应用架构，并给出因果发现统计预处理从数分钟降到数秒的性能对比，属于有取舍分析的可迁移工程实践。
+原题：From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>数据工程</category>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
     <item>
       <title>借助 DFlash2 草稿模型，笔记本和手机上的 LFM3 最高提速 4.5 倍</title>
       <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
@@ -469,52 +517,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>ClickHouse Cloud 的水平自动扩缩容：以更少的步骤跟随需求</title>
-      <link>https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</guid>
-      <pubDate>Tue, 15 Dec 2026 18:59:43 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 ClickHouse Cloud 水平自动扩缩容的设计取舍、扩缩容时延对比、基于多信号与双窗口的副本数决策算法，以及连接复用导致新副本空闲的工程问题，具备可迁移的实践经验。
-原题：Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>容量与高可用</category>
-      <category>分布式系统</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Snap 如何在 GKE 上用同样的 GPU 将强化学习训练提速 2.7 倍</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细剖析了推荐系统强化学习训练中的两个真实瓶颈（重复计算共享输入、Ray 调度 CPU 限流），并给出同节点 A/B 对照的量化收益，属于可迁移的性能优化实践。
-原题：How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>性能优化</category>
-      <category>Kubernetes</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Ash 在 8 GB Jetson 上驱动真实机械臂，技能来自仿真学习</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了在 8 GB Jetson 上部署 1.51B 参数机器人策略模型的工程实践，涵盖 MuJoCo 数字孪生、脚本专家数据生成、Cosmos 重渲染与延迟/显存基准对比，具备可迁移的 AI 工程细节。
-原题：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>

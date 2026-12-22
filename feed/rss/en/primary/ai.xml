@@ -5,9 +5,76 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What if your data analytics agent can learn in between requests?</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of two automated learning loops for an in-house analytics agent, covering query fingerprinting, quality scoring, failure-pattern mining, and offline evaluation with measured accuracy gains.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>Embedding-free topic discovery in Google Shopping</title>
+      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+      <guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:57:40 GMT</pubDate>
+      <description xml:lang="en">It details an embedding-free, LLM-driven topic discovery architecture with differential privacy trade-offs, offering transferable engineering insight into intent modeling at scale.</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>Bringing real-time security oversight to AI agents</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+      <description xml:lang="en">It describes a hybrid execution-time security oversight design for autonomous AI agents, with concrete architecture trade-offs, prompt-injection defenses, and live deployment and third-party evaluation results.</description>
+      <dc:creator>Google DeepMind</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">An independent security assessment of AI agent control and monitoring systems, with concrete threat models, attack paths, and analysis of where blocking classifiers and async monitoring fail.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>Tokenomics: The Model You Are Running Is Probably the Wrong One</title>
+      <link>https://auth0.com/blog/tokenomics/</link>
+      <guid isPermaLink="true">https://auth0.com/blog/tokenomics/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical engineering account of model routing and context-cost control for AI coding agents, with concrete hook-based enforcement and trade-off analysis.</description>
+      <dc:creator>Auth0</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
+    </item>
     <item>
       <title>Fragments: December 21</title>
       <link>https://martinfowler.com/fragments/2026-12-21.html</link>
@@ -591,87 +658,6 @@
       <category>Testing</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-    </item>
-    <item>
-      <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
-      <description xml:lang="en">It details a multimodal architecture that couples a tabular foundation model encoder with an LLM, covering projector design, LoRA training, synthetic alignment data, and context-window compression trade-offs.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed analysis of how multi-model orchestration in Copilot Fusion cuts token usage and estimated energy per coding-agent attempt, with explicit methodology, token breakdowns, and uncertainty ranges.</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated</title>
-      <link>https://tympanus.net/codrops/2026/12/15/orchestrated/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/15/orchestrated/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:20:58 GMT</pubDate>
-      <description xml:lang="en">A detailed case study of a solo motion designer building custom in-house tools—a synth, timeline editor, and file-based CMS—with concrete WebGL baking and parameter-export workflows that offer transferable lessons.</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI Engineering</category>
-      <category>Frontend</category>
-      <category>Build &amp; Tooling</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
-      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
-      <description xml:lang="en">A detailed technical account of RAD-TFM, covering systematic weakness discovery, adaptive synthetic data generation, and domain adaptation for tabular foundation models.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Machine Learning</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>From Lean to everyday QA: Formal methods for technical docs</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of pairing an SMT solver with an LLM to catch logical contradictions in technical documentation, complete with solver internals and runnable examples.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Making the web agent-native with WebMCP</title>
-      <link>https://vercel.com/blog/making-the-web-agent-native-with-webmcp</link>
-      <guid isPermaLink="true">https://vercel.com/blog/making-the-web-agent-native-with-webmcp</guid>
-      <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering look at WebMCP&apos;s design trade-offs versus MCP, its benchmark results, and browser support status for agent-native web pages.</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://vercel.com/atom">Vercel</source>
     </item>
   </channel>
 </rss>

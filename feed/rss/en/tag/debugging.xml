@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Escaping the Lean web editor&apos;s sandbox</title>
+      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description xml:lang="en">A concrete sandbox-escape writeup showing how a missing --unshare-ipc flag in Bubblewrap let Lean web editor sessions read each other&apos;s System V message queues, plus related runtime and tooling bugs worth reviewing.</description>
+      <dc:creator>Trail of Bits</dc:creator>
+      <category>Security</category>
+      <category>Linux</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>VC time travelling in Emacs</title>
+      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
+      <pubDate>Mon, 21 Dec 2026 23:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical walkthrough of using Emacs built-in VC commands for code archaeology, including cross-file history tracking and handling revision-boundary errors.</description>
+      <dc:creator>Chris (kqr)</dc:creator>
+      <category>Debugging</category>
+      <category>Git</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
+    </item>
     <item>
       <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
       <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>

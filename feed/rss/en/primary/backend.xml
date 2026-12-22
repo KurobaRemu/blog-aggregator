@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -608,78 +608,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps</title>
-      <link>https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</guid>
-      <pubDate>Tue, 15 Dec 2026 18:59:43 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of ClickHouse Cloud&apos;s horizontal autoscaling design, including scale-out versus scale-up latency trade-offs, the multi-signal two-window replica-count algorithm, and the connection-reuse pitfall that leaves new replicas idle.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Capacity &amp; HA</category>
-      <category>Distributed Systems</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>How Netflix Sees Inside GenAI Requests</title>
-      <link>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Tue, 15 Dec 2026 18:05:43 GMT</pubDate>
-      <description xml:lang="en">Netflix details the architecture trade-offs behind capturing GenAI request and response payloads at the Envoy proxy layer, covering multimodal payload sizes, streaming response assembly, and the move from on-host capture to a dedicated logging cluster.</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>Observability</category>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</title>
-      <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="en">Introduces the experimental IDecisionClient abstraction for probability-based decision models in .NET, with practical guidance on local models, abstention handling, and tool integration.</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>API Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
-    </item>
-    <item>
-      <title>Optimizing token usage with semantic caching</title>
-      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains how semantic caching works, outlines a reference architecture, and reports benchmark results on latency, hit rate, and token savings, offering transferable engineering detail beyond a basic product tutorial.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Caching</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Fragments: December 15</title>
-      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
-      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
-      <description xml:lang="en">A substantive set of practitioner notes on agentic engineering, covering data provenance, data contracts, integration design, and build-versus-buy trade-offs in enterprise systems.</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
     </item>
   </channel>
 </rss>

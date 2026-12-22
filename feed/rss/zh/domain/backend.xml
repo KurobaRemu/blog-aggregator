@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/backend.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -650,83 +650,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>ClickHouse Cloud 的水平自动扩缩容：以更少的步骤跟随需求</title>
-      <link>https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud</guid>
-      <pubDate>Tue, 15 Dec 2026 18:59:43 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 ClickHouse Cloud 水平自动扩缩容的设计取舍、扩缩容时延对比、基于多信号与双窗口的副本数决策算法，以及连接复用导致新副本空闲的工程问题，具备可迁移的实践经验。
-原题：Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>容量与高可用</category>
-      <category>分布式系统</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Netflix 如何洞察 GenAI 请求内部</title>
-      <link>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Tue, 15 Dec 2026 18:05:43 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 详细介绍了 GenAI 请求捕获管线的架构取舍：为何在 Envoy 代理层做统一观测点、如何应对多模态大负载与流式响应，以及从主机内捕获迁移到专用日志集群的演进，具备可迁移的工程经验。
-原题：How Netflix Sees Inside GenAI Requests</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>可观测性</category>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>推出 IDecisionClient（实验性）：在 .NET 中让 AI 模型做决策</title>
-      <link>https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="zh-CN">介绍 .NET 中决策模型抽象 IDecisionClient 的设计与用法，包含概率化决策、本地模型运行、拒答处理及工具调用等工程细节，具有可迁移的 AI 工程实践价值。
-原题：Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</description>
-      <dc:creator>.NET</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
-    </item>
-    <item>
-      <title>使用语义缓存优化 token 用量</title>
-      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章解释了语义缓存的原理、参考架构与基准测试结果，包含向量相似度匹配、缓存命中率与 token 节省等可迁移的工程细节，而非单纯的产品部署教程。
-原题：Optimizing token usage with semantic caching</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>缓存</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>碎片：12月15日</title>
-      <link>https://martinfowler.com/fragments/2026-12-15.html</link>
-      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
-      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇关于 agentic engineering 的工程实践观察，涵盖 AI 集成的数据溯源、数据契约、系统组合与 build/buy 取舍，具有可迁移的架构讨论价值。
-原题：Fragments: December 15</description>
-      <dc:creator>Martin Fowler</dc:creator>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://martinfowler.com/feed.atom">Martin Fowler</source>
     </item>
   </channel>
 </rss>

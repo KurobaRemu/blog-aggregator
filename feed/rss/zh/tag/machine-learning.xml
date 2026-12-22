@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/machine-learning.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Shopping 中无需嵌入的主题发现</title>
+      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+      <guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:57:40 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Google Shopping 用 LLM 在离散文本域做主题发现、替代向量嵌入聚类的架构设计，并讨论了差分隐私下的效用取舍，具备可迁移的工程细节。
+原题：Embedding-free topic discovery in Google Shopping</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
     <item>
       <title>逆向工程我们自己的算法，以提供更好的推荐解释</title>
       <link>https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4</link>
@@ -202,48 +216,6 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习能力</title>
-      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了将表格基础模型编码器与 LLM 结合的多模态架构、投影器与 LoRA 训练方式、合成对齐语料构建及上下文窗口压缩等工程细节，具有可迁移的设计取舍价值。
-原题：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Ash 在 8 GB Jetson 上驱动真实机械臂，技能来自仿真学习</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了在 8 GB Jetson 上部署 1.51B 参数机器人策略模型的工程实践，涵盖 MuJoCo 数字孪生、脚本专家数据生成、Cosmos 重渲染与延迟/显存基准对比，具备可迁移的 AI 工程细节。
-原题：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>构建稳健且领域自适应的表格基础模型</title>
-      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了表格基础模型的合成数据训练框架 RAD-TFM，包含模型弱点诊断、分布自适应训练与真实场景验证等可迁移的工程细节。
-原题：Building Robust and Domain-Adapted Tabular Foundation Models</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>机器学习</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
   </channel>
 </rss>
