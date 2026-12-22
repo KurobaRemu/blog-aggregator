@@ -184,6 +184,7 @@ ADDED_SOURCE_IDS = [
     "cilium",
     "honeycomb",
     "langfuse",
+    "anriku",
 ]
 # Medium / FeedBurner 是托管平台，多本博客共用主机，按路径区分。
 SHARED_PLATFORM_HOSTS = {"medium.com", "feeds.feedburner.com"}
@@ -264,6 +265,11 @@ def test_sources_toml_migrates_all_verified_sources():
     assert added_by_id["prime-intellect"].parser == "parse_prime_intellect"
     assert added_by_id["langfuse"].parser == "parse_langfuse"
     assert added_by_id["metr"].parser == "parse_metr"
+    assert added_by_id["anriku"].name == "Patterns - Anriku"
+    assert added_by_id["anriku"].url == "https://anriku.com/en/patterns/feed.xml"
+    assert added_by_id["anriku"].kind == "feed"
+    assert added_by_id["anriku"].source_type == "company"
+    assert added_by_id["anriku"].judge_backfill is True
     assert added_by_id["hamel-husain"].source_type == "individual"
     assert added_by_id["murat-demirbas"].source_type == "individual"
     assert added_by_id["sebastian-raschka"].source_type == "individual"
@@ -276,7 +282,7 @@ def test_sources_toml_migrates_all_verified_sources():
         + len(HISTORY_IMPORTED_IDS)
         + len(ADDED_SOURCE_IDS)
     )
-    assert sum(source.judge_backfill for source in sources) == 130
+    assert sum(source.judge_backfill for source in sources) == 131
     assert sum(not source.judge_backfill for source in sources) == 239
     blocks = path.read_text(encoding="utf-8").split("[[sources]]")[1:]
     assert len(blocks) == len(sources)
@@ -384,7 +390,7 @@ def test_sources_toml_migrates_all_verified_sources():
     assert not (set(HAND_IDS) & earlier_ids)
     assert not ({source.url for source in hand} & earlier_urls)
     assert all(source.source_type in {"company", "individual"} for source in sources)
-    assert sum(1 for s in sources if s.source_type == "company") == 201
+    assert sum(1 for s in sources if s.source_type == "company") == 202
     assert sum(1 for s in sources if s.source_type == "individual") == 168
 
 
