@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我用 vibe coding 做了一个 65 美元的 T-800，用 Jev 和 ESP32 追捕圣诞老人</title>
+      <link>https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章完整讲述了一个基于 ESP32 摄像头与 Jev 视觉问答 API 的机器人项目，包含置信度阈值取舍、成本与延迟对比、硬件与云端分工等可迁移的工程细节。
+原题：I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
+      <title>GLM-5.4 登陆 vLLM：大型循环模型的 Day-0 支持</title>
+      <link>https://vllm.ai/blog/2026-12-23-glm54-day0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-23-glm54-day0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 vLLM 对循环解码器 MoE 模型的架构适配与推理优化，包括槽位调度、双 bank 稀疏注意力、TP 解码融合内核和零误差 RL 对齐，具备可迁移的工程细节。
+原题：GLM-5.4 on vLLM: Day-0 Support for Large Looped Model</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
       <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
@@ -393,68 +423,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Moloco 如何用 Google Cloud 的无边界 Lakehouse 处理 1 万亿次竞价请求</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Moloco 在万亿级竞价请求场景下将数据管道迁移到 Iceberg Lakehouse 的架构取舍，涵盖存储计算解耦、幂等分区提交、OOM 治理与多表连接优化等可迁移的工程实践。
-原题：How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>数据工程</category>
-      <category>性能优化</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>使用 NVIDIA Holoscan Finance 大规模流式处理市场数据</title>
-      <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了基于 GPU 的流式行情数据处理管线，涵盖 FIX SBE 解码、滚动风险计算、执行图背压策略与数值一致性验证，具有可迁移的工程细节。
-原题：Streaming Market Data at Scale with NVIDIA Holoscan Finance</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>流处理</category>
-      <category>性能优化</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>自动并行副本正式 GA：无需逐查询调优即可加速重查询</title>
-      <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</guid>
-      <pubDate>Wed, 16 Dec 2026 15:55:48 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 ClickHouse 自动并行副本的统计采样、代价模型与漂移重测机制，并给出基准与生产负载数据，属于有深入取舍分析的数据库工程内容。
-原题：Automatic parallel replicas are GA: Faster heavy queries without per-query tuning</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>大量爬取被浪费：我们研究了如何让它更智能</title>
-      <link>https://blog.cloudflare.com/crawler-waste-freshness/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/crawler-waste-freshness/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">基于全网请求日志对爬虫冗余抓取进行量化分析，给出分类、测量方法与可迁移的优化方向，属于有数据支撑的工程研究。
-原题：So much crawling goes to waste. We looked at how to make it smarter.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>性能优化</category>
-      <category>网络与协议</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

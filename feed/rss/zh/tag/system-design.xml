@@ -5,9 +5,55 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>把 Agent 投入生产所需的一切</title>
+      <link>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</guid>
+      <pubDate>Wed, 23 Dec 2026 18:32:38 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统梳理了将 AI Agent 投入生产时在长时运行、状态持久化、并发与审批暂停等方面的工程挑战与设计取舍，具有可迁移的架构参考价值。
+原题：Everything You Need to Take an Agent to Production</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>塑造 AI 工具保存文件的方式：与 Claude 一起构建 MCP 上传标准</title>
+      <link>https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</link>
+      <guid isPermaLink="true">https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 MCP 文件上传扩展的协议设计取舍，包括先校验权限再传输、内联与带外上传、模型上下文窗口限制以及大文件分片上传的改进建议，属于可迁移的协议与系统设计经验。
+原题：Shaping how AI tools save files: Building the MCP upload standard with Claude</description>
+      <dc:creator>Dropbox Tech</dc:creator>
+      <category>AI工程</category>
+      <category>API设计</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://dropbox.tech/feed">Dropbox Tech</source>
+    </item>
+    <item>
+      <title>从 SQL 桥接到 Agent 基础设施：Hex 中的 DuckDB</title>
+      <link>https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了 Hex 将 DuckDB 从 SQL 与 Python 的桥接工具演进为 AI Agent 分析平台核心执行引擎的架构取舍，包含 Rust 重写、Arrow 缓存、去除 Python 强制数据路径等具体工程细节，具有可迁移的实践经验。
+原题：From SQL Bridge to Agent Infrastructure: DuckDB at Hex</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
     <item>
       <title>OceanLake 引擎：从设计理念到关键应用场景</title>
       <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
@@ -262,51 +308,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>用一个语义模型打通从 AI 洞察到行动的闭环</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</guid>
-      <pubDate>Wed, 16 Dec 2026 18:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了让 AI Agent 安全执行写操作的核心工程难题，提出用统一语义模型连接洞察与行动，并给出输入约束、影响声明、确定性规则和可逆性等具体设计要点，具有可迁移的架构参考价值。
-原题：Closing the loop from AI insights to action with one semantic model</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Moloco 如何用 Google Cloud 的无边界 Lakehouse 处理 1 万亿次竞价请求</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Moloco 在万亿级竞价请求场景下将数据管道迁移到 Iceberg Lakehouse 的架构取舍，涵盖存储计算解耦、幂等分区提交、OOM 治理与多表连接优化等可迁移的工程实践。
-原题：How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>数据工程</category>
-      <category>性能优化</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>顶层窗口如何拦截发往子窗口的所有键盘消息？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章解释了 Windows 消息循环中键盘消息分发与快捷键处理的机制，并给出用 IsDialogMessage 和加速键表拦截子窗口键盘消息的实用方案，具有可迁移的工程细节。
-原题：How can my top-level window intercept all keyboard messages destinated for child windows?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>系统设计</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

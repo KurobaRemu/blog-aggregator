@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!</title>
+      <link>https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on embedded AI project that details the ESP32-to-cloud vision loop, confidence-threshold trade-offs, and cost/latency comparisons against LLMs.</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
+      <title>GLM-5.4 on vLLM: Day-0 Support for Large Looped Model</title>
+      <link>https://vllm.ai/blog/2026-12-23-glm54-day0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-23-glm54-day0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It details how vLLM adapts a looped-decoder MoE model for serving, covering slot scheduling, two-bank sparse attention, fused TP decode kernels, and bit-identical RL rollout, with concrete engineering trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>How we built UDP flood protection for Cloudflare Realtime</title>
       <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
@@ -368,64 +396,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of re-architecting petabyte-scale ad bid pipelines onto an Iceberg lakehouse, covering storage-compute decoupling, idempotent partition commits, OOM mitigation, and join optimization trade-offs.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category>Performance</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Streaming Market Data at Scale with NVIDIA Holoscan Finance</title>
-      <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a GPU streaming market-data pipeline with FIX SBE decoding, rolling risk analytics, backpressure-aware execution graph design, and numerical validation against CPU references.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>Stream Processing</category>
-      <category>Performance</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Automatic parallel replicas are GA: Faster heavy queries without per-query tuning</title>
-      <link>https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning</guid>
-      <pubDate>Wed, 16 Dec 2026 15:55:48 GMT</pubDate>
-      <description xml:lang="en">It explains the statistics sampling, cost model, and drift re-measurement behind ClickHouse&apos;s automatic parallel replicas, backed by benchmark and production workload data.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>So much crawling goes to waste. We looked at how to make it smarter.</title>
-      <link>https://blog.cloudflare.com/crawler-waste-freshness/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/crawler-waste-freshness/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A data-driven analysis of redundant crawler requests across Cloudflare&apos;s network, with a clear taxonomy, measurement methodology, and practical implications for reducing wasted fetches.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Performance</category>
-      <category>Networking</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

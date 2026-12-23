@@ -5,9 +5,119 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Everything You Need to Take an Agent to Production</title>
+      <link>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</guid>
+      <pubDate>Wed, 23 Dec 2026 18:32:38 GMT</pubDate>
+      <description xml:lang="en">A practical pre-build checklist covering the serving challenges of production AI agents—long-running runs, durable state, concurrency, and human approval—with concrete architectural trade-offs.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>What classic machine learning finds in your eval scores</title>
+      <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
+      <pubDate>Wed, 23 Dec 2026 18:18:54 GMT</pubDate>
+      <description xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How current models misbehave</title>
+      <link>https://www.langchain.com/blog/how-current-models-misbehave</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-current-models-misbehave</guid>
+      <pubDate>Wed, 23 Dec 2026 18:07:52 GMT</pubDate>
+      <description xml:lang="en">A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Shaping how AI tools save files: Building the MCP upload standard with Claude</title>
+      <link>https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</link>
+      <guid isPermaLink="true">https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of the design trade-offs behind the MCP file upload extension, covering pre-transfer permission checks, inline versus out-of-band uploads, context-window constraints, and proposals for chunked large-file transfers.</description>
+      <dc:creator>Dropbox Tech</dc:creator>
+      <category>AI Engineering</category>
+      <category>API Design</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://dropbox.tech/feed">Dropbox Tech</source>
+    </item>
+    <item>
+      <title>Mind the gap between rocket ships and reality</title>
+      <link>https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="en">It frames enterprise AI&apos;s value gap as a trust problem and offers concrete engineering practices—ontology-based context, verification loops, and hybrid ML/generative tooling—backed by accuracy and token-cost benchmarks.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
+    </item>
+    <item>
+      <title>Transforming raw NMR spectra into precise molecular structures</title>
+      <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
+      <guid isPermaLink="true">https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</guid>
+      <pubDate>Wed, 23 Dec 2026 15:21:10 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of a multi-agent AI system that combines rule-based chemistry checks, physics-informed NMR simulation, and adversarial self-critique to solve molecular structure elucidation, with benchmark comparisons against frontier models.</description>
+      <dc:creator>Google Research</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>How we built Vercel Racing Club</title>
+      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
+      <guid isPermaLink="true">https://vercel.com/blog/how-we-built-vercel-racing-club</guid>
+      <pubDate>Wed, 23 Dec 2026 14:47:31 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of orchestrating AI-driven driver training with durable workflows, network-isolated sandboxes, credential-free model relays, and WebAssembly compilation, offering transferable design lessons.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI Engineering</category>
+      <category>Serverless</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
+    <item>
+      <title>AI Agent Memory in Python: A Primer</title>
+      <link>https://realpython.com/ai-agent-memory/</link>
+      <guid isPermaLink="true">https://realpython.com/ai-agent-memory/</guid>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A practical primer that distinguishes short-term from long-term agent memory and passive from agent-managed memory, with runnable Python examples and design trade-offs.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Python</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>Building Persistent Agents</title>
       <link>https://www.langchain.com/blog/building-persistent-agents</link>
@@ -20,6 +130,49 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>From SQL Bridge to Agent Infrastructure: DuckDB at Hex</title>
+      <link>https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering case study of how Hex evolved DuckDB from a SQL-over-DataFrame bridge into the core of a Rust-based, agent-native execution engine, with concrete architecture trade-offs around Arrow caching and removing Python from the mandatory data path.</description>
+      <dc:creator>DuckDB</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>Rust</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!</title>
+      <link>https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</link>
+      <guid isPermaLink="true">https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on embedded AI project that details the ESP32-to-cloud vision loop, confidence-threshold trade-offs, and cost/latency comparisons against LLMs.</description>
+      <dc:creator>Evil Martians</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
+    </item>
+    <item>
+      <title>GLM-5.4 on vLLM: Day-0 Support for Large Looped Model</title>
+      <link>https://vllm.ai/blog/2026-12-23-glm54-day0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-23-glm54-day0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It details how vLLM adapts a looped-decoder MoE model for serving, covering slot scheduling, two-bank sparse attention, fused TP decode kernels, and bit-identical RL rollout, with concrete engineering trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>The OceanLake Engine: From Design Philosophy to Key Application Scenarios</title>
@@ -1037,90 +1190,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>Closing the loop from AI insights to action with one semantic model</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</guid>
-      <pubDate>Wed, 16 Dec 2026 18:30:00 GMT</pubDate>
-      <description xml:lang="en">It offers a substantive engineering design for safely closing the loop from AI insights to actions, detailing how a shared semantic model can constrain inputs, declare impact, enforce deterministic rules, and support reversibility.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a concrete multi-agent architecture with ADK, A2A, and MCP, and explains the trade-offs among five MCP transport options under real production network boundaries such as VPCs, WAFs, and IAM.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Which ADK runtime control to choose and when</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It maps common production agent failure modes to deterministic ADK runtime controls, with concrete trade-offs and guidance on when each control should be skipped.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>How to Defend a Python RAG App Against Prompt Injection</title>
-      <link>https://realpython.com/prompt-injection-python/</link>
-      <guid isPermaLink="true">https://realpython.com/prompt-injection-python/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on Python RAG tutorial that walks through four concrete defense layers against indirect prompt injection, with implementation details and honest discussion of their limits.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Building a 3D Chess Game with Animated Characters in Three.js and WebGPU</title>
-      <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</guid>
-      <pubDate>Wed, 16 Dec 2026 13:04:56 GMT</pubDate>
-      <description xml:lang="en">A detailed walkthrough of building a 3D chess game with Three.js WebGPU and TSL, covering toon shading, outlines, asset and rigging pipelines, and practical trade-offs in AI-assisted development.</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>Frontend</category>
-      <category>AI Engineering</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Rethinking Claude Code best practices</title>
-      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
-      <guid isPermaLink="true">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering playbook on configuring long-running AI agent sessions, covering instruction hygiene, approval boundaries, verification, and multi-session orchestration.</description>
-      <dc:creator>claude.dev Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
     </item>
   </channel>
 </rss>

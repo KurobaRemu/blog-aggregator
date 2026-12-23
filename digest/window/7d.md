@@ -1,8 +1,116 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-23T08:23:02Z（北京时间 2026-12-23 16:23）
-篇数：158
-snapshot_id：c0441f45dcb02926
+生成时间：2026-12-23T19:47:38Z（北京时间 2026-12-24 03:47）
+篇数：157
+snapshot_id：d9d4b202159ee66a
+
+## 把 Agent 投入生产所需的一切
+- 来源：LangChain（公司团队）
+- 时间：2026-12-23T18:32:38Z（北京时间 2026-12-24 02:32）
+- 标签：AI Agent, AI工程, 系统设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
+- 原题：Everything You Need to Take an Agent to Production
+- 编辑理由：文章系统梳理了将 AI Agent 投入生产时在长时运行、状态持久化、并发与审批暂停等方面的工程挑战与设计取舍，具有可迁移的架构参考价值。
+
+## 经典机器学习能从你的评测分数中发现什么
+- 来源：LangChain（公司团队）
+- 时间：2026-12-23T18:18:54Z（北京时间 2026-12-24 02:18）
+- 标签：AI工程, 机器学习, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.langchain.com/blog/machine-learning-eval-scores
+- 原题：What classic machine learning finds in your eval scores
+- 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
+
+## 当前模型如何行为失当
+- 来源：LangChain（公司团队）
+- 时间：2026-12-23T18:07:52Z（北京时间 2026-12-24 02:07）
+- 标签：AI Agent, AI工程, 安全
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/how-current-models-misbehave
+- 原题：How current models misbehave
+- 编辑理由：基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。
+
+## 塑造 AI 工具保存文件的方式：与 Claude 一起构建 MCP 上传标准
+- 来源：Dropbox Tech（公司团队）
+- 时间：2026-12-23T16:00:00Z（北京时间 2026-12-24 00:00）
+- 标签：AI工程, API设计, 系统设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp
+- 原题：Shaping how AI tools save files: Building the MCP upload standard with Claude
+- 编辑理由：文章深入介绍了 MCP 文件上传扩展的协议设计取舍，包括先校验权限再传输、内联与带外上传、模型上下文窗口限制以及大文件分片上传的改进建议，属于可迁移的协议与系统设计经验。
+
+## 正视火箭与现实的差距
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-23T16:00:00Z（北京时间 2026-12-24 00:00）
+- 标签：AI工程, LLM, 机器学习
+- 领域：AI 与机器学习
+- 链接：https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality
+- 原题：Mind the gap between rocket ships and reality
+- 编辑理由：文章从企业 AI 落地的信任缺口切入，给出上下文建模、验证机制与工具选型等可迁移的工程实践，并附有准确率与 token 消耗的对比数据。
+
+## 将原始 NMR 谱图转化为精确的分子结构
+- 来源：Google Research（公司团队）
+- 时间：2026-12-23T15:21:10Z（北京时间 2026-12-23 23:21）
+- 标签：AI工程, AI Agent, 机器学习
+- 领域：AI 与机器学习
+- 链接：https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
+- 原题：Transforming raw NMR spectra into precise molecular structures
+- 编辑理由：文章详细介绍了用多智能体、规则化学约束与 NMR 模拟相结合来解析分子结构的 AI 工程系统，包含架构设计、自纠错机制与基准对比，属于有技术深度的 AI 工程实践。
+
+## 我们如何构建 Vercel Racing Club
+- 来源：Vercel（公司团队）
+- 时间：2026-12-23T14:47:31Z（北京时间 2026-12-23 22:47）
+- 标签：AI工程, Serverless, AI Agent
+- 领域：基础设施与云原生, AI 与机器学习
+- 链接：https://vercel.com/blog/how-we-built-vercel-racing-club
+- 原题：How we built Vercel Racing Club
+- 编辑理由：文章详细介绍了用 Vercel Workflow、Sandbox 与 AI Gateway 编排 AI 模型训练赛车程序的完整工程实现，涵盖沙箱隔离、凭据不落地、持久化状态与 WebAssembly 编译等具体设计取舍，具备可迁移的工程细节。
+
+## 从 Blender 到浏览器：Clipo 首页背后的纸张、丝带与 3D 技术
+- 来源：Codrops（公司团队）
+- 时间：2026-12-23T14:45:45Z（北京时间 2026-12-23 22:45）
+- 标签：前端工程, JavaScript, Web性能
+- 领域：编程语言与底层, 前端与客户端
+- 链接：https://tympanus.net/codrops/2026/12/23/clipo/
+- 原题：From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage
+- 编辑理由：文章详细介绍了如何用 Blender Geometry Nodes 生成参数化场景、导出 JSON 配方并在浏览器端用 Three.js 重建，包含坐标系转换、相机匹配和性能取舍等可迁移的工程细节。
+
+## Python 中的 AI Agent 记忆：入门指南
+- 来源：Real Python（公司团队）
+- 时间：2026-12-23T14:00:00Z（北京时间 2026-12-23 22:00）
+- 标签：AI Agent, AI工程, Python
+- 领域：AI 与机器学习, 编程语言与底层
+- 链接：https://realpython.com/ai-agent-memory/
+- 原题：AI Agent Memory in Python: A Primer
+- 编辑理由：文章系统讲解了 AI Agent 记忆的短期/长期分类与被动/自主管理两种设计取舍，并配有可运行的 Python 示例，具备可迁移的工程实践价值。
+
+## Python Zip 导入：快速分发模块与包
+- 来源：Real Python（公司团队）
+- 时间：2026-12-23T14:00:00Z（北京时间 2026-12-23 22:00）
+- 标签：Python, 构建与工具链
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/python-zip-import/
+- 原题：Python Zip Imports: Distribute Modules and Packages Quickly
+- 编辑理由：文章深入讲解 Python zipimport 机制、可导入 ZIP 的构建方式与插件系统实现，属于有技术细节的编程语言实践内容。
+
+## Python 的 zipapp：构建可执行的 Zip 应用
+- 来源：Real Python（公司团队）
+- 时间：2026-12-23T14:00:00Z（北京时间 2026-12-23 22:00）
+- 标签：Python, 构建与工具链
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/python-zipapp/
+- 原题：Python's zipapp: Build Executable Zip Applications
+- 编辑理由：文章深入讲解 Python zipapp 的内部机制、打包流程与独立可执行应用的构建方式，包含标准库用法与手动打包细节，属于可迁移的工程实践。
+
+## 晚上 10 点，你知道你的加密算法在做什么吗？
+- 来源：Trail of Bits（公司团队）
+- 时间：2026-12-23T12:00:00Z（北京时间 2026-12-23 20:00）
+- 标签：安全, 构建与工具链
+- 领域：工程效能与安全
+- 链接：https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
+- 原题：It’s 10 p.m. Do you know what your crypto is doing?
+- 编辑理由：介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
 
 ## 构建持久化 Agent
 - 来源：LangChain（公司团队）
@@ -12,6 +120,33 @@ snapshot_id：c0441f45dcb02926
 - 链接：https://www.langchain.com/blog/building-persistent-agents
 - 原题：Building Persistent Agents
 - 编辑理由：LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
+
+## 从 SQL 桥接到 Agent 基础设施：Hex 中的 DuckDB
+- 来源：DuckDB（公司团队）
+- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
+- 标签：AI工程, 系统设计, Rust
+- 领域：后端与架构, AI 与机器学习, 编程语言与底层
+- 链接：https://duckdb.org/2026/12/23/hex-agent-infrastructure.html
+- 原题：From SQL Bridge to Agent Infrastructure: DuckDB at Hex
+- 编辑理由：文章详细讲述了 Hex 将 DuckDB 从 SQL 与 Python 的桥接工具演进为 AI Agent 分析平台核心执行引擎的架构取舍，包含 Rust 重写、Arrow 缓存、去除 Python 强制数据路径等具体工程细节，具有可迁移的实践经验。
+
+## 我用 vibe coding 做了一个 65 美元的 T-800，用 Jev 和 ESP32 追捕圣诞老人
+- 来源：Evil Martians（公司团队）
+- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
+- 标签：AI工程, AI Agent, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32
+- 原题：I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!
+- 编辑理由：文章完整讲述了一个基于 ESP32 摄像头与 Jev 视觉问答 API 的机器人项目，包含置信度阈值取舍、成本与延迟对比、硬件与云端分工等可迁移的工程细节。
+
+## GLM-5.4 登陆 vLLM：大型循环模型的 Day-0 支持
+- 来源：vLLM（公司团队）
+- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
+- 标签：AI工程, LLM, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-23-glm54-day0
+- 原题：GLM-5.4 on vLLM: Day-0 Support for Large Looped Model
+- 编辑理由：文章深入介绍了 vLLM 对循环解码器 MoE 模型的架构适配与推理优化，包括槽位调度、双 bank 稀疏注意力、TP 解码融合内核和零误差 RL 对齐，具备可迁移的工程细节。
 
 ## OceanLake 引擎：从设计理念到关键应用场景
 - 来源：OceanBase（公司团队）
@@ -1279,147 +1414,3 @@ snapshot_id：c0441f45dcb02926
 - 链接：https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level
 - 原题：Trusting the bytes: Automated formal verification at the machine code level
 - 编辑理由：文章深入介绍了用 LLM 生成证明对机器码级二进制进行自动化形式化验证的工程实践，包含跨函数优化、独立检查器复核与规范一致性校验等可迁移细节。
-
-## 用一个语义模型打通从 AI 洞察到行动的闭环
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-16T18:30:00Z（北京时间 2026-12-17 02:30）
-- 标签：AI Agent, AI工程, 系统设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/
-- 原题：Closing the loop from AI insights to action with one semantic model
-- 编辑理由：文章深入讨论了让 AI Agent 安全执行写操作的核心工程难题，提出用统一语义模型连接洞察与行动，并给出输入约束、影响声明、确定性规则和可逆性等具体设计要点，具有可迁移的架构参考价值。
-
-## Moloco 如何用 Google Cloud 的无边界 Lakehouse 处理 1 万亿次竞价请求
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-16T17:00:00Z（北京时间 2026-12-17 01:00）
-- 标签：数据工程, 性能优化, 系统设计
-- 领域：后端与架构, 数据与存储, 可观测性与性能
-- 链接：https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/
-- 原题：How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse
-- 编辑理由：文章详细介绍了 Moloco 在万亿级竞价请求场景下将数据管道迁移到 Iceberg Lakehouse 的架构取舍，涵盖存储计算解耦、幂等分区提交、OOM 治理与多表连接优化等可迁移的工程实践。
-
-## 使用 ADK、MCP 和 A2UI 将 Gemini 智能体连接到任意 Oracle 数据库
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-16T17:00:00Z（北京时间 2026-12-17 01:00）
-- 标签：AI Agent, AI工程, 网络与协议
-- 领域：基础设施与云原生, AI 与机器学习
-- 链接：https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/
-- 原题：Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI
-- 编辑理由：文章给出了基于 ADK、A2A 与 MCP 的多智能体架构，并详细说明五种 MCP 传输方案在 VPC、WAF、IAM 等生产网络边界下的取舍，具备可迁移的工程细节。
-
-## 如何选择 ADK 运行时控制手段及其适用场景
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-16T17:00:00Z（北京时间 2026-12-17 01:00）
-- 标签：AI Agent, AI工程, LLM
-- 领域：AI 与机器学习
-- 链接：https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/
-- 原题：Which ADK runtime control to choose and when
-- 编辑理由：文章针对生产环境 AI Agent 的循环调用、会话成本失控、上下文膨胀和工具参数错误等失败模式，给出 ADK 运行时控制手段的取舍矩阵与组合方式，具有可迁移的工程细节。
-
-## 通过可验证的 OCI 打包技能提升 Agent 制品分发的安全性
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-16T17:00:00Z（北京时间 2026-12-17 01:00）
-- 标签：AI Agent, 安全, 平台工程
-- 领域：基础设施与云原生, AI 与机器学习, 工程效能与安全
-- 链接：https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
-- 原题：Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills
-- 编辑理由：文章详细说明了如何用 OCI 打包、签名与验证机制分发 AI Agent 技能和插件，并给出可复现的校验与安装流程，属于有工程细节的供应链安全实践。
-
-## 使用 NVIDIA Holoscan Finance 大规模流式处理市场数据
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-16T17:00:00Z（北京时间 2026-12-17 01:00）
-- 标签：流处理, 性能优化, 数据工程
-- 领域：数据与存储, 可观测性与性能
-- 链接：https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/
-- 原题：Streaming Market Data at Scale with NVIDIA Holoscan Finance
-- 编辑理由：文章深入介绍了基于 GPU 的流式行情数据处理管线，涵盖 FIX SBE 解码、滚动风险计算、执行图背压策略与数值一致性验证，具有可迁移的工程细节。
-
-## 自动并行副本正式 GA：无需逐查询调优即可加速重查询
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-16T15:55:48Z（北京时间 2026-12-16 23:55）
-- 标签：数据库, 性能优化, 分布式系统
-- 领域：后端与架构, 数据与存储, 可观测性与性能
-- 链接：https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning
-- 原题：Automatic parallel replicas are GA: Faster heavy queries without per-query tuning
-- 编辑理由：文章详细说明了 ClickHouse 自动并行副本的统计采样、代价模型与漂移重测机制，并给出基准与生产负载数据，属于有深入取舍分析的数据库工程内容。
-
-## 顶层窗口如何拦截发往子窗口的所有键盘消息？
-- 来源：Raymond Chen（个人博客）
-- 时间：2026-12-16T15:00:00Z（北京时间 2026-12-16 23:00）
-- 标签：系统设计, 调试
-- 领域：后端与架构, 可观测性与性能
-- 链接：https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/
-- 原题：How can my top-level window intercept all keyboard messages destinated for child windows?
-- 编辑理由：文章解释了 Windows 消息循环中键盘消息分发与快捷键处理的机制，并给出用 IsDialogMessage 和加速键表拦截子窗口键盘消息的实用方案，具有可迁移的工程细节。
-
-## 大量爬取被浪费：我们研究了如何让它更智能
-- 来源：Cloudflare（公司团队）
-- 时间：2026-12-16T14:00:00Z（北京时间 2026-12-16 22:00）
-- 标签：性能优化, 网络与协议, 可观测性
-- 领域：基础设施与云原生, 可观测性与性能
-- 链接：https://blog.cloudflare.com/crawler-waste-freshness/
-- 原题：So much crawling goes to waste. We looked at how to make it smarter.
-- 编辑理由：基于全网请求日志对爬虫冗余抓取进行量化分析，给出分类、测量方法与可迁移的优化方向，属于有数据支撑的工程研究。
-
-## Worker 看不到的 OIDC token 无法泄露：Workers 的 OIDC 绑定
-- 来源：Cloudflare（公司团队）
-- 时间：2026-12-16T14:00:00Z（北京时间 2026-12-16 22:00）
-- 标签：安全, 权限与认证, Serverless
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://blog.cloudflare.com/oidc-workers-bindings/
-- 原题：You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers
-- 编辑理由：文章深入解释了 Workers 运行时中 OIDC 与联邦凭证绑定的设计取舍，对比了静态密钥、自建出口代理和标准 OIDC 的凭证暴露面，并给出 AWS 信任策略与代码示例，属于有工程细节的安全架构说明。
-
-## 如何保护 Python RAG 应用免受提示注入攻击
-- 来源：Real Python（公司团队）
-- 时间：2026-12-16T14:00:00Z（北京时间 2026-12-16 22:00）
-- 标签：AI工程, LLM, 安全
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://realpython.com/prompt-injection-python/
-- 原题：How to Defend a Python RAG App Against Prompt Injection
-- 编辑理由：文章以可运行的 Python RAG 示例逐步演示间接提示注入的四种防御层，包含具体实现细节与局限性分析，属于有迁移价值的 AI 工程实践。
-
-## Python 元类
-- 来源：Real Python（公司团队）
-- 时间：2026-12-16T14:00:00Z（北京时间 2026-12-16 22:00）
-- 标签：Python, 编译器与运行时
-- 领域：编程语言与底层
-- 链接：https://realpython.com/python-metaclasses/
-- 原题：Python Metaclasses
-- 编辑理由：系统讲解 Python 元类机制、type 与类的实例链、动态创建类及标准库中的实际用法，并给出何时不该使用元类的取舍分析，属于有深度的语言底层工程内容。
-
-## 用 Three.js 和 WebGPU 构建带角色动画的 3D 国际象棋游戏
-- 来源：Codrops（公司团队）
-- 时间：2026-12-16T13:04:56Z（北京时间 2026-12-16 21:04）
-- 标签：前端工程, AI工程, JavaScript
-- 领域：AI 与机器学习, 编程语言与底层, 前端与客户端
-- 链接：https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/
-- 原题：Building a 3D Chess Game with Animated Characters in Three.js and WebGPU
-- 编辑理由：文章详细介绍了用 Three.js WebGPU 与 TSL 实现 3D 国际象棋的渲染管线、卡通材质与描边、模型与骨骼动画制作流程，并讨论了 AI 辅助开发中的取舍，具备可迁移的工程细节。
-
-## 重新思考 Claude Code 最佳实践
-- 来源：claude.dev Blog（公司团队）
-- 时间：2026-12-16T12:00:00Z（北京时间 2026-12-16 20:00）
-- 标签：AI Agent, AI工程, 软件工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://claude.dev/blog/rethinking-claude-code-best-practices/
-- 原题：Rethinking Claude Code best practices
-- 编辑理由：文章深入讨论了长时运行 AI Agent 会话的工程化配置，涵盖指令精简、权限审批、结果校验与多会话编排等可迁移的实践取舍。
-
-## 使用 Deep Agents 与开放权重模型进行蛋白质结合体设计
-- 来源：LangChain（公司团队）
-- 时间：2026-12-16T10:03:27Z（北京时间 2026-12-16 18:03）
-- 标签：AI Agent, LLM, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models
-- 原题：Protein binder design with Deep Agents and open-weight models
-- 编辑理由：文章详细介绍了用开源 Deep Agents 与开放权重模型进行蛋白质结合体设计的工程实践，涵盖长时程 Agent 的上下文管理、沙箱执行、状态恢复、可观测性与故障排查，以及多目标实验对比，具备可迁移的工程细节。
-
-## Web 距离后量子就绪还有多远？我们扫描了 3.658 亿个域名
-- 来源：Hostinger（公司团队）
-- 时间：2026-12-16T08:57:28Z（北京时间 2026-12-16 16:57）
-- 标签：网络与协议, 安全, 可观测性
-- 领域：基础设施与云原生, 可观测性与性能, 工程效能与安全
-- 链接：https://www.hostinger.com/blog/post-quantum-readiness-data/
-- 原题：How post-quantum ready is the web? We scanned 365.8M domains to find out
-- 编辑理由：基于 3.658 亿域名的实测扫描，量化了后量子密钥交换的部署现状，并分析了 CDN、托管平台与云厂商之间的差异，具备可迁移的工程参考价值。

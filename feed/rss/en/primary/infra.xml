@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we built Vercel Racing Club</title>
+      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
+      <guid isPermaLink="true">https://vercel.com/blog/how-we-built-vercel-racing-club</guid>
+      <pubDate>Wed, 23 Dec 2026 14:47:31 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of orchestrating AI-driven driver training with durable workflows, network-isolated sandboxes, credential-free model relays, and WebAssembly compilation, offering transferable design lessons.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI Engineering</category>
+      <category>Serverless</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
     <item>
       <title>How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</title>
       <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>
@@ -182,78 +196,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a concrete multi-agent architecture with ADK, A2A, and MCP, and explains the trade-offs among five MCP transport options under real production network boundaries such as VPCs, WAFs, and IAM.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</title>
-      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains a concrete, verifiable OCI-based distribution and signing workflow for agent skills and plugins, with enough implementation detail to be useful for supply-chain security work.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>So much crawling goes to waste. We looked at how to make it smarter.</title>
-      <link>https://blog.cloudflare.com/crawler-waste-freshness/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/crawler-waste-freshness/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A data-driven analysis of redundant crawler requests across Cloudflare&apos;s network, with a clear taxonomy, measurement methodology, and practical implications for reducing wasted fetches.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Performance</category>
-      <category>Networking</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>You can&apos;t leak an OIDC token your Worker never sees: OIDC bindings for Workers</title>
-      <link>https://blog.cloudflare.com/oidc-workers-bindings/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/oidc-workers-bindings/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains the design trade-offs behind OIDC and federated credential bindings in the Workers runtime, comparing credential exposure across static keys, egress proxies, and standard OIDC with concrete AWS trust-policy and code examples.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Serverless</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>How post-quantum ready is the web? We scanned 365.8M domains to find out</title>
-      <link>https://www.hostinger.com/blog/post-quantum-readiness-data/</link>
-      <guid isPermaLink="true">https://www.hostinger.com/blog/post-quantum-readiness-data/</guid>
-      <pubDate>Wed, 16 Dec 2026 08:57:28 GMT</pubDate>
-      <description xml:lang="en">A large-scale measurement study of post-quantum key exchange adoption across 365.8M domains, with useful breakdowns by CDN, hosting platform, and cloud provider.</description>
-      <dc:creator>Hostinger</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
     </item>
   </channel>
 </rss>

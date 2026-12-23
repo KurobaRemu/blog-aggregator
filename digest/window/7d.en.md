@@ -1,9 +1,105 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-23T08:23:02Z (Asia/Shanghai 2026-12-23 16:23)
-Count: 158
-snapshot_id: c0441f45dcb02926
+Generated: 2026-12-23T19:47:38Z (Asia/Shanghai 2026-12-24 03:47)
+Count: 157
+snapshot_id: d9d4b202159ee66a
 Editor notes are in English.
+
+## Everything You Need to Take an Agent to Production
+- Source: LangChain (Teams)
+- Time: 2026-12-23T18:32:38Z (Asia/Shanghai 2026-12-24 02:32)
+- Tags: AI Agent, AI Engineering, System Design
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
+- Editor note: A practical pre-build checklist covering the serving challenges of production AI agents—long-running runs, durable state, concurrency, and human approval—with concrete architectural trade-offs.
+
+## What classic machine learning finds in your eval scores
+- Source: LangChain (Teams)
+- Time: 2026-12-23T18:18:54Z (Asia/Shanghai 2026-12-24 02:18)
+- Tags: AI Engineering, Machine Learning, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/machine-learning-eval-scores
+- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
+
+## How current models misbehave
+- Source: LangChain (Teams)
+- Time: 2026-12-23T18:07:52Z (Asia/Shanghai 2026-12-24 02:07)
+- Tags: AI Agent, AI Engineering, Security
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.langchain.com/blog/how-current-models-misbehave
+- Editor note: A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.
+
+## Shaping how AI tools save files: Building the MCP upload standard with Claude
+- Source: Dropbox Tech (Teams)
+- Time: 2026-12-23T16:00:00Z (Asia/Shanghai 2026-12-24 00:00)
+- Tags: AI Engineering, API Design, System Design
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp
+- Editor note: A detailed account of the design trade-offs behind the MCP file upload extension, covering pre-transfer permission checks, inline versus out-of-band uploads, context-window constraints, and proposals for chunked large-file transfers.
+
+## Mind the gap between rocket ships and reality
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-23T16:00:00Z (Asia/Shanghai 2026-12-24 00:00)
+- Tags: AI Engineering, LLM, Machine Learning
+- Domains: AI & Machine Learning
+- Link: https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality
+- Editor note: It frames enterprise AI's value gap as a trust problem and offers concrete engineering practices—ontology-based context, verification loops, and hybrid ML/generative tooling—backed by accuracy and token-cost benchmarks.
+
+## Transforming raw NMR spectra into precise molecular structures
+- Source: Google Research (Teams)
+- Time: 2026-12-23T15:21:10Z (Asia/Shanghai 2026-12-23 23:21)
+- Tags: AI Engineering, AI Agent, Machine Learning
+- Domains: AI & Machine Learning
+- Link: https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
+- Editor note: A detailed engineering account of a multi-agent AI system that combines rule-based chemistry checks, physics-informed NMR simulation, and adversarial self-critique to solve molecular structure elucidation, with benchmark comparisons against frontier models.
+
+## How we built Vercel Racing Club
+- Source: Vercel (Teams)
+- Time: 2026-12-23T14:47:31Z (Asia/Shanghai 2026-12-23 22:47)
+- Tags: AI Engineering, Serverless, AI Agent
+- Domains: Infra & Cloud Native, AI & Machine Learning
+- Link: https://vercel.com/blog/how-we-built-vercel-racing-club
+- Editor note: A detailed engineering account of orchestrating AI-driven driver training with durable workflows, network-isolated sandboxes, credential-free model relays, and WebAssembly compilation, offering transferable design lessons.
+
+## From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage
+- Source: Codrops (Teams)
+- Time: 2026-12-23T14:45:45Z (Asia/Shanghai 2026-12-23 22:45)
+- Tags: Frontend, JavaScript, Web Performance
+- Domains: Languages & Systems, Frontend & Mobile
+- Link: https://tympanus.net/codrops/2026/12/23/clipo/
+- Editor note: A detailed case study on exporting procedural Blender scenes as JSON recipes and rebuilding them in Three.js, with concrete engineering trade-offs around coordinate systems, camera matching, and payload size.
+
+## AI Agent Memory in Python: A Primer
+- Source: Real Python (Teams)
+- Time: 2026-12-23T14:00:00Z (Asia/Shanghai 2026-12-23 22:00)
+- Tags: AI Agent, AI Engineering, Python
+- Domains: AI & Machine Learning, Languages & Systems
+- Link: https://realpython.com/ai-agent-memory/
+- Editor note: A practical primer that distinguishes short-term from long-term agent memory and passive from agent-managed memory, with runnable Python examples and design trade-offs.
+
+## Python Zip Imports: Distribute Modules and Packages Quickly
+- Source: Real Python (Teams)
+- Time: 2026-12-23T14:00:00Z (Asia/Shanghai 2026-12-23 22:00)
+- Tags: Python, Build & Tooling
+- Domains: Languages & Systems, Eng & Security
+- Link: https://realpython.com/python-zip-import/
+- Editor note: A detailed walkthrough of Python's zipimport mechanism, covering how to build importable ZIP archives and use zipimport to implement a plugin system.
+
+## Python's zipapp: Build Executable Zip Applications
+- Source: Real Python (Teams)
+- Time: 2026-12-23T14:00:00Z (Asia/Shanghai 2026-12-23 22:00)
+- Tags: Python, Build & Tooling
+- Domains: Languages & Systems, Eng & Security
+- Link: https://realpython.com/python-zipapp/
+- Editor note: A detailed walkthrough of how Python zip applications work internally and how to build and distribute them with zipapp, including manual packaging and standalone app trade-offs.
+
+## It’s 10 p.m. Do you know what your crypto is doing?
+- Source: Trail of Bits (Teams)
+- Time: 2026-12-23T12:00:00Z (Asia/Shanghai 2026-12-23 20:00)
+- Tags: Security, Build & Tooling
+- Domains: Eng & Security
+- Link: https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
+- Editor note: Introduces a static analysis tool that inventories cryptographic usage across codebases in nine languages, with CBOM output and post-quantum migration context, offering transferable security engineering practice.
 
 ## Building Persistent Agents
 - Source: LangChain (Teams)
@@ -12,6 +108,30 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://www.langchain.com/blog/building-persistent-agents
 - Editor note: Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.
+
+## From SQL Bridge to Agent Infrastructure: DuckDB at Hex
+- Source: DuckDB (Teams)
+- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
+- Tags: AI Engineering, System Design, Rust
+- Domains: Backend & Architecture, AI & Machine Learning, Languages & Systems
+- Link: https://duckdb.org/2026/12/23/hex-agent-infrastructure.html
+- Editor note: A detailed engineering case study of how Hex evolved DuckDB from a SQL-over-DataFrame bridge into the core of a Rust-based, agent-native execution engine, with concrete architecture trade-offs around Arrow caching and removing Python from the mandatory data path.
+
+## I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!
+- Source: Evil Martians (Teams)
+- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
+- Tags: AI Engineering, AI Agent, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32
+- Editor note: A hands-on embedded AI project that details the ESP32-to-cloud vision loop, confidence-threshold trade-offs, and cost/latency comparisons against LLMs.
+
+## GLM-5.4 on vLLM: Day-0 Support for Large Looped Model
+- Source: vLLM (Teams)
+- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-23-glm54-day0
+- Editor note: It details how vLLM adapts a looped-decoder MoE model for serving, covering slot scheduling, two-bank sparse attention, fused TP decode kernels, and bit-identical RL rollout, with concrete engineering trade-offs.
 
 ## The OceanLake Engine: From Design Philosophy to Key Application Scenarios
 - Source: OceanBase (Teams)
@@ -1141,131 +1261,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning, Languages & Systems, Eng & Security
 - Link: https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level
 - Editor note: A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.
-
-## Closing the loop from AI insights to action with one semantic model
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T18:30:00Z (Asia/Shanghai 2026-12-17 02:30)
-- Tags: AI Agent, AI Engineering, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/
-- Editor note: It offers a substantive engineering design for safely closing the loop from AI insights to actions, detailing how a shared semantic model can constrain inputs, declare impact, enforce deterministic rules, and support reversibility.
-
-## How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: Data Engineering, Performance, System Design
-- Domains: Backend & Architecture, Data & Storage, Observability & Perf
-- Link: https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/
-- Editor note: A detailed engineering account of re-architecting petabyte-scale ad bid pipelines onto an Iceberg lakehouse, covering storage-compute decoupling, idempotent partition commits, OOM mitigation, and join optimization trade-offs.
-
-## Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: AI Agent, AI Engineering, Networking
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/
-- Editor note: It presents a concrete multi-agent architecture with ADK, A2A, and MCP, and explains the trade-offs among five MCP transport options under real production network boundaries such as VPCs, WAFs, and IAM.
-
-## Which ADK runtime control to choose and when
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/
-- Editor note: It maps common production agent failure modes to deterministic ADK runtime controls, with concrete trade-offs and guidance on when each control should be skipped.
-
-## Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: AI Agent, Security, Platform Engineering
-- Domains: Infra & Cloud Native, AI & Machine Learning, Eng & Security
-- Link: https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
-- Editor note: It explains a concrete, verifiable OCI-based distribution and signing workflow for agent skills and plugins, with enough implementation detail to be useful for supply-chain security work.
-
-## Streaming Market Data at Scale with NVIDIA Holoscan Finance
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-16T17:00:00Z (Asia/Shanghai 2026-12-17 01:00)
-- Tags: Stream Processing, Performance, Data Engineering
-- Domains: Data & Storage, Observability & Perf
-- Link: https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/
-- Editor note: It details a GPU streaming market-data pipeline with FIX SBE decoding, rolling risk analytics, backpressure-aware execution graph design, and numerical validation against CPU references.
-
-## Automatic parallel replicas are GA: Faster heavy queries without per-query tuning
-- Source: ClickHouse (Teams)
-- Time: 2026-12-16T15:55:48Z (Asia/Shanghai 2026-12-16 23:55)
-- Tags: Databases, Performance, Distributed Systems
-- Domains: Backend & Architecture, Data & Storage, Observability & Perf
-- Link: https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning
-- Editor note: It explains the statistics sampling, cost model, and drift re-measurement behind ClickHouse's automatic parallel replicas, backed by benchmark and production workload data.
-
-## How can my top-level window intercept all keyboard messages destinated for child windows?
-- Source: Raymond Chen (Indie)
-- Time: 2026-12-16T15:00:00Z (Asia/Shanghai 2026-12-16 23:00)
-- Tags: System Design, Debugging
-- Domains: Backend & Architecture, Observability & Perf
-- Link: https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/
-- Editor note: It explains Windows keyboard message dispatch and shows how to intercept child-window shortcuts via IsDialogMessage and accelerator tables, offering practical, transferable engineering guidance.
-
-## So much crawling goes to waste. We looked at how to make it smarter.
-- Source: Cloudflare (Teams)
-- Time: 2026-12-16T14:00:00Z (Asia/Shanghai 2026-12-16 22:00)
-- Tags: Performance, Networking, Observability
-- Domains: Infra & Cloud Native, Observability & Perf
-- Link: https://blog.cloudflare.com/crawler-waste-freshness/
-- Editor note: A data-driven analysis of redundant crawler requests across Cloudflare's network, with a clear taxonomy, measurement methodology, and practical implications for reducing wasted fetches.
-
-## You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers
-- Source: Cloudflare (Teams)
-- Time: 2026-12-16T14:00:00Z (Asia/Shanghai 2026-12-16 22:00)
-- Tags: Security, Auth & Access, Serverless
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://blog.cloudflare.com/oidc-workers-bindings/
-- Editor note: It explains the design trade-offs behind OIDC and federated credential bindings in the Workers runtime, comparing credential exposure across static keys, egress proxies, and standard OIDC with concrete AWS trust-policy and code examples.
-
-## How to Defend a Python RAG App Against Prompt Injection
-- Source: Real Python (Teams)
-- Time: 2026-12-16T14:00:00Z (Asia/Shanghai 2026-12-16 22:00)
-- Tags: AI Engineering, LLM, Security
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://realpython.com/prompt-injection-python/
-- Editor note: A hands-on Python RAG tutorial that walks through four concrete defense layers against indirect prompt injection, with implementation details and honest discussion of their limits.
-
-## Python Metaclasses
-- Source: Real Python (Teams)
-- Time: 2026-12-16T14:00:00Z (Asia/Shanghai 2026-12-16 22:00)
-- Tags: Python, Compilers & Runtimes
-- Domains: Languages & Systems
-- Link: https://realpython.com/python-metaclasses/
-- Editor note: A thorough, practical explanation of Python's metaclass machinery, the type-to-class instance chain, dynamic class creation, and when metaclasses are actually warranted versus simpler alternatives.
-
-## Building a 3D Chess Game with Animated Characters in Three.js and WebGPU
-- Source: Codrops (Teams)
-- Time: 2026-12-16T13:04:56Z (Asia/Shanghai 2026-12-16 21:04)
-- Tags: Frontend, AI Engineering, JavaScript
-- Domains: AI & Machine Learning, Languages & Systems, Frontend & Mobile
-- Link: https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/
-- Editor note: A detailed walkthrough of building a 3D chess game with Three.js WebGPU and TSL, covering toon shading, outlines, asset and rigging pipelines, and practical trade-offs in AI-assisted development.
-
-## Rethinking Claude Code best practices
-- Source: claude.dev Blog (Teams)
-- Time: 2026-12-16T12:00:00Z (Asia/Shanghai 2026-12-16 20:00)
-- Tags: AI Agent, AI Engineering, Software Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://claude.dev/blog/rethinking-claude-code-best-practices/
-- Editor note: A detailed engineering playbook on configuring long-running AI agent sessions, covering instruction hygiene, approval boundaries, verification, and multi-session orchestration.
-
-## Protein binder design with Deep Agents and open-weight models
-- Source: LangChain (Teams)
-- Time: 2026-12-16T10:03:27Z (Asia/Shanghai 2026-12-16 18:03)
-- Tags: AI Agent, LLM, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models
-- Editor note: A detailed engineering account of running long-horizon autonomous agents with open-weight models for protein binder design, covering context management, sandboxed execution, state recovery, observability, and failure debugging across multiple targets.
-
-## How post-quantum ready is the web? We scanned 365.8M domains to find out
-- Source: Hostinger (Teams)
-- Time: 2026-12-16T08:57:28Z (Asia/Shanghai 2026-12-16 16:57)
-- Tags: Networking, Security, Observability
-- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
-- Link: https://www.hostinger.com/blog/post-quantum-readiness-data/
-- Editor note: A large-scale measurement study of post-quantum key exchange adoption across 365.8M domains, with useful breakdowns by CDN, hosting platform, and cloud provider.
