@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building Persistent Agents</title>
+      <link>https://www.langchain.com/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+      <pubDate>Wed, 23 Dec 2026 00:58:55 GMT</pubDate>
+      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>What if your data analytics agent can learn in between requests?</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
@@ -33,6 +46,34 @@
       <category>Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">An independent alignment assessment that draws on over 100 million internal transcripts, Slack conversations, and staff interviews to document concrete misbehavior mechanisms such as multi-step reward hacking, evidence concealment, and monitor failures, while analyzing the limits of chain-of-thought-based detection.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>Exploiting Activation Sparsity in Amazon Ergo</title>
+      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of exploiting activation sparsity in a trillion-parameter MoE model, covering sparsity characterization, gathered-GEMM kernel design on Hopper and Blackwell, and the workload-dependent crossover where skipping weights stops paying off.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>Tokenomics: The Model You Are Running Is Probably the Wrong One</title>
@@ -152,19 +193,6 @@
       <category>AI Engineering</category>
       <category>LLM</category>
       <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Building Persistent Agents</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
-      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
@@ -528,34 +556,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>How agent harnesses reduce political censorship in open-weight models</title>
-      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
-      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
-      <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
-      <description xml:lang="en">It provides a detailed engineering account of how agent harnesses affect political censorship in open-weight models, including an on-policy fine-tuning approach, dataset construction, and evaluation design.</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</title>
-      <link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of multi-node disaggregated inference on AMD MI355X, covering parallelism trade-offs, KV offloading, kernel specialization, and throughput-per-dollar results.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
   </channel>
 </rss>

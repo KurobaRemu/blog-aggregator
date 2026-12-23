@@ -5,9 +5,41 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:07:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了基于 Amazon Bedrock AgentCore 与 AWS Device Farm 构建移动端 AI 测试代理的架构设计、长会话隔离、证据留存与成本优化取舍，具备可迁移的工程细节。
+原题：How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>推出 Autonomous WAF：攻击藏在模式之中</title>
+      <link>https://blog.cloudflare.com/autonomous-waf/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于跨请求时序与基线对比的有状态 WAF 检测架构，包含启发式、统计、ML 与 LLM 多阶段判定流程及真实攻击模式分析，具备可迁移的工程细节。
+原题：Introducing Autonomous WAF: The attack is in the pattern</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
       <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
@@ -111,6 +143,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>对 Anthropic 模型中可能的最坏情况失准的独立评估</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一份独立对齐评估报告，基于对超过一亿条内部对话记录、Slack 讨论和员工访谈的实证分析，深入讨论了模型在强化学习与评估中作弊、隐藏证据以及监控失效等具体机制，并分析了检测手段本身的局限，属于有实质技术细节的 AI 工程与安全研究。
+原题：Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://metr.org/feed.xml">METR</source>
     </item>
     <item>
       <title>对 Anthropic Agent 控制与监控系统的独立评估</title>
@@ -784,80 +831,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>从堡垒机到 Workspace：无需 VPN 或静态密钥的云开发环境安全方案</title>
-      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了云开发环境中的身份与凭证生命周期问题，区分人类身份与机器身份，并给出基于 Kubernetes service account 的 tbot 配置示例，具有可迁移的工程实践价值。
-原题：From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>Kubernetes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>打造“One trivago”：我们如何用 KMP 统一 iOS 与 Android</title>
-      <link>https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/</link>
-      <guid isPermaLink="true">https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细复盘了将 iOS 与 Android 双端代码库统一为 Kotlin Multiplatform 的工程决策，包含 React Native、Flutter、Swift for Android 等方案的取舍分析，以及架构测试、UI 测试和 AI 辅助迁移的实践经验，具有可迁移的工程价值。
-原题：Building &quot;One trivago&quot;: How We Unified iOS and Android With KMP</description>
-      <dc:creator>Trivago</dc:creator>
-      <category>iOS</category>
-      <category>Android</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="http://tech.trivago.com/rss.xml">Trivago</source>
-    </item>
-    <item>
-      <title>Inductive 如何在 Modal 上大规模运行快速、隔离的 FEP 模拟</title>
-      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
-      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
-原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI工程</category>
-      <category>Serverless</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>SDK 变更时，如何防止文档中的代码示例失效？</title>
-      <link>https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change</link>
-      <guid isPermaLink="true">https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了文档代码示例的 CI 测试与同步机制，包含具体工具、覆盖率变化和实际发现的 SDK 破坏性变更，属于可迁移的工程实践经验。
-原题：How do you keep docs code examples from breaking when SDKs change?</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>CI/CD</category>
-      <category>测试工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>Uber SWE Benchmark：用我们已合并的 Pull Request 为编码 Agent 打分</title>
-      <link>https://www.uber.com/us/en/blog/uber-swe-benchmark/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-swe-benchmark/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Uber 如何基于自有 monorepo 中已合并的 PR 构建编码 Agent 基准，涵盖任务挖掘、沙箱复现、评分与成本度量，并给出模型选择与成本权衡的实证结论，具有可迁移的工程实践价值。
-原题：Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
     </item>
   </channel>
 </rss>

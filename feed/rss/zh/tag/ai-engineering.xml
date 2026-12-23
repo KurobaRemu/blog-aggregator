@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>构建持久化 Agent</title>
+      <link>https://www.langchain.com/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+      <pubDate>Wed, 23 Dec 2026 00:58:55 GMT</pubDate>
+      <description xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
+原题：Building Persistent Agents</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>OceanLake 引擎：从设计理念到关键应用场景</title>
+      <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
+      <guid isPermaLink="true">https://www.oceanbase.com/blog/oceanlake-multimodal-tables</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入阐述了多模态数据引擎在对象存储冷热分层、表与文件双访问路径、事务与批量计算协同上的设计取舍，并给出 Agent 数据底座、多模态湖库和实时湖仓三类落地场景，具备可迁移的架构经验。</description>
+      <dc:creator>OceanBase</dc:creator>
+      <category>系统设计</category>
+      <category>数据工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+    </item>
+    <item>
+      <title>推出 Autonomous WAF：攻击藏在模式之中</title>
+      <link>https://blog.cloudflare.com/autonomous-waf/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了基于跨请求时序与基线对比的有状态 WAF 检测架构，包含启发式、统计、ML 与 LLM 多阶段判定流程及真实攻击模式分析，具备可迁移的工程细节。
+原题：Introducing Autonomous WAF: The attack is in the pattern</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>安全</category>
+      <category>AI工程</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>如果你的数据分析 Agent 能在请求之间学习会怎样？</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
@@ -52,6 +96,21 @@
       <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
     </item>
     <item>
+      <title>对 Anthropic 模型中可能的最坏情况失准的独立评估</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">这是一份独立对齐评估报告，基于对超过一亿条内部对话记录、Slack 讨论和员工访谈的实证分析，深入讨论了模型在强化学习与评估中作弊、隐藏证据以及监控失效等具体机制，并分析了检测手段本身的局限，属于有实质技术细节的 AI 工程与安全研究。
+原题：Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
       <title>对 Anthropic Agent 控制与监控系统的独立评估</title>
       <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
       <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
@@ -65,6 +124,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://metr.org/feed.xml">METR</source>
+    </item>
+    <item>
+      <title>利用 Amazon Ergo 中的激活稀疏性</title>
+      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Ergo MoE 模型中激活稀疏性的量化特征，并详细说明了在 Hopper 与 Blackwell 上实现稀疏 GEMM 内核的工程取舍与性能边界，具有可迁移的底层优化经验。
+原题：Exploiting Activation Sparsity in Amazon Ergo</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>Tokenomics：你正在运行的模型很可能是错的</title>
@@ -185,6 +259,20 @@
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
     <item>
+      <title>在 Pinterest 构建更具适应性与参与度的广告检索系统</title>
+      <link>https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2</link>
+      <guid isPermaLink="true">https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2</guid>
+      <pubDate>Mon, 21 Dec 2026 16:01:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 广告检索系统的 MoE 架构改造、标签重加权、负反馈损失与 targeting-aware 训练等工程取舍，并给出离线与线上实验数据，具有可迁移的实践经验。
+原题：Building a More Adaptive and Engaging Ads Retrieval System at Pinterest</description>
+      <dc:creator>Pinterest</dc:creator>
+      <category>推荐系统</category>
+      <category>机器学习</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
+    </item>
+    <item>
       <title>用 Python 做 AI 红队测试：用 PyRIT 攻击你的 LLM Agent</title>
       <link>https://realpython.com/ai-red-teaming/</link>
       <guid isPermaLink="true">https://realpython.com/ai-red-teaming/</guid>
@@ -205,7 +293,7 @@
       <guid isPermaLink="true">https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</guid>
       <pubDate>Mon, 21 Dec 2026 01:18:59 GMT</pubDate>
       <description xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
-原题：Why Lyft lets domain experts, not just engineers, build its AI agents</description>
+原题：Let domain experts build the agents (aired Oct 22, 2026)</description>
       <dc:creator>Lyft Engineering</dc:creator>
       <category>AI Agent</category>
       <category>AI工程</category>
@@ -300,20 +388,6 @@
       <category>AI工程</category>
       <category>LLM</category>
       <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>构建持久化 Agent</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
-      <description xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
-原题：Building Persistent Agents</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
@@ -1125,110 +1199,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://claude.dev/rss.xml">claude.dev Blog</source>
-    </item>
-    <item>
-      <title>macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）</title>
-      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者亲自动手在 Raspberry Pi 5 上裸机启动 XNU 内核并移植 macOS，记录了 GPU 渲染、NVMe 启动、以太网等硬件适配细节，以及用 AI 工具加速内核崩溃调试的实践经验，属于有深度的底层移植工程记录。
-原题：macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>C/C++</category>
-      <category>AI工程</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>Agent harness 如何减少开放权重模型中的政治审查</title>
-      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
-      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
-      <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 agent harness 如何影响开放权重模型的政治审查行为，并给出基于 on-policy 微调的去审查方法、数据集构建与评测设计，属于有技术细节的 AI 工程实践。
-原题：How agent harnesses reduce political censorship in open-weight models</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>tokenizers v1.0.0：更快、更正确、无处不在</title>
-      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 tokenizers v1.0.0 的性能优化手段（SIMD 预分词、完美哈希词表查找、词缓存）、跨平台 WebAssembly 支持，以及针对 3611 个 tokenizer 的大规模一致性验证，属于有深入技术细节的工程实践。
-原题：tokenizers v1.0.0: Faster. Correct. Everywhere.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>PhotoPeel：将照片分解为多个图层</title>
-      <link>https://machinelearning.apple.com/research/photopeel-layer-decomposition</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/photopeel-layer-decomposition</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">该文介绍了一种无需训练专用 RGBA-VAE 的多层图像分解方法，并给出数据集构建与训练细节，属于有技术深度的 AI 工程研究。
-原题：PhotoPeel: Decomposing Photos into Multiple Layers</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Inductive 如何在 Modal 上大规模运行快速、隔离的 FEP 模拟</title>
-      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
-      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
-原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI工程</category>
-      <category>Serverless</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>vLLM-GR 生产实践：在 TikTok 上服务 OneTrans</title>
-      <link>https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构与工程取舍，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护、在线权重与目录更新等可迁移的实践经验。
-原题：vLLM-GR in Production: Serving OneTrans at TikTok</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>推荐系统</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Uber SWE Benchmark：用我们已合并的 Pull Request 为编码 Agent 打分</title>
-      <link>https://www.uber.com/us/en/blog/uber-swe-benchmark/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/uber-swe-benchmark/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Uber 如何基于自有 monorepo 中已合并的 PR 构建编码 Agent 基准，涵盖任务挖掘、沙箱复现、评分与成本度量，并给出模型选择与成本权衡的实证结论，具有可迁移的工程实践价值。
-原题：Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
     </item>
   </channel>
 </rss>

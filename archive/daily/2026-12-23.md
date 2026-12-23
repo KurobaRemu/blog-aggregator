@@ -1,8 +1,43 @@
 # 工程博客聚合 · 日报 · 2026-12-23
 
-生成时间：2026-12-22T20:14:02Z（北京时间 2026-12-23 04:14）
-篇数：6
-snapshot_id：bdf88a7255187596
+生成时间：2026-12-23T08:23:02Z（北京时间 2026-12-23 16:23）
+篇数：10
+snapshot_id：0cb4d41e539c4341
+
+## 构建持久化 Agent
+- 来源：LangChain（公司团队）
+- 时间：2026-12-23T00:58:55Z（北京时间 2026-12-23 08:58）
+- 标签：AI Agent, AI工程, LLM
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/building-persistent-agents
+- 原题：Building Persistent Agents
+- 编辑理由：LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
+
+## OceanLake 引擎：从设计理念到关键应用场景
+- 来源：OceanBase（公司团队）
+- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
+- 标签：系统设计, 数据工程, AI工程
+- 领域：后端与架构, 数据与存储, AI 与机器学习
+- 链接：https://www.oceanbase.com/blog/oceanlake-multimodal-tables
+- 编辑理由：文章深入阐述了多模态数据引擎在对象存储冷热分层、表与文件双访问路径、事务与批量计算协同上的设计取舍，并给出 Agent 数据底座、多模态湖库和实时湖仓三类落地场景，具备可迁移的架构经验。
+
+## QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%
+- 来源：AWS Architecture Blog（公司团队）
+- 时间：2026-12-22T21:07:23Z（北京时间 2026-12-23 05:07）
+- 标签：AI Agent, 测试工程, AWS
+- 领域：基础设施与云原生, AI 与机器学习, 工程效能与安全
+- 链接：https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/
+- 原题：How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore
+- 编辑理由：文章详细介绍了基于 Amazon Bedrock AgentCore 与 AWS Device Farm 构建移动端 AI 测试代理的架构设计、长会话隔离、证据留存与成本优化取舍，具备可迁移的工程细节。
+
+## 推出 Autonomous WAF：攻击藏在模式之中
+- 来源：Cloudflare（公司团队）
+- 时间：2026-12-22T20:50:57Z（北京时间 2026-12-23 04:50）
+- 标签：安全, AI工程, 可观测性
+- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
+- 链接：https://blog.cloudflare.com/autonomous-waf/
+- 原题：Introducing Autonomous WAF: The attack is in the pattern
+- 编辑理由：文章深入介绍了基于跨请求时序与基线对比的有状态 WAF 检测架构，包含启发式、统计、ML 与 LLM 多阶段判定流程及真实攻击模式分析，具备可迁移的工程细节。
 
 ## 我们如何为 Cloudflare Realtime 构建 UDP 洪水防护
 - 来源：Cloudflare（公司团队）

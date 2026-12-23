@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
+      <link>https://blog.cloudflare.com/autonomous-waf/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+      <description xml:lang="en">It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>Lessons from the front lines: Defending against AI-powered cyber attacks</title>
       <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
@@ -37,6 +52,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>Exploiting Activation Sparsity in Amazon Ergo</title>
+      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of exploiting activation sparsity in a trillion-parameter MoE model, covering sparsity characterization, gathered-GEMM kernel design on Hopper and Blackwell, and the workload-dependent crossover where skipping weights stops paying off.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>VC time travelling in Emacs</title>
@@ -293,35 +322,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
-      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of tokenizers v1.0.0&apos;s performance work—SIMD pre-tokenization, perfect-hash vocabulary lookups, and a large-scale parity survey across thousands of tokenizers—with concrete design trade-offs and cross-platform deployment details.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>vLLM-GR in Production: Serving OneTrans at TikTok</title>
-      <link>https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed production engineering account of serving OneTrans with vLLM-GR at TikTok, covering low-overhead request paths, prefix-cache-aware routing, batching with overload protection, and live model and catalog updates.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Recommendations</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
   </channel>
 </rss>

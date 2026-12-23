@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/recommendations.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -22,6 +22,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://medium.engineering/feed">Medium</source>
+    </item>
+    <item>
+      <title>在 Pinterest 构建更具适应性与参与度的广告检索系统</title>
+      <link>https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2</link>
+      <guid isPermaLink="true">https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2</guid>
+      <pubDate>Mon, 21 Dec 2026 16:01:02 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 广告检索系统的 MoE 架构改造、标签重加权、负反馈损失与 targeting-aware 训练等工程取舍，并给出离线与线上实验数据，具有可迁移的实践经验。
+原题：Building a More Adaptive and Engaging Ads Retrieval System at Pinterest</description>
+      <dc:creator>Pinterest</dc:creator>
+      <category>推荐系统</category>
+      <category>机器学习</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
     </item>
     <item>
       <title>Netflix 基于 Semantic IDs 的生成式推荐</title>
@@ -51,21 +65,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>vLLM-GR 生产实践：在 TikTok 上服务 OneTrans</title>
-      <link>https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构与工程取舍，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护、在线权重与目录更新等可迁移的实践经验。
-原题：vLLM-GR in Production: Serving OneTrans at TikTok</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>推荐系统</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
   </channel>
 </rss>

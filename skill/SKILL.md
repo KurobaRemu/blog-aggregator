@@ -6,7 +6,7 @@ description: 读取工程博客聚合的 keep 摘要、RSS 与领域切片。定
 # 工程博客聚合
 
 先读 https://blog-aggregator.pages.dev/llms.txt 。
-当前约 370 个源，48 小时 Markdown 约 35.1 KB / 9.2k token。
+当前约 370 个源，48 小时 Markdown 约 28.3 KB / 7.5k token。
 
 ## 定时
 

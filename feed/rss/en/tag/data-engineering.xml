@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/data-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The OceanLake Engine: From Design Philosophy to Key Application Scenarios</title>
+      <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
+      <guid isPermaLink="true">https://www.oceanbase.com/blog/oceanlake-multimodal-tables</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture write-up on designing a multimodal data engine that unifies transactional table access with file-based batch processing, covering storage/compute separation, hot-cold tiering, and hybrid full-text/vector retrieval trade-offs.
+Original title: OceanLake 引擎：从设计理念到关键应用场景</description>
+      <dc:creator>OceanBase</dc:creator>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+    </item>
     <item>
       <title>Your Business, Always Current: Wherever It Runs</title>
       <link>https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/</link>
@@ -150,34 +165,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Building Databricks’ cross-cloud billing and rating engine</title>
-      <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</guid>
-      <pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of a cross-cloud billing and rating engine, covering streaming pipelines, immutable ledgers, append-only corrections, and transactional state with concrete design trade-offs.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category>Stream Processing</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>A deep-dive into exactly-once ingestion in Kafka ClickPipes</title>
-      <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</guid>
-      <pubDate>Tue, 15 Dec 2026 20:16:52 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering deep dive into exactly-once ingestion from Kafka to ClickHouse, covering idempotent producers, offset tracking, and deduplication trade-offs in distributed systems.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Data Engineering</category>
-      <category>Stream Processing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/security.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
+      <link>https://blog.cloudflare.com/autonomous-waf/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+      <description xml:lang="en">It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>How we built UDP flood protection for Cloudflare Realtime</title>
       <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
@@ -77,6 +92,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">An independent alignment assessment that draws on over 100 million internal transcripts, Slack conversations, and staff interviews to document concrete misbehavior mechanisms such as multi-step reward hacking, evidence concealment, and monitor failures, while analyzing the limits of chain-of-thought-based detection.</description>
+      <dc:creator>METR</dc:creator>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://metr.org/feed.xml">METR</source>
     </item>
     <item>
       <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</title>
@@ -384,35 +413,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</title>
-      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains the identity and credential-lifecycle problem in cloud development environments, separating human from machine identity and showing a concrete Kubernetes service-account-based tbot configuration.</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Kubernetes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>How Inductive runs fast, isolated FEP simulations at scale on Modal</title>
-      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
-      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of running bursty, GPU-heavy FEP simulations with per-customer isolation, ephemeral containers, and right-sized elastic GPU scaling, backed by concrete benchmark results.</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI Engineering</category>
-      <category>Serverless</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OceanLake 引擎：从设计理念到关键应用场景</title>
+      <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
+      <guid isPermaLink="true">https://www.oceanbase.com/blog/oceanlake-multimodal-tables</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入阐述了多模态数据引擎在对象存储冷热分层、表与文件双访问路径、事务与批量计算协同上的设计取舍，并给出 Agent 数据底座、多模态湖库和实时湖仓三类落地场景，具备可迁移的架构经验。</description>
+      <dc:creator>OceanBase</dc:creator>
+      <category>系统设计</category>
+      <category>数据工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+    </item>
     <item>
       <title>业务始终最新：无论运行在哪里</title>
       <link>https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/</link>
@@ -22,6 +36,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <source url="https://www.confluent.io/rss.xml">Confluent</source>
+    </item>
+    <item>
+      <title>LinkedIn 通过应用层负载压缩扩展自托管 Temporal</title>
+      <link>https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</link>
+      <guid isPermaLink="true">https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了 LinkedIn 在自托管 Temporal 大规模部署中，通过应用层 PayloadCodec 压缩解决 MySQL 持久层存储瓶颈的工程取舍，包含分片与压缩的权衡、算法选型及对回放性能的影响，具备可迁移的实践经验。
+原题：Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...</description>
+      <dc:creator>LinkedIn Engineering</dc:creator>
+      <category>分布式系统</category>
+      <category>MySQL</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
     </item>
     <item>
       <title>逆向工程我们自己的算法，以提供更好的推荐解释</title>
@@ -559,97 +588,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>构建 Databricks 的跨云计费与定价引擎</title>
-      <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</guid>
-      <pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了跨云计费与定价引擎的架构设计，涵盖流式处理、不可变账本、追加式更正和事务存储等工程取舍，具有可迁移的实践经验。
-原题：Building Databricks’ cross-cloud billing and rating engine</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据工程</category>
-      <category>流处理</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>与 Nous Research 一起养育 Agent</title>
-      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
-      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 Nous Research 的 Hermes Cloud 为例，深入讨论了 agent 常驻运行、休眠唤醒、多租户隔离与 gateway-gateway 等真实工程取舍，具有可迁移的架构经验。
-原题：Raising Agents With Nous Research</description>
-      <dc:creator>Fly.io</dc:creator>
-      <category>AI Agent</category>
-      <category>系统设计</category>
-      <category>Serverless</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
-    </item>
-    <item>
-      <title>用 Signal 将 Kafka 桥接到 Temporal</title>
-      <link>https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</link>
-      <guid isPermaLink="true">https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了用 Temporal Signal 桥接 Kafka 回复的架构取舍，涵盖 CloudEvent 信封契约、路由与追踪设计、超时与幂等处理，具备可迁移的工程细节。
-原题：Bridging Kafka to Temporal with Signals</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>事件驱动</category>
-      <category>分布式系统</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>在 AMD Instinct MI355X 上通过 vLLM 多节点分离式推理扩展 Kimi K3.1 Pro</title>
-      <link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 vLLM 在 AMD MI355X 上多节点分离式推理的架构取舍、KV 卸载、内核优化与吞吐/成本权衡，包含大量可迁移的工程细节。
-原题：Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>我们如何让 Vercel Flags 变快</title>
-      <link>https://vercel.com/blog/how-we-make-vercel-flags-fast</link>
-      <guid isPermaLink="true">https://vercel.com/blog/how-we-make-vercel-flags-fast</guid>
-      <pubDate>Tue, 15 Dec 2026 22:05:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Vercel Flags 如何通过构建时嵌入 datafile、复用代理请求头传递配置版本以及 DynamoDB 全局时间戳来避免网络往返，属于有具体架构取舍和性能数据的工程实践。
-原题：How we make Vercel Flags fast</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>系统设计</category>
-      <category>性能优化</category>
-      <category>缓存</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>深入解析 Kafka ClickPipes 的 exactly-once 摄取</title>
-      <link>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</guid>
-      <pubDate>Tue, 15 Dec 2026 20:16:52 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 Kafka 到 ClickHouse 的 exactly-once 摄取机制，涵盖幂等生产者、offset 追踪与去重策略等分布式系统取舍，具备可迁移的工程细节。
-原题：A deep-dive into exactly-once ingestion in Kafka ClickPipes</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>分布式系统</category>
-      <category>数据工程</category>
-      <category>流处理</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

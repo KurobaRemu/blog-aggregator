@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:07:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了基于 Amazon Bedrock AgentCore 与 AWS Device Farm 构建移动端 AI 测试代理的架构设计、长会话隔离、证据留存与成本优化取舍，具备可迁移的工程细节。
+原题：How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
     <item>
       <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
       <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
@@ -91,7 +107,7 @@
       <guid isPermaLink="true">https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</guid>
       <pubDate>Mon, 21 Dec 2026 01:18:59 GMT</pubDate>
       <description xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
-原题：Why Lyft lets domain experts, not just engineers, build its AI agents</description>
+原题：Let domain experts build the agents (aired Oct 22, 2026)</description>
       <dc:creator>Lyft Engineering</dc:creator>
       <category>AI Agent</category>
       <category>AI工程</category>
@@ -395,84 +411,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）</title>
-      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者亲自动手在 Raspberry Pi 5 上裸机启动 XNU 内核并移植 macOS，记录了 GPU 渲染、NVMe 启动、以太网等硬件适配细节，以及用 AI 工具加速内核崩溃调试的实践经验，属于有深度的底层移植工程记录。
-原题：macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>C/C++</category>
-      <category>AI工程</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>为 Linux 内核打补丁，让构建缓存初始化提速 99%</title>
-      <link>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</link>
-      <guid isPermaLink="true">https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</guid>
-      <pubDate>Wed, 16 Dec 2026 03:02:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章完整复盘了从生产性能回归定位到 Linux 内核 loop 设备脏数据等待、编写补丁并上游修复的全过程，具备扎实的内核与性能调试细节，可迁移性强。
-原题：Patching the Linux kernel for 99% faster build cache initialization</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>Linux</category>
-      <category>性能优化</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>从堡垒机到 Workspace：无需 VPN 或静态密钥的云开发环境安全方案</title>
-      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了云开发环境中的身份与凭证生命周期问题，区分人类身份与机器身份，并给出基于 Kubernetes service account 的 tbot 配置示例，具有可迁移的工程实践价值。
-原题：From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>Kubernetes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>与 Nous Research 一起养育 Agent</title>
-      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
-      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 Nous Research 的 Hermes Cloud 为例，深入讨论了 agent 常驻运行、休眠唤醒、多租户隔离与 gateway-gateway 等真实工程取舍，具有可迁移的架构经验。
-原题：Raising Agents With Nous Research</description>
-      <dc:creator>Fly.io</dc:creator>
-      <category>AI Agent</category>
-      <category>系统设计</category>
-      <category>Serverless</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
-    </item>
-    <item>
-      <title>Inductive 如何在 Modal 上大规模运行快速、隔离的 FEP 模拟</title>
-      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
-      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
-原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI工程</category>
-      <category>Serverless</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
   </channel>
 </rss>

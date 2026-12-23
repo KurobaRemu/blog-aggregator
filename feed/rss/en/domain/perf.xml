@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
+      <link>https://blog.cloudflare.com/autonomous-waf/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+      <description xml:lang="en">It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>Security</category>
+      <category>AI Engineering</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>How we built UDP flood protection for Cloudflare Realtime</title>
       <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
@@ -67,6 +82,34 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>Exploiting Activation Sparsity in Amazon Ergo</title>
+      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of exploiting activation sparsity in a trillion-parameter MoE model, covering sparsity characterization, gathered-GEMM kernel design on Hopper and Blackwell, and the workload-dependent crossover where skipping weights stops paying off.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...</title>
+      <link>https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</link>
+      <guid isPermaLink="true">https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of scaling self-hosted Temporal at LinkedIn, covering the sharding-versus-compression tradeoff, PayloadCodec design, and how smaller histories improve replay and caching performance.</description>
+      <dc:creator>LinkedIn Engineering</dc:creator>
+      <category>Distributed Systems</category>
+      <category>MySQL</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
     </item>
     <item>
       <title>From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</title>
@@ -615,92 +658,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>Patching the Linux kernel for 99% faster build cache initialization</title>
-      <link>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</link>
-      <guid isPermaLink="true">https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</guid>
-      <pubDate>Wed, 16 Dec 2026 03:02:00 GMT</pubDate>
-      <description xml:lang="en">A detailed production performance regression investigation that traces slow SquashFS build-cache mounts to a Linux kernel loop-device change, validates the hypothesis with a proof of concept, and lands an upstream fix.</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>Linux</category>
-      <category>Performance</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times</title>
-      <link>https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed migration case study covering a 27 TB Postgres reporting bottleneck, ClickPipes-based migration, unified schema design, and measured latency improvements.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
-      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of tokenizers v1.0.0&apos;s performance work—SIMD pre-tokenization, perfect-hash vocabulary lookups, and a large-scale parity survey across thousands of tokenizers—with concrete design trade-offs and cross-platform deployment details.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>vLLM-GR in Production: Serving OneTrans at TikTok</title>
-      <link>https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed production engineering account of serving OneTrans with vLLM-GR at TikTok, covering low-overhead request paths, prefix-cache-aware routing, batching with overload protection, and live model and catalog updates.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Recommendations</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</title>
-      <link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of multi-node disaggregated inference on AMD MI355X, covering parallelism trade-offs, KV offloading, kernel specialization, and throughput-per-dollar results.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>How we make Vercel Flags fast</title>
-      <link>https://vercel.com/blog/how-we-make-vercel-flags-fast</link>
-      <guid isPermaLink="true">https://vercel.com/blog/how-we-make-vercel-flags-fast</guid>
-      <pubDate>Tue, 15 Dec 2026 22:05:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of how Vercel Flags avoids network round trips by embedding datafiles at build time, piggybacking config versions on proxy request headers, and tracking updates via a global DynamoDB timestamp, with concrete latency data.</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>System Design</category>
-      <category>Performance</category>
-      <category>Caching</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://vercel.com/atom">Vercel</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The OceanLake Engine: From Design Philosophy to Key Application Scenarios</title>
+      <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
+      <guid isPermaLink="true">https://www.oceanbase.com/blog/oceanlake-multimodal-tables</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed architecture write-up on designing a multimodal data engine that unifies transactional table access with file-based batch processing, covering storage/compute separation, hot-cold tiering, and hybrid full-text/vector retrieval trade-offs.
+Original title: OceanLake 引擎：从设计理念到关键应用场景</description>
+      <dc:creator>OceanBase</dc:creator>
+      <category>System Design</category>
+      <category>Data Engineering</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+    </item>
     <item>
       <title>Your Business, Always Current: Wherever It Runs</title>
       <link>https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/</link>
@@ -274,77 +289,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>Building Databricks’ cross-cloud billing and rating engine</title>
-      <link>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</guid>
-      <pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of a cross-cloud billing and rating engine, covering streaming pipelines, immutable ledgers, append-only corrections, and transactional state with concrete design trade-offs.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Data Engineering</category>
-      <category>Stream Processing</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Raising Agents With Nous Research</title>
-      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
-      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete engineering case study of running always-on agents, covering sleep/wake orchestration, per-agent isolation, and the multi-tenant gateway design behind Hermes Cloud.</description>
-      <dc:creator>Fly.io</dc:creator>
-      <category>AI Agent</category>
-      <category>System Design</category>
-      <category>Serverless</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
-    </item>
-    <item>
-      <title>Bridging Kafka to Temporal with Signals</title>
-      <link>https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</link>
-      <guid isPermaLink="true">https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed design write-up on bridging Kafka replies into Temporal Signals, covering the CloudEvent envelope contract, routing and tracing, per-child timeouts, and idempotency trade-offs.</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>Event-Driven</category>
-      <category>Distributed Systems</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
-    </item>
-    <item>
-      <title>Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</title>
-      <link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of multi-node disaggregated inference on AMD MI355X, covering parallelism trade-offs, KV offloading, kernel specialization, and throughput-per-dollar results.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>How we make Vercel Flags fast</title>
-      <link>https://vercel.com/blog/how-we-make-vercel-flags-fast</link>
-      <guid isPermaLink="true">https://vercel.com/blog/how-we-make-vercel-flags-fast</guid>
-      <pubDate>Tue, 15 Dec 2026 22:05:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of how Vercel Flags avoids network round trips by embedding datafiles at build time, piggybacking config versions on proxy request headers, and tracking updates via a global DynamoDB timestamp, with concrete latency data.</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>System Design</category>
-      <category>Performance</category>
-      <category>Caching</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://vercel.com/atom">Vercel</source>
     </item>
   </channel>
 </rss>

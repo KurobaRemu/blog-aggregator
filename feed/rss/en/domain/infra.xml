@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:02 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:07:23 GMT</pubDate>
+      <description xml:lang="en">It details the architecture and design trade-offs behind an agentic mobile testing system on Amazon Bedrock AgentCore and AWS Device Farm, including long isolated sessions, evidence capture, and cost reduction.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
     <item>
       <title>How we built UDP flood protection for Cloudflare Realtime</title>
       <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
@@ -81,7 +96,7 @@
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
     </item>
     <item>
-      <title>Why Lyft lets domain experts, not just engineers, build its AI agents</title>
+      <title>Let domain experts build the agents (aired Oct 22, 2026)</title>
       <link>https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</link>
       <guid isPermaLink="true">https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4</guid>
       <pubDate>Mon, 21 Dec 2026 01:18:59 GMT</pubDate>
@@ -370,79 +385,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.hostinger.com/blog/feed">Hostinger</source>
-    </item>
-    <item>
-      <title>macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</title>
-      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on account of booting macOS natively on Raspberry Pi 5 via bare-metal XNU, covering GPU rendering, NVMe/Ethernet bring-up, and using AI tooling to speed up kernel panic debugging.</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>C/C++</category>
-      <category>AI Engineering</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>Patching the Linux kernel for 99% faster build cache initialization</title>
-      <link>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</link>
-      <guid isPermaLink="true">https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</guid>
-      <pubDate>Wed, 16 Dec 2026 03:02:00 GMT</pubDate>
-      <description xml:lang="en">A detailed production performance regression investigation that traces slow SquashFS build-cache mounts to a Linux kernel loop-device change, validates the hypothesis with a proof of concept, and lands an upstream fix.</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>Linux</category>
-      <category>Performance</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</title>
-      <link>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</link>
-      <guid isPermaLink="true">https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains the identity and credential-lifecycle problem in cloud development environments, separating human from machine identity and showing a concrete Kubernetes service-account-based tbot configuration.</description>
-      <dc:creator>Teleport</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Kubernetes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://goteleport.com/blog/rss.xml">Teleport</source>
-    </item>
-    <item>
-      <title>Raising Agents With Nous Research</title>
-      <link>https://fly.io/blog/raising-agents-with-nous-research/</link>
-      <guid isPermaLink="true">https://fly.io/blog/raising-agents-with-nous-research/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete engineering case study of running always-on agents, covering sleep/wake orchestration, per-agent isolation, and the multi-tenant gateway design behind Hermes Cloud.</description>
-      <dc:creator>Fly.io</dc:creator>
-      <category>AI Agent</category>
-      <category>System Design</category>
-      <category>Serverless</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://fly.io/blog/feed.xml">Fly.io</source>
-    </item>
-    <item>
-      <title>How Inductive runs fast, isolated FEP simulations at scale on Modal</title>
-      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
-      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of running bursty, GPU-heavy FEP simulations with per-customer isolation, ephemeral containers, and right-sized elastic GPU scaling, backed by concrete benchmark results.</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI Engineering</category>
-      <category>Serverless</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
   </channel>
 </rss>

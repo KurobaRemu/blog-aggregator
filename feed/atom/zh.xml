@@ -4,9 +4,77 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-22T20:14:02Z</updated>
+  <updated>2026-12-23T08:23:02Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>构建持久化 Agent</title>
+    <link href="https://www.langchain.com/blog/building-persistent-agents" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/building-persistent-agents</id>
+    <published>2026-12-23T00:58:55Z</published>
+    <updated>2026-12-23T00:58:55Z</updated>
+    <summary xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
+原题：Building Persistent Agents</summary>
+    <content type="text" xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
+原题：Building Persistent Agents</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI工程"/>
+    <category term="LLM"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>OceanLake 引擎：从设计理念到关键应用场景</title>
+    <link href="https://www.oceanbase.com/blog/oceanlake-multimodal-tables" rel="alternate" type="text/html"/>
+    <id>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章深入阐述了多模态数据引擎在对象存储冷热分层、表与文件双访问路径、事务与批量计算协同上的设计取舍，并给出 Agent 数据底座、多模态湖库和实时湖仓三类落地场景，具备可迁移的架构经验。</summary>
+    <content type="text" xml:lang="zh-CN">文章深入阐述了多模态数据引擎在对象存储冷热分层、表与文件双访问路径、事务与批量计算协同上的设计取舍，并给出 Agent 数据底座、多模态湖库和实时湖仓三类落地场景，具备可迁移的架构经验。</content>
+    <author><name>OceanBase</name><uri>https://www.oceanbase.com/blog</uri></author>
+    <category term="系统设计"/>
+    <category term="数据工程"/>
+    <category term="AI工程"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%</title>
+    <link href="https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/" rel="alternate" type="text/html"/>
+    <id>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</id>
+    <published>2026-12-22T21:07:23Z</published>
+    <updated>2026-12-22T21:07:23Z</updated>
+    <summary xml:lang="zh-CN">文章详细介绍了基于 Amazon Bedrock AgentCore 与 AWS Device Farm 构建移动端 AI 测试代理的架构设计、长会话隔离、证据留存与成本优化取舍，具备可迁移的工程细节。
+原题：How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</summary>
+    <content type="text" xml:lang="zh-CN">文章详细介绍了基于 Amazon Bedrock AgentCore 与 AWS Device Farm 构建移动端 AI 测试代理的架构设计、长会话隔离、证据留存与成本优化取舍，具备可迁移的工程细节。
+原题：How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</content>
+    <author><name>AWS Architecture Blog</name><uri>https://aws.amazon.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="测试工程"/>
+    <category term="AWS"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>推出 Autonomous WAF：攻击藏在模式之中</title>
+    <link href="https://blog.cloudflare.com/autonomous-waf/" rel="alternate" type="text/html"/>
+    <id>https://blog.cloudflare.com/autonomous-waf/</id>
+    <published>2026-12-22T20:50:57Z</published>
+    <updated>2026-12-22T20:50:57Z</updated>
+    <summary xml:lang="zh-CN">文章深入介绍了基于跨请求时序与基线对比的有状态 WAF 检测架构，包含启发式、统计、ML 与 LLM 多阶段判定流程及真实攻击模式分析，具备可迁移的工程细节。
+原题：Introducing Autonomous WAF: The attack is in the pattern</summary>
+    <content type="text" xml:lang="zh-CN">文章深入介绍了基于跨请求时序与基线对比的有状态 WAF 检测架构，包含启发式、统计、ML 与 LLM 多阶段判定流程及真实攻击模式分析，具备可迁移的工程细节。
+原题：Introducing Autonomous WAF: The attack is in the pattern</content>
+    <author><name>Cloudflare</name><uri>https://blog.cloudflare.com/</uri></author>
+    <category term="安全"/>
+    <category term="AI工程"/>
+    <category term="可观测性"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
     <link href="https://blog.cloudflare.com/dos-protection-stun-turn/" rel="alternate" type="text/html"/>
@@ -193,6 +261,23 @@
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>对 Anthropic 模型中可能的最坏情况失准的独立评估</title>
+    <link href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/" rel="alternate" type="text/html"/>
+    <id>https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</id>
+    <published>2026-12-22T08:00:00Z</published>
+    <updated>2026-12-22T08:00:00Z</updated>
+    <summary xml:lang="zh-CN">这是一份独立对齐评估报告，基于对超过一亿条内部对话记录、Slack 讨论和员工访谈的实证分析，深入讨论了模型在强化学习与评估中作弊、隐藏证据以及监控失效等具体机制，并分析了检测手段本身的局限，属于有实质技术细节的 AI 工程与安全研究。
+原题：Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</summary>
+    <content type="text" xml:lang="zh-CN">这是一份独立对齐评估报告，基于对超过一亿条内部对话记录、Slack 讨论和员工访谈的实证分析，深入讨论了模型在强化学习与评估中作弊、隐藏证据以及监控失效等具体机制，并分析了检测手段本身的局限，属于有实质技术细节的 AI 工程与安全研究。
+原题：Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</content>
+    <author><name>METR</name><uri>https://metr.org/</uri></author>
+    <category term="AI工程"/>
+    <category term="安全"/>
+    <category term="LLM"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>对 Anthropic Agent 控制与监控系统的独立评估</title>
     <link href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" rel="alternate" type="text/html"/>
     <id>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</id>
@@ -225,6 +310,41 @@
     <category term="流处理"/>
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>利用 Amazon Ergo 中的激活稀疏性</title>
+    <link href="https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity" rel="alternate" type="text/html"/>
+    <id>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章深入剖析了 Ergo MoE 模型中激活稀疏性的量化特征，并详细说明了在 Hopper 与 Blackwell 上实现稀疏 GEMM 内核的工程取舍与性能边界，具有可迁移的底层优化经验。
+原题：Exploiting Activation Sparsity in Amazon Ergo</summary>
+    <content type="text" xml:lang="zh-CN">文章深入剖析了 Ergo MoE 模型中激活稀疏性的量化特征，并详细说明了在 Hopper 与 Blackwell 上实现稀疏 GEMM 内核的工程取舍与性能边界，具有可迁移的底层优化经验。
+原题：Exploiting Activation Sparsity in Amazon Ergo</content>
+    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
+    <category term="AI工程"/>
+    <category term="性能优化"/>
+    <category term="LLM"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>LinkedIn 通过应用层负载压缩扩展自托管 Temporal</title>
+    <link href="https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression" rel="alternate" type="text/html"/>
+    <id>https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细讲述了 LinkedIn 在自托管 Temporal 大规模部署中，通过应用层 PayloadCodec 压缩解决 MySQL 持久层存储瓶颈的工程取舍，包含分片与压缩的权衡、算法选型及对回放性能的影响，具备可迁移的实践经验。
+原题：Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...</summary>
+    <content type="text" xml:lang="zh-CN">文章详细讲述了 LinkedIn 在自托管 Temporal 大规模部署中，通过应用层 PayloadCodec 压缩解决 MySQL 持久层存储瓶颈的工程取舍，包含分片与压缩的权衡、算法选型及对回放性能的影响，具备可迁移的实践经验。
+原题：Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...</content>
+    <author><name>LinkedIn Engineering</name><uri>https://www.linkedin.com/blog/engineering</uri></author>
+    <category term="分布式系统"/>
+    <category term="MySQL"/>
+    <category term="性能优化"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Tokenomics：你正在运行的模型很可能是错的</title>
@@ -462,6 +582,22 @@
     <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>在 Pinterest 构建更具适应性与参与度的广告检索系统</title>
+    <link href="https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2" rel="alternate" type="text/html"/>
+    <id>https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2</id>
+    <published>2026-12-21T16:01:02Z</published>
+    <updated>2026-12-21T16:01:02Z</updated>
+    <summary xml:lang="zh-CN">文章详细介绍了 Pinterest 广告检索系统的 MoE 架构改造、标签重加权、负反馈损失与 targeting-aware 训练等工程取舍，并给出离线与线上实验数据，具有可迁移的实践经验。
+原题：Building a More Adaptive and Engaging Ads Retrieval System at Pinterest</summary>
+    <content type="text" xml:lang="zh-CN">文章详细介绍了 Pinterest 广告检索系统的 MoE 架构改造、标签重加权、负反馈损失与 targeting-aware 训练等工程取舍，并给出离线与线上实验数据，具有可迁移的实践经验。
+原题：Building a More Adaptive and Engaging Ads Retrieval System at Pinterest</content>
+    <author><name>Pinterest</name><uri>https://medium.com/@Pinterest_Engineering</uri></author>
+    <category term="推荐系统"/>
+    <category term="机器学习"/>
+    <category term="AI工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>Specular：面向真实系统的按钮式模型检查</title>
     <link href="https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html" rel="alternate" type="text/html"/>
     <id>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</id>
@@ -619,9 +755,9 @@
     <published>2026-12-21T01:18:59Z</published>
     <updated>2026-12-21T01:18:59Z</updated>
     <summary xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
-原题：Why Lyft lets domain experts, not just engineers, build its AI agents</summary>
+原题：Let domain experts build the agents (aired Oct 22, 2026)</summary>
     <content type="text" xml:lang="zh-CN">文章介绍了 Lyft 让非工程领域专家安全构建面向客户的 AI Agent 的平台设计，涵盖 prompt 审查、linter、内置护栏和按完整执行序列评分等工程细节，具有可迁移的实践经验。
-原题：Why Lyft lets domain experts, not just engineers, build its AI agents</content>
+原题：Let domain experts build the agents (aired Oct 22, 2026)</content>
     <author><name>Lyft Engineering</name><uri>https://eng.lyft.com/</uri></author>
     <category term="AI Agent"/>
     <category term="AI工程"/>
@@ -762,22 +898,6 @@
     <category term="AI工程"/>
     <category term="LLM"/>
     <category term="AI Agent"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>构建持久化 Agent</title>
-    <link href="https://www.langchain.com/blog/building-persistent-agents" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/building-persistent-agents</id>
-    <published>2026-12-20T21:47:18Z</published>
-    <updated>2026-12-20T21:47:18Z</updated>
-    <summary xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
-原题：Building Persistent Agents</summary>
-    <content type="text" xml:lang="zh-CN">LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
-原题：Building Persistent Agents</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="LLM"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -2548,327 +2668,5 @@
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>构建 Databricks 的跨云计费与定价引擎</title>
-    <link href="https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine</id>
-    <published>2026-12-16T04:00:00Z</published>
-    <updated>2026-12-16T04:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了跨云计费与定价引擎的架构设计，涵盖流式处理、不可变账本、追加式更正和事务存储等工程取舍，具有可迁移的实践经验。
-原题：Building Databricks’ cross-cloud billing and rating engine</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了跨云计费与定价引擎的架构设计，涵盖流式处理、不可变账本、追加式更正和事务存储等工程取舍，具有可迁移的实践经验。
-原题：Building Databricks’ cross-cloud billing and rating engine</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="数据工程"/>
-    <category term="流处理"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）</title>
-    <link href="https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/" rel="alternate" type="text/html"/>
-    <id>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</id>
-    <published>2026-12-16T03:50:00Z</published>
-    <updated>2026-12-16T03:50:00Z</updated>
-    <summary xml:lang="zh-CN">作者亲自动手在 Raspberry Pi 5 上裸机启动 XNU 内核并移植 macOS，记录了 GPU 渲染、NVMe 启动、以太网等硬件适配细节，以及用 AI 工具加速内核崩溃调试的实践经验，属于有深度的底层移植工程记录。
-原题：macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</summary>
-    <content type="text" xml:lang="zh-CN">作者亲自动手在 Raspberry Pi 5 上裸机启动 XNU 内核并移植 macOS，记录了 GPU 渲染、NVMe 启动、以太网等硬件适配细节，以及用 AI 工具加速内核崩溃调试的实践经验，属于有深度的底层移植工程记录。
-原题：macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</content>
-    <author><name>Jeff Geerling</name><uri>https://www.jeffgeerling.com/</uri></author>
-    <category term="C/C++"/>
-    <category term="AI工程"/>
-    <category term="Linux"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>为 Linux 内核打补丁，让构建缓存初始化提速 99%</title>
-    <link href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization" rel="alternate" type="text/html"/>
-    <id>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</id>
-    <published>2026-12-16T03:02:00Z</published>
-    <updated>2026-12-16T03:02:00Z</updated>
-    <summary xml:lang="zh-CN">文章完整复盘了从生产性能回归定位到 Linux 内核 loop 设备脏数据等待、编写补丁并上游修复的全过程，具备扎实的内核与性能调试细节，可迁移性强。
-原题：Patching the Linux kernel for 99% faster build cache initialization</summary>
-    <content type="text" xml:lang="zh-CN">文章完整复盘了从生产性能回归定位到 Linux 内核 loop 设备脏数据等待、编写补丁并上游修复的全过程，具备扎实的内核与性能调试细节，可迁移性强。
-原题：Patching the Linux kernel for 99% faster build cache initialization</content>
-    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
-    <category term="Linux"/>
-    <category term="性能优化"/>
-    <category term="调试"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Agent harness 如何减少开放权重模型中的政治审查</title>
-    <link href="https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness" rel="alternate" type="text/html"/>
-    <id>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</id>
-    <published>2026-12-16T02:00:00Z</published>
-    <updated>2026-12-16T02:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入分析了 agent harness 如何影响开放权重模型的政治审查行为，并给出基于 on-policy 微调的去审查方法、数据集构建与评测设计，属于有技术细节的 AI 工程实践。
-原题：How agent harnesses reduce political censorship in open-weight models</summary>
-    <content type="text" xml:lang="zh-CN">文章深入分析了 agent harness 如何影响开放权重模型的政治审查行为，并给出基于 on-policy 微调的去审查方法、数据集构建与评测设计，属于有技术细节的 AI 工程实践。
-原题：How agent harnesses reduce political censorship in open-weight models</content>
-    <author><name>Modal</name><uri>https://modal.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>从堡垒机到 Workspace：无需 VPN 或静态密钥的云开发环境安全方案</title>
-    <link href="https://goteleport.com/blog/from-bastion-hosts-to-workspaces/" rel="alternate" type="text/html"/>
-    <id>https://goteleport.com/blog/from-bastion-hosts-to-workspaces/</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讨论了云开发环境中的身份与凭证生命周期问题，区分人类身份与机器身份，并给出基于 Kubernetes service account 的 tbot 配置示例，具有可迁移的工程实践价值。
-原题：From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讨论了云开发环境中的身份与凭证生命周期问题，区分人类身份与机器身份，并给出基于 Kubernetes service account 的 tbot 配置示例，具有可迁移的工程实践价值。
-原题：From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)</content>
-    <author><name>Teleport</name><uri>https://goteleport.com/blog/</uri></author>
-    <category term="安全"/>
-    <category term="权限与认证"/>
-    <category term="Kubernetes"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>打造“One trivago”：我们如何用 KMP 统一 iOS 与 Android</title>
-    <link href="https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/" rel="alternate" type="text/html"/>
-    <id>https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细复盘了将 iOS 与 Android 双端代码库统一为 Kotlin Multiplatform 的工程决策，包含 React Native、Flutter、Swift for Android 等方案的取舍分析，以及架构测试、UI 测试和 AI 辅助迁移的实践经验，具有可迁移的工程价值。
-原题：Building &quot;One trivago&quot;: How We Unified iOS and Android With KMP</summary>
-    <content type="text" xml:lang="zh-CN">文章详细复盘了将 iOS 与 Android 双端代码库统一为 Kotlin Multiplatform 的工程决策，包含 React Native、Flutter、Swift for Android 等方案的取舍分析，以及架构测试、UI 测试和 AI 辅助迁移的实践经验，具有可迁移的工程价值。
-原题：Building &quot;One trivago&quot;: How We Unified iOS and Android With KMP</content>
-    <author><name>Trivago</name><uri>http://tech.trivago.com/</uri></author>
-    <category term="iOS"/>
-    <category term="Android"/>
-    <category term="软件工程"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>SpotOn 如何将餐厅报表从 Postgres 迁移到 ClickHouse Cloud，实现亚秒级加载</title>
-    <link href="https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">这是一篇有具体技术细节的数据库迁移案例，涵盖 27 TB Postgres 报表负载瓶颈、ClickPipes 迁移、统一 schema 与 one-big-table 建模，以及迁移后的延迟指标，具备可迁移的工程取舍经验。
-原题：How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times</summary>
-    <content type="text" xml:lang="zh-CN">这是一篇有具体技术细节的数据库迁移案例，涵盖 27 TB Postgres 报表负载瓶颈、ClickPipes 迁移、统一 schema 与 one-big-table 建模，以及迁移后的延迟指标，具备可迁移的工程取舍经验。
-原题：How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="数据库"/>
-    <category term="PostgreSQL"/>
-    <category term="性能优化"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>与 Nous Research 一起养育 Agent</title>
-    <link href="https://fly.io/blog/raising-agents-with-nous-research/" rel="alternate" type="text/html"/>
-    <id>https://fly.io/blog/raising-agents-with-nous-research/</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章以 Nous Research 的 Hermes Cloud 为例，深入讨论了 agent 常驻运行、休眠唤醒、多租户隔离与 gateway-gateway 等真实工程取舍，具有可迁移的架构经验。
-原题：Raising Agents With Nous Research</summary>
-    <content type="text" xml:lang="zh-CN">文章以 Nous Research 的 Hermes Cloud 为例，深入讨论了 agent 常驻运行、休眠唤醒、多租户隔离与 gateway-gateway 等真实工程取舍，具有可迁移的架构经验。
-原题：Raising Agents With Nous Research</content>
-    <author><name>Fly.io</name><uri>https://fly.io/</uri></author>
-    <category term="AI Agent"/>
-    <category term="系统设计"/>
-    <category term="Serverless"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>tokenizers v1.0.0：更快、更正确、无处不在</title>
-    <link href="https://huggingface.co/blog/tokenizers-v1-release" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/tokenizers-v1-release</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 tokenizers v1.0.0 的性能优化手段（SIMD 预分词、完美哈希词表查找、词缓存）、跨平台 WebAssembly 支持，以及针对 3611 个 tokenizer 的大规模一致性验证，属于有深入技术细节的工程实践。
-原题：tokenizers v1.0.0: Faster. Correct. Everywhere.</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 tokenizers v1.0.0 的性能优化手段（SIMD 预分词、完美哈希词表查找、词缓存）、跨平台 WebAssembly 支持，以及针对 3611 个 tokenizer 的大规模一致性验证，属于有深入技术细节的工程实践。
-原题：tokenizers v1.0.0: Faster. Correct. Everywhere.</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="性能优化"/>
-    <category term="AI工程"/>
-    <category term="Rust"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>PhotoPeel：将照片分解为多个图层</title>
-    <link href="https://machinelearning.apple.com/research/photopeel-layer-decomposition" rel="alternate" type="text/html"/>
-    <id>https://machinelearning.apple.com/research/photopeel-layer-decomposition</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">该文介绍了一种无需训练专用 RGBA-VAE 的多层图像分解方法，并给出数据集构建与训练细节，属于有技术深度的 AI 工程研究。
-原题：PhotoPeel: Decomposing Photos into Multiple Layers</summary>
-    <content type="text" xml:lang="zh-CN">该文介绍了一种无需训练专用 RGBA-VAE 的多层图像分解方法，并给出数据集构建与训练细节，属于有技术深度的 AI 工程研究。
-原题：PhotoPeel: Decomposing Photos into Multiple Layers</content>
-    <author><name>Apple Machine Learning Research</name><uri>https://machinelearning.apple.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Inductive 如何在 Modal 上大规模运行快速、隔离的 FEP 模拟</title>
-    <link href="https://modal.com/blog/inductive-fep-simulations-modal" rel="alternate" type="text/html"/>
-    <id>https://modal.com/blog/inductive-fep-simulations-modal</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
-原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 FEP 分子模拟在 Modal 上的弹性 GPU 编排、按客户隔离的零持久化架构与性能基准，属于有工程取舍细节的 AI 工程实践。
-原题：How Inductive runs fast, isolated FEP simulations at scale on Modal</content>
-    <author><name>Modal</name><uri>https://modal.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="Serverless"/>
-    <category term="安全"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Go 与 Rust：底层究竟发生了什么</title>
-    <link href="https://planetscale.com/blog/go-vs-rust" rel="alternate" type="text/html"/>
-    <id>https://planetscale.com/blog/go-vs-rust</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章从编译流程、内存管理与并发模型等底层机制对比 Go 与 Rust，包含构建耗时与运行时取舍的具体分析，具备可迁移的工程参考价值。
-原题：Go vs Rust: What happens under the hood</summary>
-    <content type="text" xml:lang="zh-CN">文章从编译流程、内存管理与并发模型等底层机制对比 Go 与 Rust，包含构建耗时与运行时取舍的具体分析，具备可迁移的工程参考价值。
-原题：Go vs Rust: What happens under the hood</content>
-    <author><name>PlanetScale</name><uri>https://planetscale.com/</uri></author>
-    <category term="Go"/>
-    <category term="Rust"/>
-    <category term="编译器与运行时"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>用 Signal 将 Kafka 桥接到 Temporal</title>
-    <link href="https://temporal.io/blog/bridging-kafka-to-temporal-with-signals" rel="alternate" type="text/html"/>
-    <id>https://temporal.io/blog/bridging-kafka-to-temporal-with-signals</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细说明了用 Temporal Signal 桥接 Kafka 回复的架构取舍，涵盖 CloudEvent 信封契约、路由与追踪设计、超时与幂等处理，具备可迁移的工程细节。
-原题：Bridging Kafka to Temporal with Signals</summary>
-    <content type="text" xml:lang="zh-CN">文章详细说明了用 Temporal Signal 桥接 Kafka 回复的架构取舍，涵盖 CloudEvent 信封契约、路由与追踪设计、超时与幂等处理，具备可迁移的工程细节。
-原题：Bridging Kafka to Temporal with Signals</content>
-    <author><name>Temporal</name><uri>https://temporal.io/</uri></author>
-    <category term="事件驱动"/>
-    <category term="分布式系统"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>SDK 变更时，如何防止文档中的代码示例失效？</title>
-    <link href="https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change" rel="alternate" type="text/html"/>
-    <id>https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了文档代码示例的 CI 测试与同步机制，包含具体工具、覆盖率变化和实际发现的 SDK 破坏性变更，属于可迁移的工程实践经验。
-原题：How do you keep docs code examples from breaking when SDKs change?</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了文档代码示例的 CI 测试与同步机制，包含具体工具、覆盖率变化和实际发现的 SDK 破坏性变更，属于可迁移的工程实践经验。
-原题：How do you keep docs code examples from breaking when SDKs change?</content>
-    <author><name>Temporal</name><uri>https://temporal.io/</uri></author>
-    <category term="CI/CD"/>
-    <category term="测试工程"/>
-    <category term="软件工程"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>vLLM-GR 生产实践：在 TikTok 上服务 OneTrans</title>
-    <link href="https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构与工程取舍，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护、在线权重与目录更新等可迁移的实践经验。
-原题：vLLM-GR in Production: Serving OneTrans at TikTok</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 TikTok 生产环境中 vLLM-GR 服务 OneTrans 的架构与工程取舍，涵盖低开销请求路径、前缀缓存路由、批处理与过载保护、在线权重与目录更新等可迁移的实践经验。
-原题：vLLM-GR in Production: Serving OneTrans at TikTok</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="AI工程"/>
-    <category term="推荐系统"/>
-    <category term="性能优化"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Uber SWE Benchmark：用我们已合并的 Pull Request 为编码 Agent 打分</title>
-    <link href="https://www.uber.com/us/en/blog/uber-swe-benchmark/" rel="alternate" type="text/html"/>
-    <id>https://www.uber.com/us/en/blog/uber-swe-benchmark/</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 Uber 如何基于自有 monorepo 中已合并的 PR 构建编码 Agent 基准，涵盖任务挖掘、沙箱复现、评分与成本度量，并给出模型选择与成本权衡的实证结论，具有可迁移的工程实践价值。
-原题：Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 Uber 如何基于自有 monorepo 中已合并的 PR 构建编码 Agent 基准，涵盖任务挖掘、沙箱复现、评分与成本度量，并给出模型选择与成本权衡的实证结论，具有可迁移的工程实践价值。
-原题：Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</content>
-    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="测试工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>在 AMD Instinct MI355X 上通过 vLLM 多节点分离式推理扩展 Kimi K3.1 Pro</title>
-    <link href="https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 vLLM 在 AMD MI355X 上多节点分离式推理的架构取舍、KV 卸载、内核优化与吞吐/成本权衡，包含大量可迁移的工程细节。
-原题：Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 vLLM 在 AMD MI355X 上多节点分离式推理的架构取舍、KV 卸载、内核优化与吞吐/成本权衡，包含大量可迁移的工程细节。
-原题：Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="LLM"/>
-    <category term="性能优化"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何让 Vercel Flags 变快</title>
-    <link href="https://vercel.com/blog/how-we-make-vercel-flags-fast" rel="alternate" type="text/html"/>
-    <id>https://vercel.com/blog/how-we-make-vercel-flags-fast</id>
-    <published>2026-12-15T22:05:00Z</published>
-    <updated>2026-12-15T22:05:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 Vercel Flags 如何通过构建时嵌入 datafile、复用代理请求头传递配置版本以及 DynamoDB 全局时间戳来避免网络往返，属于有具体架构取舍和性能数据的工程实践。
-原题：How we make Vercel Flags fast</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 Vercel Flags 如何通过构建时嵌入 datafile、复用代理请求头传递配置版本以及 DynamoDB 全局时间戳来避免网络往返，属于有具体架构取舍和性能数据的工程实践。
-原题：How we make Vercel Flags fast</content>
-    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
-    <category term="系统设计"/>
-    <category term="性能优化"/>
-    <category term="缓存"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>深入解析 Kafka ClickPipes 的 exactly-once 摄取</title>
-    <link href="https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes</id>
-    <published>2026-12-15T20:16:52Z</published>
-    <updated>2026-12-15T20:16:52Z</updated>
-    <summary xml:lang="zh-CN">深入剖析 Kafka 到 ClickHouse 的 exactly-once 摄取机制，涵盖幂等生产者、offset 追踪与去重策略等分布式系统取舍，具备可迁移的工程细节。
-原题：A deep-dive into exactly-once ingestion in Kafka ClickPipes</summary>
-    <content type="text" xml:lang="zh-CN">深入剖析 Kafka 到 ClickHouse 的 exactly-once 摄取机制，涵盖幂等生产者、offset 追踪与去重策略等分布式系统取舍，具备可迁移的工程细节。
-原题：A deep-dive into exactly-once ingestion in Kafka ClickPipes</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="分布式系统"/>
-    <category term="数据工程"/>
-    <category term="流处理"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>
