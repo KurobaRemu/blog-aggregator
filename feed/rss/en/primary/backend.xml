@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</title>
+      <link>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:31 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Caching</category>
+      <category>AWS</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>Everything You Need to Take an Agent to Production</title>
       <link>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</link>
@@ -35,6 +50,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://dropbox.tech/feed">Dropbox Tech</source>
+    </item>
+    <item>
+      <title>Shrinking the blast radius of bad config changes: How Grab built canary rollouts</title>
+      <link>https://engineering.grab.com/canary-rollout</link>
+      <guid isPermaLink="true">https://engineering.grab.com/canary-rollout</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of Grab&apos;s canary rollout system for configuration changes, covering deterministic identity-based bucketing, control/data plane separation, health-signal gating, and one-click rollback.</description>
+      <dc:creator>Grab</dc:creator>
+      <category>System Design</category>
+      <category>Platform Engineering</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="http://engineering.grab.com/feed.xml">Grab</source>
     </item>
     <item>
       <title>From SQL Bridge to Agent Infrastructure: DuckDB at Hex</title>
@@ -509,35 +538,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <source url="https://code.blender.org/rss">Blender</source>
-    </item>
-    <item>
-      <title>Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</title>
-      <link>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</link>
-      <guid isPermaLink="true">https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Discord details a tier-aware load-shedding and circuit-breaking design that separates traffic by feature importance, offering concrete architecture and trade-offs for incident response.</description>
-      <dc:creator>Discord Blog</dc:creator>
-      <category>Capacity &amp; HA</category>
-      <category>System Design</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://discord.com/blog/rss.xml">Discord Blog</source>
-    </item>
-    <item>
-      <title>How we built durable, terabyte-scale data sync with Temporal</title>
-      <link>https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</link>
-      <guid isPermaLink="true">https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of migrating terabyte-scale data sync from BullMQ to Temporal, covering stage decomposition, retry boundaries, S3 handoffs, and timeout constraints with transferable lessons.</description>
-      <dc:creator>Temporal</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://temporal.io/blog/feed.xml">Temporal</source>
     </item>
   </channel>
 </rss>

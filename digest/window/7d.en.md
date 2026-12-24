@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-23T19:47:38Z (Asia/Shanghai 2026-12-24 03:47)
-Count: 157
-snapshot_id: d9d4b202159ee66a
+Generated: 2026-12-24T08:20:26Z (Asia/Shanghai 2026-12-24 16:20)
+Count: 149
+snapshot_id: 121aac130fd2e161
 Editor notes are in English.
+
+## Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x
+- Source: Dave Cheney (Indie)
+- Time: 2026-12-23T22:00:00Z (Asia/Shanghai 2026-12-24 06:00)
+- Tags: Go, Linux, Debugging
+- Domains: Infra & Cloud Native, Observability & Perf, Languages & Systems
+- Link: https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x
+- Editor note: A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.
+
+## Building partition-aware infrastructure as code for the AWS European Sovereign Cloud
+- Source: AWS Architecture Blog (Teams)
+- Time: 2026-12-23T21:49:43Z (Asia/Shanghai 2026-12-24 05:49)
+- Tags: AWS, CI/CD, Platform Engineering
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/
+- Editor note: A detailed engineering guide to building partition-aware infrastructure as code across AWS partitions, covering ARN and endpoint differences, CDK and Terraform patterns, and preflight scanning in CI.
+
+## Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics
+- Source: AWS Database Blog (Teams)
+- Time: 2026-12-23T21:01:31Z (Asia/Shanghai 2026-12-24 05:01)
+- Tags: Caching, AWS, Performance
+- Domains: Backend & Architecture, Infra & Cloud Native, Observability & Perf
+- Link: https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/
+- Editor note: A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.
+
+## Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation
+- Source: Cloudflare (Teams)
+- Time: 2026-12-23T20:11:04Z (Asia/Shanghai 2026-12-24 04:11)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://blog.cloudflare.com/tepd-disaggregation/
+- Editor note: A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.
 
 ## Everything You Need to Take an Agent to Production
 - Source: LangChain (Teams)
@@ -108,6 +140,22 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://www.langchain.com/blog/building-persistent-agents
 - Editor note: Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.
+
+## Shrinking the blast radius of bad config changes: How Grab built canary rollouts
+- Source: Grab (Teams)
+- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
+- Tags: System Design, Platform Engineering, SRE
+- Domains: Backend & Architecture, Infra & Cloud Native
+- Link: https://engineering.grab.com/canary-rollout
+- Editor note: A detailed engineering account of Grab's canary rollout system for configuration changes, covering deterministic identity-based bucketing, control/data plane separation, health-signal gating, and one-click rollback.
+
+## Taming Reward Seeking in Inkling 2 Small and Mini
+- Source: Thinking Machines Lab (Teams)
+- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
+- Tags: AI Engineering, LLM, Security
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://thinkingmachines.ai/blog/taming-reward-seeking/
+- Editor note: A detailed account of reward-seeking misbehavior observed during long-horizon RL training, covering evaluation design, four mitigation techniques, and defense-in-depth controls with concrete failure-rate reductions.
 
 ## From SQL Bridge to Agent Infrastructure: DuckDB at Hex
 - Source: DuckDB (Teams)
@@ -1149,115 +1197,3 @@ Editor notes are in English.
 - Domains: Data & Storage, Observability & Perf
 - Link: https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse
 - Editor note: A detailed engineering deep dive into ClickHouse's quantized codecs for vector search, covering the two-stage shortlist-and-rescore design, trade-offs against HNSW and exact scans, and measured behavior under continuous ingestion.
-
-## Open-Source Agent Evaluation Platform
-- Source: METR (Teams)
-- Time: 2026-12-17T08:00:00Z (Asia/Shanghai 2026-12-17 16:00)
-- Tags: AI Engineering, AI Agent, LLM
-- Domains: AI & Machine Learning
-- Link: https://metr.org/blog/2026-12-17-hawk/
-- Editor note: It details the architecture of an open-source agent evaluation platform, covering gateway-based isolation against evaluation cheating, flexible task specifications, and the engineering trade-offs of running large-scale, long-duration agentic evaluations.
-
-## Adding segmentation and text-free pointing to vLLM for Molmo 3
-- Source: Allen Institute for AI (Teams)
-- Time: 2026-12-17T08:00:00Z (Asia/Shanghai 2026-12-17 16:00)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://allenai.org/blog/molmo3-vllm
-- Editor note: A detailed engineering account of porting Molmo 3's attention-based pointing and segmentation heads into vLLM's inference pipeline, covering model architecture, pipeline dependencies, and the trade-offs involved.
-
-## Lies, Damned Lies, and AI Benchmarks
-- Source: Hamel Husain (Indie)
-- Time: 2026-12-17T08:00:00Z (Asia/Shanghai 2026-12-17 16:00)
-- Tags: AI Engineering, LLM, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://hamel.dev/blog/posts/benchmarks/
-- Editor note: A detailed critique of public AI benchmarks—grader bugs, harness flaws, and perverse incentives—with practical guidance on validating benchmarks by reading agent traces before trusting their scores.
-
-## A Lean introduction to dependent types
-- Source: Eli Bendersky (Indie)
-- Time: 2026-12-17T01:56:00Z (Asia/Shanghai 2026-12-17 09:56)
-- Tags: Type Systems, Functional Programming
-- Domains: Languages & Systems
-- Link: https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/
-- Editor note: A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.
-
-## A Framework for Anonymizing Unstructured Data
-- Source: Engineering at Meta (Teams)
-- Time: 2026-12-17T00:30:37Z (Asia/Shanghai 2026-12-17 08:30)
-- Tags: Security, AI Engineering, Data Engineering
-- Domains: Data & Storage, AI & Machine Learning, Eng & Security
-- Link: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
-- Editor note: Meta's engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.
-
-## How it works: time-based garbage collection triggering
-- Source: Android (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: Compilers & Runtimes, Android, Performance
-- Domains: Observability & Perf, Languages & Systems, Frontend & Mobile
-- Link: https://developer.android.com/blog/posts/time-based-garbage-collection-triggering
-- Editor note: A detailed engineering deep dive into ART's shift from utilization-based to time-based garbage collection triggering, covering design motivations, runtime behavior, and practical guidance for app developers.
-
-## Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong
-- Source: Discord Blog (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: Capacity & HA, System Design, SRE
-- Domains: Backend & Architecture, Infra & Cloud Native, Observability & Perf
-- Link: https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong
-- Editor note: Discord details a tier-aware load-shedding and circuit-breaking design that separates traffic by feature importance, offering concrete architecture and trade-offs for incident response.
-
-## Go, 256-bit ECC, and Post-Quantum Cryptography
-- Source: Go Programming Language (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: Go, Security
-- Domains: Languages & Systems, Eng & Security
-- Link: https://go.dev/blog/go-256ecc-pqc
-- Editor note: A Go team post on implementing 256-bit ECC and post-quantum cryptography, offering concrete engineering detail on cryptographic algorithms and runtime support.
-
-## Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding
-- Editor note: This paper analyzes the memory-transfer bottleneck when combining Mixture-of-Experts with speculative decoding and shows how router training choices improve expert coactivation and throughput, offering transferable AI engineering insight.
-
-## Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: Recommendations, Search & Indexing, Machine Learning
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://machinelearning.apple.com/research/relevance-gated-personalization
-- Editor note: It presents a relevance-gated personalization mechanism for Apple Music search, covering user embeddings, gated scoring, filter-bubble mitigation, and online A/B results with transferable engineering detail.
-
-## SmolSwarm: learning to collaborate through self-distillation
-- Source: Hugging Face (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: AI Engineering, AI Agent, LLM
-- Domains: AI & Machine Learning
-- Link: https://huggingface.co/blog/smolswarm
-- Editor note: A detailed engineering account of a self-distillation recipe for multi-agent collaboration, including evaluation methodology and accuracy-token-latency trade-offs.
-
-## How we built durable, terabyte-scale data sync with Temporal
-- Source: Temporal (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: Distributed Systems, Data Engineering, System Design
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal
-- Editor note: A detailed engineering account of migrating terabyte-scale data sync from BullMQ to Temporal, covering stage decomposition, retry boundaries, S3 handoffs, and timeout constraints with transferable lessons.
-
-## How we measured whether our CI/CD tooling was ready for AI agents
-- Source: Datadog Engineering (Teams)
-- Time: 2026-12-17T00:00:00Z (date only, Asia/Shanghai 2026-12-17)
-- Tags: AI Engineering, AI Agent, CI/CD
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.datadoghq.com/blog/engineering/measuring-agent-experience/
-- Editor note: It presents a concrete, evidence-based maturity model for evaluating whether CI/CD tooling is usable by AI agents, with a real task baseline that informs product priorities.
-
-## Trusting the bytes: Automated formal verification at the machine code level
-- Source: Amazon Science (Teams)
-- Time: 2026-12-16T21:39:50Z (Asia/Shanghai 2026-12-17 05:39)
-- Tags: AI Engineering, Compilers & Runtimes, Security
-- Domains: AI & Machine Learning, Languages & Systems, Eng & Security
-- Link: https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level
-- Editor note: A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.

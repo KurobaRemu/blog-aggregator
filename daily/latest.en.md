@@ -1,9 +1,41 @@
 # Engineering Blogs · Daily · 2026-12-24
 
-Generated: 2026-12-23T19:47:38Z (Asia/Shanghai 2026-12-24 03:47)
-Count: 5
-snapshot_id: 1ff29fd2cd50345e
+Generated: 2026-12-24T08:20:26Z (Asia/Shanghai 2026-12-24 16:20)
+Count: 9
+snapshot_id: 93474b0723c9cfa8
 Editor notes are in English.
+
+## Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x
+- Source: Dave Cheney (Indie)
+- Time: 2026-12-23T22:00:00Z (Asia/Shanghai 2026-12-24 06:00)
+- Tags: Go, Linux, Debugging
+- Domains: Infra & Cloud Native, Observability & Perf, Languages & Systems
+- Link: https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x
+- Editor note: A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.
+
+## Building partition-aware infrastructure as code for the AWS European Sovereign Cloud
+- Source: AWS Architecture Blog (Teams)
+- Time: 2026-12-23T21:49:43Z (Asia/Shanghai 2026-12-24 05:49)
+- Tags: AWS, CI/CD, Platform Engineering
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/
+- Editor note: A detailed engineering guide to building partition-aware infrastructure as code across AWS partitions, covering ARN and endpoint differences, CDK and Terraform patterns, and preflight scanning in CI.
+
+## Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics
+- Source: AWS Database Blog (Teams)
+- Time: 2026-12-23T21:01:31Z (Asia/Shanghai 2026-12-24 05:01)
+- Tags: Caching, AWS, Performance
+- Domains: Backend & Architecture, Infra & Cloud Native, Observability & Perf
+- Link: https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/
+- Editor note: A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.
+
+## Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation
+- Source: Cloudflare (Teams)
+- Time: 2026-12-23T20:11:04Z (Asia/Shanghai 2026-12-24 04:11)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://blog.cloudflare.com/tepd-disaggregation/
+- Editor note: A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.
 
 ## Everything You Need to Take an Agent to Production
 - Source: LangChain (Teams)

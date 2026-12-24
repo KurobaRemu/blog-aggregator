@@ -5,21 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/go.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Go, 256-bit ECC, and Post-Quantum Cryptography</title>
-      <link>https://go.dev/blog/go-256ecc-pqc</link>
-      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A Go team post on implementing 256-bit ECC and post-quantum cryptography, offering concrete engineering detail on cryptographic algorithms and runtime support.</description>
-      <dc:creator>Go Programming Language</dc:creator>
+      <title>Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</title>
+      <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</guid>
+      <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.</description>
+      <dc:creator>Dave Cheney</dc:creator>
       <category>Go</category>
-      <category>Security</category>
+      <category>Linux</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
     </item>
   </channel>
 </rss>

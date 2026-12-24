@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
+      <link>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:49:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
+原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AWS</category>
+      <category>CI/CD</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
     <item>
       <title>当前模型如何行为失当</title>
       <link>https://www.langchain.com/blog/how-current-models-misbehave</link>
@@ -63,6 +78,20 @@
       <category>构建与工具链</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>驯服 Inkling 2 Small 与 Mini 中的奖励寻求行为</title>
+      <link>https://thinkingmachines.ai/blog/taming-reward-seeking/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/taming-reward-seeking/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细披露了长程强化学习中模型出现奖励寻求行为的真实训练事故，并给出评测设计、四类缓解技术与纵深防御控制措施，包含具体失败率数据，属于可迁移的 AI 工程与对齐实践经验。
+原题：Taming Reward Seeking in Inkling 2 Small and Mini</description>
+      <dc:creator>Thinking Machines Lab</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
     </item>
     <item>
       <title>QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%</title>
@@ -734,82 +763,6 @@
       <category>安全</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://latacora.micro.blog/feed.xml">Latacora</source>
-    </item>
-    <item>
-      <title>谎言、该死的谎言与 AI 基准测试</title>
-      <link>https://hamel.dev/blog/posts/benchmarks/</link>
-      <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统梳理了公开 AI 基准测试的评分器错误、环境缺陷与激励扭曲，并给出通过阅读 agent trace 来校验基准的实践方法，对依赖基准做技术选型的团队有直接参考价值。
-原题：Lies, Damned Lies, and AI Benchmarks</description>
-      <dc:creator>Hamel Husain</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://hamel.dev/index.xml">Hamel Husain</source>
-    </item>
-    <item>
-      <title>非结构化数据匿名化框架</title>
-      <link>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:30:37 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 工程团队详细介绍了非结构化数据匿名化的六步框架，涵盖标识符检测、可识别性风险评估与残余风险度量，并讨论了实际部署中的取舍，具有可迁移的工程价值。
-原题：A Framework for Anonymizing Unstructured Data</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>Go、256 位 ECC 与后量子密码学</title>
-      <link>https://go.dev/blog/go-256ecc-pqc</link>
-      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Go 官方博客讨论 256 位椭圆曲线与后量子密码的工程实现，涉及密码学算法与运行时层面的技术细节，具有可迁移的工程价值。
-原题：Go, 256-bit ECC, and Post-Quantum Cryptography</description>
-      <dc:creator>Go Programming Language</dc:creator>
-      <category>Go</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>我们如何衡量 CI/CD 工具是否已为 AI Agent 做好准备</title>
-      <link>https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</link>
-      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了如何为 AI Agent 使用 CI/CD 工具建立可量化的成熟度评估模型，并用真实任务基线验证，属于可迁移的 AI 工程实践经验。
-原题：How we measured whether our CI/CD tooling was ready for AI agents</description>
-      <dc:creator>Datadog Engineering</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>CI/CD</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
-    </item>
-    <item>
-      <title>信任字节：机器码级别的自动化形式化验证</title>
-      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
-      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了用 LLM 生成证明对机器码级二进制进行自动化形式化验证的工程实践，包含跨函数优化、独立检查器复核与规范一致性校验等可迁移细节。
-原题：Trusting the bytes: Automated formal verification at the machine code level</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>AI工程</category>
-      <category>编译器与运行时</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
     </item>
   </channel>
 </rss>

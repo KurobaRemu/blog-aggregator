@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
+      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
+      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>Everything You Need to Take an Agent to Production</title>
       <link>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</link>
@@ -130,6 +144,19 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Taming Reward Seeking in Inkling 2 Small and Mini</title>
+      <link>https://thinkingmachines.ai/blog/taming-reward-seeking/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/taming-reward-seeking/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of reward-seeking misbehavior observed during long-horizon RL training, covering evaluation design, four mitigation techniques, and defense-in-depth controls with concrete failure-rate reductions.</description>
+      <dc:creator>Thinking Machines Lab</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
     </item>
     <item>
       <title>From SQL Bridge to Agent Infrastructure: DuckDB at Hex</title>
@@ -1271,131 +1298,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
-    </item>
-    <item>
-      <title>Open-Source Agent Evaluation Platform</title>
-      <link>https://metr.org/blog/2026-12-17-hawk/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-12-17-hawk/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">It details the architecture of an open-source agent evaluation platform, covering gateway-based isolation against evaluation cheating, flexible task specifications, and the engineering trade-offs of running large-scale, long-duration agentic evaluations.</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-      <link>https://allenai.org/blog/molmo3-vllm</link>
-      <guid isPermaLink="true">https://allenai.org/blog/molmo3-vllm</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of porting Molmo 3&apos;s attention-based pointing and segmentation heads into vLLM&apos;s inference pipeline, covering model architecture, pipeline dependencies, and the trade-offs involved.</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>Lies, Damned Lies, and AI Benchmarks</title>
-      <link>https://hamel.dev/blog/posts/benchmarks/</link>
-      <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed critique of public AI benchmarks—grader bugs, harness flaws, and perverse incentives—with practical guidance on validating benchmarks by reading agent traces before trusting their scores.</description>
-      <dc:creator>Hamel Husain</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://hamel.dev/index.xml">Hamel Husain</source>
-    </item>
-    <item>
-      <title>A Framework for Anonymizing Unstructured Data</title>
-      <link>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:30:37 GMT</pubDate>
-      <description xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</title>
-      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">This paper analyzes the memory-transfer bottleneck when combining Mixture-of-Experts with speculative decoding and shows how router training choices improve expert coactivation and throughput, offering transferable AI engineering insight.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search</title>
-      <link>https://machinelearning.apple.com/research/relevance-gated-personalization</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/relevance-gated-personalization</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a relevance-gated personalization mechanism for Apple Music search, covering user embeddings, gated scoring, filter-bubble mitigation, and online A/B results with transferable engineering detail.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>Recommendations</category>
-      <category>Search &amp; Indexing</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>SmolSwarm: learning to collaborate through self-distillation</title>
-      <link>https://huggingface.co/blog/smolswarm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of a self-distillation recipe for multi-agent collaboration, including evaluation methodology and accuracy-token-latency trade-offs.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>How we measured whether our CI/CD tooling was ready for AI agents</title>
-      <link>https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</link>
-      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a concrete, evidence-based maturity model for evaluating whether CI/CD tooling is usable by AI agents, with a real task baseline that informs product priorities.</description>
-      <dc:creator>Datadog Engineering</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>CI/CD</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
-    </item>
-    <item>
-      <title>Trusting the bytes: Automated formal verification at the machine code level</title>
-      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
-      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>AI Engineering</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM</title>
+      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
+      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
+原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>经典机器学习能从你的评测分数中发现什么</title>
       <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
@@ -343,37 +358,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>工作原理：基于时间的垃圾回收触发机制</title>
-      <link>https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入解析 Android ART 垃圾回收触发机制从利用率驱动转向时间驱动的设计动机、实现原理与开发者实践建议，属于有技术细节的运行时工程文章。
-原题：How it works: time-based garbage collection triggering</description>
-      <dc:creator>Android</dc:creator>
-      <category>编译器与运行时</category>
-      <category>Android</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>通过专家共激活实现高效 Mixture-of-Experts 与投机解码</title>
-      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">该论文深入分析了 MoE 与投机解码结合时专家激活与内存传输瓶颈的权衡，并给出可迁移的路由器训练设计，属于有技术细节的 AI 工程研究。
-原题：Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
   </channel>
 </rss>

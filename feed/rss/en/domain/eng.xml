@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</title>
+      <link>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:49:43 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering guide to building partition-aware infrastructure as code across AWS partitions, covering ARN and endpoint differences, CDK and Terraform patterns, and preflight scanning in CI.</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AWS</category>
+      <category>CI/CD</category>
+      <category>Platform Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
     <item>
       <title>How current models misbehave</title>
       <link>https://www.langchain.com/blog/how-current-models-misbehave</link>
@@ -59,6 +73,19 @@
       <category>Build &amp; Tooling</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
+    </item>
+    <item>
+      <title>Taming Reward Seeking in Inkling 2 Small and Mini</title>
+      <link>https://thinkingmachines.ai/blog/taming-reward-seeking/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/taming-reward-seeking/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of reward-seeking misbehavior observed during long-horizon RL training, covering evaluation design, four mitigation techniques, and defense-in-depth controls with concrete failure-rate reductions.</description>
+      <dc:creator>Thinking Machines Lab</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Security</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
     </item>
     <item>
       <title>How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</title>
@@ -685,77 +712,6 @@
       <category>Security</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://latacora.micro.blog/feed.xml">Latacora</source>
-    </item>
-    <item>
-      <title>Lies, Damned Lies, and AI Benchmarks</title>
-      <link>https://hamel.dev/blog/posts/benchmarks/</link>
-      <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed critique of public AI benchmarks—grader bugs, harness flaws, and perverse incentives—with practical guidance on validating benchmarks by reading agent traces before trusting their scores.</description>
-      <dc:creator>Hamel Husain</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://hamel.dev/index.xml">Hamel Husain</source>
-    </item>
-    <item>
-      <title>A Framework for Anonymizing Unstructured Data</title>
-      <link>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:30:37 GMT</pubDate>
-      <description xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
-    </item>
-    <item>
-      <title>Go, 256-bit ECC, and Post-Quantum Cryptography</title>
-      <link>https://go.dev/blog/go-256ecc-pqc</link>
-      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A Go team post on implementing 256-bit ECC and post-quantum cryptography, offering concrete engineering detail on cryptographic algorithms and runtime support.</description>
-      <dc:creator>Go Programming Language</dc:creator>
-      <category>Go</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>How we measured whether our CI/CD tooling was ready for AI agents</title>
-      <link>https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</link>
-      <guid isPermaLink="true">https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a concrete, evidence-based maturity model for evaluating whether CI/CD tooling is usable by AI agents, with a real task baseline that informs product priorities.</description>
-      <dc:creator>Datadog Engineering</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>CI/CD</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.datadoghq.com/blog/engineering/index.xml">Datadog Engineering</source>
-    </item>
-    <item>
-      <title>Trusting the bytes: Automated formal verification at the machine code level</title>
-      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
-      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>AI Engineering</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</title>
+      <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</guid>
+      <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>Go</category>
+      <category>Linux</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
     <item>
       <title>My challenge to everyone making TLA+ model checkers</title>
       <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
@@ -183,32 +198,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>Lies, Damned Lies, and AI Benchmarks</title>
-      <link>https://hamel.dev/blog/posts/benchmarks/</link>
-      <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed critique of public AI benchmarks—grader bugs, harness flaws, and perverse incentives—with practical guidance on validating benchmarks by reading agent traces before trusting their scores.</description>
-      <dc:creator>Hamel Husain</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://hamel.dev/index.xml">Hamel Husain</source>
-    </item>
-    <item>
-      <title>A Lean introduction to dependent types</title>
-      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
-      <guid isPermaLink="true">https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:56:00 GMT</pubDate>
-      <description xml:lang="en">A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.</description>
-      <dc:creator>Eli Bendersky</dc:creator>
-      <category>Type Systems</category>
-      <category>Functional Programming</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://eli.thegreenplace.net/feeds/all.atom.xml">Eli Bendersky</source>
     </item>
   </channel>
 </rss>

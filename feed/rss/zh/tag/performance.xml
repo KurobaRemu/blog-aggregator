@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>基于自定义指标自动扩缩容 Amazon ElastiCache for Valkey 和 Redis OSS</title>
+      <link>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:31 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了基于自定义 CloudWatch 指标对 ElastiCache 分片进行自动扩缩容的工程方案，包含指标设计约束、Lambda 聚合实现与延迟取舍，具备可迁移的实践经验。
+原题：Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>缓存</category>
+      <category>AWS</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM</title>
+      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
+      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
+原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>我用 vibe coding 做了一个 65 美元的 T-800，用 Jev 和 ESP32 追捕圣诞老人</title>
       <link>https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</link>
@@ -392,37 +423,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>工作原理：基于时间的垃圾回收触发机制</title>
-      <link>https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入解析 Android ART 垃圾回收触发机制从利用率驱动转向时间驱动的设计动机、实现原理与开发者实践建议，属于有技术细节的运行时工程文章。
-原题：How it works: time-based garbage collection triggering</description>
-      <dc:creator>Android</dc:creator>
-      <category>编译器与运行时</category>
-      <category>Android</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>通过专家共激活实现高效 Mixture-of-Experts 与投机解码</title>
-      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">该论文深入分析了 MoE 与投机解码结合时专家激活与内存传输瓶颈的权衡，并给出可迁移的路由器训练设计，属于有技术细节的 AI 工程研究。
-原题：Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
   </channel>
 </rss>

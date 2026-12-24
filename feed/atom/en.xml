@@ -4,9 +4,71 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-23T19:47:38Z</updated>
+  <updated>2026-12-24T08:20:26Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</title>
+    <link href="https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x" rel="alternate" type="text/html"/>
+    <id>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</id>
+    <published>2026-12-23T22:00:00Z</published>
+    <updated>2026-12-23T22:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.</content>
+    <author><name>Dave Cheney</name><uri>https://dave.cheney.net/</uri></author>
+    <category term="Go"/>
+    <category term="Linux"/>
+    <category term="Debugging"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</title>
+    <link href="https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/" rel="alternate" type="text/html"/>
+    <id>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</id>
+    <published>2026-12-23T21:49:43Z</published>
+    <updated>2026-12-23T21:49:43Z</updated>
+    <summary xml:lang="en">A detailed engineering guide to building partition-aware infrastructure as code across AWS partitions, covering ARN and endpoint differences, CDK and Terraform patterns, and preflight scanning in CI.</summary>
+    <content type="text" xml:lang="en">A detailed engineering guide to building partition-aware infrastructure as code across AWS partitions, covering ARN and endpoint differences, CDK and Terraform patterns, and preflight scanning in CI.</content>
+    <author><name>AWS Architecture Blog</name><uri>https://aws.amazon.com/</uri></author>
+    <category term="AWS"/>
+    <category term="CI/CD"/>
+    <category term="Platform Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</title>
+    <link href="https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/" rel="alternate" type="text/html"/>
+    <id>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</id>
+    <published>2026-12-23T21:01:31Z</published>
+    <updated>2026-12-23T21:01:31Z</updated>
+    <summary xml:lang="en">A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.</summary>
+    <content type="text" xml:lang="en">A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.</content>
+    <author><name>AWS Database Blog</name><uri>https://aws.amazon.com/</uri></author>
+    <category term="Caching"/>
+    <category term="AWS"/>
+    <category term="Performance"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
+    <link href="https://blog.cloudflare.com/tepd-disaggregation/" rel="alternate" type="text/html"/>
+    <id>https://blog.cloudflare.com/tepd-disaggregation/</id>
+    <published>2026-12-23T20:11:04Z</published>
+    <updated>2026-12-23T20:11:04Z</updated>
+    <summary xml:lang="en">A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.</content>
+    <author><name>Cloudflare</name><uri>https://blog.cloudflare.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="Performance"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Everything You Need to Take an Agent to Production</title>
     <link href="https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production" rel="alternate" type="text/html"/>
@@ -194,6 +256,36 @@
     <category term="AI Engineering"/>
     <category term="LLM"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Shrinking the blast radius of bad config changes: How Grab built canary rollouts</title>
+    <link href="https://engineering.grab.com/canary-rollout" rel="alternate" type="text/html"/>
+    <id>https://engineering.grab.com/canary-rollout</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of Grab&apos;s canary rollout system for configuration changes, covering deterministic identity-based bucketing, control/data plane separation, health-signal gating, and one-click rollback.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of Grab&apos;s canary rollout system for configuration changes, covering deterministic identity-based bucketing, control/data plane separation, health-signal gating, and one-click rollback.</content>
+    <author><name>Grab</name><uri>http://engineering.grab.com/</uri></author>
+    <category term="System Design"/>
+    <category term="Platform Engineering"/>
+    <category term="SRE"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Taming Reward Seeking in Inkling 2 Small and Mini</title>
+    <link href="https://thinkingmachines.ai/blog/taming-reward-seeking/" rel="alternate" type="text/html"/>
+    <id>https://thinkingmachines.ai/blog/taming-reward-seeking/</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed account of reward-seeking misbehavior observed during long-horizon RL training, covering evaluation design, four mitigation techniques, and defense-in-depth controls with concrete failure-rate reductions.</summary>
+    <content type="text" xml:lang="en">A detailed account of reward-seeking misbehavior observed during long-horizon RL training, covering evaluation design, four mitigation techniques, and defense-in-depth controls with concrete failure-rate reductions.</content>
+    <author><name>Thinking Machines Lab</name><uri>https://thinkingmachines.ai/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="Security"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>From SQL Bridge to Agent Infrastructure: DuckDB at Hex</title>
@@ -2129,213 +2221,5 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</content
     <category term="Search &amp; Indexing"/>
     <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Open-Source Agent Evaluation Platform</title>
-    <link href="https://metr.org/blog/2026-12-17-hawk/" rel="alternate" type="text/html"/>
-    <id>https://metr.org/blog/2026-12-17-hawk/</id>
-    <published>2026-12-17T08:00:00Z</published>
-    <updated>2026-12-17T08:00:00Z</updated>
-    <summary xml:lang="en">It details the architecture of an open-source agent evaluation platform, covering gateway-based isolation against evaluation cheating, flexible task specifications, and the engineering trade-offs of running large-scale, long-duration agentic evaluations.</summary>
-    <content type="text" xml:lang="en">It details the architecture of an open-source agent evaluation platform, covering gateway-based isolation against evaluation cheating, flexible task specifications, and the engineering trade-offs of running large-scale, long-duration agentic evaluations.</content>
-    <author><name>METR</name><uri>https://metr.org/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-    <link href="https://allenai.org/blog/molmo3-vllm" rel="alternate" type="text/html"/>
-    <id>https://allenai.org/blog/molmo3-vllm</id>
-    <published>2026-12-17T08:00:00Z</published>
-    <updated>2026-12-17T08:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of porting Molmo 3&apos;s attention-based pointing and segmentation heads into vLLM&apos;s inference pipeline, covering model architecture, pipeline dependencies, and the trade-offs involved.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of porting Molmo 3&apos;s attention-based pointing and segmentation heads into vLLM&apos;s inference pipeline, covering model architecture, pipeline dependencies, and the trade-offs involved.</content>
-    <author><name>Allen Institute for AI</name><uri>https://allenai.org/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Machine Learning"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Lies, Damned Lies, and AI Benchmarks</title>
-    <link href="https://hamel.dev/blog/posts/benchmarks/" rel="alternate" type="text/html"/>
-    <id>https://hamel.dev/blog/posts/benchmarks/</id>
-    <published>2026-12-17T08:00:00Z</published>
-    <updated>2026-12-17T08:00:00Z</updated>
-    <summary xml:lang="en">A detailed critique of public AI benchmarks—grader bugs, harness flaws, and perverse incentives—with practical guidance on validating benchmarks by reading agent traces before trusting their scores.</summary>
-    <content type="text" xml:lang="en">A detailed critique of public AI benchmarks—grader bugs, harness flaws, and perverse incentives—with practical guidance on validating benchmarks by reading agent traces before trusting their scores.</content>
-    <author><name>Hamel Husain</name><uri>https://hamel.dev/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Testing"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>A Lean introduction to dependent types</title>
-    <link href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/" rel="alternate" type="text/html"/>
-    <id>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</id>
-    <published>2026-12-17T01:56:00Z</published>
-    <updated>2026-12-17T01:56:00Z</updated>
-    <summary xml:lang="en">A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.</summary>
-    <content type="text" xml:lang="en">A clear, example-driven explanation of dependent types in Lean 4, showing how length-indexed vectors enable compile-time checks and contrasting this with Rust const generics.</content>
-    <author><name>Eli Bendersky</name><uri>http://eli.thegreenplace.net/</uri></author>
-    <category term="Type Systems"/>
-    <category term="Functional Programming"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>A Framework for Anonymizing Unstructured Data</title>
-    <link href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/" rel="alternate" type="text/html"/>
-    <id>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</id>
-    <published>2026-12-17T00:30:37Z</published>
-    <updated>2026-12-17T00:30:37Z</updated>
-    <summary xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</summary>
-    <content type="text" xml:lang="en">Meta&apos;s engineering team details a six-step framework for anonymizing unstructured data, covering identifier detection, re-identification risk assessment, and residual identifiability measurement, with practical deployment trade-offs.</content>
-    <author><name>Engineering at Meta</name><uri>https://engineering.fb.com/</uri></author>
-    <category term="Security"/>
-    <category term="AI Engineering"/>
-    <category term="Data Engineering"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How it works: time-based garbage collection triggering</title>
-    <link href="https://developer.android.com/blog/posts/time-based-garbage-collection-triggering" rel="alternate" type="text/html"/>
-    <id>https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering deep dive into ART&apos;s shift from utilization-based to time-based garbage collection triggering, covering design motivations, runtime behavior, and practical guidance for app developers.</summary>
-    <content type="text" xml:lang="en">A detailed engineering deep dive into ART&apos;s shift from utilization-based to time-based garbage collection triggering, covering design motivations, runtime behavior, and practical guidance for app developers.</content>
-    <author><name>Android</name><uri>https://android-developers.blogspot.com/</uri></author>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Android"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</title>
-    <link href="https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong" rel="alternate" type="text/html"/>
-    <id>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">Discord details a tier-aware load-shedding and circuit-breaking design that separates traffic by feature importance, offering concrete architecture and trade-offs for incident response.</summary>
-    <content type="text" xml:lang="en">Discord details a tier-aware load-shedding and circuit-breaking design that separates traffic by feature importance, offering concrete architecture and trade-offs for incident response.</content>
-    <author><name>Discord Blog</name><uri>https://discord.com/</uri></author>
-    <category term="Capacity &amp; HA"/>
-    <category term="System Design"/>
-    <category term="SRE"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Go, 256-bit ECC, and Post-Quantum Cryptography</title>
-    <link href="https://go.dev/blog/go-256ecc-pqc" rel="alternate" type="text/html"/>
-    <id>https://go.dev/blog/go-256ecc-pqc</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">A Go team post on implementing 256-bit ECC and post-quantum cryptography, offering concrete engineering detail on cryptographic algorithms and runtime support.</summary>
-    <content type="text" xml:lang="en">A Go team post on implementing 256-bit ECC and post-quantum cryptography, offering concrete engineering detail on cryptographic algorithms and runtime support.</content>
-    <author><name>Go Programming Language</name><uri>https://go.dev/blog/</uri></author>
-    <category term="Go"/>
-    <category term="Security"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</title>
-    <link href="https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding" rel="alternate" type="text/html"/>
-    <id>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">This paper analyzes the memory-transfer bottleneck when combining Mixture-of-Experts with speculative decoding and shows how router training choices improve expert coactivation and throughput, offering transferable AI engineering insight.</summary>
-    <content type="text" xml:lang="en">This paper analyzes the memory-transfer bottleneck when combining Mixture-of-Experts with speculative decoding and shows how router training choices improve expert coactivation and throughput, offering transferable AI engineering insight.</content>
-    <author><name>Apple Machine Learning Research</name><uri>https://machinelearning.apple.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Performance"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search</title>
-    <link href="https://machinelearning.apple.com/research/relevance-gated-personalization" rel="alternate" type="text/html"/>
-    <id>https://machinelearning.apple.com/research/relevance-gated-personalization</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">It presents a relevance-gated personalization mechanism for Apple Music search, covering user embeddings, gated scoring, filter-bubble mitigation, and online A/B results with transferable engineering detail.</summary>
-    <content type="text" xml:lang="en">It presents a relevance-gated personalization mechanism for Apple Music search, covering user embeddings, gated scoring, filter-bubble mitigation, and online A/B results with transferable engineering detail.</content>
-    <author><name>Apple Machine Learning Research</name><uri>https://machinelearning.apple.com/</uri></author>
-    <category term="Recommendations"/>
-    <category term="Search &amp; Indexing"/>
-    <category term="Machine Learning"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>SmolSwarm: learning to collaborate through self-distillation</title>
-    <link href="https://huggingface.co/blog/smolswarm" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/smolswarm</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of a self-distillation recipe for multi-agent collaboration, including evaluation methodology and accuracy-token-latency trade-offs.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of a self-distillation recipe for multi-agent collaboration, including evaluation methodology and accuracy-token-latency trade-offs.</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How we built durable, terabyte-scale data sync with Temporal</title>
-    <link href="https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal" rel="alternate" type="text/html"/>
-    <id>https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of migrating terabyte-scale data sync from BullMQ to Temporal, covering stage decomposition, retry boundaries, S3 handoffs, and timeout constraints with transferable lessons.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of migrating terabyte-scale data sync from BullMQ to Temporal, covering stage decomposition, retry boundaries, S3 handoffs, and timeout constraints with transferable lessons.</content>
-    <author><name>Temporal</name><uri>https://temporal.io/</uri></author>
-    <category term="Distributed Systems"/>
-    <category term="Data Engineering"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How we measured whether our CI/CD tooling was ready for AI agents</title>
-    <link href="https://www.datadoghq.com/blog/engineering/measuring-agent-experience/" rel="alternate" type="text/html"/>
-    <id>https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary xml:lang="en">It presents a concrete, evidence-based maturity model for evaluating whether CI/CD tooling is usable by AI agents, with a real task baseline that informs product priorities.</summary>
-    <content type="text" xml:lang="en">It presents a concrete, evidence-based maturity model for evaluating whether CI/CD tooling is usable by AI agents, with a real task baseline that informs product priorities.</content>
-    <author><name>Datadog Engineering</name><uri>https://www.datadoghq.com/blog/engineering/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="CI/CD"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Trusting the bytes: Automated formal verification at the machine code level</title>
-    <link href="https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level" rel="alternate" type="text/html"/>
-    <id>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</id>
-    <published>2026-12-16T21:39:50Z</published>
-    <updated>2026-12-16T21:39:50Z</updated>
-    <summary xml:lang="en">A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of using LLM-generated proofs to formally verify machine-code binaries, including cross-function optimization and independent checker validation.</content>
-    <author><name>Amazon Science</name><uri>https://www.amazon.science/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Security"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/aws.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
+      <link>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:49:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
+原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AWS</category>
+      <category>CI/CD</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>基于自定义指标自动扩缩容 Amazon ElastiCache for Valkey 和 Redis OSS</title>
+      <link>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:31 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了基于自定义 CloudWatch 指标对 ElastiCache 分片进行自动扩缩容的工程方案，包含指标设计约束、Lambda 聚合实现与延迟取舍，具备可迁移的实践经验。
+原题：Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>缓存</category>
+      <category>AWS</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%</title>
       <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>

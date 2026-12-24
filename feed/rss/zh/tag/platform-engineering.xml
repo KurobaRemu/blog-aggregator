@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/platform-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
+      <link>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:49:43 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
+原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</description>
+      <dc:creator>AWS Architecture Blog</dc:creator>
+      <category>AWS</category>
+      <category>CI/CD</category>
+      <category>平台工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
+    </item>
+    <item>
+      <title>缩小错误配置变更的影响范围：Grab 如何构建金丝雀发布</title>
+      <link>https://engineering.grab.com/canary-rollout</link>
+      <guid isPermaLink="true">https://engineering.grab.com/canary-rollout</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 Grab 为配置变更构建金丝雀发布系统的设计取舍，包括基于用户身份哈希的确定性分桶、控制面与数据面分离、健康信号门控与一键回滚，属于有深入技术细节的架构实践。
+原题：Shrinking the blast radius of bad config changes: How Grab built canary rollouts</description>
+      <dc:creator>Grab</dc:creator>
+      <category>系统设计</category>
+      <category>平台工程</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="http://engineering.grab.com/feed.xml">Grab</source>
+    </item>
     <item>
       <title>加速 Meta 向后量子密码学的迁移</title>
       <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>

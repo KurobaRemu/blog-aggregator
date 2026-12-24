@@ -5,9 +5,53 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</title>
+      <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</guid>
+      <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>Go</category>
+      <category>Linux</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
+    <item>
+      <title>Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</title>
+      <link>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:31 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Caching</category>
+      <category>AWS</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
+      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
+      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>What classic machine learning finds in your eval scores</title>
       <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
@@ -556,50 +600,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>How it works: time-based garbage collection triggering</title>
-      <link>https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering deep dive into ART&apos;s shift from utilization-based to time-based garbage collection triggering, covering design motivations, runtime behavior, and practical guidance for app developers.</description>
-      <dc:creator>Android</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Android</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</title>
-      <link>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</link>
-      <guid isPermaLink="true">https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Discord details a tier-aware load-shedding and circuit-breaking design that separates traffic by feature importance, offering concrete architecture and trade-offs for incident response.</description>
-      <dc:creator>Discord Blog</dc:creator>
-      <category>Capacity &amp; HA</category>
-      <category>System Design</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://discord.com/blog/rss.xml">Discord Blog</source>
-    </item>
-    <item>
-      <title>Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</title>
-      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">This paper analyzes the memory-transfer bottleneck when combining Mixture-of-Experts with speculative decoding and shows how router training choices improve expert coactivation and throughput, offering transferable AI engineering insight.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
   </channel>
 </rss>

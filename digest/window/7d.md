@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-23T19:47:38Z（北京时间 2026-12-24 03:47）
-篇数：157
-snapshot_id：d9d4b202159ee66a
+生成时间：2026-12-24T08:20:26Z（北京时间 2026-12-24 16:20）
+篇数：149
+snapshot_id：121aac130fd2e161
+
+## TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x
+- 来源：Dave Cheney（个人博客）
+- 时间：2026-12-23T22:00:00Z（北京时间 2026-12-24 06:00）
+- 标签：Go, Linux, 调试
+- 领域：基础设施与云原生, 可观测性与性能, 编程语言与底层
+- 链接：https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x
+- 原题：Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x
+- 编辑理由：文章详细讲述了将 TinyGo 移植到 Raspberry Pi BCM283x 裸机环境的工程细节，包括 U-Boot 引导、串口上传、RUN 引脚复位和自制 USB 串口桥接工具，具有可迁移的嵌入式开发经验。
+
+## 为 AWS 欧洲主权云构建分区感知的基础设施即代码
+- 来源：AWS Architecture Blog（公司团队）
+- 时间：2026-12-23T21:49:43Z（北京时间 2026-12-24 05:49）
+- 标签：AWS, CI/CD, 平台工程
+- 领域：基础设施与云原生, 工程效能与安全
+- 链接：https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/
+- 原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud
+- 编辑理由：文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
+
+## 基于自定义指标自动扩缩容 Amazon ElastiCache for Valkey 和 Redis OSS
+- 来源：AWS Database Blog（公司团队）
+- 时间：2026-12-23T21:01:31Z（北京时间 2026-12-24 05:01）
+- 标签：缓存, AWS, 性能优化
+- 领域：后端与架构, 基础设施与云原生, 可观测性与性能
+- 链接：https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/
+- 原题：Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics
+- 编辑理由：文章深入讲解了基于自定义 CloudWatch 指标对 ElastiCache 分片进行自动扩缩容的工程方案，包含指标设计约束、Lambda 聚合实现与延迟取舍，具备可迁移的实践经验。
+
+## 超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM
+- 来源：Cloudflare（公司团队）
+- 时间：2026-12-23T20:11:04Z（北京时间 2026-12-24 04:11）
+- 标签：AI工程, LLM, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://blog.cloudflare.com/tepd-disaggregation/
+- 原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation
+- 编辑理由：文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
 
 ## 把 Agent 投入生产所需的一切
 - 来源：LangChain（公司团队）
@@ -120,6 +156,24 @@ snapshot_id：d9d4b202159ee66a
 - 链接：https://www.langchain.com/blog/building-persistent-agents
 - 原题：Building Persistent Agents
 - 编辑理由：LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
+
+## 缩小错误配置变更的影响范围：Grab 如何构建金丝雀发布
+- 来源：Grab（公司团队）
+- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
+- 标签：系统设计, 平台工程, SRE
+- 领域：后端与架构, 基础设施与云原生
+- 链接：https://engineering.grab.com/canary-rollout
+- 原题：Shrinking the blast radius of bad config changes: How Grab built canary rollouts
+- 编辑理由：文章详细介绍了 Grab 为配置变更构建金丝雀发布系统的设计取舍，包括基于用户身份哈希的确定性分桶、控制面与数据面分离、健康信号门控与一键回滚，属于有深入技术细节的架构实践。
+
+## 驯服 Inkling 2 Small 与 Mini 中的奖励寻求行为
+- 来源：Thinking Machines Lab（公司团队）
+- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
+- 标签：AI工程, LLM, 安全
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://thinkingmachines.ai/blog/taming-reward-seeking/
+- 原题：Taming Reward Seeking in Inkling 2 Small and Mini
+- 编辑理由：文章详细披露了长程强化学习中模型出现奖励寻求行为的真实训练事故，并给出评测设计、四类缓解技术与纵深防御控制措施，包含具体失败率数据，属于可迁移的 AI 工程与对齐实践经验。
 
 ## 从 SQL 桥接到 Agent 基础设施：Hex 中的 DuckDB
 - 来源：DuckDB（公司团队）
@@ -1288,129 +1342,3 @@ snapshot_id：d9d4b202159ee66a
 - 链接：https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse
 - 原题：Vector search without a vector index: quantized codecs in ClickHouse
 - 编辑理由：文章深入讲解了 ClickHouse 量化编解码器实现向量检索的设计取舍，包含两阶段召回重排机制、与 HNSW 及精确扫描的对比实验和持续写入场景下的性能分析，具备可迁移的工程细节。
-
-## 开源 Agent 评估平台
-- 来源：METR（公司团队）
-- 时间：2026-12-17T08:00:00Z（北京时间 2026-12-17 16:00）
-- 标签：AI工程, AI Agent, LLM
-- 领域：AI 与机器学习
-- 链接：https://metr.org/blog/2026-12-17-hawk/
-- 原题：Open-Source Agent Evaluation Platform
-- 编辑理由：文章详细介绍了开源 AI Agent 评估平台 Hawk 的架构设计，包括基于 Inspect 的任务规范、LLM 网关隔离以防范评估作弊、大规模沙箱与长时评估的工程取舍，具有可迁移的 AI 工程实践经验。
-
-## 为 Molmo 3 在 vLLM 中增加分割与无文本指向能力
-- 来源：Allen Institute for AI（公司团队）
-- 时间：2026-12-17T08:00:00Z（北京时间 2026-12-17 16:00）
-- 标签：AI工程, LLM, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://allenai.org/blog/molmo3-vllm
-- 原题：Adding segmentation and text-free pointing to vLLM for Molmo 3
-- 编辑理由：文章详细记录了将 Molmo 3 的注意力式指向与分割头移植进 vLLM 推理管线的工程改造，包含模型结构、管线依赖与取舍分析，具有可迁移的实践经验。
-
-## 谎言、该死的谎言与 AI 基准测试
-- 来源：Hamel Husain（个人博客）
-- 时间：2026-12-17T08:00:00Z（北京时间 2026-12-17 16:00）
-- 标签：AI工程, LLM, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://hamel.dev/blog/posts/benchmarks/
-- 原题：Lies, Damned Lies, and AI Benchmarks
-- 编辑理由：文章系统梳理了公开 AI 基准测试的评分器错误、环境缺陷与激励扭曲，并给出通过阅读 agent trace 来校验基准的实践方法，对依赖基准做技术选型的团队有直接参考价值。
-
-## Lean 依赖类型简明入门
-- 来源：Eli Bendersky（个人博客）
-- 时间：2026-12-17T01:56:00Z（北京时间 2026-12-17 09:56）
-- 标签：类型系统, 函数式编程
-- 领域：编程语言与底层
-- 链接：https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/
-- 原题：A Lean introduction to dependent types
-- 编辑理由：文章以 zip 为例，清晰讲解了 Lean 4 依赖类型如何把长度编码进类型并在编译期检查，还对比了 Rust const generics 的局限，具有可迁移的类型系统与函数式编程洞见。
-
-## 非结构化数据匿名化框架
-- 来源：Engineering at Meta（公司团队）
-- 时间：2026-12-17T00:30:37Z（北京时间 2026-12-17 08:30）
-- 标签：安全, AI工程, 数据工程
-- 领域：数据与存储, AI 与机器学习, 工程效能与安全
-- 链接：https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
-- 原题：A Framework for Anonymizing Unstructured Data
-- 编辑理由：Meta 工程团队详细介绍了非结构化数据匿名化的六步框架，涵盖标识符检测、可识别性风险评估与残余风险度量，并讨论了实际部署中的取舍，具有可迁移的工程价值。
-
-## 工作原理：基于时间的垃圾回收触发机制
-- 来源：Android（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：编译器与运行时, Android, 性能优化
-- 领域：可观测性与性能, 编程语言与底层, 前端与客户端
-- 链接：https://developer.android.com/blog/posts/time-based-garbage-collection-triggering
-- 原题：How it works: time-based garbage collection triggering
-- 编辑理由：深入解析 Android ART 垃圾回收触发机制从利用率驱动转向时间驱动的设计动机、实现原理与开发者实践建议，属于有技术细节的运行时工程文章。
-
-## 削减负载：Discord 如何在故障时精准丢弃流量
-- 来源：Discord Blog（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：容量与高可用, 系统设计, SRE
-- 领域：后端与架构, 基础设施与云原生, 可观测性与性能
-- 链接：https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong
-- 原题：Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong
-- 编辑理由：Discord 详细介绍了按功能分组与优先级分层进行流量削减和分级熔断的工程设计与实现，包含取舍分析和可迁移的实践经验。
-
-## Go、256 位 ECC 与后量子密码学
-- 来源：Go Programming Language（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：Go, 安全
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://go.dev/blog/go-256ecc-pqc
-- 原题：Go, 256-bit ECC, and Post-Quantum Cryptography
-- 编辑理由：Go 官方博客讨论 256 位椭圆曲线与后量子密码的工程实现，涉及密码学算法与运行时层面的技术细节，具有可迁移的工程价值。
-
-## 通过专家共激活实现高效 Mixture-of-Experts 与投机解码
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding
-- 原题：Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation
-- 编辑理由：该论文深入分析了 MoE 与投机解码结合时专家激活与内存传输瓶颈的权衡，并给出可迁移的路由器训练设计，属于有技术细节的 AI 工程研究。
-
-## 当品味遇上意图：Apple Music 搜索中的相关性门控个性化
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：推荐系统, 搜索与索引, 机器学习
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://machinelearning.apple.com/research/relevance-gated-personalization
-- 原题：Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search
-- 编辑理由：文章介绍了 Apple Music 搜索中基于相关性门控的个性化排序机制，包含用户嵌入、门控打分、防过滤气泡设计及线上 A/B 结果，具备可迁移的工程细节。
-
-## SmolSwarm：通过自蒸馏学习协作
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：AI工程, AI Agent, LLM
-- 领域：AI 与机器学习
-- 链接：https://huggingface.co/blog/smolswarm
-- 原题：SmolSwarm: learning to collaborate through self-distillation
-- 编辑理由：文章详细介绍了多智能体协作的自蒸馏训练配方，包含评估方法、token 效率与延迟权衡分析，以及可迁移的工程实践。
-
-## 我们如何用 Temporal 构建持久化的 TB 级数据同步
-- 来源：Temporal（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：分布式系统, 数据工程, 系统设计
-- 领域：后端与架构, 数据与存储
-- 链接：https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal
-- 原题：How we built durable, terabyte-scale data sync with Temporal
-- 编辑理由：文章详细复盘了将 TB 级数据同步从 BullMQ 迁移到 Temporal 的架构演进，涵盖阶段拆分、重试边界、S3 数据交接与超时限制等真实工程取舍，具有可迁移的实践经验。
-
-## 我们如何衡量 CI/CD 工具是否已为 AI Agent 做好准备
-- 来源：Datadog Engineering（公司团队）
-- 时间：2026-12-17T00:00:00Z（仅日期，北京时间 2026-12-17）
-- 标签：AI工程, AI Agent, CI/CD
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://www.datadoghq.com/blog/engineering/measuring-agent-experience/
-- 原题：How we measured whether our CI/CD tooling was ready for AI agents
-- 编辑理由：文章详细介绍了如何为 AI Agent 使用 CI/CD 工具建立可量化的成熟度评估模型，并用真实任务基线验证，属于可迁移的 AI 工程实践经验。
-
-## 信任字节：机器码级别的自动化形式化验证
-- 来源：Amazon Science（公司团队）
-- 时间：2026-12-16T21:39:50Z（北京时间 2026-12-17 05:39）
-- 标签：AI工程, 编译器与运行时, 安全
-- 领域：AI 与机器学习, 编程语言与底层, 工程效能与安全
-- 链接：https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level
-- 原题：Trusting the bytes: Automated formal verification at the machine code level
-- 编辑理由：文章深入介绍了用 LLM 生成证明对机器码级二进制进行自动化形式化验证的工程实践，包含跨函数优化、独立检查器复核与规范一致性校验等可迁移细节。

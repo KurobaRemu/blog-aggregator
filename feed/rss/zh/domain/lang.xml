@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
+      <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
+      <guid isPermaLink="true">https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</guid>
+      <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了将 TinyGo 移植到 Raspberry Pi BCM283x 裸机环境的工程细节，包括 U-Boot 引导、串口上传、RUN 引脚复位和自制 USB 串口桥接工具，具有可迁移的嵌入式开发经验。
+原题：Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</description>
+      <dc:creator>Dave Cheney</dc:creator>
+      <category>Go</category>
+      <category>Linux</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
     <item>
       <title>从 Blender 到浏览器：Clipo 首页背后的纸张、丝带与 3D 技术</title>
       <link>https://tympanus.net/codrops/2026/12/23/clipo/</link>
@@ -262,65 +278,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Lean 依赖类型简明入门</title>
-      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
-      <guid isPermaLink="true">https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:56:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以 zip 为例，清晰讲解了 Lean 4 依赖类型如何把长度编码进类型并在编译期检查，还对比了 Rust const generics 的局限，具有可迁移的类型系统与函数式编程洞见。
-原题：A Lean introduction to dependent types</description>
-      <dc:creator>Eli Bendersky</dc:creator>
-      <category>类型系统</category>
-      <category>函数式编程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://eli.thegreenplace.net/feeds/all.atom.xml">Eli Bendersky</source>
-    </item>
-    <item>
-      <title>工作原理：基于时间的垃圾回收触发机制</title>
-      <link>https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</link>
-      <guid isPermaLink="true">https://developer.android.com/blog/posts/time-based-garbage-collection-triggering</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入解析 Android ART 垃圾回收触发机制从利用率驱动转向时间驱动的设计动机、实现原理与开发者实践建议，属于有技术细节的运行时工程文章。
-原题：How it works: time-based garbage collection triggering</description>
-      <dc:creator>Android</dc:creator>
-      <category>编译器与运行时</category>
-      <category>Android</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
-    </item>
-    <item>
-      <title>Go、256 位 ECC 与后量子密码学</title>
-      <link>https://go.dev/blog/go-256ecc-pqc</link>
-      <guid isPermaLink="true">https://go.dev/blog/go-256ecc-pqc</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">Go 官方博客讨论 256 位椭圆曲线与后量子密码的工程实现，涉及密码学算法与运行时层面的技术细节，具有可迁移的工程价值。
-原题：Go, 256-bit ECC, and Post-Quantum Cryptography</description>
-      <dc:creator>Go Programming Language</dc:creator>
-      <category>Go</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://go.dev/blog/feed.atom">Go Programming Language</source>
-    </item>
-    <item>
-      <title>信任字节：机器码级别的自动化形式化验证</title>
-      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
-      <pubDate>Wed, 16 Dec 2026 21:39:50 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了用 LLM 生成证明对机器码级二进制进行自动化形式化验证的工程实践，包含跨函数优化、独立检查器复核与规范一致性校验等可迁移细节。
-原题：Trusting the bytes: Automated formal verification at the machine code level</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>AI工程</category>
-      <category>编译器与运行时</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
     </item>
   </channel>
 </rss>

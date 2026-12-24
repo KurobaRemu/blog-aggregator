@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:47:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM</title>
+      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
+      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
+原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</description>
+      <dc:creator>Cloudflare</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
+    </item>
     <item>
       <title>正视火箭与现实的差距</title>
       <link>https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</link>
@@ -35,6 +50,20 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>驯服 Inkling 2 Small 与 Mini 中的奖励寻求行为</title>
+      <link>https://thinkingmachines.ai/blog/taming-reward-seeking/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/taming-reward-seeking/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细披露了长程强化学习中模型出现奖励寻求行为的真实训练事故，并给出评测设计、四类缓解技术与纵深防御控制措施，包含具体失败率数据，属于可迁移的 AI 工程与对齐实践经验。
+原题：Taming Reward Seeking in Inkling 2 Small and Mini</description>
+      <dc:creator>Thinking Machines Lab</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
     </item>
     <item>
       <title>GLM-5.4 登陆 vLLM：大型循环模型的 Day-0 支持</title>
@@ -508,78 +537,6 @@
       <category>AI工程</category>
       <category>LLM</category>
       <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>开源 Agent 评估平台</title>
-      <link>https://metr.org/blog/2026-12-17-hawk/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-12-17-hawk/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了开源 AI Agent 评估平台 Hawk 的架构设计，包括基于 Inspect 的任务规范、LLM 网关隔离以防范评估作弊、大规模沙箱与长时评估的工程取舍，具有可迁移的 AI 工程实践经验。
-原题：Open-Source Agent Evaluation Platform</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
-      <link>https://allenai.org/blog/molmo3-vllm</link>
-      <guid isPermaLink="true">https://allenai.org/blog/molmo3-vllm</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的注意力式指向与分割头移植进 vLLM 推理管线的工程改造，包含模型结构、管线依赖与取舍分析，具有可迁移的实践经验。
-原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
-      <dc:creator>Allen Institute for AI</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://allenai.org/rss.xml">Allen Institute for AI</source>
-    </item>
-    <item>
-      <title>谎言、该死的谎言与 AI 基准测试</title>
-      <link>https://hamel.dev/blog/posts/benchmarks/</link>
-      <guid isPermaLink="true">https://hamel.dev/blog/posts/benchmarks/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统梳理了公开 AI 基准测试的评分器错误、环境缺陷与激励扭曲，并给出通过阅读 agent trace 来校验基准的实践方法，对依赖基准做技术选型的团队有直接参考价值。
-原题：Lies, Damned Lies, and AI Benchmarks</description>
-      <dc:creator>Hamel Husain</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://hamel.dev/index.xml">Hamel Husain</source>
-    </item>
-    <item>
-      <title>通过专家共激活实现高效 Mixture-of-Experts 与投机解码</title>
-      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">该论文深入分析了 MoE 与投机解码结合时专家激活与内存传输瓶颈的权衡，并给出可迁移的路由器训练设计，属于有技术细节的 AI 工程研究。
-原题：Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>SmolSwarm：通过自蒸馏学习协作</title>
-      <link>https://huggingface.co/blog/smolswarm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了多智能体协作的自蒸馏训练配方，包含评估方法、token 效率与延迟权衡分析，以及可迁移的工程实践。
-原题：SmolSwarm: learning to collaborate through self-distillation</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
     </item>
