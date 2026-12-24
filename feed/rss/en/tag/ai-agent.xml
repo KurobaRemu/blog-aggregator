@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building vgpu, a WebGPU library designed by and for agents</title>
+      <link>https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</link>
+      <guid isPermaLink="true">https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of designing a WebGPU shader library for AI agents, covering headless CPU rendering, pixel-level verification, and testing intermediate shader calculations.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
     <item>
       <title>Everything You Need to Take an Agent to Production</title>
       <link>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</link>
@@ -48,6 +62,21 @@
       <category>Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>How to Build MCP Tools ChatGPT Can Use Safely</title>
+      <link>https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 14:54:11 GMT</pubDate>
+      <description xml:lang="en">Draws on real experience building a ChatGPT plugin with over 190 MCP tools to explain field-level data minimization, read-only and destructive tool hints, approval boundaries, and actionable error design.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>How we built Vercel Racing Club</title>
@@ -560,118 +589,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>The Most Underestimated Dataset In Your Data Estate</title>
-      <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</guid>
-      <pubDate>Thu, 17 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="en">It makes a substantive engineering case for treating AI agent traces as governed first-class data, covering retention trade-offs, evaluation loops, and compounding storage and governance costs.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-      <pubDate>Thu, 17 Dec 2026 17:52:43 GMT</pubDate>
-      <description xml:lang="en">It details the retrained Decision adapter, a production routing deployment at AskIBM with measured latency and accuracy trade-offs, and an MCP-based pattern for augmenting frontier models with focused agent functions.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Ground Agents in Business Context with NVIDIA Auto-Ontology</title>
-      <link>https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a concrete engineering approach to grounding analytics agents in reusable business semantics, covering ontology generation from schema metadata, MCP/REST integration, accuracy evaluation, and cross-platform exchange with benchmark results.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>SQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>How Databricks runs 700+ software factories on Omnigent</title>
-      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</title>
-      <link>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a reference architecture for long-running simulation agents, covering sandboxed code execution, durable Temporal workflows, call tracing, and physics-based validation with concrete engineering trade-offs.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</title>
-      <link>https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:45:48 GMT</pubDate>
-      <description xml:lang="en">A detailed account of building a variable font with an AI agent, covering metric tokens, coordinate-system conversion, contour validation, and batch export—practical details that transfer beyond typography.</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI Agent</category>
-      <category>Build &amp; Tooling</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>How to Run Parallel AI Agents With Git Worktrees</title>
-      <link>https://realpython.com/git-worktree-ai-agents/</link>
-      <guid isPermaLink="true">https://realpython.com/git-worktree-ai-agents/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on engineering walkthrough of running parallel AI coding agents with Git worktrees, including practical conflict resolution and workflow pitfalls.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Agent</category>
-      <category>Git</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</title>
-      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It clearly separates AI SRE from AI agent observability and AIOps, then walks through the investigation loop, a concrete benchmark case, and vendor questions to ask before granting production write access.</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>SRE</category>
-      <category>AI Agent</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
     </item>
   </channel>
 </rss>

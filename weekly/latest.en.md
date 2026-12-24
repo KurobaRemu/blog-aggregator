@@ -1,9 +1,33 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-24T08:20:26Z (Asia/Shanghai 2026-12-24 16:20)
-Count: 149
-snapshot_id: 121aac130fd2e161
+Generated: 2026-12-24T19:47:05Z (Asia/Shanghai 2026-12-25 03:47)
+Count: 131
+snapshot_id: 981a75a093b19a61
 Editor notes are in English.
+
+## An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+- Source: Jeff Geerling (Indie)
+- Time: 2026-12-24T15:00:00Z (Asia/Shanghai 2026-12-24 23:00)
+- Tags: Compilers & Runtimes, Performance, Linux
+- Domains: Infra & Cloud Native, Observability & Perf, Languages & Systems
+- Link: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+- Editor note: A detailed engineering account of booting macOS natively on Arm servers and writing a Metal driver for AMD RDNA3 GPUs, with kernel hacking, PCIe bandwidth analysis, and benchmark results.
+
+## Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production
+- Source: Wix Engineering (Teams)
+- Time: 2026-12-24T09:09:28Z (Asia/Shanghai 2026-12-24 17:09)
+- Tags: Distributed Systems, Event-Driven, Testing
+- Domains: Backend & Architecture, Eng & Security
+- Link: https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production
+- Editor note: A detailed design write-up on isolating deploy-preview Kafka consumers from production using header-based routing and commit-only consumer groups, with clear trade-off analysis and failure-isolation reasoning.
+
+## Building vgpu, a WebGPU library designed by and for agents
+- Source: Vercel (Teams)
+- Time: 2026-12-24T07:00:00Z (Asia/Shanghai 2026-12-24 15:00)
+- Tags: AI Engineering, AI Agent, Debugging
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents
+- Editor note: A detailed engineering account of designing a WebGPU shader library for AI agents, covering headless CPU rendering, pixel-level verification, and testing intermediate shader calculations.
 
 ## Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x
 - Source: Dave Cheney (Indie)
@@ -12,6 +36,14 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, Observability & Perf, Languages & Systems
 - Link: https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x
 - Editor note: A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.
+
+## “It builds” is not “it's trustworthy”
+- Source: Stack Overflow (Teams)
+- Time: 2026-12-23T21:59:06Z (Asia/Shanghai 2026-12-24 05:59)
+- Tags: CI/CD, Security, SRE
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/
+- Editor note: A seasoned practitioner's account of release reliability, reproducible verification, and supply-chain trust, grounded in a concrete production incident and concrete CI/CD security trade-offs.
 
 ## Building partition-aware infrastructure as code for the AWS European Sovereign Cloud
 - Source: AWS Architecture Blog (Teams)
@@ -85,6 +117,14 @@ Editor notes are in English.
 - Link: https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
 - Editor note: A detailed engineering account of a multi-agent AI system that combines rule-based chemistry checks, physics-informed NMR simulation, and adversarial self-critique to solve molecular structure elucidation, with benchmark comparisons against frontier models.
 
+## How to Build MCP Tools ChatGPT Can Use Safely
+- Source: SitePoint (Teams)
+- Time: 2026-12-23T14:54:11Z (Asia/Shanghai 2026-12-23 22:54)
+- Tags: AI Agent, Security, API Design
+- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
+- Link: https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss
+- Editor note: Draws on real experience building a ChatGPT plugin with over 190 MCP tools to explain field-level data minimization, read-only and destructive tool hints, approval boundaries, and actionable error design.
+
 ## How we built Vercel Racing Club
 - Source: Vercel (Teams)
 - Time: 2026-12-23T14:47:31Z (Asia/Shanghai 2026-12-23 22:47)
@@ -125,7 +165,7 @@ Editor notes are in English.
 - Link: https://realpython.com/python-zipapp/
 - Editor note: A detailed walkthrough of how Python zip applications work internally and how to build and distribute them with zipapp, including manual packaging and standalone app trade-offs.
 
-## It’s 10 p.m. Do you know what your crypto is doing?
+## Build a cryptographic inventory with Cryptogrep
 - Source: Trail of Bits (Teams)
 - Time: 2026-12-23T12:00:00Z (Asia/Shanghai 2026-12-23 20:00)
 - Tags: Security, Build & Tooling
@@ -189,6 +229,14 @@ Editor notes are in English.
 - Link: https://www.oceanbase.com/blog/oceanlake-multimodal-tables
 - Original title: OceanLake 引擎：从设计理念到关键应用场景
 - Editor note: A detailed architecture write-up on designing a multimodal data engine that unifies transactional table access with file-based batch processing, covering storage/compute separation, hot-cold tiering, and hybrid full-text/vector retrieval trade-offs.
+
+## From Prompt to Production: Preparing AI-Generated Images for the Web With Python
+- Source: SitePoint (Teams)
+- Time: 2026-12-22T21:54:24Z (Asia/Shanghai 2026-12-23 05:54)
+- Tags: AI Engineering, Python, Frontend
+- Domains: AI & Machine Learning, Languages & Systems, Frontend & Mobile
+- Link: https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss
+- Editor note: It presents a practical Python pipeline for validating AI-generated images, preserving provenance metadata, and exporting responsive WebP variants with concrete code and trade-offs.
 
 ## How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore
 - Source: AWS Architecture Blog (Teams)
@@ -541,6 +589,14 @@ Editor notes are in English.
 - Domains: Eng & Security
 - Link: https://words.filippo.io/yubikey-agent-pqc/
 - Editor note: A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.
+
+## Making Image Processing Faster: Compounding Small Wins with AI
+- Source: Artsy (Teams)
+- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
+- Tags: Performance, AI Engineering, Testing
+- Domains: Observability & Perf, AI & Machine Learning, Eng & Security
+- Link: https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/
+- Editor note: A detailed account of systematically speeding up a Ruby/ImageMagick image pipeline by building a quality-and-performance harness first, using AI-assisted diagnosis, and shipping small, reversible optimizations.
 
 ## Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter
 - Source: vLLM (Teams)
@@ -997,203 +1053,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
 - Editor note: It presents three concrete engineering techniques for improving document reasoning agents, backed by ablation results and quantified accuracy gains.
-
-## Adding segmentation and text-free pointing to vLLM for Molmo 3
-- Source: Hugging Face (Teams)
-- Time: 2026-12-17T19:24:18Z (Asia/Shanghai 2026-12-18 03:24)
-- Tags: AI Engineering, LLM, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://huggingface.co/blog/allenai/molmo3-vllm
-- Editor note: A detailed engineering account of porting Molmo 3's attention-based pointing and segmentation heads into vLLM's inference pipeline, covering the pipeline extensions, metadata plumbing, and design trade-offs involved.
-
-## How we built a composable clinical data layer at Merck & Co., Inc.
-- Source: AWS Architecture Blog (Teams)
-- Time: 2026-12-17T18:37:53Z (Asia/Shanghai 2026-12-18 02:37)
-- Tags: System Design, Serverless, Data Engineering
-- Domains: Backend & Architecture, Data & Storage, Infra & Cloud Native
-- Link: https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/
-- Editor note: A detailed architecture case study on building a composable, specification-driven clinical data layer with serverless orchestration, capability discovery, and traceability trade-offs.
-
-## How we upgraded thousands of databases to MySQL 8.4 at Databricks
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-17T18:30:00Z (Asia/Shanghai 2026-12-18 02:30)
-- Tags: Databases, MySQL, SRE
-- Domains: Data & Storage, Infra & Cloud Native
-- Link: https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks
-- Editor note: A detailed engineering account of upgrading thousands of MySQL instances across 70+ regions and three clouds, covering a Temporal-based durable upgrade control plane, switchover optimization for write-heavy databases, reverse replication for emergency recovery, and using coding agents to compress compatibility remediation.
-
-## Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest
-- Source: Pinterest (Teams)
-- Time: 2026-12-17T18:01:02Z (Asia/Shanghai 2026-12-18 02:01)
-- Tags: AI Engineering, Machine Learning, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2
-- Editor note: A detailed engineering account of using reinforcement learning as a meta-controller over a production PID auto-bidding system, covering safety constraints, state/action/reward design, and online exploration trade-offs.
-
-## The Most Underestimated Dataset In Your Data Estate
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-17T18:00:00Z (Asia/Shanghai 2026-12-18 02:00)
-- Tags: AI Engineering, AI Agent, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate
-- Editor note: It makes a substantive engineering case for treating AI agent traces as governed first-class data, covering retention trade-offs, evaluation loops, and compounding storage and governance costs.
-
-## Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
-- Source: Hugging Face (Teams)
-- Time: 2026-12-17T17:52:43Z (Asia/Shanghai 2026-12-18 01:52)
-- Tags: AI Engineering, LLM, AI Agent
-- Domains: AI & Machine Learning
-- Link: https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
-- Editor note: It details the retrained Decision adapter, a production routing deployment at AskIBM with measured latency and accuracy trade-offs, and an MCP-based pattern for augmenting frontier models with focused agent functions.
-
-## Flexible Floating Point Precision and Analysis in CCCL
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-17T17:39:15Z (Asia/Shanghai 2026-12-18 01:39)
-- Tags: C/C++, Performance, Compilers & Runtimes
-- Domains: Observability & Perf, Languages & Systems
-- Link: https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/
-- Editor note: It explains the precision-performance trade-offs of float-float, double-double, and integer-based FP64 emulation in CCCL, with code examples and analysis tooling for matching application error tolerances.
-
-## Put chaos on a schedule: Automating fault experiments with Cloud Workflows
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
-- Tags: SRE, Observability, Serverless
-- Domains: Infra & Cloud Native, Observability & Perf
-- Link: https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/
-- Editor note: It details a five-stage Cloud Workflows orchestration for scheduled chaos experiments, including PromQL-based circuit breaking and automated rollback, offering transferable reliability engineering practice.
-
-## 1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
-- Tags: Kubernetes, AI Engineering, Performance
-- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/
-- Editor note: It details the architecture and trade-offs behind scaling a million concurrent RL sandboxes on GKE, covering control-plane design, on-demand image streaming, tail latency, and durable isolation.
-
-## From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
-- Tags: AI Engineering, Databases, Event-Driven
-- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
-- Editor note: A detailed architecture walkthrough of replacing batch-crawled RAG with an event-driven pipeline, including per-stage latency budgets, AST-based chunking, and in-database vector indexing.
-
-## Ground Agents in Business Context with NVIDIA Auto-Ontology
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
-- Tags: AI Agent, AI Engineering, SQL
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/
-- Editor note: It presents a concrete engineering approach to grounding analytics agents in reusable business semantics, covering ontology generation from schema metadata, MCP/REST integration, accuracy evaluation, and cross-platform exchange with benchmark results.
-
-## How AI Protected helps creators share their work with an invisible watermark
-- Source: Dropbox Tech (Teams)
-- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
-- Tags: AI Engineering, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark
-- Editor note: A detailed engineering account of designing bounded adversarial perturbations for invisible watermarks and evaluating them against LoRA fine-tuning, with concrete tradeoffs between imperceptibility and protection strength.
-
-## How Databricks runs 700+ software factories on Omnigent
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-17T17:00:00Z (Asia/Shanghai 2026-12-18 01:00)
-- Tags: AI Engineering, AI Agent, Platform Engineering
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent
-- Editor note: A detailed engineering account of running 700+ agentic software factories, covering multi-agent orchestration patterns, sandbox isolation, workflow enforcement, and cross-harness memory with concrete production results.
-
-## Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-17T16:00:00Z (Asia/Shanghai 2026-12-18 00:00)
-- Tags: AI Agent, AI Engineering, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/
-- Editor note: It details a reference architecture for long-running simulation agents, covering sandboxed code execution, durable Temporal workflows, call tracing, and physics-based validation with concrete engineering trade-offs.
-
-## Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-17T16:00:00Z (Asia/Shanghai 2026-12-18 00:00)
-- Tags: Performance, AI Engineering, Python
-- Domains: Observability & Perf, AI & Machine Learning, Languages & Systems
-- Link: https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
-- Editor note: A concrete inference-optimization walkthrough that exports and compiles a diffusion denoising transformer into a TensorRT RTX engine, covering FP8 quantization, activation calibration, and measured latency and memory gains.
-
-## Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent
-- Source: Codrops (Teams)
-- Time: 2026-12-17T15:45:48Z (Asia/Shanghai 2026-12-17 23:45)
-- Tags: AI Agent, Build & Tooling, Software Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/
-- Editor note: A detailed account of building a variable font with an AI agent, covering metric tokens, coordinate-system conversion, contour validation, and batch export—practical details that transfer beyond typography.
-
-## Your workstation, wherever your laptop is: Rune's Tailscale integration
-- Source: Tailscale (Teams)
-- Time: 2026-12-17T15:45:00Z (Asia/Shanghai 2026-12-17 23:45)
-- Tags: Networking, Auth & Access, Platform Engineering
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://tailscale.com/blog/rune-remote-workspace-tsnet
-- Editor note: It explains how Rune combines Tailscale's LocalAPI with embedded tsnet to enable remote workspaces, including port exposure, identity checks, policy grants, and near-instant access revocation.
-
-## What was the native font control in the common controls library?
-- Source: Raymond Chen (Indie)
-- Time: 2026-12-17T15:00:00Z (Asia/Shanghai 2026-12-17 23:00)
-- Tags: Software Engineering, C/C++
-- Domains: Languages & Systems, Eng & Security
-- Link: https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/
-- Editor note: A detailed account of why the native font control existed, how it rewrote dialog fonts for multilingual UI, and how font linking made it obsolete.
-
-## Embedded Python: Build a Game on the BBC micro:bit
-- Source: Real Python (Teams)
-- Time: 2026-12-17T14:00:00Z (Asia/Shanghai 2026-12-17 22:00)
-- Tags: Python, Performance, Software Engineering
-- Domains: Observability & Perf, Languages & Systems, Eng & Security
-- Link: https://realpython.com/embedded-python/
-- Editor note: It offers a practical, trade-off-driven look at embedded Python, covering memory and performance constraints alongside a hands-on micro:bit project.
-
-## How to Run Parallel AI Agents With Git Worktrees
-- Source: Real Python (Teams)
-- Time: 2026-12-17T14:00:00Z (Asia/Shanghai 2026-12-17 22:00)
-- Tags: AI Agent, Git, Software Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://realpython.com/git-worktree-ai-agents/
-- Editor note: A hands-on engineering walkthrough of running parallel AI coding agents with Git worktrees, including practical conflict resolution and workflow pitfalls.
-
-## What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering
-- Source: Honeycomb (Teams)
-- Time: 2026-12-17T14:00:00Z (Asia/Shanghai 2026-12-17 22:00)
-- Tags: SRE, AI Agent, Observability
-- Domains: Infra & Cloud Native, Observability & Perf, AI & Machine Learning
-- Link: https://www.honeycomb.io/blog/what-is-an-ai-sre-guide
-- Editor note: It clearly separates AI SRE from AI agent observability and AIOps, then walks through the investigation loop, a concrete benchmark case, and vendor questions to ask before granting production write access.
-
-## Test Batched Jobs in Laravel PHP With assertBatchedJob()
-- Source: Laravel (Teams)
-- Time: 2026-12-17T13:45:00Z (Asia/Shanghai 2026-12-17 21:45)
-- Tags: Testing, Software Engineering
-- Domains: Eng & Security
-- Link: https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- Editor note: A focused testing-engineering piece that contrasts positional batch assertions with per-job assertions, covering matching semantics, failure messages, and when each API is appropriate.
-
-## In knots about curves
-- Source: Latacora (Teams)
-- Time: 2026-12-17T13:00:00Z (Asia/Shanghai 2026-12-17 21:00)
-- Tags: Security
-- Domains: Eng & Security
-- Link: https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/
-- Editor note: A substantive security-engineering analysis of elliptic-curve cryptanalysis complexity, explaining L-notation and what recent classical attack advances mean for key-size choices.
-
-## Story Tools: Hybrid Approach to Storyboards in Blender
-- Source: Blender (Teams)
-- Time: 2026-12-17T10:55:41Z (Asia/Shanghai 2026-12-17 18:55)
-- Tags: System Design, Frontend
-- Domains: Backend & Architecture, Frontend & Mobile
-- Link: https://code.blender.org/2026/12/story-tools/
-- Editor note: It explains the design trade-offs behind Blender's hybrid 2D/3D storyboarding architecture, including the Edit Scene concept, scene time synchronization, and reusable scene assets.
-
-## Vector search without a vector index: quantized codecs in ClickHouse
-- Source: ClickHouse (Teams)
-- Time: 2026-12-17T10:40:34Z (Asia/Shanghai 2026-12-17 18:40)
-- Tags: Databases, Performance, Search & Indexing
-- Domains: Data & Storage, Observability & Perf
-- Link: https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse
-- Editor note: A detailed engineering deep dive into ClickHouse's quantized codecs for vector search, covering the two-stage shortlist-and-rescore design, trade-offs against HNSW and exact scans, and measured behavior under continuous ingestion.

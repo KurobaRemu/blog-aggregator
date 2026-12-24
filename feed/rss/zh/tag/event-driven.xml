@@ -5,24 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/event-driven.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>从 24 小时到 6 秒：基于 ADK 与 Cloud SQL 的支持智能体</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了从批量爬取到事件驱动 RAG 的完整架构演进，包含五个子任务的延迟预算、AST 分块与数据库内向量化等具体工程取舍，具备可迁移的实践价值。
-原题：From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>数据库</category>
+      <title>同主题，分车道：在不拖慢生产的前提下测试 Kafka 消费者</title>
+      <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:28 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在共享 Kafka topic 上通过代理层路由头与 commit-only 消费组实现预览环境隔离的设计，包含取舍分析与故障隔离机制，具有可迁移的工程价值。
+原题：Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>分布式系统</category>
       <category>事件驱动</category>
+      <category>测试工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
     </item>
   </channel>
 </rss>

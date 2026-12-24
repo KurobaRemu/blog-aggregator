@@ -4,9 +4,61 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-24T08:20:26Z</updated>
+  <updated>2026-12-24T19:47:05Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
+    <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" rel="alternate" type="text/html"/>
+    <id>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</id>
+    <published>2026-12-24T15:00:00Z</published>
+    <updated>2026-12-24T15:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章深入记录了在 Arm 服务器上原生运行 macOS 并为 AMD RDNA3 GPU 编写 Metal 驱动的工程实践，包含内核修改、PCIe 带宽对比与基准测试等可迁移细节。
+原题：An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</summary>
+    <content type="text" xml:lang="zh-CN">文章深入记录了在 Arm 服务器上原生运行 macOS 并为 AMD RDNA3 GPU 编写 Metal 驱动的工程实践，包含内核修改、PCIe 带宽对比与基准测试等可迁移细节。
+原题：An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</content>
+    <author><name>Jeff Geerling</name><uri>https://www.jeffgeerling.com/</uri></author>
+    <category term="编译器与运行时"/>
+    <category term="性能优化"/>
+    <category term="Linux"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>同主题，分车道：在不拖慢生产的前提下测试 Kafka 消费者</title>
+    <link href="https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production" rel="alternate" type="text/html"/>
+    <id>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</id>
+    <published>2026-12-24T09:09:28Z</published>
+    <updated>2026-12-24T09:09:28Z</updated>
+    <summary xml:lang="zh-CN">文章深入讲解了在共享 Kafka topic 上通过代理层路由头与 commit-only 消费组实现预览环境隔离的设计，包含取舍分析与故障隔离机制，具有可迁移的工程价值。
+原题：Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</summary>
+    <content type="text" xml:lang="zh-CN">文章深入讲解了在共享 Kafka topic 上通过代理层路由头与 commit-only 消费组实现预览环境隔离的设计，包含取舍分析与故障隔离机制，具有可迁移的工程价值。
+原题：Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</content>
+    <author><name>Wix Engineering</name><uri>https://www.wix.engineering/</uri></author>
+    <category term="分布式系统"/>
+    <category term="事件驱动"/>
+    <category term="测试工程"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>构建 vgpu：一个由 Agent 设计、为 Agent 服务的 WebGPU 库</title>
+    <link href="https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents" rel="alternate" type="text/html"/>
+    <id>https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</id>
+    <published>2026-12-24T07:00:00Z</published>
+    <updated>2026-12-24T07:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细介绍了为 AI Agent 设计 WebGPU 着色器库的工程实践，包括无 GPU 环境下的 CPU 渲染、像素级结果验证与中间计算测试，具有可迁移的 AI 工程与图形调试经验。
+原题：Building vgpu, a WebGPU library designed by and for agents</summary>
+    <content type="text" xml:lang="zh-CN">文章详细介绍了为 AI Agent 设计 WebGPU 着色器库的工程实践，包括无 GPU 环境下的 CPU 渲染、像素级结果验证与中间计算测试，具有可迁移的 AI 工程与图形调试经验。
+原题：Building vgpu, a WebGPU library designed by and for agents</content>
+    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
+    <category term="AI工程"/>
+    <category term="AI Agent"/>
+    <category term="调试"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
     <link href="https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x" rel="alternate" type="text/html"/>
@@ -24,6 +76,23 @@
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>“能构建”不等于“可信”</title>
+    <link href="https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/" rel="alternate" type="text/html"/>
+    <id>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</id>
+    <published>2026-12-23T21:59:06Z</published>
+    <updated>2026-12-23T21:59:06Z</updated>
+    <summary xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
+原题：“It builds” is not “it&apos;s trustworthy”</summary>
+    <content type="text" xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
+原题：“It builds” is not “it&apos;s trustworthy”</content>
+    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
+    <category term="CI/CD"/>
+    <category term="安全"/>
+    <category term="SRE"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
@@ -178,6 +247,24 @@
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>如何安全地构建 ChatGPT 可用的 MCP 工具</title>
+    <link href="https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</id>
+    <published>2026-12-23T14:54:11Z</published>
+    <updated>2026-12-23T14:54:11Z</updated>
+    <summary xml:lang="zh-CN">文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
+原题：How to Build MCP Tools ChatGPT Can Use Safely</summary>
+    <content type="text" xml:lang="zh-CN">文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
+原题：How to Build MCP Tools ChatGPT Can Use Safely</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="AI Agent"/>
+    <category term="安全"/>
+    <category term="API设计"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>我们如何构建 Vercel Racing Club</title>
     <link href="https://vercel.com/blog/how-we-built-vercel-racing-club" rel="alternate" type="text/html"/>
     <id>https://vercel.com/blog/how-we-built-vercel-racing-club</id>
@@ -267,9 +354,9 @@
     <published>2026-12-23T12:00:00Z</published>
     <updated>2026-12-23T12:00:00Z</updated>
     <summary xml:lang="zh-CN">介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
-原题：It’s 10 p.m. Do you know what your crypto is doing?</summary>
+原题：Build a cryptographic inventory with Cryptogrep</summary>
     <content type="text" xml:lang="zh-CN">介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
-原题：It’s 10 p.m. Do you know what your crypto is doing?</content>
+原题：Build a cryptographic inventory with Cryptogrep</content>
     <author><name>Trail of Bits</name><uri>https://blog.trailofbits.com/</uri></author>
     <category term="安全"/>
     <category term="构建与工具链"/>
@@ -392,6 +479,24 @@
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>从提示词到生产环境：用 Python 为 Web 准备 AI 生成图片</title>
+    <link href="https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss</id>
+    <published>2026-12-22T21:54:24Z</published>
+    <updated>2026-12-22T21:54:24Z</updated>
+    <summary xml:lang="zh-CN">文章给出了用 Python 处理 AI 生成图片的完整工程流程，涵盖格式与尺寸校验、元数据保留、响应式 WebP 变体导出等可迁移的实践细节。
+原题：From Prompt to Production: Preparing AI-Generated Images for the Web With Python</summary>
+    <content type="text" xml:lang="zh-CN">文章给出了用 Python 处理 AI 生成图片的完整工程流程，涵盖格式与尺寸校验、元数据保留、响应式 WebP 变体导出等可迁移的实践细节。
+原题：From Prompt to Production: Preparing AI-Generated Images for the Web With Python</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="AI工程"/>
+    <category term="Python"/>
+    <category term="前端工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%</title>
@@ -1133,6 +1238,24 @@
     <category term="安全"/>
     <category term="测试工程"/>
     <category term="权限与认证"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>让图像处理更快：用 AI 叠加小胜利</title>
+    <link href="https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/" rel="alternate" type="text/html"/>
+    <id>https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细记录了在 Ruby/ImageMagick 图像处理服务上通过建立质量与性能基线、AI 辅助诊断、小步可回滚优化来系统性提升性能的工程实践，包含可迁移的取舍与验证方法。
+原题：Making Image Processing Faster: Compounding Small Wins with AI</summary>
+    <content type="text" xml:lang="zh-CN">文章详细记录了在 Ruby/ImageMagick 图像处理服务上通过建立质量与性能基线、AI 辅助诊断、小步可回滚优化来系统性提升性能的工程实践，包含可迁移的取舍与验证方法。
+原题：Making Image Processing Faster: Compounding Small Wins with AI</content>
+    <author><name>Artsy</name><uri>http://artsy.github.io/</uri></author>
+    <category term="性能优化"/>
+    <category term="AI工程"/>
+    <category term="测试工程"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -2092,426 +2215,5 @@
     <category term="AI Agent"/>
     <category term="LLM"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
-    <link href="https://huggingface.co/blog/allenai/molmo3-vllm" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/allenai/molmo3-vllm</id>
-    <published>2026-12-17T19:24:18Z</published>
-    <updated>2026-12-17T19:24:18Z</updated>
-    <summary xml:lang="zh-CN">文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
-原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</summary>
-    <content type="text" xml:lang="zh-CN">文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
-原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何在 Merck &amp; Co., Inc. 构建可组合的临床数据层</title>
-    <link href="https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/" rel="alternate" type="text/html"/>
-    <id>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</id>
-    <published>2026-12-17T18:37:53Z</published>
-    <updated>2026-12-17T18:37:53Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了默克临床数据层的架构设计，包括能力解耦、元数据发现、规格驱动编排与可追溯性等工程取舍，具有可迁移的实践经验。
-原题：How we built a composable clinical data layer at Merck &amp; Co., Inc.</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了默克临床数据层的架构设计，包括能力解耦、元数据发现、规格驱动编排与可追溯性等工程取舍，具有可迁移的实践经验。
-原题：How we built a composable clinical data layer at Merck &amp; Co., Inc.</content>
-    <author><name>AWS Architecture Blog</name><uri>https://aws.amazon.com/</uri></author>
-    <category term="系统设计"/>
-    <category term="Serverless"/>
-    <category term="数据工程"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何在 Databricks 将数千个数据库升级到 MySQL 8.4</title>
-    <link href="https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</id>
-    <published>2026-12-17T18:30:00Z</published>
-    <updated>2026-12-17T18:30:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细复盘了在 70+ 区域、多云环境下将数千个 MySQL 实例升级到 8.4 的工程实践，涵盖基于 Temporal 的持久化升级控制面、写密集库切换优化、反向复制应急恢复验证，以及用编码代理压缩兼容性修复成本，具备可迁移的取舍与经验。
-原题：How we upgraded thousands of databases to MySQL 8.4 at Databricks</summary>
-    <content type="text" xml:lang="zh-CN">文章详细复盘了在 70+ 区域、多云环境下将数千个 MySQL 实例升级到 8.4 的工程实践，涵盖基于 Temporal 的持久化升级控制面、写密集库切换优化、反向复制应急恢复验证，以及用编码代理压缩兼容性修复成本，具备可迁移的取舍与经验。
-原题：How we upgraded thousands of databases to MySQL 8.4 at Databricks</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="数据库"/>
-    <category term="MySQL"/>
-    <category term="SRE"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Pinterest 用强化学习实现更智能、更安全的自动出价</title>
-    <link href="https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2" rel="alternate" type="text/html"/>
-    <id>https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</id>
-    <published>2026-12-17T18:01:02Z</published>
-    <updated>2026-12-17T18:01:02Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 Pinterest 将强化学习作为 PID 控制器的元控制器来调节自动出价参数的工程设计与安全取舍，包含状态、动作、奖励设计及在线探索与训练细节，具有可迁移的实践经验。
-原题：Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 Pinterest 将强化学习作为 PID 控制器的元控制器来调节自动出价参数的工程设计与安全取舍，包含状态、动作、奖励设计及在线探索与训练细节，具有可迁移的实践经验。
-原题：Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</content>
-    <author><name>Pinterest</name><uri>https://medium.com/@Pinterest_Engineering</uri></author>
-    <category term="AI工程"/>
-    <category term="机器学习"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>数据资产中最被低估的数据集</title>
-    <link href="https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</id>
-    <published>2026-12-17T18:00:00Z</published>
-    <updated>2026-12-17T18:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讨论了 AI Agent trace 数据作为一等数据资产的工程价值，涵盖保留策略、治理、评估闭环与容量增长分析，具有可迁移的实践经验。
-原题：The Most Underestimated Dataset In Your Data Estate</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讨论了 AI Agent trace 数据作为一等数据资产的工程价值，涵盖保留策略、治理、评估闭环与容量增长分析，具有可迁移的实践经验。
-原题：The Most Underestimated Dataset In Your Data Estate</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="可观测性"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Granite Switch 4.1.2：用 Granite Switch 增强前沿模型</title>
-    <link href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</id>
-    <published>2026-12-17T17:52:43Z</published>
-    <updated>2026-12-17T17:52:43Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 Granite Switch 4.1.2 的决策适配器训练目标改进、在 AskIBM 生产路由场景中的延迟与准确率对比，以及通过 MCP 为前沿模型提供澄清、幻觉检测等工具调用的工程实践，包含可迁移的架构与性能细节。
-原题：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 Granite Switch 4.1.2 的决策适配器训练目标改进、在 AskIBM 生产路由场景中的延迟与准确率对比，以及通过 MCP 为前沿模型提供澄清、幻觉检测等工具调用的工程实践，包含可迁移的架构与性能细节。
-原题：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="AI Agent"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>CCCL 中灵活的浮点精度与分析</title>
-    <link href="https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</id>
-    <published>2026-12-17T17:39:15Z</published>
-    <updated>2026-12-17T17:39:15Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 CCCL 中 float-float、double-double 与整数模拟 FP64 的精度与性能取舍，并给出代码示例和精度分析工具，属于有技术细节的工程实践。
-原题：Flexible Floating Point Precision and Analysis in CCCL</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 CCCL 中 float-float、double-double 与整数模拟 FP64 的精度与性能取舍，并给出代码示例和精度分析工具，属于有技术细节的工程实践。
-原题：Flexible Floating Point Precision and Analysis in CCCL</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="C/C++"/>
-    <category term="性能优化"/>
-    <category term="编译器与运行时"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>把混沌实验排上日程：用 Cloud Workflows 自动化故障实验</title>
-    <link href="https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</id>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细说明了如何用 Cloud Workflows 编排定时混沌实验，包含五阶段生命周期、PromQL 熔断与自动回滚等可迁移的工程细节。
-原题：Put chaos on a schedule: Automating fault experiments with Cloud Workflows</summary>
-    <content type="text" xml:lang="zh-CN">文章详细说明了如何用 Cloud Workflows 编排定时混沌实验，包含五阶段生命周期、PromQL 熔断与自动回滚等可迁移的工程细节。
-原题：Put chaos on a schedule: Automating fault experiments with Cloud Workflows</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="SRE"/>
-    <category term="可观测性"/>
-    <category term="Serverless"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>28 秒内启动 100 万个沙箱：为强化学习扩展 GKE 上的 Agent Substrate</title>
-    <link href="https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</id>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了在 GKE 上为强化学习扩展百万级沙箱的架构取舍，涵盖控制面设计、镜像流式加载、尾延迟与隔离可靠性等工程细节，具有可迁移的实践经验。
-原题：1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了在 GKE 上为强化学习扩展百万级沙箱的架构取舍，涵盖控制面设计、镜像流式加载、尾延迟与隔离可靠性等工程细节，具有可迁移的实践经验。
-原题：1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="Kubernetes"/>
-    <category term="AI工程"/>
-    <category term="性能优化"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>从 24 小时到 6 秒：基于 ADK 与 Cloud SQL 的支持智能体</title>
-    <link href="https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</id>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章给出了从批量爬取到事件驱动 RAG 的完整架构演进，包含五个子任务的延迟预算、AST 分块与数据库内向量化等具体工程取舍，具备可迁移的实践价值。
-原题：From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</summary>
-    <content type="text" xml:lang="zh-CN">文章给出了从批量爬取到事件驱动 RAG 的完整架构演进，包含五个子任务的延迟预算、AST 分块与数据库内向量化等具体工程取舍，具备可迁移的实践价值。
-原题：From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="数据库"/>
-    <category term="事件驱动"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>用 NVIDIA Auto-Ontology 将 Agent 锚定在业务语境中</title>
-    <link href="https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</id>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了用本体为分析型 AI Agent 提供可复用业务语义的工程方案，涵盖从数据库元数据生成草稿、通过 MCP/REST 接入、评估准确率及跨平台交换定义，并给出基准测试与取舍分析。
-原题：Ground Agents in Business Context with NVIDIA Auto-Ontology</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了用本体为分析型 AI Agent 提供可复用业务语义的工程方案，涵盖从数据库元数据生成草稿、通过 MCP/REST 接入、评估准确率及跨平台交换定义，并给出基准测试与取舍分析。
-原题：Ground Agents in Business Context with NVIDIA Auto-Ontology</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="SQL"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>AI Protected 如何通过不可见水印帮助创作者分享作品</title>
-    <link href="https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark" rel="alternate" type="text/html"/>
-    <id>https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark</id>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了不可见水印的对抗性扰动设计、像素改动上限与 LoRA 微调评估之间的取舍，属于有技术细节的 AI 工程实践。
-原题：How AI Protected helps creators share their work with an invisible watermark</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了不可见水印的对抗性扰动设计、像素改动上限与 LoRA 微调评估之间的取舍，属于有技术细节的 AI 工程实践。
-原题：How AI Protected helps creators share their work with an invisible watermark</content>
-    <author><name>Dropbox Tech</name><uri>https://dropbox.tech/</uri></author>
-    <category term="AI工程"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
-    <link href="https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</id>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
-原题：How Databricks runs 700+ software factories on Omnigent</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
-原题：How Databricks runs 700+ software factories on Omnigent</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="平台工程"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>使用 OpenShell 与 NVIDIA NeMo Relay 控制并追踪持久化仿真 Agent</title>
-    <link href="https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</id>
-    <published>2026-12-17T16:00:00Z</published>
-    <updated>2026-12-17T16:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了长时运行仿真 Agent 的沙箱隔离、Temporal 持久化工作流、调用链追踪与物理仿真校验的架构取舍，具备可迁移的工程细节。
-原题：Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了长时运行仿真 Agent 的沙箱隔离、Temporal 持久化工作流、调用链追踪与物理仿真校验的架构取舍，具备可迁移的工程细节。
-原题：Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="可观测性"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>使用 Torch-TensorRT-RTX 降低 RTX GPU 上的扩散模型延迟</title>
-    <link href="https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/</id>
-    <published>2026-12-17T16:00:00Z</published>
-    <updated>2026-12-17T16:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章给出了将扩散模型去噪 transformer 通过 torch.export 与 Torch-TensorRT-RTX 编译为 TensorRT RTX 引擎并接回 Diffusers 管线的完整工程流程，包含 FP8 量化、激活校准与实测加速/显存数据，属于有细节的推理性能优化实践。
-原题：Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</summary>
-    <content type="text" xml:lang="zh-CN">文章给出了将扩散模型去噪 transformer 通过 torch.export 与 Torch-TensorRT-RTX 编译为 TensorRT RTX 引擎并接回 Diffusers 管线的完整工程流程，包含 FP8 量化、激活校准与实测加速/显存数据，属于有细节的推理性能优化实践。
-原题：Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="性能优化"/>
-    <category term="AI工程"/>
-    <category term="Python"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>搪瓷招牌上的字母：用 AI Agent 设计 Mittel Grotesk 可变字体</title>
-    <link href="https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/" rel="alternate" type="text/html"/>
-    <id>https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</id>
-    <published>2026-12-17T15:45:48Z</published>
-    <updated>2026-12-17T15:45:48Z</updated>
-    <summary xml:lang="zh-CN">文章详细记录了用 AI Agent 协作设计可变字体的完整工程流程，包括度量 token 化、坐标轴翻转、轮廓方向检查与批量导出等可迁移的实践细节。
-原题：Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</summary>
-    <content type="text" xml:lang="zh-CN">文章详细记录了用 AI Agent 协作设计可变字体的完整工程流程，包括度量 token 化、坐标轴翻转、轮廓方向检查与批量导出等可迁移的实践细节。
-原题：Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</content>
-    <author><name>Codrops</name><uri>https://tympanus.net/codrops/</uri></author>
-    <category term="AI Agent"/>
-    <category term="构建与工具链"/>
-    <category term="软件工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>你的工作站，随笔记本而行：Rune 的 Tailscale 集成</title>
-    <link href="https://tailscale.com/blog/rune-remote-workspace-tsnet" rel="alternate" type="text/html"/>
-    <id>https://tailscale.com/blog/rune-remote-workspace-tsnet</id>
-    <published>2026-12-17T15:45:00Z</published>
-    <updated>2026-12-17T15:45:00Z</updated>
-    <summary xml:lang="zh-CN">文章具体说明了 Rune 如何通过 Tailscale LocalAPI 与嵌入式 tsnet 实现远程工作区访问，包含端口暴露、身份鉴权、策略授权与权限撤销等可迁移的工程细节。
-原题：Your workstation, wherever your laptop is: Rune&apos;s Tailscale integration</summary>
-    <content type="text" xml:lang="zh-CN">文章具体说明了 Rune 如何通过 Tailscale LocalAPI 与嵌入式 tsnet 实现远程工作区访问，包含端口暴露、身份鉴权、策略授权与权限撤销等可迁移的工程细节。
-原题：Your workstation, wherever your laptop is: Rune&apos;s Tailscale integration</content>
-    <author><name>Tailscale</name><uri>https://tailscale.com/</uri></author>
-    <category term="网络与协议"/>
-    <category term="权限与认证"/>
-    <category term="平台工程"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>公共控件库中的原生字体控件是什么？</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/" rel="alternate" type="text/html"/>
-    <id>https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</id>
-    <published>2026-12-17T15:00:00Z</published>
-    <updated>2026-12-17T15:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入解释了 Windows 公共控件库中“原生字体控件”的设计动机、工作机制及其被字体链接取代的历史，属于有技术细节的 Windows 平台工程史。
-原题：What was the native font control in the common controls library?</summary>
-    <content type="text" xml:lang="zh-CN">文章深入解释了 Windows 公共控件库中“原生字体控件”的设计动机、工作机制及其被字体链接取代的历史，属于有技术细节的 Windows 平台工程史。
-原题：What was the native font control in the common controls library?</content>
-    <author><name>Raymond Chen</name><uri>https://blogs.msdn.microsoft.com/oldnewthing/</uri></author>
-    <category term="软件工程"/>
-    <category term="C/C++"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>嵌入式 Python：在 BBC micro:bit 上构建游戏</title>
-    <link href="https://realpython.com/embedded-python/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/embedded-python/</id>
-    <published>2026-12-17T14:00:00Z</published>
-    <updated>2026-12-17T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章系统讨论了嵌入式 Python 的适用场景、内存与性能取舍，并给出 micro:bit 上的完整实践项目，具备可迁移的工程细节。
-原题：Embedded Python: Build a Game on the BBC micro:bit</summary>
-    <content type="text" xml:lang="zh-CN">文章系统讨论了嵌入式 Python 的适用场景、内存与性能取舍，并给出 micro:bit 上的完整实践项目，具备可迁移的工程细节。
-原题：Embedded Python: Build a Game on the BBC micro:bit</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="性能优化"/>
-    <category term="软件工程"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>如何用 Git Worktree 并行运行 AI Agent</title>
-    <link href="https://realpython.com/git-worktree-ai-agents/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/git-worktree-ai-agents/</id>
-    <published>2026-12-17T14:00:00Z</published>
-    <updated>2026-12-17T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章以完整实操流程讲解如何用 Git worktree 并行运行多个 AI 编码代理，并深入处理合并冲突、忽略文件恢复和依赖锁文件冲突等真实工程问题，具备可迁移的实践经验。
-原题：How to Run Parallel AI Agents With Git Worktrees</summary>
-    <content type="text" xml:lang="zh-CN">文章以完整实操流程讲解如何用 Git worktree 并行运行多个 AI 编码代理，并深入处理合并冲突、忽略文件恢复和依赖锁文件冲突等真实工程问题，具备可迁移的实践经验。
-原题：How to Run Parallel AI Agents With Git Worktrees</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="Git"/>
-    <category term="软件工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>什么是 AI SRE？面向站点可靠性工程的 AI Agent 指南</title>
-    <link href="https://www.honeycomb.io/blog/what-is-an-ai-sre-guide" rel="alternate" type="text/html"/>
-    <id>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</id>
-    <published>2026-12-17T14:00:00Z</published>
-    <updated>2026-12-17T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章系统区分了 AI SRE 与 AI Agent 可观测性、AIOps 的边界，并给出调查循环、基准任务案例和上线前评估问题，具备可迁移的工程实践价值。
-原题：What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</summary>
-    <content type="text" xml:lang="zh-CN">文章系统区分了 AI SRE 与 AI Agent 可观测性、AIOps 的边界，并给出调查循环、基准任务案例和上线前评估问题，具备可迁移的工程实践价值。
-原题：What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</content>
-    <author><name>Honeycomb</name><uri>https://www.honeycomb.io/</uri></author>
-    <category term="SRE"/>
-    <category term="AI Agent"/>
-    <category term="可观测性"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>用 assertBatchedJob() 测试 Laravel PHP 中的批量任务</title>
-    <link href="https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
-    <id>https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
-    <published>2026-12-17T13:45:00Z</published>
-    <updated>2026-12-17T13:45:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了 Laravel 批量任务测试断言的 API 设计取舍，对比了按位置断言与按任务断言的可维护性差异，并给出失败信息、计数语义和适用边界等可迁移的测试工程细节。
-原题：Test Batched Jobs in Laravel PHP With assertBatchedJob()</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了 Laravel 批量任务测试断言的 API 设计取舍，对比了按位置断言与按任务断言的可维护性差异，并给出失败信息、计数语义和适用边界等可迁移的测试工程细节。
-原题：Test Batched Jobs in Laravel PHP With assertBatchedJob()</content>
-    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
-    <category term="测试工程"/>
-    <category term="软件工程"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>为曲线犯愁</title>
-    <link href="https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/" rel="alternate" type="text/html"/>
-    <id>https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/</id>
-    <published>2026-12-17T13:00:00Z</published>
-    <updated>2026-12-17T13:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入解释了椭圆曲线密码学攻击复杂度的 L-notation 与渐近分析，并讨论了近期经典算法进展对密钥长度选择的实际影响，属于有技术深度的安全工程分析。
-原题：In knots about curves</summary>
-    <content type="text" xml:lang="zh-CN">文章深入解释了椭圆曲线密码学攻击复杂度的 L-notation 与渐近分析，并讨论了近期经典算法进展对密钥长度选择的实际影响，属于有技术深度的安全工程分析。
-原题：In knots about curves</content>
-    <author><name>Latacora</name><uri>https://latacora.singles/</uri></author>
-    <category term="安全"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Story Tools：Blender 中分镜的混合式方案</title>
-    <link href="https://code.blender.org/2026/12/story-tools/" rel="alternate" type="text/html"/>
-    <id>https://code.blender.org/2026/12/story-tools/</id>
-    <published>2026-12-17T10:55:41Z</published>
-    <updated>2026-12-17T10:55:41Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 Blender Story Tools 的 2D/3D 混合分镜架构，包括 Edit Scene 概念、场景时间同步与 Scene Assets 等设计取舍，属于有工程细节的工具设计说明。
-原题：Story Tools: Hybrid Approach to Storyboards in Blender</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 Blender Story Tools 的 2D/3D 混合分镜架构，包括 Edit Scene 概念、场景时间同步与 Scene Assets 等设计取舍，属于有工程细节的工具设计说明。
-原题：Story Tools: Hybrid Approach to Storyboards in Blender</content>
-    <author><name>Blender</name><uri>https://code.blender.org/</uri></author>
-    <category term="系统设计"/>
-    <category term="前端工程"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>无需向量索引的向量搜索：ClickHouse 中的量化编解码器</title>
-    <link href="https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</id>
-    <published>2026-12-17T10:40:34Z</published>
-    <updated>2026-12-17T10:40:34Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了 ClickHouse 量化编解码器实现向量检索的设计取舍，包含两阶段召回重排机制、与 HNSW 及精确扫描的对比实验和持续写入场景下的性能分析，具备可迁移的工程细节。
-原题：Vector search without a vector index: quantized codecs in ClickHouse</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了 ClickHouse 量化编解码器实现向量检索的设计取舍，包含两阶段召回重排机制、与 HNSW 及精确扫描的对比实验和持续写入场景下的性能分析，具备可迁移的工程细节。
-原题：Vector search without a vector index: quantized codecs in ClickHouse</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="数据库"/>
-    <category term="性能优化"/>
-    <category term="搜索与索引"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

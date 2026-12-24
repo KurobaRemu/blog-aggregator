@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>同主题，分车道：在不拖慢生产的前提下测试 Kafka 消费者</title>
+      <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:28 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在共享 Kafka topic 上通过代理层路由头与 commit-only 消费组实现预览环境隔离的设计，包含取舍分析与故障隔离机制，具有可迁移的工程价值。
+原题：Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>分布式系统</category>
+      <category>事件驱动</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
+    <item>
+      <title>“能构建”不等于“可信”</title>
+      <link>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:59:06 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
+原题：“It builds” is not “it&apos;s trustworthy”</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>CI/CD</category>
+      <category>安全</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
     <item>
       <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
       <link>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</link>
@@ -37,6 +67,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>如何安全地构建 ChatGPT 可用的 MCP 工具</title>
+      <link>https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 14:54:11 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
+原题：How to Build MCP Tools ChatGPT Can Use Safely</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>Python Zip 导入：快速分发模块与包</title>
@@ -72,7 +118,7 @@
       <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <description xml:lang="zh-CN">介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
-原题：It’s 10 p.m. Do you know what your crypto is doing?</description>
+原题：Build a cryptographic inventory with Cryptogrep</description>
       <dc:creator>Trail of Bits</dc:creator>
       <category>安全</category>
       <category>构建与工具链</category>
@@ -396,6 +442,22 @@
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
     </item>
     <item>
+      <title>让图像处理更快：用 AI 叠加小胜利</title>
+      <link>https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</link>
+      <guid isPermaLink="true">https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了在 Ruby/ImageMagick 图像处理服务上通过建立质量与性能基线、AI 辅助诊断、小步可回滚优化来系统性提升性能的工程实践，包含可迁移的取舍与验证方法。
+原题：Making Image Processing Faster: Compounding Small Wins with AI</description>
+      <dc:creator>Artsy</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://artsy.github.io/feed">Artsy</source>
+    </item>
+    <item>
       <title>2027 年如何选技术栈？YC Top 100 公司的实际选择</title>
       <link>https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use</link>
       <guid isPermaLink="true">https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use</guid>
@@ -663,106 +725,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
-    </item>
-    <item>
-      <title>搪瓷招牌上的字母：用 AI Agent 设计 Mittel Grotesk 可变字体</title>
-      <link>https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:45:48 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 AI Agent 协作设计可变字体的完整工程流程，包括度量 token 化、坐标轴翻转、轮廓方向检查与批量导出等可迁移的实践细节。
-原题：Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI Agent</category>
-      <category>构建与工具链</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>你的工作站，随笔记本而行：Rune 的 Tailscale 集成</title>
-      <link>https://tailscale.com/blog/rune-remote-workspace-tsnet</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/rune-remote-workspace-tsnet</guid>
-      <pubDate>Thu, 17 Dec 2026 15:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体说明了 Rune 如何通过 Tailscale LocalAPI 与嵌入式 tsnet 实现远程工作区访问，包含端口暴露、身份鉴权、策略授权与权限撤销等可迁移的工程细节。
-原题：Your workstation, wherever your laptop is: Rune&apos;s Tailscale integration</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>网络与协议</category>
-      <category>权限与认证</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
-    </item>
-    <item>
-      <title>公共控件库中的原生字体控件是什么？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Windows 公共控件库中“原生字体控件”的设计动机、工作机制及其被字体链接取代的历史，属于有技术细节的 Windows 平台工程史。
-原题：What was the native font control in the common controls library?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>软件工程</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>嵌入式 Python：在 BBC micro:bit 上构建游戏</title>
-      <link>https://realpython.com/embedded-python/</link>
-      <guid isPermaLink="true">https://realpython.com/embedded-python/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统讨论了嵌入式 Python 的适用场景、内存与性能取舍，并给出 micro:bit 上的完整实践项目，具备可迁移的工程细节。
-原题：Embedded Python: Build a Game on the BBC micro:bit</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>性能优化</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>如何用 Git Worktree 并行运行 AI Agent</title>
-      <link>https://realpython.com/git-worktree-ai-agents/</link>
-      <guid isPermaLink="true">https://realpython.com/git-worktree-ai-agents/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以完整实操流程讲解如何用 Git worktree 并行运行多个 AI 编码代理，并深入处理合并冲突、忽略文件恢复和依赖锁文件冲突等真实工程问题，具备可迁移的实践经验。
-原题：How to Run Parallel AI Agents With Git Worktrees</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Agent</category>
-      <category>Git</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>用 assertBatchedJob() 测试 Laravel PHP 中的批量任务</title>
-      <link>https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Thu, 17 Dec 2026 13:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Laravel 批量任务测试断言的 API 设计取舍，对比了按位置断言与按任务断言的可维护性差异，并给出失败信息、计数语义和适用边界等可迁移的测试工程细节。
-原题：Test Batched Jobs in Laravel PHP With assertBatchedJob()</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>测试工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>为曲线犯愁</title>
-      <link>https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/</link>
-      <guid isPermaLink="true">https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了椭圆曲线密码学攻击复杂度的 L-notation 与渐近分析，并讨论了近期经典算法进展对密钥长度选择的实际影响，属于有技术深度的安全工程分析。
-原题：In knots about curves</description>
-      <dc:creator>Latacora</dc:creator>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://latacora.micro.blog/feed.xml">Latacora</source>
     </item>
   </channel>
 </rss>

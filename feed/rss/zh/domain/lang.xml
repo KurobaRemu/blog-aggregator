@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/lang.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
+      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入记录了在 Arm 服务器上原生运行 macOS 并为 AMD RDNA3 GPU 编写 Metal 驱动的工程实践，包含内核修改、PCIe 带宽对比与基准测试等可迁移细节。
+原题：An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>编译器与运行时</category>
+      <category>性能优化</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
       <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
@@ -97,6 +113,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://duckdb.org/feed.xml">DuckDB</source>
+    </item>
+    <item>
+      <title>从提示词到生产环境：用 Python 为 Web 准备 AI 生成图片</title>
+      <link>https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss</guid>
+      <pubDate>Tue, 22 Dec 2026 21:54:24 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了用 Python 处理 AI 生成图片的完整工程流程，涵盖格式与尺寸校验、元数据保留、响应式 WebP 变体导出等可迁移的实践细节。
+原题：From Prompt to Production: Preparing AI-Generated Images for the Web With Python</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI工程</category>
+      <category>Python</category>
+      <category>前端工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>我对所有 TLA+ 模型检查器开发者的挑战</title>
@@ -217,67 +249,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>CCCL 中灵活的浮点精度与分析</title>
-      <link>https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:39:15 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 CCCL 中 float-float、double-double 与整数模拟 FP64 的精度与性能取舍，并给出代码示例和精度分析工具，属于有技术细节的工程实践。
-原题：Flexible Floating Point Precision and Analysis in CCCL</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>C/C++</category>
-      <category>性能优化</category>
-      <category>编译器与运行时</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>使用 Torch-TensorRT-RTX 降低 RTX GPU 上的扩散模型延迟</title>
-      <link>https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章给出了将扩散模型去噪 transformer 通过 torch.export 与 Torch-TensorRT-RTX 编译为 TensorRT RTX 引擎并接回 Diffusers 管线的完整工程流程，包含 FP8 量化、激活校准与实测加速/显存数据，属于有细节的推理性能优化实践。
-原题：Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>公共控件库中的原生字体控件是什么？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Windows 公共控件库中“原生字体控件”的设计动机、工作机制及其被字体链接取代的历史，属于有技术细节的 Windows 平台工程史。
-原题：What was the native font control in the common controls library?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>软件工程</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>嵌入式 Python：在 BBC micro:bit 上构建游戏</title>
-      <link>https://realpython.com/embedded-python/</link>
-      <guid isPermaLink="true">https://realpython.com/embedded-python/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统讨论了嵌入式 Python 的适用场景、内存与性能取舍，并给出 micro:bit 上的完整实践项目，具备可迁移的工程细节。
-原题：Embedded Python: Build a Game on the BBC micro:bit</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>性能优化</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

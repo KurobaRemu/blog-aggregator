@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>同主题，分车道：在不拖慢生产的前提下测试 Kafka 消费者</title>
+      <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:28 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在共享 Kafka topic 上通过代理层路由头与 commit-only 消费组实现预览环境隔离的设计，包含取舍分析与故障隔离机制，具有可迁移的工程价值。
+原题：Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>分布式系统</category>
+      <category>事件驱动</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
     <item>
       <title>QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%</title>
       <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>
@@ -85,6 +100,22 @@
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
     </item>
     <item>
+      <title>让图像处理更快：用 AI 叠加小胜利</title>
+      <link>https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</link>
+      <guid isPermaLink="true">https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了在 Ruby/ImageMagick 图像处理服务上通过建立质量与性能基线、AI 辅助诊断、小步可回滚优化来系统性提升性能的工程实践，包含可迁移的取舍与验证方法。
+原题：Making Image Processing Faster: Compounding Small Wins with AI</description>
+      <dc:creator>Artsy</dc:creator>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://artsy.github.io/feed">Artsy</source>
+    </item>
+    <item>
       <title>Modal-Bench：衡量编码 Agent 在生产云工作负载上的表现</title>
       <link>https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</link>
       <guid isPermaLink="true">https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</guid>
@@ -124,19 +155,6 @@
       <dc:creator>Laravel</dc:creator>
       <category>软件工程</category>
       <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>用 assertBatchedJob() 测试 Laravel PHP 中的批量任务</title>
-      <link>https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Thu, 17 Dec 2026 13:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Laravel 批量任务测试断言的 API 设计取舍，对比了按位置断言与按任务断言的可维护性差异，并给出失败信息、计数语义和适用边界等可迁移的测试工程细节。
-原题：Test Batched Jobs in Laravel PHP With assertBatchedJob()</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>测试工程</category>
-      <category>软件工程</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://feed.laravel-news.com/">Laravel</source>
     </item>

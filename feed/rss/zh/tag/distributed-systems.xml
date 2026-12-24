@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>同主题，分车道：在不拖慢生产的前提下测试 Kafka 消费者</title>
+      <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:28 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了在共享 Kafka topic 上通过代理层路由头与 commit-only 消费组实现预览环境隔离的设计，包含取舍分析与故障隔离机制，具有可迁移的工程价值。
+原题：Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>分布式系统</category>
+      <category>事件驱动</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
     <item>
       <title>LinkedIn 通过应用层负载压缩扩展自托管 Temporal</title>
       <link>https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</link>

@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building vgpu, a WebGPU library designed by and for agents</title>
+      <link>https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</link>
+      <guid isPermaLink="true">https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of designing a WebGPU shader library for AI agents, covering headless CPU rendering, pixel-level verification, and testing intermediate shader calculations.</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
     <item>
       <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
       <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
@@ -166,6 +180,21 @@
       <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
     </item>
     <item>
+      <title>Making Image Processing Faster: Compounding Small Wins with AI</title>
+      <link>https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</link>
+      <guid isPermaLink="true">https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of systematically speeding up a Ruby/ImageMagick image pipeline by building a quality-and-performance harness first, using AI-assisted diagnosis, and shipping small, reversible optimizations.</description>
+      <dc:creator>Artsy</dc:creator>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="http://artsy.github.io/feed">Artsy</source>
+    </item>
+    <item>
       <title>Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter</title>
       <link>https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</link>
       <guid isPermaLink="true">https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5</guid>
@@ -263,78 +292,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
-    </item>
-    <item>
-      <title>The Most Underestimated Dataset In Your Data Estate</title>
-      <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</guid>
-      <pubDate>Thu, 17 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="en">It makes a substantive engineering case for treating AI agent traces as governed first-class data, covering retention trade-offs, evaluation loops, and compounding storage and governance costs.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Flexible Floating Point Precision and Analysis in CCCL</title>
-      <link>https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:39:15 GMT</pubDate>
-      <description xml:lang="en">It explains the precision-performance trade-offs of float-float, double-double, and integer-based FP64 emulation in CCCL, with code examples and analysis tooling for matching application error tolerances.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>C/C++</category>
-      <category>Performance</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</title>
-      <link>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a reference architecture for long-running simulation agents, covering sandboxed code execution, durable Temporal workflows, call tracing, and physics-based validation with concrete engineering trade-offs.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</title>
-      <link>https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete inference-optimization walkthrough that exports and compiles a diffusion denoising transformer into a TensorRT RTX engine, covering FP8 quantization, activation calibration, and measured latency and memory gains.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Embedded Python: Build a Game on the BBC micro:bit</title>
-      <link>https://realpython.com/embedded-python/</link>
-      <guid isPermaLink="true">https://realpython.com/embedded-python/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It offers a practical, trade-off-driven look at embedded Python, covering memory and performance constraints alongside a hands-on micro:bit project.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>Performance</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

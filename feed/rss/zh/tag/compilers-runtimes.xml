@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/compilers-runtimes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
+      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入记录了在 Arm 服务器上原生运行 macOS 并为 AMD RDNA3 GPU 编写 Metal 驱动的工程实践，包含内核修改、PCIe 带宽对比与基准测试等可迁移细节。
+原题：An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>编译器与运行时</category>
+      <category>性能优化</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>我对所有 TLA+ 模型检查器开发者的挑战</title>
       <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
@@ -35,21 +51,6 @@
       <category>编译器与运行时</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>CCCL 中灵活的浮点精度与分析</title>
-      <link>https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:39:15 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 CCCL 中 float-float、double-double 与整数模拟 FP64 的精度与性能取舍，并给出代码示例和精度分析工具，属于有技术细节的工程实践。
-原题：Flexible Floating Point Precision and Analysis in CCCL</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>C/C++</category>
-      <category>性能优化</category>
-      <category>编译器与运行时</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

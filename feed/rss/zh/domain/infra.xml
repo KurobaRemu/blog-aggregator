@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
+      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入记录了在 Arm 服务器上原生运行 macOS 并为 AMD RDNA3 GPU 编写 Metal 驱动的工程实践，包含内核修改、PCIe 带宽对比与基准测试等可迁移细节。
+原题：An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>编译器与运行时</category>
+      <category>性能优化</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
       <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
@@ -23,6 +39,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://dave.cheney.net/feed">Dave Cheney</source>
+    </item>
+    <item>
+      <title>“能构建”不等于“可信”</title>
+      <link>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:59:06 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
+原题：“It builds” is not “it&apos;s trustworthy”</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>CI/CD</category>
+      <category>安全</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
     <item>
       <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
@@ -287,114 +318,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>我们如何在 Merck &amp; Co., Inc. 构建可组合的临床数据层</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:37:53 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了默克临床数据层的架构设计，包括能力解耦、元数据发现、规格驱动编排与可追溯性等工程取舍，具有可迁移的实践经验。
-原题：How we built a composable clinical data layer at Merck &amp; Co., Inc.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>系统设计</category>
-      <category>Serverless</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>我们如何在 Databricks 将数千个数据库升级到 MySQL 8.4</title>
-      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
-      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细复盘了在 70+ 区域、多云环境下将数千个 MySQL 实例升级到 8.4 的工程实践，涵盖基于 Temporal 的持久化升级控制面、写密集库切换优化、反向复制应急恢复验证，以及用编码代理压缩兼容性修复成本，具备可迁移的取舍与经验。
-原题：How we upgraded thousands of databases to MySQL 8.4 at Databricks</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据库</category>
-      <category>MySQL</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>把混沌实验排上日程：用 Cloud Workflows 自动化故障实验</title>
-      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了如何用 Cloud Workflows 编排定时混沌实验，包含五阶段生命周期、PromQL 熔断与自动回滚等可迁移的工程细节。
-原题：Put chaos on a schedule: Automating fault experiments with Cloud Workflows</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>SRE</category>
-      <category>可观测性</category>
-      <category>Serverless</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>28 秒内启动 100 万个沙箱：为强化学习扩展 GKE 上的 Agent Substrate</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了在 GKE 上为强化学习扩展百万级沙箱的架构取舍，涵盖控制面设计、镜像流式加载、尾延迟与隔离可靠性等工程细节，具有可迁移的实践经验。
-原题：1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>Kubernetes</category>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
-      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
-原题：How Databricks runs 700+ software factories on Omnigent</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>你的工作站，随笔记本而行：Rune 的 Tailscale 集成</title>
-      <link>https://tailscale.com/blog/rune-remote-workspace-tsnet</link>
-      <guid isPermaLink="true">https://tailscale.com/blog/rune-remote-workspace-tsnet</guid>
-      <pubDate>Thu, 17 Dec 2026 15:45:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体说明了 Rune 如何通过 Tailscale LocalAPI 与嵌入式 tsnet 实现远程工作区访问，包含端口暴露、身份鉴权、策略授权与权限撤销等可迁移的工程细节。
-原题：Your workstation, wherever your laptop is: Rune&apos;s Tailscale integration</description>
-      <dc:creator>Tailscale</dc:creator>
-      <category>网络与协议</category>
-      <category>权限与认证</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tailscale.com/blog/index.xml">Tailscale</source>
-    </item>
-    <item>
-      <title>什么是 AI SRE？面向站点可靠性工程的 AI Agent 指南</title>
-      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统区分了 AI SRE 与 AI Agent 可观测性、AIOps 的边界，并给出调查循环、基准任务案例和上线前评估问题，具备可迁移的工程实践价值。
-原题：What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>SRE</category>
-      <category>AI Agent</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
     </item>
   </channel>
 </rss>

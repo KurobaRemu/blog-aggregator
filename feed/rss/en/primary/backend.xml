@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</title>
+      <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:28 GMT</pubDate>
+      <description xml:lang="en">A detailed design write-up on isolating deploy-preview Kafka consumers from production using header-based routing and commit-only consumer groups, with clear trade-off analysis and failure-isolation reasoning.</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Event-Driven</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
     <item>
       <title>Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</title>
       <link>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</link>
@@ -50,6 +64,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://dropbox.tech/feed">Dropbox Tech</source>
+    </item>
+    <item>
+      <title>How to Build MCP Tools ChatGPT Can Use Safely</title>
+      <link>https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 14:54:11 GMT</pubDate>
+      <description xml:lang="en">Draws on real experience building a ChatGPT plugin with over 190 MCP tools to explain field-level data minimization, read-only and destructive tool hints, approval boundaries, and actionable error design.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>Security</category>
+      <category>API Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>Shrinking the blast radius of bad config changes: How Grab built canary rollouts</title>
@@ -467,77 +496,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of porting Molmo 3&apos;s attention-based pointing and segmentation heads into vLLM&apos;s inference pipeline, covering the pipeline extensions, metadata plumbing, and design trade-offs involved.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>How we built a composable clinical data layer at Merck &amp; Co., Inc.</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:37:53 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture case study on building a composable, specification-driven clinical data layer with serverless orchestration, capability discovery, and traceability trade-offs.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>System Design</category>
-      <category>Serverless</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</title>
-      <link>https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Thu, 17 Dec 2026 18:01:02 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of using reinforcement learning as a meta-controller over a production PID auto-bidding system, covering safety constraints, state/action/reward design, and online exploration trade-offs.</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture walkthrough of replacing batch-crawled RAG with an event-driven pipeline, including per-stage latency budgets, AST-based chunking, and in-database vector indexing.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Databases</category>
-      <category>Event-Driven</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Story Tools: Hybrid Approach to Storyboards in Blender</title>
-      <link>https://code.blender.org/2026/12/story-tools/</link>
-      <guid isPermaLink="true">https://code.blender.org/2026/12/story-tools/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:55:41 GMT</pubDate>
-      <description xml:lang="en">It explains the design trade-offs behind Blender&apos;s hybrid 2D/3D storyboarding architecture, including the Edit Scene concept, scene time synchronization, and reusable scene assets.</description>
-      <dc:creator>Blender</dc:creator>
-      <category>System Design</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://code.blender.org/rss">Blender</source>
     </item>
   </channel>
 </rss>

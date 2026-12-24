@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/compilers-runtimes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
+      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of booting macOS natively on Arm servers and writing a Metal driver for AMD RDNA3 GPUs, with kernel hacking, PCIe bandwidth analysis, and benchmark results.</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Performance</category>
+      <category>Linux</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>My challenge to everyone making TLA+ model checkers</title>
       <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
@@ -33,20 +48,6 @@
       <category>Compilers &amp; Runtimes</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Flexible Floating Point Precision and Analysis in CCCL</title>
-      <link>https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:39:15 GMT</pubDate>
-      <description xml:lang="en">It explains the precision-performance trade-offs of float-float, double-double, and integer-based FP64 emulation in CCCL, with code examples and analysis tooling for matching application error tolerances.</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>C/C++</category>
-      <category>Performance</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
     </item>
   </channel>
 </rss>

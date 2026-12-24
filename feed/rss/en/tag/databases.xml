@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/databases.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -115,49 +115,6 @@
       <category>Linux</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>How we upgraded thousands of databases to MySQL 8.4 at Databricks</title>
-      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
-      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of upgrading thousands of MySQL instances across 70+ regions and three clouds, covering a Temporal-based durable upgrade control plane, switchover optimization for write-heavy databases, reverse replication for emergency recovery, and using coding agents to compress compatibility remediation.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Databases</category>
-      <category>MySQL</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture walkthrough of replacing batch-crawled RAG with an event-driven pipeline, including per-stage latency budgets, AST-based chunking, and in-database vector indexing.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>Databases</category>
-      <category>Event-Driven</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Vector search without a vector index: quantized codecs in ClickHouse</title>
-      <link>https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse</guid>
-      <pubDate>Thu, 17 Dec 2026 10:40:34 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering deep dive into ClickHouse&apos;s quantized codecs for vector search, covering the two-stage shortlist-and-rescore design, trade-offs against HNSW and exact scans, and measured behavior under continuous ingestion.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category>Search &amp; Indexing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>

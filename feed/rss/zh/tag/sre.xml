@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/sre.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>“能构建”不等于“可信”</title>
+      <link>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:59:06 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
+原题：“It builds” is not “it&apos;s trustworthy”</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>CI/CD</category>
+      <category>安全</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
     <item>
       <title>缩小错误配置变更的影响范围：Grab 如何构建金丝雀发布</title>
       <link>https://engineering.grab.com/canary-rollout</link>
@@ -53,52 +68,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>我们如何在 Databricks 将数千个数据库升级到 MySQL 8.4</title>
-      <link>https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks</guid>
-      <pubDate>Thu, 17 Dec 2026 18:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细复盘了在 70+ 区域、多云环境下将数千个 MySQL 实例升级到 8.4 的工程实践，涵盖基于 Temporal 的持久化升级控制面、写密集库切换优化、反向复制应急恢复验证，以及用编码代理压缩兼容性修复成本，具备可迁移的取舍与经验。
-原题：How we upgraded thousands of databases to MySQL 8.4 at Databricks</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>数据库</category>
-      <category>MySQL</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>把混沌实验排上日程：用 Cloud Workflows 自动化故障实验</title>
-      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了如何用 Cloud Workflows 编排定时混沌实验，包含五阶段生命周期、PromQL 熔断与自动回滚等可迁移的工程细节。
-原题：Put chaos on a schedule: Automating fault experiments with Cloud Workflows</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>SRE</category>
-      <category>可观测性</category>
-      <category>Serverless</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>什么是 AI SRE？面向站点可靠性工程的 AI Agent 指南</title>
-      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统区分了 AI SRE 与 AI Agent 可观测性、AIOps 的边界，并给出调查循环、基准任务案例和上线前评估问题，具备可迁移的工程实践价值。
-原题：What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>SRE</category>
-      <category>AI Agent</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
     </item>
   </channel>
 </rss>

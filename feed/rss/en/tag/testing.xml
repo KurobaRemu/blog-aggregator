@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</title>
+      <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
+      <guid isPermaLink="true">https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:28 GMT</pubDate>
+      <description xml:lang="en">A detailed design write-up on isolating deploy-preview Kafka consumers from production using header-based routing and commit-only consumer groups, with clear trade-off analysis and failure-isolation reasoning.</description>
+      <dc:creator>Wix Engineering</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Event-Driven</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
     <item>
       <title>How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</title>
       <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>
@@ -80,6 +94,21 @@
       <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
     </item>
     <item>
+      <title>Making Image Processing Faster: Compounding Small Wins with AI</title>
+      <link>https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</link>
+      <guid isPermaLink="true">https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed account of systematically speeding up a Ruby/ImageMagick image pipeline by building a quality-and-performance harness first, using AI-assisted diagnosis, and shipping small, reversible optimizations.</description>
+      <dc:creator>Artsy</dc:creator>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="http://artsy.github.io/feed">Artsy</source>
+    </item>
+    <item>
       <title>Modal-Bench: measuring coding agent performance on production cloud workloads</title>
       <link>https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</link>
       <guid isPermaLink="true">https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</guid>
@@ -116,18 +145,6 @@
       <dc:creator>Laravel</dc:creator>
       <category>Software Engineering</category>
       <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>Test Batched Jobs in Laravel PHP With assertBatchedJob()</title>
-      <link>https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Thu, 17 Dec 2026 13:45:00 GMT</pubDate>
-      <description xml:lang="en">A focused testing-engineering piece that contrasts positional batch assertions with per-job assertions, covering matching semantics, failure messages, and when each API is appropriate.</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Testing</category>
-      <category>Software Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://feed.laravel-news.com/">Laravel</source>
     </item>

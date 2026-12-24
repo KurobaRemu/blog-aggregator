@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/system-design.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -232,66 +232,6 @@
       <category>系统设计</category>
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-    </item>
-    <item>
-      <title>为 Molmo 3 在 vLLM 中增加分割与无文本指向能力</title>
-      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了将 Molmo 3 的指向与分割头移植进 vLLM 推理管线的工程改造，涉及多模态模型管线扩展、元数据传递与注意力头集成等具体技术取舍，具有可迁移的实践经验。
-原题：Adding segmentation and text-free pointing to vLLM for Molmo 3</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>我们如何在 Merck &amp; Co., Inc. 构建可组合的临床数据层</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:37:53 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了默克临床数据层的架构设计，包括能力解耦、元数据发现、规格驱动编排与可追溯性等工程取舍，具有可迁移的实践经验。
-原题：How we built a composable clinical data layer at Merck &amp; Co., Inc.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>系统设计</category>
-      <category>Serverless</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>Pinterest 用强化学习实现更智能、更安全的自动出价</title>
-      <link>https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</link>
-      <guid isPermaLink="true">https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2</guid>
-      <pubDate>Thu, 17 Dec 2026 18:01:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Pinterest 将强化学习作为 PID 控制器的元控制器来调节自动出价参数的工程设计与安全取舍，包含状态、动作、奖励设计及在线探索与训练细节，具有可迁移的实践经验。
-原题：Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</description>
-      <dc:creator>Pinterest</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.com/feed/@Pinterest_Engineering">Pinterest</source>
-    </item>
-    <item>
-      <title>Story Tools：Blender 中分镜的混合式方案</title>
-      <link>https://code.blender.org/2026/12/story-tools/</link>
-      <guid isPermaLink="true">https://code.blender.org/2026/12/story-tools/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:55:41 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Blender Story Tools 的 2D/3D 混合分镜架构，包括 Edit Scene 概念、场景时间同步与 Scene Assets 等设计取舍，属于有工程细节的工具设计说明。
-原题：Story Tools: Hybrid Approach to Storyboards in Blender</description>
-      <dc:creator>Blender</dc:creator>
-      <category>系统设计</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://code.blender.org/rss">Blender</source>
     </item>
   </channel>
 </rss>

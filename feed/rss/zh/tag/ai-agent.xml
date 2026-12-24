@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>构建 vgpu：一个由 Agent 设计、为 Agent 服务的 WebGPU 库</title>
+      <link>https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</link>
+      <guid isPermaLink="true">https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了为 AI Agent 设计 WebGPU 着色器库的工程实践，包括无 GPU 环境下的 CPU 渲染、像素级结果验证与中间计算测试，具有可迁移的 AI 工程与图形调试经验。
+原题：Building vgpu, a WebGPU library designed by and for agents</description>
+      <dc:creator>Vercel</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vercel.com/atom">Vercel</source>
+    </item>
     <item>
       <title>把 Agent 投入生产所需的一切</title>
       <link>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</link>
@@ -51,6 +66,22 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
+    </item>
+    <item>
+      <title>如何安全地构建 ChatGPT 可用的 MCP 工具</title>
+      <link>https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 14:54:11 GMT</pubDate>
+      <description xml:lang="zh-CN">文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
+原题：How to Build MCP Tools ChatGPT Can Use Safely</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>API设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>我们如何构建 Vercel Racing Club</title>
@@ -599,126 +630,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>数据资产中最被低估的数据集</title>
-      <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</guid>
-      <pubDate>Thu, 17 Dec 2026 18:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了 AI Agent trace 数据作为一等数据资产的工程价值，涵盖保留策略、治理、评估闭环与容量增长分析，具有可迁移的实践经验。
-原题：The Most Underestimated Dataset In Your Data Estate</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Granite Switch 4.1.2：用 Granite Switch 增强前沿模型</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-      <pubDate>Thu, 17 Dec 2026 17:52:43 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Granite Switch 4.1.2 的决策适配器训练目标改进、在 AskIBM 生产路由场景中的延迟与准确率对比，以及通过 MCP 为前沿模型提供澄清、幻觉检测等工具调用的工程实践，包含可迁移的架构与性能细节。
-原题：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>用 NVIDIA Auto-Ontology 将 Agent 锚定在业务语境中</title>
-      <link>https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用本体为分析型 AI Agent 提供可复用业务语义的工程方案，涵盖从数据库元数据生成草稿、通过 MCP/REST 接入、评估准确率及跨平台交换定义，并给出基准测试与取舍分析。
-原题：Ground Agents in Business Context with NVIDIA Auto-Ontology</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>SQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>Databricks 如何在 Omnigent 上运行 700+ 软件工厂</title>
-      <link>https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 Databricks 在 Omnigent 上运行 700+ 软件工厂的工程实践，涵盖多智能体编排模式、沙箱隔离、工作流约束与跨 harness 记忆等具体设计取舍，具有可迁移的 AI 工程经验。
-原题：How Databricks runs 700+ software factories on Omnigent</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>使用 OpenShell 与 NVIDIA NeMo Relay 控制并追踪持久化仿真 Agent</title>
-      <link>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了长时运行仿真 Agent 的沙箱隔离、Temporal 持久化工作流、调用链追踪与物理仿真校验的架构取舍，具备可迁移的工程细节。
-原题：Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>搪瓷招牌上的字母：用 AI Agent 设计 Mittel Grotesk 可变字体</title>
-      <link>https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:45:48 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了用 AI Agent 协作设计可变字体的完整工程流程，包括度量 token 化、坐标轴翻转、轮廓方向检查与批量导出等可迁移的实践细节。
-原题：Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>AI Agent</category>
-      <category>构建与工具链</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>如何用 Git Worktree 并行运行 AI Agent</title>
-      <link>https://realpython.com/git-worktree-ai-agents/</link>
-      <guid isPermaLink="true">https://realpython.com/git-worktree-ai-agents/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以完整实操流程讲解如何用 Git worktree 并行运行多个 AI 编码代理，并深入处理合并冲突、忽略文件恢复和依赖锁文件冲突等真实工程问题，具备可迁移的实践经验。
-原题：How to Run Parallel AI Agents With Git Worktrees</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Agent</category>
-      <category>Git</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>什么是 AI SRE？面向站点可靠性工程的 AI Agent 指南</title>
-      <link>https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</link>
-      <guid isPermaLink="true">https://www.honeycomb.io/blog/what-is-an-ai-sre-guide</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统区分了 AI SRE 与 AI Agent 可观测性、AIOps 的边界，并给出调查循环、基准任务案例和上线前评估问题，具备可迁移的工程实践价值。
-原题：What Is an AI SRE? A Guide to AI Agents for Site Reliability Engineering</description>
-      <dc:creator>Honeycomb</dc:creator>
-      <category>SRE</category>
-      <category>AI Agent</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
     </item>
   </channel>
 </rss>
