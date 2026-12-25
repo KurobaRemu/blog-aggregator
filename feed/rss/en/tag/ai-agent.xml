@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/ai-agent.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -504,79 +504,6 @@
       <category>Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
-      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
-      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:53:57 GMT</pubDate>
-      <description xml:lang="en">Describes an autonomous agent system that automates data validation, metric selection, and routing between fine-tuning and prompt optimization, with quantified benchmark results and concrete handling of data-leakage and class-imbalance pitfalls.</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>Prompts aren&apos;t guardrails: securing AI agents at the API layer</title>
-      <link>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:25:42 GMT</pubDate>
-      <description xml:lang="en">It argues that prompt instructions are not security controls and lays out concrete API-layer enforcement patterns—least privilege, allow-lists, rate and spending limits, human approval, and auditing—for securing autonomous AI agents.</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>API Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>Using Lakebase to make Lakebase more reliable</title>
-      <link>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</guid>
-      <pubDate>Fri, 18 Dec 2026 14:21:30 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of an agent-driven reliability investigation pipeline, covering Postgres-backed state, transaction-scoped locking, evidence validation, and human approval gates.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>SRE</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>How Personal Agents Sign In with Poppy</title>
-      <link>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:50:00 GMT</pubDate>
-      <description xml:lang="en">It explains the Poppy protocol&apos;s discovery, signed agent identity, OAuth-based authorization, and privacy model for personal agents acting on behalf of users, offering concrete protocol design details.</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>Auth &amp; Access</category>
-      <category>API Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>Add Human Approval to AI Agents with Auth0 CIBA</title>
-      <link>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/add-human-approval-ai-agents-ciba/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:25:00 GMT</pubDate>
-      <description xml:lang="en">A detailed walkthrough of adding asynchronous human approval to AI agents with CIBA, covering the protocol mechanics, Auth0 configuration, and backend implementation for gating destructive actions.</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>Auth &amp; Access</category>
-      <category>API Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
     </item>
   </channel>
 </rss>

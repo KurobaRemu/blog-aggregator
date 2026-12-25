@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -255,54 +255,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
-    </item>
-    <item>
-      <title>用更模块化的 Dynamo 在独立容器中运行任意推理引擎</title>
-      <link>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Dynamo 侧车架构的设计取舍：用版本化 gRPC 契约解耦推理引擎、以 Rust 侧车规避 Python GIL 瓶颈，并给出基准数据与故障隔离收益，属于可迁移的 AI 工程实践。
-原题：Run Any Inference Engine in Its Own Container with a More Modular Dynamo</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>Kubernetes</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>观察 RPKI 故障期间的 BGP</title>
-      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
-      <description xml:lang="zh-CN">文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
-原题：Observing BGP during an RPKI outage</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>事故复盘</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>用 Lakebase 让 Lakebase 更可靠</title>
-      <link>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</guid>
-      <pubDate>Fri, 18 Dec 2026 14:21:30 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用 AI Agent 构建可靠性调查流水线的工程实践，涵盖 Postgres 状态持久化、事务锁防重复、证据校验与人工审批等可迁移的设计取舍。
-原题：Using Lakebase to make Lakebase more reliable</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>SRE</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

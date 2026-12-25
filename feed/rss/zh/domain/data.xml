@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>如何将 Django 模型迁移到另一个 App</title>
+      <link>https://realpython.com/move-django-model/</link>
+      <guid isPermaLink="true">https://realpython.com/move-django-model/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
+原题：How to Move a Django Model to Another App</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>数据库</category>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>OceanLake 引擎：从设计理念到关键应用场景</title>
       <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
@@ -170,22 +186,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>用 Lakebase 让 Lakebase 更可靠</title>
-      <link>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</guid>
-      <pubDate>Fri, 18 Dec 2026 14:21:30 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用 AI Agent 构建可靠性调查流水线的工程实践，涵盖 Postgres 状态持久化、事务锁防重复、证据校验与人工审批等可迁移的设计取舍。
-原题：Using Lakebase to make Lakebase more reliable</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>SRE</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

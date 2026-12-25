@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-25T08:37:40Z (Asia/Shanghai 2026-12-25 16:37)
-Count: 120
-snapshot_id: da1435c81b1f14fe
+Generated: 2026-12-25T19:35:11Z (Asia/Shanghai 2026-12-26 03:35)
+Count: 110
+snapshot_id: 50b2577418119b36
 Editor notes are in English.
+
+## Prevent Stray Sleeps in Laravel PHP Tests
+- Source: Laravel (Teams)
+- Time: 2026-12-25T14:00:00Z (Asia/Shanghai 2026-12-25 22:00)
+- Tags: Testing, Software Engineering
+- Domains: Eng & Security
+- Link: https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- Editor note: It explains a concrete Laravel testing mechanism for catching unintended sleeps, including framework-internal sources, fixes, and limitations, making it a transferable testing practice.
+
+## How to Move a Django Model to Another App
+- Source: Real Python (Teams)
+- Time: 2026-12-25T14:00:00Z (Asia/Shanghai 2026-12-25 22:00)
+- Tags: Databases, Python, Software Engineering
+- Domains: Data & Storage, Languages & Systems, Eng & Security
+- Link: https://realpython.com/move-django-model/
+- Editor note: A detailed comparison of three Django migration strategies for moving a model between apps, covering data copying, db_table with SeparateDatabaseAndState, and AlterModelTable along with foreign keys, indexes, and sequence handling.
+
+## Python Callables: Make Objects Callable With .__call__()
+- Source: Real Python (Teams)
+- Time: 2026-12-25T14:00:00Z (Asia/Shanghai 2026-12-25 22:00)
+- Tags: Python, Software Engineering
+- Domains: Languages & Systems, Eng & Security
+- Link: https://realpython.com/python-callable-instances/
+- Editor note: A thorough, example-driven guide to Python callable objects, covering the __call__ mechanism, its distinction from __init__, and practical patterns like stateful callables, caching, and class-based decorators.
+
+## Python's Magic Methods: Leverage Their Power in Your Classes
+- Source: Real Python (Teams)
+- Time: 2026-12-25T14:00:00Z (Asia/Shanghai 2026-12-25 22:00)
+- Tags: Python, Software Engineering
+- Domains: Languages & Systems, Eng & Security
+- Link: https://realpython.com/python-magic-methods/
+- Editor note: A thorough, mechanism-level guide to Python special methods covering object creation, operator overloading, attribute access, iteration, and context managers.
 
 ## My vibe-coded Go WiFi supplicant gets me online!
 - Source: Michael Stapelberg (Indie)
@@ -853,115 +885,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://research.google/blog/mathematical-proof-discovery-with-gemini/
 - Editor note: The post details concrete proof-discovery results across number theory, game theory, combinatorics, and complexity theory, including algorithmic complexity improvements and long-standing theoretical barriers, making it substantive engineering and research reading.
-
-## Finding communities in a token graph speeds up long-context LLM inference
-- Source: Amazon Science (Teams)
-- Time: 2026-12-18T18:31:31Z (Asia/Shanghai 2026-12-19 02:31)
-- Tags: LLM, AI Engineering, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference
-- Editor note: It presents CommunityKV, a training-free sparse-attention method that clusters tokens into communities to cut KV-cache reads, with benchmark accuracy and throughput results for long-context LLM inference.
-
-## Run Any Inference Engine in Its Own Container with a More Modular Dynamo
-- Source: NVIDIA Developer (Teams)
-- Time: 2026-12-18T17:00:00Z (Asia/Shanghai 2026-12-19 01:00)
-- Tags: AI Engineering, Kubernetes, Rust
-- Domains: Infra & Cloud Native, AI & Machine Learning, Languages & Systems
-- Link: https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/
-- Editor note: A detailed design write-up on decoupling inference engines via a versioned gRPC sidecar, using Rust to bypass the Python GIL on the request path, with benchmark results and failure-isolation trade-offs.
-
-## Beyond the bottleneck: Rapid AI prototyping with Model Specializer
-- Source: Google Research (Teams)
-- Time: 2026-12-18T16:53:57Z (Asia/Shanghai 2026-12-19 00:53)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/
-- Editor note: Describes an autonomous agent system that automates data validation, metric selection, and routing between fine-tuning and prompt optimization, with quantified benchmark results and concrete handling of data-leakage and class-imbalance pitfalls.
-
-## Observing BGP during an RPKI outage
-- Source: Cloudflare (Teams)
-- Time: 2026-12-18T16:45:08Z (Asia/Shanghai 2026-12-19 00:45)
-- Tags: Networking, Incident Review, Security
-- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
-- Link: https://blog.cloudflare.com/bgp-during-rpki-outage/
-- Editor note: A detailed incident analysis of how an RPKI trust anchor failure affected BGP route validation, relying party behavior, and real-world routing data.
-
-## Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-18T16:30:00Z (Asia/Shanghai 2026-12-19 00:30)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
-- Editor note: A detailed engineering account of co-designing a 72.6B-parameter MoE model on TPU v4, covering architecture ablations, custom Pallas kernels, sharding and XLA tuning that tripled MFU, plus measured goodput and resilience during a 14-trillion-token pretraining run.
-
-## Prompts aren't guardrails: securing AI agents at the API layer
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-18T16:25:42Z (Asia/Shanghai 2026-12-19 00:25)
-- Tags: AI Agent, Security, API Design
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/
-- Editor note: It argues that prompt instructions are not security controls and lays out concrete API-layer enforcement patterns—least privilege, allow-lists, rate and spending limits, human approval, and auditing—for securing autonomous AI agents.
-
-## Adding custom CodeQL queries to Code Scanning
-- Source: GitHub Blog (Teams)
-- Time: 2026-12-18T16:00:00Z (Asia/Shanghai 2026-12-19 00:00)
-- Tags: Security, CI/CD, Software Engineering
-- Domains: Eng & Security
-- Link: https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
-- Editor note: A practical engineering guide to configuring CodeQL code scanning, covering workflow setup, build modes, and custom query suites with concrete repository examples.
-
-## Understanding evals, Part 1: Machine learning evaluation
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-18T15:02:28Z (Asia/Shanghai 2026-12-18 23:02)
-- Tags: Machine Learning, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/
-- Editor note: A practical, detail-rich guide to ML evaluation pitfalls, covering loss versus metrics, validation and cross-validation strategies, and classification metrics with an emphasis on spotting misleading numbers.
-
-## How do I parse the XML from an MMC snap-in to get the icon?
-- Source: Raymond Chen (Indie)
-- Time: 2026-12-18T15:00:00Z (Asia/Shanghai 2026-12-18 23:00)
-- Tags: API Design, Software Engineering
-- Domains: Backend & Architecture, Eng & Security
-- Link: https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/
-- Editor note: It explains why parsing an MMC snap-in's XML for icons is the wrong approach and shows the correct shell namespace API, offering a transferable Windows engineering lesson.
-
-## Using Lakebase to make Lakebase more reliable
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-18T14:21:30Z (Asia/Shanghai 2026-12-18 22:21)
-- Tags: AI Agent, SRE, PostgreSQL
-- Domains: Data & Storage, Infra & Cloud Native, AI & Machine Learning
-- Link: https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable
-- Editor note: A detailed engineering account of an agent-driven reliability investigation pipeline, covering Postgres-backed state, transaction-scoped locking, evidence validation, and human approval gates.
-
-## Technology as Emotion: Building the Emotion Agency Website as a Single World
-- Source: Codrops (Teams)
-- Time: 2026-12-18T14:03:05Z (Asia/Shanghai 2026-12-18 22:03)
-- Tags: Frontend, Web Performance, JavaScript
-- Domains: Languages & Systems, Frontend & Mobile
-- Link: https://tympanus.net/codrops/2026/12/18/emotion-agency/
-- Editor note: A detailed engineering case study on migrating a GPU particle simulation from WebGPU compute shaders to WebGL, plus DOM/WebGL layering and continuous-scene architecture decisions.
-
-## Fail Queued Notifications Without Retries in Laravel PHP
-- Source: Laravel (Teams)
-- Time: 2026-12-18T14:00:00Z (Asia/Shanghai 2026-12-18 22:00)
-- Tags: Software Engineering, Testing
-- Domains: Eng & Security
-- Link: https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- Editor note: It explains the retry trade-offs of FailOnException middleware for queued Laravel notifications, including the serialization bug and fix, with practical error-classification and testing guidance.
-
-## How Personal Agents Sign In with Poppy
-- Source: Auth0 (Teams)
-- Time: 2026-12-18T09:50:00Z (Asia/Shanghai 2026-12-18 17:50)
-- Tags: AI Agent, Auth & Access, API Design
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/
-- Editor note: It explains the Poppy protocol's discovery, signed agent identity, OAuth-based authorization, and privacy model for personal agents acting on behalf of users, offering concrete protocol design details.
-
-## Add Human Approval to AI Agents with Auth0 CIBA
-- Source: Auth0 (Teams)
-- Time: 2026-12-18T09:25:00Z (Asia/Shanghai 2026-12-18 17:25)
-- Tags: AI Agent, Auth & Access, API Design
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://auth0.com/blog/add-human-approval-ai-agents-ciba/
-- Editor note: A detailed walkthrough of adding asynchronous human approval to AI agents with CIBA, covering the protocol mechanics, Auth0 configuration, and backend implementation for gating destructive actions.

@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>防止 Laravel PHP 测试中的意外 sleep</title>
+      <link>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
+原题：Prevent Stray Sleeps in Laravel PHP Tests</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>测试工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
     <item>
       <title>REFLEX：通过精化在 Rust 中验证真实世界分布式系统</title>
       <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
@@ -160,19 +173,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>在 Laravel PHP 中让队列通知失败后不再重试</title>
-      <link>https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Laravel 队列通知中 FailOnException 中间件的重试取舍、序列化问题及修复，并给出可迁移的错误分类与测试实践。
-原题：Fail Queued Notifications Without Retries in Laravel PHP</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>软件工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-25T08:37:40Z（北京时间 2026-12-25 16:37）
-篇数：120
-snapshot_id：da1435c81b1f14fe
+生成时间：2026-12-25T19:35:11Z（北京时间 2026-12-26 03:35）
+篇数：110
+snapshot_id：50b2577418119b36
+
+## 防止 Laravel PHP 测试中的意外 sleep
+- 来源：Laravel（公司团队）
+- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
+- 标签：测试工程, 软件工程
+- 领域：工程效能与安全
+- 链接：https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- 原题：Prevent Stray Sleeps in Laravel PHP Tests
+- 编辑理由：文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
+
+## 如何将 Django 模型迁移到另一个 App
+- 来源：Real Python（公司团队）
+- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
+- 标签：数据库, Python, 软件工程
+- 领域：数据与存储, 编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/move-django-model/
+- 原题：How to Move a Django Model to Another App
+- 编辑理由：文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
+
+## Python 可调用对象：用 .__call__() 让对象可被调用
+- 来源：Real Python（公司团队）
+- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
+- 标签：Python, 软件工程
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/python-callable-instances/
+- 原题：Python Callables: Make Objects Callable With .__call__()
+- 编辑理由：系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
+
+## Python 魔术方法：在类中发挥它们的威力
+- 来源：Real Python（公司团队）
+- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
+- 标签：Python, 软件工程
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/python-magic-methods/
+- 原题：Python's Magic Methods: Leverage Their Power in Your Classes
+- 编辑理由：系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
 
 ## 我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！
 - 来源：Michael Stapelberg（个人博客）
@@ -956,129 +992,3 @@ snapshot_id：da1435c81b1f14fe
 - 链接：https://research.google/blog/mathematical-proof-discovery-with-gemini/
 - 原题：Mathematical proof discovery with Gemini
 - 编辑理由：文章详细介绍了多智能体系统在数论、博弈论、组合数学与复杂度理论中取得的具体证明进展，包含算法复杂度改进与理论障碍突破，具有实质技术深度。
-
-## 在 token 图中发现社区可加速长上下文 LLM 推理
-- 来源：Amazon Science（公司团队）
-- 时间：2026-12-18T18:31:31Z（北京时间 2026-12-19 02:31）
-- 标签：LLM, AI工程, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference
-- 原题：Finding communities in a token graph speeds up long-context LLM inference
-- 编辑理由：文章介绍了一种无需重训练的稀疏注意力方法 CommunityKV，通过 Leiden 算法对 token 图做社区划分来加速长上下文 LLM 推理，并给出 LongBench v2 精度与吞吐量对比数据，属于有技术细节的 AI 工程实践。
-
-## 用更模块化的 Dynamo 在独立容器中运行任意推理引擎
-- 来源：NVIDIA Developer（公司团队）
-- 时间：2026-12-18T17:00:00Z（北京时间 2026-12-19 01:00）
-- 标签：AI工程, Kubernetes, Rust
-- 领域：基础设施与云原生, AI 与机器学习, 编程语言与底层
-- 链接：https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/
-- 原题：Run Any Inference Engine in Its Own Container with a More Modular Dynamo
-- 编辑理由：文章深入解释了 Dynamo 侧车架构的设计取舍：用版本化 gRPC 契约解耦推理引擎、以 Rust 侧车规避 Python GIL 瓶颈，并给出基准数据与故障隔离收益，属于可迁移的 AI 工程实践。
-
-## 突破瓶颈：用 Model Specializer 快速进行 AI 原型开发
-- 来源：Google Research（公司团队）
-- 时间：2026-12-18T16:53:57Z（北京时间 2026-12-19 00:53）
-- 标签：AI Agent, AI工程, LLM
-- 领域：AI 与机器学习
-- 链接：https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/
-- 原题：Beyond the bottleneck: Rapid AI prototyping with Model Specializer
-- 编辑理由：介绍了一个自主 AI Agent 系统，能自动完成数据校验、指标选择、SFT 与提示优化路由，并给出多数据集上的量化对比与数据泄漏等工程陷阱的处理细节，具备可迁移的 AI 工程实践价值。
-
-## 观察 RPKI 故障期间的 BGP
-- 来源：Cloudflare（公司团队）
-- 时间：2026-12-18T16:45:08Z（北京时间 2026-12-19 00:45）
-- 标签：网络与协议, 事故复盘, 安全
-- 领域：基础设施与云原生, 可观测性与性能, 工程效能与安全
-- 链接：https://blog.cloudflare.com/bgp-during-rpki-outage/
-- 原题：Observing BGP during an RPKI outage
-- 编辑理由：文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
-
-## 我们如何在 Google Cloud TPU 上协同设计并训练下一代完全开源的 Olmo
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-18T16:30:00Z（北京时间 2026-12-19 00:30）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
-- 原题：Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)
-- 编辑理由：文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
-
-## 提示词不是护栏：在 API 层保障 AI Agent 安全
-- 来源：Stack Overflow（公司团队）
-- 时间：2026-12-18T16:25:42Z（北京时间 2026-12-19 00:25）
-- 标签：AI Agent, 安全, API设计
-- 领域：后端与架构, AI 与机器学习, 工程效能与安全
-- 链接：https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/
-- 原题：Prompts aren't guardrails: securing AI agents at the API layer
-- 编辑理由：文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
-
-## 为 Code Scanning 添加自定义 CodeQL 查询
-- 来源：GitHub Blog（公司团队）
-- 时间：2026-12-18T16:00:00Z（北京时间 2026-12-19 00:00）
-- 标签：安全, CI/CD, 软件工程
-- 领域：工程效能与安全
-- 链接：https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
-- 原题：Adding custom CodeQL queries to Code Scanning
-- 编辑理由：文章详细说明了 CodeQL 静态分析的工作机制、高级配置选项、构建模式选择与自定义查询套件，属于有可迁移实践价值的工程安全内容。
-
-## 理解评估，第 1 部分：机器学习评估
-- 来源：Stack Overflow（公司团队）
-- 时间：2026-12-18T15:02:28Z（北京时间 2026-12-18 23:02）
-- 标签：机器学习, AI工程
-- 领域：AI 与机器学习
-- 链接：https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/
-- 原题：Understanding evals, Part 1: Machine learning evaluation
-- 编辑理由：文章系统讲解机器学习评估中的常见陷阱，涵盖损失函数与评估指标的区别、数据划分与交叉验证策略、分类指标，并强调指标误导的工程判断，具有可迁移的实践价值。
-
-## 如何从 MMC 管理单元的 XML 中解析出图标？
-- 来源：Raymond Chen（个人博客）
-- 时间：2026-12-18T15:00:00Z（北京时间 2026-12-18 23:00）
-- 标签：API设计, 软件工程
-- 领域：后端与架构, 工程效能与安全
-- 链接：https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/
-- 原题：How do I parse the XML from an MMC snap-in to get the icon?
-- 编辑理由：文章解释了 MMC 管理单元图标并非通过解析 XML 获取，而应使用 Shell 命名空间 API，并给出可迁移的 Windows 工程实践。
-
-## 用 Lakebase 让 Lakebase 更可靠
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-18T14:21:30Z（北京时间 2026-12-18 22:21）
-- 标签：AI Agent, SRE, PostgreSQL
-- 领域：数据与存储, 基础设施与云原生, AI 与机器学习
-- 链接：https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable
-- 原题：Using Lakebase to make Lakebase more reliable
-- 编辑理由：文章详细介绍了用 AI Agent 构建可靠性调查流水线的工程实践，涵盖 Postgres 状态持久化、事务锁防重复、证据校验与人工审批等可迁移的设计取舍。
-
-## 技术即情感：将 Emotion Agency 网站构建为一个连续世界
-- 来源：Codrops（公司团队）
-- 时间：2026-12-18T14:03:05Z（北京时间 2026-12-18 22:03）
-- 标签：前端工程, Web性能, JavaScript
-- 领域：编程语言与底层, 前端与客户端
-- 链接：https://tympanus.net/codrops/2026/12/18/emotion-agency/
-- 原题：Technology as Emotion: Building the Emotion Agency Website as a Single World
-- 编辑理由：文章详细讲述了从 WebGPU 计算着色器粒子模拟迁移到 WebGL 的工程取舍，以及 DOM 与 WebGL 分层、跨页面连续场景和真实设备性能的实践细节，具备可迁移的技术深度。
-
-## 在 Laravel PHP 中让队列通知失败后不再重试
-- 来源：Laravel（公司团队）
-- 时间：2026-12-18T14:00:00Z（北京时间 2026-12-18 22:00）
-- 标签：软件工程, 测试工程
-- 领域：工程效能与安全
-- 链接：https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- 原题：Fail Queued Notifications Without Retries in Laravel PHP
-- 编辑理由：文章深入讲解了 Laravel 队列通知中 FailOnException 中间件的重试取舍、序列化问题及修复，并给出可迁移的错误分类与测试实践。
-
-## 个人 Agent 如何通过 Poppy 登录
-- 来源：Auth0（公司团队）
-- 时间：2026-12-18T09:50:00Z（北京时间 2026-12-18 17:50）
-- 标签：AI Agent, 权限与认证, API设计
-- 领域：后端与架构, AI 与机器学习, 工程效能与安全
-- 链接：https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/
-- 原题：How Personal Agents Sign In with Poppy
-- 编辑理由：文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
-
-## 使用 Auth0 CIBA 为 AI Agent 添加人工审批
-- 来源：Auth0（公司团队）
-- 时间：2026-12-18T09:25:00Z（北京时间 2026-12-18 17:25）
-- 标签：AI Agent, 权限与认证, API设计
-- 领域：后端与架构, AI 与机器学习, 工程效能与安全
-- 链接：https://auth0.com/blog/add-human-approval-ai-agents-ciba/
-- 原题：Add Human Approval to AI Agents with Auth0 CIBA
-- 编辑理由：文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。

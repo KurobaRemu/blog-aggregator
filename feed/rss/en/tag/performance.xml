@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -266,34 +266,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Finding communities in a token graph speeds up long-context LLM inference</title>
-      <link>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</guid>
-      <pubDate>Fri, 18 Dec 2026 18:31:31 GMT</pubDate>
-      <description xml:lang="en">It presents CommunityKV, a training-free sparse-attention method that clusters tokens into communities to cut KV-cache reads, with benchmark accuracy and throughput results for long-context LLM inference.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</title>
-      <link>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:30:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of co-designing a 72.6B-parameter MoE model on TPU v4, covering architecture ablations, custom Pallas kernels, sharding and XLA tuning that tripled MFU, plus measured goodput and resilience during a 14-trillion-token pretraining run.</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
     </item>
   </channel>
 </rss>

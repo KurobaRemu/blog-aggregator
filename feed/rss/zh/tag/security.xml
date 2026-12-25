@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/security.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -350,52 +350,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>观察 RPKI 故障期间的 BGP</title>
-      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
-      <description xml:lang="zh-CN">文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
-原题：Observing BGP during an RPKI outage</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>事故复盘</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>提示词不是护栏：在 API 层保障 AI Agent 安全</title>
-      <link>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:25:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
-原题：Prompts aren&apos;t guardrails: securing AI agents at the API layer</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>为 Code Scanning 添加自定义 CodeQL 查询</title>
-      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
-      <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 CodeQL 静态分析的工作机制、高级配置选项、构建模式选择与自定义查询套件，属于有可迁移实践价值的工程安全内容。
-原题：Adding custom CodeQL queries to Code Scanning</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>安全</category>
-      <category>CI/CD</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>防止 Laravel PHP 测试中的意外 sleep</title>
+      <link>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
+原题：Prevent Stray Sleeps in Laravel PHP Tests</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>测试工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>如何将 Django 模型迁移到另一个 App</title>
+      <link>https://realpython.com/move-django-model/</link>
+      <guid isPermaLink="true">https://realpython.com/move-django-model/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
+原题：How to Move a Django Model to Another App</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>数据库</category>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python 可调用对象：用 .__call__() 让对象可被调用</title>
+      <link>https://realpython.com/python-callable-instances/</link>
+      <guid isPermaLink="true">https://realpython.com/python-callable-instances/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
+原题：Python Callables: Make Objects Callable With .__call__()</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python 魔术方法：在类中发挥它们的威力</title>
+      <link>https://realpython.com/python-magic-methods/</link>
+      <guid isPermaLink="true">https://realpython.com/python-magic-methods/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
+原题：Python&apos;s Magic Methods: Leverage Their Power in Your Classes</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！</title>
       <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
@@ -1581,215 +1638,6 @@
       <category>机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>在 token 图中发现社区可加速长上下文 LLM 推理</title>
-      <link>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</guid>
-      <pubDate>Fri, 18 Dec 2026 18:31:31 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了一种无需重训练的稀疏注意力方法 CommunityKV，通过 Leiden 算法对 token 图做社区划分来加速长上下文 LLM 推理，并给出 LongBench v2 精度与吞吐量对比数据，属于有技术细节的 AI 工程实践。
-原题：Finding communities in a token graph speeds up long-context LLM inference</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>用更模块化的 Dynamo 在独立容器中运行任意推理引擎</title>
-      <link>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了 Dynamo 侧车架构的设计取舍：用版本化 gRPC 契约解耦推理引擎、以 Rust 侧车规避 Python GIL 瓶颈，并给出基准数据与故障隔离收益，属于可迁移的 AI 工程实践。
-原题：Run Any Inference Engine in Its Own Container with a More Modular Dynamo</description>
-      <dc:creator>NVIDIA Developer</dc:creator>
-      <category>AI工程</category>
-      <category>Kubernetes</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://developer.nvidia.com/blog/feed/">NVIDIA Developer</source>
-    </item>
-    <item>
-      <title>突破瓶颈：用 Model Specializer 快速进行 AI 原型开发</title>
-      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
-      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:53:57 GMT</pubDate>
-      <description xml:lang="zh-CN">介绍了一个自主 AI Agent 系统，能自动完成数据校验、指标选择、SFT 与提示优化路由，并给出多数据集上的量化对比与数据泄漏等工程陷阱的处理细节，具备可迁移的 AI 工程实践价值。
-原题：Beyond the bottleneck: Rapid AI prototyping with Model Specializer</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>观察 RPKI 故障期间的 BGP</title>
-      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
-      <description xml:lang="zh-CN">文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
-原题：Observing BGP during an RPKI outage</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>事故复盘</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>我们如何在 Google Cloud TPU 上协同设计并训练下一代完全开源的 Olmo</title>
-      <link>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</link>
-      <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:30:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
-原题：Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</description>
-      <dc:creator>Google Cloud Blog</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>提示词不是护栏：在 API 层保障 AI Agent 安全</title>
-      <link>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:25:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
-原题：Prompts aren&apos;t guardrails: securing AI agents at the API layer</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>为 Code Scanning 添加自定义 CodeQL 查询</title>
-      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
-      <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 CodeQL 静态分析的工作机制、高级配置选项、构建模式选择与自定义查询套件，属于有可迁移实践价值的工程安全内容。
-原题：Adding custom CodeQL queries to Code Scanning</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>安全</category>
-      <category>CI/CD</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>理解评估，第 1 部分：机器学习评估</title>
-      <link>https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:02:28 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统讲解机器学习评估中的常见陷阱，涵盖损失函数与评估指标的区别、数据划分与交叉验证策略、分类指标，并强调指标误导的工程判断，具有可迁移的实践价值。
-原题：Understanding evals, Part 1: Machine learning evaluation</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>机器学习</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>如何从 MMC 管理单元的 XML 中解析出图标？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章解释了 MMC 管理单元图标并非通过解析 XML 获取，而应使用 Shell 命名空间 API，并给出可迁移的 Windows 工程实践。
-原题：How do I parse the XML from an MMC snap-in to get the icon?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API设计</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>用 Lakebase 让 Lakebase 更可靠</title>
-      <link>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</guid>
-      <pubDate>Fri, 18 Dec 2026 14:21:30 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用 AI Agent 构建可靠性调查流水线的工程实践，涵盖 Postgres 状态持久化、事务锁防重复、证据校验与人工审批等可迁移的设计取舍。
-原题：Using Lakebase to make Lakebase more reliable</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>SRE</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>技术即情感：将 Emotion Agency 网站构建为一个连续世界</title>
-      <link>https://tympanus.net/codrops/2026/12/18/emotion-agency/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/18/emotion-agency/</guid>
-      <pubDate>Fri, 18 Dec 2026 14:03:05 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细讲述了从 WebGPU 计算着色器粒子模拟迁移到 WebGL 的工程取舍，以及 DOM 与 WebGL 分层、跨页面连续场景和真实设备性能的实践细节，具备可迁移的技术深度。
-原题：Technology as Emotion: Building the Emotion Agency Website as a Single World</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>前端工程</category>
-      <category>Web性能</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>在 Laravel PHP 中让队列通知失败后不再重试</title>
-      <link>https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Laravel 队列通知中 FailOnException 中间件的重试取舍、序列化问题及修复，并给出可迁移的错误分类与测试实践。
-原题：Fail Queued Notifications Without Retries in Laravel PHP</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>软件工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>个人 Agent 如何通过 Poppy 登录</title>
-      <link>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:50:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
-原题：How Personal Agents Sign In with Poppy</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>权限与认证</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>使用 Auth0 CIBA 为 AI Agent 添加人工审批</title>
-      <link>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/add-human-approval-ai-agents-ciba/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:25:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
-原题：Add Human Approval to AI Agents with Auth0 CIBA</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>权限与认证</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
     </item>
   </channel>
 </rss>

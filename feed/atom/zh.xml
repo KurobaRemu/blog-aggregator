@@ -4,9 +4,74 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-25T08:37:40Z</updated>
+  <updated>2026-12-25T19:35:11Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>防止 Laravel PHP 测试中的意外 sleep</title>
+    <link href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
+    <id>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
+    <published>2026-12-25T14:00:00Z</published>
+    <updated>2026-12-25T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
+原题：Prevent Stray Sleeps in Laravel PHP Tests</summary>
+    <content type="text" xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
+原题：Prevent Stray Sleeps in Laravel PHP Tests</content>
+    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
+    <category term="测试工程"/>
+    <category term="软件工程"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>如何将 Django 模型迁移到另一个 App</title>
+    <link href="https://realpython.com/move-django-model/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/move-django-model/</id>
+    <published>2026-12-25T14:00:00Z</published>
+    <updated>2026-12-25T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
+原题：How to Move a Django Model to Another App</summary>
+    <content type="text" xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
+原题：How to Move a Django Model to Another App</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="数据库"/>
+    <category term="Python"/>
+    <category term="软件工程"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Python 可调用对象：用 .__call__() 让对象可被调用</title>
+    <link href="https://realpython.com/python-callable-instances/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-callable-instances/</id>
+    <published>2026-12-25T14:00:00Z</published>
+    <updated>2026-12-25T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
+原题：Python Callables: Make Objects Callable With .__call__()</summary>
+    <content type="text" xml:lang="zh-CN">系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
+原题：Python Callables: Make Objects Callable With .__call__()</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="软件工程"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Python 魔术方法：在类中发挥它们的威力</title>
+    <link href="https://realpython.com/python-magic-methods/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-magic-methods/</id>
+    <published>2026-12-25T14:00:00Z</published>
+    <updated>2026-12-25T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
+原题：Python&apos;s Magic Methods: Leverage Their Power in Your Classes</summary>
+    <content type="text" xml:lang="zh-CN">系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
+原题：Python&apos;s Magic Methods: Leverage Their Power in Your Classes</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="软件工程"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！</title>
     <link href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/" rel="alternate" type="text/html"/>
@@ -1795,242 +1860,5 @@
     <category term="AI Agent"/>
     <category term="机器学习"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>在 token 图中发现社区可加速长上下文 LLM 推理</title>
-    <link href="https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference" rel="alternate" type="text/html"/>
-    <id>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</id>
-    <published>2026-12-18T18:31:31Z</published>
-    <updated>2026-12-18T18:31:31Z</updated>
-    <summary xml:lang="zh-CN">文章介绍了一种无需重训练的稀疏注意力方法 CommunityKV，通过 Leiden 算法对 token 图做社区划分来加速长上下文 LLM 推理，并给出 LongBench v2 精度与吞吐量对比数据，属于有技术细节的 AI 工程实践。
-原题：Finding communities in a token graph speeds up long-context LLM inference</summary>
-    <content type="text" xml:lang="zh-CN">文章介绍了一种无需重训练的稀疏注意力方法 CommunityKV，通过 Leiden 算法对 token 图做社区划分来加速长上下文 LLM 推理，并给出 LongBench v2 精度与吞吐量对比数据，属于有技术细节的 AI 工程实践。
-原题：Finding communities in a token graph speeds up long-context LLM inference</content>
-    <author><name>Amazon Science</name><uri>https://www.amazon.science/</uri></author>
-    <category term="LLM"/>
-    <category term="AI工程"/>
-    <category term="性能优化"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>用更模块化的 Dynamo 在独立容器中运行任意推理引擎</title>
-    <link href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/" rel="alternate" type="text/html"/>
-    <id>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/</id>
-    <published>2026-12-18T17:00:00Z</published>
-    <updated>2026-12-18T17:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入解释了 Dynamo 侧车架构的设计取舍：用版本化 gRPC 契约解耦推理引擎、以 Rust 侧车规避 Python GIL 瓶颈，并给出基准数据与故障隔离收益，属于可迁移的 AI 工程实践。
-原题：Run Any Inference Engine in Its Own Container with a More Modular Dynamo</summary>
-    <content type="text" xml:lang="zh-CN">文章深入解释了 Dynamo 侧车架构的设计取舍：用版本化 gRPC 契约解耦推理引擎、以 Rust 侧车规避 Python GIL 瓶颈，并给出基准数据与故障隔离收益，属于可迁移的 AI 工程实践。
-原题：Run Any Inference Engine in Its Own Container with a More Modular Dynamo</content>
-    <author><name>NVIDIA Developer</name><uri>https://developer.nvidia.com/blog/</uri></author>
-    <category term="AI工程"/>
-    <category term="Kubernetes"/>
-    <category term="Rust"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>突破瓶颈：用 Model Specializer 快速进行 AI 原型开发</title>
-    <link href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/" rel="alternate" type="text/html"/>
-    <id>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</id>
-    <published>2026-12-18T16:53:57Z</published>
-    <updated>2026-12-18T16:53:57Z</updated>
-    <summary xml:lang="zh-CN">介绍了一个自主 AI Agent 系统，能自动完成数据校验、指标选择、SFT 与提示优化路由，并给出多数据集上的量化对比与数据泄漏等工程陷阱的处理细节，具备可迁移的 AI 工程实践价值。
-原题：Beyond the bottleneck: Rapid AI prototyping with Model Specializer</summary>
-    <content type="text" xml:lang="zh-CN">介绍了一个自主 AI Agent 系统，能自动完成数据校验、指标选择、SFT 与提示优化路由，并给出多数据集上的量化对比与数据泄漏等工程陷阱的处理细节，具备可迁移的 AI 工程实践价值。
-原题：Beyond the bottleneck: Rapid AI prototyping with Model Specializer</content>
-    <author><name>Google Research</name><uri>https://research.google/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>观察 RPKI 故障期间的 BGP</title>
-    <link href="https://blog.cloudflare.com/bgp-during-rpki-outage/" rel="alternate" type="text/html"/>
-    <id>https://blog.cloudflare.com/bgp-during-rpki-outage/</id>
-    <published>2026-12-18T16:45:08Z</published>
-    <updated>2026-12-18T16:45:08Z</updated>
-    <summary xml:lang="zh-CN">文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
-原题：Observing BGP during an RPKI outage</summary>
-    <content type="text" xml:lang="zh-CN">文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
-原题：Observing BGP during an RPKI outage</content>
-    <author><name>Cloudflare</name><uri>https://blog.cloudflare.com/</uri></author>
-    <category term="网络与协议"/>
-    <category term="事故复盘"/>
-    <category term="安全"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何在 Google Cloud TPU 上协同设计并训练下一代完全开源的 Olmo</title>
-    <link href="https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/" rel="alternate" type="text/html"/>
-    <id>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</id>
-    <published>2026-12-18T16:30:00Z</published>
-    <updated>2026-12-18T16:30:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
-原题：Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</summary>
-    <content type="text" xml:lang="zh-CN">文章详细披露了在 TPU 上从架构协同设计、自定义 Pallas kernel、MoE 路由与注意力比例取舍，到 14T token 预训练吞吐与容错实测的完整工程细节，具备可迁移的性能优化与大规模训练经验。
-原题：Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</content>
-    <author><name>Google Cloud Blog</name><uri>https://cloud.google.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="性能优化"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>提示词不是护栏：在 API 层保障 AI Agent 安全</title>
-    <link href="https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/" rel="alternate" type="text/html"/>
-    <id>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</id>
-    <published>2026-12-18T16:25:42Z</published>
-    <updated>2026-12-18T16:25:42Z</updated>
-    <summary xml:lang="zh-CN">文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
-原题：Prompts aren&apos;t guardrails: securing AI agents at the API layer</summary>
-    <content type="text" xml:lang="zh-CN">文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
-原题：Prompts aren&apos;t guardrails: securing AI agents at the API layer</content>
-    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
-    <category term="AI Agent"/>
-    <category term="安全"/>
-    <category term="API设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>为 Code Scanning 添加自定义 CodeQL 查询</title>
-    <link href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/" rel="alternate" type="text/html"/>
-    <id>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</id>
-    <published>2026-12-18T16:00:00Z</published>
-    <updated>2026-12-18T16:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细说明了 CodeQL 静态分析的工作机制、高级配置选项、构建模式选择与自定义查询套件，属于有可迁移实践价值的工程安全内容。
-原题：Adding custom CodeQL queries to Code Scanning</summary>
-    <content type="text" xml:lang="zh-CN">文章详细说明了 CodeQL 静态分析的工作机制、高级配置选项、构建模式选择与自定义查询套件，属于有可迁移实践价值的工程安全内容。
-原题：Adding custom CodeQL queries to Code Scanning</content>
-    <author><name>GitHub Blog</name><uri>https://github.com/blog/category/engineering</uri></author>
-    <category term="安全"/>
-    <category term="CI/CD"/>
-    <category term="软件工程"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>理解评估，第 1 部分：机器学习评估</title>
-    <link href="https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/" rel="alternate" type="text/html"/>
-    <id>https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/</id>
-    <published>2026-12-18T15:02:28Z</published>
-    <updated>2026-12-18T15:02:28Z</updated>
-    <summary xml:lang="zh-CN">文章系统讲解机器学习评估中的常见陷阱，涵盖损失函数与评估指标的区别、数据划分与交叉验证策略、分类指标，并强调指标误导的工程判断，具有可迁移的实践价值。
-原题：Understanding evals, Part 1: Machine learning evaluation</summary>
-    <content type="text" xml:lang="zh-CN">文章系统讲解机器学习评估中的常见陷阱，涵盖损失函数与评估指标的区别、数据划分与交叉验证策略、分类指标，并强调指标误导的工程判断，具有可迁移的实践价值。
-原题：Understanding evals, Part 1: Machine learning evaluation</content>
-    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
-    <category term="机器学习"/>
-    <category term="AI工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>如何从 MMC 管理单元的 XML 中解析出图标？</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/" rel="alternate" type="text/html"/>
-    <id>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</id>
-    <published>2026-12-18T15:00:00Z</published>
-    <updated>2026-12-18T15:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章解释了 MMC 管理单元图标并非通过解析 XML 获取，而应使用 Shell 命名空间 API，并给出可迁移的 Windows 工程实践。
-原题：How do I parse the XML from an MMC snap-in to get the icon?</summary>
-    <content type="text" xml:lang="zh-CN">文章解释了 MMC 管理单元图标并非通过解析 XML 获取，而应使用 Shell 命名空间 API，并给出可迁移的 Windows 工程实践。
-原题：How do I parse the XML from an MMC snap-in to get the icon?</content>
-    <author><name>Raymond Chen</name><uri>https://blogs.msdn.microsoft.com/oldnewthing/</uri></author>
-    <category term="API设计"/>
-    <category term="软件工程"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>用 Lakebase 让 Lakebase 更可靠</title>
-    <link href="https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable</id>
-    <published>2026-12-18T14:21:30Z</published>
-    <updated>2026-12-18T14:21:30Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了用 AI Agent 构建可靠性调查流水线的工程实践，涵盖 Postgres 状态持久化、事务锁防重复、证据校验与人工审批等可迁移的设计取舍。
-原题：Using Lakebase to make Lakebase more reliable</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了用 AI Agent 构建可靠性调查流水线的工程实践，涵盖 Postgres 状态持久化、事务锁防重复、证据校验与人工审批等可迁移的设计取舍。
-原题：Using Lakebase to make Lakebase more reliable</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="SRE"/>
-    <category term="PostgreSQL"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>技术即情感：将 Emotion Agency 网站构建为一个连续世界</title>
-    <link href="https://tympanus.net/codrops/2026/12/18/emotion-agency/" rel="alternate" type="text/html"/>
-    <id>https://tympanus.net/codrops/2026/12/18/emotion-agency/</id>
-    <published>2026-12-18T14:03:05Z</published>
-    <updated>2026-12-18T14:03:05Z</updated>
-    <summary xml:lang="zh-CN">文章详细讲述了从 WebGPU 计算着色器粒子模拟迁移到 WebGL 的工程取舍，以及 DOM 与 WebGL 分层、跨页面连续场景和真实设备性能的实践细节，具备可迁移的技术深度。
-原题：Technology as Emotion: Building the Emotion Agency Website as a Single World</summary>
-    <content type="text" xml:lang="zh-CN">文章详细讲述了从 WebGPU 计算着色器粒子模拟迁移到 WebGL 的工程取舍，以及 DOM 与 WebGL 分层、跨页面连续场景和真实设备性能的实践细节，具备可迁移的技术深度。
-原题：Technology as Emotion: Building the Emotion Agency Website as a Single World</content>
-    <author><name>Codrops</name><uri>https://tympanus.net/codrops/</uri></author>
-    <category term="前端工程"/>
-    <category term="Web性能"/>
-    <category term="JavaScript"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>在 Laravel PHP 中让队列通知失败后不再重试</title>
-    <link href="https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
-    <id>https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
-    <published>2026-12-18T14:00:00Z</published>
-    <updated>2026-12-18T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了 Laravel 队列通知中 FailOnException 中间件的重试取舍、序列化问题及修复，并给出可迁移的错误分类与测试实践。
-原题：Fail Queued Notifications Without Retries in Laravel PHP</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了 Laravel 队列通知中 FailOnException 中间件的重试取舍、序列化问题及修复，并给出可迁移的错误分类与测试实践。
-原题：Fail Queued Notifications Without Retries in Laravel PHP</content>
-    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
-    <category term="软件工程"/>
-    <category term="测试工程"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>个人 Agent 如何通过 Poppy 登录</title>
-    <link href="https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/" rel="alternate" type="text/html"/>
-    <id>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</id>
-    <published>2026-12-18T09:50:00Z</published>
-    <updated>2026-12-18T09:50:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
-原题：How Personal Agents Sign In with Poppy</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
-原题：How Personal Agents Sign In with Poppy</content>
-    <author><name>Auth0</name><uri>https://auth0.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="权限与认证"/>
-    <category term="API设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>使用 Auth0 CIBA 为 AI Agent 添加人工审批</title>
-    <link href="https://auth0.com/blog/add-human-approval-ai-agents-ciba/" rel="alternate" type="text/html"/>
-    <id>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</id>
-    <published>2026-12-18T09:25:00Z</published>
-    <updated>2026-12-18T09:25:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
-原题：Add Human Approval to AI Agents with Auth0 CIBA</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
-原题：Add Human Approval to AI Agents with Auth0 CIBA</content>
-    <author><name>Auth0</name><uri>https://auth0.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="权限与认证"/>
-    <category term="API设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

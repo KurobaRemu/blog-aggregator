@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>防止 Laravel PHP 测试中的意外 sleep</title>
+      <link>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
+原题：Prevent Stray Sleeps in Laravel PHP Tests</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>测试工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>如何将 Django 模型迁移到另一个 App</title>
+      <link>https://realpython.com/move-django-model/</link>
+      <guid isPermaLink="true">https://realpython.com/move-django-model/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
+原题：How to Move a Django Model to Another App</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>数据库</category>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python 可调用对象：用 .__call__() 让对象可被调用</title>
+      <link>https://realpython.com/python-callable-instances/</link>
+      <guid isPermaLink="true">https://realpython.com/python-callable-instances/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
+原题：Python Callables: Make Objects Callable With .__call__()</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Python 魔术方法：在类中发挥它们的威力</title>
+      <link>https://realpython.com/python-magic-methods/</link>
+      <guid isPermaLink="true">https://realpython.com/python-magic-methods/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
+原题：Python&apos;s Magic Methods: Leverage Their Power in Your Classes</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
     <item>
       <title>Anacron 被植入后门，接下来怎么办</title>
       <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
@@ -636,111 +693,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>观察 RPKI 故障期间的 BGP</title>
-      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
-      <description xml:lang="zh-CN">文章结合 RPKI 信任锚证书故障，深入分析了 BGP 路由验证状态变化、依赖方实现差异与真实路由收集器数据，属于有细节的事故复盘与协议工程分析。
-原题：Observing BGP during an RPKI outage</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>事故复盘</category>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>提示词不是护栏：在 API 层保障 AI Agent 安全</title>
-      <link>https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:25:42 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从安全工程角度论证 AI Agent 不能依赖提示词作为护栏，并给出 API 层的五项控制措施与授权代码示例，具有可迁移的工程实践价值。
-原题：Prompts aren&apos;t guardrails: securing AI agents at the API layer</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>为 Code Scanning 添加自定义 CodeQL 查询</title>
-      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
-      <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 CodeQL 静态分析的工作机制、高级配置选项、构建模式选择与自定义查询套件，属于有可迁移实践价值的工程安全内容。
-原题：Adding custom CodeQL queries to Code Scanning</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>安全</category>
-      <category>CI/CD</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>如何从 MMC 管理单元的 XML 中解析出图标？</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章解释了 MMC 管理单元图标并非通过解析 XML 获取，而应使用 Shell 命名空间 API，并给出可迁移的 Windows 工程实践。
-原题：How do I parse the XML from an MMC snap-in to get the icon?</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>API设计</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>在 Laravel PHP 中让队列通知失败后不再重试</title>
-      <link>https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了 Laravel 队列通知中 FailOnException 中间件的重试取舍、序列化问题及修复，并给出可迁移的错误分类与测试实践。
-原题：Fail Queued Notifications Without Retries in Laravel PHP</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>软件工程</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>个人 Agent 如何通过 Poppy 登录</title>
-      <link>https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:50:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Poppy 协议如何让个人 AI Agent 安全登录并代表用户操作，涵盖发现机制、JWT 身份绑定、OAuth 授权与隐私设计，属于有技术细节的 AI 工程与认证协议设计内容。
-原题：How Personal Agents Sign In with Poppy</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>权限与认证</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>使用 Auth0 CIBA 为 AI Agent 添加人工审批</title>
-      <link>https://auth0.com/blog/add-human-approval-ai-agents-ciba/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/add-human-approval-ai-agents-ciba/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:25:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
-原题：Add Human Approval to AI Agents with Auth0 CIBA</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Agent</category>
-      <category>权限与认证</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
     </item>
   </channel>
 </rss>
