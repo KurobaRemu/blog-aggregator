@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-24T19:47:05Z (Asia/Shanghai 2026-12-25 03:47)
-Count: 131
-snapshot_id: 981a75a093b19a61
+Generated: 2026-12-25T08:37:40Z (Asia/Shanghai 2026-12-25 16:37)
+Count: 120
+snapshot_id: da1435c81b1f14fe
 Editor notes are in English.
+
+## My vibe-coded Go WiFi supplicant gets me online!
+- Source: Michael Stapelberg (Indie)
+- Time: 2026-12-25T08:36:00Z (Asia/Shanghai 2026-12-25 16:36)
+- Tags: Networking, Go, AI Engineering
+- Domains: Infra & Cloud Native, AI & Machine Learning, Languages & Systems
+- Link: https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/
+- Editor note: A detailed engineering account of building a Go WiFi supplicant from scratch, covering nl80211, the firmware supplicant breakage, a hardware test lab, and agent-driven iterative validation.
+
+## Anacron was backdoored, what now
+- Source: Matthew Garrett (Indie)
+- Time: 2026-12-24T23:33:45Z (Asia/Shanghai 2026-12-25 07:33)
+- Tags: Security, Software Engineering, AI Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/
+- Editor note: A thoughtful post-mortem on the Anacron backdoor that examines why existing review and trust models failed and weighs LLM-assisted code and binary auditing as a practical mitigation.
+
+## REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement
+- Source: Murat Demirbas (Indie)
+- Time: 2026-12-24T21:34:13Z (Asia/Shanghai 2026-12-25 05:34)
+- Tags: Distributed Systems, Rust, Testing
+- Domains: Backend & Architecture, Languages & Systems, Eng & Security
+- Link: https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html
+- Editor note: A detailed engineering account of REFLEX, which uses Verus and ghost logs to prove that performance-optimized Rust distributed systems refine their abstract specifications, demonstrated on six real systems.
+
+## Another Southern Hemisphere classic computer Christmas
+- Source: Cameron Kaiser (Indie)
+- Time: 2026-12-24T21:17:05Z (Asia/Shanghai 2026-12-25 05:17)
+- Tags: Debugging, C/C++
+- Domains: Observability & Perf, Languages & Systems
+- Link: https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html
+- Editor note: A detailed hardware debugging and serial-bootloader porting write-up with cycle-count timing analysis and fault isolation that offers transferable engineering insight.
 
 ## An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
 - Source: Jeff Geerling (Indie)
@@ -20,6 +52,14 @@ Editor notes are in English.
 - Domains: Backend & Architecture, Eng & Security
 - Link: https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production
 - Editor note: A detailed design write-up on isolating deploy-preview Kafka consumers from production using header-based routing and commit-only consumer groups, with clear trade-off analysis and failure-isolation reasoning.
+
+## Self-driving product
+- Source: Mary Rose Cook (Indie)
+- Time: 2026-12-24T08:00:00Z (Asia/Shanghai 2026-12-24 16:00)
+- Tags: AI Agent, AI Engineering, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://maryrosecook.com/blog/post/self-driving-product
+- Editor note: It describes a practical agentic workflow for autonomous product design and iterative improvement, with concrete mechanisms for direction-setting, self-inspection, and pruning that are transferable to AI engineering.
 
 ## Building vgpu, a WebGPU library designed by and for agents
 - Source: Vercel (Teams)
@@ -925,131 +965,3 @@ Editor notes are in English.
 - Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
 - Link: https://auth0.com/blog/add-human-approval-ai-agents-ciba/
 - Editor note: A detailed walkthrough of adding asynchronous human approval to AI agents with CIBA, covering the protocol mechanics, Auth0 configuration, and backend implementation for gating destructive actions.
-
-## How we built Intelligent UI in ChatGPT
-- Source: OpenAI Engineering (Teams)
-- Time: 2026-12-18T08:00:00Z (Asia/Shanghai 2026-12-18 16:00)
-- Tags: System Design, Frontend, AI Engineering
-- Domains: Backend & Architecture, AI & Machine Learning, Frontend & Mobile
-- Link: https://openai.com/index/how-we-built-intelligent-ui
-- Editor note: A detailed account of redesigning ChatGPT's response stack, comparing Markdown, prebuilt cards, and HTML and explaining the server-side compiler, client runtime, and native renderers behind Intelligent UI.
-
-## Concurrency in the Linux IP stack using RSS and IP fragmentation
-- Source: Google Project Zero (Teams)
-- Time: 2026-12-18T08:00:00Z (Asia/Shanghai 2026-12-18 16:00)
-- Tags: Linux, Concurrency, Networking
-- Domains: Backend & Architecture, Infra & Cloud Native
-- Link: https://projectzero.google/2026/12/linux-ip-concurrency.html
-- Editor note: A detailed kernel-level analysis of how Receive-Side Scaling and IP fragmentation interact to cause concurrent processing of a single TCP connection, offering transferable insight into concurrency and security remediation.
-
-## Accelerating Full-Text Search in the Lakehouse with Search Optimization
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-18T05:30:30Z (Asia/Shanghai 2026-12-18 13:30)
-- Tags: Search & Indexing, Performance, Data Engineering
-- Domains: Data & Storage, Observability & Perf
-- Link: https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization
-- Editor note: It explains the design trade-offs behind selective full-text search optimization in a lakehouse, including automatic index maintenance, correctness guarantees, and measurable query speedups.
-
-## Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
-- Source: Hugging Face (Teams)
-- Time: 2026-12-18T05:00:13Z (Asia/Shanghai 2026-12-18 13:00)
-- Tags: AI Engineering, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
-- Editor note: A controlled experiment quantifying how prompt language and wording affect Arabic ASR word error rates, with reproducible evaluation details and error-source analysis.
-
-## DataPilot Trace2Skill：让企业数据智能在使用中持续演进
-- Source: OceanBase (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: AI Engineering, AI Agent, Databases
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://www.oceanbase.com/blog/datapilot-trace2skill
-- Editor note: It presents a detailed engineering design for distilling reusable query skills from execution traces, evidence-based rule repair, and controlled experiments comparing reuse versus re-query strategies, with concrete metrics and failure analyses.
-
-## Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs
-- Source: vLLM (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: AI Engineering, Performance, Distributed Systems
-- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
-- Editor note: A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.
-
-## Scaling Service-to-Service Authorization at Uber
-- Source: Uber Engineering (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: Security, Auth & Access, System Design
-- Domains: Backend & Architecture, Eng & Security
-- Link: https://www.uber.com/us/en/blog/service-to-service-authorization/
-- Editor note: A detailed engineering account of building service-to-service authorization at Uber's scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.
-
-## The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
-- Source: Hugging Face (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://huggingface.co/blog/qwen4-harness-adapters
-- Editor note: It details a single LoRA adapter trained across multiple reasoning levels and compares how other teams control reasoning effort and reward token efficiency, offering transferable engineering trade-offs.
-
-## Scaling Laws for Speech-Only Language Models
-- Source: Apple Machine Learning Research (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: Machine Learning, LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://machinelearning.apple.com/research/scaling-laws-speech-models
-- Editor note: A rigorous empirical study deriving neural scaling laws for speech-only language models from over 50 configurations on a 7M-hour corpus, with compute-optimal allocation analysis and a direct comparison to text LMs.
-
-## Announcing external shards in Neki
-- Source: PlanetScale (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: Databases, PostgreSQL, Distributed Systems
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://planetscale.com/blog/announcing-external-shards-in-neki
-- Editor note: It explains how Neki external shards enable zero-downtime Postgres migrations through routing, background replication, topology changes, sequence handling, and reversible traffic cutover.
-
-## How many neurons does a model use to store someone’s birthday?
-- Source: Transformer Circuits (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: AI Engineering, Machine Learning, LLM
-- Domains: AI & Machine Learning
-- Link: https://transformer-circuits.pub/2026/birthyears/index.html
-- Editor note: It quantifies how birth-year facts are distributed across neurons in a 550B MoE model using ablation and neuron-restoration experiments, offering concrete, transferable insight into interpretability and distributed storage.
-
-## Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB
-- Source: vLLM (Teams)
-- Time: 2026-12-18T00:00:00Z (date only, Asia/Shanghai 2026-12-18)
-- Tags: AI Engineering, Performance, Distributed Systems
-- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
-- Editor note: A detailed engineering deep dive into vLLM Ascend's async EPLB for MoE clusters, covering placement policy, NPU-to-NPU weight migration, and graph-replay safety with concrete trade-offs.
-
-## How we swap the Paxos quorum behind every Lakebase Postgres commit
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-17T22:04:44Z (Asia/Shanghai 2026-12-18 06:04)
-- Tags: Distributed Systems, Databases, PostgreSQL
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
-- Editor note: A detailed engineering account of swapping Paxos quorum members under live writes using joint consensus, covering WAL durability, membership ordering, and controller-driven coordination.
-
-## Introducing Jolt for Postgres Managed Disks
-- Source: ClickHouse (Teams)
-- Time: 2026-12-17T21:24:13Z (Asia/Shanghai 2026-12-18 05:24)
-- Tags: Databases, Performance, Linux
-- Domains: Data & Storage, Infra & Cloud Native, Observability & Perf
-- Link: https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks
-- Editor note: A detailed engineering account of building a device-mapper writeback cache that brings NVMe-class performance to network-attached managed disks, with consistency design trade-offs and pgbench comparisons against bare NVMe and RDS.
-
-## What your first AI product should include
-- Source: 8th Light (Teams)
-- Time: 2026-12-17T20:00:00Z (Asia/Shanghai 2026-12-18 04:00)
-- Tags: AI Engineering, Observability, Software Engineering
-- Domains: Observability & Perf, AI & Machine Learning, Eng & Security
-- Link: https://8thlight.com/insights/first-ai-product
-- Editor note: A practical engineering account of building a first AI product, covering baseline metrics, data freshness, tracing, and per-interaction cost trade-offs drawn from real project experience.
-
-## Beyond retrieval: Improving document reasoning with Databricks and NVIDIA
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-17T20:00:00Z (Asia/Shanghai 2026-12-18 04:00)
-- Tags: AI Engineering, AI Agent, LLM
-- Domains: AI & Machine Learning
-- Link: https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
-- Editor note: It presents three concrete engineering techniques for improving document reasoning agents, backed by ablation results and quantified accuracy gains.

@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/data.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -186,80 +186,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>通过搜索优化加速湖仓中的全文搜索</title>
-      <link>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</guid>
-      <pubDate>Fri, 18 Dec 2026 05:30:30 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了湖仓中全文搜索优化的设计取舍：选择性模式匹配、索引自动维护与正确性保证，并给出可迁移的查询加速实践。
-原题：Accelerating Full-Text Search in the Lakehouse with Search Optimization</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>搜索与索引</category>
-      <category>性能优化</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
-      <link>https://www.oceanbase.com/blog/datapilot-trace2skill</link>
-      <guid isPermaLink="true">https://www.oceanbase.com/blog/datapilot-trace2skill</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。</description>
-      <dc:creator>OceanBase</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>数据库</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-    </item>
-    <item>
-      <title>Neki 推出外部分片功能</title>
-      <link>https://planetscale.com/blog/announcing-external-shards-in-neki</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/announcing-external-shards-in-neki</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Neki 外部分片如何通过路由器和后台复制实现 Postgres 零停机迁移，包含拓扑配置、MoveTables 流程、序列同步与流量切换等可迁移的工程细节。
-原题：Announcing external shards in Neki</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁</title>
-      <link>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</guid>
-      <pubDate>Thu, 17 Dec 2026 22:04:44 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
-原题：How we swap the Paxos quorum behind every Lakebase Postgres commit</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>为 Postgres 托管磁盘推出 Jolt</title>
-      <link>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</guid>
-      <pubDate>Thu, 17 Dec 2026 21:24:13 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
-原题：Introducing Jolt for Postgres Managed Disks</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
     </item>
   </channel>
 </rss>

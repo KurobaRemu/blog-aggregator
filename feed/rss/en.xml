@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>My vibe-coded Go WiFi supplicant gets me online!</title>
+      <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
+      <guid isPermaLink="true">https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:36:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a Go WiFi supplicant from scratch, covering nl80211, the firmware supplicant breakage, a hardware test lab, and agent-driven iterative validation.</description>
+      <dc:creator>Michael Stapelberg</dc:creator>
+      <category>Networking</category>
+      <category>Go</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://michael.stapelberg.ch/feed.xml">Michael Stapelberg</source>
+    </item>
+    <item>
+      <title>Anacron was backdoored, what now</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
+      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
+      <pubDate>Thu, 24 Dec 2026 23:33:45 GMT</pubDate>
+      <description xml:lang="en">A thoughtful post-mortem on the Anacron backdoor that examines why existing review and trust models failed and weighs LLM-assisted code and binary auditing as a practical mitigation.</description>
+      <dc:creator>Matthew Garrett</dc:creator>
+      <category>Security</category>
+      <category>Software Engineering</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
+    </item>
+    <item>
+      <title>REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of REFLEX, which uses Verus and ghost logs to prove that performance-optimized Rust distributed systems refine their abstract specifications, demonstrated on six real systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Rust</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
+    <item>
+      <title>Another Southern Hemisphere classic computer Christmas</title>
+      <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:17:05 GMT</pubDate>
+      <description xml:lang="en">A detailed hardware debugging and serial-bootloader porting write-up with cycle-count timing analysis and fault isolation that offers transferable engineering insight.</description>
+      <dc:creator>Cameron Kaiser</dc:creator>
+      <category>Debugging</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
+    </item>
     <item>
       <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
       <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
@@ -36,6 +93,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
+    <item>
+      <title>Self-driving product</title>
+      <link>https://maryrosecook.com/blog/post/self-driving-product</link>
+      <guid isPermaLink="true">https://maryrosecook.com/blog/post/self-driving-product</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">It describes a practical agentic workflow for autonomous product design and iterative improvement, with concrete mechanisms for direction-setting, self-inspection, and pruning that are transferable to AI engineering.</description>
+      <dc:creator>Mary Rose Cook</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
     </item>
     <item>
       <title>Building vgpu, a WebGPU library designed by and for agents</title>
@@ -1601,227 +1672,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>How we built Intelligent UI in ChatGPT</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed account of redesigning ChatGPT&apos;s response stack, comparing Markdown, prebuilt cards, and HTML and explaining the server-side compiler, client runtime, and native renderers behind Intelligent UI.</description>
-      <dc:creator>OpenAI Engineering</dc:creator>
-      <category>System Design</category>
-      <category>Frontend</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://openai.com/news/engineering/rss.xml">OpenAI Engineering</source>
-    </item>
-    <item>
-      <title>Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
-      <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
-      <guid isPermaLink="true">https://projectzero.google/2026/12/linux-ip-concurrency.html</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed kernel-level analysis of how Receive-Side Scaling and IP fragmentation interact to cause concurrent processing of a single TCP connection, offering transferable insight into concurrency and security remediation.</description>
-      <dc:creator>Google Project Zero</dc:creator>
-      <category>Linux</category>
-      <category>Concurrency</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
-    </item>
-    <item>
-      <title>Accelerating Full-Text Search in the Lakehouse with Search Optimization</title>
-      <link>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</guid>
-      <pubDate>Fri, 18 Dec 2026 05:30:30 GMT</pubDate>
-      <description xml:lang="en">It explains the design trade-offs behind selective full-text search optimization in a lakehouse, including automatic index maintenance, correctness guarantees, and measurable query speedups.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Search &amp; Indexing</category>
-      <category>Performance</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
-      <description xml:lang="en">A controlled experiment quantifying how prompt language and wording affect Arabic ASR word error rates, with reproducible evaluation details and error-source analysis.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
-      <link>https://www.oceanbase.com/blog/datapilot-trace2skill</link>
-      <guid isPermaLink="true">https://www.oceanbase.com/blog/datapilot-trace2skill</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a detailed engineering design for distilling reusable query skills from execution traces, evidence-based rule repair, and controlled experiments comparing reuse versus re-query strategies, with concrete metrics and failure analyses.</description>
-      <dc:creator>OceanBase</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Databases</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-    </item>
-    <item>
-      <title>Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</title>
-      <link>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Scaling Service-to-Service Authorization at Uber</title>
-      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building service-to-service authorization at Uber&apos;s scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-    </item>
-    <item>
-      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
-      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It details a single LoRA adapter trained across multiple reasoning levels and compares how other teams control reasoning effort and reward token efficiency, offering transferable engineering trade-offs.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>Scaling Laws for Speech-Only Language Models</title>
-      <link>https://machinelearning.apple.com/research/scaling-laws-speech-models</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/scaling-laws-speech-models</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A rigorous empirical study deriving neural scaling laws for speech-only language models from over 50 configurations on a 7M-hour corpus, with compute-optimal allocation analysis and a direct comparison to text LMs.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>Machine Learning</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Announcing external shards in Neki</title>
-      <link>https://planetscale.com/blog/announcing-external-shards-in-neki</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/announcing-external-shards-in-neki</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains how Neki external shards enable zero-downtime Postgres migrations through routing, background replication, topology changes, sequence handling, and reversible traffic cutover.</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>How many neurons does a model use to store someone’s birthday?</title>
-      <link>https://transformer-circuits.pub/2026/birthyears/index.html</link>
-      <guid isPermaLink="true">https://transformer-circuits.pub/2026/birthyears/index.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It quantifies how birth-year facts are distributed across neurons in a 550B MoE model using ablation and neuron-restoration experiments, offering concrete, transferable insight into interpretability and distributed storage.</description>
-      <dc:creator>Transformer Circuits</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://transformer-circuits.pub/feed.xml">Transformer Circuits</source>
-    </item>
-    <item>
-      <title>Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</title>
-      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering deep dive into vLLM Ascend&apos;s async EPLB for MoE clusters, covering placement policy, NPU-to-NPU weight migration, and graph-replay safety with concrete trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>How we swap the Paxos quorum behind every Lakebase Postgres commit</title>
-      <link>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</guid>
-      <pubDate>Thu, 17 Dec 2026 22:04:44 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of swapping Paxos quorum members under live writes using joint consensus, covering WAL durability, membership ordering, and controller-driven coordination.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Introducing Jolt for Postgres Managed Disks</title>
-      <link>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</guid>
-      <pubDate>Thu, 17 Dec 2026 21:24:13 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building a device-mapper writeback cache that brings NVMe-class performance to network-attached managed disks, with consistency design trade-offs and pgbench comparisons against bare NVMe and RDS.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>What your first AI product should include</title>
-      <link>https://8thlight.com/insights/first-ai-product</link>
-      <guid isPermaLink="true">https://8thlight.com/insights/first-ai-product</guid>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering account of building a first AI product, covering baseline metrics, data freshness, tracing, and per-interaction cost trade-offs drawn from real project experience.</description>
-      <dc:creator>8th Light</dc:creator>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
-    </item>
-    <item>
-      <title>Beyond retrieval: Improving document reasoning with Databricks and NVIDIA</title>
-      <link>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</guid>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents three concrete engineering techniques for improving document reasoning agents, backed by ablation results and quantified accuracy gains.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

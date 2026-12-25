@@ -4,9 +4,78 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-24T19:47:05Z</updated>
+  <updated>2026-12-25T08:37:40Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！</title>
+    <link href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/" rel="alternate" type="text/html"/>
+    <id>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</id>
+    <published>2026-12-25T08:36:00Z</published>
+    <updated>2026-12-25T08:36:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细记录了在纯 Go 环境中从零实现 WiFi supplicant 的工程过程，涵盖 nl80211 接口、固件 supplicant 失效的根因、基于 mac80211_hwsim 与真实硬件的测试实验室搭建，以及用编码代理迭代验证的实践，具有可迁移的底层网络与 AI 工程经验。
+原题：My vibe-coded Go WiFi supplicant gets me online!</summary>
+    <content type="text" xml:lang="zh-CN">文章详细记录了在纯 Go 环境中从零实现 WiFi supplicant 的工程过程，涵盖 nl80211 接口、固件 supplicant 失效的根因、基于 mac80211_hwsim 与真实硬件的测试实验室搭建，以及用编码代理迭代验证的实践，具有可迁移的底层网络与 AI 工程经验。
+原题：My vibe-coded Go WiFi supplicant gets me online!</content>
+    <author><name>Michael Stapelberg</name><uri>https://michael.stapelberg.ch/</uri></author>
+    <category term="网络与协议"/>
+    <category term="Go"/>
+    <category term="AI工程"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Anacron 被植入后门，接下来怎么办</title>
+    <link href="https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/" rel="alternate" type="text/html"/>
+    <id>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</id>
+    <published>2026-12-24T23:33:45Z</published>
+    <updated>2026-12-24T23:33:45Z</updated>
+    <summary xml:lang="zh-CN">文章深入分析了 Anacron 后门事件暴露的开源供应链审查盲区，并讨论了 LLM 辅助代码与二进制审计的工程取舍，具有可迁移的安全实践价值。
+原题：Anacron was backdoored, what now</summary>
+    <content type="text" xml:lang="zh-CN">文章深入分析了 Anacron 后门事件暴露的开源供应链审查盲区，并讨论了 LLM 辅助代码与二进制审计的工程取舍，具有可迁移的安全实践价值。
+原题：Anacron was backdoored, what now</content>
+    <author><name>Matthew Garrett</name><uri>https://codon.org.uk/~mjg59/blog/</uri></author>
+    <category term="安全"/>
+    <category term="软件工程"/>
+    <category term="AI工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>REFLEX：通过精化在 Rust 中验证真实世界分布式系统</title>
+    <link href="https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html" rel="alternate" type="text/html"/>
+    <id>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</id>
+    <published>2026-12-24T21:34:13Z</published>
+    <updated>2026-12-24T21:34:13Z</updated>
+    <summary xml:lang="zh-CN">文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
+原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</summary>
+    <content type="text" xml:lang="zh-CN">文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
+原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</content>
+    <author><name>Murat Demirbas</name><uri>https://muratbuffalo.blogspot.com/</uri></author>
+    <category term="分布式系统"/>
+    <category term="Rust"/>
+    <category term="测试工程"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>又一个南半球经典计算机圣诞节</title>
+    <link href="https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html" rel="alternate" type="text/html"/>
+    <id>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</id>
+    <published>2026-12-24T21:17:05Z</published>
+    <updated>2026-12-24T21:17:05Z</updated>
+    <summary xml:lang="zh-CN">文章深入记录了复古计算机的硬件调试与串口自举程序移植，包含时钟周期计算、时序调整和故障排查等可迁移的工程细节。
+原题：Another Southern Hemisphere classic computer Christmas</summary>
+    <content type="text" xml:lang="zh-CN">文章深入记录了复古计算机的硬件调试与串口自举程序移植，包含时钟周期计算、时序调整和故障排查等可迁移的工程细节。
+原题：Another Southern Hemisphere classic computer Christmas</content>
+    <author><name>Cameron Kaiser</name><uri>https://oldvcr.blogspot.com/</uri></author>
+    <category term="调试"/>
+    <category term="C/C++"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
     <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" rel="alternate" type="text/html"/>
@@ -40,6 +109,23 @@
     <category term="事件驱动"/>
     <category term="测试工程"/>
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>自动驾驶式产品</title>
+    <link href="https://maryrosecook.com/blog/post/self-driving-product" rel="alternate" type="text/html"/>
+    <id>https://maryrosecook.com/blog/post/self-driving-product</id>
+    <published>2026-12-24T08:00:00Z</published>
+    <updated>2026-12-24T08:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章描述了一种让 AI Agent 自主进行产品设计与迭代的工程方法，包含 vision 文档、递归改进流程和 Agent 自检机制，具有可迁移的 AI 工程实践价值。
+原题：Self-driving product</summary>
+    <content type="text" xml:lang="zh-CN">文章描述了一种让 AI Agent 自主进行产品设计与迭代的工程方法，包含 vision 文档、递归改进流程和 Agent 自检机制，具有可迁移的 AI 工程实践价值。
+原题：Self-driving product</content>
+    <author><name>Mary Rose Cook</name><uri>https://maryrosecook.com/blog/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI工程"/>
+    <category term="软件工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -1946,274 +2032,5 @@
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何构建 ChatGPT 中的 Intelligent UI</title>
-    <link href="https://openai.com/index/how-we-built-intelligent-ui" rel="alternate" type="text/html"/>
-    <id>https://openai.com/index/how-we-built-intelligent-ui</id>
-    <published>2026-12-18T08:00:00Z</published>
-    <updated>2026-12-18T08:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 ChatGPT 响应系统的架构演进，对比 Markdown、预置卡片与 HTML 的取舍，并说明服务端编译器、客户端运行时和原生渲染器的设计，属于有细节的系统设计实践。
-原题：How we built Intelligent UI in ChatGPT</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 ChatGPT 响应系统的架构演进，对比 Markdown、预置卡片与 HTML 的取舍，并说明服务端编译器、客户端运行时和原生渲染器的设计，属于有细节的系统设计实践。
-原题：How we built Intelligent UI in ChatGPT</content>
-    <author><name>OpenAI Engineering</name><uri>https://openai.com/</uri></author>
-    <category term="系统设计"/>
-    <category term="前端工程"/>
-    <category term="AI工程"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>利用 RSS 与 IP 分片实现 Linux IP 栈中的并发处理</title>
-    <link href="https://projectzero.google/2026/12/linux-ip-concurrency.html" rel="alternate" type="text/html"/>
-    <id>https://projectzero.google/2026/12/linux-ip-concurrency.html</id>
-    <published>2026-12-18T08:00:00Z</published>
-    <updated>2026-12-18T08:00:00Z</updated>
-    <summary xml:lang="zh-CN">深入剖析 Linux 内核网络栈中 RSS 与 IP 分片交互导致同一 TCP 连接并发处理的机制，属于高价值的内核并发与安全工程分析。
-原题：Concurrency in the Linux IP stack using RSS and IP fragmentation</summary>
-    <content type="text" xml:lang="zh-CN">深入剖析 Linux 内核网络栈中 RSS 与 IP 分片交互导致同一 TCP 连接并发处理的机制，属于高价值的内核并发与安全工程分析。
-原题：Concurrency in the Linux IP stack using RSS and IP fragmentation</content>
-    <author><name>Google Project Zero</name><uri>https://projectzero.google/</uri></author>
-    <category term="Linux"/>
-    <category term="并发编程"/>
-    <category term="网络与协议"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>通过搜索优化加速湖仓中的全文搜索</title>
-    <link href="https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</id>
-    <published>2026-12-18T05:30:30Z</published>
-    <updated>2026-12-18T05:30:30Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了湖仓中全文搜索优化的设计取舍：选择性模式匹配、索引自动维护与正确性保证，并给出可迁移的查询加速实践。
-原题：Accelerating Full-Text Search in the Lakehouse with Search Optimization</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了湖仓中全文搜索优化的设计取舍：选择性模式匹配、索引自动维护与正确性保证，并给出可迁移的查询加速实践。
-原题：Accelerating Full-Text Search in the Lakehouse with Search Optimization</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="搜索与索引"/>
-    <category term="性能优化"/>
-    <category term="数据工程"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要</title>
-    <link href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</id>
-    <published>2026-12-18T05:00:13Z</published>
-    <updated>2026-12-18T05:00:13Z</updated>
-    <summary xml:lang="zh-CN">文章通过控制变量的对照实验量化了指令语言与措辞对阿拉伯语 ASR 词错误率的影响，并给出可复现的评测细节与误差来源分析，属于有深入技术细节的 AI 工程实践。
-原题：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</summary>
-    <content type="text" xml:lang="zh-CN">文章通过控制变量的对照实验量化了指令语言与措辞对阿拉伯语 ASR 词错误率的影响，并给出可复现的评测细节与误差来源分析，属于有深入技术细节的 AI 工程实践。
-原题：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI工程"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>DataPilot Trace2Skill：让企业数据智能在使用中持续演进</title>
-    <link href="https://www.oceanbase.com/blog/datapilot-trace2skill" rel="alternate" type="text/html"/>
-    <id>https://www.oceanbase.com/blog/datapilot-trace2skill</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。</content>
-    <author><name>OceanBase</name><uri>https://www.oceanbase.com/blog</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="数据库"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>迈向任意 NVIDIA GPU 混合集群上的零失配 RL</title>
-    <link href="https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章基于 552B 模型实测，深入分析了跨代 GPU 的 Tensor Core 精度差异、SFU 位级一致性与跨集群权重同步方案，属于有可迁移价值的 AI 工程实践。
-原题：Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</summary>
-    <content type="text" xml:lang="zh-CN">文章基于 552B 模型实测，深入分析了跨代 GPU 的 Tensor Core 精度差异、SFU 位级一致性与跨集群权重同步方案，属于有可迁移价值的 AI 工程实践。
-原题：Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="AI工程"/>
-    <category term="性能优化"/>
-    <category term="分布式系统"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Uber 服务间授权的规模化实践</title>
-    <link href="https://www.uber.com/us/en/blog/service-to-service-authorization/" rel="alternate" type="text/html"/>
-    <id>https://www.uber.com/us/en/blog/service-to-service-authorization/</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
-原题：Scaling Service-to-Service Authorization at Uber</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
-原题：Scaling Service-to-Service Authorization at Uber</content>
-    <author><name>Uber Engineering</name><uri>https://www.uber.com/us/en/blog/engineering/</uri></author>
-    <category term="安全"/>
-    <category term="权限与认证"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理档位高效完成 agentic coding</title>
-    <link href="https://huggingface.co/blog/qwen4-harness-adapters" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/qwen4-harness-adapters</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了用单一 LoRA 适配器覆盖多个推理档位的 RL 训练方法，并对比了多家团队在推理预算控制与效率奖励上的设计取舍，具有可迁移的工程细节。
-原题：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了用单一 LoRA 适配器覆盖多个推理档位的 RL 训练方法，并对比了多家团队在推理预算控制与效率奖励上的设计取舍，具有可迁移的工程细节。
-原题：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>纯语音语言模型的缩放定律</title>
-    <link href="https://machinelearning.apple.com/research/scaling-laws-speech-models" rel="alternate" type="text/html"/>
-    <id>https://machinelearning.apple.com/research/scaling-laws-speech-models</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">该论文基于 7M 小时语料和 50 余组模型配置，系统推导语音语言模型的神经缩放定律，并给出容量与数据的最优分配及与文本模型的对比，属于有深入实验细节的 AI 工程研究。
-原题：Scaling Laws for Speech-Only Language Models</summary>
-    <content type="text" xml:lang="zh-CN">该论文基于 7M 小时语料和 50 余组模型配置，系统推导语音语言模型的神经缩放定律，并给出容量与数据的最优分配及与文本模型的对比，属于有深入实验细节的 AI 工程研究。
-原题：Scaling Laws for Speech-Only Language Models</content>
-    <author><name>Apple Machine Learning Research</name><uri>https://machinelearning.apple.com/</uri></author>
-    <category term="机器学习"/>
-    <category term="LLM"/>
-    <category term="AI工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Neki 推出外部分片功能</title>
-    <link href="https://planetscale.com/blog/announcing-external-shards-in-neki" rel="alternate" type="text/html"/>
-    <id>https://planetscale.com/blog/announcing-external-shards-in-neki</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细说明了 Neki 外部分片如何通过路由器和后台复制实现 Postgres 零停机迁移，包含拓扑配置、MoveTables 流程、序列同步与流量切换等可迁移的工程细节。
-原题：Announcing external shards in Neki</summary>
-    <content type="text" xml:lang="zh-CN">文章详细说明了 Neki 外部分片如何通过路由器和后台复制实现 Postgres 零停机迁移，包含拓扑配置、MoveTables 流程、序列同步与流量切换等可迁移的工程细节。
-原题：Announcing external shards in Neki</content>
-    <author><name>PlanetScale</name><uri>https://planetscale.com/</uri></author>
-    <category term="数据库"/>
-    <category term="PostgreSQL"/>
-    <category term="分布式系统"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>模型用多少个神经元存储一个人的生日？</title>
-    <link href="https://transformer-circuits.pub/2026/birthyears/index.html" rel="alternate" type="text/html"/>
-    <id>https://transformer-circuits.pub/2026/birthyears/index.html</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">该文通过消融与神经元恢复实验，量化了 MoE 模型中出生年份事实的分布式存储与单神经元可解释性边界，属于有方法细节和可迁移结论的 AI 工程研究。
-原题：How many neurons does a model use to store someone’s birthday?</summary>
-    <content type="text" xml:lang="zh-CN">该文通过消融与神经元恢复实验，量化了 MoE 模型中出生年份事实的分布式存储与单神经元可解释性边界，属于有方法细节和可迁移结论的 AI 工程研究。
-原题：How many neurons does a model use to store someone’s birthday?</content>
-    <author><name>Transformer Circuits</name><uri>https://transformer-circuits.pub/</uri></author>
-    <category term="AI工程"/>
-    <category term="机器学习"/>
-    <category term="LLM"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB</title>
-    <link href="https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb" rel="alternate" type="text/html"/>
-    <id>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
-原题：Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</summary>
-    <content type="text" xml:lang="zh-CN">文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
-原题：Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</content>
-    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
-    <category term="AI工程"/>
-    <category term="性能优化"/>
-    <category term="分布式系统"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁</title>
-    <link href="https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</id>
-    <published>2026-12-17T22:04:44Z</published>
-    <updated>2026-12-17T22:04:44Z</updated>
-    <summary xml:lang="zh-CN">深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
-原题：How we swap the Paxos quorum behind every Lakebase Postgres commit</summary>
-    <content type="text" xml:lang="zh-CN">深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
-原题：How we swap the Paxos quorum behind every Lakebase Postgres commit</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="分布式系统"/>
-    <category term="数据库"/>
-    <category term="PostgreSQL"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>为 Postgres 托管磁盘推出 Jolt</title>
-    <link href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</id>
-    <published>2026-12-17T21:24:13Z</published>
-    <updated>2026-12-17T21:24:13Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
-原题：Introducing Jolt for Postgres Managed Disks</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
-原题：Introducing Jolt for Postgres Managed Disks</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="数据库"/>
-    <category term="性能优化"/>
-    <category term="Linux"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>你的第一个 AI 产品应该包含什么</title>
-    <link href="https://8thlight.com/insights/first-ai-product" rel="alternate" type="text/html"/>
-    <id>https://8thlight.com/insights/first-ai-product</id>
-    <published>2026-12-17T20:00:00Z</published>
-    <updated>2026-12-17T20:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
-原题：What your first AI product should include</summary>
-    <content type="text" xml:lang="zh-CN">文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
-原题：What your first AI product should include</content>
-    <author><name>8th Light</name><uri>https://8thlight.com/blog/</uri></author>
-    <category term="AI工程"/>
-    <category term="可观测性"/>
-    <category term="软件工程"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>超越检索：用 Databricks 与 NVIDIA 提升文档推理能力</title>
-    <link href="https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</id>
-    <published>2026-12-17T20:00:00Z</published>
-    <updated>2026-12-17T20:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了提升文档推理能力的三种工程方法（上下文索引、领域指令、持久化 Python 执行），并给出消融实验数据与量化收益，属于有技术深度的 AI 工程实践。
-原题：Beyond retrieval: Improving document reasoning with Databricks and NVIDIA</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了提升文档推理能力的三种工程方法（上下文索引、领域指令、持久化 Python 执行），并给出消融实验数据与量化收益，属于有技术深度的 AI 工程实践。
-原题：Beyond retrieval: Improving document reasoning with Databricks and NVIDIA</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

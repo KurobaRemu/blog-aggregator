@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anacron was backdoored, what now</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
+      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
+      <pubDate>Thu, 24 Dec 2026 23:33:45 GMT</pubDate>
+      <description xml:lang="en">A thoughtful post-mortem on the Anacron backdoor that examines why existing review and trust models failed and weighs LLM-assisted code and binary auditing as a practical mitigation.</description>
+      <dc:creator>Matthew Garrett</dc:creator>
+      <category>Security</category>
+      <category>Software Engineering</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
+    </item>
+    <item>
+      <title>REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of REFLEX, which uses Verus and ghost logs to prove that performance-optimized Rust distributed systems refine their abstract specifications, demonstrated on six real systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Rust</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
     <item>
       <title>Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</title>
       <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
@@ -21,6 +50,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
+    <item>
+      <title>Self-driving product</title>
+      <link>https://maryrosecook.com/blog/post/self-driving-product</link>
+      <guid isPermaLink="true">https://maryrosecook.com/blog/post/self-driving-product</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">It describes a practical agentic workflow for autonomous product design and iterative improvement, with concrete mechanisms for direction-setting, self-inspection, and pruning that are transferable to AI engineering.</description>
+      <dc:creator>Mary Rose Cook</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
     </item>
     <item>
       <title>“It builds” is not “it&apos;s trustworthy”</title>
@@ -649,34 +692,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>Scaling Service-to-Service Authorization at Uber</title>
-      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building service-to-service authorization at Uber&apos;s scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-    </item>
-    <item>
-      <title>What your first AI product should include</title>
-      <link>https://8thlight.com/insights/first-ai-product</link>
-      <guid isPermaLink="true">https://8thlight.com/insights/first-ai-product</guid>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering account of building a first AI product, covering baseline metrics, data freshness, tracing, and per-interaction cost trade-offs drawn from real project experience.</description>
-      <dc:creator>8th Light</dc:creator>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
     </item>
   </channel>
 </rss>

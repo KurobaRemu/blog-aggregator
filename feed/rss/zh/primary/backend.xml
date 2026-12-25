@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REFLEX：通过精化在 Rust 中验证真实世界分布式系统</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
+原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>分布式系统</category>
+      <category>Rust</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
     <item>
       <title>同主题，分车道：在不拖慢生产的前提下测试 Kafka 消费者</title>
       <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
@@ -421,113 +437,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>我们如何构建 ChatGPT 中的 Intelligent UI</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 ChatGPT 响应系统的架构演进，对比 Markdown、预置卡片与 HTML 的取舍，并说明服务端编译器、客户端运行时和原生渲染器的设计，属于有细节的系统设计实践。
-原题：How we built Intelligent UI in ChatGPT</description>
-      <dc:creator>OpenAI Engineering</dc:creator>
-      <category>系统设计</category>
-      <category>前端工程</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://openai.com/news/engineering/rss.xml">OpenAI Engineering</source>
-    </item>
-    <item>
-      <title>利用 RSS 与 IP 分片实现 Linux IP 栈中的并发处理</title>
-      <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
-      <guid isPermaLink="true">https://projectzero.google/2026/12/linux-ip-concurrency.html</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">深入剖析 Linux 内核网络栈中 RSS 与 IP 分片交互导致同一 TCP 连接并发处理的机制，属于高价值的内核并发与安全工程分析。
-原题：Concurrency in the Linux IP stack using RSS and IP fragmentation</description>
-      <dc:creator>Google Project Zero</dc:creator>
-      <category>Linux</category>
-      <category>并发编程</category>
-      <category>网络与协议</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
-    </item>
-    <item>
-      <title>迈向任意 NVIDIA GPU 混合集群上的零失配 RL</title>
-      <link>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章基于 552B 模型实测，深入分析了跨代 GPU 的 Tensor Core 精度差异、SFU 位级一致性与跨集群权重同步方案，属于有可迁移价值的 AI 工程实践。
-原题：Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Uber 服务间授权的规模化实践</title>
-      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
-原题：Scaling Service-to-Service Authorization at Uber</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-    </item>
-    <item>
-      <title>Neki 推出外部分片功能</title>
-      <link>https://planetscale.com/blog/announcing-external-shards-in-neki</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/announcing-external-shards-in-neki</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了 Neki 外部分片如何通过路由器和后台复制实现 Postgres 零停机迁移，包含拓扑配置、MoveTables 流程、序列同步与流量切换等可迁移的工程细节。
-原题：Announcing external shards in Neki</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB</title>
-      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
-原题：Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁</title>
-      <link>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</guid>
-      <pubDate>Thu, 17 Dec 2026 22:04:44 GMT</pubDate>
-      <description xml:lang="zh-CN">深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
-原题：How we swap the Paxos quorum behind every Lakebase Postgres commit</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

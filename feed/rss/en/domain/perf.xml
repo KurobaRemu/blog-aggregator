@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Another Southern Hemisphere classic computer Christmas</title>
+      <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:17:05 GMT</pubDate>
+      <description xml:lang="en">A detailed hardware debugging and serial-bootloader porting write-up with cycle-count timing analysis and fault isolation that offers transferable engineering insight.</description>
+      <dc:creator>Cameron Kaiser</dc:creator>
+      <category>Debugging</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
+    </item>
     <item>
       <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
       <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
@@ -440,80 +453,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Blog</source>
-    </item>
-    <item>
-      <title>Accelerating Full-Text Search in the Lakehouse with Search Optimization</title>
-      <link>https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization</guid>
-      <pubDate>Fri, 18 Dec 2026 05:30:30 GMT</pubDate>
-      <description xml:lang="en">It explains the design trade-offs behind selective full-text search optimization in a lakehouse, including automatic index maintenance, correctness guarantees, and measurable query speedups.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Search &amp; Indexing</category>
-      <category>Performance</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</title>
-      <link>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</title>
-      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering deep dive into vLLM Ascend&apos;s async EPLB for MoE clusters, covering placement policy, NPU-to-NPU weight migration, and graph-replay safety with concrete trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Introducing Jolt for Postgres Managed Disks</title>
-      <link>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</guid>
-      <pubDate>Thu, 17 Dec 2026 21:24:13 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building a device-mapper writeback cache that brings NVMe-class performance to network-attached managed disks, with consistency design trade-offs and pgbench comparisons against bare NVMe and RDS.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>What your first AI product should include</title>
-      <link>https://8thlight.com/insights/first-ai-product</link>
-      <guid isPermaLink="true">https://8thlight.com/insights/first-ai-product</guid>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering account of building a first AI product, covering baseline metrics, data freshness, tracing, and per-interaction cost trade-offs drawn from real project experience.</description>
-      <dc:creator>8th Light</dc:creator>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
     </item>
   </channel>
 </rss>

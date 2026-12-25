@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anacron 被植入后门，接下来怎么办</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
+      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
+      <pubDate>Thu, 24 Dec 2026 23:33:45 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Anacron 后门事件暴露的开源供应链审查盲区，并讨论了 LLM 辅助代码与二进制审计的工程取舍，具有可迁移的安全实践价值。
+原题：Anacron was backdoored, what now</description>
+      <dc:creator>Matthew Garrett</dc:creator>
+      <category>安全</category>
+      <category>软件工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
+    </item>
+    <item>
+      <title>REFLEX：通过精化在 Rust 中验证真实世界分布式系统</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
+原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>分布式系统</category>
+      <category>Rust</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
     <item>
       <title>同主题，分车道：在不拖慢生产的前提下测试 Kafka 消费者</title>
       <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
@@ -22,6 +53,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
+    </item>
+    <item>
+      <title>自动驾驶式产品</title>
+      <link>https://maryrosecook.com/blog/post/self-driving-product</link>
+      <guid isPermaLink="true">https://maryrosecook.com/blog/post/self-driving-product</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章描述了一种让 AI Agent 自主进行产品设计与迭代的工程方法，包含 vision 文档、递归改进流程和 Agent 自检机制，具有可迁移的 AI 工程实践价值。
+原题：Self-driving product</description>
+      <dc:creator>Mary Rose Cook</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
     </item>
     <item>
       <title>“能构建”不等于“可信”</title>
@@ -695,36 +741,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>Uber 服务间授权的规模化实践</title>
-      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
-原题：Scaling Service-to-Service Authorization at Uber</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-    </item>
-    <item>
-      <title>你的第一个 AI 产品应该包含什么</title>
-      <link>https://8thlight.com/insights/first-ai-product</link>
-      <guid isPermaLink="true">https://8thlight.com/insights/first-ai-product</guid>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
-原题：What your first AI product should include</description>
-      <dc:creator>8th Light</dc:creator>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
     </item>
   </channel>
 </rss>

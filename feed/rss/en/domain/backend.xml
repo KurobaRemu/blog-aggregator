@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of REFLEX, which uses Verus and ghost logs to prove that performance-optimized Rust distributed systems refine their abstract specifications, demonstrated on six real systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Rust</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
     <item>
       <title>Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</title>
       <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
@@ -396,106 +411,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>How we built Intelligent UI in ChatGPT</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed account of redesigning ChatGPT&apos;s response stack, comparing Markdown, prebuilt cards, and HTML and explaining the server-side compiler, client runtime, and native renderers behind Intelligent UI.</description>
-      <dc:creator>OpenAI Engineering</dc:creator>
-      <category>System Design</category>
-      <category>Frontend</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://openai.com/news/engineering/rss.xml">OpenAI Engineering</source>
-    </item>
-    <item>
-      <title>Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
-      <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
-      <guid isPermaLink="true">https://projectzero.google/2026/12/linux-ip-concurrency.html</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed kernel-level analysis of how Receive-Side Scaling and IP fragmentation interact to cause concurrent processing of a single TCP connection, offering transferable insight into concurrency and security remediation.</description>
-      <dc:creator>Google Project Zero</dc:creator>
-      <category>Linux</category>
-      <category>Concurrency</category>
-      <category>Networking</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="https://projectzero.google/feed.xml">Google Project Zero</source>
-    </item>
-    <item>
-      <title>Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs</title>
-      <link>https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed, measurement-driven engineering analysis of cross-generation GPU numerical parity and weight synchronization for large-scale RL, with concrete hardware findings and design trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Scaling Service-to-Service Authorization at Uber</title>
-      <link>https://www.uber.com/us/en/blog/service-to-service-authorization/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/service-to-service-authorization/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building service-to-service authorization at Uber&apos;s scale, covering policy discovery from production traffic, granularity trade-offs, and scaling centralized enforcement to millions of decisions per second.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-    </item>
-    <item>
-      <title>Announcing external shards in Neki</title>
-      <link>https://planetscale.com/blog/announcing-external-shards-in-neki</link>
-      <guid isPermaLink="true">https://planetscale.com/blog/announcing-external-shards-in-neki</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains how Neki external shards enable zero-downtime Postgres migrations through routing, background replication, topology changes, sequence handling, and reversible traffic cutover.</description>
-      <dc:creator>PlanetScale</dc:creator>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://planetscale.com/blog/rss.xml">PlanetScale</source>
-    </item>
-    <item>
-      <title>Don&apos;t Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend&apos;s Async EPLB</title>
-      <link>https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering deep dive into vLLM Ascend&apos;s async EPLB for MoE clusters, covering placement policy, NPU-to-NPU weight migration, and graph-replay safety with concrete trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>Distributed Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>How we swap the Paxos quorum behind every Lakebase Postgres commit</title>
-      <link>https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit</guid>
-      <pubDate>Thu, 17 Dec 2026 22:04:44 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of swapping Paxos quorum members under live writes using joint consensus, covering WAL durability, membership ordering, and controller-driven coordination.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

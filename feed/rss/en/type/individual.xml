@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>My vibe-coded Go WiFi supplicant gets me online!</title>
+      <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
+      <guid isPermaLink="true">https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:36:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a Go WiFi supplicant from scratch, covering nl80211, the firmware supplicant breakage, a hardware test lab, and agent-driven iterative validation.</description>
+      <dc:creator>Michael Stapelberg</dc:creator>
+      <category>Networking</category>
+      <category>Go</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://michael.stapelberg.ch/feed.xml">Michael Stapelberg</source>
+    </item>
+    <item>
+      <title>Anacron was backdoored, what now</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
+      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
+      <pubDate>Thu, 24 Dec 2026 23:33:45 GMT</pubDate>
+      <description xml:lang="en">A thoughtful post-mortem on the Anacron backdoor that examines why existing review and trust models failed and weighs LLM-assisted code and binary auditing as a practical mitigation.</description>
+      <dc:creator>Matthew Garrett</dc:creator>
+      <category>Security</category>
+      <category>Software Engineering</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
+    </item>
+    <item>
+      <title>REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of REFLEX, which uses Verus and ghost logs to prove that performance-optimized Rust distributed systems refine their abstract specifications, demonstrated on six real systems.</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>Distributed Systems</category>
+      <category>Rust</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
+    <item>
+      <title>Another Southern Hemisphere classic computer Christmas</title>
+      <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:17:05 GMT</pubDate>
+      <description xml:lang="en">A detailed hardware debugging and serial-bootloader porting write-up with cycle-count timing analysis and fault isolation that offers transferable engineering insight.</description>
+      <dc:creator>Cameron Kaiser</dc:creator>
+      <category>Debugging</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
+    </item>
     <item>
       <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
       <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
@@ -22,6 +79,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>Self-driving product</title>
+      <link>https://maryrosecook.com/blog/post/self-driving-product</link>
+      <guid isPermaLink="true">https://maryrosecook.com/blog/post/self-driving-product</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="en">It describes a practical agentic workflow for autonomous product design and iterative improvement, with concrete mechanisms for direction-setting, self-inspection, and pruning that are transferable to AI engineering.</description>
+      <dc:creator>Mary Rose Cook</dc:creator>
+      <category>AI Agent</category>
+      <category>AI Engineering</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
     </item>
     <item>
       <title>Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</title>

@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-24T19:47:05Z（北京时间 2026-12-25 03:47）
-篇数：131
-snapshot_id：981a75a093b19a61
+生成时间：2026-12-25T08:37:40Z（北京时间 2026-12-25 16:37）
+篇数：120
+snapshot_id：da1435c81b1f14fe
+
+## 我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！
+- 来源：Michael Stapelberg（个人博客）
+- 时间：2026-12-25T08:36:00Z（北京时间 2026-12-25 16:36）
+- 标签：网络与协议, Go, AI工程
+- 领域：基础设施与云原生, AI 与机器学习, 编程语言与底层
+- 链接：https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/
+- 原题：My vibe-coded Go WiFi supplicant gets me online!
+- 编辑理由：文章详细记录了在纯 Go 环境中从零实现 WiFi supplicant 的工程过程，涵盖 nl80211 接口、固件 supplicant 失效的根因、基于 mac80211_hwsim 与真实硬件的测试实验室搭建，以及用编码代理迭代验证的实践，具有可迁移的底层网络与 AI 工程经验。
+
+## Anacron 被植入后门，接下来怎么办
+- 来源：Matthew Garrett（个人博客）
+- 时间：2026-12-24T23:33:45Z（北京时间 2026-12-25 07:33）
+- 标签：安全, 软件工程, AI工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/
+- 原题：Anacron was backdoored, what now
+- 编辑理由：文章深入分析了 Anacron 后门事件暴露的开源供应链审查盲区，并讨论了 LLM 辅助代码与二进制审计的工程取舍，具有可迁移的安全实践价值。
+
+## REFLEX：通过精化在 Rust 中验证真实世界分布式系统
+- 来源：Murat Demirbas（个人博客）
+- 时间：2026-12-24T21:34:13Z（北京时间 2026-12-25 05:34）
+- 标签：分布式系统, Rust, 测试工程
+- 领域：后端与架构, 编程语言与底层, 工程效能与安全
+- 链接：https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html
+- 原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement
+- 编辑理由：文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
+
+## 又一个南半球经典计算机圣诞节
+- 来源：Cameron Kaiser（个人博客）
+- 时间：2026-12-24T21:17:05Z（北京时间 2026-12-25 05:17）
+- 标签：调试, C/C++
+- 领域：可观测性与性能, 编程语言与底层
+- 链接：https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html
+- 原题：Another Southern Hemisphere classic computer Christmas
+- 编辑理由：文章深入记录了复古计算机的硬件调试与串口自举程序移植，包含时钟周期计算、时序调整和故障排查等可迁移的工程细节。
 
 ## 一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh
 - 来源：Jeff Geerling（个人博客）
@@ -21,6 +57,15 @@ snapshot_id：981a75a093b19a61
 - 链接：https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production
 - 原题：Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production
 - 编辑理由：文章深入讲解了在共享 Kafka topic 上通过代理层路由头与 commit-only 消费组实现预览环境隔离的设计，包含取舍分析与故障隔离机制，具有可迁移的工程价值。
+
+## 自动驾驶式产品
+- 来源：Mary Rose Cook（个人博客）
+- 时间：2026-12-24T08:00:00Z（北京时间 2026-12-24 16:00）
+- 标签：AI Agent, AI工程, 软件工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://maryrosecook.com/blog/post/self-driving-product
+- 原题：Self-driving product
+- 编辑理由：文章描述了一种让 AI Agent 自主进行产品设计与迭代的工程方法，包含 vision 文档、递归改进流程和 Agent 自检机制，具有可迁移的 AI 工程实践价值。
 
 ## 构建 vgpu：一个由 Agent 设计、为 Agent 服务的 WebGPU 库
 - 来源：Vercel（公司团队）
@@ -1037,146 +1082,3 @@ snapshot_id：981a75a093b19a61
 - 链接：https://auth0.com/blog/add-human-approval-ai-agents-ciba/
 - 原题：Add Human Approval to AI Agents with Auth0 CIBA
 - 编辑理由：文章深入讲解了如何用 CIBA 为 AI Agent 的高风险操作加入异步人工审批，包含协议机制、Auth0 配置与后端实现细节，具有可迁移的工程实践价值。
-
-## 我们如何构建 ChatGPT 中的 Intelligent UI
-- 来源：OpenAI Engineering（公司团队）
-- 时间：2026-12-18T08:00:00Z（北京时间 2026-12-18 16:00）
-- 标签：系统设计, 前端工程, AI工程
-- 领域：后端与架构, AI 与机器学习, 前端与客户端
-- 链接：https://openai.com/index/how-we-built-intelligent-ui
-- 原题：How we built Intelligent UI in ChatGPT
-- 编辑理由：文章深入介绍了 ChatGPT 响应系统的架构演进，对比 Markdown、预置卡片与 HTML 的取舍，并说明服务端编译器、客户端运行时和原生渲染器的设计，属于有细节的系统设计实践。
-
-## 利用 RSS 与 IP 分片实现 Linux IP 栈中的并发处理
-- 来源：Google Project Zero（公司团队）
-- 时间：2026-12-18T08:00:00Z（北京时间 2026-12-18 16:00）
-- 标签：Linux, 并发编程, 网络与协议
-- 领域：后端与架构, 基础设施与云原生
-- 链接：https://projectzero.google/2026/12/linux-ip-concurrency.html
-- 原题：Concurrency in the Linux IP stack using RSS and IP fragmentation
-- 编辑理由：深入剖析 Linux 内核网络栈中 RSS 与 IP 分片交互导致同一 TCP 连接并发处理的机制，属于高价值的内核并发与安全工程分析。
-
-## 通过搜索优化加速湖仓中的全文搜索
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-18T05:30:30Z（北京时间 2026-12-18 13:30）
-- 标签：搜索与索引, 性能优化, 数据工程
-- 领域：数据与存储, 可观测性与性能
-- 链接：https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization
-- 原题：Accelerating Full-Text Search in the Lakehouse with Search Optimization
-- 编辑理由：文章深入介绍了湖仓中全文搜索优化的设计取舍：选择性模式匹配、索引自动维护与正确性保证，并给出可迁移的查询加速实践。
-
-## NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：提示词语言为何重要
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-18T05:00:13Z（北京时间 2026-12-18 13:00）
-- 标签：AI工程, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
-- 原题：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
-- 编辑理由：文章通过控制变量的对照实验量化了指令语言与措辞对阿拉伯语 ASR 词错误率的影响，并给出可复现的评测细节与误差来源分析，属于有深入技术细节的 AI 工程实践。
-
-## DataPilot Trace2Skill：让企业数据智能在使用中持续演进
-- 来源：OceanBase（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：AI工程, AI Agent, 数据库
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://www.oceanbase.com/blog/datapilot-trace2skill
-- 编辑理由：文章详细介绍了从执行轨迹中提炼可复用查询技能、基于只读取证修正错误规则，以及用对照实验评估复用与重查策略的工程设计与取舍，包含具体实验数据和失败案例分析。
-
-## 迈向任意 NVIDIA GPU 混合集群上的零失配 RL
-- 来源：vLLM（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：AI工程, 性能优化, 分布式系统
-- 领域：后端与架构, 可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
-- 原题：Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs
-- 编辑理由：文章基于 552B 模型实测，深入分析了跨代 GPU 的 Tensor Core 精度差异、SFU 位级一致性与跨集群权重同步方案，属于有可迁移价值的 AI 工程实践。
-
-## Uber 服务间授权的规模化实践
-- 来源：Uber Engineering（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：安全, 权限与认证, 系统设计
-- 领域：后端与架构, 工程效能与安全
-- 链接：https://www.uber.com/us/en/blog/service-to-service-authorization/
-- 原题：Scaling Service-to-Service Authorization at Uber
-- 编辑理由：文章深入介绍了 Uber 在超大规模下构建服务间授权体系的工程实践，涵盖从生产流量学习策略、策略粒度取舍到每秒 300 万次授权决策的扩展经验，具有可迁移的架构与可靠性洞见。
-
-## 最出色的 Qwen4 harness 适配器：一个 LoRA 适配器即可在各推理档位高效完成 agentic coding
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：AI工程, LLM, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://huggingface.co/blog/qwen4-harness-adapters
-- 原题：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
-- 编辑理由：文章详细介绍了用单一 LoRA 适配器覆盖多个推理档位的 RL 训练方法，并对比了多家团队在推理预算控制与效率奖励上的设计取舍，具有可迁移的工程细节。
-
-## 纯语音语言模型的缩放定律
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：机器学习, LLM, AI工程
-- 领域：AI 与机器学习
-- 链接：https://machinelearning.apple.com/research/scaling-laws-speech-models
-- 原题：Scaling Laws for Speech-Only Language Models
-- 编辑理由：该论文基于 7M 小时语料和 50 余组模型配置，系统推导语音语言模型的神经缩放定律，并给出容量与数据的最优分配及与文本模型的对比，属于有深入实验细节的 AI 工程研究。
-
-## Neki 推出外部分片功能
-- 来源：PlanetScale（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：数据库, PostgreSQL, 分布式系统
-- 领域：后端与架构, 数据与存储
-- 链接：https://planetscale.com/blog/announcing-external-shards-in-neki
-- 原题：Announcing external shards in Neki
-- 编辑理由：文章详细说明了 Neki 外部分片如何通过路由器和后台复制实现 Postgres 零停机迁移，包含拓扑配置、MoveTables 流程、序列同步与流量切换等可迁移的工程细节。
-
-## 模型用多少个神经元存储一个人的生日？
-- 来源：Transformer Circuits（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：AI工程, 机器学习, LLM
-- 领域：AI 与机器学习
-- 链接：https://transformer-circuits.pub/2026/birthyears/index.html
-- 原题：How many neurons does a model use to store someone’s birthday?
-- 编辑理由：该文通过消融与神经元恢复实验，量化了 MoE 模型中出生年份事实的分布式存储与单神经元可解释性边界，属于有方法细节和可迁移结论的 AI 工程研究。
-
-## 别让一个 NPU 拖垮你的 MoE 集群：深入 vLLM Ascend 的异步 EPLB
-- 来源：vLLM（公司团队）
-- 时间：2026-12-18T00:00:00Z（仅日期，北京时间 2026-12-18）
-- 标签：AI工程, 性能优化, 分布式系统
-- 领域：后端与架构, 可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
-- 原题：Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB
-- 编辑理由：文章深入剖析了 vLLM Ascend 在 MoE 集群中实现异步 EPLB 的工程方案，涵盖负载均衡策略、NPU 间权重迁移与图重放兼容性等具体取舍，具有可迁移的实践经验。
-
-## 我们如何在每次 Lakebase Postgres 提交背后替换 Paxos 仲裁
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-17T22:04:44Z（北京时间 2026-12-18 06:04）
-- 标签：分布式系统, 数据库, PostgreSQL
-- 领域：后端与架构, 数据与存储
-- 链接：https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
-- 原题：How we swap the Paxos quorum behind every Lakebase Postgres commit
-- 编辑理由：深入讲解在持续写入下用联合共识替换 Paxos 仲裁成员的工程设计与取舍，涉及 WAL 持久性、成员变更顺序和存储控制器协调，具有可迁移的分布式系统经验。
-
-## 为 Postgres 托管磁盘推出 Jolt
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-17T21:24:13Z（北京时间 2026-12-18 05:24）
-- 标签：数据库, 性能优化, Linux
-- 领域：数据与存储, 基础设施与云原生, 可观测性与性能
-- 链接：https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks
-- 原题：Introducing Jolt for Postgres Managed Disks
-- 编辑理由：文章深入介绍了自研的 Jolt 设备映射模块如何用 NVMe 作为托管磁盘的写回缓存，并给出与裸 NVMe、RDS 的 pgbench 对比数据及一致性设计取舍，属于有实质技术细节的存储与数据库工程实践。
-
-## 你的第一个 AI 产品应该包含什么
-- 来源：8th Light（公司团队）
-- 时间：2026-12-17T20:00:00Z（北京时间 2026-12-18 04:00）
-- 标签：AI工程, 可观测性, 软件工程
-- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
-- 链接：https://8thlight.com/insights/first-ai-product
-- 原题：What your first AI product should include
-- 编辑理由：文章结合真实项目经验，系统讨论了首个 AI 产品在指标定义、数据新鲜度、可追溯性与成本核算上的工程取舍，具有可迁移的实践经验。
-
-## 超越检索：用 Databricks 与 NVIDIA 提升文档推理能力
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-17T20:00:00Z（北京时间 2026-12-18 04:00）
-- 标签：AI工程, AI Agent, LLM
-- 领域：AI 与机器学习
-- 链接：https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
-- 原题：Beyond retrieval: Improving document reasoning with Databricks and NVIDIA
-- 编辑理由：文章详细介绍了提升文档推理能力的三种工程方法（上下文索引、领域指令、持久化 Python 执行），并给出消融实验数据与量化收益，属于有技术深度的 AI 工程实践。

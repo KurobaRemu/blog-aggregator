@@ -5,9 +5,70 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！</title>
+      <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
+      <guid isPermaLink="true">https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:36:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了在纯 Go 环境中从零实现 WiFi supplicant 的工程过程，涵盖 nl80211 接口、固件 supplicant 失效的根因、基于 mac80211_hwsim 与真实硬件的测试实验室搭建，以及用编码代理迭代验证的实践，具有可迁移的底层网络与 AI 工程经验。
+原题：My vibe-coded Go WiFi supplicant gets me online!</description>
+      <dc:creator>Michael Stapelberg</dc:creator>
+      <category>网络与协议</category>
+      <category>Go</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://michael.stapelberg.ch/feed.xml">Michael Stapelberg</source>
+    </item>
+    <item>
+      <title>Anacron 被植入后门，接下来怎么办</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
+      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
+      <pubDate>Thu, 24 Dec 2026 23:33:45 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Anacron 后门事件暴露的开源供应链审查盲区，并讨论了 LLM 辅助代码与二进制审计的工程取舍，具有可迁移的安全实践价值。
+原题：Anacron was backdoored, what now</description>
+      <dc:creator>Matthew Garrett</dc:creator>
+      <category>安全</category>
+      <category>软件工程</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
+    </item>
+    <item>
+      <title>REFLEX：通过精化在 Rust 中验证真实世界分布式系统</title>
+      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
+      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
+原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</description>
+      <dc:creator>Murat Demirbas</dc:creator>
+      <category>分布式系统</category>
+      <category>Rust</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
+    </item>
+    <item>
+      <title>又一个南半球经典计算机圣诞节</title>
+      <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:17:05 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入记录了复古计算机的硬件调试与串口自举程序移植，包含时钟周期计算、时序调整和故障排查等可迁移的工程细节。
+原题：Another Southern Hemisphere classic computer Christmas</description>
+      <dc:creator>Cameron Kaiser</dc:creator>
+      <category>调试</category>
+      <category>C/C++</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
+    </item>
     <item>
       <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
       <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
@@ -23,6 +84,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
+      <title>自动驾驶式产品</title>
+      <link>https://maryrosecook.com/blog/post/self-driving-product</link>
+      <guid isPermaLink="true">https://maryrosecook.com/blog/post/self-driving-product</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章描述了一种让 AI Agent 自主进行产品设计与迭代的工程方法，包含 vision 文档、递归改进流程和 Agent 自检机制，具有可迁移的 AI 工程实践价值。
+原题：Self-driving product</description>
+      <dc:creator>Mary Rose Cook</dc:creator>
+      <category>AI Agent</category>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
     </item>
     <item>
       <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
