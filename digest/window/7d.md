@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-25T19:35:11Z（北京时间 2026-12-26 03:35）
-篇数：110
-snapshot_id：50b2577418119b36
+生成时间：2026-12-26T08:13:03Z（北京时间 2026-12-26 16:13）
+篇数：108
+snapshot_id：e9bf565c627bd65f
+
+## 7 个 AI 提示词，在新年到来前捕获 JavaScript 日期缺陷
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-26T06:33:49Z（北京时间 2026-12-26 14:33）
+- 标签：JavaScript, 调试, 测试工程
+- 领域：可观测性与性能, 编程语言与底层, 工程效能与安全
+- 链接：https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss
+- 原题：7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day
+- 编辑理由：文章围绕 JavaScript 日期与时区缺陷给出可复现的测试、边界修复和夏令时陷阱分析，具有可迁移的调试与测试工程价值。
+
+## 把 Agent 投入生产所需的一切
+- 来源：LangChain（公司团队）
+- 时间：2026-12-26T00:14:05Z（北京时间 2026-12-26 08:14）
+- 标签：AI Agent, AI工程, 系统设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
+- 原题：Everything You Need to Take an Agent to Production
+- 编辑理由：文章系统梳理了将 AI Agent 投入生产时在长时运行、状态持久化、并发与审批暂停等方面的工程挑战与设计取舍，具有可迁移的架构参考价值。
+
+## 当前模型如何行为失当
+- 来源：LangChain（公司团队）
+- 时间：2026-12-26T00:14:05Z（北京时间 2026-12-26 08:14）
+- 标签：AI Agent, AI工程, 安全
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/how-current-models-misbehave
+- 原题：How current models misbehave
+- 编辑理由：基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。
+
+## 经典机器学习能从你的评测分数中发现什么
+- 来源：LangChain（公司团队）
+- 时间：2026-12-26T00:14:05Z（北京时间 2026-12-26 08:14）
+- 标签：AI工程, 机器学习, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.langchain.com/blog/machine-learning-eval-scores
+- 原题：What classic machine learning finds in your eval scores
+- 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
 
 ## 防止 Laravel PHP 测试中的意外 sleep
 - 来源：Laravel（公司团队）
@@ -39,6 +75,15 @@ snapshot_id：50b2577418119b36
 - 链接：https://realpython.com/python-magic-methods/
 - 原题：Python's Magic Methods: Leverage Their Power in Your Classes
 - 编辑理由：系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
+
+## 开发者构建可投入生产的 AI Agent 所需的 6 项技能
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-25T12:05:02Z（北京时间 2026-12-25 20:05）
+- 标签：AI Agent, AI工程, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss
+- 原题：6 Skills Developers Need to Build AI Agents That Survive Production
+- 编辑理由：文章围绕 AI Agent 的生产化落地，给出工具设计、循环控制、上下文管理、行为测试与权限限制等具体工程实践，并附可运行代码示例，具备可迁移的实践经验。
 
 ## 我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！
 - 来源：Michael Stapelberg（个人博客）
@@ -157,33 +202,6 @@ snapshot_id：50b2577418119b36
 - 原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation
 - 编辑理由：文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
 
-## 把 Agent 投入生产所需的一切
-- 来源：LangChain（公司团队）
-- 时间：2026-12-23T18:32:38Z（北京时间 2026-12-24 02:32）
-- 标签：AI Agent, AI工程, 系统设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
-- 原题：Everything You Need to Take an Agent to Production
-- 编辑理由：文章系统梳理了将 AI Agent 投入生产时在长时运行、状态持久化、并发与审批暂停等方面的工程挑战与设计取舍，具有可迁移的架构参考价值。
-
-## 经典机器学习能从你的评测分数中发现什么
-- 来源：LangChain（公司团队）
-- 时间：2026-12-23T18:18:54Z（北京时间 2026-12-24 02:18）
-- 标签：AI工程, 机器学习, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://www.langchain.com/blog/machine-learning-eval-scores
-- 原题：What classic machine learning finds in your eval scores
-- 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
-
-## 当前模型如何行为失当
-- 来源：LangChain（公司团队）
-- 时间：2026-12-23T18:07:52Z（北京时间 2026-12-24 02:07）
-- 标签：AI Agent, AI工程, 安全
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://www.langchain.com/blog/how-current-models-misbehave
-- 原题：How current models misbehave
-- 编辑理由：基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。
-
 ## 塑造 AI 工具保存文件的方式：与 Claude 一起构建 MCP 上传标准
 - 来源：Dropbox Tech（公司团队）
 - 时间：2026-12-23T16:00:00Z（北京时间 2026-12-24 00:00）
@@ -276,7 +294,7 @@ snapshot_id：50b2577418119b36
 
 ## 构建持久化 Agent
 - 来源：LangChain（公司团队）
-- 时间：2026-12-23T00:58:55Z（北京时间 2026-12-23 08:58）
+- 时间：2026-12-23T02:13:07Z（北京时间 2026-12-23 10:13）
 - 标签：AI Agent, AI工程, LLM
 - 领域：AI 与机器学习
 - 链接：https://www.langchain.com/blog/building-persistent-agents
@@ -956,39 +974,3 @@ snapshot_id：50b2577418119b36
 - 链接：https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
 - 原题：Generative Recommendation at Netflix with Semantic IDs
 - 编辑理由：Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
-
-## 关于 METR 任务中 Reward Hacking 的五个基本问题
-- 来源：METR（公司团队）
-- 时间：2026-12-19T08:00:00Z（北京时间 2026-12-19 16:00）
-- 标签：AI工程, LLM, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/
-- 原题：Five Basic Questions About Reward Hacking on METR Tasks
-- 编辑理由：该文基于 14 个 LLM 在 39 个任务上的实测，系统分析 reward hacking 的检测方法、行为模式、发生频率与跨场景预测性，包含 LLM judge 校准难题和带标注的案例，属于有深入细节的 AI 工程研究。
-
-## 为什么欧洲的搜索数据共享强制令会危及用户隐私
-- 来源：Google Research（公司团队）
-- 时间：2026-12-18T22:05:00Z（北京时间 2026-12-19 06:05）
-- 标签：安全, AI工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
-- 原题：Why Europe’s search data sharing mandate puts users’ privacy at risk
-- 编辑理由：文章基于研究论文，深入分析了搜索日志匿名化方案的具体技术措施及其四类可组合攻击面，属于有实质技术细节的隐私与安全工程分析。
-
-## 我们的现场工程师如何通过实时 Agent 评估更快修复生产问题
-- 来源：Google Cloud Blog（公司团队）
-- 时间：2026-12-18T20:00:00Z（北京时间 2026-12-19 04:00）
-- 标签：AI工程, LLM, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
-- 原题：How our field engineers fixed production issues faster with real-time agent evaluation
-- 编辑理由：文章详细复盘了实时 LLM 评估流水线在百万级日交互压测下暴露的超时、重试风暴与重复写入问题，并给出计算规格、并发、流量整形和幂等写入的具体修复方案，属于可迁移的工程实践经验。
-
-## 用 Gemini 发现数学证明
-- 来源：Google Research（公司团队）
-- 时间：2026-12-18T19:40:00Z（北京时间 2026-12-19 03:40）
-- 标签：AI工程, AI Agent, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://research.google/blog/mathematical-proof-discovery-with-gemini/
-- 原题：Mathematical proof discovery with Gemini
-- 编辑理由：文章详细介绍了多智能体系统在数论、博弈论、组合数学与复杂度理论中取得的具体证明进展，包含算法复杂度改进与理论障碍突破，具有实质技术深度。

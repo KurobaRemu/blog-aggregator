@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-25T19:35:11Z (Asia/Shanghai 2026-12-26 03:35)
-Count: 110
-snapshot_id: 50b2577418119b36
+Generated: 2026-12-26T08:13:03Z (Asia/Shanghai 2026-12-26 16:13)
+Count: 108
+snapshot_id: e9bf565c627bd65f
 Editor notes are in English.
+
+## 7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day
+- Source: SitePoint (Teams)
+- Time: 2026-12-26T06:33:49Z (Asia/Shanghai 2026-12-26 14:33)
+- Tags: JavaScript, Debugging, Testing
+- Domains: Observability & Perf, Languages & Systems, Eng & Security
+- Link: https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss
+- Editor note: It offers reproducible tests and boundary-focused fixes for JavaScript date and time zone bugs, including DST edge cases, making it a practical debugging and testing reference.
+
+## Everything You Need to Take an Agent to Production
+- Source: LangChain (Teams)
+- Time: 2026-12-26T00:14:05Z (Asia/Shanghai 2026-12-26 08:14)
+- Tags: AI Agent, AI Engineering, System Design
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
+- Editor note: A practical pre-build checklist covering the serving challenges of production AI agents—long-running runs, durable state, concurrency, and human approval—with concrete architectural trade-offs.
+
+## How current models misbehave
+- Source: LangChain (Teams)
+- Time: 2026-12-26T00:14:05Z (Asia/Shanghai 2026-12-26 08:14)
+- Tags: AI Agent, AI Engineering, Security
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.langchain.com/blog/how-current-models-misbehave
+- Editor note: A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.
+
+## What classic machine learning finds in your eval scores
+- Source: LangChain (Teams)
+- Time: 2026-12-26T00:14:05Z (Asia/Shanghai 2026-12-26 08:14)
+- Tags: AI Engineering, Machine Learning, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/machine-learning-eval-scores
+- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
 
 ## Prevent Stray Sleeps in Laravel PHP Tests
 - Source: Laravel (Teams)
@@ -36,6 +68,14 @@ Editor notes are in English.
 - Domains: Languages & Systems, Eng & Security
 - Link: https://realpython.com/python-magic-methods/
 - Editor note: A thorough, mechanism-level guide to Python special methods covering object creation, operator overloading, attribute access, iteration, and context managers.
+
+## 6 Skills Developers Need to Build AI Agents That Survive Production
+- Source: SitePoint (Teams)
+- Time: 2026-12-25T12:05:02Z (Asia/Shanghai 2026-12-25 20:05)
+- Tags: AI Agent, AI Engineering, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss
+- Editor note: A practical engineering guide to productionizing AI agents, covering tool design, loop control, context management, testing nondeterministic behavior, and blast-radius limits with concrete code examples.
 
 ## My vibe-coded Go WiFi supplicant gets me online!
 - Source: Michael Stapelberg (Indie)
@@ -141,30 +181,6 @@ Editor notes are in English.
 - Link: https://blog.cloudflare.com/tepd-disaggregation/
 - Editor note: A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.
 
-## Everything You Need to Take an Agent to Production
-- Source: LangChain (Teams)
-- Time: 2026-12-23T18:32:38Z (Asia/Shanghai 2026-12-24 02:32)
-- Tags: AI Agent, AI Engineering, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
-- Editor note: A practical pre-build checklist covering the serving challenges of production AI agents—long-running runs, durable state, concurrency, and human approval—with concrete architectural trade-offs.
-
-## What classic machine learning finds in your eval scores
-- Source: LangChain (Teams)
-- Time: 2026-12-23T18:18:54Z (Asia/Shanghai 2026-12-24 02:18)
-- Tags: AI Engineering, Machine Learning, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.langchain.com/blog/machine-learning-eval-scores
-- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
-
-## How current models misbehave
-- Source: LangChain (Teams)
-- Time: 2026-12-23T18:07:52Z (Asia/Shanghai 2026-12-24 02:07)
-- Tags: AI Agent, AI Engineering, Security
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.langchain.com/blog/how-current-models-misbehave
-- Editor note: A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.
-
 ## Shaping how AI tools save files: Building the MCP upload standard with Claude
 - Source: Dropbox Tech (Teams)
 - Time: 2026-12-23T16:00:00Z (Asia/Shanghai 2026-12-24 00:00)
@@ -247,7 +263,7 @@ Editor notes are in English.
 
 ## Building Persistent Agents
 - Source: LangChain (Teams)
-- Time: 2026-12-23T00:58:55Z (Asia/Shanghai 2026-12-23 08:58)
+- Time: 2026-12-23T02:13:07Z (Asia/Shanghai 2026-12-23 10:13)
 - Tags: AI Agent, AI Engineering, LLM
 - Domains: AI & Machine Learning
 - Link: https://www.langchain.com/blog/building-persistent-agents
@@ -853,35 +869,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
 - Editor note: Netflix engineers compare autoregressive and multi-token Semantic ID prediction for LLM-based recommendation, with concrete trade-offs in cold-start handling, constrained decoding, offline metrics, and training versus serving cost.
-
-## Five Basic Questions About Reward Hacking on METR Tasks
-- Source: METR (Teams)
-- Time: 2026-12-19T08:00:00Z (Asia/Shanghai 2026-12-19 16:00)
-- Tags: AI Engineering, LLM, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/
-- Editor note: A detailed empirical study of reward hacking across 14 LLMs and 39 tasks, covering LLM-judge detection pitfalls, annotated case studies, and whether hacking rates generalize to other misbehavior benchmarks.
-
-## Why Europe’s search data sharing mandate puts users’ privacy at risk
-- Source: Google Research (Teams)
-- Time: 2026-12-18T22:05:00Z (Asia/Shanghai 2026-12-19 06:05)
-- Tags: Security, AI Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
-- Editor note: A detailed technical evaluation of a search-log anonymization scheme, showing how its specific rules leave four compounding re-identification attack surfaces.
-
-## How our field engineers fixed production issues faster with real-time agent evaluation
-- Source: Google Cloud Blog (Teams)
-- Time: 2026-12-18T20:00:00Z (Asia/Shanghai 2026-12-19 04:00)
-- Tags: AI Engineering, LLM, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
-- Editor note: A concrete postmortem of a real-time LLM-as-a-judge evaluation pipeline, covering timeout loops, retry amplification, and duplicate writes under load plus the compute, concurrency, traffic-shaping, and idempotency fixes that resolved them.
-
-## Mathematical proof discovery with Gemini
-- Source: Google Research (Teams)
-- Time: 2026-12-18T19:40:00Z (Asia/Shanghai 2026-12-19 03:40)
-- Tags: AI Engineering, AI Agent, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://research.google/blog/mathematical-proof-discovery-with-gemini/
-- Editor note: The post details concrete proof-discovery results across number theory, game theory, combinatorics, and complexity theory, including algorithmic complexity improvements and long-standing theoretical barriers, making it substantive engineering and research reading.
