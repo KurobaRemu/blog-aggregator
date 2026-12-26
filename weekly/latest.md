@@ -1,8 +1,35 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-26T08:13:03Z（北京时间 2026-12-26 16:13）
-篇数：108
-snapshot_id：e9bf565c627bd65f
+生成时间：2026-12-26T18:38:59Z（北京时间 2026-12-27 02:38）
+篇数：109
+snapshot_id：9c9ad6b408b9a8d0
+
+## 如何用 Git Worktrees 比较两个 AI 代码修复
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-26T15:04:51Z（北京时间 2026-12-26 23:04）
+- 标签：AI工程, Git, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss
+- 原题：How to Compare Two AI Code Fixes with Git Worktrees
+- 编辑理由：文章用 Git worktree 隔离两个 AI 编码代理的补丁，并给出可复现的对比与测试流程，包含原地修改数组等实际陷阱，具有可迁移的工程实践价值。
+
+## 树中之树：无状态签名
+- 来源：Thomas Young（个人博客）
+- 时间：2026-12-26T13:55:35Z（北京时间 2026-12-26 21:55）
+- 标签：安全, 系统设计
+- 领域：后端与架构, 工程效能与安全
+- 链接：https://upcoder.com/25/a-tree-of-trees-signing-without-state
+- 原题：A Tree of Trees: Signing Without State
+- 编辑理由：文章深入讲解了 SLH-DSA 哈希签名中无状态签名树的构造原理，包含确定性子树、按需构建与验证路径等关键设计细节，具有可迁移的密码工程价值。
+
+## 我们误封了 Googlebot：搜索流量归零的原因、排查与修复
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-26T09:51:57Z（北京时间 2026-12-26 17:51）
+- 标签：调试, SRE, 安全
+- 领域：基础设施与云原生, 可观测性与性能, 工程效能与安全
+- 链接：https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss
+- 原题：We Blocked Googlebot by Accident: How Search Traffic Drops to Zero, and How to Find and Fix the Cause
+- 编辑理由：文章系统梳理了误封 Googlebot 的五类常见原因，并给出基于 Search Console、服务器日志和脚本的排查与恢复方法，属于可迁移的调试与运维实践经验。
 
 ## 7 个 AI 提示词，在新年到来前捕获 JavaScript 日期缺陷
 - 来源：SitePoint（公司团队）
@@ -956,21 +983,3 @@ snapshot_id：e9bf565c627bd65f
 - 链接：https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html
 - 原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)
 - 编辑理由：文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
-
-## 精妙的计算机芯片纳瓦霍织毯
-- 来源：Ken Shirriff（个人博客）
-- 时间：2026-12-19T17:56:10Z（北京时间 2026-12-20 01:56）
-- 标签：C/C++, 软件工程
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
-- 原题：Brilliant Computer Chip Diné Weaving
-- 编辑理由：文章将芯片逆向工程与纳瓦霍织毯工艺结合，详细拆解了 LM100 稳压器芯片的裸片结构、封装与键合线，并关联早期半导体装配史，具有扎实的技术细节与跨领域视角。
-
-## Netflix 基于 Semantic IDs 的生成式推荐
-- 来源：Netflix TechBlog（公司团队）
-- 时间：2026-12-19T11:16:31Z（北京时间 2026-12-19 19:16）
-- 标签：推荐系统, LLM, AI工程
-- 领域：AI 与机器学习
-- 链接：https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
-- 原题：Generative Recommendation at Netflix with Semantic IDs
-- 编辑理由：Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。

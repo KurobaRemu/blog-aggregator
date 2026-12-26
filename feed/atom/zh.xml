@@ -4,9 +4,60 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-26T08:13:03Z</updated>
+  <updated>2026-12-26T18:38:59Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>如何用 Git Worktrees 比较两个 AI 代码修复</title>
+    <link href="https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss</id>
+    <published>2026-12-26T15:04:51Z</published>
+    <updated>2026-12-26T15:04:51Z</updated>
+    <summary xml:lang="zh-CN">文章用 Git worktree 隔离两个 AI 编码代理的补丁，并给出可复现的对比与测试流程，包含原地修改数组等实际陷阱，具有可迁移的工程实践价值。
+原题：How to Compare Two AI Code Fixes with Git Worktrees</summary>
+    <content type="text" xml:lang="zh-CN">文章用 Git worktree 隔离两个 AI 编码代理的补丁，并给出可复现的对比与测试流程，包含原地修改数组等实际陷阱，具有可迁移的工程实践价值。
+原题：How to Compare Two AI Code Fixes with Git Worktrees</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="AI工程"/>
+    <category term="Git"/>
+    <category term="测试工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>树中之树：无状态签名</title>
+    <link href="https://upcoder.com/25/a-tree-of-trees-signing-without-state" rel="alternate" type="text/html"/>
+    <id>https://upcoder.com/25/a-tree-of-trees-signing-without-state</id>
+    <published>2026-12-26T13:55:35Z</published>
+    <updated>2026-12-26T13:55:35Z</updated>
+    <summary xml:lang="zh-CN">文章深入讲解了 SLH-DSA 哈希签名中无状态签名树的构造原理，包含确定性子树、按需构建与验证路径等关键设计细节，具有可迁移的密码工程价值。
+原题：A Tree of Trees: Signing Without State</summary>
+    <content type="text" xml:lang="zh-CN">文章深入讲解了 SLH-DSA 哈希签名中无状态签名树的构造原理，包含确定性子树、按需构建与验证路径等关键设计细节，具有可迁移的密码工程价值。
+原题：A Tree of Trees: Signing Without State</content>
+    <author><name>Thomas Young</name><uri>http://upcoder.com</uri></author>
+    <category term="安全"/>
+    <category term="系统设计"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>我们误封了 Googlebot：搜索流量归零的原因、排查与修复</title>
+    <link href="https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss</id>
+    <published>2026-12-26T09:51:57Z</published>
+    <updated>2026-12-26T09:51:57Z</updated>
+    <summary xml:lang="zh-CN">文章系统梳理了误封 Googlebot 的五类常见原因，并给出基于 Search Console、服务器日志和脚本的排查与恢复方法，属于可迁移的调试与运维实践经验。
+原题：We Blocked Googlebot by Accident: How Search Traffic Drops to Zero, and How to Find and Fix the Cause</summary>
+    <content type="text" xml:lang="zh-CN">文章系统梳理了误封 Googlebot 的五类常见原因，并给出基于 Search Console、服务器日志和脚本的排查与恢复方法，属于可迁移的调试与运维实践经验。
+原题：We Blocked Googlebot by Accident: How Search Traffic Drops to Zero, and How to Find and Fix the Cause</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="调试"/>
+    <category term="SRE"/>
+    <category term="安全"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>7 个 AI 提示词，在新年到来前捕获 JavaScript 日期缺陷</title>
     <link href="https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss" rel="alternate" type="text/html"/>
@@ -1797,37 +1848,5 @@
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>精妙的计算机芯片纳瓦霍织毯</title>
-    <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html" rel="alternate" type="text/html"/>
-    <id>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</id>
-    <published>2026-12-19T17:56:10Z</published>
-    <updated>2026-12-19T17:56:10Z</updated>
-    <summary xml:lang="zh-CN">文章将芯片逆向工程与纳瓦霍织毯工艺结合，详细拆解了 LM100 稳压器芯片的裸片结构、封装与键合线，并关联早期半导体装配史，具有扎实的技术细节与跨领域视角。
-原题：Brilliant Computer Chip Diné Weaving</summary>
-    <content type="text" xml:lang="zh-CN">文章将芯片逆向工程与纳瓦霍织毯工艺结合，详细拆解了 LM100 稳压器芯片的裸片结构、封装与键合线，并关联早期半导体装配史，具有扎实的技术细节与跨领域视角。
-原题：Brilliant Computer Chip Diné Weaving</content>
-    <author><name>Ken Shirriff</name><uri>https://www.righto.com/</uri></author>
-    <category term="C/C++"/>
-    <category term="软件工程"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Netflix 基于 Semantic IDs 的生成式推荐</title>
-    <link href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4" rel="alternate" type="text/html"/>
-    <id>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</id>
-    <published>2026-12-19T11:16:31Z</published>
-    <updated>2026-12-19T11:16:31Z</updated>
-    <summary xml:lang="zh-CN">Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
-原题：Generative Recommendation at Netflix with Semantic IDs</summary>
-    <content type="text" xml:lang="zh-CN">Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
-原题：Generative Recommendation at Netflix with Semantic IDs</content>
-    <author><name>Netflix TechBlog</name><uri>https://netflixtechblog.com/</uri></author>
-    <category term="推荐系统"/>
-    <category term="LLM"/>
-    <category term="AI工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

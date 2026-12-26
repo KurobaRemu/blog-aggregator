@@ -5,9 +5,54 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:13:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:38:59 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>如何用 Git Worktrees 比较两个 AI 代码修复</title>
+      <link>https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 15:04:51 GMT</pubDate>
+      <description xml:lang="zh-CN">文章用 Git worktree 隔离两个 AI 编码代理的补丁，并给出可复现的对比与测试流程，包含原地修改数组等实际陷阱，具有可迁移的工程实践价值。
+原题：How to Compare Two AI Code Fixes with Git Worktrees</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI工程</category>
+      <category>Git</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>树中之树：无状态签名</title>
+      <link>https://upcoder.com/25/a-tree-of-trees-signing-without-state</link>
+      <guid isPermaLink="true">https://upcoder.com/25/a-tree-of-trees-signing-without-state</guid>
+      <pubDate>Sat, 26 Dec 2026 13:55:35 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解了 SLH-DSA 哈希签名中无状态签名树的构造原理，包含确定性子树、按需构建与验证路径等关键设计细节，具有可迁移的密码工程价值。
+原题：A Tree of Trees: Signing Without State</description>
+      <dc:creator>Thomas Young</dc:creator>
+      <category>安全</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="http://upcoder.com/feed">Thomas Young</source>
+    </item>
+    <item>
+      <title>我们误封了 Googlebot：搜索流量归零的原因、排查与修复</title>
+      <link>https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 09:51:57 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统梳理了误封 Googlebot 的五类常见原因，并给出基于 Search Console、服务器日志和脚本的排查与恢复方法，属于可迁移的调试与运维实践经验。
+原题：We Blocked Googlebot by Accident: How Search Traffic Drops to Zero, and How to Find and Fix the Cause</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>调试</category>
+      <category>SRE</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
     <item>
       <title>7 个 AI 提示词，在新年到来前捕获 JavaScript 日期缺陷</title>
       <link>https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss</link>
@@ -1583,34 +1628,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
-    </item>
-    <item>
-      <title>精妙的计算机芯片纳瓦霍织毯</title>
-      <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
-      <guid isPermaLink="true">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</guid>
-      <pubDate>Sat, 19 Dec 2026 17:56:10 GMT</pubDate>
-      <description xml:lang="zh-CN">文章将芯片逆向工程与纳瓦霍织毯工艺结合，详细拆解了 LM100 稳压器芯片的裸片结构、封装与键合线，并关联早期半导体装配史，具有扎实的技术细节与跨领域视角。
-原题：Brilliant Computer Chip Diné Weaving</description>
-      <dc:creator>Ken Shirriff</dc:creator>
-      <category>C/C++</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.righto.com/feeds/posts/default">Ken Shirriff</source>
-    </item>
-    <item>
-      <title>Netflix 基于 Semantic IDs 的生成式推荐</title>
-      <link>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Sat, 19 Dec 2026 11:16:31 GMT</pubDate>
-      <description xml:lang="zh-CN">Netflix 工程团队详细对比了自回归与多 token 并行预测 Semantic ID 的推荐方案，包含冷启动设计、约束解码、离线指标与训练/服务成本权衡，具备可迁移的工程细节。
-原题：Generative Recommendation at Netflix with Semantic IDs</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>推荐系统</category>
-      <category>LLM</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
     </item>
   </channel>
 </rss>

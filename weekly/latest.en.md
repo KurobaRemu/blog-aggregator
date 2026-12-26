@@ -1,9 +1,33 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-26T08:13:03Z (Asia/Shanghai 2026-12-26 16:13)
-Count: 108
-snapshot_id: e9bf565c627bd65f
+Generated: 2026-12-26T18:38:59Z (Asia/Shanghai 2026-12-27 02:38)
+Count: 109
+snapshot_id: 9c9ad6b408b9a8d0
 Editor notes are in English.
+
+## How to Compare Two AI Code Fixes with Git Worktrees
+- Source: SitePoint (Teams)
+- Time: 2026-12-26T15:04:51Z (Asia/Shanghai 2026-12-26 23:04)
+- Tags: AI Engineering, Git, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss
+- Editor note: A practical, reproducible workflow for isolating two AI coding agents' patches with Git worktrees and validating them with a shared test, including the subtle in-place mutation pitfall.
+
+## A Tree of Trees: Signing Without State
+- Source: Thomas Young (Indie)
+- Time: 2026-12-26T13:55:35Z (Asia/Shanghai 2026-12-26 21:55)
+- Tags: Security, System Design
+- Domains: Backend & Architecture, Eng & Security
+- Link: https://upcoder.com/25/a-tree-of-trees-signing-without-state
+- Editor note: A detailed walkthrough of stateless hash-based signatures using a tree of trees, covering deterministic sub-tree generation and on-demand construction with concrete design trade-offs.
+
+## We Blocked Googlebot by Accident: How Search Traffic Drops to Zero, and How to Find and Fix the Cause
+- Source: SitePoint (Teams)
+- Time: 2026-12-26T09:51:57Z (Asia/Shanghai 2026-12-26 17:51)
+- Tags: Debugging, SRE, Security
+- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
+- Link: https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss
+- Editor note: A practical troubleshooting guide that walks through the common ways sites accidentally block Googlebot and how to diagnose and recover using Search Console, server logs, and a verification script.
 
 ## 7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day
 - Source: SitePoint (Teams)
@@ -853,19 +877,3 @@ Editor notes are in English.
 - Domains: Backend & Architecture, Observability & Perf, Languages & Systems
 - Link: https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html
 - Editor note: A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.
-
-## Brilliant Computer Chip Diné Weaving
-- Source: Ken Shirriff (Indie)
-- Time: 2026-12-19T17:56:10Z (Asia/Shanghai 2026-12-20 01:56)
-- Tags: C/C++, Software Engineering
-- Domains: Languages & Systems, Eng & Security
-- Link: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
-- Editor note: A detailed reverse-engineering walkthrough of the LM100 voltage regulator die, linking its physical layout and packaging to a Navajo weaving and the history of early semiconductor assembly.
-
-## Generative Recommendation at Netflix with Semantic IDs
-- Source: Netflix TechBlog (Teams)
-- Time: 2026-12-19T11:16:31Z (Asia/Shanghai 2026-12-19 19:16)
-- Tags: Recommendations, LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
-- Editor note: Netflix engineers compare autoregressive and multi-token Semantic ID prediction for LLM-based recommendation, with concrete trade-offs in cold-start handling, constrained decoding, offline metrics, and training versus serving cost.
