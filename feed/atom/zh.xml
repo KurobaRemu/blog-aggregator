@@ -4,9 +4,75 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-27T08:15:53Z</updated>
+  <updated>2026-12-27T18:43:50Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>如何在 MySQL 中统计已支付订单而不重复计数</title>
+    <link href="https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/?utm_source=rss</id>
+    <published>2026-12-27T15:15:40Z</published>
+    <updated>2026-12-27T15:15:40Z</updated>
+    <summary xml:lang="zh-CN">文章通过可复现的 MySQL 示例深入剖析 LEFT JOIN 后 COUNT 与 SUM 的重复计数陷阱，并给出分组聚合等修复方案，属于有迁移价值的数据库实践。
+原题：How to Count Paid Orders in MySQL Without Counting Them Twice</summary>
+    <content type="text" xml:lang="zh-CN">文章通过可复现的 MySQL 示例深入剖析 LEFT JOIN 后 COUNT 与 SUM 的重复计数陷阱，并给出分组聚合等修复方案，属于有迁移价值的数据库实践。
+原题：How to Count Paid Orders in MySQL Without Counting Them Twice</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="MySQL"/>
+    <category term="SQL"/>
+    <category term="数据库"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>生成对抗网络：构建你的第一个模型</title>
+    <link href="https://realpython.com/generative-adversarial-networks/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/generative-adversarial-networks/</id>
+    <published>2026-12-27T14:00:00Z</published>
+    <updated>2026-12-27T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章系统讲解 GAN 的原理与 PyTorch 实现，包含判别器/生成器结构、交替训练循环和从二维玩具数据扩展到 MNIST 的完整代码细节，属于有实操价值的机器学习工程教程。
+原题：Generative Adversarial Networks: Build Your First Models</summary>
+    <content type="text" xml:lang="zh-CN">文章系统讲解 GAN 的原理与 PyTorch 实现，包含判别器/生成器结构、交替训练循环和从二维玩具数据扩展到 MNIST 的完整代码细节，属于有实操价值的机器学习工程教程。
+原题：Generative Adversarial Networks: Build Your First Models</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="机器学习"/>
+    <category term="Python"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>MCP 与 API 调用：Python LLM 应用该选哪个？</title>
+    <link href="https://realpython.com/mcp-vs-api/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/mcp-vs-api/</id>
+    <published>2026-12-27T14:00:00Z</published>
+    <updated>2026-12-27T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章以可运行的 Python 示例对比 MCP 与直接 API 调用在集成成本、复用性、标准化和成熟度上的取舍，属于有技术细节的 AI 工程实践分析。
+原题：MCP vs API Calls: Which Should You Use for Python LLM Apps?</summary>
+    <content type="text" xml:lang="zh-CN">文章以可运行的 Python 示例对比 MCP 与直接 API 调用在集成成本、复用性、标准化和成熟度上的取舍，属于有技术细节的 AI 工程实践分析。
+原题：MCP vs API Calls: Which Should You Use for Python LLM Apps?</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="AI工程"/>
+    <category term="LLM"/>
+    <category term="API设计"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>终结与开端</title>
+    <link href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/" rel="alternate" type="text/html"/>
+    <id>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">作者结合自身实践，深入讨论了 AI Agent 改变软件工程后出现的新瓶颈、语言与工具链为 Agent 而非人类设计所带来的取舍，以及开源社区治理面临的现实压力，属于有观点和细节的工程评论。
+原题：Endings and Beginnings</summary>
+    <content type="text" xml:lang="zh-CN">作者结合自身实践，深入讨论了 AI Agent 改变软件工程后出现的新瓶颈、语言与工具链为 Agent 而非人类设计所带来的取舍，以及开源社区治理面临的现实压力，属于有观点和细节的工程评论。
+原题：Endings and Beginnings</content>
+    <author><name>Armin Ronacher</name><uri>https://lucumr.pocoo.org/</uri></author>
+    <category term="AI工程"/>
+    <category term="AI Agent"/>
+    <category term="软件工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>如何用 Git Worktrees 比较两个 AI 代码修复</title>
     <link href="https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss" rel="alternate" type="text/html"/>
@@ -144,6 +210,22 @@
     <category term="可观测性"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>信息图生成器如何工作：模板、SVG 图表与可分享图形的导出</title>
+    <link href="https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss</id>
+    <published>2026-12-25T16:52:02Z</published>
+    <updated>2026-12-25T16:52:02Z</updated>
+    <summary xml:lang="zh-CN">文章从工程角度拆解信息图生成器的场景图模型、SVG 渲染与 PNG 导出机制，并给出可运行的图表生成代码，属于有技术细节的前端工程实践。
+原题：How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics</summary>
+    <content type="text" xml:lang="zh-CN">文章从工程角度拆解信息图生成器的场景图模型、SVG 渲染与 PNG 导出机制，并给出可运行的图表生成代码，属于有技术细节的前端工程实践。
+原题：How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="前端工程"/>
+    <category term="JavaScript"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>防止 Laravel PHP 测试中的意外 sleep</title>
@@ -1795,58 +1877,6 @@
     <category term="AI Agent"/>
     <category term="AI工程"/>
     <category term="LLM"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>用 LangChain 构建 LLM RAG 聊天机器人</title>
-    <link href="https://realpython.com/build-llm-rag-chatbot-with-langchain/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/build-llm-rag-chatbot-with-langchain/</id>
-    <published>2026-12-20T14:00:00Z</published>
-    <updated>2026-12-20T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">这是一篇完整的工程教程，涵盖 LangChain RAG 智能体的架构设计、Neo4j 图数据库建模、结构化与非结构化数据检索、自定义工具调用以及 FastAPI/Streamlit 服务化部署，具备可迁移的实践细节。
-原题：Build an LLM RAG Chatbot With LangChain</summary>
-    <content type="text" xml:lang="zh-CN">这是一篇完整的工程教程，涵盖 LangChain RAG 智能体的架构设计、Neo4j 图数据库建模、结构化与非结构化数据检索、自定义工具调用以及 FastAPI/Streamlit 服务化部署，具备可迁移的实践细节。
-原题：Build an LLM RAG Chatbot With LangChain</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="数据库"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Merkle 树：一把密钥签多个签名</title>
-    <link href="https://upcoder.com/24/merkle-trees-one-key-for-many-signatures" rel="alternate" type="text/html"/>
-    <id>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures</id>
-    <published>2026-12-20T11:10:03Z</published>
-    <updated>2026-12-20T11:10:03Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了基于哈希的 Merkle 树签名方案，涵盖认证路径、签名体积与构建成本，并重点分析了有状态签名中计数器回退、备份恢复和虚拟机快照等真实工程风险，具有可迁移的实践经验。
-原题：Merkle Trees: One Key for Many Signatures</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了基于哈希的 Merkle 树签名方案，涵盖认证路径、签名体积与构建成本，并重点分析了有状态签名中计数器回退、备份恢复和虚拟机快照等真实工程风险，具有可迁移的实践经验。
-原题：Merkle Trees: One Key for Many Signatures</content>
-    <author><name>Thomas Young</name><uri>http://upcoder.com</uri></author>
-    <category term="安全"/>
-    <category term="权限与认证"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何在一天内让数百万 Wix 商家可被 AI Agent 发现</title>
-    <link href="https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day" rel="alternate" type="text/html"/>
-    <id>https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day</id>
-    <published>2026-12-20T08:29:22Z</published>
-    <updated>2026-12-20T08:29:22Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 Wix 在百万级站点上落地 AI Agent 发现协议（Poppy）的工程实践，涵盖 /.well-known 路由、协议版本配置化、缓存与批量失效、MCP 集成及上线后的真实流量数据，具备可迁移的平台工程经验。
-原题：How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 Wix 在百万级站点上落地 AI Agent 发现协议（Poppy）的工程实践，涵盖 /.well-known 路由、协议版本配置化、缓存与批量失效、MCP 集成及上线后的真实流量数据，具备可迁移的平台工程经验。
-原题：How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day</content>
-    <author><name>Wix Engineering</name><uri>https://www.wix.engineering/</uri></author>
-    <category term="AI Agent"/>
-    <category term="平台工程"/>
-    <category term="缓存"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

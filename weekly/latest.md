@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-27T08:15:53Z（北京时间 2026-12-27 16:15）
-篇数：109
-snapshot_id：921a0a8f1ffaecdc
+生成时间：2026-12-27T18:43:50Z（北京时间 2026-12-28 02:43）
+篇数：111
+snapshot_id：22089a53ba7986e8
+
+## 如何在 MySQL 中统计已支付订单而不重复计数
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-27T15:15:40Z（北京时间 2026-12-27 23:15）
+- 标签：MySQL, SQL, 数据库
+- 领域：数据与存储
+- 链接：https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/?utm_source=rss
+- 原题：How to Count Paid Orders in MySQL Without Counting Them Twice
+- 编辑理由：文章通过可复现的 MySQL 示例深入剖析 LEFT JOIN 后 COUNT 与 SUM 的重复计数陷阱，并给出分组聚合等修复方案，属于有迁移价值的数据库实践。
+
+## 生成对抗网络：构建你的第一个模型
+- 来源：Real Python（公司团队）
+- 时间：2026-12-27T14:00:00Z（北京时间 2026-12-27 22:00）
+- 标签：机器学习, Python
+- 领域：AI 与机器学习, 编程语言与底层
+- 链接：https://realpython.com/generative-adversarial-networks/
+- 原题：Generative Adversarial Networks: Build Your First Models
+- 编辑理由：文章系统讲解 GAN 的原理与 PyTorch 实现，包含判别器/生成器结构、交替训练循环和从二维玩具数据扩展到 MNIST 的完整代码细节，属于有实操价值的机器学习工程教程。
+
+## MCP 与 API 调用：Python LLM 应用该选哪个？
+- 来源：Real Python（公司团队）
+- 时间：2026-12-27T14:00:00Z（北京时间 2026-12-27 22:00）
+- 标签：AI工程, LLM, API设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://realpython.com/mcp-vs-api/
+- 原题：MCP vs API Calls: Which Should You Use for Python LLM Apps?
+- 编辑理由：文章以可运行的 Python 示例对比 MCP 与直接 API 调用在集成成本、复用性、标准化和成熟度上的取舍，属于有技术细节的 AI 工程实践分析。
+
+## 终结与开端
+- 来源：Armin Ronacher（个人博客）
+- 时间：2026-12-27T00:00:00Z（仅日期，北京时间 2026-12-27）
+- 标签：AI工程, AI Agent, 软件工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/
+- 原题：Endings and Beginnings
+- 编辑理由：作者结合自身实践，深入讨论了 AI Agent 改变软件工程后出现的新瓶颈、语言与工具链为 Agent 而非人类设计所带来的取舍，以及开源社区治理面临的现实压力，属于有观点和细节的工程评论。
 
 ## 如何用 Git Worktrees 比较两个 AI 代码修复
 - 来源：SitePoint（公司团队）
@@ -75,6 +111,15 @@ snapshot_id：921a0a8f1ffaecdc
 - 链接：https://www.langchain.com/blog/machine-learning-eval-scores
 - 原题：What classic machine learning finds in your eval scores
 - 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
+
+## 信息图生成器如何工作：模板、SVG 图表与可分享图形的导出
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-25T16:52:02Z（北京时间 2026-12-26 00:52）
+- 标签：前端工程, JavaScript
+- 领域：编程语言与底层, 前端与客户端
+- 链接：https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss
+- 原题：How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics
+- 编辑理由：文章从工程角度拆解信息图生成器的场景图模型、SVG 渲染与 PNG 导出机制，并给出可运行的图表生成代码，属于有技术细节的前端工程实践。
 
 ## 防止 Laravel PHP 测试中的意外 sleep
 - 来源：Laravel（公司团队）
@@ -956,30 +1001,3 @@ snapshot_id：921a0a8f1ffaecdc
 - 链接：https://www.langchain.com/blog/paid-media-agent
 - 原题：How We Built LangChain’s Paid Media Agent
 - 编辑理由：LangChain 官方博客详细介绍了付费媒体 Agent 的架构设计、沙箱执行、模型与代码分工及性能优化，属于有深入取舍分析的 AI 工程实践。
-
-## 用 LangChain 构建 LLM RAG 聊天机器人
-- 来源：Real Python（公司团队）
-- 时间：2026-12-20T14:00:00Z（北京时间 2026-12-20 22:00）
-- 标签：AI工程, LLM, 数据库
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://realpython.com/build-llm-rag-chatbot-with-langchain/
-- 原题：Build an LLM RAG Chatbot With LangChain
-- 编辑理由：这是一篇完整的工程教程，涵盖 LangChain RAG 智能体的架构设计、Neo4j 图数据库建模、结构化与非结构化数据检索、自定义工具调用以及 FastAPI/Streamlit 服务化部署，具备可迁移的实践细节。
-
-## Merkle 树：一把密钥签多个签名
-- 来源：Thomas Young（个人博客）
-- 时间：2026-12-20T11:10:03Z（北京时间 2026-12-20 19:10）
-- 标签：安全, 权限与认证, 系统设计
-- 领域：后端与架构, 工程效能与安全
-- 链接：https://upcoder.com/24/merkle-trees-one-key-for-many-signatures
-- 原题：Merkle Trees: One Key for Many Signatures
-- 编辑理由：文章深入讲解了基于哈希的 Merkle 树签名方案，涵盖认证路径、签名体积与构建成本，并重点分析了有状态签名中计数器回退、备份恢复和虚拟机快照等真实工程风险，具有可迁移的实践经验。
-
-## 我们如何在一天内让数百万 Wix 商家可被 AI Agent 发现
-- 来源：Wix Engineering（公司团队）
-- 时间：2026-12-20T08:29:22Z（北京时间 2026-12-20 16:29）
-- 标签：AI Agent, 平台工程, 缓存
-- 领域：后端与架构, 基础设施与云原生, AI 与机器学习
-- 链接：https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day
-- 原题：How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day
-- 编辑理由：文章详细介绍了 Wix 在百万级站点上落地 AI Agent 发现协议（Poppy）的工程实践，涵盖 /.well-known 路由、协议版本配置化、缓存与批量失效、MCP 集成及上线后的真实流量数据，具备可迁移的平台工程经验。

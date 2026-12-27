@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-27T08:15:53Z (Asia/Shanghai 2026-12-27 16:15)
-Count: 109
-snapshot_id: 921a0a8f1ffaecdc
+Generated: 2026-12-27T18:43:50Z (Asia/Shanghai 2026-12-28 02:43)
+Count: 111
+snapshot_id: 22089a53ba7986e8
 Editor notes are in English.
+
+## How to Count Paid Orders in MySQL Without Counting Them Twice
+- Source: SitePoint (Teams)
+- Time: 2026-12-27T15:15:40Z (Asia/Shanghai 2026-12-27 23:15)
+- Tags: MySQL, SQL, Databases
+- Domains: Data & Storage
+- Link: https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/?utm_source=rss
+- Editor note: A hands-on MySQL walkthrough that reproduces and explains double-counting pitfalls in COUNT and SUM after joins, with practical fixes for conditional aggregation.
+
+## Generative Adversarial Networks: Build Your First Models
+- Source: Real Python (Teams)
+- Time: 2026-12-27T14:00:00Z (Asia/Shanghai 2026-12-27 22:00)
+- Tags: Machine Learning, Python
+- Domains: AI & Machine Learning, Languages & Systems
+- Link: https://realpython.com/generative-adversarial-networks/
+- Editor note: A hands-on PyTorch tutorial that explains GAN architecture and alternating training in detail, scaling from a toy sine-curve dataset to MNIST digit generation.
+
+## MCP vs API Calls: Which Should You Use for Python LLM Apps?
+- Source: Real Python (Teams)
+- Time: 2026-12-27T14:00:00Z (Asia/Shanghai 2026-12-27 22:00)
+- Tags: AI Engineering, LLM, API Design
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://realpython.com/mcp-vs-api/
+- Editor note: A hands-on comparison of MCP versus direct API calls in Python LLM apps, with concrete code and a clear trade-off analysis of setup cost, reuse, and standardization.
+
+## Endings and Beginnings
+- Source: Armin Ronacher (Indie)
+- Time: 2026-12-27T00:00:00Z (date only, Asia/Shanghai 2026-12-27)
+- Tags: AI Engineering, AI Agent, Software Engineering
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/
+- Editor note: A substantive engineering essay on how agent-driven development is shifting bottlenecks toward tooling and iteration speed, and on the governance and community trade-offs this creates for language ecosystems.
 
 ## How to Compare Two AI Code Fixes with Git Worktrees
 - Source: SitePoint (Teams)
@@ -68,6 +100,14 @@ Editor notes are in English.
 - Domains: Observability & Perf, AI & Machine Learning
 - Link: https://www.langchain.com/blog/machine-learning-eval-scores
 - Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
+
+## How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics
+- Source: SitePoint (Teams)
+- Time: 2026-12-25T16:52:02Z (Asia/Shanghai 2026-12-26 00:52)
+- Tags: Frontend, JavaScript
+- Domains: Languages & Systems, Frontend & Mobile
+- Link: https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss
+- Editor note: It explains the engineering internals of infographic generators—scene-graph templates, SVG rendering, and raster export—with hands-on chart-generation code and practical export pitfalls.
 
 ## Prevent Stray Sleeps in Laravel PHP Tests
 - Source: Laravel (Teams)
@@ -853,27 +893,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://www.langchain.com/blog/paid-media-agent
 - Editor note: How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action.
-
-## Build an LLM RAG Chatbot With LangChain
-- Source: Real Python (Teams)
-- Time: 2026-12-20T14:00:00Z (Asia/Shanghai 2026-12-20 22:00)
-- Tags: AI Engineering, LLM, Databases
-- Domains: Data & Storage, AI & Machine Learning
-- Link: https://realpython.com/build-llm-rag-chatbot-with-langchain/
-- Editor note: A hands-on engineering tutorial that walks through designing a LangChain RAG agent over Neo4j, combining graph queries, vector retrieval, and custom tools, then serving it with FastAPI and Streamlit.
-
-## Merkle Trees: One Key for Many Signatures
-- Source: Thomas Young (Indie)
-- Time: 2026-12-20T11:10:03Z (Asia/Shanghai 2026-12-20 19:10)
-- Tags: Security, Auth & Access, System Design
-- Domains: Backend & Architecture, Eng & Security
-- Link: https://upcoder.com/24/merkle-trees-one-key-for-many-signatures
-- Editor note: A detailed engineering walkthrough of Merkle-tree hash-based signatures that explains authentication paths, signature size and tree-building costs, and the practical state-management hazards of counter rollback, backup restore, and VM snapshots.
-
-## How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day
-- Source: Wix Engineering (Teams)
-- Time: 2026-12-20T08:29:22Z (Asia/Shanghai 2026-12-20 16:29)
-- Tags: AI Agent, Platform Engineering, Caching
-- Domains: Backend & Architecture, Infra & Cloud Native, AI & Machine Learning
-- Link: https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day
-- Editor note: A concrete account of rolling out an AI agent discovery protocol across millions of sites, covering routing, versioned config, cache invalidation, MCP integration, and measured adoption traffic.
