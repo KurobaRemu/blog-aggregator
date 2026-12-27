@@ -1,8 +1,8 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-26T18:38:59Z (Asia/Shanghai 2026-12-27 02:38)
+Generated: 2026-12-27T08:15:53Z (Asia/Shanghai 2026-12-27 16:15)
 Count: 109
-snapshot_id: 9c9ad6b408b9a8d0
+snapshot_id: 921a0a8f1ffaecdc
 Editor notes are in English.
 
 ## How to Compare Two AI Code Fixes with Git Worktrees
@@ -36,6 +36,14 @@ Editor notes are in English.
 - Domains: Observability & Perf, Languages & Systems, Eng & Security
 - Link: https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss
 - Editor note: It offers reproducible tests and boundary-focused fixes for JavaScript date and time zone bugs, including DST edge cases, making it a practical debugging and testing reference.
+
+## How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test
+- Source: SitePoint (Teams)
+- Time: 2026-12-26T05:12:36Z (Asia/Shanghai 2026-12-26 13:12)
+- Tags: AI Engineering, Testing, TypeScript
+- Domains: AI & Machine Learning, Languages & Systems, Eng & Security
+- Link: https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss
+- Editor note: It presents a concrete TypeScript methodology for measuring AI brand mentions reliably, covering repeated sampling, Wilson confidence intervals, placebo tests, and sample-size planning against model variance.
 
 ## Everything You Need to Take an Agent to Production
 - Source: LangChain (Teams)
@@ -869,11 +877,3 @@ Editor notes are in English.
 - Domains: Backend & Architecture, Infra & Cloud Native, AI & Machine Learning
 - Link: https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day
 - Editor note: A concrete account of rolling out an AI agent discovery protocol across millions of sites, covering routing, versioned config, cache invalidation, MCP integration, and measured adoption traffic.
-
-## Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)
-- Source: Cameron Kaiser (Indie)
-- Time: 2026-12-20T03:36:54Z (Asia/Shanghai 2026-12-20 11:36)
-- Tags: Concurrency, C/C++, Debugging
-- Domains: Backend & Architecture, Observability & Perf, Languages & Systems
-- Link: https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html
-- Editor note: A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.

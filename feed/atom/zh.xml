@@ -4,7 +4,7 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-26T18:38:59Z</updated>
+  <updated>2026-12-27T08:15:53Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
   <entry>
@@ -73,6 +73,24 @@
     <category term="调试"/>
     <category term="测试工程"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>如何可靠地测量 AI 品牌提及：构建 TypeScript 安慰剂检验</title>
+    <link href="https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss</id>
+    <published>2026-12-26T05:12:36Z</published>
+    <updated>2026-12-26T05:12:36Z</updated>
+    <summary xml:lang="zh-CN">文章用 TypeScript 实现重复采样、Wilson 置信区间与安慰剂检验，系统讨论 AI 品牌提及测量的方差、样本量与模型漂移问题，具备可迁移的统计与工程实践细节。
+原题：How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test</summary>
+    <content type="text" xml:lang="zh-CN">文章用 TypeScript 实现重复采样、Wilson 置信区间与安慰剂检验，系统讨论 AI 品牌提及测量的方差、样本量与模型漂移问题，具备可迁移的统计与工程实践细节。
+原题：How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="AI工程"/>
+    <category term="测试工程"/>
+    <category term="TypeScript"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
@@ -1830,23 +1848,5 @@
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）</title>
-    <link href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html" rel="alternate" type="text/html"/>
-    <id>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</id>
-    <published>2026-12-20T03:36:54Z</published>
-    <updated>2026-12-20T03:36:54Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
-原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
-原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</content>
-    <author><name>Cameron Kaiser</name><uri>https://oldvcr.blogspot.com/</uri></author>
-    <category term="并发编程"/>
-    <category term="C/C++"/>
-    <category term="调试"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-26T18:38:59Z</updated>
+  <updated>2026-12-27T08:15:53Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
   <entry>
@@ -65,6 +65,22 @@
     <category term="Debugging"/>
     <category term="Testing"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test</title>
+    <link href="https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss</id>
+    <published>2026-12-26T05:12:36Z</published>
+    <updated>2026-12-26T05:12:36Z</updated>
+    <summary xml:lang="en">It presents a concrete TypeScript methodology for measuring AI brand mentions reliably, covering repeated sampling, Wilson confidence intervals, placebo tests, and sample-size planning against model variance.</summary>
+    <content type="text" xml:lang="en">It presents a concrete TypeScript methodology for measuring AI brand mentions reliably, covering repeated sampling, Wilson confidence intervals, placebo tests, and sample-size planning against model variance.</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Testing"/>
+    <category term="TypeScript"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
@@ -1618,21 +1634,5 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</content
     <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
-    <link href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html" rel="alternate" type="text/html"/>
-    <id>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</id>
-    <published>2026-12-20T03:36:54Z</published>
-    <updated>2026-12-20T03:36:54Z</updated>
-    <summary xml:lang="en">A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.</summary>
-    <content type="text" xml:lang="en">A detailed low-level engineering account of implementing a full-duplex bitbanged serial port in TMS9995 assembly, covering timing trade-offs, signal routing, and BIOS workarounds.</content>
-    <author><name>Cameron Kaiser</name><uri>https://oldvcr.blogspot.com/</uri></author>
-    <category term="Concurrency"/>
-    <category term="C/C++"/>
-    <category term="Debugging"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

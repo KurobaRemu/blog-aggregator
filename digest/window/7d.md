@@ -1,8 +1,8 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-26T18:38:59Z（北京时间 2026-12-27 02:38）
+生成时间：2026-12-27T08:15:53Z（北京时间 2026-12-27 16:15）
 篇数：109
-snapshot_id：9c9ad6b408b9a8d0
+snapshot_id：921a0a8f1ffaecdc
 
 ## 如何用 Git Worktrees 比较两个 AI 代码修复
 - 来源：SitePoint（公司团队）
@@ -39,6 +39,15 @@ snapshot_id：9c9ad6b408b9a8d0
 - 链接：https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss
 - 原题：7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day
 - 编辑理由：文章围绕 JavaScript 日期与时区缺陷给出可复现的测试、边界修复和夏令时陷阱分析，具有可迁移的调试与测试工程价值。
+
+## 如何可靠地测量 AI 品牌提及：构建 TypeScript 安慰剂检验
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-26T05:12:36Z（北京时间 2026-12-26 13:12）
+- 标签：AI工程, 测试工程, TypeScript
+- 领域：AI 与机器学习, 编程语言与底层, 工程效能与安全
+- 链接：https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss
+- 原题：How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test
+- 编辑理由：文章用 TypeScript 实现重复采样、Wilson 置信区间与安慰剂检验，系统讨论 AI 品牌提及测量的方差、样本量与模型漂移问题，具备可迁移的统计与工程实践细节。
 
 ## 把 Agent 投入生产所需的一切
 - 来源：LangChain（公司团队）
@@ -974,12 +983,3 @@ snapshot_id：9c9ad6b408b9a8d0
 - 链接：https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day
 - 原题：How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day
 - 编辑理由：文章详细介绍了 Wix 在百万级站点上落地 AI Agent 发现协议（Poppy）的工程实践，涵盖 /.well-known 路由、协议版本配置化、缓存与批量失效、MCP 集成及上线后的真实流量数据，具备可迁移的平台工程经验。
-
-## Tomy Tutor 传输：用 TMS9995 汇编实现位操作串口（附 Tomy Tutor 原理图）
-- 来源：Cameron Kaiser（个人博客）
-- 时间：2026-12-20T03:36:54Z（北京时间 2026-12-20 11:36）
-- 标签：并发编程, C/C++, 调试
-- 领域：后端与架构, 可观测性与性能, 编程语言与底层
-- 链接：https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html
-- 原题：Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)
-- 编辑理由：文章深入讲解了在 TMS9995 汇编中实现全双工异步串口的位操作时序、硬件信号路由与 BIOS 绕过技巧，属于有真实细节的底层工程实践。
