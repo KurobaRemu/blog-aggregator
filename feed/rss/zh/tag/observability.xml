@@ -5,9 +5,54 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/observability.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 webhook 和 AI 调试邮件</title>
+      <link>https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai</link>
+      <guid isPermaLink="true">https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai</guid>
+      <pubDate>Mon, 28 Dec 2026 19:12:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统讲解了如何用 webhook 事件构建邮件可观测性，并给出七类邮件丢失原因的排查路径，具备可迁移的工程实践价值。
+原题：Debug email with webhooks and AI</description>
+      <dc:creator>Postmark</dc:creator>
+      <category>可观测性</category>
+      <category>调试</category>
+      <category>事件驱动</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://postmarkapp.com/blog/feed.atom">Postmark</source>
+    </item>
+    <item>
+      <title>判断何时将 Amazon Aurora MySQL-Compatible Edition 切换到 Aurora I/O-Optimized</title>
+      <link>https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了判断是否切换到 Aurora I/O-Optimized 的具体工程方法，包括账单占比、CPU 饱和、二进制日志等排除条件，以及 redo log flush 等待事件和提交延迟等可观测信号，属于有取舍分析的数据库性能与成本实践。
+原题：Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>AI 负载下的追踪与日志：为什么 LLM 可观测性两者都需要</title>
+      <link>https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讨论了 LLM 可观测性中日志、追踪与指标的分工及上下文关联，包含高基数事件、OpenTelemetry 关联和统一数据模型等可迁移的工程实践。
+原题：Tracing vs. Logging for AI Workloads: Why LLM Observability Uses Each</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>可观测性</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
     <item>
       <title>经典机器学习能从你的评测分数中发现什么</title>
       <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>

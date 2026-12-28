@@ -5,9 +5,65 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</title>
+      <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
+      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Why position: sticky Stops Working With overflow-x: hidden</title>
+      <link>https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 17:34:30 GMT</pubDate>
+      <description xml:lang="en">A focused CSS debugging piece that reproduces the sticky-positioning failure, explains the scrollport mechanics behind it, and compares fixes with measured browser results.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>CSS</category>
+      <category>Frontend</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>Cache Event and Command Discovery in Laravel PHP Tests</title>
+      <link>https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains how Laravel&apos;s new test traits cache event and command discovery, with concrete benchmark numbers and clear guidance on when the cache is safe to use.</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Testing</category>
+      <category>Performance</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>Tracing vs. Logging for AI Workloads: Why LLM Observability Uses Each</title>
+      <link>https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A substantive engineering piece on why LLM observability needs both traces and wide structured events, with practical guidance on context, correlation, and unified data models.</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>Observability</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
     <item>
       <title>7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day</title>
       <link>https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss</link>
@@ -164,48 +220,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>VC time travelling in Emacs</title>
-      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
-      <pubDate>Mon, 21 Dec 2026 23:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical walkthrough of using Emacs built-in VC commands for code archaeology, including cross-file history tracking and handling revision-boundary errors.</description>
-      <dc:creator>Chris (kqr)</dc:creator>
-      <category>Debugging</category>
-      <category>Git</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
-    </item>
-    <item>
-      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
-      <description xml:lang="en">It explains the design, training, and verification of hardware-aware speculative-decoding draft trees for edge devices, with concrete throughput measurements and trade-offs on laptops and phones.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>QR scanning, photo effects, and live filters in CameraView v9</title>
-      <link>https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</guid>
-      <pubDate>Mon, 21 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="en">It explains CameraView v9&apos;s camera scenario extension points in depth, covering frame-analysis callbacks, threading and frame-lifetime constraints, native pipeline hooks, and practical QR scanning and image-effect implementation details.</description>
-      <dc:creator>.NET</dc:creator>
-      <category>Android</category>
-      <category>iOS</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
     </item>
   </channel>
 </rss>

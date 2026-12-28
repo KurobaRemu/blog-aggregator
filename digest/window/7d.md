@@ -1,8 +1,116 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-28T09:24:09Z（北京时间 2026-12-28 17:24）
-篇数：92
-snapshot_id：9bc0589a8a4e5765
+生成时间：2026-12-28T23:40:24Z（北京时间 2026-12-29 07:40）
+篇数：85
+snapshot_id：c7f80a9812beda51
+
+## MAGI-2 登陆 vLLM-Omni：开源最大 MoE 扩散模型的首日支持
+- 来源：vLLM（公司团队）
+- 时间：2026-12-28T23:40:24Z（北京时间 2026-12-29 07:40）
+- 标签：AI工程, LLM, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-29-magi2-day0
+- 原题：MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model
+- 编辑理由：文章深入介绍了 482B MoE 扩散模型在 vLLM-Omni 上的并行切分、all-to-all 通信与专家量化精度取舍，并给出实测显存与延迟数据，属于有工程细节的推理系统实践。
+
+## 用 webhook 和 AI 调试邮件
+- 来源：Postmark（公司团队）
+- 时间：2026-12-28T19:12:00Z（北京时间 2026-12-29 03:12）
+- 标签：可观测性, 调试, 事件驱动
+- 领域：后端与架构, 可观测性与性能
+- 链接：https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai
+- 原题：Debug email with webhooks and AI
+- 编辑理由：文章系统讲解了如何用 webhook 事件构建邮件可观测性，并给出七类邮件丢失原因的排查路径，具备可迁移的工程实践价值。
+
+## 深入 WalListener：开源与技术深度解析
+- 来源：ClickHouse（公司团队）
+- 时间：2026-12-28T18:42:51Z（北京时间 2026-12-29 02:42）
+- 标签：PostgreSQL, 数据库, Kubernetes
+- 领域：数据与存储, 基础设施与云原生
+- 链接：https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive
+- 原题：Inside WalListener: Open sourcing and technical deep-dive
+- 编辑理由：文章深入介绍了 WalListener 的 WAL 持久化设计、批处理与 sole-acker 模式切换的延迟/IOPS 取舍，以及在 Kubernetes 上的运行方式，属于有细节的工程架构说明。
+
+## 为什么 overflow-x: hidden 会让 position: sticky 失效
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-28T17:34:30Z（北京时间 2026-12-29 01:34）
+- 标签：CSS, 前端工程, 调试
+- 领域：可观测性与性能, 前端与客户端
+- 链接：https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss
+- 原题：Why position: sticky Stops Working With overflow-x: hidden
+- 编辑理由：文章通过可复现的最小示例、浏览器测量数据和规范解释，深入剖析了 overflow-x: hidden 导致 position: sticky 失效的机制，并给出 clip 等修复方案及取舍，属于有迁移价值的 CSS 调试实践。
+
+## 判断何时将 Amazon Aurora MySQL-Compatible Edition 切换到 Aurora I/O-Optimized
+- 来源：AWS Database Blog（公司团队）
+- 时间：2026-12-28T17:00:33Z（北京时间 2026-12-29 01:00）
+- 标签：数据库, 性能优化, 可观测性
+- 领域：数据与存储, 可观测性与性能
+- 链接：https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/
+- 原题：Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized
+- 编辑理由：文章给出了判断是否切换到 Aurora I/O-Optimized 的具体工程方法，包括账单占比、CPU 饱和、二进制日志等排除条件，以及 redo log flush 等待事件和提交延迟等可观测信号，属于有取舍分析的数据库性能与成本实践。
+
+## 从九小时到一小时：重新思考 Netflix 如何在内容目录上运行机器学习
+- 来源：Netflix TechBlog（公司团队）
+- 时间：2026-12-28T16:47:45Z（北京时间 2026-12-29 00:47）
+- 标签：AI工程, 性能优化, 系统设计
+- 领域：后端与架构, 可观测性与性能, AI 与机器学习
+- 链接：https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4
+- 原题：From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog
+- 编辑理由：文章详细复盘了 Netflix 媒体 ML 流水线从 9 小时缩短到 1 小时的平台重构，包含耗时分解、架构设计与可迁移的工程取舍，属于高质量工程实践。
+
+## 在 RDS for PostgreSQL 升级中保留逻辑复制槽
+- 来源：AWS Database Blog（公司团队）
+- 时间：2026-12-28T16:36:23Z（北京时间 2026-12-29 00:36）
+- 标签：PostgreSQL, 数据库, AWS
+- 领域：数据与存储, 基础设施与云原生
+- 链接：https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/
+- 原题：Keep logical replication slots across RDS for PostgreSQL upgrades
+- 编辑理由：文章详细说明了 PostgreSQL 17 起 pg_upgrade 保留逻辑复制槽的机制，并给出原生逻辑复制与 AWS DMS 两种升级场景的实操步骤和前置条件，属于有工程细节的数据库升级实践。
+
+## 重构 GitHub 的 DNS：构建更简单、更具韧性的技术栈
+- 来源：GitHub Blog（公司团队）
+- 时间：2026-12-28T16:00:00Z（北京时间 2026-12-29 00:00）
+- 标签：系统设计, 网络与协议, SRE
+- 领域：后端与架构, 基础设施与云原生
+- 链接：https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
+- 原题：Re-architecting GitHub’s DNS: Building a simpler, more resilient stack
+- 编辑理由：文章详细讲述了 GitHub 内部 DNS 架构的重构过程，包括组件整合、放弃 zone transfer 的取舍、用 Lightning Stream 复制状态以及用 dnstap 影子流量验证，属于有深入技术细节的架构设计说明。
+
+## 这样允许吗？Model Context Protocol 中的认证与授权
+- 来源：Stack Overflow（公司团队）
+- 时间：2026-12-28T15:00:00Z（北京时间 2026-12-28 23:00）
+- 标签：AI Agent, 安全, 权限与认证
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/
+- 原题：Is that allowed? Authentication and authorization in Model Context Protocol
+- 编辑理由：文章深入讲解 MCP 的认证与授权机制，涵盖 stdio 与 Streamable HTTP 传输、OAuth 2.1 流程及规范版本演进，属于有技术细节的协议安全设计说明。
+
+## Laravel PHP 测试中的缓存事件与命令发现
+- 来源：Laravel（公司团队）
+- 时间：2026-12-28T14:00:00Z（北京时间 2026-12-28 22:00）
+- 标签：测试工程, 性能优化, 软件工程
+- 领域：可观测性与性能, 工程效能与安全
+- 链接：https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- 原题：Cache Event and Command Discovery in Laravel PHP Tests
+- 编辑理由：文章解释了 Laravel 测试中事件与命令发现缓存的实现机制、性能收益及适用边界，包含具体基准数据和取舍建议，属于可迁移的测试性能优化实践。
+
+## 如何编写可安装的 Django App
+- 来源：Real Python（公司团队）
+- 时间：2026-12-28T14:00:00Z（北京时间 2026-12-28 22:00）
+- 标签：Python, 测试工程, 构建与工具链
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/installable-django-app/
+- 原题：How to Write an Installable Django App
+- 编辑理由：文章详细讲解了如何将 Django app 从项目中抽离、独立打包、跨版本测试并发布到 PyPI，包含 pyproject.toml、nox 和 twine 等可迁移的工程实践。
+
+## AI 负载下的追踪与日志：为什么 LLM 可观测性两者都需要
+- 来源：Honeycomb（公司团队）
+- 时间：2026-12-28T14:00:00Z（北京时间 2026-12-28 22:00）
+- 标签：可观测性, LLM, AI工程
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging
+- 原题：Tracing vs. Logging for AI Workloads: Why LLM Observability Uses Each
+- 编辑理由：文章深入讨论了 LLM 可观测性中日志、追踪与指标的分工及上下文关联，包含高基数事件、OpenTelemetry 关联和统一数据模型等可迁移的工程实践。
 
 ## 我早就装了 tmux
 - 来源：Stefano Marinelli（个人博客）
@@ -12,6 +120,15 @@ snapshot_id：9bc0589a8a4e5765
 - 链接：https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/
 - 原题：I Already Had tmux
 - 编辑理由：文章以具体命令和取舍说明如何用 tmux 的 remain-on-exit、capture-pane、pipe-pane 和会话组实现远程构建监控与日志留存，属于可迁移的运维实践经验。
+
+## 从厂商分支到原生插件：深入 vLLM Ascend 的插件架构与演进
+- 来源：vLLM（公司团队）
+- 时间：2026-12-28T00:00:00Z（仅日期，北京时间 2026-12-28）
+- 标签：AI工程, 系统设计, LLM
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin
+- 原题：From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution
+- 编辑理由：文章深入剖析 vLLM Ascend 硬件插件架构的演进，涵盖多进程插件发现、算子与 KV cache 钩子、Day-0 模型支持及升级兼容性等具体工程取舍，具有可迁移的架构设计价值。
 
 ## 如何在 MySQL 中统计已支付订单而不重复计数
 - 来源：SitePoint（公司团队）
@@ -649,183 +766,3 @@ snapshot_id：9bc0589a8a4e5765
 - 链接：https://machinelearning.apple.com/research/co-evolving-generative-retriever
 - 原题：It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning
 - 编辑理由：该论文提出用强化学习协同训练查询侧与物品侧的生成式检索器，并给出两阶段训练流程、反事实边际奖励设计与多基线对比结果，属于有深入技术细节的 AI 工程研究。
-
-## 在 Emacs 中用 VC 进行时间旅行
-- 来源：Chris (kqr)（个人博客）
-- 时间：2026-12-21T23:00:00Z（北京时间 2026-12-22 07:00）
-- 标签：调试, Git, 软件工程
-- 领域：可观测性与性能, 工程效能与安全
-- 链接：https://entropicthoughts.com/time-travelling-with-vc-mode
-- 原题：VC time travelling in Emacs
-- 编辑理由：文章详细讲解了如何用 Emacs 内置 VC 命令进行代码考古，包括跨文件追踪历史、处理版本边界错误等可迁移的调试技巧。
-
-## 碎片笔记：12月21日
-- 来源：Martin Fowler（个人博客）
-- 时间：2026-12-21T20:38:00Z（北京时间 2026-12-22 04:38）
-- 标签：AI工程, AI Agent, 软件工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://martinfowler.com/fragments/2026-12-21.html
-- 原题：Fragments: December 21
-- 编辑理由：文章记录了 Thoughtworks 软件开发生命周期研讨会的多场讨论，涉及 AI Agent 进入生产环境、分布式系统测试、初级工程师培养与代码审查瓶颈等具体工程取舍，具有可迁移的实践经验。
-
-## 逆向工程我们自己的算法，以提供更好的推荐解释
-- 来源：Medium（公司团队）
-- 时间：2026-12-21T19:31:02Z（北京时间 2026-12-22 03:31）
-- 标签：推荐系统, 机器学习, 系统设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4
-- 原题：Reverse Engineering our own algorithm for Better Recommendation Explanations
-- 编辑理由：文章详细说明了推荐系统解释功能的工程实现：如何从关注实体、阅读历史等信号生成候选解释并按显式优先规则排序，同时坦诚讨论黑盒模型解释的局限与取舍，具有可迁移的实践经验。
-
-## LLM 后训练中的极端稀疏监督
-- 来源：Amazon Science（公司团队）
-- 时间：2026-12-21T19:08:37Z（北京时间 2026-12-22 03:08）
-- 标签：LLM, AI工程, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training
-- 原题：Extremely sparse supervision in LLM post-training
-- 编辑理由：文章深入介绍了 LLM 后训练中极端稀疏监督的工程方法，包含实验对比、token 选择策略与显存收益，具有可迁移的技术细节。
-
-## 构建实时广告实体图
-- 来源：Netflix TechBlog（公司团队）
-- 时间：2026-12-21T18:20:37Z（北京时间 2026-12-22 02:20）
-- 标签：分布式系统, 数据工程, 系统设计
-- 领域：后端与架构, 数据与存储
-- 链接：https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4
-- 原题：Building a Real-Time Ads Entity Graph
-- 编辑理由：文章深入介绍了 Netflix 广告实体图的实时构建方案，涵盖事件驱动 CDC 管道、Neptune 图存储选型、最终一致性取舍与容量建模，具有可迁移的工程细节。
-
-## 借助 DFlash2 草稿模型，笔记本和手机上的 LFM3 最高提速 4.5 倍
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-21T18:12:39Z（北京时间 2026-12-22 02:12）
-- 标签：LLM, 性能优化, AI工程
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://huggingface.co/blog/LiquidAI/lfm3-dflash2
-- 原题：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters
-- 编辑理由：文章详细介绍了面向边缘设备的投机解码草稿树设计、训练与验证方法，并给出笔记本和手机上的实测吞吐与取舍分析，具备可迁移的工程细节。
-
-## CameraView v9 中的二维码扫描、照片效果与实时滤镜
-- 来源：.NET（公司团队）
-- 时间：2026-12-21T18:05:00Z（北京时间 2026-12-22 02:05）
-- 标签：Android, iOS, 性能优化
-- 领域：可观测性与性能, 前端与客户端
-- 链接：https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/
-- 原题：QR scanning, photo effects, and live filters in CameraView v9
-- 编辑理由：文章深入介绍了 CameraView v9 的相机场景扩展机制，包括帧分析回调、线程与帧生命周期约束、跨平台原生管线接入，以及二维码扫描与图像效果的工程实现细节，具有可迁移的实践经验。
-
-## 当你的 AI Agent 在验证自己的假设
-- 来源：Stack Overflow（公司团队）
-- 时间：2026-12-21T17:17:53Z（北京时间 2026-12-22 01:17）
-- 标签：AI工程, 测试工程, AI Agent
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/
-- 原题：So Your Agent Is Testing Its Own Assumptions
-- 编辑理由：文章深入剖析了 AI 生成测试与实现同源导致的盲区问题，并给出独立评审代理与需求上下文工程等可迁移的工程实践。
-
-## 从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行 Agent 控制
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-21T17:08:49Z（北京时间 2026-12-22 01:08）
-- 标签：AI Agent, AI工程, LLM
-- 领域：AI 与机器学习
-- 链接：https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
-- 原题：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
-- 编辑理由：文章详细介绍了在 Isaac Sim 与 Jetson Orin Nano 上构建硬件在环的机器人 Agent 控制系统，涵盖仿真、控制器接口、本地 VLM/LLM 推理与闭环反馈，具备可迁移的工程细节。
-
-## 加速 Meta 向后量子密码学的迁移
-- 来源：Engineering at Meta（公司团队）
-- 时间：2026-12-21T17:00:08Z（北京时间 2026-12-22 01:00）
-- 标签：安全, 权限与认证, 平台工程
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/
-- 原题：Accelerating Meta’s Migration to Post-Quantum Cryptography
-- 编辑理由：Meta 详细阐述了后量子密码迁移的工程策略，涵盖混合加密与签名、密码敏捷性、硬件信任锚等长期依赖，以及代码库扫描与迁移任务化工具，具备可迁移的实践经验。
-
-## chmig：迁移那些无法迁移的数据库
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-21T16:10:56Z（北京时间 2026-12-22 00:10）
-- 标签：数据库, PostgreSQL, 数据工程
-- 领域：数据与存储
-- 链接：https://clickhouse.com/blog/chmig-migrating-the-unmigrateable
-- 原题：chmig: Migrating the unmigrateable
-- 编辑理由：文章深入讲解了在缺乏逻辑复制权限的托管 Postgres 环境下，如何用触发器式 CDC 工具完成数据库迁移，包含前置检查、权限与 DDL 约束等可迁移的工程细节。
-
-## 在 Pinterest 构建更具适应性与参与度的广告检索系统
-- 来源：Pinterest（公司团队）
-- 时间：2026-12-21T16:01:02Z（北京时间 2026-12-22 00:01）
-- 标签：推荐系统, 机器学习, AI工程
-- 领域：AI 与机器学习
-- 链接：https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2
-- 原题：Building a More Adaptive and Engaging Ads Retrieval System at Pinterest
-- 编辑理由：文章详细介绍了 Pinterest 广告检索系统的 MoE 架构改造、标签重加权、负反馈损失与 targeting-aware 训练等工程取舍，并给出离线与线上实验数据，具有可迁移的实践经验。
-
-## Specular：面向真实系统的按钮式模型检查
-- 来源：Murat Demirbas（个人博客）
-- 时间：2026-12-21T15:50:17Z（北京时间 2026-12-21 23:50）
-- 标签：AI Agent, 测试工程, 分布式系统
-- 领域：后端与架构, AI 与机器学习, 工程效能与安全
-- 链接：https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html
-- 原题：Specular: Push-Button Model Checking of Real-World Systems
-- 编辑理由：文章深入介绍了用 AI Agent 自动生成 TLA+ 模型并结合轨迹验证与模型检查交叉校验的工程方法，包含抽象层级取舍、误报率数据与真实项目发现，属于有技术细节的 AI 工程与形式化方法实践。
-
-## 为记忆而设计：197 Historias Ilustradas 从书籍到网页
-- 来源：Codrops（公司团队）
-- 时间：2026-12-21T15:49:08Z（北京时间 2026-12-21 23:49）
-- 标签：前端工程, React, Web性能
-- 领域：前端与客户端
-- 链接：https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/
-- 原题：Designing for Memory: 197 Historias Ilustradas, from Book to Web
-- 编辑理由：文章详细介绍了将书籍改编为 WebGL 网站的工程实现，包括 GSAP 时间线编排、图片预加载与 React Three Fiber 场景等具体技术取舍，具有可迁移的前端工程经验。
-
-## 在提出解决方案之前，先确认这是正确的问题：点聚合
-- 来源：Raymond Chen（个人博客）
-- 时间：2026-12-21T15:00:00Z（北京时间 2026-12-21 23:00）
-- 标签：系统设计, 前端工程
-- 领域：后端与架构, 前端与客户端
-- 链接：https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/
-- 原题：Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering
-- 编辑理由：文章通过地图点聚合案例说明先确认问题定义再选方案，指出应按平面投影坐标而非球面大圆距离聚类，具有可迁移的工程判断价值。
-
-## 推出全球速率限制
-- 来源：Cloudflare Blog（公司团队）
-- 时间：2026-12-21T14:00:00Z（北京时间 2026-12-21 22:00）
-- 标签：分布式系统, 安全, 性能优化
-- 领域：后端与架构, 可观测性与性能, 工程效能与安全
-- 链接：https://blog.cloudflare.com/global-rate-limiting/
-- 原题：Introducing global rate limiting
-- 编辑理由：文章深入解释了全球速率限制的分布式计数设计，包括异步聚合、本地兜底与降级策略，属于有取舍分析的工程实践。
-
-## 为你的 Laravel Rust 关注列表加上登录保护（第三部分）
-- 来源：Laravel（公司团队）
-- 时间：2026-12-21T14:00:00Z（北京时间 2026-12-21 22:00）
-- 标签：权限与认证, Rust, 安全
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- 原题：Protect Your Laravel Rust Watchlist with Sign-In (Part 3)
-- 编辑理由：这是一篇 Laravel Rust 框架的实战教程，详细讲解了会话认证、登录限流、路由模型绑定与中间件分组等工程实现细节，具有可迁移的参考价值。
-
-## 用 Python 做 AI 红队测试：用 PyRIT 攻击你的 LLM Agent
-- 来源：Real Python（公司团队）
-- 时间：2026-12-21T14:00:00Z（北京时间 2026-12-21 22:00）
-- 标签：AI工程, LLM, 安全
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://realpython.com/ai-red-teaming/
-- 原题：AI Red Teaming in Python: Attack Your LLM Agent With PyRIT
-- 编辑理由：文章以可运行代码演示用 PyRIT 对 LLM Agent 做红队测试，涵盖提示注入探针、结果评分与加固后复测，具备可迁移的 AI 安全工程实践细节。
-
-## Python 描述符入门
-- 来源：Real Python（公司团队）
-- 时间：2026-12-21T14:00:00Z（北京时间 2026-12-21 22:00）
-- 标签：Python, 编译器与运行时
-- 领域：编程语言与底层
-- 链接：https://realpython.com/python-descriptors/
-- 原题：Python Descriptors: An Introduction
-- 编辑理由：系统讲解 Python 描述符协议、属性查找链与内部实现机制，并给出避免共享状态、使用 __set_name__ 等可迁移的工程实践。
-
-## Postgres 中的地理空间数据
-- 来源：Neon（公司团队）
-- 时间：2026-12-21T12:00:00Z（北京时间 2026-12-21 20:00）
-- 标签：PostgreSQL, 数据库, 性能优化
-- 领域：数据与存储, 可观测性与性能
-- 链接：https://neon.com/blog/geospatial-data-in-postgres
-- 原题：Geospatial Data in Postgres
-- 编辑理由：文章深入讲解 PostGIS 的空间数据建模、SRID 与 geometry/geography 取舍、GiST 索引、TOAST 存储及 Postgres 19 的改进，具备可迁移的工程细节。

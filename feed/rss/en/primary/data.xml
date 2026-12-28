@@ -5,9 +5,51 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Inside WalListener: Open sourcing and technical deep-dive</title>
+      <link>https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</guid>
+      <pubDate>Mon, 28 Dec 2026 18:42:51 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep-dive into WalListener&apos;s WAL persistence design, the latency-versus-IOPS trade-off between batching and sole-acker mode, and its Kubernetes deployment for managed Postgres.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized</title>
+      <link>https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:33 GMT</pubDate>
+      <description xml:lang="en">It provides a concrete, signal-driven method for deciding whether to switch Aurora storage configurations, combining cost thresholds with commit-path wait events and CPU saturation checks to separate storage bottlenecks from compute limits.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Keep logical replication slots across RDS for PostgreSQL upgrades</title>
+      <link>https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:36:23 GMT</pubDate>
+      <description xml:lang="en">It explains how PostgreSQL 17+ preserves logical replication slots during major version upgrades and walks through native replication and AWS DMS scenarios with concrete prerequisites and steps.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>How to Count Paid Orders in MySQL Without Counting Them Twice</title>
       <link>https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/?utm_source=rss</link>
@@ -91,33 +133,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>chmig: Migrating the unmigrateable</title>
-      <link>https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</guid>
-      <pubDate>Mon, 21 Dec 2026 16:10:56 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of migrating off a locked-down managed Postgres using trigger-based CDC, covering preflight checks, permission pitfalls, and DDL constraints.</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>Databases</category>
-      <category>PostgreSQL</category>
-      <category>Data Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Geospatial Data in Postgres</title>
-      <link>https://neon.com/blog/geospatial-data-in-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/geospatial-data-in-postgres</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of PostGIS spatial modeling, GiST indexing, TOAST storage behavior, and the operational improvements in Postgres 19.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

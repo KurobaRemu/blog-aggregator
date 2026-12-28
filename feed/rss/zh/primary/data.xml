@@ -5,9 +5,54 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>深入 WalListener：开源与技术深度解析</title>
+      <link>https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</guid>
+      <pubDate>Mon, 28 Dec 2026 18:42:51 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 WalListener 的 WAL 持久化设计、批处理与 sole-acker 模式切换的延迟/IOPS 取舍，以及在 Kubernetes 上的运行方式，属于有细节的工程架构说明。
+原题：Inside WalListener: Open sourcing and technical deep-dive</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>判断何时将 Amazon Aurora MySQL-Compatible Edition 切换到 Aurora I/O-Optimized</title>
+      <link>https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了判断是否切换到 Aurora I/O-Optimized 的具体工程方法，包括账单占比、CPU 饱和、二进制日志等排除条件，以及 redo log flush 等待事件和提交延迟等可观测信号，属于有取舍分析的数据库性能与成本实践。
+原题：Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>在 RDS for PostgreSQL 升级中保留逻辑复制槽</title>
+      <link>https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:36:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 PostgreSQL 17 起 pg_upgrade 保留逻辑复制槽的机制，并给出原生逻辑复制与 AWS DMS 两种升级场景的实操步骤和前置条件，属于有工程细节的数据库升级实践。
+原题：Keep logical replication slots across RDS for PostgreSQL upgrades</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>如何在 MySQL 中统计已支付订单而不重复计数</title>
       <link>https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/?utm_source=rss</link>
@@ -97,35 +142,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>chmig：迁移那些无法迁移的数据库</title>
-      <link>https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/chmig-migrating-the-unmigrateable</guid>
-      <pubDate>Mon, 21 Dec 2026 16:10:56 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了在缺乏逻辑复制权限的托管 Postgres 环境下，如何用触发器式 CDC 工具完成数据库迁移，包含前置检查、权限与 DDL 约束等可迁移的工程细节。
-原题：chmig: Migrating the unmigrateable</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>数据库</category>
-      <category>PostgreSQL</category>
-      <category>数据工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>Postgres 中的地理空间数据</title>
-      <link>https://neon.com/blog/geospatial-data-in-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/geospatial-data-in-postgres</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解 PostGIS 的空间数据建模、SRID 与 geometry/geography 取舍、GiST 索引、TOAST 存储及 Postgres 19 的改进，具备可迁移的工程细节。
-原题：Geospatial Data in Postgres</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

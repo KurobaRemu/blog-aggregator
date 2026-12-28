@@ -5,9 +5,51 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Inside WalListener: Open sourcing and technical deep-dive</title>
+      <link>https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</guid>
+      <pubDate>Mon, 28 Dec 2026 18:42:51 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep-dive into WalListener&apos;s WAL persistence design, the latency-versus-IOPS trade-off between batching and sole-acker mode, and its Kubernetes deployment for managed Postgres.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>Keep logical replication slots across RDS for PostgreSQL upgrades</title>
+      <link>https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:36:23 GMT</pubDate>
+      <description xml:lang="en">It explains how PostgreSQL 17+ preserves logical replication slots during major version upgrades and walks through native replication and AWS DMS scenarios with concrete prerequisites and steps.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <guid isPermaLink="true">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of GitHub&apos;s internal DNS re-architecture, covering component consolidation, the trade-offs of abandoning zone transfers, state replication with Lightning Stream, and safe validation via dnstap shadow traffic.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>System Design</category>
+      <category>Networking</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
     <item>
       <title>I Already Had tmux</title>
       <link>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</link>
@@ -210,20 +252,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>Accelerating Meta’s Migration to Post-Quantum Cryptography</title>
-      <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</guid>
-      <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
-      <description xml:lang="en">Meta&apos;s post-quantum cryptography migration plan offers concrete engineering detail on hybrid encryption and signatures, crypto agility, long-lived hardware trust anchors, and tooling that turns codebase scans into migration tasks.</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>Security</category>
-      <category>Auth &amp; Access</category>
-      <category>Platform Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
     </item>
   </channel>
 </rss>

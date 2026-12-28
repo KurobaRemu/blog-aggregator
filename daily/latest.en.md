@@ -1,14 +1,70 @@
-# Engineering Blogs · Daily · 2026-12-28
+# Engineering Blogs · Daily · 2026-12-29
 
-Generated: 2026-12-28T09:24:09Z (Asia/Shanghai 2026-12-28 17:24)
-Count: 1
-snapshot_id: 5c81064a25e31e08
+Generated: 2026-12-28T23:40:24Z (Asia/Shanghai 2026-12-29 07:40)
+Count: 8
+snapshot_id: 2e351748e7a53628
 Editor notes are in English.
 
-## I Already Had tmux
-- Source: Stefano Marinelli (Indie)
-- Time: 2026-12-28T08:15:00Z (Asia/Shanghai 2026-12-28 16:15)
-- Tags: Linux, Debugging
-- Domains: Infra & Cloud Native, Observability & Perf
-- Link: https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/
-- Editor note: A practical, command-level walkthrough of using tmux remain-on-exit, capture-pane, pipe-pane, and session groups to monitor remote builds and preserve output, with clear caveats about what tmux does not guarantee.
+## MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model
+- Source: vLLM (Teams)
+- Time: 2026-12-28T23:40:24Z (Asia/Shanghai 2026-12-29 07:40)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-29-magi2-day0
+- Editor note: A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.
+
+## Debug email with webhooks and AI
+- Source: Postmark (Teams)
+- Time: 2026-12-28T19:12:00Z (Asia/Shanghai 2026-12-29 03:12)
+- Tags: Observability, Debugging, Event-Driven
+- Domains: Backend & Architecture, Observability & Perf
+- Link: https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai
+- Editor note: It explains how to build email observability from webhook events and walks through seven root causes for missing email, offering practical, transferable debugging guidance.
+
+## Inside WalListener: Open sourcing and technical deep-dive
+- Source: ClickHouse (Teams)
+- Time: 2026-12-28T18:42:51Z (Asia/Shanghai 2026-12-29 02:42)
+- Tags: PostgreSQL, Databases, Kubernetes
+- Domains: Data & Storage, Infra & Cloud Native
+- Link: https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive
+- Editor note: A detailed engineering deep-dive into WalListener's WAL persistence design, the latency-versus-IOPS trade-off between batching and sole-acker mode, and its Kubernetes deployment for managed Postgres.
+
+## Why position: sticky Stops Working With overflow-x: hidden
+- Source: SitePoint (Teams)
+- Time: 2026-12-28T17:34:30Z (Asia/Shanghai 2026-12-29 01:34)
+- Tags: CSS, Frontend, Debugging
+- Domains: Observability & Perf, Frontend & Mobile
+- Link: https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss
+- Editor note: A focused CSS debugging piece that reproduces the sticky-positioning failure, explains the scrollport mechanics behind it, and compares fixes with measured browser results.
+
+## Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized
+- Source: AWS Database Blog (Teams)
+- Time: 2026-12-28T17:00:33Z (Asia/Shanghai 2026-12-29 01:00)
+- Tags: Databases, Performance, Observability
+- Domains: Data & Storage, Observability & Perf
+- Link: https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/
+- Editor note: It provides a concrete, signal-driven method for deciding whether to switch Aurora storage configurations, combining cost thresholds with commit-path wait events and CPU saturation checks to separate storage bottlenecks from compute limits.
+
+## From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog
+- Source: Netflix TechBlog (Teams)
+- Time: 2026-12-28T16:47:45Z (Asia/Shanghai 2026-12-29 00:47)
+- Tags: AI Engineering, Performance, System Design
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4
+- Editor note: A detailed engineering case study of rebuilding Netflix's media ML pipeline, showing how profiling revealed that most latency was waiting rather than compute and how the platform was redesigned around skipping redundant work and isolated testing.
+
+## Keep logical replication slots across RDS for PostgreSQL upgrades
+- Source: AWS Database Blog (Teams)
+- Time: 2026-12-28T16:36:23Z (Asia/Shanghai 2026-12-29 00:36)
+- Tags: PostgreSQL, Databases, AWS
+- Domains: Data & Storage, Infra & Cloud Native
+- Link: https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/
+- Editor note: It explains how PostgreSQL 17+ preserves logical replication slots during major version upgrades and walks through native replication and AWS DMS scenarios with concrete prerequisites and steps.
+
+## Re-architecting GitHub’s DNS: Building a simpler, more resilient stack
+- Source: GitHub Blog (Teams)
+- Time: 2026-12-28T16:00:00Z (Asia/Shanghai 2026-12-29 00:00)
+- Tags: System Design, Networking, SRE
+- Domains: Backend & Architecture, Infra & Cloud Native
+- Link: https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
+- Editor note: A detailed engineering account of GitHub's internal DNS re-architecture, covering component consolidation, the trade-offs of abandoning zone transfers, state replication with Lightning Stream, and safe validation via dnstap shadow traffic.

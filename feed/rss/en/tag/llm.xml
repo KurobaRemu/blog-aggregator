@@ -5,9 +5,51 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</title>
+      <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
+      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Tracing vs. Logging for AI Workloads: Why LLM Observability Uses Each</title>
+      <link>https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging</link>
+      <guid isPermaLink="true">https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A substantive engineering piece on why LLM observability needs both traces and wide structured events, with practical guidance on context, correlation, and unified data models.</description>
+      <dc:creator>Honeycomb</dc:creator>
+      <category>Observability</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>From Vendor Forks to Native Plugins: Inside vLLM Ascend&apos;s Plugin Architecture and Evolution</title>
+      <link>https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of vLLM Ascend&apos;s out-of-tree plugin architecture, covering multi-process plugin discovery, operator and KV cache hooks, Day-0 model support, and upgrade compatibility trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>MCP vs API Calls: Which Should You Use for Python LLM Apps?</title>
       <link>https://realpython.com/mcp-vs-api/</link>
@@ -182,60 +224,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
-    </item>
-    <item>
-      <title>Extremely sparse supervision in LLM post-training</title>
-      <link>https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training</link>
-      <guid isPermaLink="true">https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training</guid>
-      <pubDate>Mon, 21 Dec 2026 19:08:37 GMT</pubDate>
-      <description xml:lang="en">A detailed technical account of extremely sparse gradient supervision in LLM post-training, covering token-selection strategies, experimental comparisons, and memory savings.</description>
-      <dc:creator>Amazon Science</dc:creator>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.amazon.science/index.rss">Amazon Science</source>
-    </item>
-    <item>
-      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
-      <description xml:lang="en">It explains the design, training, and verification of hardware-aware speculative-decoding draft trees for edge devices, with concrete throughput measurements and trade-offs on laptops and phones.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
-      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
-      <pubDate>Mon, 21 Dec 2026 17:08:49 GMT</pubDate>
-      <description xml:lang="en">It walks through a hardware-in-the-loop robotics agent setup with Isaac Sim, Jetson Orin Nano, and local VLM/LLM inference, offering concrete integration and control-loop details.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>AI Red Teaming in Python: Attack Your LLM Agent With PyRIT</title>
-      <link>https://realpython.com/ai-red-teaming/</link>
-      <guid isPermaLink="true">https://realpython.com/ai-red-teaming/</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on walkthrough of red-teaming an LLM agent with PyRIT, covering prompt-injection probes, scoring, and re-testing after hardening.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

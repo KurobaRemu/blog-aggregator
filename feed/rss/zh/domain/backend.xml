@@ -5,9 +5,70 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 webhook 和 AI 调试邮件</title>
+      <link>https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai</link>
+      <guid isPermaLink="true">https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai</guid>
+      <pubDate>Mon, 28 Dec 2026 19:12:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统讲解了如何用 webhook 事件构建邮件可观测性，并给出七类邮件丢失原因的排查路径，具备可迁移的工程实践价值。
+原题：Debug email with webhooks and AI</description>
+      <dc:creator>Postmark</dc:creator>
+      <category>可观测性</category>
+      <category>调试</category>
+      <category>事件驱动</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://postmarkapp.com/blog/feed.atom">Postmark</source>
+    </item>
+    <item>
+      <title>从九小时到一小时：重新思考 Netflix 如何在内容目录上运行机器学习</title>
+      <link>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 28 Dec 2026 16:47:45 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了 Netflix 媒体 ML 流水线从 9 小时缩短到 1 小时的平台重构，包含耗时分解、架构设计与可迁移的工程取舍，属于高质量工程实践。
+原题：From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>重构 GitHub 的 DNS：构建更简单、更具韧性的技术栈</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <guid isPermaLink="true">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了 GitHub 内部 DNS 架构的重构过程，包括组件整合、放弃 zone transfer 的取舍、用 Lightning Stream 复制状态以及用 dnstap 影子流量验证，属于有深入技术细节的架构设计说明。
+原题：Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>系统设计</category>
+      <category>网络与协议</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>从厂商分支到原生插件：深入 vLLM Ascend 的插件架构与演进</title>
+      <link>https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析 vLLM Ascend 硬件插件架构的演进，涵盖多进程插件发现、算子与 KV cache 钩子、Day-0 模型支持及升级兼容性等具体工程取舍，具有可迁移的架构设计价值。
+原题：From Vendor Forks to Native Plugins: Inside vLLM Ascend&apos;s Plugin Architecture and Evolution</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>系统设计</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>MCP 与 API 调用：Python LLM 应用该选哪个？</title>
       <link>https://realpython.com/mcp-vs-api/</link>
@@ -204,82 +265,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-    </item>
-    <item>
-      <title>逆向工程我们自己的算法，以提供更好的推荐解释</title>
-      <link>https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4</link>
-      <guid isPermaLink="true">https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4</guid>
-      <pubDate>Mon, 21 Dec 2026 19:31:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细说明了推荐系统解释功能的工程实现：如何从关注实体、阅读历史等信号生成候选解释并按显式优先规则排序，同时坦诚讨论黑盒模型解释的局限与取舍，具有可迁移的实践经验。
-原题：Reverse Engineering our own algorithm for Better Recommendation Explanations</description>
-      <dc:creator>Medium</dc:creator>
-      <category>推荐系统</category>
-      <category>机器学习</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://medium.engineering/feed">Medium</source>
-    </item>
-    <item>
-      <title>构建实时广告实体图</title>
-      <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Mon, 21 Dec 2026 18:20:37 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Netflix 广告实体图的实时构建方案，涵盖事件驱动 CDC 管道、Neptune 图存储选型、最终一致性取舍与容量建模，具有可迁移的工程细节。
-原题：Building a Real-Time Ads Entity Graph</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>分布式系统</category>
-      <category>数据工程</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>Specular：面向真实系统的按钮式模型检查</title>
-      <link>https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</link>
-      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html</guid>
-      <pubDate>Mon, 21 Dec 2026 15:50:17 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了用 AI Agent 自动生成 TLA+ 模型并结合轨迹验证与模型检查交叉校验的工程方法，包含抽象层级取舍、误报率数据与真实项目发现，属于有技术细节的 AI 工程与形式化方法实践。
-原题：Specular: Push-Button Model Checking of Real-World Systems</description>
-      <dc:creator>Murat Demirbas</dc:creator>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category>分布式系统</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
-    </item>
-    <item>
-      <title>在提出解决方案之前，先确认这是正确的问题：点聚合</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章通过地图点聚合案例说明先确认问题定义再选方案，指出应按平面投影坐标而非球面大圆距离聚类，具有可迁移的工程判断价值。
-原题：Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>系统设计</category>
-      <category>前端工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
-    </item>
-    <item>
-      <title>推出全球速率限制</title>
-      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了全球速率限制的分布式计数设计，包括异步聚合、本地兜底与降级策略，属于有取舍分析的工程实践。
-原题：Introducing global rate limiting</description>
-      <dc:creator>Cloudflare Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>安全</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,39 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 webhook 和 AI 调试邮件</title>
+      <link>https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai</link>
+      <guid isPermaLink="true">https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai</guid>
+      <pubDate>Mon, 28 Dec 2026 19:12:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章系统讲解了如何用 webhook 事件构建邮件可观测性，并给出七类邮件丢失原因的排查路径，具备可迁移的工程实践价值。
+原题：Debug email with webhooks and AI</description>
+      <dc:creator>Postmark</dc:creator>
+      <category>可观测性</category>
+      <category>调试</category>
+      <category>事件驱动</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://postmarkapp.com/blog/feed.atom">Postmark</source>
+    </item>
+    <item>
+      <title>为什么 overflow-x: hidden 会让 position: sticky 失效</title>
+      <link>https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 17:34:30 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过可复现的最小示例、浏览器测量数据和规范解释，深入剖析了 overflow-x: hidden 导致 position: sticky 失效的机制，并给出 clip 等修复方案及取舍，属于有迁移价值的 CSS 调试实践。
+原题：Why position: sticky Stops Working With overflow-x: hidden</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>CSS</category>
+      <category>前端工程</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
     <item>
       <title>我早就装了 tmux</title>
       <link>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</link>
@@ -114,21 +144,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>在 Emacs 中用 VC 进行时间旅行</title>
-      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
-      <pubDate>Mon, 21 Dec 2026 23:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细讲解了如何用 Emacs 内置 VC 命令进行代码考古，包括跨文件追踪历史、处理版本边界错误等可迁移的调试技巧。
-原题：VC time travelling in Emacs</description>
-      <dc:creator>Chris (kqr)</dc:creator>
-      <category>调试</category>
-      <category>Git</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://entropicthoughts.com/feed.xml">Chris (kqr)</source>
     </item>
   </channel>
 </rss>

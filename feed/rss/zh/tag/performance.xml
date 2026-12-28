@@ -5,9 +5,70 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MAGI-2 登陆 vLLM-Omni：开源最大 MoE 扩散模型的首日支持</title>
+      <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
+      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 482B MoE 扩散模型在 vLLM-Omni 上的并行切分、all-to-all 通信与专家量化精度取舍，并给出实测显存与延迟数据，属于有工程细节的推理系统实践。
+原题：MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>判断何时将 Amazon Aurora MySQL-Compatible Edition 切换到 Aurora I/O-Optimized</title>
+      <link>https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:33 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了判断是否切换到 Aurora I/O-Optimized 的具体工程方法，包括账单占比、CPU 饱和、二进制日志等排除条件，以及 redo log flush 等待事件和提交延迟等可观测信号，属于有取舍分析的数据库性能与成本实践。
+原题：Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>数据库</category>
+      <category>性能优化</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>从九小时到一小时：重新思考 Netflix 如何在内容目录上运行机器学习</title>
+      <link>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 28 Dec 2026 16:47:45 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细复盘了 Netflix 媒体 ML 流水线从 9 小时缩短到 1 小时的平台重构，包含耗时分解、架构设计与可迁移的工程取舍，属于高质量工程实践。
+原题：From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Laravel PHP 测试中的缓存事件与命令发现</title>
+      <link>https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章解释了 Laravel 测试中事件与命令发现缓存的实现机制、性能收益及适用边界，包含具体基准数据和取舍建议，属于可迁移的测试性能优化实践。
+原题：Cache Event and Command Discovery in Laravel PHP Tests</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>测试工程</category>
+      <category>性能优化</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
     <item>
       <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
       <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
@@ -162,67 +223,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>借助 DFlash2 草稿模型，笔记本和手机上的 LFM3 最高提速 4.5 倍</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了面向边缘设备的投机解码草稿树设计、训练与验证方法，并给出笔记本和手机上的实测吞吐与取舍分析，具备可迁移的工程细节。
-原题：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>CameraView v9 中的二维码扫描、照片效果与实时滤镜</title>
-      <link>https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</guid>
-      <pubDate>Mon, 21 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 CameraView v9 的相机场景扩展机制，包括帧分析回调、线程与帧生命周期约束、跨平台原生管线接入，以及二维码扫描与图像效果的工程实现细节，具有可迁移的实践经验。
-原题：QR scanning, photo effects, and live filters in CameraView v9</description>
-      <dc:creator>.NET</dc:creator>
-      <category>Android</category>
-      <category>iOS</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
-    </item>
-    <item>
-      <title>推出全球速率限制</title>
-      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入解释了全球速率限制的分布式计数设计，包括异步聚合、本地兜底与降级策略，属于有取舍分析的工程实践。
-原题：Introducing global rate limiting</description>
-      <dc:creator>Cloudflare Blog</dc:creator>
-      <category>分布式系统</category>
-      <category>安全</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
-    </item>
-    <item>
-      <title>Postgres 中的地理空间数据</title>
-      <link>https://neon.com/blog/geospatial-data-in-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/geospatial-data-in-postgres</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解 PostGIS 的空间数据建模、SRID 与 geometry/geography 取舍、GiST 索引、TOAST 存储及 Postgres 19 的改进，具备可迁移的工程细节。
-原题：Geospatial Data in Postgres</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>数据库</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

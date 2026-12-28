@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/aws.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>在 RDS for PostgreSQL 升级中保留逻辑复制槽</title>
+      <link>https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:36:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 PostgreSQL 17 起 pg_upgrade 保留逻辑复制槽的机制，并给出原生逻辑复制与 AWS DMS 两种升级场景的实操步骤和前置条件，属于有工程细节的数据库升级实践。
+原题：Keep logical replication slots across RDS for PostgreSQL upgrades</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
     <item>
       <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
       <link>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</link>

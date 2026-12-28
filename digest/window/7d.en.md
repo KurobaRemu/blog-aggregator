@@ -1,9 +1,105 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-28T09:24:09Z (Asia/Shanghai 2026-12-28 17:24)
-Count: 92
-snapshot_id: 9bc0589a8a4e5765
+Generated: 2026-12-28T23:40:24Z (Asia/Shanghai 2026-12-29 07:40)
+Count: 85
+snapshot_id: c7f80a9812beda51
 Editor notes are in English.
+
+## MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model
+- Source: vLLM (Teams)
+- Time: 2026-12-28T23:40:24Z (Asia/Shanghai 2026-12-29 07:40)
+- Tags: AI Engineering, LLM, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-29-magi2-day0
+- Editor note: A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.
+
+## Debug email with webhooks and AI
+- Source: Postmark (Teams)
+- Time: 2026-12-28T19:12:00Z (Asia/Shanghai 2026-12-29 03:12)
+- Tags: Observability, Debugging, Event-Driven
+- Domains: Backend & Architecture, Observability & Perf
+- Link: https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai
+- Editor note: It explains how to build email observability from webhook events and walks through seven root causes for missing email, offering practical, transferable debugging guidance.
+
+## Inside WalListener: Open sourcing and technical deep-dive
+- Source: ClickHouse (Teams)
+- Time: 2026-12-28T18:42:51Z (Asia/Shanghai 2026-12-29 02:42)
+- Tags: PostgreSQL, Databases, Kubernetes
+- Domains: Data & Storage, Infra & Cloud Native
+- Link: https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive
+- Editor note: A detailed engineering deep-dive into WalListener's WAL persistence design, the latency-versus-IOPS trade-off between batching and sole-acker mode, and its Kubernetes deployment for managed Postgres.
+
+## Why position: sticky Stops Working With overflow-x: hidden
+- Source: SitePoint (Teams)
+- Time: 2026-12-28T17:34:30Z (Asia/Shanghai 2026-12-29 01:34)
+- Tags: CSS, Frontend, Debugging
+- Domains: Observability & Perf, Frontend & Mobile
+- Link: https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss
+- Editor note: A focused CSS debugging piece that reproduces the sticky-positioning failure, explains the scrollport mechanics behind it, and compares fixes with measured browser results.
+
+## Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized
+- Source: AWS Database Blog (Teams)
+- Time: 2026-12-28T17:00:33Z (Asia/Shanghai 2026-12-29 01:00)
+- Tags: Databases, Performance, Observability
+- Domains: Data & Storage, Observability & Perf
+- Link: https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/
+- Editor note: It provides a concrete, signal-driven method for deciding whether to switch Aurora storage configurations, combining cost thresholds with commit-path wait events and CPU saturation checks to separate storage bottlenecks from compute limits.
+
+## From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog
+- Source: Netflix TechBlog (Teams)
+- Time: 2026-12-28T16:47:45Z (Asia/Shanghai 2026-12-29 00:47)
+- Tags: AI Engineering, Performance, System Design
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4
+- Editor note: A detailed engineering case study of rebuilding Netflix's media ML pipeline, showing how profiling revealed that most latency was waiting rather than compute and how the platform was redesigned around skipping redundant work and isolated testing.
+
+## Keep logical replication slots across RDS for PostgreSQL upgrades
+- Source: AWS Database Blog (Teams)
+- Time: 2026-12-28T16:36:23Z (Asia/Shanghai 2026-12-29 00:36)
+- Tags: PostgreSQL, Databases, AWS
+- Domains: Data & Storage, Infra & Cloud Native
+- Link: https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/
+- Editor note: It explains how PostgreSQL 17+ preserves logical replication slots during major version upgrades and walks through native replication and AWS DMS scenarios with concrete prerequisites and steps.
+
+## Re-architecting GitHub’s DNS: Building a simpler, more resilient stack
+- Source: GitHub Blog (Teams)
+- Time: 2026-12-28T16:00:00Z (Asia/Shanghai 2026-12-29 00:00)
+- Tags: System Design, Networking, SRE
+- Domains: Backend & Architecture, Infra & Cloud Native
+- Link: https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
+- Editor note: A detailed engineering account of GitHub's internal DNS re-architecture, covering component consolidation, the trade-offs of abandoning zone transfers, state replication with Lightning Stream, and safe validation via dnstap shadow traffic.
+
+## Is that allowed? Authentication and authorization in Model Context Protocol
+- Source: Stack Overflow (Teams)
+- Time: 2026-12-28T15:00:00Z (Asia/Shanghai 2026-12-28 23:00)
+- Tags: AI Agent, Security, Auth & Access
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/
+- Editor note: A detailed technical walkthrough of authentication and authorization in the Model Context Protocol, covering stdio and Streamable HTTP transports, the OAuth 2.1 flow, and how the spec has evolved across versions.
+
+## Cache Event and Command Discovery in Laravel PHP Tests
+- Source: Laravel (Teams)
+- Time: 2026-12-28T14:00:00Z (Asia/Shanghai 2026-12-28 22:00)
+- Tags: Testing, Performance, Software Engineering
+- Domains: Observability & Perf, Eng & Security
+- Link: https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
+- Editor note: It explains how Laravel's new test traits cache event and command discovery, with concrete benchmark numbers and clear guidance on when the cache is safe to use.
+
+## How to Write an Installable Django App
+- Source: Real Python (Teams)
+- Time: 2026-12-28T14:00:00Z (Asia/Shanghai 2026-12-28 22:00)
+- Tags: Python, Testing, Build & Tooling
+- Domains: Languages & Systems, Eng & Security
+- Link: https://realpython.com/installable-django-app/
+- Editor note: A detailed walkthrough of extracting a Django app from a project, packaging it with pyproject.toml, testing across Python and Django versions with nox, and publishing to PyPI.
+
+## Tracing vs. Logging for AI Workloads: Why LLM Observability Uses Each
+- Source: Honeycomb (Teams)
+- Time: 2026-12-28T14:00:00Z (Asia/Shanghai 2026-12-28 22:00)
+- Tags: Observability, LLM, AI Engineering
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging
+- Editor note: A substantive engineering piece on why LLM observability needs both traces and wide structured events, with practical guidance on context, correlation, and unified data models.
 
 ## I Already Had tmux
 - Source: Stefano Marinelli (Indie)
@@ -12,6 +108,14 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, Observability & Perf
 - Link: https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/
 - Editor note: A practical, command-level walkthrough of using tmux remain-on-exit, capture-pane, pipe-pane, and session groups to monitor remote builds and preserve output, with clear caveats about what tmux does not guarantee.
+
+## From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution
+- Source: vLLM (Teams)
+- Time: 2026-12-28T00:00:00Z (date only, Asia/Shanghai 2026-12-28)
+- Tags: AI Engineering, System Design, LLM
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin
+- Editor note: A detailed engineering account of vLLM Ascend's out-of-tree plugin architecture, covering multi-process plugin discovery, operator and KV cache hooks, Day-0 model support, and upgrade compatibility trade-offs.
 
 ## How to Count Paid Orders in MySQL Without Counting Them Twice
 - Source: SitePoint (Teams)
@@ -581,163 +685,3 @@ Editor notes are in English.
 - Domains: Data & Storage, AI & Machine Learning
 - Link: https://machinelearning.apple.com/research/co-evolving-generative-retriever
 - Editor note: This paper presents a co-evolving reinforcement learning framework for generative retrieval, with a two-stage training pipeline, a counterfactual marginal reward for the item side, and detailed comparisons against sparse, dense, and generative baselines.
-
-## VC time travelling in Emacs
-- Source: Chris (kqr) (Indie)
-- Time: 2026-12-21T23:00:00Z (Asia/Shanghai 2026-12-22 07:00)
-- Tags: Debugging, Git, Software Engineering
-- Domains: Observability & Perf, Eng & Security
-- Link: https://entropicthoughts.com/time-travelling-with-vc-mode
-- Editor note: A practical walkthrough of using Emacs built-in VC commands for code archaeology, including cross-file history tracking and handling revision-boundary errors.
-
-## Fragments: December 21
-- Source: Martin Fowler (Indie)
-- Time: 2026-12-21T20:38:00Z (Asia/Shanghai 2026-12-22 04:38)
-- Tags: AI Engineering, AI Agent, Software Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://martinfowler.com/fragments/2026-12-21.html
-- Editor note: Field notes from a Thoughtworks retreat capture concrete engineering trade-offs around agent-built software in production, deterministic test environments for distributed systems, and how AI agents reshape hiring and code review.
-
-## Reverse Engineering our own algorithm for Better Recommendation Explanations
-- Source: Medium (Teams)
-- Time: 2026-12-21T19:31:02Z (Asia/Shanghai 2026-12-22 03:31)
-- Tags: Recommendations, Machine Learning, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4
-- Editor note: It details the engineering design of a recommendation explanation pipeline—generating candidate reasons from followed entities and reading history, ranking them by explicitness, and acknowledging the limits of explaining black-box models—offering transferable practical lessons.
-
-## Extremely sparse supervision in LLM post-training
-- Source: Amazon Science (Teams)
-- Time: 2026-12-21T19:08:37Z (Asia/Shanghai 2026-12-22 03:08)
-- Tags: LLM, AI Engineering, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training
-- Editor note: A detailed technical account of extremely sparse gradient supervision in LLM post-training, covering token-selection strategies, experimental comparisons, and memory savings.
-
-## Building a Real-Time Ads Entity Graph
-- Source: Netflix TechBlog (Teams)
-- Time: 2026-12-21T18:20:37Z (Asia/Shanghai 2026-12-22 02:20)
-- Tags: Distributed Systems, Data Engineering, System Design
-- Domains: Backend & Architecture, Data & Storage
-- Link: https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4
-- Editor note: A detailed engineering account of building a real-time entity graph with an event-driven CDC pipeline, Neptune storage trade-offs, eventual consistency, and capacity modeling.
-
-## Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters
-- Source: Hugging Face (Teams)
-- Time: 2026-12-21T18:12:39Z (Asia/Shanghai 2026-12-22 02:12)
-- Tags: LLM, Performance, AI Engineering
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://huggingface.co/blog/LiquidAI/lfm3-dflash2
-- Editor note: It explains the design, training, and verification of hardware-aware speculative-decoding draft trees for edge devices, with concrete throughput measurements and trade-offs on laptops and phones.
-
-## QR scanning, photo effects, and live filters in CameraView v9
-- Source: .NET (Teams)
-- Time: 2026-12-21T18:05:00Z (Asia/Shanghai 2026-12-22 02:05)
-- Tags: Android, iOS, Performance
-- Domains: Observability & Perf, Frontend & Mobile
-- Link: https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/
-- Editor note: It explains CameraView v9's camera scenario extension points in depth, covering frame-analysis callbacks, threading and frame-lifetime constraints, native pipeline hooks, and practical QR scanning and image-effect implementation details.
-
-## So Your Agent Is Testing Its Own Assumptions
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-21T17:17:53Z (Asia/Shanghai 2026-12-22 01:17)
-- Tags: AI Engineering, Testing, AI Agent
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/
-- Editor note: A substantive engineering piece on why AI-generated tests inherit the same blind spots as the code they test, with concrete failure cases and a critic-agent mitigation pattern.
-
-## From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
-- Source: Hugging Face (Teams)
-- Time: 2026-12-21T17:08:49Z (Asia/Shanghai 2026-12-22 01:08)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
-- Editor note: It walks through a hardware-in-the-loop robotics agent setup with Isaac Sim, Jetson Orin Nano, and local VLM/LLM inference, offering concrete integration and control-loop details.
-
-## Accelerating Meta’s Migration to Post-Quantum Cryptography
-- Source: Engineering at Meta (Teams)
-- Time: 2026-12-21T17:00:08Z (Asia/Shanghai 2026-12-22 01:00)
-- Tags: Security, Auth & Access, Platform Engineering
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/
-- Editor note: Meta's post-quantum cryptography migration plan offers concrete engineering detail on hybrid encryption and signatures, crypto agility, long-lived hardware trust anchors, and tooling that turns codebase scans into migration tasks.
-
-## chmig: Migrating the unmigrateable
-- Source: ClickHouse (Teams)
-- Time: 2026-12-21T16:10:56Z (Asia/Shanghai 2026-12-22 00:10)
-- Tags: Databases, PostgreSQL, Data Engineering
-- Domains: Data & Storage
-- Link: https://clickhouse.com/blog/chmig-migrating-the-unmigrateable
-- Editor note: A detailed engineering account of migrating off a locked-down managed Postgres using trigger-based CDC, covering preflight checks, permission pitfalls, and DDL constraints.
-
-## Building a More Adaptive and Engaging Ads Retrieval System at Pinterest
-- Source: Pinterest (Teams)
-- Time: 2026-12-21T16:01:02Z (Asia/Shanghai 2026-12-22 00:01)
-- Tags: Recommendations, Machine Learning, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2
-- Editor note: A detailed engineering account of redesigning Pinterest's ads retrieval system with MoE, duration-weighted labels, negative-action loss, and targeting-aware training, backed by offline and online experiment results.
-
-## Specular: Push-Button Model Checking of Real-World Systems
-- Source: Murat Demirbas (Indie)
-- Time: 2026-12-21T15:50:17Z (Asia/Shanghai 2026-12-21 23:50)
-- Tags: AI Agent, Testing, Distributed Systems
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html
-- Editor note: It presents a concrete agentic model-checking workflow with cross-validation between code traces and TLA+ models, including abstraction trade-offs, false-positive measurements, and results across real open-source systems.
-
-## Designing for Memory: 197 Historias Ilustradas, from Book to Web
-- Source: Codrops (Teams)
-- Time: 2026-12-21T15:49:08Z (Asia/Shanghai 2026-12-21 23:49)
-- Tags: Frontend, React, Web Performance
-- Domains: Frontend & Mobile
-- Link: https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/
-- Editor note: A detailed front-end engineering case study on building a WebGL site, covering GSAP timeline orchestration, image preloading, and React Three Fiber scene work with transferable implementation insights.
-
-## Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering
-- Source: Raymond Chen (Indie)
-- Time: 2026-12-21T15:00:00Z (Asia/Shanghai 2026-12-21 23:00)
-- Tags: System Design, Frontend
-- Domains: Backend & Architecture, Frontend & Mobile
-- Link: https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/
-- Editor note: A concise engineering lesson on validating the problem definition first, showing why map clustering should use projected flat coordinates rather than spherical great-circle distances.
-
-## Introducing global rate limiting
-- Source: Cloudflare Blog (Teams)
-- Time: 2026-12-21T14:00:00Z (Asia/Shanghai 2026-12-21 22:00)
-- Tags: Distributed Systems, Security, Performance
-- Domains: Backend & Architecture, Observability & Perf, Eng & Security
-- Link: https://blog.cloudflare.com/global-rate-limiting/
-- Editor note: It explains the distributed counting design behind global rate limiting, including asynchronous aggregation, local fallback enforcement, and graceful degradation, making it a substantive engineering trade-off discussion.
-
-## Protect Your Laravel Rust Watchlist with Sign-In (Part 3)
-- Source: Laravel (Teams)
-- Time: 2026-12-21T14:00:00Z (Asia/Shanghai 2026-12-21 22:00)
-- Tags: Auth & Access, Rust, Security
-- Domains: Languages & Systems, Eng & Security
-- Link: https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- Editor note: A hands-on Laravel Rust tutorial that walks through session authentication, login throttling, route model binding, and middleware groups with concrete code and design rationale.
-
-## AI Red Teaming in Python: Attack Your LLM Agent With PyRIT
-- Source: Real Python (Teams)
-- Time: 2026-12-21T14:00:00Z (Asia/Shanghai 2026-12-21 22:00)
-- Tags: AI Engineering, LLM, Security
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://realpython.com/ai-red-teaming/
-- Editor note: A hands-on walkthrough of red-teaming an LLM agent with PyRIT, covering prompt-injection probes, scoring, and re-testing after hardening.
-
-## Python Descriptors: An Introduction
-- Source: Real Python (Teams)
-- Time: 2026-12-21T14:00:00Z (Asia/Shanghai 2026-12-21 22:00)
-- Tags: Python, Compilers & Runtimes
-- Domains: Languages & Systems
-- Link: https://realpython.com/python-descriptors/
-- Editor note: A thorough walkthrough of Python's descriptor protocol, attribute lookup chain, and internal mechanics, with practical guidance on avoiding shared state and using __set_name__.
-
-## Geospatial Data in Postgres
-- Source: Neon (Teams)
-- Time: 2026-12-21T12:00:00Z (Asia/Shanghai 2026-12-21 20:00)
-- Tags: PostgreSQL, Databases, Performance
-- Domains: Data & Storage, Observability & Perf
-- Link: https://neon.com/blog/geospatial-data-in-postgres
-- Editor note: A detailed engineering walkthrough of PostGIS spatial modeling, GiST indexing, TOAST storage behavior, and the operational improvements in Postgres 19.

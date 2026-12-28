@@ -5,9 +5,66 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</title>
+      <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
+      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized</title>
+      <link>https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:33 GMT</pubDate>
+      <description xml:lang="en">It provides a concrete, signal-driven method for deciding whether to switch Aurora storage configurations, combining cost thresholds with commit-path wait events and CPU saturation checks to separate storage bottlenecks from compute limits.</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>Databases</category>
+      <category>Performance</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+      <link>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 28 Dec 2026 16:47:45 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering case study of rebuilding Netflix&apos;s media ML pipeline, showing how profiling revealed that most latency was waiting rather than compute and how the platform was redesigned around skipping redundant work and isolated testing.</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Cache Event and Command Discovery in Laravel PHP Tests</title>
+      <link>https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
+      <guid isPermaLink="true">https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <description xml:lang="en">It explains how Laravel&apos;s new test traits cache event and command discovery, with concrete benchmark numbers and clear guidance on when the cache is safe to use.</description>
+      <dc:creator>Laravel</dc:creator>
+      <category>Testing</category>
+      <category>Performance</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
     <item>
       <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
       <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
@@ -152,63 +209,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
-      <description xml:lang="en">It explains the design, training, and verification of hardware-aware speculative-decoding draft trees for edge devices, with concrete throughput measurements and trade-offs on laptops and phones.</description>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-    </item>
-    <item>
-      <title>QR scanning, photo effects, and live filters in CameraView v9</title>
-      <link>https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/</guid>
-      <pubDate>Mon, 21 Dec 2026 18:05:00 GMT</pubDate>
-      <description xml:lang="en">It explains CameraView v9&apos;s camera scenario extension points in depth, covering frame-analysis callbacks, threading and frame-lifetime constraints, native pipeline hooks, and practical QR scanning and image-effect implementation details.</description>
-      <dc:creator>.NET</dc:creator>
-      <category>Android</category>
-      <category>iOS</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://devblogs.microsoft.com/dotnet/feed/">.NET</source>
-    </item>
-    <item>
-      <title>Introducing global rate limiting</title>
-      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains the distributed counting design behind global rate limiting, including asynchronous aggregation, local fallback enforcement, and graceful degradation, making it a substantive engineering trade-off discussion.</description>
-      <dc:creator>Cloudflare Blog</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Security</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/tag/engineering/rss/">Cloudflare Blog</source>
-    </item>
-    <item>
-      <title>Geospatial Data in Postgres</title>
-      <link>https://neon.com/blog/geospatial-data-in-postgres</link>
-      <guid isPermaLink="true">https://neon.com/blog/geospatial-data-in-postgres</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of PostGIS spatial modeling, GiST indexing, TOAST storage behavior, and the operational improvements in Postgres 19.</description>
-      <dc:creator>Neon</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Databases</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://neon.com/blog/rss.xml">Neon</source>
     </item>
   </channel>
 </rss>

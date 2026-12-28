@@ -5,9 +5,52 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/system-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+      <link>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</guid>
+      <pubDate>Mon, 28 Dec 2026 16:47:45 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering case study of rebuilding Netflix&apos;s media ML pipeline, showing how profiling revealed that most latency was waiting rather than compute and how the platform was redesigned around skipping redundant work and isolated testing.</description>
+      <dc:creator>Netflix TechBlog</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <guid isPermaLink="true">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of GitHub&apos;s internal DNS re-architecture, covering component consolidation, the trade-offs of abandoning zone transfers, state replication with Lightning Stream, and safe validation via dnstap shadow traffic.</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>System Design</category>
+      <category>Networking</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
+    <item>
+      <title>From Vendor Forks to Native Plugins: Inside vLLM Ascend&apos;s Plugin Architecture and Evolution</title>
+      <link>https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of vLLM Ascend&apos;s out-of-tree plugin architecture, covering multi-process plugin discovery, operator and KV cache hooks, Day-0 model support, and upgrade compatibility trade-offs.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>System Design</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>A Tree of Trees: Signing Without State</title>
       <link>https://upcoder.com/25/a-tree-of-trees-signing-without-state</link>
@@ -106,47 +149,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
       <source url="https://www.confluent.io/rss.xml">Confluent</source>
-    </item>
-    <item>
-      <title>Reverse Engineering our own algorithm for Better Recommendation Explanations</title>
-      <link>https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4</link>
-      <guid isPermaLink="true">https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4</guid>
-      <pubDate>Mon, 21 Dec 2026 19:31:02 GMT</pubDate>
-      <description xml:lang="en">It details the engineering design of a recommendation explanation pipeline—generating candidate reasons from followed entities and reading history, ranking them by explicitness, and acknowledging the limits of explaining black-box models—offering transferable practical lessons.</description>
-      <dc:creator>Medium</dc:creator>
-      <category>Recommendations</category>
-      <category>Machine Learning</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://medium.engineering/feed">Medium</source>
-    </item>
-    <item>
-      <title>Building a Real-Time Ads Entity Graph</title>
-      <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</link>
-      <guid isPermaLink="true">https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</guid>
-      <pubDate>Mon, 21 Dec 2026 18:20:37 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building a real-time entity graph with an event-driven CDC pipeline, Neptune storage trade-offs, eventual consistency, and capacity modeling.</description>
-      <dc:creator>Netflix TechBlog</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Data Engineering</category>
-      <category>System Design</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <source url="https://netflixtechblog.com/feed">Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">A concise engineering lesson on validating the problem definition first, showing why map clustering should use projected flat coordinates rather than spherical great-circle distances.</description>
-      <dc:creator>Raymond Chen</dc:creator>
-      <category>System Design</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://devblogs.microsoft.com/oldnewthing/feed">Raymond Chen</source>
     </item>
   </channel>
 </rss>

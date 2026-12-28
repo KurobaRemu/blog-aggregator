@@ -5,9 +5,54 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>深入 WalListener：开源与技术深度解析</title>
+      <link>https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</guid>
+      <pubDate>Mon, 28 Dec 2026 18:42:51 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 WalListener 的 WAL 持久化设计、批处理与 sole-acker 模式切换的延迟/IOPS 取舍，以及在 Kubernetes 上的运行方式，属于有细节的工程架构说明。
+原题：Inside WalListener: Open sourcing and technical deep-dive</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>在 RDS for PostgreSQL 升级中保留逻辑复制槽</title>
+      <link>https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:36:23 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 PostgreSQL 17 起 pg_upgrade 保留逻辑复制槽的机制，并给出原生逻辑复制与 AWS DMS 两种升级场景的实操步骤和前置条件，属于有工程细节的数据库升级实践。
+原题：Keep logical replication slots across RDS for PostgreSQL upgrades</description>
+      <dc:creator>AWS Database Blog</dc:creator>
+      <category>PostgreSQL</category>
+      <category>数据库</category>
+      <category>AWS</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
+    </item>
+    <item>
+      <title>重构 GitHub 的 DNS：构建更简单、更具韧性的技术栈</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <guid isPermaLink="true">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了 GitHub 内部 DNS 架构的重构过程，包括组件整合、放弃 zone transfer 的取舍、用 Lightning Stream 复制状态以及用 dnstap 影子流量验证，属于有深入技术细节的架构设计说明。
+原题：Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</description>
+      <dc:creator>GitHub Blog</dc:creator>
+      <category>系统设计</category>
+      <category>网络与协议</category>
+      <category>SRE</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <source url="https://github.blog/feed/">GitHub Blog</source>
+    </item>
     <item>
       <title>我早就装了 tmux</title>
       <link>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</link>
@@ -224,21 +269,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-    </item>
-    <item>
-      <title>加速 Meta 向后量子密码学的迁移</title>
-      <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</guid>
-      <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
-      <description xml:lang="zh-CN">Meta 详细阐述了后量子密码迁移的工程策略，涵盖混合加密与签名、密码敏捷性、硬件信任锚等长期依赖，以及代码库扫描与迁移任务化工具，具备可迁移的实践经验。
-原题：Accelerating Meta’s Migration to Post-Quantum Cryptography</description>
-      <dc:creator>Engineering at Meta</dc:creator>
-      <category>安全</category>
-      <category>权限与认证</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://engineering.fb.com/feed/">Engineering at Meta</source>
     </item>
   </channel>
 </rss>

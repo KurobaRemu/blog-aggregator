@@ -5,8 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/kubernetes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Inside WalListener: Open sourcing and technical deep-dive</title>
+      <link>https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive</guid>
+      <pubDate>Mon, 28 Dec 2026 18:42:51 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering deep-dive into WalListener&apos;s WAL persistence design, the latency-versus-IOPS trade-off between batching and sole-acker mode, and its Kubernetes deployment for managed Postgres.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>PostgreSQL</category>
+      <category>Databases</category>
+      <category>Kubernetes</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
   </channel>
 </rss>
