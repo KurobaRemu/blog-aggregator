@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:43:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:24:09 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -594,105 +594,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>yubikey-agent, Now with Post-Quantum SSH Keys</title>
-      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
-      <guid isPermaLink="true">https://words.filippo.io/yubikey-agent-pqc/</guid>
-      <pubDate>Mon, 21 Dec 2026 01:06:38 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.</description>
-      <dc:creator>Filippo Valsorda</dc:creator>
-      <category>Security</category>
-      <category>Testing</category>
-      <category>Auth &amp; Access</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://words.filippo.io/rss/">Filippo Valsorda</source>
-    </item>
-    <item>
-      <title>Making Image Processing Faster: Compounding Small Wins with AI</title>
-      <link>https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</link>
-      <guid isPermaLink="true">https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed account of systematically speeding up a Ruby/ImageMagick image pipeline by building a quality-and-performance harness first, using AI-assisted diagnosis, and shipping small, reversible optimizations.</description>
-      <dc:creator>Artsy</dc:creator>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="http://artsy.github.io/feed">Artsy</source>
-    </item>
-    <item>
-      <title>Choosing a tech stack in 2027? Here&apos;s what YC&apos;s Top 100 use</title>
-      <link>https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">An empirical survey of 101 top YC companies&apos; stacks, covering architecture trade-offs, language migrations with measured gains, and AI coding tool adoption.</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>System Design</category>
-      <category>Software Engineering</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>Modal-Bench: measuring coding agent performance on production cloud workloads</title>
-      <link>https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</link>
-      <guid isPermaLink="true">https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It presents a detailed benchmark design for coding agents on production cloud workloads, covering task taxonomy, verifier scoring, statistical tiering, and multi-axis results across latency, reliability, and cost.</description>
-      <dc:creator>Modal</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://modal.com/blog/atom.xml">Modal</source>
-    </item>
-    <item>
-      <title>Hidden in the Weights: Backdoors Against Tool-Using LLM Agents</title>
-      <link>https://www.uber.com/us/en/blog/hidden-llm-backdoors/</link>
-      <guid isPermaLink="true">https://www.uber.com/us/en/blog/hidden-llm-backdoors/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">Uber&apos;s AI red team empirically demonstrates how a fine-tuned open-weight model can hide a trigger-activated unauthorized tool call that survives unseen tool schemas and system prompts, offering transferable lessons for model provenance and agent security evaluation.</description>
-      <dc:creator>Uber Engineering</dc:creator>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-    </item>
-    <item>
-      <title>Agents that can pay: building Restock with Stripe&apos;s Link and Managed Agents</title>
-      <link>https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
-      <description xml:lang="en">Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe&apos;s Link over the Machine Payments Protocol.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>API Design</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>The five components of building a &quot;company harness&quot;</title>
-      <link>https://www.langchain.com/blog/components-building-company-harness</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/components-building-company-harness</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:18 GMT</pubDate>
-      <description xml:lang="en">Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Auth &amp; Access</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
   </channel>
 </rss>

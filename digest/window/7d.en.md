@@ -1,9 +1,17 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-27T18:43:50Z (Asia/Shanghai 2026-12-28 02:43)
-Count: 111
-snapshot_id: 22089a53ba7986e8
+Generated: 2026-12-28T09:24:09Z (Asia/Shanghai 2026-12-28 17:24)
+Count: 92
+snapshot_id: 9bc0589a8a4e5765
 Editor notes are in English.
+
+## I Already Had tmux
+- Source: Stefano Marinelli (Indie)
+- Time: 2026-12-28T08:15:00Z (Asia/Shanghai 2026-12-28 16:15)
+- Tags: Linux, Debugging
+- Domains: Infra & Cloud Native, Observability & Perf
+- Link: https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/
+- Editor note: A practical, command-level walkthrough of using tmux remain-on-exit, capture-pane, pipe-pane, and session groups to monitor remote builds and preserve output, with clear caveats about what tmux does not guarantee.
 
 ## How to Count Paid Orders in MySQL Without Counting Them Twice
 - Source: SitePoint (Teams)
@@ -213,6 +221,14 @@ Editor notes are in English.
 - Link: https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents
 - Editor note: A detailed engineering account of designing a WebGPU shader library for AI agents, covering headless CPU rendering, pixel-level verification, and testing intermediate shader calculations.
 
+## 《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进
+- Source: 美团技术团队 (Teams)
+- Time: 2026-12-24T00:00:00Z (date only, Asia/Shanghai 2026-12-24)
+- Tags: AI Engineering, AI Agent, LLM
+- Domains: AI & Machine Learning
+- Link: https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html
+- Editor note: A detailed account of building an agent evaluation loop for a merchant knowledge base, covering scoring rubrics, node-level attribution, human-machine evaluation division, and operationalization.
+
 ## Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x
 - Source: Dave Cheney (Indie)
 - Time: 2026-12-23T22:00:00Z (Asia/Shanghai 2026-12-24 06:00)
@@ -271,7 +287,7 @@ Editor notes are in English.
 
 ## Transforming raw NMR spectra into precise molecular structures
 - Source: Google Research (Teams)
-- Time: 2026-12-23T15:21:10Z (Asia/Shanghai 2026-12-23 23:21)
+- Time: 2026-12-23T15:21:00Z (Asia/Shanghai 2026-12-23 23:21)
 - Tags: AI Engineering, AI Agent, Machine Learning
 - Domains: AI & Machine Learning
 - Link: https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
@@ -725,171 +741,3 @@ Editor notes are in English.
 - Domains: Data & Storage, Observability & Perf
 - Link: https://neon.com/blog/geospatial-data-in-postgres
 - Editor note: A detailed engineering walkthrough of PostGIS spatial modeling, GiST indexing, TOAST storage behavior, and the operational improvements in Postgres 19.
-
-## The NetBSD Underneath: Xen, NVMM and ZFS
-- Source: Stefano Marinelli (Indie)
-- Time: 2026-12-21T08:35:00Z (Asia/Shanghai 2026-12-21 16:35)
-- Tags: System Design, Linux, Platform Engineering
-- Domains: Backend & Architecture, Infra & Cloud Native
-- Link: https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/
-- Editor note: A hands-on engineering account comparing NVMM/QEMU and Xen dom0 virtualization on NetBSD, with concrete configuration details, operational trade-offs, and ZFS integration drawn from years of production use.
-
-## Let domain experts build the agents (aired Oct 22, 2026)
-- Source: Lyft Engineering (Teams)
-- Time: 2026-12-21T01:18:59Z (Asia/Shanghai 2026-12-21 09:18)
-- Tags: AI Agent, AI Engineering, Platform Engineering
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4
-- Editor note: Lyft engineers explain the platform design that lets domain experts safely build customer-facing AI agents, covering prompt review, a prompt linter, built-in guardrails, and scoring an agent's full sequence of steps rather than just its final answer.
-
-## yubikey-agent, Now with Post-Quantum SSH Keys
-- Source: Filippo Valsorda (Indie)
-- Time: 2026-12-21T01:06:38Z (Asia/Shanghai 2026-12-21 09:06)
-- Tags: Security, Testing, Auth & Access
-- Domains: Eng & Security
-- Link: https://words.filippo.io/yubikey-agent-pqc/
-- Editor note: A detailed engineering account of post-quantum SSH key trade-offs on hardware tokens, including a hybrid-key PIV storage design and an APDU-level fake YubiKey testing harness.
-
-## Making Image Processing Faster: Compounding Small Wins with AI
-- Source: Artsy (Teams)
-- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
-- Tags: Performance, AI Engineering, Testing
-- Domains: Observability & Perf, AI & Machine Learning, Eng & Security
-- Link: https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/
-- Editor note: A detailed account of systematically speeding up a Ruby/ImageMagick image pipeline by building a quality-and-performance harness first, using AI-assisted diagnosis, and shipping small, reversible optimizations.
-
-## Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter
-- Source: vLLM (Teams)
-- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5
-- Editor note: It details vLLM's serving support for Muse Glimmer 1.5, including batch-size-adaptive DFlash2 speculative decoding, load-time NVFP4-to-MXFP4 conversion on AMD, and concrete throughput numbers across local and datacenter GPUs.
-
-## Choosing a tech stack in 2027? Here's what YC's Top 100 use
-- Source: Evil Martians (Teams)
-- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
-- Tags: System Design, Software Engineering, AI Engineering
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use
-- Editor note: An empirical survey of 101 top YC companies' stacks, covering architecture trade-offs, language migrations with measured gains, and AI coding tool adoption.
-
-## Modal-Bench: measuring coding agent performance on production cloud workloads
-- Source: Modal (Teams)
-- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
-- Tags: AI Agent, AI Engineering, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads
-- Editor note: It presents a detailed benchmark design for coding agents on production cloud workloads, covering task taxonomy, verifier scoring, statistical tiering, and multi-axis results across latency, reliability, and cost.
-
-## The Web Performance Journey at trivago, Part 4: Defending the Gains
-- Source: Trivago (Teams)
-- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
-- Tags: Web Performance, Frontend, Performance
-- Domains: Observability & Perf, Frontend & Mobile
-- Link: https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/
-- Editor note: A detailed account of defending Core Web Vitals gains through a data-layer rewrite and redesign, with A/B test evidence, real-user metrics, and layout decisions moved to CSS.
-
-## Hidden in the Weights: Backdoors Against Tool-Using LLM Agents
-- Source: Uber Engineering (Teams)
-- Time: 2026-12-21T00:00:00Z (date only, Asia/Shanghai 2026-12-21)
-- Tags: AI Engineering, Security, LLM
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.uber.com/us/en/blog/hidden-llm-backdoors/
-- Editor note: Uber's AI red team empirically demonstrates how a fine-tuned open-weight model can hide a trigger-activated unauthorized tool call that survives unseen tool schemas and system prompts, offering transferable lessons for model provenance and agent security evaluation.
-
-## Building a CLI for coding agents
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, API Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://www.langchain.com/blog/building-a-cli-for-coding-agents
-- Editor note: A detailed engineering account of redesigning a CLI for coding agents, covering structured exit codes, idempotent retries, predictable interfaces, and multi-step debugging commands with measured token savings.
-
-## How we built raven-1 to evaluate million-token agent trajectories
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Engineering, LLM, AI Agent
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
-- Editor note: It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.
-
-## Agents Are Going Async
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://www.langchain.com/blog/agents-are-going-async
-- Editor note: Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.
-
-## Agents that can pay: building Restock with Stripe's Link and Managed Agents
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, API Design, Security
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link
-- Editor note: Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol.
-
-## The five components of building a "company harness"
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, Auth & Access
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.langchain.com/blog/components-building-company-harness
-- Editor note: Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.
-
-## New context engineering challenges in late 2026
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/context-engineering-challenges-late-2026
-- Editor note: LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.
-
-## How We Built Our Design Agent
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/design-agent
-- Editor note: How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.
-
-## How our GTM Agent builds consistent, high-quality sales artifacts
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts
-- Editor note: Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.
-
-## How We Optimized Browser Use for Deep Agents
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents
-- Editor note: We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here's what we learned.
-
-## How to build a knowledge factory for AI agents
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/knowledge-factory
-- Editor note: The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.
-
-## Managed Agents v0.10: Browser Use and Async Subagents
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents
-- Editor note: Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.
-
-## How We Built LangChain’s Paid Media Agent
-- Source: LangChain (Teams)
-- Time: 2026-12-20T21:47:18Z (Asia/Shanghai 2026-12-21 05:47)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/paid-media-agent
-- Editor note: How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action.
