@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</title>
+      <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-vime-v0-4-0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of distributed async rollout, sparse delta weight synchronization, and online speculative decoding in an RL training framework, with concrete benchmarks and consistency verification.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Distributed Systems</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</title>
       <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
@@ -36,20 +51,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
-    </item>
-    <item>
-      <title>Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...</title>
-      <link>https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</link>
-      <guid isPermaLink="true">https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of scaling self-hosted Temporal at LinkedIn, covering the sharding-versus-compression tradeoff, PayloadCodec design, and how smaller histories improve replay and caching performance.</description>
-      <dc:creator>LinkedIn Engineering</dc:creator>
-      <category>Distributed Systems</category>
-      <category>MySQL</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
     </item>
   </channel>
 </rss>

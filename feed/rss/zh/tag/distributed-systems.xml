@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/distributed-systems.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>vime v0.4.0 — 跨硬件平台的高性能、可靠 RL 训练</title>
+      <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-vime-v0-4-0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 RL 训练框架在分布式异步 rollout、稀疏增量权重同步和在线投机解码上的工程实现与基准数据，包含可迁移的性能优化与一致性验证细节。
+原题：vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>分布式系统</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>REFLEX：通过精化在 Rust 中验证真实世界分布式系统</title>
       <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
@@ -38,21 +54,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
-    </item>
-    <item>
-      <title>LinkedIn 通过应用层负载压缩扩展自托管 Temporal</title>
-      <link>https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</link>
-      <guid isPermaLink="true">https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细讲述了 LinkedIn 在自托管 Temporal 大规模部署中，通过应用层 PayloadCodec 压缩解决 MySQL 持久层存储瓶颈的工程取舍，包含分片与压缩的权衡、算法选型及对回放性能的影响，具备可迁移的实践经验。
-原题：Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...</description>
-      <dc:creator>LinkedIn Engineering</dc:creator>
-      <category>分布式系统</category>
-      <category>MySQL</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
     </item>
   </channel>
 </rss>

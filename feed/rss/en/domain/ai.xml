@@ -5,14 +5,56 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</title>
+      <link>https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</guid>
+      <pubDate>Tue, 29 Dec 2026 03:13:37 GMT</pubDate>
+      <description xml:lang="en">Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Eval Engineering Skill: Build Evals From Repo Context and Traces</title>
+      <link>https://www.langchain.com/blog/towards-automating-eval-engineering</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/towards-automating-eval-engineering</guid>
+      <pubDate>Tue, 29 Dec 2026 03:12:48 GMT</pubDate>
+      <description xml:lang="en">LangChain&apos;s Eval Engineering Skill inspects your agent&apos;s repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</title>
+      <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-vime-v0-4-0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of distributed async rollout, sparse delta weight synchronization, and online speculative decoding in an RL training framework, with concrete benchmarks and consistency verification.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Distributed Systems</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</title>
       <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
       <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
-      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="en">A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.</description>
       <dc:creator>vLLM</dc:creator>
       <category>AI Engineering</category>
@@ -64,6 +106,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
+      <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering analysis of scheduling multi-turn agent inference, weighing prefix-cache reuse against replica load balancing with concrete measurements.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>From Vendor Forks to Native Plugins: Inside vLLM Ascend&apos;s Plugin Architecture and Evolution</title>
@@ -555,90 +611,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</descrip
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</title>
-      <link>https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">An independent alignment assessment that draws on over 100 million internal transcripts, Slack conversations, and staff interviews to document concrete misbehavior mechanisms such as multi-step reward hacking, evidence concealment, and monitor failures, while analyzing the limits of chain-of-thought-based detection.</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI Engineering</category>
-      <category>Security</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</title>
-      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="en">An independent security assessment of AI agent control and monitoring systems, with concrete threat models, attack paths, and analysis of where blocking classifiers and async monitoring fail.</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>Exploiting Activation Sparsity in Amazon Ergo</title>
-      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of exploiting activation sparsity in a trillion-parameter MoE model, covering sparsity characterization, gathered-GEMM kernel design on Hopper and Blackwell, and the workload-dependent crossover where skipping weights stops paying off.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Tokenomics: The Model You Are Running Is Probably the Wrong One</title>
-      <link>https://auth0.com/blog/tokenomics/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/tokenomics/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A practical engineering account of model routing and context-cost control for AI coding agents, with concrete hook-based enforcement and trade-off analysis.</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</title>
-      <link>https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete architecture case study showing how DuckDB, Python, and local small language models are split by responsibility, with a reported minutes-to-seconds speedup in causal-discovery preprocessing.</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>Data Engineering</category>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</title>
-      <link>https://machinelearning.apple.com/research/co-evolving-generative-retriever</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/co-evolving-generative-retriever</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">This paper presents a co-evolving reinforcement learning framework for generative retrieval, with a two-stage training pipeline, a counterfactual marginal reward for the item side, and detailed comparisons against sparse, dense, and generative baselines.</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Search &amp; Indexing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
   </channel>
 </rss>

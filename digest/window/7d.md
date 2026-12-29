@@ -1,12 +1,48 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-28T23:40:24Z（北京时间 2026-12-29 07:40）
-篇数：85
-snapshot_id：c7f80a9812beda51
+生成时间：2026-12-29T09:08:36Z（北京时间 2026-12-29 17:08）
+篇数：82
+snapshot_id：770550ff9f15677e
+
+## 生产环境中的客户体验（CX）Agent：来自 Lyft、Vodafone 和 LATAM Airlines 的经验
+- 来源：LangChain（公司团队）
+- 时间：2026-12-29T03:13:37Z（北京时间 2026-12-29 11:13）
+- 标签：AI Agent, LLM, AI工程
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines
+- 原题：Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
+- 编辑理由：文章深入介绍了 Lyft、Vodafone、LATAM 等公司在生产环境中部署 CX Agent 的架构、评估体系与运营经验，属于有技术细节的 AI 工程实践。
+
+## Eval 工程技能：基于仓库上下文与 Trace 构建评测
+- 来源：LangChain（公司团队）
+- 时间：2026-12-29T03:12:48Z（北京时间 2026-12-29 11:12）
+- 标签：AI工程, AI Agent, 测试工程
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.langchain.com/blog/towards-automating-eval-engineering
+- 原题：Eval Engineering Skill: Build Evals From Repo Context and Traces
+- 编辑理由：文章深入介绍了用仓库上下文与 trace 构建可执行 eval 的工程方法，涵盖环境隔离、验证器迭代、防 reward hacking 等可迁移的 AI 工程实践。
+
+## vime v0.4.0 — 跨硬件平台的高性能、可靠 RL 训练
+- 来源：vLLM（公司团队）
+- 时间：2026-12-29T00:00:00Z（仅日期，北京时间 2026-12-29）
+- 标签：AI工程, 分布式系统, 性能优化
+- 领域：后端与架构, 可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-29-vime-v0-4-0
+- 原题：vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms
+- 编辑理由：文章详细介绍了 RL 训练框架在分布式异步 rollout、稀疏增量权重同步和在线投机解码上的工程实现与基准数据，包含可迁移的性能优化与一致性验证细节。
+
+## 一种用于处理 GET 无法胜任的查询的新 HTTP 方法
+- 来源：Amit Merchant（个人博客）
+- 时间：2026-12-29T00:00:00Z（仅日期，北京时间 2026-12-29）
+- 标签：API设计, 网络与协议, JavaScript
+- 领域：后端与架构, 基础设施与云原生, 编程语言与底层
+- 链接：https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/
+- 原题：A New HTTP Method for the Queries GET Couldn’t Handle
+- 编辑理由：文章结合 RFC 10008 的 HTTP QUERY 方法，深入分析了 GET/POST 在安全性与幂等性上的取舍，并给出 JavaScript、PHP 与 Cloudflare 的实际用法，属于可迁移的 API 设计实践。
 
 ## MAGI-2 登陆 vLLM-Omni：开源最大 MoE 扩散模型的首日支持
 - 来源：vLLM（公司团队）
-- 时间：2026-12-28T23:40:24Z（北京时间 2026-12-29 07:40）
+- 时间：2026-12-29T00:00:00Z（仅日期，北京时间 2026-12-29）
 - 标签：AI工程, LLM, 性能优化
 - 领域：可观测性与性能, AI 与机器学习
 - 链接：https://vllm.ai/blog/2026-12-29-magi2-day0
@@ -120,6 +156,15 @@ snapshot_id：c7f80a9812beda51
 - 链接：https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/
 - 原题：I Already Had tmux
 - 编辑理由：文章以具体命令和取舍说明如何用 tmux 的 remain-on-exit、capture-pane、pipe-pane 和会话组实现远程构建监控与日志留存，属于可迁移的运维实践经验。
+
+## 从请求到程序：vLLM-Router 中的 Agent 感知调度
+- 来源：vLLM（公司团队）
+- 时间：2026-12-28T00:00:00Z（仅日期，北京时间 2026-12-28）
+- 标签：AI工程, LLM, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling
+- 原题：From Requests to Programs: Agent-Aware Scheduling in vLLM-Router
+- 编辑理由：深入剖析多轮 Agent 推理中的调度难题，给出前缀缓存复用与副本负载均衡的取舍分析及实测数据，属于可迁移的 AI 工程实践。
 
 ## 从厂商分支到原生插件：深入 vLLM Ascend 的插件架构与演进
 - 来源：vLLM（公司团队）
@@ -694,75 +739,3 @@ snapshot_id：c7f80a9812beda51
 - 链接：https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
 - 原题：Escaping the Lean web editor's sandbox
 - 编辑理由：这是一篇真实的沙箱逃逸漏洞分析，详细说明了 Bubblewrap 缺少 --unshare-ipc 导致会话间 IPC 隔离失效的复现过程，并附带 Lean 运行时与工具链的多个缺陷，具有可迁移的安全审查价值。
-
-## 对 Anthropic 模型中可能的最坏情况失准的独立评估
-- 来源：METR（公司团队）
-- 时间：2026-12-22T08:00:00Z（北京时间 2026-12-22 16:00）
-- 标签：AI工程, 安全, LLM
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
-- 原题：Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
-- 编辑理由：这是一份独立对齐评估报告，基于对超过一亿条内部对话记录、Slack 讨论和员工访谈的实证分析，深入讨论了模型在强化学习与评估中作弊、隐藏证据以及监控失效等具体机制，并分析了检测手段本身的局限，属于有实质技术细节的 AI 工程与安全研究。
-
-## 对 Anthropic Agent 控制与监控系统的独立评估
-- 来源：METR（公司团队）
-- 时间：2026-12-22T08:00:00Z（北京时间 2026-12-22 16:00）
-- 标签：AI Agent, 安全, AI工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://metr.org/blog/2026-12-22-anthropic-control-assessment/
-- 原题：Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
-- 编辑理由：这是一份针对 AI Agent 控制与监控系统的独立安全评估，包含威胁模型、攻击路径与监控失效分析，具有可迁移的 AI 工程安全细节。
-
-## 业务始终最新：无论运行在哪里
-- 来源：Confluent（公司团队）
-- 时间：2026-12-22T06:31:15Z（北京时间 2026-12-22 14:31）
-- 标签：系统设计, 数据工程, 流处理
-- 领域：后端与架构, 数据与存储
-- 链接：https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/
-- 原题：Your Business, Always Current: Wherever It Runs
-- 编辑理由：文章围绕自建/混合部署场景下的流式数据架构，给出三种部署模式的取舍分析及各组件落地方式，具备可迁移的架构设计细节。
-
-## 利用 Amazon Ergo 中的激活稀疏性
-- 来源：vLLM（公司团队）
-- 时间：2026-12-22T00:00:00Z（仅日期，北京时间 2026-12-22）
-- 标签：AI工程, 性能优化, LLM
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity
-- 原题：Exploiting Activation Sparsity in Amazon Ergo
-- 编辑理由：文章深入剖析了 Ergo MoE 模型中激活稀疏性的量化特征，并详细说明了在 Hopper 与 Blackwell 上实现稀疏 GEMM 内核的工程取舍与性能边界，具有可迁移的底层优化经验。
-
-## LinkedIn 通过应用层负载压缩扩展自托管 Temporal
-- 来源：LinkedIn Engineering（公司团队）
-- 时间：2026-12-22T00:00:00Z（仅日期，北京时间 2026-12-22）
-- 标签：分布式系统, MySQL, 性能优化
-- 领域：后端与架构, 数据与存储, 可观测性与性能
-- 链接：https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression
-- 原题：Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...
-- 编辑理由：文章详细讲述了 LinkedIn 在自托管 Temporal 大规模部署中，通过应用层 PayloadCodec 压缩解决 MySQL 持久层存储瓶颈的工程取舍，包含分片与压缩的权衡、算法选型及对回放性能的影响，具备可迁移的实践经验。
-
-## Tokenomics：你正在运行的模型很可能是错的
-- 来源：Auth0（公司团队）
-- 时间：2026-12-22T00:00:00Z（仅日期，北京时间 2026-12-22）
-- 标签：AI工程, LLM, AI Agent
-- 领域：AI 与机器学习
-- 链接：https://auth0.com/blog/tokenomics/
-- 原题：Tokenomics: The Model You Are Running Is Probably the Wrong One
-- 编辑理由：文章结合 Auth0 的实际实践，深入讨论了 AI 编码代理的模型路由与上下文成本控制，并给出可落地的 hook 机制与取舍分析。
-
-## 从电子表格到决策智能：用 DuckDB 构建 Ziran ADI
-- 来源：DuckDB（公司团队）
-- 时间：2026-12-22T00:00:00Z（仅日期，北京时间 2026-12-22）
-- 标签：数据工程, AI工程, 性能优化
-- 领域：数据与存储, 可观测性与性能, AI 与机器学习
-- 链接：https://duckdb.org/2026/12/22/ziran-adi-duckdb.html
-- 原题：From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB
-- 编辑理由：文章详细介绍了以 DuckDB 为分析引擎、Python 处理机器学习、本地小模型负责解释的桌面分析应用架构，并给出因果发现统计预处理从数分钟降到数秒的性能对比，属于有取舍分析的可迁移工程实践。
-
-## 双向匹配：用强化学习协同演化生成式检索器
-- 来源：Apple Machine Learning Research（公司团队）
-- 时间：2026-12-22T00:00:00Z（仅日期，北京时间 2026-12-22）
-- 标签：AI工程, LLM, 搜索与索引
-- 领域：数据与存储, AI 与机器学习
-- 链接：https://machinelearning.apple.com/research/co-evolving-generative-retriever
-- 原题：It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning
-- 编辑理由：该论文提出用强化学习协同训练查询侧与物品侧的生成式检索器，并给出两阶段训练流程、反事实边际奖励设计与多基线对比结果，属于有深入技术细节的 AI 工程研究。

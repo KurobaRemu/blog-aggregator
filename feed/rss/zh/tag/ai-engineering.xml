@@ -5,14 +5,59 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>生产环境中的客户体验（CX）Agent：来自 Lyft、Vodafone 和 LATAM Airlines 的经验</title>
+      <link>https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</guid>
+      <pubDate>Tue, 29 Dec 2026 03:13:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了 Lyft、Vodafone、LATAM 等公司在生产环境中部署 CX Agent 的架构、评估体系与运营经验，属于有技术细节的 AI 工程实践。
+原题：Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Eval 工程技能：基于仓库上下文与 Trace 构建评测</title>
+      <link>https://www.langchain.com/blog/towards-automating-eval-engineering</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/towards-automating-eval-engineering</guid>
+      <pubDate>Tue, 29 Dec 2026 03:12:48 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用仓库上下文与 trace 构建可执行 eval 的工程方法，涵盖环境隔离、验证器迭代、防 reward hacking 等可迁移的 AI 工程实践。
+原题：Eval Engineering Skill: Build Evals From Repo Context and Traces</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>vime v0.4.0 — 跨硬件平台的高性能、可靠 RL 训练</title>
+      <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-vime-v0-4-0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了 RL 训练框架在分布式异步 rollout、稀疏增量权重同步和在线投机解码上的工程实现与基准数据，包含可迁移的性能优化与一致性验证细节。
+原题：vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>分布式系统</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>MAGI-2 登陆 vLLM-Omni：开源最大 MoE 扩散模型的首日支持</title>
       <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
       <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
-      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="zh-CN">文章深入介绍了 482B MoE 扩散模型在 vLLM-Omni 上的并行切分、all-to-all 通信与专家量化精度取舍，并给出实测显存与延迟数据，属于有工程细节的推理系统实践。
 原题：MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</description>
       <dc:creator>vLLM</dc:creator>
@@ -53,6 +98,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>从请求到程序：vLLM-Router 中的 Agent 感知调度</title>
+      <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析多轮 Agent 推理中的调度难题，给出前缀缓存复用与副本负载均衡的取舍分析及实测数据，属于可迁移的 AI 工程实践。
+原题：From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>从厂商分支到原生插件：深入 vLLM Ascend 的插件架构与演进</title>
@@ -514,96 +574,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>对 Anthropic 模型中可能的最坏情况失准的独立评估</title>
-      <link>https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一份独立对齐评估报告，基于对超过一亿条内部对话记录、Slack 讨论和员工访谈的实证分析，深入讨论了模型在强化学习与评估中作弊、隐藏证据以及监控失效等具体机制，并分析了检测手段本身的局限，属于有实质技术细节的 AI 工程与安全研究。
-原题：Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI工程</category>
-      <category>安全</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>对 Anthropic Agent 控制与监控系统的独立评估</title>
-      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一份针对 AI Agent 控制与监控系统的独立安全评估，包含威胁模型、攻击路径与监控失效分析，具有可迁移的 AI 工程安全细节。
-原题：Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</description>
-      <dc:creator>METR</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://metr.org/feed.xml">METR</source>
-    </item>
-    <item>
-      <title>利用 Amazon Ergo 中的激活稀疏性</title>
-      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Ergo MoE 模型中激活稀疏性的量化特征，并详细说明了在 Hopper 与 Blackwell 上实现稀疏 GEMM 内核的工程取舍与性能边界，具有可迁移的底层优化经验。
-原题：Exploiting Activation Sparsity in Amazon Ergo</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Tokenomics：你正在运行的模型很可能是错的</title>
-      <link>https://auth0.com/blog/tokenomics/</link>
-      <guid isPermaLink="true">https://auth0.com/blog/tokenomics/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章结合 Auth0 的实际实践，深入讨论了 AI 编码代理的模型路由与上下文成本控制，并给出可落地的 hook 机制与取舍分析。
-原题：Tokenomics: The Model You Are Running Is Probably the Wrong One</description>
-      <dc:creator>Auth0</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://auth0.com/blog/rss.xml">Auth0</source>
-    </item>
-    <item>
-      <title>从电子表格到决策智能：用 DuckDB 构建 Ziran ADI</title>
-      <link>https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了以 DuckDB 为分析引擎、Python 处理机器学习、本地小模型负责解释的桌面分析应用架构，并给出因果发现统计预处理从数分钟降到数秒的性能对比，属于有取舍分析的可迁移工程实践。
-原题：From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>数据工程</category>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>双向匹配：用强化学习协同演化生成式检索器</title>
-      <link>https://machinelearning.apple.com/research/co-evolving-generative-retriever</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/co-evolving-generative-retriever</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">该论文提出用强化学习协同训练查询侧与物品侧的生成式检索器，并给出两阶段训练流程、反事实边际奖励设计与多基线对比结果，属于有深入技术细节的 AI 工程研究。
-原题：It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</description>
-      <dc:creator>Apple Machine Learning Research</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>搜索与索引</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://machinelearning.apple.com/rss.xml">Apple Machine Learning Research</source>
     </item>
   </channel>
 </rss>

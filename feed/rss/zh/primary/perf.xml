@@ -5,14 +5,14 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>MAGI-2 登陆 vLLM-Omni：开源最大 MoE 扩散模型的首日支持</title>
       <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
       <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
-      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="zh-CN">文章深入介绍了 482B MoE 扩散模型在 vLLM-Omni 上的并行切分、all-to-all 通信与专家量化精度取舍，并给出实测显存与延迟数据，属于有工程细节的推理系统实践。
 原题：MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</description>
       <dc:creator>vLLM</dc:creator>
@@ -67,6 +67,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>从请求到程序：vLLM-Router 中的 Agent 感知调度</title>
+      <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入剖析多轮 Agent 推理中的调度难题，给出前缀缓存复用与副本负载均衡的取舍分析及实测数据，属于可迁移的 AI 工程实践。
+原题：From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>7 个 AI 提示词，在新年到来前捕获 JavaScript 日期缺陷</title>
@@ -220,21 +235,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>利用 Amazon Ergo 中的激活稀疏性</title>
-      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入剖析了 Ergo MoE 模型中激活稀疏性的量化特征，并详细说明了在 Hopper 与 Blackwell 上实现稀疏 GEMM 内核的工程取舍与性能边界，具有可迁移的底层优化经验。
-原题：Exploiting Activation Sparsity in Amazon Ergo</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>性能优化</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
   </channel>
 </rss>

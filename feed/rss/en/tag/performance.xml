@@ -5,14 +5,29 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</title>
+      <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-vime-v0-4-0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of distributed async rollout, sparse delta weight synchronization, and online speculative decoding in an RL training framework, with concrete benchmarks and consistency verification.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Distributed Systems</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</title>
       <link>https://vllm.ai/blog/2026-12-29-magi2-day0</link>
       <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-magi2-day0</guid>
-      <pubDate>Mon, 28 Dec 2026 23:40:24 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description xml:lang="en">A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.</description>
       <dc:creator>vLLM</dc:creator>
       <category>AI Engineering</category>
@@ -64,6 +79,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://feed.laravel-news.com/">Laravel</source>
+    </item>
+    <item>
+      <title>From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
+      <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering analysis of scheduling multi-turn agent inference, weighing prefix-cache reuse against replica load balancing with concrete measurements.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
@@ -166,49 +195,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Exploiting Activation Sparsity in Amazon Ergo</title>
-      <link>https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of exploiting activation sparsity in a trillion-parameter MoE model, covering sparsity characterization, gathered-GEMM kernel design on Hopper and Blackwell, and the workload-dependent crossover where skipping weights stops paying off.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Scaling Self-Hosted Temporal at LinkedIn with Application-Laye...</title>
-      <link>https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</link>
-      <guid isPermaLink="true">https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of scaling self-hosted Temporal at LinkedIn, covering the sharding-versus-compression tradeoff, PayloadCodec design, and how smaller histories improve replay and caching performance.</description>
-      <dc:creator>LinkedIn Engineering</dc:creator>
-      <category>Distributed Systems</category>
-      <category>MySQL</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-    </item>
-    <item>
-      <title>From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</title>
-      <link>https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/22/ziran-adi-duckdb.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete architecture case study showing how DuckDB, Python, and local small language models are split by responsibility, with a reported minutes-to-seconds speedup in causal-discovery preprocessing.</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>Data Engineering</category>
-      <category>AI Engineering</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
     </item>
   </channel>
 </rss>

@@ -1,13 +1,45 @@
 # Engineering Blogs · Daily · 2026-12-29
 
-Generated: 2026-12-28T23:40:24Z (Asia/Shanghai 2026-12-29 07:40)
-Count: 8
-snapshot_id: 2e351748e7a53628
+Generated: 2026-12-29T09:08:36Z (Asia/Shanghai 2026-12-29 17:08)
+Count: 12
+snapshot_id: e369172d6a440412
 Editor notes are in English.
+
+## Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
+- Source: LangChain (Teams)
+- Time: 2026-12-29T03:13:37Z (Asia/Shanghai 2026-12-29 11:13)
+- Tags: AI Agent, LLM, AI Engineering
+- Domains: AI & Machine Learning
+- Link: https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines
+- Editor note: Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
+
+## Eval Engineering Skill: Build Evals From Repo Context and Traces
+- Source: LangChain (Teams)
+- Time: 2026-12-29T03:12:48Z (Asia/Shanghai 2026-12-29 11:12)
+- Tags: AI Engineering, AI Agent, Testing
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.langchain.com/blog/towards-automating-eval-engineering
+- Editor note: LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.
+
+## vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms
+- Source: vLLM (Teams)
+- Time: 2026-12-29T00:00:00Z (date only, Asia/Shanghai 2026-12-29)
+- Tags: AI Engineering, Distributed Systems, Performance
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-29-vime-v0-4-0
+- Editor note: A detailed engineering account of distributed async rollout, sparse delta weight synchronization, and online speculative decoding in an RL training framework, with concrete benchmarks and consistency verification.
+
+## A New HTTP Method for the Queries GET Couldn’t Handle
+- Source: Amit Merchant (Indie)
+- Time: 2026-12-29T00:00:00Z (date only, Asia/Shanghai 2026-12-29)
+- Tags: API Design, Networking, JavaScript
+- Domains: Backend & Architecture, Infra & Cloud Native, Languages & Systems
+- Link: https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/
+- Editor note: It explains the new HTTP QUERY method from RFC 10008, compares its safety and idempotency semantics with GET and POST, and shows practical JavaScript, PHP, and Cloudflare usage for complex read queries.
 
 ## MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model
 - Source: vLLM (Teams)
-- Time: 2026-12-28T23:40:24Z (Asia/Shanghai 2026-12-29 07:40)
+- Time: 2026-12-29T00:00:00Z (date only, Asia/Shanghai 2026-12-29)
 - Tags: AI Engineering, LLM, Performance
 - Domains: Observability & Perf, AI & Machine Learning
 - Link: https://vllm.ai/blog/2026-12-29-magi2-day0
