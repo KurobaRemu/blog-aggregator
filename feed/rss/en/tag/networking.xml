@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/networking.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Securing Android&apos;s network connections for the quantum era</title>
+      <link>https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</guid>
+      <pubDate>Tue, 29 Dec 2026 16:14:07 GMT</pubDate>
+      <description xml:lang="en">It lays out Android&apos;s concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.</description>
+      <dc:creator>Android</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Android</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
     <item>
       <title>A New HTTP Method for the Queries GET Couldn’t Handle</title>
       <link>https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/</link>
@@ -38,6 +53,21 @@
       <source url="https://github.blog/feed/">GitHub Blog</source>
     </item>
     <item>
+      <title>Understanding Browser Video Streams: How Segments Are Delivered and Joined</title>
+      <link>https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 18:07:09 GMT</pubDate>
+      <description xml:lang="en">A practical walkthrough of fetching and reassembling HLS segments in the browser, with a clear analysis of the CORS constraints and trade-offs between server-side and client-side processing.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Frontend</category>
+      <category>Networking</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
       <title>My vibe-coded Go WiFi supplicant gets me online!</title>
       <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
       <guid isPermaLink="true">https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
@@ -51,21 +81,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://michael.stapelberg.ch/feed.xml">Michael Stapelberg</source>
-    </item>
-    <item>
-      <title>How we built UDP flood protection for Cloudflare Realtime</title>
-      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
-      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building low-latency UDP flood protection with eBPF at the edge, including the design trade-offs behind protecting real-time STUN/TURN services.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

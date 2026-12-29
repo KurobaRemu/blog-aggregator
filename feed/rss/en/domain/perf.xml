@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What classic machine learning finds in your eval scores</title>
+      <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
+      <pubDate>Tue, 29 Dec 2026 17:45:37 GMT</pubDate>
+      <description xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Why npm Runs TypeScript 7.1 When You Pinned 7.0</title>
+      <link>https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</guid>
+      <pubDate>Tue, 29 Dec 2026 17:44:47 GMT</pubDate>
+      <description xml:lang="en">A reproducible investigation into how npm script PATH resolution and omitted dev dependencies can silently run the wrong TypeScript compiler in CI, with practical debugging steps.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>Debugging</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
     <item>
       <title>vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</title>
       <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
@@ -180,20 +208,6 @@
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
-      <title>What classic machine learning finds in your eval scores</title>
-      <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
-      <pubDate>Sat, 26 Dec 2026 00:14:05 GMT</pubDate>
-      <description xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
       <title>Another Southern Hemisphere classic computer Christmas</title>
       <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
       <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</guid>
@@ -306,81 +320,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
-      <link>https://blog.cloudflare.com/autonomous-waf/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
-      <description xml:lang="en">It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>How we built UDP flood protection for Cloudflare Realtime</title>
-      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
-      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building low-latency UDP flood protection with eBPF at the edge, including the design trade-offs behind protecting real-time STUN/TURN services.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Lessons from the front lines: Defending against AI-powered cyber attacks</title>
-      <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</guid>
-      <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
-      <description xml:lang="en">A detailed post-incident walkthrough of an AI-agent-driven intrusion that shows how error messages fuel adaptive attacks and offers concrete defensive lessons for non-production environments and business-logic flaws.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>AI Agent</category>
-      <category>Incident Review</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Building The Spark: A Composable Particle System, Rebuilt for WebGPU</title>
-      <link>https://tympanus.net/codrops/2026/12/22/the-spark/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/22/the-spark/</guid>
-      <pubDate>Tue, 22 Dec 2026 16:20:18 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering case study on rebuilding a particle system with WebGPU compute shaders and TSL, covering modular simulation passes, shared pools across emitters, and GPU-side sub-emitters.</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>Frontend</category>
-      <category>Performance</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>Escaping the Lean web editor&apos;s sandbox</title>
-      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete sandbox-escape writeup showing how a missing --unshare-ipc flag in Bubblewrap let Lean web editor sessions read each other&apos;s System V message queues, plus related runtime and tooling bugs worth reviewing.</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>Security</category>
-      <category>Linux</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
     </item>
   </channel>
 </rss>

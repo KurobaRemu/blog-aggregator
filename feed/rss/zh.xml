@@ -5,9 +5,69 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>经典机器学习能从你的评测分数中发现什么</title>
+      <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
+      <pubDate>Tue, 29 Dec 2026 17:45:37 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
+原题：What classic machine learning finds in your eval scores</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>机器学习</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>为什么固定了 7.0 的 TypeScript，npm 却运行了 7.1</title>
+      <link>https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</guid>
+      <pubDate>Tue, 29 Dec 2026 17:44:47 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过可复现实验深入剖析 npm 脚本解析 PATH 与本地依赖缺失导致 CI 使用错误 TypeScript 版本的机制，属于可迁移的调试与构建工具链实践。
+原题：Why npm Runs TypeScript 7.1 When You Pinned 7.0</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>构建与工具链</category>
+      <category>调试</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>我们如何构建 raven-1 来评估百万 token 的 Agent 轨迹</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Tue, 29 Dec 2026 17:40:51 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了面向百万 token 级 Agent 轨迹评估的模型架构、两阶段投影与决策设计、蒸馏训练及单卡推理优化，属于有实质技术细节的 AI 工程实践。
+原题：How we built raven-1 to evaluate million-token agent trajectories</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>为量子时代保障 Android 网络连接安全</title>
+      <link>https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</guid>
+      <pubDate>Tue, 29 Dec 2026 16:14:07 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 Android 网络栈向后量子密码迁移的具体计划、时间线和开发者适配要点，包含 TLS 密钥交换、证书链与信任锚等可操作的工程细节。
+原题：Securing Android&apos;s network connections for the quantum era</description>
+      <dc:creator>Android</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>Android</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
     <item>
       <title>生产环境中的客户体验（CX）Agent：来自 Lyft、Vodafone 和 LATAM Airlines 的经验</title>
       <link>https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</link>
@@ -36,6 +96,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>在 vLLM-Omni 上使用 MiniCPM-o 5.5 实现全双工工具调用</title>
+      <link>https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解析了 vLLM-Omni 上 MiniCPM-o 5.5 的全双工工具调用机制，涵盖 slot 协议、多模态嵌入布局、流式推理与工具执行并行的设计取舍，属于有实质技术细节的 AI 工程文章。
+原题：Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>实时通信</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>vime v0.4.0 — 跨硬件平台的高性能、可靠 RL 训练</title>
@@ -83,6 +158,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>拆解 Lakebase</title>
+      <link>https://www.databricks.com/blog/deconstructing-lakebase</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/deconstructing-lakebase</guid>
+      <pubDate>Mon, 28 Dec 2026 23:23:59 GMT</pubDate>
+      <description xml:lang="zh-CN">深入拆解了 Lakebase 的存算分离架构、Safekeeper/Pageserver 存储层、共享存储只读副本与动态 shared_buffers 等 PostgreSQL 内核改造，属于有实质技术细节的系统设计文章。
+原题：Deconstructing Lakebase</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
       <title>用 webhook 和 AI 调试邮件</title>
@@ -251,6 +341,20 @@
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
     </item>
     <item>
+      <title>如何让非开发者安全地编辑文档模板</title>
+      <link>https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 13:21:27 GMT</pubDate>
+      <description xml:lang="zh-CN">文章围绕让非开发者安全编辑文档模板这一真实工程问题，给出了分层权限、字段白名单校验脚本、安全填充与版本回滚等具体设计取舍，具备可迁移的实践细节。
+原题：How to Let Non-Developers Edit Document Templates Safely</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>软件工程</category>
+      <category>安全</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
       <title>我早就装了 tmux</title>
       <link>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</link>
       <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</guid>
@@ -293,6 +397,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
+    <item>
+      <title>理解浏览器视频流：分片如何传输与拼接</title>
+      <link>https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 18:07:09 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解浏览器端 HLS 分片拉取与拼接的实现细节，并分析服务端与客户端方案的 CORS 约束与取舍，具有可迁移的工程价值。
+原题：Understanding Browser Video Streams: How Segments Are Delivered and Joined</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>前端工程</category>
+      <category>网络与协议</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>如何在 MySQL 中统计已支付订单而不重复计数</title>
@@ -457,21 +577,6 @@
       <category>安全</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>经典机器学习能从你的评测分数中发现什么</title>
-      <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
-      <pubDate>Sat, 26 Dec 2026 00:14:05 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
-原题：What classic machine learning finds in your eval scores</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI工程</category>
-      <category>机器学习</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
@@ -1051,185 +1156,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>推出 Autonomous WAF：攻击藏在模式之中</title>
-      <link>https://blog.cloudflare.com/autonomous-waf/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了基于跨请求时序与基线对比的有状态 WAF 检测架构，包含启发式、统计、ML 与 LLM 多阶段判定流程及真实攻击模式分析，具备可迁移的工程细节。
-原题：Introducing Autonomous WAF: The attack is in the pattern</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category>可观测性</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
-      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
-      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了在边缘节点用 eBPF 构建低延迟 UDP 洪水防护的工程实现与取舍，属于有技术细节的系统设计实践。
-原题：How we built UDP flood protection for Cloudflare Realtime</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>一线经验：防御 AI 驱动的网络攻击</title>
-      <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</guid>
-      <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
-      <description xml:lang="zh-CN">基于真实入侵事件的攻击链复盘，详细展示了 AI Agent 如何利用错误信息迭代绕过防护，并给出非生产环境与业务逻辑漏洞的防御要点，具备可迁移的工程价值。
-原题：Lessons from the front lines: Defending against AI-powered cyber attacks</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>安全</category>
-      <category>AI Agent</category>
-      <category>事故复盘</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>我对所有 TLA+ 模型检查器开发者的挑战</title>
-      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
-      <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
-      <pubDate>Tue, 22 Dec 2026 17:07:43 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讨论了 TLA+ 模型检查器在正确性验证之外可扩展的语义特性，如细化映射、时序算子、实数与实时约束，属于有技术深度的形式化验证工程分析。
-原题：My challenge to everyone making TLA+ model checkers</description>
-      <dc:creator>Hillel Wayne</dc:creator>
-      <category>测试工程</category>
-      <category>编译器与运行时</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
-    </item>
-    <item>
-      <title>Postgres 严格 overcommit 的经验教训</title>
-      <link>https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</link>
-      <guid isPermaLink="true">https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</guid>
-      <pubDate>Tue, 22 Dec 2026 16:34:02 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细记录了在 Postgres 上启用严格内存 overcommit 后遇到的真实故障、排查过程与取舍，包含 Ruby 启动内存映射、pg_tokenizer 预加载导致 fork 失败等可迁移的工程经验。
-原题：Lessons From Strict Overcommit on Postgres</description>
-      <dc:creator>ClickHouse</dc:creator>
-      <category>PostgreSQL</category>
-      <category>Linux</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
-    </item>
-    <item>
-      <title>构建 The Spark：为 WebGPU 重建的可组合粒子系统</title>
-      <link>https://tympanus.net/codrops/2026/12/22/the-spark/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/22/the-spark/</guid>
-      <pubDate>Tue, 22 Dec 2026 16:20:18 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了基于 WebGPU 与 TSL 重建粒子系统的工程实践，涵盖计算着色器模块化、共享粒子池与多发射器设计等可迁移的架构取舍。
-原题：Building The Spark: A Composable Particle System, Rebuilt for WebGPU</description>
-      <dc:creator>Codrops</dc:creator>
-      <category>前端工程</category>
-      <category>性能优化</category>
-      <category>JavaScript</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>如果你的数据分析 Agent 能在请求之间学习会怎样？</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了 GitHub 内部数据分析 Agent 的两条自动学习闭环：从查询历史构建可检索查询库、从会话日志中提炼失败模式并自动提 PR，包含过滤、指纹归一化、质量评分与离线评测等工程细节，属于有取舍分析的 AI 工程实践。
-原题：What if your data analytics agent can learn in between requests?</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>Google Shopping 中无需嵌入的主题发现</title>
-      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
-      <guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
-      <pubDate>Tue, 22 Dec 2026 15:57:40 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 Google Shopping 用 LLM 在离散文本域做主题发现、替代向量嵌入聚类的架构设计，并讨论了差分隐私下的效用取舍，具备可迁移的工程细节。
-原题：Embedding-free topic discovery in Google Shopping</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>为 AI Agent 带来实时安全监督</title>
-      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
-      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了 Google DeepMind 面向自主 AI Agent 的执行时安全监督机制，说明了规则与选择性 AI 推理混合的架构取舍、提示注入攻击的防护思路以及线上部署与第三方评测数据，属于有技术细节的 AI 工程安全实践。
-原题：Bringing real-time security oversight to AI agents</description>
-      <dc:creator>Google DeepMind</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>使用 Laravel Rust 发送 GitHub 发布提醒（第 4 部分）</title>
-      <link>https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇有具体实现细节的工程教程，展示了在 Laravel Rust 中通过迁移记录已见版本、复用 GitHub 查询、发送通知并用命令定时检查发布更新的完整设计。
-原题：Send GitHub Release Alerts with Laravel Rust (Part 4)</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>数据库</category>
-      <category>CI/CD</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>后量子数字签名</title>
-      <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:42:33 GMT</pubDate>
-      <description xml:lang="zh-CN">文章具体分析了后量子数字签名的工程取舍，包括签名体积膨胀、Zcash 采用哈希签名方案的动机及其长期局限，具有可迁移的密码工程参考价值。
-原题：Post-quantum digital signatures</description>
-      <dc:creator>John D. Cook</dc:creator>
-      <category>安全</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>逃出 Lean 网页编辑器的沙箱</title>
-      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇真实的沙箱逃逸漏洞分析，详细说明了 Bubblewrap 缺少 --unshare-ipc 导致会话间 IPC 隔离失效的复现过程，并附带 Lean 运行时与工具链的多个缺陷，具有可迁移的安全审查价值。
-原题：Escaping the Lean web editor&apos;s sandbox</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>安全</category>
-      <category>Linux</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
     </item>
   </channel>
 </rss>

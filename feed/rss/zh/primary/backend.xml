@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>在 vLLM-Omni 上使用 MiniCPM-o 5.5 实现全双工工具调用</title>
+      <link>https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入解析了 vLLM-Omni 上 MiniCPM-o 5.5 的全双工工具调用机制，涵盖 slot 协议、多模态嵌入布局、流式推理与工具执行并行的设计取舍，属于有实质技术细节的 AI 工程文章。
+原题：Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>LLM</category>
+      <category>实时通信</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>vime v0.4.0 — 跨硬件平台的高性能、可靠 RL 训练</title>
       <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
@@ -39,6 +54,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>拆解 Lakebase</title>
+      <link>https://www.databricks.com/blog/deconstructing-lakebase</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/deconstructing-lakebase</guid>
+      <pubDate>Mon, 28 Dec 2026 23:23:59 GMT</pubDate>
+      <description xml:lang="zh-CN">深入拆解了 Lakebase 的存算分离架构、Safekeeper/Pageserver 存储层、共享存储只读副本与动态 shared_buffers 等 PostgreSQL 内核改造，属于有实质技术细节的系统设计文章。
+原题：Deconstructing Lakebase</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>数据库</category>
+      <category>PostgreSQL</category>
+      <category>系统设计</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
       <title>用 webhook 和 AI 调试邮件</title>

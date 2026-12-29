@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</title>
+      <link>https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of full-duplex tool calling in vLLM-Omni, covering the slot protocol, multimodal embedding layout, and concurrent streaming inference and tool execution.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Realtime</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</title>
       <link>https://vllm.ai/blog/2026-12-29-vime-v0-4-0</link>
@@ -37,6 +51,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>Deconstructing Lakebase</title>
+      <link>https://www.databricks.com/blog/deconstructing-lakebase</link>
+      <guid isPermaLink="true">https://www.databricks.com/blog/deconstructing-lakebase</guid>
+      <pubDate>Mon, 28 Dec 2026 23:23:59 GMT</pubDate>
+      <description xml:lang="en">A detailed systems-engineering deep dive into Lakebase&apos;s disaggregated Postgres architecture, covering Safekeeper/Pageserver storage, shared-storage read replicas, and online shared_buffers resizing patches.</description>
+      <dc:creator>Databricks Blog</dc:creator>
+      <category>Databases</category>
+      <category>PostgreSQL</category>
+      <category>System Design</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
     <item>
       <title>Debug email with webhooks and AI</title>

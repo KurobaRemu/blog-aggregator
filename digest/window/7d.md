@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-29T09:08:36Z（北京时间 2026-12-29 17:08）
-篇数：82
-snapshot_id：770550ff9f15677e
+生成时间：2026-12-29T21:04:11Z（北京时间 2026-12-30 05:04）
+篇数：77
+snapshot_id：62ae8f63100d6bd1
+
+## 经典机器学习能从你的评测分数中发现什么
+- 来源：LangChain（公司团队）
+- 时间：2026-12-29T17:45:37Z（北京时间 2026-12-30 01:45）
+- 标签：AI工程, 机器学习, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.langchain.com/blog/machine-learning-eval-scores
+- 原题：What classic machine learning finds in your eval scores
+- 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
+
+## 为什么固定了 7.0 的 TypeScript，npm 却运行了 7.1
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-29T17:44:47Z（北京时间 2026-12-30 01:44）
+- 标签：构建与工具链, 调试, CI/CD
+- 领域：可观测性与性能, 工程效能与安全
+- 链接：https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss
+- 原题：Why npm Runs TypeScript 7.1 When You Pinned 7.0
+- 编辑理由：文章通过可复现实验深入剖析 npm 脚本解析 PATH 与本地依赖缺失导致 CI 使用错误 TypeScript 版本的机制，属于可迁移的调试与构建工具链实践。
+
+## 我们如何构建 raven-1 来评估百万 token 的 Agent 轨迹
+- 来源：LangChain（公司团队）
+- 时间：2026-12-29T17:40:51Z（北京时间 2026-12-30 01:40）
+- 标签：AI工程, LLM, AI Agent
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
+- 原题：How we built raven-1 to evaluate million-token agent trajectories
+- 编辑理由：文章详细介绍了面向百万 token 级 Agent 轨迹评估的模型架构、两阶段投影与决策设计、蒸馏训练及单卡推理优化，属于有实质技术细节的 AI 工程实践。
+
+## 为量子时代保障 Android 网络连接安全
+- 来源：Android（公司团队）
+- 时间：2026-12-29T16:14:07Z（北京时间 2026-12-30 00:14）
+- 标签：安全, 网络与协议, Android
+- 领域：基础设施与云原生, 前端与客户端, 工程效能与安全
+- 链接：https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era
+- 原题：Securing Android's network connections for the quantum era
+- 编辑理由：文章详细说明了 Android 网络栈向后量子密码迁移的具体计划、时间线和开发者适配要点，包含 TLS 密钥交换、证书链与信任锚等可操作的工程细节。
 
 ## 生产环境中的客户体验（CX）Agent：来自 Lyft、Vodafone 和 LATAM Airlines 的经验
 - 来源：LangChain（公司团队）
@@ -21,6 +57,15 @@ snapshot_id：770550ff9f15677e
 - 链接：https://www.langchain.com/blog/towards-automating-eval-engineering
 - 原题：Eval Engineering Skill: Build Evals From Repo Context and Traces
 - 编辑理由：文章深入介绍了用仓库上下文与 trace 构建可执行 eval 的工程方法，涵盖环境隔离、验证器迭代、防 reward hacking 等可迁移的 AI 工程实践。
+
+## 在 vLLM-Omni 上使用 MiniCPM-o 5.5 实现全双工工具调用
+- 来源：vLLM（公司团队）
+- 时间：2026-12-29T00:00:00Z（仅日期，北京时间 2026-12-29）
+- 标签：AI工程, LLM, 实时通信
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-29-minicpm-o-5-5
+- 原题：Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni
+- 编辑理由：文章深入解析了 vLLM-Omni 上 MiniCPM-o 5.5 的全双工工具调用机制，涵盖 slot 协议、多模态嵌入布局、流式推理与工具执行并行的设计取舍，属于有实质技术细节的 AI 工程文章。
 
 ## vime v0.4.0 — 跨硬件平台的高性能、可靠 RL 训练
 - 来源：vLLM（公司团队）
@@ -48,6 +93,15 @@ snapshot_id：770550ff9f15677e
 - 链接：https://vllm.ai/blog/2026-12-29-magi2-day0
 - 原题：MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model
 - 编辑理由：文章深入介绍了 482B MoE 扩散模型在 vLLM-Omni 上的并行切分、all-to-all 通信与专家量化精度取舍，并给出实测显存与延迟数据，属于有工程细节的推理系统实践。
+
+## 拆解 Lakebase
+- 来源：Databricks Blog（公司团队）
+- 时间：2026-12-28T23:23:59Z（北京时间 2026-12-29 07:23）
+- 标签：数据库, PostgreSQL, 系统设计
+- 领域：后端与架构, 数据与存储
+- 链接：https://www.databricks.com/blog/deconstructing-lakebase
+- 原题：Deconstructing Lakebase
+- 编辑理由：深入拆解了 Lakebase 的存算分离架构、Safekeeper/Pageserver 存储层、共享存储只读副本与动态 shared_buffers 等 PostgreSQL 内核改造，属于有实质技术细节的系统设计文章。
 
 ## 用 webhook 和 AI 调试邮件
 - 来源：Postmark（公司团队）
@@ -148,6 +202,15 @@ snapshot_id：770550ff9f15677e
 - 原题：Tracing vs. Logging for AI Workloads: Why LLM Observability Uses Each
 - 编辑理由：文章深入讨论了 LLM 可观测性中日志、追踪与指标的分工及上下文关联，包含高基数事件、OpenTelemetry 关联和统一数据模型等可迁移的工程实践。
 
+## 如何让非开发者安全地编辑文档模板
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-28T13:21:27Z（北京时间 2026-12-28 21:21）
+- 标签：软件工程, 安全, 测试工程
+- 领域：工程效能与安全
+- 链接：https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss
+- 原题：How to Let Non-Developers Edit Document Templates Safely
+- 编辑理由：文章围绕让非开发者安全编辑文档模板这一真实工程问题，给出了分层权限、字段白名单校验脚本、安全填充与版本回滚等具体设计取舍，具备可迁移的实践细节。
+
 ## 我早就装了 tmux
 - 来源：Stefano Marinelli（个人博客）
 - 时间：2026-12-28T08:15:00Z（北京时间 2026-12-28 16:15）
@@ -174,6 +237,15 @@ snapshot_id：770550ff9f15677e
 - 链接：https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin
 - 原题：From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution
 - 编辑理由：文章深入剖析 vLLM Ascend 硬件插件架构的演进，涵盖多进程插件发现、算子与 KV cache 钩子、Day-0 模型支持及升级兼容性等具体工程取舍，具有可迁移的架构设计价值。
+
+## 理解浏览器视频流：分片如何传输与拼接
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-27T18:07:09Z（北京时间 2026-12-28 02:07）
+- 标签：前端工程, 网络与协议, JavaScript
+- 领域：基础设施与云原生, 编程语言与底层, 前端与客户端
+- 链接：https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss
+- 原题：Understanding Browser Video Streams: How Segments Are Delivered and Joined
+- 编辑理由：文章深入讲解浏览器端 HLS 分片拉取与拼接的实现细节，并分析服务端与客户端方案的 CORS 约束与取舍，具有可迁移的工程价值。
 
 ## 如何在 MySQL 中统计已支付订单而不重复计数
 - 来源：SitePoint（公司团队）
@@ -273,15 +345,6 @@ snapshot_id：770550ff9f15677e
 - 链接：https://www.langchain.com/blog/how-current-models-misbehave
 - 原题：How current models misbehave
 - 编辑理由：基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。
-
-## 经典机器学习能从你的评测分数中发现什么
-- 来源：LangChain（公司团队）
-- 时间：2026-12-26T00:14:05Z（北京时间 2026-12-26 08:14）
-- 标签：AI工程, 机器学习, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://www.langchain.com/blog/machine-learning-eval-scores
-- 原题：What classic machine learning finds in your eval scores
-- 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
 
 ## 信息图生成器如何工作：模板、SVG 图表与可分享图形的导出
 - 来源：SitePoint（公司团队）
@@ -631,111 +694,3 @@ snapshot_id：770550ff9f15677e
 - 链接：https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/
 - 原题：How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore
 - 编辑理由：文章详细介绍了基于 Amazon Bedrock AgentCore 与 AWS Device Farm 构建移动端 AI 测试代理的架构设计、长会话隔离、证据留存与成本优化取舍，具备可迁移的工程细节。
-
-## 推出 Autonomous WAF：攻击藏在模式之中
-- 来源：Cloudflare（公司团队）
-- 时间：2026-12-22T20:50:57Z（北京时间 2026-12-23 04:50）
-- 标签：安全, AI工程, 可观测性
-- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
-- 链接：https://blog.cloudflare.com/autonomous-waf/
-- 原题：Introducing Autonomous WAF: The attack is in the pattern
-- 编辑理由：文章深入介绍了基于跨请求时序与基线对比的有状态 WAF 检测架构，包含启发式、统计、ML 与 LLM 多阶段判定流程及真实攻击模式分析，具备可迁移的工程细节。
-
-## 我们如何为 Cloudflare Realtime 构建 UDP 洪水防护
-- 来源：Cloudflare（公司团队）
-- 时间：2026-12-22T18:28:16Z（北京时间 2026-12-23 02:28）
-- 标签：网络与协议, 安全, 性能优化
-- 领域：基础设施与云原生, 可观测性与性能, 工程效能与安全
-- 链接：https://blog.cloudflare.com/dos-protection-stun-turn/
-- 原题：How we built UDP flood protection for Cloudflare Realtime
-- 编辑理由：文章深入介绍了在边缘节点用 eBPF 构建低延迟 UDP 洪水防护的工程实现与取舍，属于有技术细节的系统设计实践。
-
-## 一线经验：防御 AI 驱动的网络攻击
-- 来源：Cloudflare（公司团队）
-- 时间：2026-12-22T17:10:18Z（北京时间 2026-12-23 01:10）
-- 标签：安全, AI Agent, 事故复盘
-- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
-- 链接：https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
-- 原题：Lessons from the front lines: Defending against AI-powered cyber attacks
-- 编辑理由：基于真实入侵事件的攻击链复盘，详细展示了 AI Agent 如何利用错误信息迭代绕过防护，并给出非生产环境与业务逻辑漏洞的防御要点，具备可迁移的工程价值。
-
-## 我对所有 TLA+ 模型检查器开发者的挑战
-- 来源：Hillel Wayne（个人博客）
-- 时间：2026-12-22T17:07:43Z（北京时间 2026-12-23 01:07）
-- 标签：测试工程, 编译器与运行时, 软件工程
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/
-- 原题：My challenge to everyone making TLA+ model checkers
-- 编辑理由：文章深入讨论了 TLA+ 模型检查器在正确性验证之外可扩展的语义特性，如细化映射、时序算子、实数与实时约束，属于有技术深度的形式化验证工程分析。
-
-## Postgres 严格 overcommit 的经验教训
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-22T16:34:02Z（北京时间 2026-12-23 00:34）
-- 标签：PostgreSQL, Linux, SRE
-- 领域：数据与存储, 基础设施与云原生
-- 链接：https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres
-- 原题：Lessons From Strict Overcommit on Postgres
-- 编辑理由：文章详细记录了在 Postgres 上启用严格内存 overcommit 后遇到的真实故障、排查过程与取舍，包含 Ruby 启动内存映射、pg_tokenizer 预加载导致 fork 失败等可迁移的工程经验。
-
-## 构建 The Spark：为 WebGPU 重建的可组合粒子系统
-- 来源：Codrops（公司团队）
-- 时间：2026-12-22T16:20:18Z（北京时间 2026-12-23 00:20）
-- 标签：前端工程, 性能优化, JavaScript
-- 领域：可观测性与性能, 编程语言与底层, 前端与客户端
-- 链接：https://tympanus.net/codrops/2026/12/22/the-spark/
-- 原题：Building The Spark: A Composable Particle System, Rebuilt for WebGPU
-- 编辑理由：文章深入介绍了基于 WebGPU 与 TSL 重建粒子系统的工程实践，涵盖计算着色器模块化、共享粒子池与多发射器设计等可迁移的架构取舍。
-
-## 如果你的数据分析 Agent 能在请求之间学习会怎样？
-- 来源：GitHub Blog（公司团队）
-- 时间：2026-12-22T16:00:00Z（北京时间 2026-12-23 00:00）
-- 标签：AI工程, AI Agent, LLM
-- 领域：AI 与机器学习
-- 链接：https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
-- 原题：What if your data analytics agent can learn in between requests?
-- 编辑理由：文章详细介绍了 GitHub 内部数据分析 Agent 的两条自动学习闭环：从查询历史构建可检索查询库、从会话日志中提炼失败模式并自动提 PR，包含过滤、指纹归一化、质量评分与离线评测等工程细节，属于有取舍分析的 AI 工程实践。
-
-## Google Shopping 中无需嵌入的主题发现
-- 来源：Google Research（公司团队）
-- 时间：2026-12-22T15:57:40Z（北京时间 2026-12-22 23:57）
-- 标签：AI工程, LLM, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/
-- 原题：Embedding-free topic discovery in Google Shopping
-- 编辑理由：文章深入介绍了 Google Shopping 用 LLM 在离散文本域做主题发现、替代向量嵌入聚类的架构设计，并讨论了差分隐私下的效用取舍，具备可迁移的工程细节。
-
-## 为 AI Agent 带来实时安全监督
-- 来源：Google DeepMind（公司团队）
-- 时间：2026-12-22T14:02:46Z（北京时间 2026-12-22 22:02）
-- 标签：AI Agent, 安全, AI工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-- 原题：Bringing real-time security oversight to AI agents
-- 编辑理由：文章介绍了 Google DeepMind 面向自主 AI Agent 的执行时安全监督机制，说明了规则与选择性 AI 推理混合的架构取舍、提示注入攻击的防护思路以及线上部署与第三方评测数据，属于有技术细节的 AI 工程安全实践。
-
-## 使用 Laravel Rust 发送 GitHub 发布提醒（第 4 部分）
-- 来源：Laravel（公司团队）
-- 时间：2026-12-22T14:00:00Z（北京时间 2026-12-22 22:00）
-- 标签：数据库, CI/CD
-- 领域：数据与存储, 工程效能与安全
-- 链接：https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- 原题：Send GitHub Release Alerts with Laravel Rust (Part 4)
-- 编辑理由：这是一篇有具体实现细节的工程教程，展示了在 Laravel Rust 中通过迁移记录已见版本、复用 GitHub 查询、发送通知并用命令定时检查发布更新的完整设计。
-
-## 后量子数字签名
-- 来源：John D. Cook（个人博客）
-- 时间：2026-12-22T12:42:33Z（北京时间 2026-12-22 20:42）
-- 标签：安全
-- 领域：工程效能与安全
-- 链接：https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/
-- 原题：Post-quantum digital signatures
-- 编辑理由：文章具体分析了后量子数字签名的工程取舍，包括签名体积膨胀、Zcash 采用哈希签名方案的动机及其长期局限，具有可迁移的密码工程参考价值。
-
-## 逃出 Lean 网页编辑器的沙箱
-- 来源：Trail of Bits（公司团队）
-- 时间：2026-12-22T12:00:00Z（北京时间 2026-12-22 20:00）
-- 标签：安全, Linux, 调试
-- 领域：基础设施与云原生, 可观测性与性能, 工程效能与安全
-- 链接：https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
-- 原题：Escaping the Lean web editor's sandbox
-- 编辑理由：这是一篇真实的沙箱逃逸漏洞分析，详细说明了 Bubblewrap 缺少 --unshare-ipc 导致会话间 IPC 隔离失效的复现过程，并附带 Lean 运行时与工具链的多个缺陷，具有可迁移的安全审查价值。

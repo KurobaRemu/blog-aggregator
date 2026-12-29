@@ -1,102 +1,38 @@
-# Engineering Blogs · Daily · 2026-12-29
+# Engineering Blogs · Daily · 2026-12-30
 
-Generated: 2026-12-29T09:08:36Z (Asia/Shanghai 2026-12-29 17:08)
-Count: 12
-snapshot_id: e369172d6a440412
+Generated: 2026-12-29T21:04:11Z (Asia/Shanghai 2026-12-30 05:04)
+Count: 4
+snapshot_id: d23f497f02b45c66
 Editor notes are in English.
 
-## Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
+## What classic machine learning finds in your eval scores
 - Source: LangChain (Teams)
-- Time: 2026-12-29T03:13:37Z (Asia/Shanghai 2026-12-29 11:13)
-- Tags: AI Agent, LLM, AI Engineering
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines
-- Editor note: Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
-
-## Eval Engineering Skill: Build Evals From Repo Context and Traces
-- Source: LangChain (Teams)
-- Time: 2026-12-29T03:12:48Z (Asia/Shanghai 2026-12-29 11:12)
-- Tags: AI Engineering, AI Agent, Testing
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.langchain.com/blog/towards-automating-eval-engineering
-- Editor note: LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.
-
-## vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms
-- Source: vLLM (Teams)
-- Time: 2026-12-29T00:00:00Z (date only, Asia/Shanghai 2026-12-29)
-- Tags: AI Engineering, Distributed Systems, Performance
-- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-29-vime-v0-4-0
-- Editor note: A detailed engineering account of distributed async rollout, sparse delta weight synchronization, and online speculative decoding in an RL training framework, with concrete benchmarks and consistency verification.
-
-## A New HTTP Method for the Queries GET Couldn’t Handle
-- Source: Amit Merchant (Indie)
-- Time: 2026-12-29T00:00:00Z (date only, Asia/Shanghai 2026-12-29)
-- Tags: API Design, Networking, JavaScript
-- Domains: Backend & Architecture, Infra & Cloud Native, Languages & Systems
-- Link: https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/
-- Editor note: It explains the new HTTP QUERY method from RFC 10008, compares its safety and idempotency semantics with GET and POST, and shows practical JavaScript, PHP, and Cloudflare usage for complex read queries.
-
-## MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model
-- Source: vLLM (Teams)
-- Time: 2026-12-29T00:00:00Z (date only, Asia/Shanghai 2026-12-29)
-- Tags: AI Engineering, LLM, Performance
+- Time: 2026-12-29T17:45:37Z (Asia/Shanghai 2026-12-30 01:45)
+- Tags: AI Engineering, Machine Learning, Observability
 - Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-29-magi2-day0
-- Editor note: A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.
+- Link: https://www.langchain.com/blog/machine-learning-eval-scores
+- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
 
-## Debug email with webhooks and AI
-- Source: Postmark (Teams)
-- Time: 2026-12-28T19:12:00Z (Asia/Shanghai 2026-12-29 03:12)
-- Tags: Observability, Debugging, Event-Driven
-- Domains: Backend & Architecture, Observability & Perf
-- Link: https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai
-- Editor note: It explains how to build email observability from webhook events and walks through seven root causes for missing email, offering practical, transferable debugging guidance.
-
-## Inside WalListener: Open sourcing and technical deep-dive
-- Source: ClickHouse (Teams)
-- Time: 2026-12-28T18:42:51Z (Asia/Shanghai 2026-12-29 02:42)
-- Tags: PostgreSQL, Databases, Kubernetes
-- Domains: Data & Storage, Infra & Cloud Native
-- Link: https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive
-- Editor note: A detailed engineering deep-dive into WalListener's WAL persistence design, the latency-versus-IOPS trade-off between batching and sole-acker mode, and its Kubernetes deployment for managed Postgres.
-
-## Why position: sticky Stops Working With overflow-x: hidden
+## Why npm Runs TypeScript 7.1 When You Pinned 7.0
 - Source: SitePoint (Teams)
-- Time: 2026-12-28T17:34:30Z (Asia/Shanghai 2026-12-29 01:34)
-- Tags: CSS, Frontend, Debugging
-- Domains: Observability & Perf, Frontend & Mobile
-- Link: https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss
-- Editor note: A focused CSS debugging piece that reproduces the sticky-positioning failure, explains the scrollport mechanics behind it, and compares fixes with measured browser results.
+- Time: 2026-12-29T17:44:47Z (Asia/Shanghai 2026-12-30 01:44)
+- Tags: Build & Tooling, Debugging, CI/CD
+- Domains: Observability & Perf, Eng & Security
+- Link: https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss
+- Editor note: A reproducible investigation into how npm script PATH resolution and omitted dev dependencies can silently run the wrong TypeScript compiler in CI, with practical debugging steps.
 
-## Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-28T17:00:33Z (Asia/Shanghai 2026-12-29 01:00)
-- Tags: Databases, Performance, Observability
-- Domains: Data & Storage, Observability & Perf
-- Link: https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/
-- Editor note: It provides a concrete, signal-driven method for deciding whether to switch Aurora storage configurations, combining cost thresholds with commit-path wait events and CPU saturation checks to separate storage bottlenecks from compute limits.
+## How we built raven-1 to evaluate million-token agent trajectories
+- Source: LangChain (Teams)
+- Time: 2026-12-29T17:40:51Z (Asia/Shanghai 2026-12-30 01:40)
+- Tags: AI Engineering, LLM, AI Agent
+- Domains: AI & Machine Learning
+- Link: https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
+- Editor note: It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.
 
-## From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog
-- Source: Netflix TechBlog (Teams)
-- Time: 2026-12-28T16:47:45Z (Asia/Shanghai 2026-12-29 00:47)
-- Tags: AI Engineering, Performance, System Design
-- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
-- Link: https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4
-- Editor note: A detailed engineering case study of rebuilding Netflix's media ML pipeline, showing how profiling revealed that most latency was waiting rather than compute and how the platform was redesigned around skipping redundant work and isolated testing.
-
-## Keep logical replication slots across RDS for PostgreSQL upgrades
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-28T16:36:23Z (Asia/Shanghai 2026-12-29 00:36)
-- Tags: PostgreSQL, Databases, AWS
-- Domains: Data & Storage, Infra & Cloud Native
-- Link: https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/
-- Editor note: It explains how PostgreSQL 17+ preserves logical replication slots during major version upgrades and walks through native replication and AWS DMS scenarios with concrete prerequisites and steps.
-
-## Re-architecting GitHub’s DNS: Building a simpler, more resilient stack
-- Source: GitHub Blog (Teams)
-- Time: 2026-12-28T16:00:00Z (Asia/Shanghai 2026-12-29 00:00)
-- Tags: System Design, Networking, SRE
-- Domains: Backend & Architecture, Infra & Cloud Native
-- Link: https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
-- Editor note: A detailed engineering account of GitHub's internal DNS re-architecture, covering component consolidation, the trade-offs of abandoning zone transfers, state replication with Lightning Stream, and safe validation via dnstap shadow traffic.
+## Securing Android's network connections for the quantum era
+- Source: Android (Teams)
+- Time: 2026-12-29T16:14:07Z (Asia/Shanghai 2026-12-30 00:14)
+- Tags: Security, Networking, Android
+- Domains: Infra & Cloud Native, Frontend & Mobile, Eng & Security
+- Link: https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era
+- Editor note: It lays out Android's concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.

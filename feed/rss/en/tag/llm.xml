@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Tue, 29 Dec 2026 17:40:51 GMT</pubDate>
+      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
     <item>
       <title>Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</title>
       <link>https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</link>
@@ -20,6 +33,20 @@
       <category>AI Engineering</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</title>
+      <link>https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering walkthrough of full-duplex tool calling in vLLM-Omni, covering the slot protocol, multimodal embedding layout, and concurrent streaming inference and tool execution.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>Realtime</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
     <item>
       <title>MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model</title>
@@ -170,32 +197,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>What if your data analytics agent can learn in between requests?</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of two automated learning loops for an in-house analytics agent, covering query fingerprinting, quality scoring, failure-pattern mining, and offline evaluation with measured accuracy gains.</description>
-      <dc:creator>GitHub Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://github.blog/feed/">GitHub Blog</source>
-    </item>
-    <item>
-      <title>Embedding-free topic discovery in Google Shopping</title>
-      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
-      <guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
-      <pubDate>Tue, 22 Dec 2026 15:57:40 GMT</pubDate>
-      <description xml:lang="en">It details an embedding-free, LLM-driven topic discovery architecture with differential privacy trade-offs, offering transferable engineering insight into intent modeling at scale.</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
     </item>
   </channel>
 </rss>

@@ -4,9 +4,69 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-29T09:08:36Z</updated>
+  <updated>2026-12-29T21:04:11Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>What classic machine learning finds in your eval scores</title>
+    <link href="https://www.langchain.com/blog/machine-learning-eval-scores" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/machine-learning-eval-scores</id>
+    <published>2026-12-29T17:45:37Z</published>
+    <updated>2026-12-29T17:45:37Z</updated>
+    <summary xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</summary>
+    <content type="text" xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Machine Learning"/>
+    <category term="Observability"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Why npm Runs TypeScript 7.1 When You Pinned 7.0</title>
+    <link href="https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</id>
+    <published>2026-12-29T17:44:47Z</published>
+    <updated>2026-12-29T17:44:47Z</updated>
+    <summary xml:lang="en">A reproducible investigation into how npm script PATH resolution and omitted dev dependencies can silently run the wrong TypeScript compiler in CI, with practical debugging steps.</summary>
+    <content type="text" xml:lang="en">A reproducible investigation into how npm script PATH resolution and omitted dev dependencies can silently run the wrong TypeScript compiler in CI, with practical debugging steps.</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="Build &amp; Tooling"/>
+    <category term="Debugging"/>
+    <category term="CI/CD"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+    <link href="https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories" rel="alternate" type="text/html"/>
+    <id>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</id>
+    <published>2026-12-29T17:40:51Z</published>
+    <updated>2026-12-29T17:40:51Z</updated>
+    <summary xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</summary>
+    <content type="text" xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</content>
+    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="AI Agent"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Securing Android&apos;s network connections for the quantum era</title>
+    <link href="https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era" rel="alternate" type="text/html"/>
+    <id>https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</id>
+    <published>2026-12-29T16:14:07Z</published>
+    <updated>2026-12-29T16:14:07Z</updated>
+    <summary xml:lang="en">It lays out Android&apos;s concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.</summary>
+    <content type="text" xml:lang="en">It lays out Android&apos;s concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.</content>
+    <author><name>Android</name><uri>https://android-developers.blogspot.com/</uri></author>
+    <category term="Security"/>
+    <category term="Networking"/>
+    <category term="Android"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</title>
     <link href="https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines" rel="alternate" type="text/html"/>
@@ -35,6 +95,21 @@
     <category term="Testing"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</title>
+    <link href="https://vllm.ai/blog/2026-12-29-minicpm-o-5-5" rel="alternate" type="text/html"/>
+    <id>https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering walkthrough of full-duplex tool calling in vLLM-Omni, covering the slot protocol, multimodal embedding layout, and concurrent streaming inference and tool execution.</summary>
+    <content type="text" xml:lang="en">A detailed engineering walkthrough of full-duplex tool calling in vLLM-Omni, covering the slot protocol, multimodal embedding layout, and concurrent streaming inference and tool execution.</content>
+    <author><name>vLLM</name><uri>https://vllm.ai/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="LLM"/>
+    <category term="Realtime"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</title>
@@ -82,6 +157,21 @@
     <category term="Performance"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Deconstructing Lakebase</title>
+    <link href="https://www.databricks.com/blog/deconstructing-lakebase" rel="alternate" type="text/html"/>
+    <id>https://www.databricks.com/blog/deconstructing-lakebase</id>
+    <published>2026-12-28T23:23:59Z</published>
+    <updated>2026-12-28T23:23:59Z</updated>
+    <summary xml:lang="en">A detailed systems-engineering deep dive into Lakebase&apos;s disaggregated Postgres architecture, covering Safekeeper/Pageserver storage, shared-storage read replicas, and online shared_buffers resizing patches.</summary>
+    <content type="text" xml:lang="en">A detailed systems-engineering deep dive into Lakebase&apos;s disaggregated Postgres architecture, covering Safekeeper/Pageserver storage, shared-storage read replicas, and online shared_buffers resizing patches.</content>
+    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
+    <category term="Databases"/>
+    <category term="PostgreSQL"/>
+    <category term="System Design"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Debug email with webhooks and AI</title>
@@ -250,6 +340,20 @@
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>How to Let Non-Developers Edit Document Templates Safely</title>
+    <link href="https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss</id>
+    <published>2026-12-28T13:21:27Z</published>
+    <updated>2026-12-28T13:21:27Z</updated>
+    <summary xml:lang="en">A practical engineering walkthrough of safely letting non-developers edit document templates, covering layered ownership, allowlist validation, safe data filling, and reversible publishing.</summary>
+    <content type="text" xml:lang="en">A practical engineering walkthrough of safely letting non-developers edit document templates, covering layered ownership, allowlist validation, safe data filling, and reversible publishing.</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="Software Engineering"/>
+    <category term="Security"/>
+    <category term="Testing"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>I Already Had tmux</title>
     <link href="https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/" rel="alternate" type="text/html"/>
     <id>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</id>
@@ -292,6 +396,22 @@
     <category term="LLM"/>
     <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Understanding Browser Video Streams: How Segments Are Delivered and Joined</title>
+    <link href="https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss</id>
+    <published>2026-12-27T18:07:09Z</published>
+    <updated>2026-12-27T18:07:09Z</updated>
+    <summary xml:lang="en">A practical walkthrough of fetching and reassembling HLS segments in the browser, with a clear analysis of the CORS constraints and trade-offs between server-side and client-side processing.</summary>
+    <content type="text" xml:lang="en">A practical walkthrough of fetching and reassembling HLS segments in the browser, with a clear analysis of the CORS constraints and trade-offs between server-side and client-side processing.</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="Frontend"/>
+    <category term="Networking"/>
+    <category term="JavaScript"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>How to Count Paid Orders in MySQL Without Counting Them Twice</title>
@@ -457,21 +577,6 @@
     <category term="Security"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>What classic machine learning finds in your eval scores</title>
-    <link href="https://www.langchain.com/blog/machine-learning-eval-scores" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/machine-learning-eval-scores</id>
-    <published>2026-12-26T00:14:05Z</published>
-    <updated>2026-12-26T00:14:05Z</updated>
-    <summary xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</summary>
-    <content type="text" xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Machine Learning"/>
-    <category term="Observability"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics</title>
@@ -1055,185 +1160,6 @@ Original title: OceanLake 引擎：从设计理念到关键应用场景</content
     <category term="AWS"/>
     <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Introducing Autonomous WAF: The attack is in the pattern</title>
-    <link href="https://blog.cloudflare.com/autonomous-waf/" rel="alternate" type="text/html"/>
-    <id>https://blog.cloudflare.com/autonomous-waf/</id>
-    <published>2026-12-22T20:50:57Z</published>
-    <updated>2026-12-22T20:50:57Z</updated>
-    <summary xml:lang="en">It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.</summary>
-    <content type="text" xml:lang="en">It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.</content>
-    <author><name>Cloudflare</name><uri>https://blog.cloudflare.com/</uri></author>
-    <category term="Security"/>
-    <category term="AI Engineering"/>
-    <category term="Observability"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How we built UDP flood protection for Cloudflare Realtime</title>
-    <link href="https://blog.cloudflare.com/dos-protection-stun-turn/" rel="alternate" type="text/html"/>
-    <id>https://blog.cloudflare.com/dos-protection-stun-turn/</id>
-    <published>2026-12-22T18:28:16Z</published>
-    <updated>2026-12-22T18:28:16Z</updated>
-    <summary xml:lang="en">A detailed engineering account of building low-latency UDP flood protection with eBPF at the edge, including the design trade-offs behind protecting real-time STUN/TURN services.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of building low-latency UDP flood protection with eBPF at the edge, including the design trade-offs behind protecting real-time STUN/TURN services.</content>
-    <author><name>Cloudflare</name><uri>https://blog.cloudflare.com/</uri></author>
-    <category term="Networking"/>
-    <category term="Security"/>
-    <category term="Performance"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Lessons from the front lines: Defending against AI-powered cyber attacks</title>
-    <link href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/" rel="alternate" type="text/html"/>
-    <id>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</id>
-    <published>2026-12-22T17:10:18Z</published>
-    <updated>2026-12-22T17:10:18Z</updated>
-    <summary xml:lang="en">A detailed post-incident walkthrough of an AI-agent-driven intrusion that shows how error messages fuel adaptive attacks and offers concrete defensive lessons for non-production environments and business-logic flaws.</summary>
-    <content type="text" xml:lang="en">A detailed post-incident walkthrough of an AI-agent-driven intrusion that shows how error messages fuel adaptive attacks and offers concrete defensive lessons for non-production environments and business-logic flaws.</content>
-    <author><name>Cloudflare</name><uri>https://blog.cloudflare.com/</uri></author>
-    <category term="Security"/>
-    <category term="AI Agent"/>
-    <category term="Incident Review"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>My challenge to everyone making TLA+ model checkers</title>
-    <link href="https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/" rel="alternate" type="text/html"/>
-    <id>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</id>
-    <published>2026-12-22T17:07:43Z</published>
-    <updated>2026-12-22T17:07:43Z</updated>
-    <summary xml:lang="en">A substantive engineering analysis of TLA+ model checkers, arguing for expanding semantic coverage beyond TLC-compatible performance gains and detailing concrete unsupported features.</summary>
-    <content type="text" xml:lang="en">A substantive engineering analysis of TLA+ model checkers, arguing for expanding semantic coverage beyond TLC-compatible performance gains and detailing concrete unsupported features.</content>
-    <author><name>Hillel Wayne</name><uri>https://buttondown.com/hillelwayne/</uri></author>
-    <category term="Testing"/>
-    <category term="Compilers &amp; Runtimes"/>
-    <category term="Software Engineering"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Lessons From Strict Overcommit on Postgres</title>
-    <link href="https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres" rel="alternate" type="text/html"/>
-    <id>https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres</id>
-    <published>2026-12-22T16:34:02Z</published>
-    <updated>2026-12-22T16:34:02Z</updated>
-    <summary xml:lang="en">A detailed production account of strict memory overcommit on Postgres, covering real failures, root-cause debugging, and practical trade-offs around Ruby startup mappings and pg_tokenizer preloading.</summary>
-    <content type="text" xml:lang="en">A detailed production account of strict memory overcommit on Postgres, covering real failures, root-cause debugging, and practical trade-offs around Ruby startup mappings and pg_tokenizer preloading.</content>
-    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
-    <category term="PostgreSQL"/>
-    <category term="Linux"/>
-    <category term="SRE"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Building The Spark: A Composable Particle System, Rebuilt for WebGPU</title>
-    <link href="https://tympanus.net/codrops/2026/12/22/the-spark/" rel="alternate" type="text/html"/>
-    <id>https://tympanus.net/codrops/2026/12/22/the-spark/</id>
-    <published>2026-12-22T16:20:18Z</published>
-    <updated>2026-12-22T16:20:18Z</updated>
-    <summary xml:lang="en">A detailed engineering case study on rebuilding a particle system with WebGPU compute shaders and TSL, covering modular simulation passes, shared pools across emitters, and GPU-side sub-emitters.</summary>
-    <content type="text" xml:lang="en">A detailed engineering case study on rebuilding a particle system with WebGPU compute shaders and TSL, covering modular simulation passes, shared pools across emitters, and GPU-side sub-emitters.</content>
-    <author><name>Codrops</name><uri>https://tympanus.net/codrops/</uri></author>
-    <category term="Frontend"/>
-    <category term="Performance"/>
-    <category term="JavaScript"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>What if your data analytics agent can learn in between requests?</title>
-    <link href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" rel="alternate" type="text/html"/>
-    <id>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</id>
-    <published>2026-12-22T16:00:00Z</published>
-    <updated>2026-12-22T16:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of two automated learning loops for an in-house analytics agent, covering query fingerprinting, quality scoring, failure-pattern mining, and offline evaluation with measured accuracy gains.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of two automated learning loops for an in-house analytics agent, covering query fingerprinting, quality scoring, failure-pattern mining, and offline evaluation with measured accuracy gains.</content>
-    <author><name>GitHub Blog</name><uri>https://github.com/blog/category/engineering</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Embedding-free topic discovery in Google Shopping</title>
-    <link href="https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/" rel="alternate" type="text/html"/>
-    <id>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</id>
-    <published>2026-12-22T15:57:40Z</published>
-    <updated>2026-12-22T15:57:40Z</updated>
-    <summary xml:lang="en">It details an embedding-free, LLM-driven topic discovery architecture with differential privacy trade-offs, offering transferable engineering insight into intent modeling at scale.</summary>
-    <content type="text" xml:lang="en">It details an embedding-free, LLM-driven topic discovery architecture with differential privacy trade-offs, offering transferable engineering insight into intent modeling at scale.</content>
-    <author><name>Google Research</name><uri>https://research.google/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="LLM"/>
-    <category term="Machine Learning"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Bringing real-time security oversight to AI agents</title>
-    <link href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="alternate" type="text/html"/>
-    <id>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</id>
-    <published>2026-12-22T14:02:46Z</published>
-    <updated>2026-12-22T14:02:46Z</updated>
-    <summary xml:lang="en">It describes a hybrid execution-time security oversight design for autonomous AI agents, with concrete architecture trade-offs, prompt-injection defenses, and live deployment and third-party evaluation results.</summary>
-    <content type="text" xml:lang="en">It describes a hybrid execution-time security oversight design for autonomous AI agents, with concrete architecture trade-offs, prompt-injection defenses, and live deployment and third-party evaluation results.</content>
-    <author><name>Google DeepMind</name><uri>https://deepmind.google/</uri></author>
-    <category term="AI Agent"/>
-    <category term="Security"/>
-    <category term="AI Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Send GitHub Release Alerts with Laravel Rust (Part 4)</title>
-    <link href="https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
-    <id>https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
-    <published>2026-12-22T14:00:00Z</published>
-    <updated>2026-12-22T14:00:00Z</updated>
-    <summary xml:lang="en">A hands-on engineering tutorial that walks through schema migration, shared GitHub release lookup, notification delivery, and a scheduled command for release alerts in Laravel Rust.</summary>
-    <content type="text" xml:lang="en">A hands-on engineering tutorial that walks through schema migration, shared GitHub release lookup, notification delivery, and a scheduled command for release alerts in Laravel Rust.</content>
-    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
-    <category term="Databases"/>
-    <category term="CI/CD"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Post-quantum digital signatures</title>
-    <link href="https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/" rel="alternate" type="text/html"/>
-    <id>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</id>
-    <published>2026-12-22T12:42:33Z</published>
-    <updated>2026-12-22T12:42:33Z</updated>
-    <summary xml:lang="en">It offers a concrete engineering trade-off analysis of post-quantum signatures, covering signature size overhead and why Zcash chose a hash-based scheme with its long-term limitations.</summary>
-    <content type="text" xml:lang="en">It offers a concrete engineering trade-off analysis of post-quantum signatures, covering signature size overhead and why Zcash chose a hash-based scheme with its long-term limitations.</content>
-    <author><name>John D. Cook</name><uri>https://www.johndcook.com/blog/</uri></author>
-    <category term="Security"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Escaping the Lean web editor&apos;s sandbox</title>
-    <link href="https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/" rel="alternate" type="text/html"/>
-    <id>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</id>
-    <published>2026-12-22T12:00:00Z</published>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <summary xml:lang="en">A concrete sandbox-escape writeup showing how a missing --unshare-ipc flag in Bubblewrap let Lean web editor sessions read each other&apos;s System V message queues, plus related runtime and tooling bugs worth reviewing.</summary>
-    <content type="text" xml:lang="en">A concrete sandbox-escape writeup showing how a missing --unshare-ipc flag in Bubblewrap let Lean web editor sessions read each other&apos;s System V message queues, plus related runtime and tooling bugs worth reviewing.</content>
-    <author><name>Trail of Bits</name><uri>https://blog.trailofbits.com/</uri></author>
-    <category term="Security"/>
-    <category term="Linux"/>
-    <category term="Debugging"/>
-    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

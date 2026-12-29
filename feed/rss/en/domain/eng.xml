@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why npm Runs TypeScript 7.1 When You Pinned 7.0</title>
+      <link>https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</guid>
+      <pubDate>Tue, 29 Dec 2026 17:44:47 GMT</pubDate>
+      <description xml:lang="en">A reproducible investigation into how npm script PATH resolution and omitted dev dependencies can silently run the wrong TypeScript compiler in CI, with practical debugging steps.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>Debugging</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>Securing Android&apos;s network connections for the quantum era</title>
+      <link>https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</guid>
+      <pubDate>Tue, 29 Dec 2026 16:14:07 GMT</pubDate>
+      <description xml:lang="en">It lays out Android&apos;s concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.</description>
+      <dc:creator>Android</dc:creator>
+      <category>Security</category>
+      <category>Networking</category>
+      <category>Android</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
     <item>
       <title>Eval Engineering Skill: Build Evals From Repo Context and Traces</title>
       <link>https://www.langchain.com/blog/towards-automating-eval-engineering</link>
@@ -63,6 +92,19 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>How to Let Non-Developers Edit Document Templates Safely</title>
+      <link>https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 13:21:27 GMT</pubDate>
+      <description xml:lang="en">A practical engineering walkthrough of safely letting non-developers edit document templates, covering layered ownership, allowlist validation, safe data filling, and reversible publishing.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Software Engineering</category>
+      <category>Security</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>Endings and Beginnings</title>
@@ -396,118 +438,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
-      <link>https://blog.cloudflare.com/autonomous-waf/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
-      <description xml:lang="en">It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>How we built UDP flood protection for Cloudflare Realtime</title>
-      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
-      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building low-latency UDP flood protection with eBPF at the edge, including the design trade-offs behind protecting real-time STUN/TURN services.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Networking</category>
-      <category>Security</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Lessons from the front lines: Defending against AI-powered cyber attacks</title>
-      <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</guid>
-      <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
-      <description xml:lang="en">A detailed post-incident walkthrough of an AI-agent-driven intrusion that shows how error messages fuel adaptive attacks and offers concrete defensive lessons for non-production environments and business-logic flaws.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>Security</category>
-      <category>AI Agent</category>
-      <category>Incident Review</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>My challenge to everyone making TLA+ model checkers</title>
-      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
-      <guid isPermaLink="true">https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
-      <pubDate>Tue, 22 Dec 2026 17:07:43 GMT</pubDate>
-      <description xml:lang="en">A substantive engineering analysis of TLA+ model checkers, arguing for expanding semantic coverage beyond TLC-compatible performance gains and detailing concrete unsupported features.</description>
-      <dc:creator>Hillel Wayne</dc:creator>
-      <category>Testing</category>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://buttondown.com/hillelwayne/rss">Hillel Wayne</source>
-    </item>
-    <item>
-      <title>Bringing real-time security oversight to AI agents</title>
-      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
-      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
-      <description xml:lang="en">It describes a hybrid execution-time security oversight design for autonomous AI agents, with concrete architecture trade-offs, prompt-injection defenses, and live deployment and third-party evaluation results.</description>
-      <dc:creator>Google DeepMind</dc:creator>
-      <category>AI Agent</category>
-      <category>Security</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Send GitHub Release Alerts with Laravel Rust (Part 4)</title>
-      <link>https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on engineering tutorial that walks through schema migration, shared GitHub release lookup, notification delivery, and a scheduled command for release alerts in Laravel Rust.</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Databases</category>
-      <category>CI/CD</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>Post-quantum digital signatures</title>
-      <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:42:33 GMT</pubDate>
-      <description xml:lang="en">It offers a concrete engineering trade-off analysis of post-quantum signatures, covering signature size overhead and why Zcash chose a hash-based scheme with its long-term limitations.</description>
-      <dc:creator>John D. Cook</dc:creator>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.johndcook.com/blog/feed/">John D. Cook</source>
-    </item>
-    <item>
-      <title>Escaping the Lean web editor&apos;s sandbox</title>
-      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="en">A concrete sandbox-escape writeup showing how a missing --unshare-ipc flag in Bubblewrap let Lean web editor sessions read each other&apos;s System V message queues, plus related runtime and tooling bugs worth reviewing.</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>Security</category>
-      <category>Linux</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为量子时代保障 Android 网络连接安全</title>
+      <link>https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</link>
+      <guid isPermaLink="true">https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era</guid>
+      <pubDate>Tue, 29 Dec 2026 16:14:07 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细说明了 Android 网络栈向后量子密码迁移的具体计划、时间线和开发者适配要点，包含 TLS 密钥交换、证书链与信任锚等可操作的工程细节。
+原题：Securing Android&apos;s network connections for the quantum era</description>
+      <dc:creator>Android</dc:creator>
+      <category>安全</category>
+      <category>网络与协议</category>
+      <category>Android</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
     <item>
       <title>我早就装了 tmux</title>
       <link>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</link>
@@ -21,6 +37,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <source url="https://it-notes.dragas.net/feed/">Stefano Marinelli</source>
+    </item>
+    <item>
+      <title>理解浏览器视频流：分片如何传输与拼接</title>
+      <link>https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 18:07:09 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入讲解浏览器端 HLS 分片拉取与拼接的实现细节，并分析服务端与客户端方案的 CORS 约束与取舍，具有可迁移的工程价值。
+原题：Understanding Browser Video Streams: How Segments Are Delivered and Joined</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>前端工程</category>
+      <category>网络与协议</category>
+      <category>JavaScript</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>我们误封了 Googlebot：搜索流量归零的原因、排查与修复</title>
@@ -146,38 +178,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>我们如何为 Cloudflare Realtime 构建 UDP 洪水防护</title>
-      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
-      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了在边缘节点用 eBPF 构建低延迟 UDP 洪水防护的工程实现与取舍，属于有技术细节的系统设计实践。
-原题：How we built UDP flood protection for Cloudflare Realtime</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>网络与协议</category>
-      <category>安全</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>逃出 Lean 网页编辑器的沙箱</title>
-      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">这是一篇真实的沙箱逃逸漏洞分析，详细说明了 Bubblewrap 缺少 --unshare-ipc 导致会话间 IPC 隔离失效的复现过程，并附带 Lean 运行时与工具链的多个缺陷，具有可迁移的安全审查价值。
-原题：Escaping the Lean web editor&apos;s sandbox</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>安全</category>
-      <category>Linux</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
     </item>
   </channel>
 </rss>

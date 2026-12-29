@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-29T09:08:36Z (Asia/Shanghai 2026-12-29 17:08)
-Count: 82
-snapshot_id: 770550ff9f15677e
+Generated: 2026-12-29T21:04:11Z (Asia/Shanghai 2026-12-30 05:04)
+Count: 77
+snapshot_id: 62ae8f63100d6bd1
 Editor notes are in English.
+
+## What classic machine learning finds in your eval scores
+- Source: LangChain (Teams)
+- Time: 2026-12-29T17:45:37Z (Asia/Shanghai 2026-12-30 01:45)
+- Tags: AI Engineering, Machine Learning, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/machine-learning-eval-scores
+- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
+
+## Why npm Runs TypeScript 7.1 When You Pinned 7.0
+- Source: SitePoint (Teams)
+- Time: 2026-12-29T17:44:47Z (Asia/Shanghai 2026-12-30 01:44)
+- Tags: Build & Tooling, Debugging, CI/CD
+- Domains: Observability & Perf, Eng & Security
+- Link: https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss
+- Editor note: A reproducible investigation into how npm script PATH resolution and omitted dev dependencies can silently run the wrong TypeScript compiler in CI, with practical debugging steps.
+
+## How we built raven-1 to evaluate million-token agent trajectories
+- Source: LangChain (Teams)
+- Time: 2026-12-29T17:40:51Z (Asia/Shanghai 2026-12-30 01:40)
+- Tags: AI Engineering, LLM, AI Agent
+- Domains: AI & Machine Learning
+- Link: https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
+- Editor note: It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.
+
+## Securing Android's network connections for the quantum era
+- Source: Android (Teams)
+- Time: 2026-12-29T16:14:07Z (Asia/Shanghai 2026-12-30 00:14)
+- Tags: Security, Networking, Android
+- Domains: Infra & Cloud Native, Frontend & Mobile, Eng & Security
+- Link: https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era
+- Editor note: It lays out Android's concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.
 
 ## Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
 - Source: LangChain (Teams)
@@ -20,6 +52,14 @@ Editor notes are in English.
 - Domains: AI & Machine Learning, Eng & Security
 - Link: https://www.langchain.com/blog/towards-automating-eval-engineering
 - Editor note: LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.
+
+## Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni
+- Source: vLLM (Teams)
+- Time: 2026-12-29T00:00:00Z (date only, Asia/Shanghai 2026-12-29)
+- Tags: AI Engineering, LLM, Realtime
+- Domains: Backend & Architecture, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-29-minicpm-o-5-5
+- Editor note: A detailed engineering walkthrough of full-duplex tool calling in vLLM-Omni, covering the slot protocol, multimodal embedding layout, and concurrent streaming inference and tool execution.
 
 ## vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms
 - Source: vLLM (Teams)
@@ -44,6 +84,14 @@ Editor notes are in English.
 - Domains: Observability & Perf, AI & Machine Learning
 - Link: https://vllm.ai/blog/2026-12-29-magi2-day0
 - Editor note: A detailed engineering account of sharding, all-to-all communication, and expert quantization trade-offs for serving a 482B MoE diffusion model, backed by measured memory and latency results.
+
+## Deconstructing Lakebase
+- Source: Databricks Blog (Teams)
+- Time: 2026-12-28T23:23:59Z (Asia/Shanghai 2026-12-29 07:23)
+- Tags: Databases, PostgreSQL, System Design
+- Domains: Backend & Architecture, Data & Storage
+- Link: https://www.databricks.com/blog/deconstructing-lakebase
+- Editor note: A detailed systems-engineering deep dive into Lakebase's disaggregated Postgres architecture, covering Safekeeper/Pageserver storage, shared-storage read replicas, and online shared_buffers resizing patches.
 
 ## Debug email with webhooks and AI
 - Source: Postmark (Teams)
@@ -133,6 +181,14 @@ Editor notes are in English.
 - Link: https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging
 - Editor note: A substantive engineering piece on why LLM observability needs both traces and wide structured events, with practical guidance on context, correlation, and unified data models.
 
+## How to Let Non-Developers Edit Document Templates Safely
+- Source: SitePoint (Teams)
+- Time: 2026-12-28T13:21:27Z (Asia/Shanghai 2026-12-28 21:21)
+- Tags: Software Engineering, Security, Testing
+- Domains: Eng & Security
+- Link: https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss
+- Editor note: A practical engineering walkthrough of safely letting non-developers edit document templates, covering layered ownership, allowlist validation, safe data filling, and reversible publishing.
+
 ## I Already Had tmux
 - Source: Stefano Marinelli (Indie)
 - Time: 2026-12-28T08:15:00Z (Asia/Shanghai 2026-12-28 16:15)
@@ -156,6 +212,14 @@ Editor notes are in English.
 - Domains: Backend & Architecture, AI & Machine Learning
 - Link: https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin
 - Editor note: A detailed engineering account of vLLM Ascend's out-of-tree plugin architecture, covering multi-process plugin discovery, operator and KV cache hooks, Day-0 model support, and upgrade compatibility trade-offs.
+
+## Understanding Browser Video Streams: How Segments Are Delivered and Joined
+- Source: SitePoint (Teams)
+- Time: 2026-12-27T18:07:09Z (Asia/Shanghai 2026-12-28 02:07)
+- Tags: Frontend, Networking, JavaScript
+- Domains: Infra & Cloud Native, Languages & Systems, Frontend & Mobile
+- Link: https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss
+- Editor note: A practical walkthrough of fetching and reassembling HLS segments in the browser, with a clear analysis of the CORS constraints and trade-offs between server-side and client-side processing.
 
 ## How to Count Paid Orders in MySQL Without Counting Them Twice
 - Source: SitePoint (Teams)
@@ -244,14 +308,6 @@ Editor notes are in English.
 - Domains: AI & Machine Learning, Eng & Security
 - Link: https://www.langchain.com/blog/how-current-models-misbehave
 - Editor note: A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.
-
-## What classic machine learning finds in your eval scores
-- Source: LangChain (Teams)
-- Time: 2026-12-26T00:14:05Z (Asia/Shanghai 2026-12-26 08:14)
-- Tags: AI Engineering, Machine Learning, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.langchain.com/blog/machine-learning-eval-scores
-- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
 
 ## How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics
 - Source: SitePoint (Teams)
@@ -565,99 +621,3 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, AI & Machine Learning, Eng & Security
 - Link: https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/
 - Editor note: It details the architecture and design trade-offs behind an agentic mobile testing system on Amazon Bedrock AgentCore and AWS Device Farm, including long isolated sessions, evidence capture, and cost reduction.
-
-## Introducing Autonomous WAF: The attack is in the pattern
-- Source: Cloudflare (Teams)
-- Time: 2026-12-22T20:50:57Z (Asia/Shanghai 2026-12-23 04:50)
-- Tags: Security, AI Engineering, Observability
-- Domains: Observability & Perf, AI & Machine Learning, Eng & Security
-- Link: https://blog.cloudflare.com/autonomous-waf/
-- Editor note: It details a stateful WAF detection architecture that combines heuristics, statistical baselining, ML scoring, and LLM confirmation, illustrated with real multi-request attack patterns.
-
-## How we built UDP flood protection for Cloudflare Realtime
-- Source: Cloudflare (Teams)
-- Time: 2026-12-22T18:28:16Z (Asia/Shanghai 2026-12-23 02:28)
-- Tags: Networking, Security, Performance
-- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
-- Link: https://blog.cloudflare.com/dos-protection-stun-turn/
-- Editor note: A detailed engineering account of building low-latency UDP flood protection with eBPF at the edge, including the design trade-offs behind protecting real-time STUN/TURN services.
-
-## Lessons from the front lines: Defending against AI-powered cyber attacks
-- Source: Cloudflare (Teams)
-- Time: 2026-12-22T17:10:18Z (Asia/Shanghai 2026-12-23 01:10)
-- Tags: Security, AI Agent, Incident Review
-- Domains: Observability & Perf, AI & Machine Learning, Eng & Security
-- Link: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
-- Editor note: A detailed post-incident walkthrough of an AI-agent-driven intrusion that shows how error messages fuel adaptive attacks and offers concrete defensive lessons for non-production environments and business-logic flaws.
-
-## My challenge to everyone making TLA+ model checkers
-- Source: Hillel Wayne (Indie)
-- Time: 2026-12-22T17:07:43Z (Asia/Shanghai 2026-12-23 01:07)
-- Tags: Testing, Compilers & Runtimes, Software Engineering
-- Domains: Languages & Systems, Eng & Security
-- Link: https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/
-- Editor note: A substantive engineering analysis of TLA+ model checkers, arguing for expanding semantic coverage beyond TLC-compatible performance gains and detailing concrete unsupported features.
-
-## Lessons From Strict Overcommit on Postgres
-- Source: ClickHouse (Teams)
-- Time: 2026-12-22T16:34:02Z (Asia/Shanghai 2026-12-23 00:34)
-- Tags: PostgreSQL, Linux, SRE
-- Domains: Data & Storage, Infra & Cloud Native
-- Link: https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres
-- Editor note: A detailed production account of strict memory overcommit on Postgres, covering real failures, root-cause debugging, and practical trade-offs around Ruby startup mappings and pg_tokenizer preloading.
-
-## Building The Spark: A Composable Particle System, Rebuilt for WebGPU
-- Source: Codrops (Teams)
-- Time: 2026-12-22T16:20:18Z (Asia/Shanghai 2026-12-23 00:20)
-- Tags: Frontend, Performance, JavaScript
-- Domains: Observability & Perf, Languages & Systems, Frontend & Mobile
-- Link: https://tympanus.net/codrops/2026/12/22/the-spark/
-- Editor note: A detailed engineering case study on rebuilding a particle system with WebGPU compute shaders and TSL, covering modular simulation passes, shared pools across emitters, and GPU-side sub-emitters.
-
-## What if your data analytics agent can learn in between requests?
-- Source: GitHub Blog (Teams)
-- Time: 2026-12-22T16:00:00Z (Asia/Shanghai 2026-12-23 00:00)
-- Tags: AI Engineering, AI Agent, LLM
-- Domains: AI & Machine Learning
-- Link: https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
-- Editor note: A detailed engineering account of two automated learning loops for an in-house analytics agent, covering query fingerprinting, quality scoring, failure-pattern mining, and offline evaluation with measured accuracy gains.
-
-## Embedding-free topic discovery in Google Shopping
-- Source: Google Research (Teams)
-- Time: 2026-12-22T15:57:40Z (Asia/Shanghai 2026-12-22 23:57)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/
-- Editor note: It details an embedding-free, LLM-driven topic discovery architecture with differential privacy trade-offs, offering transferable engineering insight into intent modeling at scale.
-
-## Bringing real-time security oversight to AI agents
-- Source: Google DeepMind (Teams)
-- Time: 2026-12-22T14:02:46Z (Asia/Shanghai 2026-12-22 22:02)
-- Tags: AI Agent, Security, AI Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-- Editor note: It describes a hybrid execution-time security oversight design for autonomous AI agents, with concrete architecture trade-offs, prompt-injection defenses, and live deployment and third-party evaluation results.
-
-## Send GitHub Release Alerts with Laravel Rust (Part 4)
-- Source: Laravel (Teams)
-- Time: 2026-12-22T14:00:00Z (Asia/Shanghai 2026-12-22 22:00)
-- Tags: Databases, CI/CD
-- Domains: Data & Storage, Eng & Security
-- Link: https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- Editor note: A hands-on engineering tutorial that walks through schema migration, shared GitHub release lookup, notification delivery, and a scheduled command for release alerts in Laravel Rust.
-
-## Post-quantum digital signatures
-- Source: John D. Cook (Indie)
-- Time: 2026-12-22T12:42:33Z (Asia/Shanghai 2026-12-22 20:42)
-- Tags: Security
-- Domains: Eng & Security
-- Link: https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/
-- Editor note: It offers a concrete engineering trade-off analysis of post-quantum signatures, covering signature size overhead and why Zcash chose a hash-based scheme with its long-term limitations.
-
-## Escaping the Lean web editor's sandbox
-- Source: Trail of Bits (Teams)
-- Time: 2026-12-22T12:00:00Z (Asia/Shanghai 2026-12-22 20:00)
-- Tags: Security, Linux, Debugging
-- Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
-- Link: https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
-- Editor note: A concrete sandbox-escape writeup showing how a missing --unshare-ipc flag in Bubblewrap let Lean web editor sessions read each other's System V message queues, plus related runtime and tooling bugs worth reviewing.
