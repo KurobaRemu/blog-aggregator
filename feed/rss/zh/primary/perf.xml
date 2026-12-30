@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么 Python 把 2027 年 1 月 1 日算作 2026 年第 53 周</title>
+      <link>https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 15:12:47 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Python 中 ISO 周与日历年混用导致的报表分组错误，包含可复现案例、strftime 格式码陷阱及回归测试思路，具有可迁移的工程价值。
+原题：Why Python Puts January 1, 2027 in Week 53 of 2026</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Python</category>
+      <category>调试</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
     <item>
       <title>Tonami Komuro &apos;26：一堵墙之后的个人作品集</title>
       <link>https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/</link>
@@ -22,6 +38,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>面向 Agent 的审计日志：在 Modal 上检测可疑活动</title>
+      <link>https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal</link>
+      <guid isPermaLink="true">https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合 Modal 审计日志的 SDK/CLI 与查询语法，具体说明了如何用 AI Agent 建立行为基线并识别可疑访问模式，包含可迁移的检测思路和代码示例。
+原题：Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
     </item>
     <item>
       <title>经典机器学习能从你的评测分数中发现什么</title>
@@ -114,6 +146,21 @@
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
     </item>
     <item>
+      <title>性能提示词</title>
+      <link>http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+      <guid isPermaLink="true">http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者结合生产实践，分享了用 AI prompt 与 agent 自动完成性能分析、回归修复和效果评估的方法，属于有可迁移经验的 AI 工程实践。
+原题：Performance Prompts</description>
+      <dc:creator>Brendan Gregg</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="http://www.brendangregg.com/blog/rss.xml">Brendan Gregg</source>
+    </item>
+    <item>
       <title>从请求到程序：vLLM-Router 中的 Agent 感知调度</title>
       <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
       <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
@@ -172,21 +219,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM</title>
-      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
-      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
-原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

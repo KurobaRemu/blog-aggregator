@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>构建一个小型证明检查器</title>
+      <link>https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss</link>
+      <guid isPermaLink="true">https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者从 Lean 的 tactic 逐步剥离到纯 lambda 项，并动手实现一个基于简单类型 lambda 演算的小型证明检查器，用可运行的代码讲清 Curry–Howard 对应与类型检查的内部机制，属于有深度的编译器/类型系统实践文章。
+原题：Building a tiny proof checker</description>
+      <dc:creator>Max Bernstein</dc:creator>
+      <category>类型系统</category>
+      <category>编译器与运行时</category>
+      <category>函数式编程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://bernsteinbear.com/feed.xml">Max Bernstein</source>
+    </item>
     <item>
       <title>现代化旧版 PHP 应用</title>
       <link>https://www.amitmerchant.com/modernizing-legacy-php-applications/</link>
@@ -37,6 +51,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>性能提示词</title>
+      <link>http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+      <guid isPermaLink="true">http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者结合生产实践，分享了用 AI prompt 与 agent 自动完成性能分析、回归修复和效果评估的方法，属于有可迁移经验的 AI 工程实践。
+原题：Performance Prompts</description>
+      <dc:creator>Brendan Gregg</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="http://www.brendangregg.com/blog/rss.xml">Brendan Gregg</source>
     </item>
     <item>
       <title>我早就装了 tmux</title>
@@ -172,22 +201,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
-    </item>
-    <item>
-      <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
-      <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</guid>
-      <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细讲述了将 TinyGo 移植到 Raspberry Pi BCM283x 裸机环境的工程细节，包括 U-Boot 引导、串口上传、RUN 引脚复位和自制 USB 串口桥接工具，具有可迁移的嵌入式开发经验。
-原题：Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Go</category>
-      <category>Linux</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,38 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/ai-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用 Blood 写成的数据库</title>
+      <link>https://clickhouse.com/blog/a-database-written-in-blood</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/a-database-written-in-blood</guid>
+      <pubDate>Wed, 30 Dec 2026 17:27:24 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细记录了用编排模型加小型开源模型集群将 ClickHouse 移植到新语言 Blood 的工程实践，包含任务分解、成本取舍与协作流程等可迁移经验。
+原题：A database written in blood</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
+    <item>
+      <title>为 AI（以及人类）构建共享编码规范</title>
+      <link>https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章讨论了如何为 AI 编码代理与人类开发者制定共享的编码规范，涉及代码审查、架构约束和团队实践，具有可迁移的工程经验。
+原题：Building shared coding guidelines for AI (and people too)</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
     <item>
       <title>vLLM-Omni 推出 Cloud TPU 后端：支持图像与视频生成</title>
       <link>https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu</link>
@@ -158,6 +187,21 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://www.honeycomb.io/rss/blog.xml">Honeycomb</source>
+    </item>
+    <item>
+      <title>性能提示词</title>
+      <link>http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+      <guid isPermaLink="true">http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者结合生产实践，分享了用 AI prompt 与 agent 自动完成性能分析、回归修复和效果评估的方法，属于有可迁移经验的 AI 工程实践。
+原题：Performance Prompts</description>
+      <dc:creator>Brendan Gregg</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>性能优化</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="http://www.brendangregg.com/blog/rss.xml">Brendan Gregg</source>
     </item>
     <item>
       <title>从请求到程序：vLLM-Router 中的 Agent 感知调度</title>
@@ -368,94 +412,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM</title>
-      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
-      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
-原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>塑造 AI 工具保存文件的方式：与 Claude 一起构建 MCP 上传标准</title>
-      <link>https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</link>
-      <guid isPermaLink="true">https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</guid>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 MCP 文件上传扩展的协议设计取舍，包括先校验权限再传输、内联与带外上传、模型上下文窗口限制以及大文件分片上传的改进建议，属于可迁移的协议与系统设计经验。
-原题：Shaping how AI tools save files: Building the MCP upload standard with Claude</description>
-      <dc:creator>Dropbox Tech</dc:creator>
-      <category>AI工程</category>
-      <category>API设计</category>
-      <category>系统设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://dropbox.tech/feed">Dropbox Tech</source>
-    </item>
-    <item>
-      <title>正视火箭与现实的差距</title>
-      <link>https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</guid>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章从企业 AI 落地的信任缺口切入，给出上下文建模、验证机制与工具选型等可迁移的工程实践，并附有准确率与 token 消耗的对比数据。
-原题：Mind the gap between rocket ships and reality</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
-    </item>
-    <item>
-      <title>将原始 NMR 谱图转化为精确的分子结构</title>
-      <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
-      <guid isPermaLink="true">https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</guid>
-      <pubDate>Wed, 23 Dec 2026 15:21:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用多智能体、规则化学约束与 NMR 模拟相结合来解析分子结构的 AI 工程系统，包含架构设计、自纠错机制与基准对比，属于有技术深度的 AI 工程实践。
-原题：Transforming raw NMR spectra into precise molecular structures</description>
-      <dc:creator>Google Research</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-    </item>
-    <item>
-      <title>我们如何构建 Vercel Racing Club</title>
-      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
-      <guid isPermaLink="true">https://vercel.com/blog/how-we-built-vercel-racing-club</guid>
-      <pubDate>Wed, 23 Dec 2026 14:47:31 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细介绍了用 Vercel Workflow、Sandbox 与 AI Gateway 编排 AI 模型训练赛车程序的完整工程实现，涵盖沙箱隔离、凭据不落地、持久化状态与 WebAssembly 编译等具体设计取舍，具备可迁移的工程细节。
-原题：How we built Vercel Racing Club</description>
-      <dc:creator>Vercel</dc:creator>
-      <category>AI工程</category>
-      <category>Serverless</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>Python 中的 AI Agent 记忆：入门指南</title>
-      <link>https://realpython.com/ai-agent-memory/</link>
-      <guid isPermaLink="true">https://realpython.com/ai-agent-memory/</guid>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章系统讲解了 AI Agent 记忆的短期/长期分类与被动/自主管理两种设计取舍，并配有可运行的 Python 示例，具备可迁移的工程实践价值。
-原题：AI Agent Memory in Python: A Primer</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>AI Agent</category>
-      <category>AI工程</category>
-      <category>Python</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

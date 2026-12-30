@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/type/individual.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building a tiny proof checker</title>
+      <link>https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss</link>
+      <guid isPermaLink="true">https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">The author strips Lean tactics down to raw lambda terms and builds a small proof checker on the simply-typed lambda calculus, making the Curry–Howard correspondence and type checking concrete through working code.</description>
+      <dc:creator>Max Bernstein</dc:creator>
+      <category>Type Systems</category>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Functional Programming</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://bernsteinbear.com/feed.xml">Max Bernstein</source>
+    </item>
     <item>
       <title>Modernizing Legacy PHP Applications</title>
       <link>https://www.amitmerchant.com/modernizing-legacy-php-applications/</link>
@@ -35,6 +48,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
+    </item>
+    <item>
+      <title>Performance Prompts</title>
+      <link>http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+      <guid isPermaLink="true">http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="en">The author shares production-tested prompts and agent workflows for automated performance analysis, regression fixing, and evaluating AI analyzers, offering transferable AI engineering practice.</description>
+      <dc:creator>Brendan Gregg</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="http://www.brendangregg.com/blog/rss.xml">Brendan Gregg</source>
     </item>
     <item>
       <title>I Already Had tmux</title>
@@ -161,21 +188,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
-    </item>
-    <item>
-      <title>Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</title>
-      <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</guid>
-      <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Go</category>
-      <category>Linux</category>
-      <category>Debugging</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
     </item>
   </channel>
 </rss>

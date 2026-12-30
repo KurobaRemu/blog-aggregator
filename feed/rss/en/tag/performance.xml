@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -96,6 +96,20 @@
       <source url="https://feed.laravel-news.com/">Laravel</source>
     </item>
     <item>
+      <title>Performance Prompts</title>
+      <link>http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+      <guid isPermaLink="true">http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+      <description xml:lang="en">The author shares production-tested prompts and agent workflows for automated performance analysis, regression fixing, and evaluating AI analyzers, offering transferable AI engineering practice.</description>
+      <dc:creator>Brendan Gregg</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Performance</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="http://www.brendangregg.com/blog/rss.xml">Brendan Gregg</source>
+    </item>
+    <item>
       <title>From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
       <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
       <guid isPermaLink="true">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
@@ -123,35 +137,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
-    </item>
-    <item>
-      <title>Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</title>
-      <link>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</guid>
-      <pubDate>Wed, 23 Dec 2026 21:01:31 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.</description>
-      <dc:creator>AWS Database Blog</dc:creator>
-      <category>Caching</category>
-      <category>AWS</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <source url="https://aws.amazon.com/blogs/database/feed/">AWS Database Blog</source>
-    </item>
-    <item>
-      <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
-      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
-      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
     </item>
   </channel>
 </rss>

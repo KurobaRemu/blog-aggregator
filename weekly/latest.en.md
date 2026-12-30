@@ -1,9 +1,41 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-30T09:00:18Z (Asia/Shanghai 2026-12-30 17:00)
-Count: 71
-snapshot_id: 3a539c27dd419989
+Generated: 2026-12-30T23:44:29Z (Asia/Shanghai 2026-12-31 07:44)
+Count: 64
+snapshot_id: 37cfbe63eb8d4dfc
 Editor notes are in English.
+
+## The right guardrails for agentic infrastructure work
+- Source: 8th Light (Teams)
+- Time: 2026-12-30T21:54:00Z (Asia/Shanghai 2026-12-31 05:54)
+- Tags: AI Agent, Platform Engineering, Security
+- Domains: Infra & Cloud Native, AI & Machine Learning, Eng & Security
+- Link: https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work
+- Editor note: It grounds practical guardrails for agentic infrastructure work in real production incidents, covering read-only cloud roles, Terraform-based review workflows, and token spend controls.
+
+## A database written in blood
+- Source: ClickHouse (Teams)
+- Time: 2026-12-30T17:27:24Z (Asia/Shanghai 2026-12-31 01:27)
+- Tags: AI Engineering, AI Agent, LLM
+- Domains: AI & Machine Learning
+- Link: https://clickhouse.com/blog/a-database-written-in-blood
+- Editor note: A detailed account of orchestrating a frontier model with a swarm of small open-weight models to port ClickHouse to a new systems language, with concrete lessons on task decomposition, cost trade-offs, and agent workflow design.
+
+## Why Python Puts January 1, 2027 in Week 53 of 2026
+- Source: SitePoint (Teams)
+- Time: 2026-12-30T15:12:47Z (Asia/Shanghai 2026-12-30 23:12)
+- Tags: Python, Debugging, Testing
+- Domains: Observability & Perf, Languages & Systems, Eng & Security
+- Link: https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss
+- Editor note: A detailed debugging write-up on mixing calendar years with ISO week numbers in Python, with reproducible cases, strftime pitfalls, and regression-test guidance.
+
+## Building shared coding guidelines for AI (and people too)
+- Source: Stack Overflow (Teams)
+- Time: 2026-12-30T15:00:00Z (Asia/Shanghai 2026-12-30 23:00)
+- Tags: AI Engineering, Software Engineering, AI Agent
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/
+- Editor note: The article offers transferable engineering guidance on writing shared coding guidelines that keep AI coding agents and human developers aligned on architecture, review, and team conventions.
 
 ## Tonami Komuro ’26: A Portfolio You Enter Through a Wall
 - Source: Codrops (Teams)
@@ -12,6 +44,22 @@ Editor notes are in English.
 - Domains: Observability & Perf, Frontend & Mobile
 - Link: https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
 - Editor note: A detailed account of the engineering trade-offs behind WebGL page transitions and scroll smoothness, including preloading timing and frame-drop debugging, with transferable front-end performance lessons.
+
+## Building a tiny proof checker
+- Source: Max Bernstein (Indie)
+- Time: 2026-12-30T00:00:00Z (date only, Asia/Shanghai 2026-12-30)
+- Tags: Type Systems, Compilers & Runtimes, Functional Programming
+- Domains: Languages & Systems
+- Link: https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss
+- Editor note: The author strips Lean tactics down to raw lambda terms and builds a small proof checker on the simply-typed lambda calculus, making the Curry–Howard correspondence and type checking concrete through working code.
+
+## Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal
+- Source: Modal (Teams)
+- Time: 2026-12-30T00:00:00Z (date only, Asia/Shanghai 2026-12-30)
+- Tags: AI Agent, Security, Observability
+- Domains: Observability & Perf, AI & Machine Learning, Eng & Security
+- Link: https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal
+- Editor note: It explains how to use AI agents with Modal audit logs to establish behavioral baselines and detect suspicious access patterns, with concrete query and SDK examples.
 
 ## Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation
 - Source: vLLM (Teams)
@@ -60,6 +108,14 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, Frontend & Mobile, Eng & Security
 - Link: https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era
 - Editor note: It lays out Android's concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.
+
+## How to Handle a Late Camera Permission in JavaScript
+- Source: SitePoint (Teams)
+- Time: 2026-12-29T11:11:12Z (Asia/Shanghai 2026-12-29 19:11)
+- Tags: JavaScript, Concurrency, Testing
+- Domains: Backend & Architecture, Languages & Systems, Eng & Security
+- Link: https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss
+- Editor note: A focused engineering write-up on handling late camera permission grants with revision-based ownership and deterministic race-condition tests.
 
 ## Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
 - Source: LangChain (Teams)
@@ -212,6 +268,14 @@ Editor notes are in English.
 - Domains: Eng & Security
 - Link: https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss
 - Editor note: A practical engineering walkthrough of safely letting non-developers edit document templates, covering layered ownership, allowlist validation, safe data filling, and reversible publishing.
+
+## Performance Prompts
+- Source: Brendan Gregg (Indie)
+- Time: 2026-12-28T13:00:00Z (Asia/Shanghai 2026-12-28 21:00)
+- Tags: AI Engineering, AI Agent, Performance
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+- Editor note: The author shares production-tested prompts and agent workflows for automated performance analysis, regression fixing, and evaluating AI analyzers, offering transferable AI engineering practice.
 
 ## I Already Had tmux
 - Source: Stefano Marinelli (Indie)
@@ -452,123 +516,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning
 - Link: https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html
 - Editor note: A detailed account of building an agent evaluation loop for a merchant knowledge base, covering scoring rubrics, node-level attribution, human-machine evaluation division, and operationalization.
-
-## Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x
-- Source: Dave Cheney (Indie)
-- Time: 2026-12-23T22:00:00Z (Asia/Shanghai 2026-12-24 06:00)
-- Tags: Go, Linux, Debugging
-- Domains: Infra & Cloud Native, Observability & Perf, Languages & Systems
-- Link: https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x
-- Editor note: A detailed engineering account of porting TinyGo to bare-metal Raspberry Pi BCM283x, covering U-Boot bootstrapping, serial upload, remote reset via the RUN pin, and a custom USB-serial bridge.
-
-## “It builds” is not “it's trustworthy”
-- Source: Stack Overflow (Teams)
-- Time: 2026-12-23T21:59:06Z (Asia/Shanghai 2026-12-24 05:59)
-- Tags: CI/CD, Security, SRE
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/
-- Editor note: A seasoned practitioner's account of release reliability, reproducible verification, and supply-chain trust, grounded in a concrete production incident and concrete CI/CD security trade-offs.
-
-## Building partition-aware infrastructure as code for the AWS European Sovereign Cloud
-- Source: AWS Architecture Blog (Teams)
-- Time: 2026-12-23T21:49:43Z (Asia/Shanghai 2026-12-24 05:49)
-- Tags: AWS, CI/CD, Platform Engineering
-- Domains: Infra & Cloud Native, Eng & Security
-- Link: https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/
-- Editor note: A detailed engineering guide to building partition-aware infrastructure as code across AWS partitions, covering ARN and endpoint differences, CDK and Terraform patterns, and preflight scanning in CI.
-
-## Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics
-- Source: AWS Database Blog (Teams)
-- Time: 2026-12-23T21:01:31Z (Asia/Shanghai 2026-12-24 05:01)
-- Tags: Caching, AWS, Performance
-- Domains: Backend & Architecture, Infra & Cloud Native, Observability & Perf
-- Link: https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/
-- Editor note: A detailed engineering walkthrough of autoscaling ElastiCache shards on a custom network-utilization metric, covering metric design constraints, Lambda-based aggregation, and the resulting trade-offs.
-
-## Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation
-- Source: Cloudflare (Teams)
-- Time: 2026-12-23T20:11:04Z (Asia/Shanghai 2026-12-24 04:11)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://blog.cloudflare.com/tepd-disaggregation/
-- Editor note: A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.
-
-## Shaping how AI tools save files: Building the MCP upload standard with Claude
-- Source: Dropbox Tech (Teams)
-- Time: 2026-12-23T16:00:00Z (Asia/Shanghai 2026-12-24 00:00)
-- Tags: AI Engineering, API Design, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp
-- Editor note: A detailed account of the design trade-offs behind the MCP file upload extension, covering pre-transfer permission checks, inline versus out-of-band uploads, context-window constraints, and proposals for chunked large-file transfers.
-
-## Mind the gap between rocket ships and reality
-- Source: Databricks Blog (Teams)
-- Time: 2026-12-23T16:00:00Z (Asia/Shanghai 2026-12-24 00:00)
-- Tags: AI Engineering, LLM, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality
-- Editor note: It frames enterprise AI's value gap as a trust problem and offers concrete engineering practices—ontology-based context, verification loops, and hybrid ML/generative tooling—backed by accuracy and token-cost benchmarks.
-
-## Transforming raw NMR spectra into precise molecular structures
-- Source: Google Research (Teams)
-- Time: 2026-12-23T15:21:00Z (Asia/Shanghai 2026-12-23 23:21)
-- Tags: AI Engineering, AI Agent, Machine Learning
-- Domains: AI & Machine Learning
-- Link: https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
-- Editor note: A detailed engineering account of a multi-agent AI system that combines rule-based chemistry checks, physics-informed NMR simulation, and adversarial self-critique to solve molecular structure elucidation, with benchmark comparisons against frontier models.
-
-## How to Build MCP Tools ChatGPT Can Use Safely
-- Source: SitePoint (Teams)
-- Time: 2026-12-23T14:54:11Z (Asia/Shanghai 2026-12-23 22:54)
-- Tags: AI Agent, Security, API Design
-- Domains: Backend & Architecture, AI & Machine Learning, Eng & Security
-- Link: https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss
-- Editor note: Draws on real experience building a ChatGPT plugin with over 190 MCP tools to explain field-level data minimization, read-only and destructive tool hints, approval boundaries, and actionable error design.
-
-## How we built Vercel Racing Club
-- Source: Vercel (Teams)
-- Time: 2026-12-23T14:47:31Z (Asia/Shanghai 2026-12-23 22:47)
-- Tags: AI Engineering, Serverless, AI Agent
-- Domains: Infra & Cloud Native, AI & Machine Learning
-- Link: https://vercel.com/blog/how-we-built-vercel-racing-club
-- Editor note: A detailed engineering account of orchestrating AI-driven driver training with durable workflows, network-isolated sandboxes, credential-free model relays, and WebAssembly compilation, offering transferable design lessons.
-
-## From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage
-- Source: Codrops (Teams)
-- Time: 2026-12-23T14:45:45Z (Asia/Shanghai 2026-12-23 22:45)
-- Tags: Frontend, JavaScript, Web Performance
-- Domains: Languages & Systems, Frontend & Mobile
-- Link: https://tympanus.net/codrops/2026/12/23/clipo/
-- Editor note: A detailed case study on exporting procedural Blender scenes as JSON recipes and rebuilding them in Three.js, with concrete engineering trade-offs around coordinate systems, camera matching, and payload size.
-
-## AI Agent Memory in Python: A Primer
-- Source: Real Python (Teams)
-- Time: 2026-12-23T14:00:00Z (Asia/Shanghai 2026-12-23 22:00)
-- Tags: AI Agent, AI Engineering, Python
-- Domains: AI & Machine Learning, Languages & Systems
-- Link: https://realpython.com/ai-agent-memory/
-- Editor note: A practical primer that distinguishes short-term from long-term agent memory and passive from agent-managed memory, with runnable Python examples and design trade-offs.
-
-## Python Zip Imports: Distribute Modules and Packages Quickly
-- Source: Real Python (Teams)
-- Time: 2026-12-23T14:00:00Z (Asia/Shanghai 2026-12-23 22:00)
-- Tags: Python, Build & Tooling
-- Domains: Languages & Systems, Eng & Security
-- Link: https://realpython.com/python-zip-import/
-- Editor note: A detailed walkthrough of Python's zipimport mechanism, covering how to build importable ZIP archives and use zipimport to implement a plugin system.
-
-## Python's zipapp: Build Executable Zip Applications
-- Source: Real Python (Teams)
-- Time: 2026-12-23T14:00:00Z (Asia/Shanghai 2026-12-23 22:00)
-- Tags: Python, Build & Tooling
-- Domains: Languages & Systems, Eng & Security
-- Link: https://realpython.com/python-zipapp/
-- Editor note: A detailed walkthrough of how Python zip applications work internally and how to build and distribute them with zipapp, including manual packaging and standalone app trade-offs.
-
-## Build a cryptographic inventory with Cryptogrep
-- Source: Trail of Bits (Teams)
-- Time: 2026-12-23T12:00:00Z (Asia/Shanghai 2026-12-23 20:00)
-- Tags: Security, Build & Tooling
-- Domains: Eng & Security
-- Link: https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
-- Editor note: Introduces a static analysis tool that inventories cryptographic usage across codebases in nine languages, with CBOM output and post-quantum migration context, offering transferable security engineering practice.

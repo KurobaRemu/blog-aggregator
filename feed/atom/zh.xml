@@ -4,9 +4,78 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-30T09:00:18Z</updated>
+  <updated>2026-12-30T23:44:29Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>为 Agent 驱动的基础设施工作设置合适的护栏</title>
+    <link href="https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work" rel="alternate" type="text/html"/>
+    <id>https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work</id>
+    <published>2026-12-30T21:54:00Z</published>
+    <updated>2026-12-30T21:54:00Z</updated>
+    <summary xml:lang="zh-CN">文章结合真实事故复盘，深入讨论了 AI Agent 操作基础设施时的权限隔离、Terraform 工作流与 token 成本控制等可迁移的工程实践。
+原题：The right guardrails for agentic infrastructure work</summary>
+    <content type="text" xml:lang="zh-CN">文章结合真实事故复盘，深入讨论了 AI Agent 操作基础设施时的权限隔离、Terraform 工作流与 token 成本控制等可迁移的工程实践。
+原题：The right guardrails for agentic infrastructure work</content>
+    <author><name>8th Light</name><uri>https://8thlight.com/blog/</uri></author>
+    <category term="AI Agent"/>
+    <category term="平台工程"/>
+    <category term="安全"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>用 Blood 写成的数据库</title>
+    <link href="https://clickhouse.com/blog/a-database-written-in-blood" rel="alternate" type="text/html"/>
+    <id>https://clickhouse.com/blog/a-database-written-in-blood</id>
+    <published>2026-12-30T17:27:24Z</published>
+    <updated>2026-12-30T17:27:24Z</updated>
+    <summary xml:lang="zh-CN">文章详细记录了用编排模型加小型开源模型集群将 ClickHouse 移植到新语言 Blood 的工程实践，包含任务分解、成本取舍与协作流程等可迁移经验。
+原题：A database written in blood</summary>
+    <content type="text" xml:lang="zh-CN">文章详细记录了用编排模型加小型开源模型集群将 ClickHouse 移植到新语言 Blood 的工程实践，包含任务分解、成本取舍与协作流程等可迁移经验。
+原题：A database written in blood</content>
+    <author><name>ClickHouse</name><uri>https://clickhouse.com/</uri></author>
+    <category term="AI工程"/>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>为什么 Python 把 2027 年 1 月 1 日算作 2026 年第 53 周</title>
+    <link href="https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</id>
+    <published>2026-12-30T15:12:47Z</published>
+    <updated>2026-12-30T15:12:47Z</updated>
+    <summary xml:lang="zh-CN">文章深入剖析了 Python 中 ISO 周与日历年混用导致的报表分组错误，包含可复现案例、strftime 格式码陷阱及回归测试思路，具有可迁移的工程价值。
+原题：Why Python Puts January 1, 2027 in Week 53 of 2026</summary>
+    <content type="text" xml:lang="zh-CN">文章深入剖析了 Python 中 ISO 周与日历年混用导致的报表分组错误，包含可复现案例、strftime 格式码陷阱及回归测试思路，具有可迁移的工程价值。
+原题：Why Python Puts January 1, 2027 in Week 53 of 2026</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="Python"/>
+    <category term="调试"/>
+    <category term="测试工程"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>为 AI（以及人类）构建共享编码规范</title>
+    <link href="https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/" rel="alternate" type="text/html"/>
+    <id>https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/</id>
+    <published>2026-12-30T15:00:00Z</published>
+    <updated>2026-12-30T15:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章讨论了如何为 AI 编码代理与人类开发者制定共享的编码规范，涉及代码审查、架构约束和团队实践，具有可迁移的工程经验。
+原题：Building shared coding guidelines for AI (and people too)</summary>
+    <content type="text" xml:lang="zh-CN">文章讨论了如何为 AI 编码代理与人类开发者制定共享的编码规范，涉及代码审查、架构约束和团队实践，具有可迁移的工程经验。
+原题：Building shared coding guidelines for AI (and people too)</content>
+    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
+    <category term="AI工程"/>
+    <category term="软件工程"/>
+    <category term="AI Agent"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Tonami Komuro &apos;26：一堵墙之后的个人作品集</title>
     <link href="https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/" rel="alternate" type="text/html"/>
@@ -23,6 +92,40 @@
     <category term="调试"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>构建一个小型证明检查器</title>
+    <link href="https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">作者从 Lean 的 tactic 逐步剥离到纯 lambda 项，并动手实现一个基于简单类型 lambda 演算的小型证明检查器，用可运行的代码讲清 Curry–Howard 对应与类型检查的内部机制，属于有深度的编译器/类型系统实践文章。
+原题：Building a tiny proof checker</summary>
+    <content type="text" xml:lang="zh-CN">作者从 Lean 的 tactic 逐步剥离到纯 lambda 项，并动手实现一个基于简单类型 lambda 演算的小型证明检查器，用可运行的代码讲清 Curry–Howard 对应与类型检查的内部机制，属于有深度的编译器/类型系统实践文章。
+原题：Building a tiny proof checker</content>
+    <author><name>Max Bernstein</name><uri>https://bernsteinbear.com/</uri></author>
+    <category term="类型系统"/>
+    <category term="编译器与运行时"/>
+    <category term="函数式编程"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>面向 Agent 的审计日志：在 Modal 上检测可疑活动</title>
+    <link href="https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal" rel="alternate" type="text/html"/>
+    <id>https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章结合 Modal 审计日志的 SDK/CLI 与查询语法，具体说明了如何用 AI Agent 建立行为基线并识别可疑访问模式，包含可迁移的检测思路和代码示例。
+原题：Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal</summary>
+    <content type="text" xml:lang="zh-CN">文章结合 Modal 审计日志的 SDK/CLI 与查询语法，具体说明了如何用 AI Agent 建立行为基线并识别可疑访问模式，包含可迁移的检测思路和代码示例。
+原题：Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal</content>
+    <author><name>Modal</name><uri>https://modal.com/</uri></author>
+    <category term="AI Agent"/>
+    <category term="安全"/>
+    <category term="可观测性"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>vLLM-Omni 推出 Cloud TPU 后端：支持图像与视频生成</title>
@@ -124,6 +227,24 @@
     <category term="Android"/>
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>如何在 JavaScript 中处理延迟到达的摄像头权限</title>
+    <link href="https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss</id>
+    <published>2026-12-29T11:11:12Z</published>
+    <updated>2026-12-29T11:11:12Z</updated>
+    <summary xml:lang="zh-CN">文章深入分析了异步摄像头权限请求中的竞态条件，给出了基于版本号的资源所有权管理方案，并设计了可复现的测试用例，具有可迁移的工程实践价值。
+原题：How to Handle a Late Camera Permission in JavaScript</summary>
+    <content type="text" xml:lang="zh-CN">文章深入分析了异步摄像头权限请求中的竞态条件，给出了基于版本号的资源所有权管理方案，并设计了可复现的测试用例，具有可迁移的工程实践价值。
+原题：How to Handle a Late Camera Permission in JavaScript</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="JavaScript"/>
+    <category term="并发编程"/>
+    <category term="测试工程"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
@@ -449,6 +570,23 @@
     <category term="安全"/>
     <category term="测试工程"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>性能提示词</title>
+    <link href="http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html" rel="alternate" type="text/html"/>
+    <id>http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</id>
+    <published>2026-12-28T13:00:00Z</published>
+    <updated>2026-12-28T13:00:00Z</updated>
+    <summary xml:lang="zh-CN">作者结合生产实践，分享了用 AI prompt 与 agent 自动完成性能分析、回归修复和效果评估的方法，属于有可迁移经验的 AI 工程实践。
+原题：Performance Prompts</summary>
+    <content type="text" xml:lang="zh-CN">作者结合生产实践，分享了用 AI prompt 与 agent 自动完成性能分析、回归修复和效果评估的方法，属于有可迁移经验的 AI 工程实践。
+原题：Performance Prompts</content>
+    <author><name>Brendan Gregg</name><uri>http://www.brendangregg.com/blog/</uri></author>
+    <category term="AI工程"/>
+    <category term="AI Agent"/>
+    <category term="性能优化"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>我早就装了 tmux</title>
@@ -954,257 +1092,5 @@
     <category term="AI Agent"/>
     <category term="LLM"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
-    <link href="https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x" rel="alternate" type="text/html"/>
-    <id>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</id>
-    <published>2026-12-23T22:00:00Z</published>
-    <updated>2026-12-23T22:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细讲述了将 TinyGo 移植到 Raspberry Pi BCM283x 裸机环境的工程细节，包括 U-Boot 引导、串口上传、RUN 引脚复位和自制 USB 串口桥接工具，具有可迁移的嵌入式开发经验。
-原题：Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</summary>
-    <content type="text" xml:lang="zh-CN">文章详细讲述了将 TinyGo 移植到 Raspberry Pi BCM283x 裸机环境的工程细节，包括 U-Boot 引导、串口上传、RUN 引脚复位和自制 USB 串口桥接工具，具有可迁移的嵌入式开发经验。
-原题：Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</content>
-    <author><name>Dave Cheney</name><uri>https://dave.cheney.net/</uri></author>
-    <category term="Go"/>
-    <category term="Linux"/>
-    <category term="调试"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>“能构建”不等于“可信”</title>
-    <link href="https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/" rel="alternate" type="text/html"/>
-    <id>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</id>
-    <published>2026-12-23T21:59:06Z</published>
-    <updated>2026-12-23T21:59:06Z</updated>
-    <summary xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
-原题：“It builds” is not “it&apos;s trustworthy”</summary>
-    <content type="text" xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
-原题：“It builds” is not “it&apos;s trustworthy”</content>
-    <author><name>Stack Overflow</name><uri>https://stackoverflow.blog/engineering/</uri></author>
-    <category term="CI/CD"/>
-    <category term="安全"/>
-    <category term="SRE"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
-    <link href="https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/" rel="alternate" type="text/html"/>
-    <id>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</id>
-    <published>2026-12-23T21:49:43Z</published>
-    <updated>2026-12-23T21:49:43Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
-原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
-原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</content>
-    <author><name>AWS Architecture Blog</name><uri>https://aws.amazon.com/</uri></author>
-    <category term="AWS"/>
-    <category term="CI/CD"/>
-    <category term="平台工程"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>基于自定义指标自动扩缩容 Amazon ElastiCache for Valkey 和 Redis OSS</title>
-    <link href="https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/" rel="alternate" type="text/html"/>
-    <id>https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/</id>
-    <published>2026-12-23T21:01:31Z</published>
-    <updated>2026-12-23T21:01:31Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解了基于自定义 CloudWatch 指标对 ElastiCache 分片进行自动扩缩容的工程方案，包含指标设计约束、Lambda 聚合实现与延迟取舍，具备可迁移的实践经验。
-原题：Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解了基于自定义 CloudWatch 指标对 ElastiCache 分片进行自动扩缩容的工程方案，包含指标设计约束、Lambda 聚合实现与延迟取舍，具备可迁移的实践经验。
-原题：Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics</content>
-    <author><name>AWS Database Blog</name><uri>https://aws.amazon.com/</uri></author>
-    <category term="缓存"/>
-    <category term="AWS"/>
-    <category term="性能优化"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM</title>
-    <link href="https://blog.cloudflare.com/tepd-disaggregation/" rel="alternate" type="text/html"/>
-    <id>https://blog.cloudflare.com/tepd-disaggregation/</id>
-    <published>2026-12-23T20:11:04Z</published>
-    <updated>2026-12-23T20:11:04Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
-原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
-原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</content>
-    <author><name>Cloudflare</name><uri>https://blog.cloudflare.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="性能优化"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>塑造 AI 工具保存文件的方式：与 Claude 一起构建 MCP 上传标准</title>
-    <link href="https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp" rel="alternate" type="text/html"/>
-    <id>https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</id>
-    <published>2026-12-23T16:00:00Z</published>
-    <updated>2026-12-23T16:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入介绍了 MCP 文件上传扩展的协议设计取舍，包括先校验权限再传输、内联与带外上传、模型上下文窗口限制以及大文件分片上传的改进建议，属于可迁移的协议与系统设计经验。
-原题：Shaping how AI tools save files: Building the MCP upload standard with Claude</summary>
-    <content type="text" xml:lang="zh-CN">文章深入介绍了 MCP 文件上传扩展的协议设计取舍，包括先校验权限再传输、内联与带外上传、模型上下文窗口限制以及大文件分片上传的改进建议，属于可迁移的协议与系统设计经验。
-原题：Shaping how AI tools save files: Building the MCP upload standard with Claude</content>
-    <author><name>Dropbox Tech</name><uri>https://dropbox.tech/</uri></author>
-    <category term="AI工程"/>
-    <category term="API设计"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>正视火箭与现实的差距</title>
-    <link href="https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality" rel="alternate" type="text/html"/>
-    <id>https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</id>
-    <published>2026-12-23T16:00:00Z</published>
-    <updated>2026-12-23T16:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章从企业 AI 落地的信任缺口切入，给出上下文建模、验证机制与工具选型等可迁移的工程实践，并附有准确率与 token 消耗的对比数据。
-原题：Mind the gap between rocket ships and reality</summary>
-    <content type="text" xml:lang="zh-CN">文章从企业 AI 落地的信任缺口切入，给出上下文建模、验证机制与工具选型等可迁移的工程实践，并附有准确率与 token 消耗的对比数据。
-原题：Mind the gap between rocket ships and reality</content>
-    <author><name>Databricks Blog</name><uri>https://www.databricks.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="LLM"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>将原始 NMR 谱图转化为精确的分子结构</title>
-    <link href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/" rel="alternate" type="text/html"/>
-    <id>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</id>
-    <published>2026-12-23T15:21:00Z</published>
-    <updated>2026-12-23T15:21:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了用多智能体、规则化学约束与 NMR 模拟相结合来解析分子结构的 AI 工程系统，包含架构设计、自纠错机制与基准对比，属于有技术深度的 AI 工程实践。
-原题：Transforming raw NMR spectra into precise molecular structures</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了用多智能体、规则化学约束与 NMR 模拟相结合来解析分子结构的 AI 工程系统，包含架构设计、自纠错机制与基准对比，属于有技术深度的 AI 工程实践。
-原题：Transforming raw NMR spectra into precise molecular structures</content>
-    <author><name>Google Research</name><uri>https://research.google/</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="机器学习"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>如何安全地构建 ChatGPT 可用的 MCP 工具</title>
-    <link href="https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</id>
-    <published>2026-12-23T14:54:11Z</published>
-    <updated>2026-12-23T14:54:11Z</updated>
-    <summary xml:lang="zh-CN">文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
-原题：How to Build MCP Tools ChatGPT Can Use Safely</summary>
-    <content type="text" xml:lang="zh-CN">文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
-原题：How to Build MCP Tools ChatGPT Can Use Safely</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="AI Agent"/>
-    <category term="安全"/>
-    <category term="API设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>我们如何构建 Vercel Racing Club</title>
-    <link href="https://vercel.com/blog/how-we-built-vercel-racing-club" rel="alternate" type="text/html"/>
-    <id>https://vercel.com/blog/how-we-built-vercel-racing-club</id>
-    <published>2026-12-23T14:47:31Z</published>
-    <updated>2026-12-23T14:47:31Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了用 Vercel Workflow、Sandbox 与 AI Gateway 编排 AI 模型训练赛车程序的完整工程实现，涵盖沙箱隔离、凭据不落地、持久化状态与 WebAssembly 编译等具体设计取舍，具备可迁移的工程细节。
-原题：How we built Vercel Racing Club</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了用 Vercel Workflow、Sandbox 与 AI Gateway 编排 AI 模型训练赛车程序的完整工程实现，涵盖沙箱隔离、凭据不落地、持久化状态与 WebAssembly 编译等具体设计取舍，具备可迁移的工程细节。
-原题：How we built Vercel Racing Club</content>
-    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="Serverless"/>
-    <category term="AI Agent"/>
-    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>从 Blender 到浏览器：Clipo 首页背后的纸张、丝带与 3D 技术</title>
-    <link href="https://tympanus.net/codrops/2026/12/23/clipo/" rel="alternate" type="text/html"/>
-    <id>https://tympanus.net/codrops/2026/12/23/clipo/</id>
-    <published>2026-12-23T14:45:45Z</published>
-    <updated>2026-12-23T14:45:45Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了如何用 Blender Geometry Nodes 生成参数化场景、导出 JSON 配方并在浏览器端用 Three.js 重建，包含坐标系转换、相机匹配和性能取舍等可迁移的工程细节。
-原题：From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了如何用 Blender Geometry Nodes 生成参数化场景、导出 JSON 配方并在浏览器端用 Three.js 重建，包含坐标系转换、相机匹配和性能取舍等可迁移的工程细节。
-原题：From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage</content>
-    <author><name>Codrops</name><uri>https://tympanus.net/codrops/</uri></author>
-    <category term="前端工程"/>
-    <category term="JavaScript"/>
-    <category term="Web性能"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python 中的 AI Agent 记忆：入门指南</title>
-    <link href="https://realpython.com/ai-agent-memory/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/ai-agent-memory/</id>
-    <published>2026-12-23T14:00:00Z</published>
-    <updated>2026-12-23T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章系统讲解了 AI Agent 记忆的短期/长期分类与被动/自主管理两种设计取舍，并配有可运行的 Python 示例，具备可迁移的工程实践价值。
-原题：AI Agent Memory in Python: A Primer</summary>
-    <content type="text" xml:lang="zh-CN">文章系统讲解了 AI Agent 记忆的短期/长期分类与被动/自主管理两种设计取舍，并配有可运行的 Python 示例，具备可迁移的工程实践价值。
-原题：AI Agent Memory in Python: A Primer</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="Python"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python Zip 导入：快速分发模块与包</title>
-    <link href="https://realpython.com/python-zip-import/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-zip-import/</id>
-    <published>2026-12-23T14:00:00Z</published>
-    <updated>2026-12-23T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解 Python zipimport 机制、可导入 ZIP 的构建方式与插件系统实现，属于有技术细节的编程语言实践内容。
-原题：Python Zip Imports: Distribute Modules and Packages Quickly</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解 Python zipimport 机制、可导入 ZIP 的构建方式与插件系统实现，属于有技术细节的编程语言实践内容。
-原题：Python Zip Imports: Distribute Modules and Packages Quickly</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="构建与工具链"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python 的 zipapp：构建可执行的 Zip 应用</title>
-    <link href="https://realpython.com/python-zipapp/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-zipapp/</id>
-    <published>2026-12-23T14:00:00Z</published>
-    <updated>2026-12-23T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入讲解 Python zipapp 的内部机制、打包流程与独立可执行应用的构建方式，包含标准库用法与手动打包细节，属于可迁移的工程实践。
-原题：Python&apos;s zipapp: Build Executable Zip Applications</summary>
-    <content type="text" xml:lang="zh-CN">文章深入讲解 Python zipapp 的内部机制、打包流程与独立可执行应用的构建方式，包含标准库用法与手动打包细节，属于可迁移的工程实践。
-原题：Python&apos;s zipapp: Build Executable Zip Applications</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="构建与工具链"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>晚上 10 点，你知道你的加密算法在做什么吗？</title>
-    <link href="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/" rel="alternate" type="text/html"/>
-    <id>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</id>
-    <published>2026-12-23T12:00:00Z</published>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <summary xml:lang="zh-CN">介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
-原题：Build a cryptographic inventory with Cryptogrep</summary>
-    <content type="text" xml:lang="zh-CN">介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
-原题：Build a cryptographic inventory with Cryptogrep</content>
-    <author><name>Trail of Bits</name><uri>https://blog.trailofbits.com/</uri></author>
-    <category term="安全"/>
-    <category term="构建与工具链"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

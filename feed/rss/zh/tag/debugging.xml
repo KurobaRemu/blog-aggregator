@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/debugging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为什么 Python 把 2027 年 1 月 1 日算作 2026 年第 53 周</title>
+      <link>https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 15:12:47 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Python 中 ISO 周与日历年混用导致的报表分组错误，包含可复现案例、strftime 格式码陷阱及回归测试思路，具有可迁移的工程价值。
+原题：Why Python Puts January 1, 2027 in Week 53 of 2026</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Python</category>
+      <category>调试</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
     <item>
       <title>Tonami Komuro &apos;26：一堵墙之后的个人作品集</title>
       <link>https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/</link>
@@ -142,22 +158,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://vercel.com/atom">Vercel</source>
-    </item>
-    <item>
-      <title>TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x</title>
-      <link>https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</link>
-      <guid isPermaLink="true">https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x</guid>
-      <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章详细讲述了将 TinyGo 移植到 Raspberry Pi BCM283x 裸机环境的工程细节，包括 U-Boot 引导、串口上传、RUN 引脚复位和自制 USB 串口桥接工具，具有可迁移的嵌入式开发经验。
-原题：Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x</description>
-      <dc:creator>Dave Cheney</dc:creator>
-      <category>Go</category>
-      <category>Linux</category>
-      <category>调试</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://dave.cheney.net/feed">Dave Cheney</source>
     </item>
   </channel>
 </rss>

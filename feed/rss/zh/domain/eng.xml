@@ -5,9 +5,72 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>为 Agent 驱动的基础设施工作设置合适的护栏</title>
+      <link>https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work</link>
+      <guid isPermaLink="true">https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work</guid>
+      <pubDate>Wed, 30 Dec 2026 21:54:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合真实事故复盘，深入讨论了 AI Agent 操作基础设施时的权限隔离、Terraform 工作流与 token 成本控制等可迁移的工程实践。
+原题：The right guardrails for agentic infrastructure work</description>
+      <dc:creator>8th Light</dc:creator>
+      <category>AI Agent</category>
+      <category>平台工程</category>
+      <category>安全</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://8thlight.com/insights/feed/rss.xml">8th Light</source>
+    </item>
+    <item>
+      <title>为什么 Python 把 2027 年 1 月 1 日算作 2026 年第 53 周</title>
+      <link>https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 15:12:47 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入剖析了 Python 中 ISO 周与日历年混用导致的报表分组错误，包含可复现案例、strftime 格式码陷阱及回归测试思路，具有可迁移的工程价值。
+原题：Why Python Puts January 1, 2027 in Week 53 of 2026</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Python</category>
+      <category>调试</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>为 AI（以及人类）构建共享编码规范</title>
+      <link>https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章讨论了如何为 AI 编码代理与人类开发者制定共享的编码规范，涉及代码审查、架构约束和团队实践，具有可迁移的工程经验。
+原题：Building shared coding guidelines for AI (and people too)</description>
+      <dc:creator>Stack Overflow</dc:creator>
+      <category>AI工程</category>
+      <category>软件工程</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
+    </item>
+    <item>
+      <title>面向 Agent 的审计日志：在 Modal 上检测可疑活动</title>
+      <link>https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal</link>
+      <guid isPermaLink="true">https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章结合 Modal 审计日志的 SDK/CLI 与查询语法，具体说明了如何用 AI Agent 建立行为基线并识别可疑访问模式，包含可迁移的检测思路和代码示例。
+原题：Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal</description>
+      <dc:creator>Modal</dc:creator>
+      <category>AI Agent</category>
+      <category>安全</category>
+      <category>可观测性</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://modal.com/blog/atom.xml">Modal</source>
+    </item>
     <item>
       <title>现代化旧版 PHP 应用</title>
       <link>https://www.amitmerchant.com/modernizing-legacy-php-applications/</link>
@@ -52,6 +115,22 @@
       <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
+    </item>
+    <item>
+      <title>如何在 JavaScript 中处理延迟到达的摄像头权限</title>
+      <link>https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss</guid>
+      <pubDate>Tue, 29 Dec 2026 11:11:12 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了异步摄像头权限请求中的竞态条件，给出了基于版本号的资源所有权管理方案，并设计了可复现的测试用例，具有可迁移的工程实践价值。
+原题：How to Handle a Late Camera Permission in JavaScript</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>JavaScript</category>
+      <category>并发编程</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>Eval 工程技能：基于仓库上下文与 Trace 构建评测</title>
@@ -366,93 +445,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://maryrosecook.com/blog/feed.xml">Mary Rose Cook</source>
-    </item>
-    <item>
-      <title>“能构建”不等于“可信”</title>
-      <link>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</link>
-      <guid isPermaLink="true">https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</guid>
-      <pubDate>Wed, 23 Dec 2026 21:59:06 GMT</pubDate>
-      <description xml:lang="zh-CN">文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
-原题：“It builds” is not “it&apos;s trustworthy”</description>
-      <dc:creator>Stack Overflow</dc:creator>
-      <category>CI/CD</category>
-      <category>安全</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
-    </item>
-    <item>
-      <title>为 AWS 欧洲主权云构建分区感知的基础设施即代码</title>
-      <link>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</guid>
-      <pubDate>Wed, 23 Dec 2026 21:49:43 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
-原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>AWS</category>
-      <category>CI/CD</category>
-      <category>平台工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
-    </item>
-    <item>
-      <title>如何安全地构建 ChatGPT 可用的 MCP 工具</title>
-      <link>https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss</guid>
-      <pubDate>Wed, 23 Dec 2026 14:54:11 GMT</pubDate>
-      <description xml:lang="zh-CN">文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
-原题：How to Build MCP Tools ChatGPT Can Use Safely</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>安全</category>
-      <category>API设计</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Python Zip 导入：快速分发模块与包</title>
-      <link>https://realpython.com/python-zip-import/</link>
-      <guid isPermaLink="true">https://realpython.com/python-zip-import/</guid>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解 Python zipimport 机制、可导入 ZIP 的构建方式与插件系统实现，属于有技术细节的编程语言实践内容。
-原题：Python Zip Imports: Distribute Modules and Packages Quickly</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>构建与工具链</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python 的 zipapp：构建可执行的 Zip 应用</title>
-      <link>https://realpython.com/python-zipapp/</link>
-      <guid isPermaLink="true">https://realpython.com/python-zipapp/</guid>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入讲解 Python zipapp 的内部机制、打包流程与独立可执行应用的构建方式，包含标准库用法与手动打包细节，属于可迁移的工程实践。
-原题：Python&apos;s zipapp: Build Executable Zip Applications</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>构建与工具链</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>晚上 10 点，你知道你的加密算法在做什么吗？</title>
-      <link>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
-原题：Build a cryptographic inventory with Cryptogrep</description>
-      <dc:creator>Trail of Bits</dc:creator>
-      <category>安全</category>
-      <category>构建与工具链</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
     </item>
   </channel>
 </rss>

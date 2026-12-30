@@ -5,9 +5,22 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/llm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A database written in blood</title>
+      <link>https://clickhouse.com/blog/a-database-written-in-blood</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/a-database-written-in-blood</guid>
+      <pubDate>Wed, 30 Dec 2026 17:27:24 GMT</pubDate>
+      <description xml:lang="en">A detailed account of orchestrating a frontier model with a swarm of small open-weight models to port ClickHouse to a new systems language, with concrete lessons on task decomposition, cost trade-offs, and agent workflow design.</description>
+      <dc:creator>ClickHouse</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://clickhouse.com/rss.xml">ClickHouse</source>
+    </item>
     <item>
       <title>How we built raven-1 to evaluate million-token agent trajectories</title>
       <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
@@ -130,33 +143,6 @@
       <category>LLM</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <source url="https://tech.meituan.com/rss.xml">美团技术团队</source>
-    </item>
-    <item>
-      <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
-      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
-      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of TEPD disaggregation for multimodal LLM serving, covering caching trade-offs, GPU memory and queueing bottlenecks, and production benchmark results.</description>
-      <dc:creator>Cloudflare</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>Mind the gap between rocket ships and reality</title>
-      <link>https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</link>
-      <guid isPermaLink="true">https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality</guid>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
-      <description xml:lang="en">It frames enterprise AI&apos;s value gap as a trust problem and offers concrete engineering practices—ontology-based context, verification loops, and hybrid ML/generative tooling—backed by accuracy and token-cost benchmarks.</description>
-      <dc:creator>Databricks Blog</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.databricks.com/feed">Databricks Blog</source>
     </item>
   </channel>
 </rss>

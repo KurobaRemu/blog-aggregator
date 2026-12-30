@@ -1,8 +1,44 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-30T09:00:18Z（北京时间 2026-12-30 17:00）
-篇数：71
-snapshot_id：3a539c27dd419989
+生成时间：2026-12-30T23:44:29Z（北京时间 2026-12-31 07:44）
+篇数：64
+snapshot_id：37cfbe63eb8d4dfc
+
+## 为 Agent 驱动的基础设施工作设置合适的护栏
+- 来源：8th Light（公司团队）
+- 时间：2026-12-30T21:54:00Z（北京时间 2026-12-31 05:54）
+- 标签：AI Agent, 平台工程, 安全
+- 领域：基础设施与云原生, AI 与机器学习, 工程效能与安全
+- 链接：https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work
+- 原题：The right guardrails for agentic infrastructure work
+- 编辑理由：文章结合真实事故复盘，深入讨论了 AI Agent 操作基础设施时的权限隔离、Terraform 工作流与 token 成本控制等可迁移的工程实践。
+
+## 用 Blood 写成的数据库
+- 来源：ClickHouse（公司团队）
+- 时间：2026-12-30T17:27:24Z（北京时间 2026-12-31 01:27）
+- 标签：AI工程, AI Agent, LLM
+- 领域：AI 与机器学习
+- 链接：https://clickhouse.com/blog/a-database-written-in-blood
+- 原题：A database written in blood
+- 编辑理由：文章详细记录了用编排模型加小型开源模型集群将 ClickHouse 移植到新语言 Blood 的工程实践，包含任务分解、成本取舍与协作流程等可迁移经验。
+
+## 为什么 Python 把 2027 年 1 月 1 日算作 2026 年第 53 周
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-30T15:12:47Z（北京时间 2026-12-30 23:12）
+- 标签：Python, 调试, 测试工程
+- 领域：可观测性与性能, 编程语言与底层, 工程效能与安全
+- 链接：https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss
+- 原题：Why Python Puts January 1, 2027 in Week 53 of 2026
+- 编辑理由：文章深入剖析了 Python 中 ISO 周与日历年混用导致的报表分组错误，包含可复现案例、strftime 格式码陷阱及回归测试思路，具有可迁移的工程价值。
+
+## 为 AI（以及人类）构建共享编码规范
+- 来源：Stack Overflow（公司团队）
+- 时间：2026-12-30T15:00:00Z（北京时间 2026-12-30 23:00）
+- 标签：AI工程, 软件工程, AI Agent
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/
+- 原题：Building shared coding guidelines for AI (and people too)
+- 编辑理由：文章讨论了如何为 AI 编码代理与人类开发者制定共享的编码规范，涉及代码审查、架构约束和团队实践，具有可迁移的工程经验。
 
 ## Tonami Komuro '26：一堵墙之后的个人作品集
 - 来源：Codrops（公司团队）
@@ -12,6 +48,24 @@ snapshot_id：3a539c27dd419989
 - 链接：https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
 - 原题：Tonami Komuro ’26: A Portfolio You Enter Through a Wall
 - 编辑理由：文章详细讲述了 WebGL 作品集在页面转场与滚动流畅性之间的工程取舍，包括预加载时机、场景切换与帧率问题的调试过程，具有可迁移的前端性能实践经验。
+
+## 构建一个小型证明检查器
+- 来源：Max Bernstein（个人博客）
+- 时间：2026-12-30T00:00:00Z（仅日期，北京时间 2026-12-30）
+- 标签：类型系统, 编译器与运行时, 函数式编程
+- 领域：编程语言与底层
+- 链接：https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss
+- 原题：Building a tiny proof checker
+- 编辑理由：作者从 Lean 的 tactic 逐步剥离到纯 lambda 项，并动手实现一个基于简单类型 lambda 演算的小型证明检查器，用可运行的代码讲清 Curry–Howard 对应与类型检查的内部机制，属于有深度的编译器/类型系统实践文章。
+
+## 面向 Agent 的审计日志：在 Modal 上检测可疑活动
+- 来源：Modal（公司团队）
+- 时间：2026-12-30T00:00:00Z（仅日期，北京时间 2026-12-30）
+- 标签：AI Agent, 安全, 可观测性
+- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
+- 链接：https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal
+- 原题：Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal
+- 编辑理由：文章结合 Modal 审计日志的 SDK/CLI 与查询语法，具体说明了如何用 AI Agent 建立行为基线并识别可疑访问模式，包含可迁移的检测思路和代码示例。
 
 ## vLLM-Omni 推出 Cloud TPU 后端：支持图像与视频生成
 - 来源：vLLM（公司团队）
@@ -66,6 +120,15 @@ snapshot_id：3a539c27dd419989
 - 链接：https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era
 - 原题：Securing Android's network connections for the quantum era
 - 编辑理由：文章详细说明了 Android 网络栈向后量子密码迁移的具体计划、时间线和开发者适配要点，包含 TLS 密钥交换、证书链与信任锚等可操作的工程细节。
+
+## 如何在 JavaScript 中处理延迟到达的摄像头权限
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-29T11:11:12Z（北京时间 2026-12-29 19:11）
+- 标签：JavaScript, 并发编程, 测试工程
+- 领域：后端与架构, 编程语言与底层, 工程效能与安全
+- 链接：https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss
+- 原题：How to Handle a Late Camera Permission in JavaScript
+- 编辑理由：文章深入分析了异步摄像头权限请求中的竞态条件，给出了基于版本号的资源所有权管理方案，并设计了可复现的测试用例，具有可迁移的工程实践价值。
 
 ## 生产环境中的客户体验（CX）Agent：来自 Lyft、Vodafone 和 LATAM Airlines 的经验
 - 来源：LangChain（公司团队）
@@ -237,6 +300,15 @@ snapshot_id：3a539c27dd419989
 - 链接：https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss
 - 原题：How to Let Non-Developers Edit Document Templates Safely
 - 编辑理由：文章围绕让非开发者安全编辑文档模板这一真实工程问题，给出了分层权限、字段白名单校验脚本、安全填充与版本回滚等具体设计取舍，具备可迁移的实践细节。
+
+## 性能提示词
+- 来源：Brendan Gregg（个人博客）
+- 时间：2026-12-28T13:00:00Z（北京时间 2026-12-28 21:00）
+- 标签：AI工程, AI Agent, 性能优化
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+- 原题：Performance Prompts
+- 编辑理由：作者结合生产实践，分享了用 AI prompt 与 agent 自动完成性能分析、回归修复和效果评估的方法，属于有可迁移经验的 AI 工程实践。
 
 ## 我早就装了 tmux
 - 来源：Stefano Marinelli（个人博客）
@@ -506,138 +578,3 @@ snapshot_id：3a539c27dd419989
 - 领域：AI 与机器学习
 - 链接：https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html
 - 编辑理由：文章详细介绍了美团闪购商家知识库的 Agent 评测闭环，涵盖四维评分标准、分节点归因、人机评测分工与工程化落地，具有可迁移的实践经验。
-
-## TinyGo 降临：将 TinyGo 移植到 Raspberry Pi BCM283x
-- 来源：Dave Cheney（个人博客）
-- 时间：2026-12-23T22:00:00Z（北京时间 2026-12-24 06:00）
-- 标签：Go, Linux, 调试
-- 领域：基础设施与云原生, 可观测性与性能, 编程语言与底层
-- 链接：https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x
-- 原题：Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x
-- 编辑理由：文章详细讲述了将 TinyGo 移植到 Raspberry Pi BCM283x 裸机环境的工程细节，包括 U-Boot 引导、串口上传、RUN 引脚复位和自制 USB 串口桥接工具，具有可迁移的嵌入式开发经验。
-
-## “能构建”不等于“可信”
-- 来源：Stack Overflow（公司团队）
-- 时间：2026-12-23T21:59:06Z（北京时间 2026-12-24 05:59）
-- 标签：CI/CD, 安全, SRE
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/
-- 原题：“It builds” is not “it's trustworthy”
-- 编辑理由：文章结合真实发布事故与供应链安全实践，深入讨论了发布可靠性、可复现验证、构建溯源和 CI/CD 凭证治理等可迁移的工程经验。
-
-## 为 AWS 欧洲主权云构建分区感知的基础设施即代码
-- 来源：AWS Architecture Blog（公司团队）
-- 时间：2026-12-23T21:49:43Z（北京时间 2026-12-24 05:49）
-- 标签：AWS, CI/CD, 平台工程
-- 领域：基础设施与云原生, 工程效能与安全
-- 链接：https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/
-- 原题：Building partition-aware infrastructure as code for the AWS European Sovereign Cloud
-- 编辑理由：文章深入讲解了跨 AWS 分区（商业分区与欧洲主权云）构建分区感知 IaC 的工程实践，涵盖 ARN/端点差异、CDK 与 Terraform 的具体写法、CI 中的静态扫描与合成期能力判定，具有可迁移的架构与工具链细节。
-
-## 基于自定义指标自动扩缩容 Amazon ElastiCache for Valkey 和 Redis OSS
-- 来源：AWS Database Blog（公司团队）
-- 时间：2026-12-23T21:01:31Z（北京时间 2026-12-24 05:01）
-- 标签：缓存, AWS, 性能优化
-- 领域：后端与架构, 基础设施与云原生, 可观测性与性能
-- 链接：https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/
-- 原题：Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics
-- 编辑理由：文章深入讲解了基于自定义 CloudWatch 指标对 ElastiCache 分片进行自动扩缩容的工程方案，包含指标设计约束、Lambda 聚合实现与延迟取舍，具备可迁移的实践经验。
-
-## 超越 prefill-decode：用 TEPD 解耦扩展开放权重多模态 LLM
-- 来源：Cloudflare（公司团队）
-- 时间：2026-12-23T20:11:04Z（北京时间 2026-12-24 04:11）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://blog.cloudflare.com/tepd-disaggregation/
-- 原题：Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation
-- 编辑理由：文章详细介绍了将 tokenization 与视觉编码从 prefill/decode 中解耦的 TEPD 架构，包含缓存策略、GPU 内存与排队瓶颈分析以及生产环境基准数据，属于有深度的推理系统工程实践。
-
-## 塑造 AI 工具保存文件的方式：与 Claude 一起构建 MCP 上传标准
-- 来源：Dropbox Tech（公司团队）
-- 时间：2026-12-23T16:00:00Z（北京时间 2026-12-24 00:00）
-- 标签：AI工程, API设计, 系统设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp
-- 原题：Shaping how AI tools save files: Building the MCP upload standard with Claude
-- 编辑理由：文章深入介绍了 MCP 文件上传扩展的协议设计取舍，包括先校验权限再传输、内联与带外上传、模型上下文窗口限制以及大文件分片上传的改进建议，属于可迁移的协议与系统设计经验。
-
-## 正视火箭与现实的差距
-- 来源：Databricks Blog（公司团队）
-- 时间：2026-12-23T16:00:00Z（北京时间 2026-12-24 00:00）
-- 标签：AI工程, LLM, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality
-- 原题：Mind the gap between rocket ships and reality
-- 编辑理由：文章从企业 AI 落地的信任缺口切入，给出上下文建模、验证机制与工具选型等可迁移的工程实践，并附有准确率与 token 消耗的对比数据。
-
-## 将原始 NMR 谱图转化为精确的分子结构
-- 来源：Google Research（公司团队）
-- 时间：2026-12-23T15:21:00Z（北京时间 2026-12-23 23:21）
-- 标签：AI工程, AI Agent, 机器学习
-- 领域：AI 与机器学习
-- 链接：https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
-- 原题：Transforming raw NMR spectra into precise molecular structures
-- 编辑理由：文章详细介绍了用多智能体、规则化学约束与 NMR 模拟相结合来解析分子结构的 AI 工程系统，包含架构设计、自纠错机制与基准对比，属于有技术深度的 AI 工程实践。
-
-## 如何安全地构建 ChatGPT 可用的 MCP 工具
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-23T14:54:11Z（北京时间 2026-12-23 22:54）
-- 标签：AI Agent, 安全, API设计
-- 领域：后端与架构, AI 与机器学习, 工程效能与安全
-- 链接：https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss
-- 原题：How to Build MCP Tools ChatGPT Can Use Safely
-- 编辑理由：文章以实际构建 ChatGPT 插件中 190 多个 MCP 工具的经验为基础，深入讨论了工具返回值字段裁剪、只读/破坏性提示、审批边界与错误信息设计等可迁移的安全工程实践。
-
-## 我们如何构建 Vercel Racing Club
-- 来源：Vercel（公司团队）
-- 时间：2026-12-23T14:47:31Z（北京时间 2026-12-23 22:47）
-- 标签：AI工程, Serverless, AI Agent
-- 领域：基础设施与云原生, AI 与机器学习
-- 链接：https://vercel.com/blog/how-we-built-vercel-racing-club
-- 原题：How we built Vercel Racing Club
-- 编辑理由：文章详细介绍了用 Vercel Workflow、Sandbox 与 AI Gateway 编排 AI 模型训练赛车程序的完整工程实现，涵盖沙箱隔离、凭据不落地、持久化状态与 WebAssembly 编译等具体设计取舍，具备可迁移的工程细节。
-
-## 从 Blender 到浏览器：Clipo 首页背后的纸张、丝带与 3D 技术
-- 来源：Codrops（公司团队）
-- 时间：2026-12-23T14:45:45Z（北京时间 2026-12-23 22:45）
-- 标签：前端工程, JavaScript, Web性能
-- 领域：编程语言与底层, 前端与客户端
-- 链接：https://tympanus.net/codrops/2026/12/23/clipo/
-- 原题：From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage
-- 编辑理由：文章详细介绍了如何用 Blender Geometry Nodes 生成参数化场景、导出 JSON 配方并在浏览器端用 Three.js 重建，包含坐标系转换、相机匹配和性能取舍等可迁移的工程细节。
-
-## Python 中的 AI Agent 记忆：入门指南
-- 来源：Real Python（公司团队）
-- 时间：2026-12-23T14:00:00Z（北京时间 2026-12-23 22:00）
-- 标签：AI Agent, AI工程, Python
-- 领域：AI 与机器学习, 编程语言与底层
-- 链接：https://realpython.com/ai-agent-memory/
-- 原题：AI Agent Memory in Python: A Primer
-- 编辑理由：文章系统讲解了 AI Agent 记忆的短期/长期分类与被动/自主管理两种设计取舍，并配有可运行的 Python 示例，具备可迁移的工程实践价值。
-
-## Python Zip 导入：快速分发模块与包
-- 来源：Real Python（公司团队）
-- 时间：2026-12-23T14:00:00Z（北京时间 2026-12-23 22:00）
-- 标签：Python, 构建与工具链
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-zip-import/
-- 原题：Python Zip Imports: Distribute Modules and Packages Quickly
-- 编辑理由：文章深入讲解 Python zipimport 机制、可导入 ZIP 的构建方式与插件系统实现，属于有技术细节的编程语言实践内容。
-
-## Python 的 zipapp：构建可执行的 Zip 应用
-- 来源：Real Python（公司团队）
-- 时间：2026-12-23T14:00:00Z（北京时间 2026-12-23 22:00）
-- 标签：Python, 构建与工具链
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-zipapp/
-- 原题：Python's zipapp: Build Executable Zip Applications
-- 编辑理由：文章深入讲解 Python zipapp 的内部机制、打包流程与独立可执行应用的构建方式，包含标准库用法与手动打包细节，属于可迁移的工程实践。
-
-## 晚上 10 点，你知道你的加密算法在做什么吗？
-- 来源：Trail of Bits（公司团队）
-- 时间：2026-12-23T12:00:00Z（北京时间 2026-12-23 20:00）
-- 标签：安全, 构建与工具链
-- 领域：工程效能与安全
-- 链接：https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
-- 原题：Build a cryptographic inventory with Cryptogrep
-- 编辑理由：介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
