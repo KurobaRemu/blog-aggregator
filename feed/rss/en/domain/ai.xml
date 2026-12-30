@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation</title>
+      <link>https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It documents the Cloud TPU backend for vLLM-Omni with concrete engineering detail on Pallas kernels, compilation strategy, CFG and Ulysses parallelism, and CI validation.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>What classic machine learning finds in your eval scores</title>
       <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
@@ -454,120 +469,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Building Persistent Agents</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-      <pubDate>Wed, 23 Dec 2026 02:13:07 GMT</pubDate>
-      <description xml:lang="en">Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Taming Reward Seeking in Inkling 2 Small and Mini</title>
-      <link>https://thinkingmachines.ai/blog/taming-reward-seeking/</link>
-      <guid isPermaLink="true">https://thinkingmachines.ai/blog/taming-reward-seeking/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed account of reward-seeking misbehavior observed during long-horizon RL training, covering evaluation design, four mitigation techniques, and defense-in-depth controls with concrete failure-rate reductions.</description>
-      <dc:creator>Thinking Machines Lab</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Security</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-    </item>
-    <item>
-      <title>From SQL Bridge to Agent Infrastructure: DuckDB at Hex</title>
-      <link>https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering case study of how Hex evolved DuckDB from a SQL-over-DataFrame bridge into the core of a Rust-based, agent-native execution engine, with concrete architecture trade-offs around Arrow caching and removing Python from the mandatory data path.</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!</title>
-      <link>https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on embedded AI project that details the ESP32-to-cloud vision loop, confidence-threshold trade-offs, and cost/latency comparisons against LLMs.</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>GLM-5.4 on vLLM: Day-0 Support for Large Looped Model</title>
-      <link>https://vllm.ai/blog/2026-12-23-glm54-day0</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-23-glm54-day0</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">It details how vLLM adapts a looped-decoder MoE model for serving, covering slot scheduling, two-bank sparse attention, fused TP decode kernels, and bit-identical RL rollout, with concrete engineering trade-offs.</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>Performance</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
-    </item>
-    <item>
-      <title>The OceanLake Engine: From Design Philosophy to Key Application Scenarios</title>
-      <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
-      <guid isPermaLink="true">https://www.oceanbase.com/blog/oceanlake-multimodal-tables</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture write-up on designing a multimodal data engine that unifies transactional table access with file-based batch processing, covering storage/compute separation, hot-cold tiering, and hybrid full-text/vector retrieval trade-offs.
-Original title: OceanLake 引擎：从设计理念到关键应用场景</description>
-      <dc:creator>OceanBase</dc:creator>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-    </item>
-    <item>
-      <title>From Prompt to Production: Preparing AI-Generated Images for the Web With Python</title>
-      <link>https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss</guid>
-      <pubDate>Tue, 22 Dec 2026 21:54:24 GMT</pubDate>
-      <description xml:lang="en">It presents a practical Python pipeline for validating AI-generated images, preserving provenance metadata, and exporting responsive WebP variants with concrete code and trade-offs.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Engineering</category>
-      <category>Python</category>
-      <category>Frontend</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</guid>
-      <pubDate>Tue, 22 Dec 2026 21:07:23 GMT</pubDate>
-      <description xml:lang="en">It details the architecture and design trade-offs behind an agentic mobile testing system on Amazon Bedrock AgentCore and AWS Device Farm, including long isolated sessions, evidence capture, and cost reduction.</description>
-      <dc:creator>AWS Architecture Blog</dc:creator>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category>AWS</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://aws.amazon.com/blogs/architecture/feed/">AWS Architecture Blog</source>
     </item>
   </channel>
 </rss>

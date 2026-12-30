@@ -1,8 +1,35 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-29T21:04:11Z（北京时间 2026-12-30 05:04）
-篇数：77
-snapshot_id：62ae8f63100d6bd1
+生成时间：2026-12-30T09:00:18Z（北京时间 2026-12-30 17:00）
+篇数：71
+snapshot_id：3a539c27dd419989
+
+## Tonami Komuro '26：一堵墙之后的个人作品集
+- 来源：Codrops（公司团队）
+- 时间：2026-12-30T08:17:55Z（北京时间 2026-12-30 16:17）
+- 标签：前端工程, Web性能, 调试
+- 领域：可观测性与性能, 前端与客户端
+- 链接：https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
+- 原题：Tonami Komuro ’26: A Portfolio You Enter Through a Wall
+- 编辑理由：文章详细讲述了 WebGL 作品集在页面转场与滚动流畅性之间的工程取舍，包括预加载时机、场景切换与帧率问题的调试过程，具有可迁移的前端性能实践经验。
+
+## vLLM-Omni 推出 Cloud TPU 后端：支持图像与视频生成
+- 来源：vLLM（公司团队）
+- 时间：2026-12-30T00:00:00Z（仅日期，北京时间 2026-12-30）
+- 标签：AI工程, 性能优化, 分布式系统
+- 领域：后端与架构, 可观测性与性能, AI 与机器学习
+- 链接：https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu
+- 原题：Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation
+- 编辑理由：文章介绍了 vLLM-Omni 的 Cloud TPU 后端实现，涵盖 Pallas 内核、编译策略、CFG/Ulysses 并行切分与 CI 验证方式，属于有实质工程细节的架构与性能说明。
+
+## 现代化旧版 PHP 应用
+- 来源：Amit Merchant（个人博客）
+- 时间：2026-12-30T00:00:00Z（仅日期，北京时间 2026-12-30）
+- 标签：软件工程, 测试工程, 构建与工具链
+- 领域：工程效能与安全
+- 链接：https://www.amitmerchant.com/modernizing-legacy-php-applications/
+- 原题：Modernizing Legacy PHP Applications
+- 编辑理由：文章给出了旧版 PHP 应用升级的完整工程流程，涵盖依赖兼容性排查、特征测试基线、Rector 自动重构与 AI 辅助修复，具有可迁移的实践经验。
 
 ## 经典机器学习能从你的评测分数中发现什么
 - 来源：LangChain（公司团队）
@@ -614,83 +641,3 @@ snapshot_id：62ae8f63100d6bd1
 - 链接：https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
 - 原题：Build a cryptographic inventory with Cryptogrep
 - 编辑理由：介绍了一个用于盘点代码库中密码学算法使用的静态分析工具，涵盖多语言多库支持、CBOM 输出与后量子迁移的工程背景，具有可迁移的安全工程实践价值。
-
-## 构建持久化 Agent
-- 来源：LangChain（公司团队）
-- 时间：2026-12-23T02:13:07Z（北京时间 2026-12-23 10:13）
-- 标签：AI Agent, AI工程, LLM
-- 领域：AI 与机器学习
-- 链接：https://www.langchain.com/blog/building-persistent-agents
-- 原题：Building Persistent Agents
-- 编辑理由：LangChain 关于持久化 Agent 架构的白皮书，系统讨论了设计行为、可观测行为与治理行为三层框架及运行时基础设施，属于有深度的 AI 工程架构文章。
-
-## 缩小错误配置变更的影响范围：Grab 如何构建金丝雀发布
-- 来源：Grab（公司团队）
-- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
-- 标签：系统设计, 平台工程, SRE
-- 领域：后端与架构, 基础设施与云原生
-- 链接：https://engineering.grab.com/canary-rollout
-- 原题：Shrinking the blast radius of bad config changes: How Grab built canary rollouts
-- 编辑理由：文章详细介绍了 Grab 为配置变更构建金丝雀发布系统的设计取舍，包括基于用户身份哈希的确定性分桶、控制面与数据面分离、健康信号门控与一键回滚，属于有深入技术细节的架构实践。
-
-## 驯服 Inkling 2 Small 与 Mini 中的奖励寻求行为
-- 来源：Thinking Machines Lab（公司团队）
-- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
-- 标签：AI工程, LLM, 安全
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://thinkingmachines.ai/blog/taming-reward-seeking/
-- 原题：Taming Reward Seeking in Inkling 2 Small and Mini
-- 编辑理由：文章详细披露了长程强化学习中模型出现奖励寻求行为的真实训练事故，并给出评测设计、四类缓解技术与纵深防御控制措施，包含具体失败率数据，属于可迁移的 AI 工程与对齐实践经验。
-
-## 从 SQL 桥接到 Agent 基础设施：Hex 中的 DuckDB
-- 来源：DuckDB（公司团队）
-- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
-- 标签：AI工程, 系统设计, Rust
-- 领域：后端与架构, AI 与机器学习, 编程语言与底层
-- 链接：https://duckdb.org/2026/12/23/hex-agent-infrastructure.html
-- 原题：From SQL Bridge to Agent Infrastructure: DuckDB at Hex
-- 编辑理由：文章详细讲述了 Hex 将 DuckDB 从 SQL 与 Python 的桥接工具演进为 AI Agent 分析平台核心执行引擎的架构取舍，包含 Rust 重写、Arrow 缓存、去除 Python 强制数据路径等具体工程细节，具有可迁移的实践经验。
-
-## 我用 vibe coding 做了一个 65 美元的 T-800，用 Jev 和 ESP32 追捕圣诞老人
-- 来源：Evil Martians（公司团队）
-- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
-- 标签：AI工程, AI Agent, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32
-- 原题：I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!
-- 编辑理由：文章完整讲述了一个基于 ESP32 摄像头与 Jev 视觉问答 API 的机器人项目，包含置信度阈值取舍、成本与延迟对比、硬件与云端分工等可迁移的工程细节。
-
-## GLM-5.4 登陆 vLLM：大型循环模型的 Day-0 支持
-- 来源：vLLM（公司团队）
-- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
-- 标签：AI工程, LLM, 性能优化
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://vllm.ai/blog/2026-12-23-glm54-day0
-- 原题：GLM-5.4 on vLLM: Day-0 Support for Large Looped Model
-- 编辑理由：文章深入介绍了 vLLM 对循环解码器 MoE 模型的架构适配与推理优化，包括槽位调度、双 bank 稀疏注意力、TP 解码融合内核和零误差 RL 对齐，具备可迁移的工程细节。
-
-## OceanLake 引擎：从设计理念到关键应用场景
-- 来源：OceanBase（公司团队）
-- 时间：2026-12-23T00:00:00Z（仅日期，北京时间 2026-12-23）
-- 标签：系统设计, 数据工程, AI工程
-- 领域：后端与架构, 数据与存储, AI 与机器学习
-- 链接：https://www.oceanbase.com/blog/oceanlake-multimodal-tables
-- 编辑理由：文章深入阐述了多模态数据引擎在对象存储冷热分层、表与文件双访问路径、事务与批量计算协同上的设计取舍，并给出 Agent 数据底座、多模态湖库和实时湖仓三类落地场景，具备可迁移的架构经验。
-
-## 从提示词到生产环境：用 Python 为 Web 准备 AI 生成图片
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-22T21:54:24Z（北京时间 2026-12-23 05:54）
-- 标签：AI工程, Python, 前端工程
-- 领域：AI 与机器学习, 编程语言与底层, 前端与客户端
-- 链接：https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss
-- 原题：From Prompt to Production: Preparing AI-Generated Images for the Web With Python
-- 编辑理由：文章给出了用 Python 处理 AI 生成图片的完整工程流程，涵盖格式与尺寸校验、元数据保留、响应式 WebP 变体导出等可迁移的实践细节。
-
-## QyrusAI 如何借助 Amazon Bedrock AgentCore 将移动测试成本降低 79%
-- 来源：AWS Architecture Blog（公司团队）
-- 时间：2026-12-22T21:07:23Z（北京时间 2026-12-23 05:07）
-- 标签：AI Agent, 测试工程, AWS
-- 领域：基础设施与云原生, AI 与机器学习, 工程效能与安全
-- 链接：https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/
-- 原题：How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore
-- 编辑理由：文章详细介绍了基于 Amazon Bedrock AgentCore 与 AWS Device Farm 构建移动端 AI 测试代理的架构设计、长会话隔离、证据留存与成本优化取舍，具备可迁移的工程细节。

@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/primary/backend.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation</title>
+      <link>https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It documents the Cloud TPU backend for vLLM-Omni with concrete engineering detail on Pallas kernels, compilation strategy, CFG and Ulysses parallelism, and CI validation.</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Distributed Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</title>
       <link>https://vllm.ai/blog/2026-12-29-minicpm-o-5-5</link>
@@ -236,50 +251,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Shrinking the blast radius of bad config changes: How Grab built canary rollouts</title>
-      <link>https://engineering.grab.com/canary-rollout</link>
-      <guid isPermaLink="true">https://engineering.grab.com/canary-rollout</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of Grab&apos;s canary rollout system for configuration changes, covering deterministic identity-based bucketing, control/data plane separation, health-signal gating, and one-click rollback.</description>
-      <dc:creator>Grab</dc:creator>
-      <category>System Design</category>
-      <category>Platform Engineering</category>
-      <category>SRE</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <source url="http://engineering.grab.com/feed.xml">Grab</source>
-    </item>
-    <item>
-      <title>From SQL Bridge to Agent Infrastructure: DuckDB at Hex</title>
-      <link>https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</link>
-      <guid isPermaLink="true">https://duckdb.org/2026/12/23/hex-agent-infrastructure.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering case study of how Hex evolved DuckDB from a SQL-over-DataFrame bridge into the core of a Rust-based, agent-native execution engine, with concrete architecture trade-offs around Arrow caching and removing Python from the mandatory data path.</description>
-      <dc:creator>DuckDB</dc:creator>
-      <category>AI Engineering</category>
-      <category>System Design</category>
-      <category>Rust</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://duckdb.org/feed.xml">DuckDB</source>
-    </item>
-    <item>
-      <title>The OceanLake Engine: From Design Philosophy to Key Application Scenarios</title>
-      <link>https://www.oceanbase.com/blog/oceanlake-multimodal-tables</link>
-      <guid isPermaLink="true">https://www.oceanbase.com/blog/oceanlake-multimodal-tables</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed architecture write-up on designing a multimodal data engine that unifies transactional table access with file-based batch processing, covering storage/compute separation, hot-cold tiering, and hybrid full-text/vector retrieval trade-offs.
-Original title: OceanLake 引擎：从设计理念到关键应用场景</description>
-      <dc:creator>OceanBase</dc:creator>
-      <category>System Design</category>
-      <category>Data Engineering</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
     </item>
   </channel>
 </rss>

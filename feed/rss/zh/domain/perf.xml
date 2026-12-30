@@ -5,9 +5,40 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:04:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:18 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/perf.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tonami Komuro &apos;26：一堵墙之后的个人作品集</title>
+      <link>https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:17:55 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细讲述了 WebGL 作品集在页面转场与滚动流畅性之间的工程取舍，包括预加载时机、场景切换与帧率问题的调试过程，具有可迁移的前端性能实践经验。
+原题：Tonami Komuro ’26: A Portfolio You Enter Through a Wall</description>
+      <dc:creator>Codrops</dc:creator>
+      <category>前端工程</category>
+      <category>Web性能</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">前端与客户端</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>vLLM-Omni 推出 Cloud TPU 后端：支持图像与视频生成</title>
+      <link>https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu</link>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了 vLLM-Omni 的 Cloud TPU 后端实现，涵盖 Pallas 内核、编译策略、CFG/Ulysses 并行切分与 CI 验证方式，属于有实质工程细节的架构与性能说明。
+原题：Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation</description>
+      <dc:creator>vLLM</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>分布式系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
+    </item>
     <item>
       <title>经典机器学习能从你的评测分数中发现什么</title>
       <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
@@ -312,36 +343,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <source url="https://blog.cloudflare.com/rss">Cloudflare</source>
-    </item>
-    <item>
-      <title>我用 vibe coding 做了一个 65 美元的 T-800，用 Jev 和 ESP32 追捕圣诞老人</title>
-      <link>https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</link>
-      <guid isPermaLink="true">https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章完整讲述了一个基于 ESP32 摄像头与 Jev 视觉问答 API 的机器人项目，包含置信度阈值取舍、成本与延迟对比、硬件与云端分工等可迁移的工程细节。
-原题：I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!</description>
-      <dc:creator>Evil Martians</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://evilmartians.com/chronicles.atom">Evil Martians</source>
-    </item>
-    <item>
-      <title>GLM-5.4 登陆 vLLM：大型循环模型的 Day-0 支持</title>
-      <link>https://vllm.ai/blog/2026-12-23-glm54-day0</link>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-23-glm54-day0</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 vLLM 对循环解码器 MoE 模型的架构适配与推理优化，包括槽位调度、双 bank 稀疏注意力、TP 解码融合内核和零误差 RL 对齐，具备可迁移的工程细节。
-原题：GLM-5.4 on vLLM: Day-0 Support for Large Looped Model</description>
-      <dc:creator>vLLM</dc:creator>
-      <category>AI工程</category>
-      <category>LLM</category>
-      <category>性能优化</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <source url="https://vllm.ai/blog/rss.xml">vLLM</source>
     </item>
   </channel>
 </rss>

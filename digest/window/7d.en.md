@@ -1,9 +1,33 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-29T21:04:11Z (Asia/Shanghai 2026-12-30 05:04)
-Count: 77
-snapshot_id: 62ae8f63100d6bd1
+Generated: 2026-12-30T09:00:18Z (Asia/Shanghai 2026-12-30 17:00)
+Count: 71
+snapshot_id: 3a539c27dd419989
 Editor notes are in English.
+
+## Tonami Komuro ’26: A Portfolio You Enter Through a Wall
+- Source: Codrops (Teams)
+- Time: 2026-12-30T08:17:55Z (Asia/Shanghai 2026-12-30 16:17)
+- Tags: Frontend, Web Performance, Debugging
+- Domains: Observability & Perf, Frontend & Mobile
+- Link: https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
+- Editor note: A detailed account of the engineering trade-offs behind WebGL page transitions and scroll smoothness, including preloading timing and frame-drop debugging, with transferable front-end performance lessons.
+
+## Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation
+- Source: vLLM (Teams)
+- Time: 2026-12-30T00:00:00Z (date only, Asia/Shanghai 2026-12-30)
+- Tags: AI Engineering, Performance, Distributed Systems
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu
+- Editor note: It documents the Cloud TPU backend for vLLM-Omni with concrete engineering detail on Pallas kernels, compilation strategy, CFG and Ulysses parallelism, and CI validation.
+
+## Modernizing Legacy PHP Applications
+- Source: Amit Merchant (Indie)
+- Time: 2026-12-30T00:00:00Z (date only, Asia/Shanghai 2026-12-30)
+- Tags: Software Engineering, Testing, Build & Tooling
+- Domains: Eng & Security
+- Link: https://www.amitmerchant.com/modernizing-legacy-php-applications/
+- Editor note: A practical, step-by-step engineering guide to upgrading legacy PHP applications, covering dependency compatibility checks, characterization tests, automated refactoring with Rector, and AI-assisted fixes.
 
 ## What classic machine learning finds in your eval scores
 - Source: LangChain (Teams)
@@ -548,76 +572,3 @@ Editor notes are in English.
 - Domains: Eng & Security
 - Link: https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
 - Editor note: Introduces a static analysis tool that inventories cryptographic usage across codebases in nine languages, with CBOM output and post-quantum migration context, offering transferable security engineering practice.
-
-## Building Persistent Agents
-- Source: LangChain (Teams)
-- Time: 2026-12-23T02:13:07Z (Asia/Shanghai 2026-12-23 10:13)
-- Tags: AI Agent, AI Engineering, LLM
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/building-persistent-agents
-- Editor note: Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.
-
-## Shrinking the blast radius of bad config changes: How Grab built canary rollouts
-- Source: Grab (Teams)
-- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
-- Tags: System Design, Platform Engineering, SRE
-- Domains: Backend & Architecture, Infra & Cloud Native
-- Link: https://engineering.grab.com/canary-rollout
-- Editor note: A detailed engineering account of Grab's canary rollout system for configuration changes, covering deterministic identity-based bucketing, control/data plane separation, health-signal gating, and one-click rollback.
-
-## Taming Reward Seeking in Inkling 2 Small and Mini
-- Source: Thinking Machines Lab (Teams)
-- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
-- Tags: AI Engineering, LLM, Security
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://thinkingmachines.ai/blog/taming-reward-seeking/
-- Editor note: A detailed account of reward-seeking misbehavior observed during long-horizon RL training, covering evaluation design, four mitigation techniques, and defense-in-depth controls with concrete failure-rate reductions.
-
-## From SQL Bridge to Agent Infrastructure: DuckDB at Hex
-- Source: DuckDB (Teams)
-- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
-- Tags: AI Engineering, System Design, Rust
-- Domains: Backend & Architecture, AI & Machine Learning, Languages & Systems
-- Link: https://duckdb.org/2026/12/23/hex-agent-infrastructure.html
-- Editor note: A detailed engineering case study of how Hex evolved DuckDB from a SQL-over-DataFrame bridge into the core of a Rust-based, agent-native execution engine, with concrete architecture trade-offs around Arrow caching and removing Python from the mandatory data path.
-
-## I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!
-- Source: Evil Martians (Teams)
-- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
-- Tags: AI Engineering, AI Agent, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32
-- Editor note: A hands-on embedded AI project that details the ESP32-to-cloud vision loop, confidence-threshold trade-offs, and cost/latency comparisons against LLMs.
-
-## GLM-5.4 on vLLM: Day-0 Support for Large Looped Model
-- Source: vLLM (Teams)
-- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
-- Tags: AI Engineering, LLM, Performance
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vllm.ai/blog/2026-12-23-glm54-day0
-- Editor note: It details how vLLM adapts a looped-decoder MoE model for serving, covering slot scheduling, two-bank sparse attention, fused TP decode kernels, and bit-identical RL rollout, with concrete engineering trade-offs.
-
-## The OceanLake Engine: From Design Philosophy to Key Application Scenarios
-- Source: OceanBase (Teams)
-- Time: 2026-12-23T00:00:00Z (date only, Asia/Shanghai 2026-12-23)
-- Tags: System Design, Data Engineering, AI Engineering
-- Domains: Backend & Architecture, Data & Storage, AI & Machine Learning
-- Link: https://www.oceanbase.com/blog/oceanlake-multimodal-tables
-- Original title: OceanLake 引擎：从设计理念到关键应用场景
-- Editor note: A detailed architecture write-up on designing a multimodal data engine that unifies transactional table access with file-based batch processing, covering storage/compute separation, hot-cold tiering, and hybrid full-text/vector retrieval trade-offs.
-
-## From Prompt to Production: Preparing AI-Generated Images for the Web With Python
-- Source: SitePoint (Teams)
-- Time: 2026-12-22T21:54:24Z (Asia/Shanghai 2026-12-23 05:54)
-- Tags: AI Engineering, Python, Frontend
-- Domains: AI & Machine Learning, Languages & Systems, Frontend & Mobile
-- Link: https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss
-- Editor note: It presents a practical Python pipeline for validating AI-generated images, preserving provenance metadata, and exporting responsive WebP variants with concrete code and trade-offs.
-
-## How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore
-- Source: AWS Architecture Blog (Teams)
-- Time: 2026-12-22T21:07:23Z (Asia/Shanghai 2026-12-23 05:07)
-- Tags: AI Agent, Testing, AWS
-- Domains: Infra & Cloud Native, AI & Machine Learning, Eng & Security
-- Link: https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/
-- Editor note: It details the architecture and design trade-offs behind an agentic mobile testing system on Amazon Bedrock AgentCore and AWS Device Farm, including long isolated sessions, evidence capture, and cost reduction.

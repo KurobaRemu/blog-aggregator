@@ -1,9 +1,33 @@
 # Engineering Blogs · Daily · 2026-12-30
 
-Generated: 2026-12-29T21:04:11Z (Asia/Shanghai 2026-12-30 05:04)
-Count: 4
-snapshot_id: d23f497f02b45c66
+Generated: 2026-12-30T09:00:18Z (Asia/Shanghai 2026-12-30 17:00)
+Count: 7
+snapshot_id: 3c05b6f9574d6e1b
 Editor notes are in English.
+
+## Tonami Komuro ’26: A Portfolio You Enter Through a Wall
+- Source: Codrops (Teams)
+- Time: 2026-12-30T08:17:55Z (Asia/Shanghai 2026-12-30 16:17)
+- Tags: Frontend, Web Performance, Debugging
+- Domains: Observability & Perf, Frontend & Mobile
+- Link: https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
+- Editor note: A detailed account of the engineering trade-offs behind WebGL page transitions and scroll smoothness, including preloading timing and frame-drop debugging, with transferable front-end performance lessons.
+
+## Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation
+- Source: vLLM (Teams)
+- Time: 2026-12-30T00:00:00Z (date only, Asia/Shanghai 2026-12-30)
+- Tags: AI Engineering, Performance, Distributed Systems
+- Domains: Backend & Architecture, Observability & Perf, AI & Machine Learning
+- Link: https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu
+- Editor note: It documents the Cloud TPU backend for vLLM-Omni with concrete engineering detail on Pallas kernels, compilation strategy, CFG and Ulysses parallelism, and CI validation.
+
+## Modernizing Legacy PHP Applications
+- Source: Amit Merchant (Indie)
+- Time: 2026-12-30T00:00:00Z (date only, Asia/Shanghai 2026-12-30)
+- Tags: Software Engineering, Testing, Build & Tooling
+- Domains: Eng & Security
+- Link: https://www.amitmerchant.com/modernizing-legacy-php-applications/
+- Editor note: A practical, step-by-step engineering guide to upgrading legacy PHP applications, covering dependency compatibility checks, characterization tests, automated refactoring with Rector, and AI-assisted fixes.
 
 ## What classic machine learning finds in your eval scores
 - Source: LangChain (Teams)
