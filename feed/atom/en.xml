@@ -4,7 +4,7 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2026-12-30T23:44:29Z</updated>
+  <updated>2026-12-31T08:58:53Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
   <entry>
@@ -82,6 +82,21 @@
     <category term="Debugging"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Vercel’s response to the NSA guidance on post-quantum cryptography</title>
+    <link href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography" rel="alternate" type="text/html"/>
+    <id>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</id>
+    <published>2026-12-30T05:00:00Z</published>
+    <updated>2026-12-30T05:00:00Z</updated>
+    <summary xml:lang="en">Update: December 30, 2026 On December 30, ODNI, ONCD, NSA, CISA, and NIST published a follow-up statement to their December 2 guidance. The threat assessment hasn&apos;t changed, but the agencies now identify two priorities: Immediately mitigating legacy algorithms like DSA and deprecated Diffie-Hellman groups…</summary>
+    <content type="text" xml:lang="en">Update: December 30, 2026 On December 30, ODNI, ONCD, NSA, CISA, and NIST published a follow-up statement to their December 2 guidance. The threat assessment hasn&apos;t changed, but the agencies now identify two priorities: Immediately mitigating legacy algorithms like DSA and deprecated Diffie-Hellman groups…</content>
+    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
+    <category term="Security"/>
+    <category term="Networking"/>
+    <category term="Platform Engineering"/>
+    <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Building a tiny proof checker</title>
@@ -922,49 +937,5 @@
     <category term="Testing"/>
     <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Self-driving product</title>
-    <link href="https://maryrosecook.com/blog/post/self-driving-product" rel="alternate" type="text/html"/>
-    <id>https://maryrosecook.com/blog/post/self-driving-product</id>
-    <published>2026-12-24T08:00:00Z</published>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <summary xml:lang="en">It describes a practical agentic workflow for autonomous product design and iterative improvement, with concrete mechanisms for direction-setting, self-inspection, and pruning that are transferable to AI engineering.</summary>
-    <content type="text" xml:lang="en">It describes a practical agentic workflow for autonomous product design and iterative improvement, with concrete mechanisms for direction-setting, self-inspection, and pruning that are transferable to AI engineering.</content>
-    <author><name>Mary Rose Cook</name><uri>https://maryrosecook.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="Software Engineering"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Building vgpu, a WebGPU library designed by and for agents</title>
-    <link href="https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents" rel="alternate" type="text/html"/>
-    <id>https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</id>
-    <published>2026-12-24T07:00:00Z</published>
-    <updated>2026-12-24T07:00:00Z</updated>
-    <summary xml:lang="en">A detailed engineering account of designing a WebGPU shader library for AI agents, covering headless CPU rendering, pixel-level verification, and testing intermediate shader calculations.</summary>
-    <content type="text" xml:lang="en">A detailed engineering account of designing a WebGPU shader library for AI agents, covering headless CPU rendering, pixel-level verification, and testing intermediate shader calculations.</content>
-    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="Debugging"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进</title>
-    <link href="https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html" rel="alternate" type="text/html"/>
-    <id>https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary xml:lang="en">A detailed account of building an agent evaluation loop for a merchant knowledge base, covering scoring rubrics, node-level attribution, human-machine evaluation division, and operationalization.</summary>
-    <content type="text" xml:lang="en">A detailed account of building an agent evaluation loop for a merchant knowledge base, covering scoring rubrics, node-level attribution, human-machine evaluation division, and operationalization.</content>
-    <author><name>美团技术团队</name><uri>https://tech.meituan.com/</uri></author>
-    <category term="AI Engineering"/>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

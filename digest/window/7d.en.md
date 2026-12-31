@@ -1,8 +1,8 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-30T23:44:29Z (Asia/Shanghai 2026-12-31 07:44)
-Count: 64
-snapshot_id: 37cfbe63eb8d4dfc
+Generated: 2026-12-31T08:58:53Z (Asia/Shanghai 2026-12-31 16:58)
+Count: 62
+snapshot_id: 2465241bd28db952
 Editor notes are in English.
 
 ## The right guardrails for agentic infrastructure work
@@ -44,6 +44,14 @@ Editor notes are in English.
 - Domains: Observability & Perf, Frontend & Mobile
 - Link: https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
 - Editor note: A detailed account of the engineering trade-offs behind WebGL page transitions and scroll smoothness, including preloading timing and frame-drop debugging, with transferable front-end performance lessons.
+
+## Vercel’s response to the NSA guidance on post-quantum cryptography
+- Source: Vercel (Teams)
+- Time: 2026-12-30T05:00:00Z (Asia/Shanghai 2026-12-30 13:00)
+- Tags: Security, Networking, Platform Engineering
+- Domains: Infra & Cloud Native, Eng & Security
+- Link: https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography
+- Editor note: Update: December 30, 2026 On December 30, ODNI, ONCD, NSA, CISA, and NIST published a follow-up statement to their December 2 guidance. The threat assessment hasn't changed, but the agencies now identify two priorities: Immediately mitigating legacy algorithms like DSA and deprecated Diffie-Hellman groups…
 
 ## Building a tiny proof checker
 - Source: Max Bernstein (Indie)
@@ -492,27 +500,3 @@ Editor notes are in English.
 - Domains: Backend & Architecture, Eng & Security
 - Link: https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production
 - Editor note: A detailed design write-up on isolating deploy-preview Kafka consumers from production using header-based routing and commit-only consumer groups, with clear trade-off analysis and failure-isolation reasoning.
-
-## Self-driving product
-- Source: Mary Rose Cook (Indie)
-- Time: 2026-12-24T08:00:00Z (Asia/Shanghai 2026-12-24 16:00)
-- Tags: AI Agent, AI Engineering, Software Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://maryrosecook.com/blog/post/self-driving-product
-- Editor note: It describes a practical agentic workflow for autonomous product design and iterative improvement, with concrete mechanisms for direction-setting, self-inspection, and pruning that are transferable to AI engineering.
-
-## Building vgpu, a WebGPU library designed by and for agents
-- Source: Vercel (Teams)
-- Time: 2026-12-24T07:00:00Z (Asia/Shanghai 2026-12-24 15:00)
-- Tags: AI Engineering, AI Agent, Debugging
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents
-- Editor note: A detailed engineering account of designing a WebGPU shader library for AI agents, covering headless CPU rendering, pixel-level verification, and testing intermediate shader calculations.
-
-## 《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进
-- Source: 美团技术团队 (Teams)
-- Time: 2026-12-24T00:00:00Z (date only, Asia/Shanghai 2026-12-24)
-- Tags: AI Engineering, AI Agent, LLM
-- Domains: AI & Machine Learning
-- Link: https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html
-- Editor note: A detailed account of building an agent evaluation loop for a merchant knowledge base, covering scoring rubrics, node-level attribution, human-machine evaluation division, and operationalization.

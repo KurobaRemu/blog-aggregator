@@ -4,7 +4,7 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2026-12-30T23:44:29Z</updated>
+  <updated>2026-12-31T08:58:53Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
   <entry>
@@ -92,6 +92,23 @@
     <category term="调试"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Vercel 对 NSA 后量子密码指南的响应</title>
+    <link href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography" rel="alternate" type="text/html"/>
+    <id>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</id>
+    <published>2026-12-30T05:00:00Z</published>
+    <updated>2026-12-30T05:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细说明了 Vercel 在入站/出站 TLS、证书与 OIDC 令牌上落地后量子密码的具体工程方案与迁移取舍，具备可迁移的安全工程细节。
+原题：Vercel’s response to the NSA guidance on post-quantum cryptography</summary>
+    <content type="text" xml:lang="zh-CN">文章详细说明了 Vercel 在入站/出站 TLS、证书与 OIDC 令牌上落地后量子密码的具体工程方案与迁移取舍，具备可迁移的安全工程细节。
+原题：Vercel’s response to the NSA guidance on post-quantum cryptography</content>
+    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
+    <category term="安全"/>
+    <category term="网络与协议"/>
+    <category term="平台工程"/>
+    <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>构建一个小型证明检查器</title>
@@ -1044,53 +1061,5 @@
     <category term="测试工程"/>
     <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>自动驾驶式产品</title>
-    <link href="https://maryrosecook.com/blog/post/self-driving-product" rel="alternate" type="text/html"/>
-    <id>https://maryrosecook.com/blog/post/self-driving-product</id>
-    <published>2026-12-24T08:00:00Z</published>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章描述了一种让 AI Agent 自主进行产品设计与迭代的工程方法，包含 vision 文档、递归改进流程和 Agent 自检机制，具有可迁移的 AI 工程实践价值。
-原题：Self-driving product</summary>
-    <content type="text" xml:lang="zh-CN">文章描述了一种让 AI Agent 自主进行产品设计与迭代的工程方法，包含 vision 文档、递归改进流程和 Agent 自检机制，具有可迁移的 AI 工程实践价值。
-原题：Self-driving product</content>
-    <author><name>Mary Rose Cook</name><uri>https://maryrosecook.com/blog/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="软件工程"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>构建 vgpu：一个由 Agent 设计、为 Agent 服务的 WebGPU 库</title>
-    <link href="https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents" rel="alternate" type="text/html"/>
-    <id>https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents</id>
-    <published>2026-12-24T07:00:00Z</published>
-    <updated>2026-12-24T07:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了为 AI Agent 设计 WebGPU 着色器库的工程实践，包括无 GPU 环境下的 CPU 渲染、像素级结果验证与中间计算测试，具有可迁移的 AI 工程与图形调试经验。
-原题：Building vgpu, a WebGPU library designed by and for agents</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了为 AI Agent 设计 WebGPU 着色器库的工程实践，包括无 GPU 环境下的 CPU 渲染、像素级结果验证与中间计算测试，具有可迁移的 AI 工程与图形调试经验。
-原题：Building vgpu, a WebGPU library designed by and for agents</content>
-    <author><name>Vercel</name><uri>https://vercel.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="调试"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进</title>
-    <link href="https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html" rel="alternate" type="text/html"/>
-    <id>https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了美团闪购商家知识库的 Agent 评测闭环，涵盖四维评分标准、分节点归因、人机评测分工与工程化落地，具有可迁移的实践经验。</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了美团闪购商家知识库的 Agent 评测闭环，涵盖四维评分标准、分节点归因、人机评测分工与工程化落地，具有可迁移的实践经验。</content>
-    <author><name>美团技术团队</name><uri>https://tech.meituan.com/</uri></author>
-    <category term="AI工程"/>
-    <category term="AI Agent"/>
-    <category term="LLM"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>
