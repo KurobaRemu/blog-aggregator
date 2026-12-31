@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:58:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:48:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/primary/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Raspberry Pi 5 上的 Wake-on-LAN（仅限 macOS）</title>
+      <link>https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入分析了 Raspberry Pi 5 上 Wake-on-LAN 的实现机制、固件限制与功耗取舍，并给出实测数据与调试细节，属于可迁移的底层工程实践。
+原题：Wake-on-LAN on a Raspberry Pi 5 (macOS only)</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Linux</category>
+      <category>网络与协议</category>
+      <category>调试</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>为 Agent 驱动的基础设施工作设置合适的护栏</title>
       <link>https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work</link>
@@ -116,22 +131,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://michael.stapelberg.ch/feed.xml">Michael Stapelberg</source>
-    </item>
-    <item>
-      <title>一台配备 AMD RDNA3 GPU Metal 驱动的 Arm Hackintosh</title>
-      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入记录了在 Arm 服务器上原生运行 macOS 并为 AMD RDNA3 GPU 编写 Metal 驱动的工程实践，包含内核修改、PCIe 带宽对比与基准测试等可迁移细节。
-原题：An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>编译器与运行时</category>
-      <category>性能优化</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">基础设施与云原生</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
   </channel>
 </rss>

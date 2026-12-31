@@ -1,23 +1,23 @@
-# 工程博客聚合 · 日报 · 2026-12-31
+# 工程博客聚合 · 日报 · 2027-01-01
 
-生成时间：2026-12-31T08:58:53Z（北京时间 2026-12-31 16:58）
+生成时间：2026-12-31T20:48:00Z（北京时间 2027-01-01 04:48）
 篇数：2
-snapshot_id：ba4128219e7e9db2
+snapshot_id：52bd9a202009ac42
 
-## 为 Agent 驱动的基础设施工作设置合适的护栏
-- 来源：8th Light（公司团队）
-- 时间：2026-12-30T21:54:00Z（北京时间 2026-12-31 05:54）
-- 标签：AI Agent, 平台工程, 安全
-- 领域：基础设施与云原生, AI 与机器学习, 工程效能与安全
-- 链接：https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work
-- 原题：The right guardrails for agentic infrastructure work
-- 编辑理由：文章结合真实事故复盘，深入讨论了 AI Agent 操作基础设施时的权限隔离、Terraform 工作流与 token 成本控制等可迁移的工程实践。
+## 为什么 JavaScript 接受 2027 年 2 月 29 日，以及如何校验日期
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-31T20:44:53Z（北京时间 2027-01-01 04:44）
+- 标签：JavaScript, 测试工程
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://www.sitepoint.com/javascript-date-validation/?utm_source=rss
+- 原题：Why JavaScript Accepts February 29, 2027 and How to Validate Dates
+- 编辑理由：文章深入解释了 JavaScript Date 构造器的日期溢出行为，并给出严格的 YYYY-MM-DD 校验实现、闰年边界测试和 CSV 导入错误定位方法，具有可迁移的工程细节。
 
-## 用 Blood 写成的数据库
-- 来源：ClickHouse（公司团队）
-- 时间：2026-12-30T17:27:24Z（北京时间 2026-12-31 01:27）
-- 标签：AI工程, AI Agent, LLM
-- 领域：AI 与机器学习
-- 链接：https://clickhouse.com/blog/a-database-written-in-blood
-- 原题：A database written in blood
-- 编辑理由：文章详细记录了用编排模型加小型开源模型集群将 ClickHouse 移植到新语言 Blood 的工程实践，包含任务分解、成本取舍与协作流程等可迁移经验。
+## 你的 AI 编程助手究竟把什么传回了服务器？
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-31T18:01:50Z（北京时间 2027-01-01 02:01）
+- 标签：AI工程, 安全, 调试
+- 领域：可观测性与性能, AI 与机器学习, 工程效能与安全
+- 链接：https://www.sitepoint.com/ai-coding-assistant-privacy/?utm_source=rss
+- 原题：What Does Your AI Coding Assistant Actually Send Home?
+- 编辑理由：文章具体比较了 Claude Code、Cursor 和 Codex 的数据保留与训练策略，并给出用最小化合成数据复现客户 bug 的工程实践，具有可迁移的隐私与调试价值。

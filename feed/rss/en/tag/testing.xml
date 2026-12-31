@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:58:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:48:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/testing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why JavaScript Accepts February 29, 2027 and How to Validate Dates</title>
+      <link>https://www.sitepoint.com/javascript-date-validation/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/javascript-date-validation/?utm_source=rss</guid>
+      <pubDate>Thu, 31 Dec 2026 20:44:53 GMT</pubDate>
+      <description xml:lang="en">It explains JavaScript&apos;s silent date rollover behavior and provides a strict YYYY-MM-DD validator with leap-year edge cases and practical CSV import error handling.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>JavaScript</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>Why URLSearchParams Turns Plus Signs Into Spaces</title>
+      <link>https://www.sitepoint.com/urlsearchparams-plus-sign-space/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/urlsearchparams-plus-sign-space/?utm_source=rss</guid>
+      <pubDate>Thu, 31 Dec 2026 15:05:09 GMT</pubDate>
+      <description xml:lang="en">A focused JavaScript engineering explainer on URLSearchParams plus-sign handling, covering parser ordering, encoding pitfalls, and practical debugging and testing techniques.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>JavaScript</category>
+      <category>Debugging</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
     <item>
       <title>Why Python Puts January 1, 2027 in Week 53 of 2026</title>
       <link>https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss</link>
@@ -190,20 +218,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
-    </item>
-    <item>
-      <title>Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production</title>
-      <link>https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</link>
-      <guid isPermaLink="true">https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production</guid>
-      <pubDate>Thu, 24 Dec 2026 09:09:28 GMT</pubDate>
-      <description xml:lang="en">A detailed design write-up on isolating deploy-preview Kafka consumers from production using header-based routing and commit-only consumer groups, with clear trade-off analysis and failure-isolation reasoning.</description>
-      <dc:creator>Wix Engineering</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Event-Driven</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.wix.engineering/blog-feed.xml">Wix Engineering</source>
     </item>
   </channel>
 </rss>

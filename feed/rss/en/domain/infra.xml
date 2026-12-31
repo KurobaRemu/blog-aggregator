@@ -5,9 +5,23 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:58:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:48:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/infra.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wake-on-LAN on a Raspberry Pi 5 (macOS only)</title>
+      <link>https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:00 GMT</pubDate>
+      <description xml:lang="en">A detailed hands-on analysis of Wake-on-LAN on the Raspberry Pi 5, covering the RP1/BCM2712 wake-pin firmware limitation, PCIe-based workaround, power trade-offs, and real debugging output.</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>Linux</category>
+      <category>Networking</category>
+      <category>Debugging</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
     <item>
       <title>The right guardrails for agentic infrastructure work</title>
       <link>https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work</link>
@@ -166,21 +180,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://michael.stapelberg.ch/feed.xml">Michael Stapelberg</source>
-    </item>
-    <item>
-      <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
-      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of booting macOS natively on Arm servers and writing a Metal driver for AMD RDNA3 GPUs, with kernel hacking, PCIe bandwidth analysis, and benchmark results.</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>Compilers &amp; Runtimes</category>
-      <category>Performance</category>
-      <category>Linux</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
   </channel>
 </rss>
