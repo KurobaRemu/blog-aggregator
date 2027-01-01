@@ -4,9 +4,175 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2027-01-01T09:21:22Z</updated>
+  <updated>2027-01-01T21:10:23Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>MiniCPM-o 5.5：打断语音 Agent 时会发生什么？</title>
+    <link href="https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss</id>
+    <published>2027-01-01T15:13:13Z</published>
+    <updated>2027-01-01T15:13:13Z</updated>
+    <summary xml:lang="zh-CN">文章围绕语音 Agent 的打断与工具调用竞态展开，给出可复现的乱序结果测试和工程取舍分析，属于有细节的 AI 工程实践。
+原题：MiniCPM-o 5.5: What Happens When You Interrupt a Voice Agent?</summary>
+    <content type="text" xml:lang="zh-CN">文章围绕语音 Agent 的打断与工具调用竞态展开，给出可复现的乱序结果测试和工程取舍分析，属于有细节的 AI 工程实践。
+原题：MiniCPM-o 5.5: What Happens When You Interrupt a Voice Agent?</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI工程"/>
+    <category term="并发编程"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Rails 上的 Ruby 4.1.0：应该从 YJIT 切换到 ZJIT 吗？</title>
+    <link href="https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss</id>
+    <published>2027-01-01T15:12:59Z</published>
+    <updated>2027-01-01T15:12:59Z</updated>
+    <summary xml:lang="zh-CN">文章通过可复现的 Rails 基准测试对比 YJIT 与 ZJIT，并讨论了基准方法、启动开销与结果解读的取舍，具有可迁移的工程参考价值。
+原题：Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?</summary>
+    <content type="text" xml:lang="zh-CN">文章通过可复现的 Rails 基准测试对比 YJIT 与 ZJIT，并讨论了基准方法、启动开销与结果解读的取舍，具有可迁移的工程参考价值。
+原题：Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="Ruby"/>
+    <category term="性能优化"/>
+    <category term="编译器与运行时"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>7 个用于定位 JavaScript 性能瓶颈的 AI 提示词</title>
+    <link href="https://www.sitepoint.com/javascript-performance-prompts/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/javascript-performance-prompts/?utm_source=rss</id>
+    <published>2027-01-01T15:12:38Z</published>
+    <updated>2027-01-01T15:12:38Z</updated>
+    <summary xml:lang="zh-CN">文章围绕 JavaScript 性能瓶颈给出可复现的基准数据、等价性陷阱和排查方法，具备可迁移的工程细节。
+原题：7 AI Prompts to Find JavaScript Performance Bottlenecks</summary>
+    <content type="text" xml:lang="zh-CN">文章围绕 JavaScript 性能瓶颈给出可复现的基准数据、等价性陷阱和排查方法，具备可迁移的工程细节。
+原题：7 AI Prompts to Find JavaScript Performance Bottlenecks</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="JavaScript"/>
+    <category term="性能优化"/>
+    <category term="调试"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>2026 年 CVE 数据回顾：打破我预测的一年</title>
+    <link href="https://jerrygamblin.com/2027/01/01/2026-cve-data-review/" rel="alternate" type="text/html"/>
+    <id>https://jerrygamblin.com/2027/01/01/2026-cve-data-review/</id>
+    <published>2027-01-01T14:54:34Z</published>
+    <updated>2027-01-01T14:54:34Z</updated>
+    <summary xml:lang="zh-CN">基于全年 CVE 数据做趋势分析，并复盘预测失误与 NVD 数据缺口，属于有数据支撑的安全工程分析。
+原题：2026 CVE Data Review: The Year That Broke My Forecasts</summary>
+    <content type="text" xml:lang="zh-CN">基于全年 CVE 数据做趋势分析，并复盘预测失误与 NVD 数据缺口，属于有数据支撑的安全工程分析。
+原题：2026 CVE Data Review: The Year That Broke My Forecasts</content>
+    <author><name>Jerry Gamblin</name><uri>https://jerrygamblin.com/</uri></author>
+    <category term="安全"/>
+    <category term="数据工程"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Python 3.14：惰性注解</title>
+    <link href="https://realpython.com/python-annotations/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-annotations/</id>
+    <published>2027-01-01T14:00:00Z</published>
+    <updated>2027-01-01T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">深入讲解 Python 3.14 惰性注解的求值机制、前向引用与循环导入问题及运行时内省 API，属于有技术细节的语言特性分析。
+原题：Python 3.14: Lazy Annotations</summary>
+    <content type="text" xml:lang="zh-CN">深入讲解 Python 3.14 惰性注解的求值机制、前向引用与循环导入问题及运行时内省 API，属于有技术细节的语言特性分析。
+原题：Python 3.14: Lazy Annotations</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="编译器与运行时"/>
+    <category term="类型系统"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Python 中的 Mixin 类是什么？</title>
+    <link href="https://realpython.com/python-mixin/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-mixin/</id>
+    <published>2027-01-01T14:00:00Z</published>
+    <updated>2027-01-01T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">系统讲解 Python mixin 的设计取舍、MRO 顺序、状态管理与常见陷阱，属于有深度的语言机制与工程实践文章。
+原题：What Are Mixin Classes in Python?</summary>
+    <content type="text" xml:lang="zh-CN">系统讲解 Python mixin 的设计取舍、MRO 顺序、状态管理与常见陷阱，属于有深度的语言机制与工程实践文章。
+原题：What Are Mixin Classes in Python?</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="软件工程"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>什么是 Python Wheel，为什么你需要关心它？</title>
+    <link href="https://realpython.com/python-wheels/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-wheels/</id>
+    <published>2027-01-01T14:00:00Z</published>
+    <updated>2027-01-01T14:00:00Z</updated>
+    <summary xml:lang="zh-CN">系统讲解 Python wheel 的命名标签、manylinux 可移植性、构建后端与 CI 打包流程，包含大量可迁移的打包工程细节。
+原题：What Are Python Wheels and Why Should You Care?</summary>
+    <content type="text" xml:lang="zh-CN">系统讲解 Python wheel 的命名标签、manylinux 可移植性、构建后端与 CI 打包流程，包含大量可迁移的打包工程细节。
+原题：What Are Python Wheels and Why Should You Care?</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="构建与工具链"/>
+    <category term="CI/CD"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>介绍 OoOpsie</title>
+    <link href="http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss" rel="alternate" type="text/html"/>
+    <id>http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss</id>
+    <published>2027-01-01T13:24:00Z</published>
+    <updated>2027-01-01T13:24:00Z</updated>
+    <summary xml:lang="zh-CN">文章深入介绍了乱序执行 CPU 模拟器的设计、时序校准方法与 Spectre 等微架构现象的可视化，并坦诚讨论了 LLM 辅助开发的工程取舍，具有可迁移的技术价值。
+原题：Introducing OoOpsie</summary>
+    <content type="text" xml:lang="zh-CN">文章深入介绍了乱序执行 CPU 模拟器的设计、时序校准方法与 Spectre 等微架构现象的可视化，并坦诚讨论了 LLM 辅助开发的工程取舍，具有可迁移的技术价值。
+原题：Introducing OoOpsie</content>
+    <author><name>Matt Godbolt</name><uri>https://xania.org/</uri></author>
+    <category term="编译器与运行时"/>
+    <category term="性能优化"/>
+    <category term="AI工程"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Thunderbolt：Bolt 脚本语言的运行时</title>
+    <link href="https://drewdevault.com/blog/Thunderbolt-runtime/" rel="alternate" type="text/html"/>
+    <id>https://drewdevault.com/blog/Thunderbolt-runtime/</id>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章介绍了为 Bolt 脚本语言构建 Unix 运行时与标准库的工程实践，包含语言选型、模块加载器与标准库设计等具体技术细节。
+原题：Thunderbolt: a runtime for the Bolt scripting language</summary>
+    <content type="text" xml:lang="zh-CN">文章介绍了为 Bolt 脚本语言构建 Unix 运行时与标准库的工程实践，包含语言选型、模块加载器与标准库设计等具体技术细节。
+原题：Thunderbolt: a runtime for the Bolt scripting language</content>
+    <author><name>Drew DeVault</name><uri>https://drewdevault.com/</uri></author>
+    <category term="编译器与运行时"/>
+    <category term="软件工程"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Agent 不会产生幻觉</title>
+    <link href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/" rel="alternate" type="text/html"/>
+    <id>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</id>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章通过让 AI Agent 仅凭编译器二进制逆向一门全新编程语言的完整实验，深入展示了上下文学习与工具调用驱动的探索式工程方法，细节扎实且可复现。
+原题：Agents Don’t Hallucinate</summary>
+    <content type="text" xml:lang="zh-CN">文章通过让 AI Agent 仅凭编译器二进制逆向一门全新编程语言的完整实验，深入展示了上下文学习与工具调用驱动的探索式工程方法，细节扎实且可复现。
+原题：Agents Don’t Hallucinate</content>
+    <author><name>Armin Ronacher</name><uri>https://lucumr.pocoo.org/</uri></author>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="AI工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>为什么 JavaScript 接受 2027 年 2 月 29 日，以及如何校验日期</title>
     <link href="https://www.sitepoint.com/javascript-date-validation/?utm_source=rss" rel="alternate" type="text/html"/>
@@ -176,6 +342,23 @@
     <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>Agentic Resource Discovery 1.0 与 Banyan：将 Agent 连接到全球开放数据</title>
+    <link href="https://huggingface.co/blog/agentic-resource-discovery" rel="alternate" type="text/html"/>
+    <id>https://huggingface.co/blog/agentic-resource-discovery</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细介绍了 ARD 1.0 与 OKF 的协议设计、联邦发现机制及 Banyan 的工程实现，并给出 agent 直接调用原始数据源的完整示例，属于有深度的 AI 工程实践。
+原题：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</summary>
+    <content type="text" xml:lang="zh-CN">文章详细介绍了 ARD 1.0 与 OKF 的协议设计、联邦发现机制及 Banyan 的工程实现，并给出 agent 直接调用原始数据源的完整示例，属于有深度的 AI 工程实践。
+原题：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</content>
+    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI工程"/>
+    <category term="API设计"/>
+    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>为 Agent 驱动的基础设施工作设置合适的护栏</title>
     <link href="https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work" rel="alternate" type="text/html"/>
     <id>https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work</id>
@@ -327,23 +510,6 @@
     <category term="平台工程"/>
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Agentic Resource Discovery 1.0 与 Banyan：将 Agent 连接到全球开放数据</title>
-    <link href="https://huggingface.co/blog/agentic-resource-discovery" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/agentic-resource-discovery</id>
-    <published>2026-12-30T00:00:00Z</published>
-    <updated>2026-12-30T00:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章详细介绍了 ARD 1.0 与 OKF 的协议设计、联邦发现机制及 Banyan 的工程实现，并给出 agent 直接调用原始数据源的完整示例，属于有深度的 AI 工程实践。
-原题：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</summary>
-    <content type="text" xml:lang="zh-CN">文章详细介绍了 ARD 1.0 与 OKF 的协议设计、联邦发现机制及 Banyan 的工程实现，并给出 agent 直接调用原始数据源的完整示例，属于有深度的 AI 工程实践。
-原题：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="API设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>构建一个小型证明检查器</title>
@@ -1059,104 +1225,6 @@
     <category term="AI Agent"/>
     <category term="AI工程"/>
     <category term="安全"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>信息图生成器如何工作：模板、SVG 图表与可分享图形的导出</title>
-    <link href="https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss</id>
-    <published>2026-12-25T16:52:02Z</published>
-    <updated>2026-12-25T16:52:02Z</updated>
-    <summary xml:lang="zh-CN">文章从工程角度拆解信息图生成器的场景图模型、SVG 渲染与 PNG 导出机制，并给出可运行的图表生成代码，属于有技术细节的前端工程实践。
-原题：How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics</summary>
-    <content type="text" xml:lang="zh-CN">文章从工程角度拆解信息图生成器的场景图模型、SVG 渲染与 PNG 导出机制，并给出可运行的图表生成代码，属于有技术细节的前端工程实践。
-原题：How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="前端工程"/>
-    <category term="JavaScript"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="前端与客户端" label="前端与客户端" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>防止 Laravel PHP 测试中的意外 sleep</title>
-    <link href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
-    <id>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
-原题：Prevent Stray Sleeps in Laravel PHP Tests</summary>
-    <content type="text" xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
-原题：Prevent Stray Sleeps in Laravel PHP Tests</content>
-    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
-    <category term="测试工程"/>
-    <category term="软件工程"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>如何将 Django 模型迁移到另一个 App</title>
-    <link href="https://realpython.com/move-django-model/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/move-django-model/</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
-原题：How to Move a Django Model to Another App</summary>
-    <content type="text" xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
-原题：How to Move a Django Model to Another App</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="数据库"/>
-    <category term="Python"/>
-    <category term="软件工程"/>
-    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python 可调用对象：用 .__call__() 让对象可被调用</title>
-    <link href="https://realpython.com/python-callable-instances/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-callable-instances/</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
-原题：Python Callables: Make Objects Callable With .__call__()</summary>
-    <content type="text" xml:lang="zh-CN">系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
-原题：Python Callables: Make Objects Callable With .__call__()</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="软件工程"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python 魔术方法：在类中发挥它们的威力</title>
-    <link href="https://realpython.com/python-magic-methods/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-magic-methods/</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="zh-CN">系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
-原题：Python&apos;s Magic Methods: Leverage Their Power in Your Classes</summary>
-    <content type="text" xml:lang="zh-CN">系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
-原题：Python&apos;s Magic Methods: Leverage Their Power in Your Classes</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="软件工程"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>开发者构建可投入生产的 AI Agent 所需的 6 项技能</title>
-    <link href="https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss</id>
-    <published>2026-12-25T12:05:02Z</published>
-    <updated>2026-12-25T12:05:02Z</updated>
-    <summary xml:lang="zh-CN">文章围绕 AI Agent 的生产化落地，给出工具设计、循环控制、上下文管理、行为测试与权限限制等具体工程实践，并附可运行代码示例，具备可迁移的实践经验。
-原题：6 Skills Developers Need to Build AI Agents That Survive Production</summary>
-    <content type="text" xml:lang="zh-CN">文章围绕 AI Agent 的生产化落地，给出工具设计、循环控制、上下文管理、行为测试与权限限制等具体工程实践，并附可运行代码示例，具备可迁移的实践经验。
-原题：6 Skills Developers Need to Build AI Agents That Survive Production</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="测试工程"/>
     <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>

@@ -5,9 +5,62 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:21:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:10:23 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/domain/eng.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026 CVE Data Review: The Year That Broke My Forecasts</title>
+      <link>https://jerrygamblin.com/2027/01/01/2026-cve-data-review/</link>
+      <guid isPermaLink="true">https://jerrygamblin.com/2027/01/01/2026-cve-data-review/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:54:34 GMT</pubDate>
+      <description xml:lang="en">A data-driven review of 2026 CVE publication trends, forecast misses, and NVD enrichment gaps, offering transferable lessons for vulnerability management.</description>
+      <dc:creator>Jerry Gamblin</dc:creator>
+      <category>Security</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://jerrygamblin.com/feed/">Jerry Gamblin</source>
+    </item>
+    <item>
+      <title>What Are Mixin Classes in Python?</title>
+      <link>https://realpython.com/python-mixin/</link>
+      <guid isPermaLink="true">https://realpython.com/python-mixin/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A thorough treatment of Python mixins covering design trade-offs, MRO ordering, stateful mixins, and common pitfalls, with transferable engineering guidance.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>What Are Python Wheels and Why Should You Care?</title>
+      <link>https://realpython.com/python-wheels/</link>
+      <guid isPermaLink="true">https://realpython.com/python-wheels/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 GMT</pubDate>
+      <description xml:lang="en">A thorough engineering walkthrough of Python wheel tags, manylinux portability, build backends, and CI-based wheel building with practical details.</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>Build &amp; Tooling</category>
+      <category>CI/CD</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Thunderbolt: a runtime for the Bolt scripting language</title>
+      <link>https://drewdevault.com/blog/Thunderbolt-runtime/</link>
+      <guid isPermaLink="true">https://drewdevault.com/blog/Thunderbolt-runtime/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description xml:lang="en">It describes the engineering work behind building a Unix runtime and standard library for the Bolt scripting language, including language selection and module-loader design.</description>
+      <dc:creator>Drew DeVault</dc:creator>
+      <category>Compilers &amp; Runtimes</category>
+      <category>Software Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://drewdevault.com/blog/index.xml">Drew DeVault</source>
+    </item>
     <item>
       <title>Why JavaScript Accepts February 29, 2027 and How to Validate Dates</title>
       <link>https://www.sitepoint.com/javascript-date-validation/?utm_source=rss</link>
@@ -388,73 +441,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Prevent Stray Sleeps in Laravel PHP Tests</title>
-      <link>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">It explains a concrete Laravel testing mechanism for catching unintended sleeps, including framework-internal sources, fixes, and limitations, making it a transferable testing practice.</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>Testing</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>How to Move a Django Model to Another App</title>
-      <link>https://realpython.com/move-django-model/</link>
-      <guid isPermaLink="true">https://realpython.com/move-django-model/</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A detailed comparison of three Django migration strategies for moving a model between apps, covering data copying, db_table with SeparateDatabaseAndState, and AlterModelTable along with foreign keys, indexes, and sequence handling.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Databases</category>
-      <category>Python</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python Callables: Make Objects Callable With .__call__()</title>
-      <link>https://realpython.com/python-callable-instances/</link>
-      <guid isPermaLink="true">https://realpython.com/python-callable-instances/</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A thorough, example-driven guide to Python callable objects, covering the __call__ mechanism, its distinction from __init__, and practical patterns like stateful callables, caching, and class-based decorators.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python&apos;s Magic Methods: Leverage Their Power in Your Classes</title>
-      <link>https://realpython.com/python-magic-methods/</link>
-      <guid isPermaLink="true">https://realpython.com/python-magic-methods/</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="en">A thorough, mechanism-level guide to Python special methods covering object creation, operator overloading, attribute access, iteration, and context managers.</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>Software Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>6 Skills Developers Need to Build AI Agents That Survive Production</title>
-      <link>https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss</link>
-      <guid isPermaLink="true">https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:05:02 GMT</pubDate>
-      <description xml:lang="en">A practical engineering guide to productionizing AI agents, covering tool design, loop control, context management, testing nondeterministic behavior, and blast-radius limits with concrete code examples.</description>
-      <dc:creator>SitePoint</dc:creator>
-      <category>AI Agent</category>
-      <category>AI Engineering</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
   </channel>
 </rss>

@@ -4,9 +4,155 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2027-01-01T09:21:22Z</updated>
+  <updated>2027-01-01T21:10:23Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>MiniCPM-o 5.5: What Happens When You Interrupt a Voice Agent?</title>
+    <link href="https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss</id>
+    <published>2027-01-01T15:13:13Z</published>
+    <updated>2027-01-01T15:13:13Z</updated>
+    <summary xml:lang="en">A hands-on analysis of interruption and tool-call race conditions in a streaming voice agent, with a reproducible out-of-order result test and practical engineering trade-offs.</summary>
+    <content type="text" xml:lang="en">A hands-on analysis of interruption and tool-call race conditions in a streaming voice agent, with a reproducible out-of-order result test and practical engineering trade-offs.</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="Concurrency"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?</title>
+    <link href="https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss</id>
+    <published>2027-01-01T15:12:59Z</published>
+    <updated>2027-01-01T15:12:59Z</updated>
+    <summary xml:lang="en">A reproducible Rails benchmark comparing YJIT and ZJIT, with useful discussion of methodology, startup overhead, and how to interpret the results.</summary>
+    <content type="text" xml:lang="en">A reproducible Rails benchmark comparing YJIT and ZJIT, with useful discussion of methodology, startup overhead, and how to interpret the results.</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="Ruby"/>
+    <category term="Performance"/>
+    <category term="Compilers &amp; Runtimes"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>7 AI Prompts to Find JavaScript Performance Bottlenecks</title>
+    <link href="https://www.sitepoint.com/javascript-performance-prompts/?utm_source=rss" rel="alternate" type="text/html"/>
+    <id>https://www.sitepoint.com/javascript-performance-prompts/?utm_source=rss</id>
+    <published>2027-01-01T15:12:38Z</published>
+    <updated>2027-01-01T15:12:38Z</updated>
+    <summary xml:lang="en">It offers reproducible benchmarks, equivalence pitfalls, and concrete debugging techniques for JavaScript performance bottlenecks, making it a practical engineering read.</summary>
+    <content type="text" xml:lang="en">It offers reproducible benchmarks, equivalence pitfalls, and concrete debugging techniques for JavaScript performance bottlenecks, making it a practical engineering read.</content>
+    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
+    <category term="JavaScript"/>
+    <category term="Performance"/>
+    <category term="Debugging"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>2026 CVE Data Review: The Year That Broke My Forecasts</title>
+    <link href="https://jerrygamblin.com/2027/01/01/2026-cve-data-review/" rel="alternate" type="text/html"/>
+    <id>https://jerrygamblin.com/2027/01/01/2026-cve-data-review/</id>
+    <published>2027-01-01T14:54:34Z</published>
+    <updated>2027-01-01T14:54:34Z</updated>
+    <summary xml:lang="en">A data-driven review of 2026 CVE publication trends, forecast misses, and NVD enrichment gaps, offering transferable lessons for vulnerability management.</summary>
+    <content type="text" xml:lang="en">A data-driven review of 2026 CVE publication trends, forecast misses, and NVD enrichment gaps, offering transferable lessons for vulnerability management.</content>
+    <author><name>Jerry Gamblin</name><uri>https://jerrygamblin.com/</uri></author>
+    <category term="Security"/>
+    <category term="Data Engineering"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Python 3.14: Lazy Annotations</title>
+    <link href="https://realpython.com/python-annotations/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-annotations/</id>
+    <published>2027-01-01T14:00:00Z</published>
+    <updated>2027-01-01T14:00:00Z</updated>
+    <summary xml:lang="en">A detailed technical walkthrough of Python 3.14&apos;s lazy annotation evaluation, covering forward references, circular imports, performance, and runtime introspection APIs.</summary>
+    <content type="text" xml:lang="en">A detailed technical walkthrough of Python 3.14&apos;s lazy annotation evaluation, covering forward references, circular imports, performance, and runtime introspection APIs.</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="Compilers &amp; Runtimes"/>
+    <category term="Type Systems"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>What Are Mixin Classes in Python?</title>
+    <link href="https://realpython.com/python-mixin/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-mixin/</id>
+    <published>2027-01-01T14:00:00Z</published>
+    <updated>2027-01-01T14:00:00Z</updated>
+    <summary xml:lang="en">A thorough treatment of Python mixins covering design trade-offs, MRO ordering, stateful mixins, and common pitfalls, with transferable engineering guidance.</summary>
+    <content type="text" xml:lang="en">A thorough treatment of Python mixins covering design trade-offs, MRO ordering, stateful mixins, and common pitfalls, with transferable engineering guidance.</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="Software Engineering"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>What Are Python Wheels and Why Should You Care?</title>
+    <link href="https://realpython.com/python-wheels/" rel="alternate" type="text/html"/>
+    <id>https://realpython.com/python-wheels/</id>
+    <published>2027-01-01T14:00:00Z</published>
+    <updated>2027-01-01T14:00:00Z</updated>
+    <summary xml:lang="en">A thorough engineering walkthrough of Python wheel tags, manylinux portability, build backends, and CI-based wheel building with practical details.</summary>
+    <content type="text" xml:lang="en">A thorough engineering walkthrough of Python wheel tags, manylinux portability, build backends, and CI-based wheel building with practical details.</content>
+    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
+    <category term="Python"/>
+    <category term="Build &amp; Tooling"/>
+    <category term="CI/CD"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Introducing OoOpsie</title>
+    <link href="http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss" rel="alternate" type="text/html"/>
+    <id>http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss</id>
+    <published>2027-01-01T13:24:00Z</published>
+    <updated>2027-01-01T13:24:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of building a cycle-accurate out-of-order CPU simulator, covering timing calibration against real hardware, speculative execution and Spectre behavior, and the trade-offs of LLM-assisted development.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of building a cycle-accurate out-of-order CPU simulator, covering timing calibration against real hardware, speculative execution and Spectre behavior, and the trade-offs of LLM-assisted development.</content>
+    <author><name>Matt Godbolt</name><uri>https://xania.org/</uri></author>
+    <category term="Compilers &amp; Runtimes"/>
+    <category term="Performance"/>
+    <category term="AI Engineering"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Thunderbolt: a runtime for the Bolt scripting language</title>
+    <link href="https://drewdevault.com/blog/Thunderbolt-runtime/" rel="alternate" type="text/html"/>
+    <id>https://drewdevault.com/blog/Thunderbolt-runtime/</id>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary xml:lang="en">It describes the engineering work behind building a Unix runtime and standard library for the Bolt scripting language, including language selection and module-loader design.</summary>
+    <content type="text" xml:lang="en">It describes the engineering work behind building a Unix runtime and standard library for the Bolt scripting language, including language selection and module-loader design.</content>
+    <author><name>Drew DeVault</name><uri>https://drewdevault.com/</uri></author>
+    <category term="Compilers &amp; Runtimes"/>
+    <category term="Software Engineering"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Agents Don’t Hallucinate</title>
+    <link href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/" rel="alternate" type="text/html"/>
+    <id>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</id>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary xml:lang="en">A detailed, reproducible experiment showing how an AI agent reverse-engineers an unfamiliar language from a compiler binary through tool calls and in-context learning, with concrete engineering takeaways.</summary>
+    <content type="text" xml:lang="en">A detailed, reproducible experiment showing how an AI agent reverse-engineers an unfamiliar language from a compiler binary through tool calls and in-context learning, with concrete engineering takeaways.</content>
+    <author><name>Armin Ronacher</name><uri>https://lucumr.pocoo.org/</uri></author>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>Why JavaScript Accepts February 29, 2027 and How to Validate Dates</title>
     <link href="https://www.sitepoint.com/javascript-date-validation/?utm_source=rss" rel="alternate" type="text/html"/>
@@ -156,6 +302,21 @@
     <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</title>
+    <link href="https://huggingface.co/blog/agentic-resource-discovery" rel="alternate" type="text/html"/>
+    <id>https://huggingface.co/blog/agentic-resource-discovery</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary xml:lang="en">It presents the ARD 1.0 and OKF protocol design, federation and provenance mechanics, and a concrete Banyan walkthrough showing agents resolving and querying live publisher data without hardcoded connectors.</summary>
+    <content type="text" xml:lang="en">It presents the ARD 1.0 and OKF protocol design, federation and provenance mechanics, and a concrete Banyan walkthrough showing agents resolving and querying live publisher data without hardcoded connectors.</content>
+    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
+    <category term="AI Agent"/>
+    <category term="AI Engineering"/>
+    <category term="API Design"/>
+    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>The right guardrails for agentic infrastructure work</title>
     <link href="https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work" rel="alternate" type="text/html"/>
     <id>https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work</id>
@@ -289,21 +450,6 @@
     <category term="Platform Engineering"/>
     <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</title>
-    <link href="https://huggingface.co/blog/agentic-resource-discovery" rel="alternate" type="text/html"/>
-    <id>https://huggingface.co/blog/agentic-resource-discovery</id>
-    <published>2026-12-30T00:00:00Z</published>
-    <updated>2026-12-30T00:00:00Z</updated>
-    <summary xml:lang="en">It presents the ARD 1.0 and OKF protocol design, federation and provenance mechanics, and a concrete Banyan walkthrough showing agents resolving and querying live publisher data without hardcoded connectors.</summary>
-    <content type="text" xml:lang="en">It presents the ARD 1.0 and OKF protocol design, federation and provenance mechanics, and a concrete Banyan walkthrough showing agents resolving and querying live publisher data without hardcoded connectors.</content>
-    <author><name>Hugging Face</name><uri>https://huggingface.co/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="API Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Building a tiny proof checker</title>
@@ -935,92 +1081,6 @@
     <category term="AI Agent"/>
     <category term="AI Engineering"/>
     <category term="Security"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics</title>
-    <link href="https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss</id>
-    <published>2026-12-25T16:52:02Z</published>
-    <updated>2026-12-25T16:52:02Z</updated>
-    <summary xml:lang="en">It explains the engineering internals of infographic generators—scene-graph templates, SVG rendering, and raster export—with hands-on chart-generation code and practical export pitfalls.</summary>
-    <content type="text" xml:lang="en">It explains the engineering internals of infographic generators—scene-graph templates, SVG rendering, and raster export—with hands-on chart-generation code and practical export pitfalls.</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="Frontend"/>
-    <category term="JavaScript"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Frontend &amp; Mobile" label="Frontend &amp; Mobile" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Prevent Stray Sleeps in Laravel PHP Tests</title>
-    <link href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews" rel="alternate" type="text/html"/>
-    <id>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="en">It explains a concrete Laravel testing mechanism for catching unintended sleeps, including framework-internal sources, fixes, and limitations, making it a transferable testing practice.</summary>
-    <content type="text" xml:lang="en">It explains a concrete Laravel testing mechanism for catching unintended sleeps, including framework-internal sources, fixes, and limitations, making it a transferable testing practice.</content>
-    <author><name>Laravel</name><uri>https://laravel-news.com/blog/</uri></author>
-    <category term="Testing"/>
-    <category term="Software Engineering"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How to Move a Django Model to Another App</title>
-    <link href="https://realpython.com/move-django-model/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/move-django-model/</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="en">A detailed comparison of three Django migration strategies for moving a model between apps, covering data copying, db_table with SeparateDatabaseAndState, and AlterModelTable along with foreign keys, indexes, and sequence handling.</summary>
-    <content type="text" xml:lang="en">A detailed comparison of three Django migration strategies for moving a model between apps, covering data copying, db_table with SeparateDatabaseAndState, and AlterModelTable along with foreign keys, indexes, and sequence handling.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Databases"/>
-    <category term="Python"/>
-    <category term="Software Engineering"/>
-    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python Callables: Make Objects Callable With .__call__()</title>
-    <link href="https://realpython.com/python-callable-instances/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-callable-instances/</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="en">A thorough, example-driven guide to Python callable objects, covering the __call__ mechanism, its distinction from __init__, and practical patterns like stateful callables, caching, and class-based decorators.</summary>
-    <content type="text" xml:lang="en">A thorough, example-driven guide to Python callable objects, covering the __call__ mechanism, its distinction from __init__, and practical patterns like stateful callables, caching, and class-based decorators.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="Software Engineering"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Python&apos;s Magic Methods: Leverage Their Power in Your Classes</title>
-    <link href="https://realpython.com/python-magic-methods/" rel="alternate" type="text/html"/>
-    <id>https://realpython.com/python-magic-methods/</id>
-    <published>2026-12-25T14:00:00Z</published>
-    <updated>2026-12-25T14:00:00Z</updated>
-    <summary xml:lang="en">A thorough, mechanism-level guide to Python special methods covering object creation, operator overloading, attribute access, iteration, and context managers.</summary>
-    <content type="text" xml:lang="en">A thorough, mechanism-level guide to Python special methods covering object creation, operator overloading, attribute access, iteration, and context managers.</content>
-    <author><name>Real Python</name><uri>https://realpython.com/blog/</uri></author>
-    <category term="Python"/>
-    <category term="Software Engineering"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>6 Skills Developers Need to Build AI Agents That Survive Production</title>
-    <link href="https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss</id>
-    <published>2026-12-25T12:05:02Z</published>
-    <updated>2026-12-25T12:05:02Z</updated>
-    <summary xml:lang="en">A practical engineering guide to productionizing AI agents, covering tool design, loop control, context management, testing nondeterministic behavior, and blast-radius limits with concrete code examples.</summary>
-    <content type="text" xml:lang="en">A practical engineering guide to productionizing AI agents, covering tool design, loop control, context management, testing nondeterministic behavior, and blast-radius limits with concrete code examples.</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="Testing"/>
     <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>

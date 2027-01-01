@@ -5,9 +5,37 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:21:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:10:23 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/software-engineering.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Python 中的 Mixin 类是什么？</title>
+      <link>https://realpython.com/python-mixin/</link>
+      <guid isPermaLink="true">https://realpython.com/python-mixin/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">系统讲解 Python mixin 的设计取舍、MRO 顺序、状态管理与常见陷阱，属于有深度的语言机制与工程实践文章。
+原题：What Are Mixin Classes in Python?</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>Thunderbolt：Bolt 脚本语言的运行时</title>
+      <link>https://drewdevault.com/blog/Thunderbolt-runtime/</link>
+      <guid isPermaLink="true">https://drewdevault.com/blog/Thunderbolt-runtime/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了为 Bolt 脚本语言构建 Unix 运行时与标准库的工程实践，包含语言选型、模块加载器与标准库设计等具体技术细节。
+原题：Thunderbolt: a runtime for the Bolt scripting language</description>
+      <dc:creator>Drew DeVault</dc:creator>
+      <category>编译器与运行时</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://drewdevault.com/blog/index.xml">Drew DeVault</source>
+    </item>
     <item>
       <title>在 Laravel PHP 中使用 preload:cache 实现 OPcache 预加载</title>
       <link>https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
@@ -95,63 +123,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://lucumr.pocoo.org/feed.atom">Armin Ronacher</source>
-    </item>
-    <item>
-      <title>防止 Laravel PHP 测试中的意外 sleep</title>
-      <link>https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
-      <guid isPermaLink="true">https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
-原题：Prevent Stray Sleeps in Laravel PHP Tests</description>
-      <dc:creator>Laravel</dc:creator>
-      <category>测试工程</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://feed.laravel-news.com/">Laravel</source>
-    </item>
-    <item>
-      <title>如何将 Django 模型迁移到另一个 App</title>
-      <link>https://realpython.com/move-django-model/</link>
-      <guid isPermaLink="true">https://realpython.com/move-django-model/</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
-原题：How to Move a Django Model to Another App</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>数据库</category>
-      <category>Python</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python 可调用对象：用 .__call__() 让对象可被调用</title>
-      <link>https://realpython.com/python-callable-instances/</link>
-      <guid isPermaLink="true">https://realpython.com/python-callable-instances/</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
-原题：Python Callables: Make Objects Callable With .__call__()</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Python 魔术方法：在类中发挥它们的威力</title>
-      <link>https://realpython.com/python-magic-methods/</link>
-      <guid isPermaLink="true">https://realpython.com/python-magic-methods/</guid>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <description xml:lang="zh-CN">系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
-原题：Python&apos;s Magic Methods: Leverage Their Power in Your Classes</description>
-      <dc:creator>Real Python</dc:creator>
-      <category>Python</category>
-      <category>软件工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://realpython.com/atom.xml">Real Python</source>
     </item>
   </channel>
 </rss>

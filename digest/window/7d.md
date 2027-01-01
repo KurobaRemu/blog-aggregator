@@ -1,8 +1,98 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2027-01-01T09:21:22Z（北京时间 2027-01-01 17:21）
-篇数：68
-snapshot_id：bf15015e21cd2b03
+生成时间：2027-01-01T21:10:23Z（北京时间 2027-01-02 05:10）
+篇数：72
+snapshot_id：dbeaab657214fd9b
+
+## MiniCPM-o 5.5：打断语音 Agent 时会发生什么？
+- 来源：SitePoint（公司团队）
+- 时间：2027-01-01T15:13:13Z（北京时间 2027-01-01 23:13）
+- 标签：AI Agent, AI工程, 并发编程
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss
+- 原题：MiniCPM-o 5.5: What Happens When You Interrupt a Voice Agent?
+- 编辑理由：文章围绕语音 Agent 的打断与工具调用竞态展开，给出可复现的乱序结果测试和工程取舍分析，属于有细节的 AI 工程实践。
+
+## Rails 上的 Ruby 4.1.0：应该从 YJIT 切换到 ZJIT 吗？
+- 来源：SitePoint（公司团队）
+- 时间：2027-01-01T15:12:59Z（北京时间 2027-01-01 23:12）
+- 标签：Ruby, 性能优化, 编译器与运行时
+- 领域：可观测性与性能, 编程语言与底层
+- 链接：https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss
+- 原题：Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?
+- 编辑理由：文章通过可复现的 Rails 基准测试对比 YJIT 与 ZJIT，并讨论了基准方法、启动开销与结果解读的取舍，具有可迁移的工程参考价值。
+
+## 7 个用于定位 JavaScript 性能瓶颈的 AI 提示词
+- 来源：SitePoint（公司团队）
+- 时间：2027-01-01T15:12:38Z（北京时间 2027-01-01 23:12）
+- 标签：JavaScript, 性能优化, 调试
+- 领域：可观测性与性能, 编程语言与底层
+- 链接：https://www.sitepoint.com/javascript-performance-prompts/?utm_source=rss
+- 原题：7 AI Prompts to Find JavaScript Performance Bottlenecks
+- 编辑理由：文章围绕 JavaScript 性能瓶颈给出可复现的基准数据、等价性陷阱和排查方法，具备可迁移的工程细节。
+
+## 2026 年 CVE 数据回顾：打破我预测的一年
+- 来源：Jerry Gamblin（个人博客）
+- 时间：2027-01-01T14:54:34Z（北京时间 2027-01-01 22:54）
+- 标签：安全, 数据工程
+- 领域：数据与存储, 工程效能与安全
+- 链接：https://jerrygamblin.com/2027/01/01/2026-cve-data-review/
+- 原题：2026 CVE Data Review: The Year That Broke My Forecasts
+- 编辑理由：基于全年 CVE 数据做趋势分析，并复盘预测失误与 NVD 数据缺口，属于有数据支撑的安全工程分析。
+
+## Python 3.14：惰性注解
+- 来源：Real Python（公司团队）
+- 时间：2027-01-01T14:00:00Z（北京时间 2027-01-01 22:00）
+- 标签：Python, 编译器与运行时, 类型系统
+- 领域：编程语言与底层
+- 链接：https://realpython.com/python-annotations/
+- 原题：Python 3.14: Lazy Annotations
+- 编辑理由：深入讲解 Python 3.14 惰性注解的求值机制、前向引用与循环导入问题及运行时内省 API，属于有技术细节的语言特性分析。
+
+## Python 中的 Mixin 类是什么？
+- 来源：Real Python（公司团队）
+- 时间：2027-01-01T14:00:00Z（北京时间 2027-01-01 22:00）
+- 标签：Python, 软件工程
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/python-mixin/
+- 原题：What Are Mixin Classes in Python?
+- 编辑理由：系统讲解 Python mixin 的设计取舍、MRO 顺序、状态管理与常见陷阱，属于有深度的语言机制与工程实践文章。
+
+## 什么是 Python Wheel，为什么你需要关心它？
+- 来源：Real Python（公司团队）
+- 时间：2027-01-01T14:00:00Z（北京时间 2027-01-01 22:00）
+- 标签：Python, 构建与工具链, CI/CD
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://realpython.com/python-wheels/
+- 原题：What Are Python Wheels and Why Should You Care?
+- 编辑理由：系统讲解 Python wheel 的命名标签、manylinux 可移植性、构建后端与 CI 打包流程，包含大量可迁移的打包工程细节。
+
+## 介绍 OoOpsie
+- 来源：Matt Godbolt（个人博客）
+- 时间：2027-01-01T13:24:00Z（北京时间 2027-01-01 21:24）
+- 标签：编译器与运行时, 性能优化, AI工程
+- 领域：可观测性与性能, AI 与机器学习, 编程语言与底层
+- 链接：http://xania.org/202701/introducing-ooopsie?utm_source=feed&utm_medium=rss
+- 原题：Introducing OoOpsie
+- 编辑理由：文章深入介绍了乱序执行 CPU 模拟器的设计、时序校准方法与 Spectre 等微架构现象的可视化，并坦诚讨论了 LLM 辅助开发的工程取舍，具有可迁移的技术价值。
+
+## Thunderbolt：Bolt 脚本语言的运行时
+- 来源：Drew DeVault（个人博客）
+- 时间：2027-01-01T00:00:00Z（仅日期，北京时间 2027-01-01）
+- 标签：编译器与运行时, 软件工程
+- 领域：编程语言与底层, 工程效能与安全
+- 链接：https://drewdevault.com/blog/Thunderbolt-runtime/
+- 原题：Thunderbolt: a runtime for the Bolt scripting language
+- 编辑理由：文章介绍了为 Bolt 脚本语言构建 Unix 运行时与标准库的工程实践，包含语言选型、模块加载器与标准库设计等具体技术细节。
+
+## Agent 不会产生幻觉
+- 来源：Armin Ronacher（个人博客）
+- 时间：2027-01-01T00:00:00Z（仅日期，北京时间 2027-01-01）
+- 标签：AI Agent, LLM, AI工程
+- 领域：AI 与机器学习
+- 链接：https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/
+- 原题：Agents Don’t Hallucinate
+- 编辑理由：文章通过让 AI Agent 仅凭编译器二进制逆向一门全新编程语言的完整实验，深入展示了上下文学习与工具调用驱动的探索式工程方法，细节扎实且可复现。
 
 ## 为什么 JavaScript 接受 2027 年 2 月 29 日，以及如何校验日期
 - 来源：SitePoint（公司团队）
@@ -94,6 +184,15 @@ snapshot_id：bf15015e21cd2b03
 - 原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon
 - 编辑理由：作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
 
+## Agentic Resource Discovery 1.0 与 Banyan：将 Agent 连接到全球开放数据
+- 来源：Hugging Face（公司团队）
+- 时间：2026-12-31T00:00:00Z（仅日期，北京时间 2026-12-31）
+- 标签：AI Agent, AI工程, API设计
+- 领域：后端与架构, AI 与机器学习
+- 链接：https://huggingface.co/blog/agentic-resource-discovery
+- 原题：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
+- 编辑理由：文章详细介绍了 ARD 1.0 与 OKF 的协议设计、联邦发现机制及 Banyan 的工程实现，并给出 agent 直接调用原始数据源的完整示例，属于有深度的 AI 工程实践。
+
 ## 为 Agent 驱动的基础设施工作设置合适的护栏
 - 来源：8th Light（公司团队）
 - 时间：2026-12-30T21:54:00Z（北京时间 2026-12-31 05:54）
@@ -174,15 +273,6 @@ snapshot_id：bf15015e21cd2b03
 - 链接：https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography
 - 原题：Vercel’s response to the NSA guidance on post-quantum cryptography
 - 编辑理由：文章详细说明了 Vercel 在入站/出站 TLS、证书与 OIDC 令牌上落地后量子密码的具体工程方案与迁移取舍，具备可迁移的安全工程细节。
-
-## Agentic Resource Discovery 1.0 与 Banyan：将 Agent 连接到全球开放数据
-- 来源：Hugging Face（公司团队）
-- 时间：2026-12-30T00:00:00Z（仅日期，北京时间 2026-12-30）
-- 标签：AI Agent, AI工程, API设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://huggingface.co/blog/agentic-resource-discovery
-- 原题：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
-- 编辑理由：文章详细介绍了 ARD 1.0 与 OKF 的协议设计、联邦发现机制及 Banyan 的工程实现，并给出 agent 直接调用原始数据源的完整示例，属于有深度的 AI 工程实践。
 
 ## 构建一个小型证明检查器
 - 来源：Max Bernstein（个人博客）
@@ -561,57 +651,3 @@ snapshot_id：bf15015e21cd2b03
 - 链接：https://www.langchain.com/blog/how-current-models-misbehave
 - 原题：How current models misbehave
 - 编辑理由：基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。
-
-## 信息图生成器如何工作：模板、SVG 图表与可分享图形的导出
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-25T16:52:02Z（北京时间 2026-12-26 00:52）
-- 标签：前端工程, JavaScript
-- 领域：编程语言与底层, 前端与客户端
-- 链接：https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss
-- 原题：How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics
-- 编辑理由：文章从工程角度拆解信息图生成器的场景图模型、SVG 渲染与 PNG 导出机制，并给出可运行的图表生成代码，属于有技术细节的前端工程实践。
-
-## 防止 Laravel PHP 测试中的意外 sleep
-- 来源：Laravel（公司团队）
-- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
-- 标签：测试工程, 软件工程
-- 领域：工程效能与安全
-- 链接：https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews
-- 原题：Prevent Stray Sleeps in Laravel PHP Tests
-- 编辑理由：文章介绍了 Laravel 测试中防止意外 sleep 的具体机制，说明了框架内部 sleep 来源、修复方式与限制，属于可迁移的测试工程实践。
-
-## 如何将 Django 模型迁移到另一个 App
-- 来源：Real Python（公司团队）
-- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
-- 标签：数据库, Python, 软件工程
-- 领域：数据与存储, 编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/move-django-model/
-- 原题：How to Move a Django Model to Another App
-- 编辑理由：文章深入比较了在 Django 中跨 app 迁移模型的三种迁移方案，涵盖数据复制、db_table 与 SeparateDatabaseAndState、AlterModelTable 等底层操作及外键、索引、序列等实际约束，具有可迁移的工程取舍价值。
-
-## Python 可调用对象：用 .__call__() 让对象可被调用
-- 来源：Real Python（公司团队）
-- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
-- 标签：Python, 软件工程
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-callable-instances/
-- 原题：Python Callables: Make Objects Callable With .__call__()
-- 编辑理由：系统讲解 Python 可调用对象与 __call__ 的机制、与 __init__ 的区别及状态化调用、缓存、装饰器等实战用法，属于有深度的语言特性工程文章。
-
-## Python 魔术方法：在类中发挥它们的威力
-- 来源：Real Python（公司团队）
-- 时间：2026-12-25T14:00:00Z（北京时间 2026-12-25 22:00）
-- 标签：Python, 软件工程
-- 领域：编程语言与底层, 工程效能与安全
-- 链接：https://realpython.com/python-magic-methods/
-- 原题：Python's Magic Methods: Leverage Their Power in Your Classes
-- 编辑理由：系统讲解 Python 魔术方法的机制与用法，涵盖对象创建、运算符重载、属性访问、迭代器、上下文管理器等，属于有深度的语言特性工程文章。
-
-## 开发者构建可投入生产的 AI Agent 所需的 6 项技能
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-25T12:05:02Z（北京时间 2026-12-25 20:05）
-- 标签：AI Agent, AI工程, 测试工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss
-- 原题：6 Skills Developers Need to Build AI Agents That Survive Production
-- 编辑理由：文章围绕 AI Agent 的生产化落地，给出工具设计、循环控制、上下文管理、行为测试与权限限制等具体工程实践，并附可运行代码示例，具备可迁移的实践经验。

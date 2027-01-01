@@ -5,9 +5,68 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:21:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:10:23 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/compilers-runtimes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rails 上的 Ruby 4.1.0：应该从 YJIT 切换到 ZJIT 吗？</title>
+      <link>https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss</guid>
+      <pubDate>Fri, 01 Jan 2027 15:12:59 GMT</pubDate>
+      <description xml:lang="zh-CN">文章通过可复现的 Rails 基准测试对比 YJIT 与 ZJIT，并讨论了基准方法、启动开销与结果解读的取舍，具有可迁移的工程参考价值。
+原题：Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>Ruby</category>
+      <category>性能优化</category>
+      <category>编译器与运行时</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
+      <title>Python 3.14：惰性注解</title>
+      <link>https://realpython.com/python-annotations/</link>
+      <guid isPermaLink="true">https://realpython.com/python-annotations/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">深入讲解 Python 3.14 惰性注解的求值机制、前向引用与循环导入问题及运行时内省 API，属于有技术细节的语言特性分析。
+原题：Python 3.14: Lazy Annotations</description>
+      <dc:creator>Real Python</dc:creator>
+      <category>Python</category>
+      <category>编译器与运行时</category>
+      <category>类型系统</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://realpython.com/atom.xml">Real Python</source>
+    </item>
+    <item>
+      <title>介绍 OoOpsie</title>
+      <link>http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss</link>
+      <guid isPermaLink="true">http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss</guid>
+      <pubDate>Fri, 01 Jan 2027 13:24:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了乱序执行 CPU 模拟器的设计、时序校准方法与 Spectre 等微架构现象的可视化，并坦诚讨论了 LLM 辅助开发的工程取舍，具有可迁移的技术价值。
+原题：Introducing OoOpsie</description>
+      <dc:creator>Matt Godbolt</dc:creator>
+      <category>编译器与运行时</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://xania.org/feed">Matt Godbolt</source>
+    </item>
+    <item>
+      <title>Thunderbolt：Bolt 脚本语言的运行时</title>
+      <link>https://drewdevault.com/blog/Thunderbolt-runtime/</link>
+      <guid isPermaLink="true">https://drewdevault.com/blog/Thunderbolt-runtime/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章介绍了为 Bolt 脚本语言构建 Unix 运行时与标准库的工程实践，包含语言选型、模块加载器与标准库设计等具体技术细节。
+原题：Thunderbolt: a runtime for the Bolt scripting language</description>
+      <dc:creator>Drew DeVault</dc:creator>
+      <category>编译器与运行时</category>
+      <category>软件工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://drewdevault.com/blog/index.xml">Drew DeVault</source>
+    </item>
     <item>
       <title>构建一个小型证明检查器</title>
       <link>https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss</link>
