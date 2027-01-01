@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:48:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:21:22 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/domain/eng.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -129,6 +129,21 @@
       <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
     <item>
+      <title>安装前如何审查 Claude Code Skills、插件与 MCP Server</title>
+      <link>https://www.sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them/?utm_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 07:26:39 GMT</pubDate>
+      <description xml:lang="zh-CN">文章给出了安装 Claude Code 插件、Skill 与 MCP Server 前可复用的安全审查流程，涵盖权限边界、可执行文件与钩子检查，属于有实操价值的 AI 工程安全实践。
+原题：How to Vet Claude Code Skills, Plugins, and MCP Servers Before You Install Them</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI工程</category>
+      <category>安全</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
+    </item>
+    <item>
       <title>Vercel 对 NSA 后量子密码指南的响应</title>
       <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
       <guid isPermaLink="true">https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
@@ -205,6 +220,21 @@
       <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
     </item>
     <item>
+      <title>Eval 工程技能：基于仓库上下文与 Trace 构建评测</title>
+      <link>https://www.langchain.com/blog/towards-automating-eval-engineering</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/towards-automating-eval-engineering</guid>
+      <pubDate>Tue, 29 Dec 2026 15:15:21 GMT</pubDate>
+      <description xml:lang="zh-CN">文章深入介绍了用仓库上下文与 trace 构建可执行 eval 的工程方法，涵盖环境隔离、验证器迭代、防 reward hacking 等可迁移的 AI 工程实践。
+原题：Eval Engineering Skill: Build Evals From Repo Context and Traces</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI工程</category>
+      <category>AI Agent</category>
+      <category>测试工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
       <title>如何在 JavaScript 中处理延迟到达的摄像头权限</title>
       <link>https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss</guid>
@@ -219,21 +249,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Eval 工程技能：基于仓库上下文与 Trace 构建评测</title>
-      <link>https://www.langchain.com/blog/towards-automating-eval-engineering</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/towards-automating-eval-engineering</guid>
-      <pubDate>Tue, 29 Dec 2026 03:12:48 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了用仓库上下文与 trace 构建可执行 eval 的工程方法，涵盖环境隔离、验证器迭代、防 reward hacking 等可迁移的 AI 工程实践。
-原题：Eval Engineering Skill: Build Evals From Repo Context and Traces</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI工程</category>
-      <category>AI Agent</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>这样允许吗？Model Context Protocol 中的认证与授权</title>
@@ -472,37 +487,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
       <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Anacron 被植入后门，接下来怎么办</title>
-      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
-      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
-      <pubDate>Thu, 24 Dec 2026 23:33:45 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入分析了 Anacron 后门事件暴露的开源供应链审查盲区，并讨论了 LLM 辅助代码与二进制审计的工程取舍，具有可迁移的安全实践价值。
-原题：Anacron was backdoored, what now</description>
-      <dc:creator>Matthew Garrett</dc:creator>
-      <category>安全</category>
-      <category>软件工程</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>REFLEX：通过精化在 Rust 中验证真实世界分布式系统</title>
-      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
-      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
-      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
-      <description xml:lang="zh-CN">文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
-原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</description>
-      <dc:creator>Murat Demirbas</dc:creator>
-      <category>分布式系统</category>
-      <category>Rust</category>
-      <category>测试工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">后端与架构</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">工程效能与安全</category>
-      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
     </item>
   </channel>
 </rss>

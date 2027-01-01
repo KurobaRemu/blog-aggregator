@@ -5,7 +5,7 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:48:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:21:22 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -204,6 +204,33 @@
       <source url="https://stackoverflow.blog/feed">Stack Overflow</source>
     </item>
     <item>
+      <title>What classic machine learning finds in your eval scores</title>
+      <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
+      <pubDate>Wed, 30 Dec 2026 12:42:16 GMT</pubDate>
+      <description xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>Machine Learning</category>
+      <category>Observability</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Wed, 30 Dec 2026 12:42:16 GMT</pubDate>
+      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
       <title>Tonami Komuro ’26: A Portfolio You Enter Through a Wall</title>
       <link>https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/</guid>
@@ -216,6 +243,20 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Frontend &amp; Mobile</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>How to Vet Claude Code Skills, Plugins, and MCP Servers Before You Install Them</title>
+      <link>https://www.sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them/?utm_source=rss</link>
+      <guid isPermaLink="true">https://www.sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them/?utm_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 07:26:39 GMT</pubDate>
+      <description xml:lang="en">It provides a repeatable pre-install security review workflow for Claude Code plugins, skills, and MCP servers, covering permission boundaries, executable hooks, and credential exposure.</description>
+      <dc:creator>SitePoint</dc:creator>
+      <category>AI Engineering</category>
+      <category>Security</category>
+      <category>AI Agent</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
     </item>
     <item>
       <title>Vercel’s response to the NSA guidance on post-quantum cryptography</title>
@@ -302,20 +343,6 @@
       <source url="https://www.amitmerchant.com/feed.xml">Amit Merchant</source>
     </item>
     <item>
-      <title>What classic machine learning finds in your eval scores</title>
-      <link>https://www.langchain.com/blog/machine-learning-eval-scores</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
-      <pubDate>Tue, 29 Dec 2026 17:45:37 GMT</pubDate>
-      <description xml:lang="en">A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Engineering</category>
-      <category>Machine Learning</category>
-      <category>Observability</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
       <title>Why npm Runs TypeScript 7.1 When You Pinned 7.0</title>
       <link>https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss</guid>
@@ -328,19 +355,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
-      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
-      <pubDate>Tue, 29 Dec 2026 17:40:51 GMT</pubDate>
-      <description xml:lang="en">It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Engineering</category>
-      <category>LLM</category>
-      <category>AI Agent</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Securing Android&apos;s network connections for the quantum era</title>
@@ -358,6 +372,33 @@
       <source url="https://android-developers.googleblog.com/feeds/posts/default">Android</source>
     </item>
     <item>
+      <title>Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</title>
+      <link>https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</guid>
+      <pubDate>Tue, 29 Dec 2026 15:15:21 GMT</pubDate>
+      <description xml:lang="en">Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Agent</category>
+      <category>LLM</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
+      <title>Eval Engineering Skill: Build Evals From Repo Context and Traces</title>
+      <link>https://www.langchain.com/blog/towards-automating-eval-engineering</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/towards-automating-eval-engineering</guid>
+      <pubDate>Tue, 29 Dec 2026 15:15:21 GMT</pubDate>
+      <description xml:lang="en">LangChain&apos;s Eval Engineering Skill inspects your agent&apos;s repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.</description>
+      <dc:creator>LangChain</dc:creator>
+      <category>AI Engineering</category>
+      <category>AI Agent</category>
+      <category>Testing</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
+      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
+    </item>
+    <item>
       <title>How to Handle a Late Camera Permission in JavaScript</title>
       <link>https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss</link>
       <guid isPermaLink="true">https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss</guid>
@@ -371,33 +412,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</title>
-      <link>https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines</guid>
-      <pubDate>Tue, 29 Dec 2026 03:13:37 GMT</pubDate>
-      <description xml:lang="en">Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Agent</category>
-      <category>LLM</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
-    </item>
-    <item>
-      <title>Eval Engineering Skill: Build Evals From Repo Context and Traces</title>
-      <link>https://www.langchain.com/blog/towards-automating-eval-engineering</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/towards-automating-eval-engineering</guid>
-      <pubDate>Tue, 29 Dec 2026 03:12:48 GMT</pubDate>
-      <description xml:lang="en">LangChain&apos;s Eval Engineering Skill inspects your agent&apos;s repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.</description>
-      <dc:creator>LangChain</dc:creator>
-      <category>AI Engineering</category>
-      <category>AI Agent</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.langchain.com/blog/rss.xml">LangChain</source>
     </item>
     <item>
       <title>Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</title>
@@ -942,63 +956,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
       <source url="https://sitepoint.com/sitepoint.rss">SitePoint</source>
-    </item>
-    <item>
-      <title>My vibe-coded Go WiFi supplicant gets me online!</title>
-      <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
-      <guid isPermaLink="true">https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:36:00 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of building a Go WiFi supplicant from scratch, covering nl80211, the firmware supplicant breakage, a hardware test lab, and agent-driven iterative validation.</description>
-      <dc:creator>Michael Stapelberg</dc:creator>
-      <category>Networking</category>
-      <category>Go</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Infra &amp; Cloud Native</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://michael.stapelberg.ch/feed.xml">Michael Stapelberg</source>
-    </item>
-    <item>
-      <title>Anacron was backdoored, what now</title>
-      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
-      <guid isPermaLink="true">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
-      <pubDate>Thu, 24 Dec 2026 23:33:45 GMT</pubDate>
-      <description xml:lang="en">A thoughtful post-mortem on the Anacron backdoor that examines why existing review and trust models failed and weighs LLM-assisted code and binary auditing as a practical mitigation.</description>
-      <dc:creator>Matthew Garrett</dc:creator>
-      <category>Security</category>
-      <category>Software Engineering</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://www.codon.org.uk/~mjg59/blog/index.xml">Matthew Garrett</source>
-    </item>
-    <item>
-      <title>REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement</title>
-      <link>https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</link>
-      <guid isPermaLink="true">https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html</guid>
-      <pubDate>Thu, 24 Dec 2026 21:34:13 GMT</pubDate>
-      <description xml:lang="en">A detailed engineering account of REFLEX, which uses Verus and ghost logs to prove that performance-optimized Rust distributed systems refine their abstract specifications, demonstrated on six real systems.</description>
-      <dc:creator>Murat Demirbas</dc:creator>
-      <category>Distributed Systems</category>
-      <category>Rust</category>
-      <category>Testing</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Backend &amp; Architecture</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Eng &amp; Security</category>
-      <source url="https://muratbuffalo.blogspot.com/feeds/posts/default">Murat Demirbas</source>
-    </item>
-    <item>
-      <title>Another Southern Hemisphere classic computer Christmas</title>
-      <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
-      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</guid>
-      <pubDate>Thu, 24 Dec 2026 21:17:05 GMT</pubDate>
-      <description xml:lang="en">A detailed hardware debugging and serial-bootloader porting write-up with cycle-count timing analysis and fault isolation that offers transferable engineering insight.</description>
-      <dc:creator>Cameron Kaiser</dc:creator>
-      <category>Debugging</category>
-      <category>C/C++</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://oldvcr.blogspot.com/feeds/posts/default">Cameron Kaiser</source>
     </item>
   </channel>
 </rss>

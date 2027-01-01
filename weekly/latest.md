@@ -1,8 +1,8 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2026-12-31T20:48:00Z（北京时间 2027-01-01 04:48）
-篇数：71
-snapshot_id：1403cc461ca2e127
+生成时间：2027-01-01T09:21:22Z（北京时间 2027-01-01 17:21）
+篇数：68
+snapshot_id：bf15015e21cd2b03
 
 ## 为什么 JavaScript 接受 2027 年 2 月 29 日，以及如何校验日期
 - 来源：SitePoint（公司团队）
@@ -130,6 +130,24 @@ snapshot_id：1403cc461ca2e127
 - 原题：Building shared coding guidelines for AI (and people too)
 - 编辑理由：文章讨论了如何为 AI 编码代理与人类开发者制定共享的编码规范，涉及代码审查、架构约束和团队实践，具有可迁移的工程经验。
 
+## 经典机器学习能从你的评测分数中发现什么
+- 来源：LangChain（公司团队）
+- 时间：2026-12-30T12:42:16Z（北京时间 2026-12-30 20:42）
+- 标签：AI工程, 机器学习, 可观测性
+- 领域：可观测性与性能, AI 与机器学习
+- 链接：https://www.langchain.com/blog/machine-learning-eval-scores
+- 原题：What classic machine learning finds in your eval scores
+- 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
+
+## 我们如何构建 raven-1 来评估百万 token 的 Agent 轨迹
+- 来源：LangChain（公司团队）
+- 时间：2026-12-30T12:42:16Z（北京时间 2026-12-30 20:42）
+- 标签：AI工程, LLM, AI Agent
+- 领域：AI 与机器学习
+- 链接：https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
+- 原题：How we built raven-1 to evaluate million-token agent trajectories
+- 编辑理由：文章详细介绍了面向百万 token 级 Agent 轨迹评估的模型架构、两阶段投影与决策设计、蒸馏训练及单卡推理优化，属于有实质技术细节的 AI 工程实践。
+
 ## Tonami Komuro '26：一堵墙之后的个人作品集
 - 来源：Codrops（公司团队）
 - 时间：2026-12-30T08:17:55Z（北京时间 2026-12-30 16:17）
@@ -138,6 +156,15 @@ snapshot_id：1403cc461ca2e127
 - 链接：https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
 - 原题：Tonami Komuro ’26: A Portfolio You Enter Through a Wall
 - 编辑理由：文章详细讲述了 WebGL 作品集在页面转场与滚动流畅性之间的工程取舍，包括预加载时机、场景切换与帧率问题的调试过程，具有可迁移的前端性能实践经验。
+
+## 安装前如何审查 Claude Code Skills、插件与 MCP Server
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-30T07:26:39Z（北京时间 2026-12-30 15:26）
+- 标签：AI工程, 安全, AI Agent
+- 领域：AI 与机器学习, 工程效能与安全
+- 链接：https://www.sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them/?utm_source=rss
+- 原题：How to Vet Claude Code Skills, Plugins, and MCP Servers Before You Install Them
+- 编辑理由：文章给出了安装 Claude Code 插件、Skill 与 MCP Server 前可复用的安全审查流程，涵盖权限边界、可执行文件与钩子检查，属于有实操价值的 AI 工程安全实践。
 
 ## Vercel 对 NSA 后量子密码指南的响应
 - 来源：Vercel（公司团队）
@@ -193,15 +220,6 @@ snapshot_id：1403cc461ca2e127
 - 原题：Modernizing Legacy PHP Applications
 - 编辑理由：文章给出了旧版 PHP 应用升级的完整工程流程，涵盖依赖兼容性排查、特征测试基线、Rector 自动重构与 AI 辅助修复，具有可迁移的实践经验。
 
-## 经典机器学习能从你的评测分数中发现什么
-- 来源：LangChain（公司团队）
-- 时间：2026-12-29T17:45:37Z（北京时间 2026-12-30 01:45）
-- 标签：AI工程, 机器学习, 可观测性
-- 领域：可观测性与性能, AI 与机器学习
-- 链接：https://www.langchain.com/blog/machine-learning-eval-scores
-- 原题：What classic machine learning finds in your eval scores
-- 编辑理由：文章详细介绍了如何用经典机器学习代理模型分析 LLM 评测分数，揭示评测器与 agent 行为之间的关联，并给出可迁移的特征工程、置换重要性和响应曲线分析方法。
-
 ## 为什么固定了 7.0 的 TypeScript，npm 却运行了 7.1
 - 来源：SitePoint（公司团队）
 - 时间：2026-12-29T17:44:47Z（北京时间 2026-12-30 01:44）
@@ -210,15 +228,6 @@ snapshot_id：1403cc461ca2e127
 - 链接：https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss
 - 原题：Why npm Runs TypeScript 7.1 When You Pinned 7.0
 - 编辑理由：文章通过可复现实验深入剖析 npm 脚本解析 PATH 与本地依赖缺失导致 CI 使用错误 TypeScript 版本的机制，属于可迁移的调试与构建工具链实践。
-
-## 我们如何构建 raven-1 来评估百万 token 的 Agent 轨迹
-- 来源：LangChain（公司团队）
-- 时间：2026-12-29T17:40:51Z（北京时间 2026-12-30 01:40）
-- 标签：AI工程, LLM, AI Agent
-- 领域：AI 与机器学习
-- 链接：https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
-- 原题：How we built raven-1 to evaluate million-token agent trajectories
-- 编辑理由：文章详细介绍了面向百万 token 级 Agent 轨迹评估的模型架构、两阶段投影与决策设计、蒸馏训练及单卡推理优化，属于有实质技术细节的 AI 工程实践。
 
 ## 为量子时代保障 Android 网络连接安全
 - 来源：Android（公司团队）
@@ -229,18 +238,9 @@ snapshot_id：1403cc461ca2e127
 - 原题：Securing Android's network connections for the quantum era
 - 编辑理由：文章详细说明了 Android 网络栈向后量子密码迁移的具体计划、时间线和开发者适配要点，包含 TLS 密钥交换、证书链与信任锚等可操作的工程细节。
 
-## 如何在 JavaScript 中处理延迟到达的摄像头权限
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-29T11:11:12Z（北京时间 2026-12-29 19:11）
-- 标签：JavaScript, 并发编程, 测试工程
-- 领域：后端与架构, 编程语言与底层, 工程效能与安全
-- 链接：https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss
-- 原题：How to Handle a Late Camera Permission in JavaScript
-- 编辑理由：文章深入分析了异步摄像头权限请求中的竞态条件，给出了基于版本号的资源所有权管理方案，并设计了可复现的测试用例，具有可迁移的工程实践价值。
-
 ## 生产环境中的客户体验（CX）Agent：来自 Lyft、Vodafone 和 LATAM Airlines 的经验
 - 来源：LangChain（公司团队）
-- 时间：2026-12-29T03:13:37Z（北京时间 2026-12-29 11:13）
+- 时间：2026-12-29T15:15:21Z（北京时间 2026-12-29 23:15）
 - 标签：AI Agent, LLM, AI工程
 - 领域：AI 与机器学习
 - 链接：https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines
@@ -249,12 +249,21 @@ snapshot_id：1403cc461ca2e127
 
 ## Eval 工程技能：基于仓库上下文与 Trace 构建评测
 - 来源：LangChain（公司团队）
-- 时间：2026-12-29T03:12:48Z（北京时间 2026-12-29 11:12）
+- 时间：2026-12-29T15:15:21Z（北京时间 2026-12-29 23:15）
 - 标签：AI工程, AI Agent, 测试工程
 - 领域：AI 与机器学习, 工程效能与安全
 - 链接：https://www.langchain.com/blog/towards-automating-eval-engineering
 - 原题：Eval Engineering Skill: Build Evals From Repo Context and Traces
 - 编辑理由：文章深入介绍了用仓库上下文与 trace 构建可执行 eval 的工程方法，涵盖环境隔离、验证器迭代、防 reward hacking 等可迁移的 AI 工程实践。
+
+## 如何在 JavaScript 中处理延迟到达的摄像头权限
+- 来源：SitePoint（公司团队）
+- 时间：2026-12-29T11:11:12Z（北京时间 2026-12-29 19:11）
+- 标签：JavaScript, 并发编程, 测试工程
+- 领域：后端与架构, 编程语言与底层, 工程效能与安全
+- 链接：https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss
+- 原题：How to Handle a Late Camera Permission in JavaScript
+- 编辑理由：文章深入分析了异步摄像头权限请求中的竞态条件，给出了基于版本号的资源所有权管理方案，并设计了可复现的测试用例，具有可迁移的工程实践价值。
 
 ## 在 vLLM-Omni 上使用 MiniCPM-o 5.5 实现全双工工具调用
 - 来源：vLLM（公司团队）
@@ -606,39 +615,3 @@ snapshot_id：1403cc461ca2e127
 - 链接：https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss
 - 原题：6 Skills Developers Need to Build AI Agents That Survive Production
 - 编辑理由：文章围绕 AI Agent 的生产化落地，给出工具设计、循环控制、上下文管理、行为测试与权限限制等具体工程实践，并附可运行代码示例，具备可迁移的实践经验。
-
-## 我用 vibe coding 写出的 Go WiFi supplicant 让我成功联网！
-- 来源：Michael Stapelberg（个人博客）
-- 时间：2026-12-25T08:36:00Z（北京时间 2026-12-25 16:36）
-- 标签：网络与协议, Go, AI工程
-- 领域：基础设施与云原生, AI 与机器学习, 编程语言与底层
-- 链接：https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/
-- 原题：My vibe-coded Go WiFi supplicant gets me online!
-- 编辑理由：文章详细记录了在纯 Go 环境中从零实现 WiFi supplicant 的工程过程，涵盖 nl80211 接口、固件 supplicant 失效的根因、基于 mac80211_hwsim 与真实硬件的测试实验室搭建，以及用编码代理迭代验证的实践，具有可迁移的底层网络与 AI 工程经验。
-
-## Anacron 被植入后门，接下来怎么办
-- 来源：Matthew Garrett（个人博客）
-- 时间：2026-12-24T23:33:45Z（北京时间 2026-12-25 07:33）
-- 标签：安全, 软件工程, AI工程
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/
-- 原题：Anacron was backdoored, what now
-- 编辑理由：文章深入分析了 Anacron 后门事件暴露的开源供应链审查盲区，并讨论了 LLM 辅助代码与二进制审计的工程取舍，具有可迁移的安全实践价值。
-
-## REFLEX：通过精化在 Rust 中验证真实世界分布式系统
-- 来源：Murat Demirbas（个人博客）
-- 时间：2026-12-24T21:34:13Z（北京时间 2026-12-25 05:34）
-- 标签：分布式系统, Rust, 测试工程
-- 领域：后端与架构, 编程语言与底层, 工程效能与安全
-- 链接：https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html
-- 原题：REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement
-- 编辑理由：文章深入介绍了 REFLEX 如何用 Verus 与 ghost log 在 Rust 中证明性能优化后的分布式系统实现精化抽象规范，并给出六个真实系统的应用，属于有实质技术细节的形式化验证工程实践。
-
-## 又一个南半球经典计算机圣诞节
-- 来源：Cameron Kaiser（个人博客）
-- 时间：2026-12-24T21:17:05Z（北京时间 2026-12-25 05:17）
-- 标签：调试, C/C++
-- 领域：可观测性与性能, 编程语言与底层
-- 链接：https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html
-- 原题：Another Southern Hemisphere classic computer Christmas
-- 编辑理由：文章深入记录了复古计算机的硬件调试与串口自举程序移植，包含时钟周期计算、时序调整和故障排查等可迁移的工程细节。

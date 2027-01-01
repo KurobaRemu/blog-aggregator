@@ -1,8 +1,8 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2026-12-31T20:48:00Z (Asia/Shanghai 2027-01-01 04:48)
-Count: 71
-snapshot_id: 1403cc461ca2e127
+Generated: 2027-01-01T09:21:22Z (Asia/Shanghai 2027-01-01 17:21)
+Count: 68
+snapshot_id: bf15015e21cd2b03
 Editor notes are in English.
 
 ## Why JavaScript Accepts February 29, 2027 and How to Validate Dates
@@ -117,6 +117,22 @@ Editor notes are in English.
 - Link: https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/
 - Editor note: The article offers transferable engineering guidance on writing shared coding guidelines that keep AI coding agents and human developers aligned on architecture, review, and team conventions.
 
+## What classic machine learning finds in your eval scores
+- Source: LangChain (Teams)
+- Time: 2026-12-30T12:42:16Z (Asia/Shanghai 2026-12-30 20:42)
+- Tags: AI Engineering, Machine Learning, Observability
+- Domains: Observability & Perf, AI & Machine Learning
+- Link: https://www.langchain.com/blog/machine-learning-eval-scores
+- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
+
+## How we built raven-1 to evaluate million-token agent trajectories
+- Source: LangChain (Teams)
+- Time: 2026-12-30T12:42:16Z (Asia/Shanghai 2026-12-30 20:42)
+- Tags: AI Engineering, LLM, AI Agent
+- Domains: AI & Machine Learning
+- Link: https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
+- Editor note: It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.
+
 ## Tonami Komuro ’26: A Portfolio You Enter Through a Wall
 - Source: Codrops (Teams)
 - Time: 2026-12-30T08:17:55Z (Asia/Shanghai 2026-12-30 16:17)
@@ -124,6 +140,14 @@ Editor notes are in English.
 - Domains: Observability & Perf, Frontend & Mobile
 - Link: https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/
 - Editor note: A detailed account of the engineering trade-offs behind WebGL page transitions and scroll smoothness, including preloading timing and frame-drop debugging, with transferable front-end performance lessons.
+
+## How to Vet Claude Code Skills, Plugins, and MCP Servers Before You Install Them
+- Source: SitePoint (Teams)
+- Time: 2026-12-30T07:26:39Z (Asia/Shanghai 2026-12-30 15:26)
+- Tags: AI Engineering, Security, AI Agent
+- Domains: AI & Machine Learning, Eng & Security
+- Link: https://www.sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them/?utm_source=rss
+- Editor note: It provides a repeatable pre-install security review workflow for Claude Code plugins, skills, and MCP servers, covering permission boundaries, executable hooks, and credential exposure.
 
 ## Vercel’s response to the NSA guidance on post-quantum cryptography
 - Source: Vercel (Teams)
@@ -173,14 +197,6 @@ Editor notes are in English.
 - Link: https://www.amitmerchant.com/modernizing-legacy-php-applications/
 - Editor note: A practical, step-by-step engineering guide to upgrading legacy PHP applications, covering dependency compatibility checks, characterization tests, automated refactoring with Rector, and AI-assisted fixes.
 
-## What classic machine learning finds in your eval scores
-- Source: LangChain (Teams)
-- Time: 2026-12-29T17:45:37Z (Asia/Shanghai 2026-12-30 01:45)
-- Tags: AI Engineering, Machine Learning, Observability
-- Domains: Observability & Perf, AI & Machine Learning
-- Link: https://www.langchain.com/blog/machine-learning-eval-scores
-- Editor note: A practical engineering write-up on training surrogate models over eval traces to surface which agent behaviors drive evaluator verdicts and where the evaluators themselves may be misaligned.
-
 ## Why npm Runs TypeScript 7.1 When You Pinned 7.0
 - Source: SitePoint (Teams)
 - Time: 2026-12-29T17:44:47Z (Asia/Shanghai 2026-12-30 01:44)
@@ -188,14 +204,6 @@ Editor notes are in English.
 - Domains: Observability & Perf, Eng & Security
 - Link: https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss
 - Editor note: A reproducible investigation into how npm script PATH resolution and omitted dev dependencies can silently run the wrong TypeScript compiler in CI, with practical debugging steps.
-
-## How we built raven-1 to evaluate million-token agent trajectories
-- Source: LangChain (Teams)
-- Time: 2026-12-29T17:40:51Z (Asia/Shanghai 2026-12-30 01:40)
-- Tags: AI Engineering, LLM, AI Agent
-- Domains: AI & Machine Learning
-- Link: https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
-- Editor note: It details the architecture, two-stage projection-and-decision design, distillation training, and single-GPU inference optimizations behind a model built to evaluate million-token agent trajectories.
 
 ## Securing Android's network connections for the quantum era
 - Source: Android (Teams)
@@ -205,17 +213,9 @@ Editor notes are in English.
 - Link: https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era
 - Editor note: It lays out Android's concrete post-quantum migration plan for TLS key exchange and certificate trust, with actionable compatibility guidance for app and backend developers.
 
-## How to Handle a Late Camera Permission in JavaScript
-- Source: SitePoint (Teams)
-- Time: 2026-12-29T11:11:12Z (Asia/Shanghai 2026-12-29 19:11)
-- Tags: JavaScript, Concurrency, Testing
-- Domains: Backend & Architecture, Languages & Systems, Eng & Security
-- Link: https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss
-- Editor note: A focused engineering write-up on handling late camera permission grants with revision-based ownership and deterministic race-condition tests.
-
 ## Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
 - Source: LangChain (Teams)
-- Time: 2026-12-29T03:13:37Z (Asia/Shanghai 2026-12-29 11:13)
+- Time: 2026-12-29T15:15:21Z (Asia/Shanghai 2026-12-29 23:15)
 - Tags: AI Agent, LLM, AI Engineering
 - Domains: AI & Machine Learning
 - Link: https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines
@@ -223,11 +223,19 @@ Editor notes are in English.
 
 ## Eval Engineering Skill: Build Evals From Repo Context and Traces
 - Source: LangChain (Teams)
-- Time: 2026-12-29T03:12:48Z (Asia/Shanghai 2026-12-29 11:12)
+- Time: 2026-12-29T15:15:21Z (Asia/Shanghai 2026-12-29 23:15)
 - Tags: AI Engineering, AI Agent, Testing
 - Domains: AI & Machine Learning, Eng & Security
 - Link: https://www.langchain.com/blog/towards-automating-eval-engineering
 - Editor note: LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.
+
+## How to Handle a Late Camera Permission in JavaScript
+- Source: SitePoint (Teams)
+- Time: 2026-12-29T11:11:12Z (Asia/Shanghai 2026-12-29 19:11)
+- Tags: JavaScript, Concurrency, Testing
+- Domains: Backend & Architecture, Languages & Systems, Eng & Security
+- Link: https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss
+- Editor note: A focused engineering write-up on handling late camera permission grants with revision-based ownership and deterministic race-condition tests.
 
 ## Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni
 - Source: vLLM (Teams)
@@ -540,35 +548,3 @@ Editor notes are in English.
 - Domains: AI & Machine Learning, Eng & Security
 - Link: https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss
 - Editor note: A practical engineering guide to productionizing AI agents, covering tool design, loop control, context management, testing nondeterministic behavior, and blast-radius limits with concrete code examples.
-
-## My vibe-coded Go WiFi supplicant gets me online!
-- Source: Michael Stapelberg (Indie)
-- Time: 2026-12-25T08:36:00Z (Asia/Shanghai 2026-12-25 16:36)
-- Tags: Networking, Go, AI Engineering
-- Domains: Infra & Cloud Native, AI & Machine Learning, Languages & Systems
-- Link: https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/
-- Editor note: A detailed engineering account of building a Go WiFi supplicant from scratch, covering nl80211, the firmware supplicant breakage, a hardware test lab, and agent-driven iterative validation.
-
-## Anacron was backdoored, what now
-- Source: Matthew Garrett (Indie)
-- Time: 2026-12-24T23:33:45Z (Asia/Shanghai 2026-12-25 07:33)
-- Tags: Security, Software Engineering, AI Engineering
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/
-- Editor note: A thoughtful post-mortem on the Anacron backdoor that examines why existing review and trust models failed and weighs LLM-assisted code and binary auditing as a practical mitigation.
-
-## REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement
-- Source: Murat Demirbas (Indie)
-- Time: 2026-12-24T21:34:13Z (Asia/Shanghai 2026-12-25 05:34)
-- Tags: Distributed Systems, Rust, Testing
-- Domains: Backend & Architecture, Languages & Systems, Eng & Security
-- Link: https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html
-- Editor note: A detailed engineering account of REFLEX, which uses Verus and ghost logs to prove that performance-optimized Rust distributed systems refine their abstract specifications, demonstrated on six real systems.
-
-## Another Southern Hemisphere classic computer Christmas
-- Source: Cameron Kaiser (Indie)
-- Time: 2026-12-24T21:17:05Z (Asia/Shanghai 2026-12-25 05:17)
-- Tags: Debugging, C/C++
-- Domains: Observability & Perf, Languages & Systems
-- Link: https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html
-- Editor note: A detailed hardware debugging and serial-bootloader porting write-up with cycle-count timing analysis and fault isolation that offers transferable engineering insight.
