@@ -5,9 +5,24 @@
     <link>https://blog-aggregator.pages.dev/en/</link>
     <description>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:10:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:49:21 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/en/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ask an LLM to create a Compression Algorithm</title>
+      <link>https://hookrace.net/blog/ask-llm-compression-algorithm/</link>
+      <guid isPermaLink="true">https://hookrace.net/blog/ask-llm-compression-algorithm/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:00:00 GMT</pubDate>
+      <description xml:lang="en">A detailed engineering account of building a custom lossless compression format with an LLM, including physics-based prediction, columnar data alignment, benchmarks, and production rollout verification.</description>
+      <dc:creator>Dennis Felsing</dc:creator>
+      <category>AI Engineering</category>
+      <category>Performance</category>
+      <category>Data Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Data &amp; Storage</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <source url="https://hookrace.net/blog/feed/">Dennis Felsing</source>
+    </item>
     <item>
       <title>Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?</title>
       <link>https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss</link>
@@ -52,6 +67,21 @@
       <source url="https://xania.org/feed">Matt Godbolt</source>
     </item>
     <item>
+      <title>Windfall: AMD and Nvidia GPU Driver for Apple Silicon</title>
+      <link>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:40:00 GMT</pubDate>
+      <description xml:lang="en">A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>C/C++</category>
+      <category>Performance</category>
+      <category>AI Engineering</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
       <title>OPcache Preloading in Laravel PHP With preload:cache</title>
       <link>https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
       <guid isPermaLink="true">https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
@@ -79,21 +109,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
       <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Windfall: AMD and Nvidia GPU Driver for Apple Silicon</title>
-      <link>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</guid>
-      <pubDate>Thu, 31 Dec 2026 08:40:00 GMT</pubDate>
-      <description xml:lang="en">A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>C/C++</category>
-      <category>Performance</category>
-      <category>AI Engineering</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Observability &amp; Perf</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI &amp; Machine Learning</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">Languages &amp; Systems</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
     <item>
       <title>Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation</title>

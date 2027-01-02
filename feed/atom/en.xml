@@ -4,9 +4,39 @@
   <link href="https://blog-aggregator.pages.dev/en/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/en.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/en.xml</id>
-  <updated>2027-01-01T21:10:23Z</updated>
+  <updated>2027-01-02T08:49:21Z</updated>
   <subtitle>Filtered engineering blogs, keep only. Item text is English: reason_en when present, otherwise a short English excerpt or source metadata. Last 7 days, at most 200 items. Updated at 10:00 and 22:00 Asia/Shanghai.</subtitle>
   <author><name>Engineering Blogs</name></author>
+  <entry>
+    <title>2026 in LLMs: The year of tools in a loop</title>
+    <link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="alternate" type="text/html"/>
+    <id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id>
+    <published>2027-01-01T23:58:18Z</published>
+    <updated>2027-01-01T23:58:18Z</updated>
+    <summary xml:lang="en">A substantive year-in-review of LLM agents that proposes a capability taxonomy for tool-loop models and examines how agentic coding is reshaping software engineering practice.</summary>
+    <content type="text" xml:lang="en">A substantive year-in-review of LLM agents that proposes a capability taxonomy for tool-loop models and examines how agentic coding is reshaping software engineering practice.</content>
+    <author><name>Simon Willison</name><uri>https://simonwillison.net/</uri></author>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="AI Engineering"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>Ask an LLM to create a Compression Algorithm</title>
+    <link href="https://hookrace.net/blog/ask-llm-compression-algorithm/" rel="alternate" type="text/html"/>
+    <id>https://hookrace.net/blog/ask-llm-compression-algorithm/</id>
+    <published>2027-01-01T23:00:00Z</published>
+    <updated>2027-01-01T23:00:00Z</updated>
+    <summary xml:lang="en">A detailed engineering account of building a custom lossless compression format with an LLM, including physics-based prediction, columnar data alignment, benchmarks, and production rollout verification.</summary>
+    <content type="text" xml:lang="en">A detailed engineering account of building a custom lossless compression format with an LLM, including physics-based prediction, columnar data alignment, benchmarks, and production rollout verification.</content>
+    <author><name>Dennis Felsing</name><uri>https://hookrace.net/</uri></author>
+    <category term="AI Engineering"/>
+    <category term="Performance"/>
+    <category term="Data Engineering"/>
+    <category term="Data &amp; Storage" label="Data &amp; Storage" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>MiniCPM-o 5.5: What Happens When You Interrupt a Voice Agent?</title>
     <link href="https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss" rel="alternate" type="text/html"/>
@@ -168,6 +198,22 @@
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>Windfall: AMD and Nvidia GPU Driver for Apple Silicon</title>
+    <link href="https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/" rel="alternate" type="text/html"/>
+    <id>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</id>
+    <published>2026-12-31T20:40:00Z</published>
+    <updated>2026-12-31T20:40:00Z</updated>
+    <summary xml:lang="en">A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.</summary>
+    <content type="text" xml:lang="en">A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.</content>
+    <author><name>Jeff Geerling</name><uri>https://www.jeffgeerling.com/</uri></author>
+    <category term="C/C++"/>
+    <category term="Performance"/>
+    <category term="AI Engineering"/>
+    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>What Does Your AI Coding Assistant Actually Send Home?</title>
     <link href="https://www.sitepoint.com/ai-coding-assistant-privacy/?utm_source=rss" rel="alternate" type="text/html"/>
     <id>https://www.sitepoint.com/ai-coding-assistant-privacy/?utm_source=rss</id>
@@ -284,22 +330,6 @@
     <author><name>Thomas Young</name><uri>http://upcoder.com</uri></author>
     <category term="Security"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Windfall: AMD and Nvidia GPU Driver for Apple Silicon</title>
-    <link href="https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/" rel="alternate" type="text/html"/>
-    <id>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</id>
-    <published>2026-12-31T08:40:00Z</published>
-    <updated>2026-12-31T08:40:00Z</updated>
-    <summary xml:lang="en">A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.</summary>
-    <content type="text" xml:lang="en">A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.</content>
-    <author><name>Jeff Geerling</name><uri>https://www.jeffgeerling.com/</uri></author>
-    <category term="C/C++"/>
-    <category term="Performance"/>
-    <category term="AI Engineering"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</title>
@@ -1020,68 +1050,6 @@
     <category term="Security"/>
     <category term="Infra &amp; Cloud Native" label="Infra &amp; Cloud Native" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day</title>
-    <link href="https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss</id>
-    <published>2026-12-26T06:33:49Z</published>
-    <updated>2026-12-26T06:33:49Z</updated>
-    <summary xml:lang="en">It offers reproducible tests and boundary-focused fixes for JavaScript date and time zone bugs, including DST edge cases, making it a practical debugging and testing reference.</summary>
-    <content type="text" xml:lang="en">It offers reproducible tests and boundary-focused fixes for JavaScript date and time zone bugs, including DST edge cases, making it a practical debugging and testing reference.</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="JavaScript"/>
-    <category term="Debugging"/>
-    <category term="Testing"/>
-    <category term="Observability &amp; Perf" label="Observability &amp; Perf" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test</title>
-    <link href="https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss</id>
-    <published>2026-12-26T05:12:36Z</published>
-    <updated>2026-12-26T05:12:36Z</updated>
-    <summary xml:lang="en">It presents a concrete TypeScript methodology for measuring AI brand mentions reliably, covering repeated sampling, Wilson confidence intervals, placebo tests, and sample-size planning against model variance.</summary>
-    <content type="text" xml:lang="en">It presents a concrete TypeScript methodology for measuring AI brand mentions reliably, covering repeated sampling, Wilson confidence intervals, placebo tests, and sample-size planning against model variance.</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="AI Engineering"/>
-    <category term="Testing"/>
-    <category term="TypeScript"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Languages &amp; Systems" label="Languages &amp; Systems" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Everything You Need to Take an Agent to Production</title>
-    <link href="https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</id>
-    <published>2026-12-26T00:14:05Z</published>
-    <updated>2026-12-26T00:14:05Z</updated>
-    <summary xml:lang="en">A practical pre-build checklist covering the serving challenges of production AI agents—long-running runs, durable state, concurrency, and human approval—with concrete architectural trade-offs.</summary>
-    <content type="text" xml:lang="en">A practical pre-build checklist covering the serving challenges of production AI agents—long-running runs, durable state, concurrency, and human approval—with concrete architectural trade-offs.</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="System Design"/>
-    <category term="Backend &amp; Architecture" label="Backend &amp; Architecture" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>How current models misbehave</title>
-    <link href="https://www.langchain.com/blog/how-current-models-misbehave" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/how-current-models-misbehave</id>
-    <published>2026-12-26T00:14:05Z</published>
-    <updated>2026-12-26T00:14:05Z</updated>
-    <summary xml:lang="en">A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.</summary>
-    <content type="text" xml:lang="en">A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI Engineering"/>
-    <category term="Security"/>
-    <category term="AI &amp; Machine Learning" label="AI &amp; Machine Learning" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="Eng &amp; Security" label="Eng &amp; Security" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

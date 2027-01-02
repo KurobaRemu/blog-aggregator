@@ -4,9 +4,43 @@
   <link href="https://blog-aggregator.pages.dev/" rel="alternate" type="text/html"/>
   <link href="https://blog-aggregator.pages.dev/feed/atom/zh.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog-aggregator.pages.dev/feed/atom/zh.xml</id>
-  <updated>2027-01-01T21:10:23Z</updated>
+  <updated>2027-01-02T08:49:21Z</updated>
   <subtitle>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</subtitle>
   <author><name>工程博客聚合</name></author>
+  <entry>
+    <title>2026 年 LLM 回顾：工具循环之年</title>
+    <link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="alternate" type="text/html"/>
+    <id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id>
+    <published>2027-01-01T23:58:18Z</published>
+    <updated>2027-01-01T23:58:18Z</updated>
+    <summary xml:lang="zh-CN">这是对 LLM 智能体一年演进的系统性技术回顾，提出 agent-class、goal-class、imagination-class 等模型能力分层，并讨论工具循环、多智能体协作与软件工程实践变化，具有可迁移的工程判断。
+原题：2026 in LLMs: The year of tools in a loop</summary>
+    <content type="text" xml:lang="zh-CN">这是对 LLM 智能体一年演进的系统性技术回顾，提出 agent-class、goal-class、imagination-class 等模型能力分层，并讨论工具循环、多智能体协作与软件工程实践变化，具有可迁移的工程判断。
+原题：2026 in LLMs: The year of tools in a loop</content>
+    <author><name>Simon Willison</name><uri>https://simonwillison.net/</uri></author>
+    <category term="AI Agent"/>
+    <category term="LLM"/>
+    <category term="AI工程"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
+    <title>让 LLM 设计一个压缩算法</title>
+    <link href="https://hookrace.net/blog/ask-llm-compression-algorithm/" rel="alternate" type="text/html"/>
+    <id>https://hookrace.net/blog/ask-llm-compression-algorithm/</id>
+    <published>2027-01-01T23:00:00Z</published>
+    <updated>2027-01-01T23:00:00Z</updated>
+    <summary xml:lang="zh-CN">文章详细介绍了用 LLM 开发自定义无损压缩格式 Teepression 的工程实践，包含游戏物理引擎预测、列式数据对齐、基准测试与生产迁移验证，具有可迁移的技术细节。
+原题：Ask an LLM to create a Compression Algorithm</summary>
+    <content type="text" xml:lang="zh-CN">文章详细介绍了用 LLM 开发自定义无损压缩格式 Teepression 的工程实践，包含游戏物理引擎预测、列式数据对齐、基准测试与生产迁移验证，具有可迁移的技术细节。
+原题：Ask an LLM to create a Compression Algorithm</content>
+    <author><name>Dennis Felsing</name><uri>https://hookrace.net/</uri></author>
+    <category term="AI工程"/>
+    <category term="性能优化"/>
+    <category term="数据工程"/>
+    <category term="数据与存储" label="数据与存储" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
   <entry>
     <title>MiniCPM-o 5.5：打断语音 Agent 时会发生什么？</title>
     <link href="https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss" rel="alternate" type="text/html"/>
@@ -190,6 +224,24 @@
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
+    <title>Windfall：面向 Apple Silicon 的 AMD 与 Nvidia GPU 驱动</title>
+    <link href="https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/" rel="alternate" type="text/html"/>
+    <id>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</id>
+    <published>2026-12-31T20:40:00Z</published>
+    <updated>2026-12-31T20:40:00Z</updated>
+    <summary xml:lang="zh-CN">作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
+原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon</summary>
+    <content type="text" xml:lang="zh-CN">作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
+原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon</content>
+    <author><name>Jeff Geerling</name><uri>https://www.jeffgeerling.com/</uri></author>
+    <category term="C/C++"/>
+    <category term="性能优化"/>
+    <category term="AI工程"/>
+    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
+    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
+  </entry>
+  <entry>
     <title>你的 AI 编程助手究竟把什么传回了服务器？</title>
     <link href="https://www.sitepoint.com/ai-coding-assistant-privacy/?utm_source=rss" rel="alternate" type="text/html"/>
     <id>https://www.sitepoint.com/ai-coding-assistant-privacy/?utm_source=rss</id>
@@ -322,24 +374,6 @@
     <author><name>Thomas Young</name><uri>http://upcoder.com</uri></author>
     <category term="安全"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>Windfall：面向 Apple Silicon 的 AMD 与 Nvidia GPU 驱动</title>
-    <link href="https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/" rel="alternate" type="text/html"/>
-    <id>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</id>
-    <published>2026-12-31T08:40:00Z</published>
-    <updated>2026-12-31T08:40:00Z</updated>
-    <summary xml:lang="zh-CN">作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
-原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon</summary>
-    <content type="text" xml:lang="zh-CN">作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
-原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon</content>
-    <author><name>Jeff Geerling</name><uri>https://www.jeffgeerling.com/</uri></author>
-    <category term="C/C++"/>
-    <category term="性能优化"/>
-    <category term="AI工程"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
   <entry>
     <title>Agentic Resource Discovery 1.0 与 Banyan：将 Agent 连接到全球开放数据</title>
@@ -1156,76 +1190,6 @@
     <category term="安全"/>
     <category term="基础设施与云原生" label="基础设施与云原生" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>7 个 AI 提示词，在新年到来前捕获 JavaScript 日期缺陷</title>
-    <link href="https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss</id>
-    <published>2026-12-26T06:33:49Z</published>
-    <updated>2026-12-26T06:33:49Z</updated>
-    <summary xml:lang="zh-CN">文章围绕 JavaScript 日期与时区缺陷给出可复现的测试、边界修复和夏令时陷阱分析，具有可迁移的调试与测试工程价值。
-原题：7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day</summary>
-    <content type="text" xml:lang="zh-CN">文章围绕 JavaScript 日期与时区缺陷给出可复现的测试、边界修复和夏令时陷阱分析，具有可迁移的调试与测试工程价值。
-原题：7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="JavaScript"/>
-    <category term="调试"/>
-    <category term="测试工程"/>
-    <category term="可观测性与性能" label="可观测性与性能" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>如何可靠地测量 AI 品牌提及：构建 TypeScript 安慰剂检验</title>
-    <link href="https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss" rel="alternate" type="text/html"/>
-    <id>https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss</id>
-    <published>2026-12-26T05:12:36Z</published>
-    <updated>2026-12-26T05:12:36Z</updated>
-    <summary xml:lang="zh-CN">文章用 TypeScript 实现重复采样、Wilson 置信区间与安慰剂检验，系统讨论 AI 品牌提及测量的方差、样本量与模型漂移问题，具备可迁移的统计与工程实践细节。
-原题：How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test</summary>
-    <content type="text" xml:lang="zh-CN">文章用 TypeScript 实现重复采样、Wilson 置信区间与安慰剂检验，系统讨论 AI 品牌提及测量的方差、样本量与模型漂移问题，具备可迁移的统计与工程实践细节。
-原题：How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test</content>
-    <author><name>SitePoint</name><uri>https://sitepoint.com</uri></author>
-    <category term="AI工程"/>
-    <category term="测试工程"/>
-    <category term="TypeScript"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="编程语言与底层" label="编程语言与底层" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>把 Agent 投入生产所需的一切</title>
-    <link href="https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</id>
-    <published>2026-12-26T00:14:05Z</published>
-    <updated>2026-12-26T00:14:05Z</updated>
-    <summary xml:lang="zh-CN">文章系统梳理了将 AI Agent 投入生产时在长时运行、状态持久化、并发与审批暂停等方面的工程挑战与设计取舍，具有可迁移的架构参考价值。
-原题：Everything You Need to Take an Agent to Production</summary>
-    <content type="text" xml:lang="zh-CN">文章系统梳理了将 AI Agent 投入生产时在长时运行、状态持久化、并发与审批暂停等方面的工程挑战与设计取舍，具有可迁移的架构参考价值。
-原题：Everything You Need to Take an Agent to Production</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="系统设计"/>
-    <category term="后端与架构" label="后端与架构" scheme="https://blog-aggregator.pages.dev/domain"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
-  </entry>
-  <entry>
-    <title>当前模型如何行为失当</title>
-    <link href="https://www.langchain.com/blog/how-current-models-misbehave" rel="alternate" type="text/html"/>
-    <id>https://www.langchain.com/blog/how-current-models-misbehave</id>
-    <published>2026-12-26T00:14:05Z</published>
-    <updated>2026-12-26T00:14:05Z</updated>
-    <summary xml:lang="zh-CN">基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。
-原题：How current models misbehave</summary>
-    <content type="text" xml:lang="zh-CN">基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。
-原题：How current models misbehave</content>
-    <author><name>LangChain</name><uri>https://www.langchain.com/</uri></author>
-    <category term="AI Agent"/>
-    <category term="AI工程"/>
-    <category term="安全"/>
-    <category term="AI 与机器学习" label="AI 与机器学习" scheme="https://blog-aggregator.pages.dev/domain"/>
     <category term="工程效能与安全" label="工程效能与安全" scheme="https://blog-aggregator.pages.dev/domain"/>
   </entry>
 </feed>

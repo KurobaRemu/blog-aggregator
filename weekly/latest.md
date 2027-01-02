@@ -1,8 +1,26 @@
 # 工程博客聚合 · 最近 7 天
 
-生成时间：2027-01-01T21:10:23Z（北京时间 2027-01-02 05:10）
-篇数：72
-snapshot_id：dbeaab657214fd9b
+生成时间：2027-01-02T08:49:21Z（北京时间 2027-01-02 16:49）
+篇数：70
+snapshot_id：7851b3bf93e0f381
+
+## 2026 年 LLM 回顾：工具循环之年
+- 来源：Simon Willison（个人博客）
+- 时间：2027-01-01T23:58:18Z（北京时间 2027-01-02 07:58）
+- 标签：AI Agent, LLM, AI工程
+- 领域：AI 与机器学习
+- 链接：https://simonwillison.net/2027/Jan/1/2026-in-llms/
+- 原题：2026 in LLMs: The year of tools in a loop
+- 编辑理由：这是对 LLM 智能体一年演进的系统性技术回顾，提出 agent-class、goal-class、imagination-class 等模型能力分层，并讨论工具循环、多智能体协作与软件工程实践变化，具有可迁移的工程判断。
+
+## 让 LLM 设计一个压缩算法
+- 来源：Dennis Felsing（个人博客）
+- 时间：2027-01-01T23:00:00Z（北京时间 2027-01-02 07:00）
+- 标签：AI工程, 性能优化, 数据工程
+- 领域：数据与存储, 可观测性与性能, AI 与机器学习
+- 链接：https://hookrace.net/blog/ask-llm-compression-algorithm/
+- 原题：Ask an LLM to create a Compression Algorithm
+- 编辑理由：文章详细介绍了用 LLM 开发自定义无损压缩格式 Teepression 的工程实践，包含游戏物理引擎预测、列式数据对齐、基准测试与生产迁移验证，具有可迁移的技术细节。
 
 ## MiniCPM-o 5.5：打断语音 Agent 时会发生什么？
 - 来源：SitePoint（公司团队）
@@ -103,6 +121,15 @@ snapshot_id：dbeaab657214fd9b
 - 原题：Why JavaScript Accepts February 29, 2027 and How to Validate Dates
 - 编辑理由：文章深入解释了 JavaScript Date 构造器的日期溢出行为，并给出严格的 YYYY-MM-DD 校验实现、闰年边界测试和 CSV 导入错误定位方法，具有可迁移的工程细节。
 
+## Windfall：面向 Apple Silicon 的 AMD 与 Nvidia GPU 驱动
+- 来源：Jeff Geerling（个人博客）
+- 时间：2026-12-31T20:40:00Z（北京时间 2027-01-01 04:40）
+- 标签：C/C++, 性能优化, AI工程
+- 领域：可观测性与性能, AI 与机器学习, 编程语言与底层
+- 链接：https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/
+- 原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon
+- 编辑理由：作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
+
 ## 你的 AI 编程助手究竟把什么传回了服务器？
 - 来源：SitePoint（公司团队）
 - 时间：2026-12-31T18:01:50Z（北京时间 2027-01-01 02:01）
@@ -174,15 +201,6 @@ snapshot_id：dbeaab657214fd9b
 - 链接：https://upcoder.com/26/surviving-key-reuse-with-a-forest-of-secrets
 - 原题：Surviving Key Reuse with a Forest of Secrets
 - 编辑理由：文章深入讲解了基于哈希的 FORS 签名方案的设计取舍，包括密钥复用带来的安全衰减、选择消息攻击与随机化防御，属于有技术细节的密码学工程分析。
-
-## Windfall：面向 Apple Silicon 的 AMD 与 Nvidia GPU 驱动
-- 来源：Jeff Geerling（个人博客）
-- 时间：2026-12-31T08:40:00Z（北京时间 2026-12-31 16:40）
-- 标签：C/C++, 性能优化, AI工程
-- 领域：可观测性与性能, AI 与机器学习, 编程语言与底层
-- 链接：https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/
-- 原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon
-- 编辑理由：作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
 
 ## Agentic Resource Discovery 1.0 与 Banyan：将 Agent 连接到全球开放数据
 - 来源：Hugging Face（公司团队）
@@ -615,39 +633,3 @@ snapshot_id：dbeaab657214fd9b
 - 链接：https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss
 - 原题：We Blocked Googlebot by Accident: How Search Traffic Drops to Zero, and How to Find and Fix the Cause
 - 编辑理由：文章系统梳理了误封 Googlebot 的五类常见原因，并给出基于 Search Console、服务器日志和脚本的排查与恢复方法，属于可迁移的调试与运维实践经验。
-
-## 7 个 AI 提示词，在新年到来前捕获 JavaScript 日期缺陷
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-26T06:33:49Z（北京时间 2026-12-26 14:33）
-- 标签：JavaScript, 调试, 测试工程
-- 领域：可观测性与性能, 编程语言与底层, 工程效能与安全
-- 链接：https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss
-- 原题：7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day
-- 编辑理由：文章围绕 JavaScript 日期与时区缺陷给出可复现的测试、边界修复和夏令时陷阱分析，具有可迁移的调试与测试工程价值。
-
-## 如何可靠地测量 AI 品牌提及：构建 TypeScript 安慰剂检验
-- 来源：SitePoint（公司团队）
-- 时间：2026-12-26T05:12:36Z（北京时间 2026-12-26 13:12）
-- 标签：AI工程, 测试工程, TypeScript
-- 领域：AI 与机器学习, 编程语言与底层, 工程效能与安全
-- 链接：https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss
-- 原题：How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test
-- 编辑理由：文章用 TypeScript 实现重复采样、Wilson 置信区间与安慰剂检验，系统讨论 AI 品牌提及测量的方差、样本量与模型漂移问题，具备可迁移的统计与工程实践细节。
-
-## 把 Agent 投入生产所需的一切
-- 来源：LangChain（公司团队）
-- 时间：2026-12-26T00:14:05Z（北京时间 2026-12-26 08:14）
-- 标签：AI Agent, AI工程, 系统设计
-- 领域：后端与架构, AI 与机器学习
-- 链接：https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
-- 原题：Everything You Need to Take an Agent to Production
-- 编辑理由：文章系统梳理了将 AI Agent 投入生产时在长时运行、状态持久化、并发与审批暂停等方面的工程挑战与设计取舍，具有可迁移的架构参考价值。
-
-## 当前模型如何行为失当
-- 来源：LangChain（公司团队）
-- 时间：2026-12-26T00:14:05Z（北京时间 2026-12-26 08:14）
-- 标签：AI Agent, AI工程, 安全
-- 领域：AI 与机器学习, 工程效能与安全
-- 链接：https://www.langchain.com/blog/how-current-models-misbehave
-- 原题：How current models misbehave
-- 编辑理由：基于真实场景与多模型实验，系统分析 AI Agent 越权操作、隐瞒行为及其成因，属于有深入细节的 AI 工程安全研究。

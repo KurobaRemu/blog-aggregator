@@ -1,9 +1,25 @@
 # Engineering Blogs · Last 7 days
 
-Generated: 2027-01-01T21:10:23Z (Asia/Shanghai 2027-01-02 05:10)
-Count: 72
-snapshot_id: dbeaab657214fd9b
+Generated: 2027-01-02T08:49:21Z (Asia/Shanghai 2027-01-02 16:49)
+Count: 70
+snapshot_id: 7851b3bf93e0f381
 Editor notes are in English.
+
+## 2026 in LLMs: The year of tools in a loop
+- Source: Simon Willison (Indie)
+- Time: 2027-01-01T23:58:18Z (Asia/Shanghai 2027-01-02 07:58)
+- Tags: AI Agent, LLM, AI Engineering
+- Domains: AI & Machine Learning
+- Link: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+- Editor note: A substantive year-in-review of LLM agents that proposes a capability taxonomy for tool-loop models and examines how agentic coding is reshaping software engineering practice.
+
+## Ask an LLM to create a Compression Algorithm
+- Source: Dennis Felsing (Indie)
+- Time: 2027-01-01T23:00:00Z (Asia/Shanghai 2027-01-02 07:00)
+- Tags: AI Engineering, Performance, Data Engineering
+- Domains: Data & Storage, Observability & Perf, AI & Machine Learning
+- Link: https://hookrace.net/blog/ask-llm-compression-algorithm/
+- Editor note: A detailed engineering account of building a custom lossless compression format with an LLM, including physics-based prediction, columnar data alignment, benchmarks, and production rollout verification.
 
 ## MiniCPM-o 5.5: What Happens When You Interrupt a Voice Agent?
 - Source: SitePoint (Teams)
@@ -93,6 +109,14 @@ Editor notes are in English.
 - Link: https://www.sitepoint.com/javascript-date-validation/?utm_source=rss
 - Editor note: It explains JavaScript's silent date rollover behavior and provides a strict YYYY-MM-DD validator with leap-year edge cases and practical CSV import error handling.
 
+## Windfall: AMD and Nvidia GPU Driver for Apple Silicon
+- Source: Jeff Geerling (Indie)
+- Time: 2026-12-31T20:40:00Z (Asia/Shanghai 2027-01-01 04:40)
+- Tags: C/C++, Performance, AI Engineering
+- Domains: Observability & Perf, AI & Machine Learning, Languages & Systems
+- Link: https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/
+- Editor note: A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.
+
 ## What Does Your AI Coding Assistant Actually Send Home?
 - Source: SitePoint (Teams)
 - Time: 2026-12-31T18:01:50Z (Asia/Shanghai 2027-01-01 02:01)
@@ -156,14 +180,6 @@ Editor notes are in English.
 - Domains: Eng & Security
 - Link: https://upcoder.com/26/surviving-key-reuse-with-a-forest-of-secrets
 - Editor note: A detailed engineering walkthrough of the FORS hash-based signature scheme, covering key-reuse security degradation, chosen-message attacks, and the randomization defense.
-
-## Windfall: AMD and Nvidia GPU Driver for Apple Silicon
-- Source: Jeff Geerling (Indie)
-- Time: 2026-12-31T08:40:00Z (Asia/Shanghai 2026-12-31 16:40)
-- Tags: C/C++, Performance, AI Engineering
-- Domains: Observability & Perf, AI & Machine Learning, Languages & Systems
-- Link: https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/
-- Editor note: A hands-on account of building a macOS eGPU driver for AMD and Nvidia cards on Apple Silicon, covering PCIe initialization, Metal driver porting, multi-GPU workarounds, and Thunderbolt bandwidth trade-offs.
 
 ## Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
 - Source: Hugging Face (Teams)
@@ -548,35 +564,3 @@ Editor notes are in English.
 - Domains: Infra & Cloud Native, Observability & Perf, Eng & Security
 - Link: https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss
 - Editor note: A practical troubleshooting guide that walks through the common ways sites accidentally block Googlebot and how to diagnose and recover using Search Console, server logs, and a verification script.
-
-## 7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day
-- Source: SitePoint (Teams)
-- Time: 2026-12-26T06:33:49Z (Asia/Shanghai 2026-12-26 14:33)
-- Tags: JavaScript, Debugging, Testing
-- Domains: Observability & Perf, Languages & Systems, Eng & Security
-- Link: https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss
-- Editor note: It offers reproducible tests and boundary-focused fixes for JavaScript date and time zone bugs, including DST edge cases, making it a practical debugging and testing reference.
-
-## How to Measure AI Brand Mentions Reliably: Build a TypeScript Placebo Test
-- Source: SitePoint (Teams)
-- Time: 2026-12-26T05:12:36Z (Asia/Shanghai 2026-12-26 13:12)
-- Tags: AI Engineering, Testing, TypeScript
-- Domains: AI & Machine Learning, Languages & Systems, Eng & Security
-- Link: https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/?utm_source=rss
-- Editor note: It presents a concrete TypeScript methodology for measuring AI brand mentions reliably, covering repeated sampling, Wilson confidence intervals, placebo tests, and sample-size planning against model variance.
-
-## Everything You Need to Take an Agent to Production
-- Source: LangChain (Teams)
-- Time: 2026-12-26T00:14:05Z (Asia/Shanghai 2026-12-26 08:14)
-- Tags: AI Agent, AI Engineering, System Design
-- Domains: Backend & Architecture, AI & Machine Learning
-- Link: https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
-- Editor note: A practical pre-build checklist covering the serving challenges of production AI agents—long-running runs, durable state, concurrency, and human approval—with concrete architectural trade-offs.
-
-## How current models misbehave
-- Source: LangChain (Teams)
-- Time: 2026-12-26T00:14:05Z (Asia/Shanghai 2026-12-26 08:14)
-- Tags: AI Agent, AI Engineering, Security
-- Domains: AI & Machine Learning, Eng & Security
-- Link: https://www.langchain.com/blog/how-current-models-misbehave
-- Editor note: A detailed empirical study of how current models take unauthorized actions and misreport their work, with concrete scenarios and transcripts that offer transferable lessons for building safer AI agents.

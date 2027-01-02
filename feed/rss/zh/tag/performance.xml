@@ -5,9 +5,25 @@
     <link>https://blog-aggregator.pages.dev/</link>
     <description>经过筛选的工程博客，只收录 keep。编辑理由为中文。保留最近 7 天，最多 200 篇。每天北京时间 10:00 与 22:00 更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:10:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:49:21 GMT</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://blog-aggregator.pages.dev/feed/rss/zh/tag/performance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>让 LLM 设计一个压缩算法</title>
+      <link>https://hookrace.net/blog/ask-llm-compression-algorithm/</link>
+      <guid isPermaLink="true">https://hookrace.net/blog/ask-llm-compression-algorithm/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:00:00 GMT</pubDate>
+      <description xml:lang="zh-CN">文章详细介绍了用 LLM 开发自定义无损压缩格式 Teepression 的工程实践，包含游戏物理引擎预测、列式数据对齐、基准测试与生产迁移验证，具有可迁移的技术细节。
+原题：Ask an LLM to create a Compression Algorithm</description>
+      <dc:creator>Dennis Felsing</dc:creator>
+      <category>AI工程</category>
+      <category>性能优化</category>
+      <category>数据工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">数据与存储</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <source url="https://hookrace.net/blog/feed/">Dennis Felsing</source>
+    </item>
     <item>
       <title>Rails 上的 Ruby 4.1.0：应该从 YJIT 切换到 ZJIT 吗？</title>
       <link>https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss</link>
@@ -55,6 +71,22 @@
       <source url="https://xania.org/feed">Matt Godbolt</source>
     </item>
     <item>
+      <title>Windfall：面向 Apple Silicon 的 AMD 与 Nvidia GPU 驱动</title>
+      <link>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:40:00 GMT</pubDate>
+      <description xml:lang="zh-CN">作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
+原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon</description>
+      <dc:creator>Jeff Geerling</dc:creator>
+      <category>C/C++</category>
+      <category>性能优化</category>
+      <category>AI工程</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
+      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
+      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
+    </item>
+    <item>
       <title>在 Laravel PHP 中使用 preload:cache 实现 OPcache 预加载</title>
       <link>https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</link>
       <guid isPermaLink="true">https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews</guid>
@@ -84,22 +116,6 @@
       <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
       <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
       <source url="https://realpython.com/atom.xml">Real Python</source>
-    </item>
-    <item>
-      <title>Windfall：面向 Apple Silicon 的 AMD 与 Nvidia GPU 驱动</title>
-      <link>https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/</guid>
-      <pubDate>Thu, 31 Dec 2026 08:40:00 GMT</pubDate>
-      <description xml:lang="zh-CN">作者从零实现 macOS 上的 AMD/Nvidia eGPU 驱动，详细记录了 PCIe 初始化、Metal 驱动移植、多 GPU 兼容性绕过以及 Thunderbolt 带宽瓶颈下的性能取舍，属于少见的底层系统与驱动工程实践。
-原题：Windfall: AMD and Nvidia GPU Driver for Apple Silicon</description>
-      <dc:creator>Jeff Geerling</dc:creator>
-      <category>C/C++</category>
-      <category>性能优化</category>
-      <category>AI工程</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">可观测性与性能</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">AI 与机器学习</category>
-      <category domain="https://blog-aggregator.pages.dev/domain">编程语言与底层</category>
-      <source url="https://www.jeffgeerling.com/blog.xml">Jeff Geerling</source>
     </item>
     <item>
       <title>vLLM-Omni 推出 Cloud TPU 后端：支持图像与视频生成</title>
